@@ -1,35 +1,40 @@
 <section class="hero">
-  <div class="container hero__grid">
+  <div class="container grid-12 hero__grid">
     <div class="hero__text">
-      <p class="badge">Sắp ra mắt</p>
-      <h1>Nuôi xe máy mỗi tháng hết bao nhiêu?</h1>
-      <p class="lead">Tính đúng tiền xăng, bảo dưỡng, gửi xe và tiền trả góp của chiếc xe bạn đang đi hoặc sắp mua. Miễn phí, không cần đăng ký.</p>
+      <span class="badge badge--primary" style="align-self: flex-start">Sắp ra mắt</span>
+      <h1 class="t-display">Nuôi xe máy mỗi tháng hết bao nhiêu?</h1>
+      <p class="t-body-lg hero__lead">Tính tiền xăng, gửi xe, bảo dưỡng và tiền trả góp của chiếc xe bạn đang đi hoặc sắp mua. Số xe lấy từ trang chính thức của hãng. Miễn phí, không cần đăng ký.</p>
+      <p class="t-small muted" style="margin: 0">{{carCount}} mẫu xe Honda, Yamaha đang bán · số liệu tra ngày {{dataUpdated}}</p>
     </div>
-    <figure class="gauge" aria-hidden="true">
-      <svg viewBox="0 0 240 150">
-        <path class="gauge__track" d="M30 130 A90 90 0 0 1 210 130"/>
-        <path class="gauge__fill" d="M30 130 A90 90 0 0 1 165 52"/>
-        <text class="gauge__tick" x="22" y="148">E</text>
-        <text class="gauge__tick" x="210" y="148">F</text>
-        <line class="gauge__needle" x1="120" y1="130" x2="165" y2="58"/>
-        <circle class="gauge__hub" cx="120" cy="130" r="9"/>
-      </svg>
-      <figcaption>≈ ? đ/tháng</figcaption>
-    </figure>
+    <div class="hero__aside">
+      <figure class="gauge" aria-hidden="true">
+        <svg viewBox="0 0 240 150">
+          <path class="gauge__track" d="M30 130 A90 90 0 0 1 210 130"/>
+          <path class="gauge__fill" d="M30 130 A90 90 0 0 1 165 52"/>
+          <text class="gauge__tick" x="22" y="148">E</text>
+          <text class="gauge__tick" x="210" y="148">F</text>
+          <line class="gauge__needle" x1="120" y1="130" x2="165" y2="58"/>
+          <circle class="gauge__hub" cx="120" cy="130" r="9"/>
+        </svg>
+        <figcaption>≈ ? đ/tháng</figcaption>
+      </figure>
+    </div>
   </div>
 </section>
 
 <section class="section">
   <div class="container">
-    <h2>Công cụ đang làm</h2>
-    <ul class="cards">
+    <div class="page-head">
+      <h2 class="t-h2">Công cụ đang làm</h2>
+      <p>Nhập vài con số, kết quả hiện ngay.</p>
+    </div>
+    <div class="grid-12 cards-3">
       {{#tools}}
-      <li class="card">
-        <h3>{{name}}</h3>
-        <p>{{desc}}</p>
-        <span class="tag">{{status}}</span>
-      </li>
+      <div class="tool-card">
+        <h3 class="tool-card__title">{{name}} <span class="badge badge--neutral" style="vertical-align: middle">{{status}}</span></h3>
+        <p class="tool-card__desc">{{desc}}</p>
+      </div>
       {{/tools}}
-    </ul>
+    </div>
   </div>
 </section>

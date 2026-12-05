@@ -1,0 +1,4 @@
+{
+  "note": "Giá xăng mặc định cho công cụ. Chưa có nguồn giá điều hành nên đánh dấu example=true: trang phải ghi là số ví dụ và cho người dùng sửa.",
+  "ron95": { "price": 20000, "example": true, "source": null, "effective": null }
+}

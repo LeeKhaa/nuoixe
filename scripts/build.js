@@ -1,5 +1,5 @@
 // Build: chạy mọi route trong app/routes.js → ghi ra dist/ thành HTML tĩnh.
-//   1. Xoá dist/, chép public/ sang
+//   1. Xoá dist/, chép public/ sang, sinh css/tokens.css từ design/tokens.json
 //   2. Mỗi route: controller trả { view, data } → render → dist/<path>/index.html
 //   3. Trang 404 → dist/404.html
 import fs from 'node:fs';
@@ -7,6 +7,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { routes, notFound } from '../app/routes.js';
 import { render } from '../app/core/render.js';
+import { tokensCss } from './tokens.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
@@ -23,6 +24,7 @@ function write(file, html) {
 export async function build() {
   fs.rmSync(DIST, { recursive: true, force: true });
   fs.cpSync(path.join(ROOT, 'public'), DIST, { recursive: true });
+  write(path.join(DIST, 'css', 'tokens.css'), tokensCss());
 
   const pages = [];
   for (const route of routes) {

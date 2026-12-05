@@ -1,0 +1,105 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import * as xe from '../app/models/xe.model.js';
+import * as chiphi from '../app/models/chiphi.model.js';
+import * as tragop from '../app/models/tragop.model.js';
+
+const round = (n, d = 0) => Math.round(n * 10 ** d) / 10 ** d;
+
+// ---------- Dữ liệu xe ----------
+test('data/xe.json hợp lệ: mọi số có nguồn và ngày tra', () => {
+  assert.deepEqual(xe.validate(xe.load()), []);
+});
+
+test('validate bắt được dữ liệu sai', () => {
+  const bad = { updated: '2026-12-05', models: [{ slug: 'Xe A', brand: 'H', name: 'A', type: 'oto', status: 'dang-ban', sources: [] }] };
+  const errs = xe.validate(bad);
+  assert.ok(errs.some((e) => e.includes('slug')));
+  assert.ok(errs.some((e) => e.includes('loại xe')));
+  assert.ok(errs.some((e) => e.includes('nguồn')));
+  assert.ok(errs.some((e) => e.includes('đang bán')));
+});
+
+test('đủ các đời Winner, đời cũ ghi ngừng bán', () => {
+  for (const s of ['winner-r', 'winner-x', 'winner-150']) assert.ok(xe.bySlug(s), s);
+  assert.equal(xe.bySlug('winner-r').status, 'dang-ban');
+  assert.equal(xe.bySlug('winner-x').statusLabel, 'Ngừng bán');
+  assert.equal(xe.bySlug('winner-150').fuel, null, 'chưa có nguồn thì để trống');
+});
+
+test('cảnh báo khi so 2 xe đo ăn xăng khác cách', () => {
+  assert.match(xe.fuelWarning(xe.bySlug('winner-r'), xe.bySlug('winner-x')), /không so trực tiếp/);
+  assert.equal(xe.fuelWarning(xe.bySlug('vision'), xe.bySlug('air-blade-160')), null);
+});
+
+test('quy đổi km/lít', () => {
+  assert.equal(xe.bySlug('air-blade-160').kmPerLitre, 44.8);
+});
+
+// ---------- Chi phí ----------
+test('tiền xăng Air Blade 160, 30 km/ngày, 26 ngày, 20.000 đ/lít = 347.880 đ', () => {
+  const r = chiphi.fuelMonthly({ kmPerDay: 30, daysPerMonth: 26, l100: 2.23, fuelPrice: 20000 });
+  assert.equal(r.km, 780);
+  assert.equal(round(r.cost), 347880);
+});
+
+test('tổng chi phí tháng và tỉ lệ từng khoản', () => {
+  const r = chiphi.monthly({ kmPerDay: 30, daysPerMonth: 26, l100: 2.23, fuelPrice: 20000, parkingMonthly: 150000, washMonthly: 60000 });
+  assert.equal(round(r.total), 557880);
+  assert.equal(round(r.yearly), 6694560);
+  assert.deepEqual(r.items.map((i) => i.key), ['xang', 'gui-xe', 'rua-xe'], 'khoản bằng 0 không hiện');
+  assert.equal(round(r.items.reduce((s, i) => s + i.share, 0), 6), 1);
+});
+
+test('nhớt tính theo số lần thay; khoản năm chia 12; ô trống hoặc âm = 0', () => {
+  const r = chiphi.monthly({ kmPerDay: 25, daysPerMonth: 26, l100: 1.82, fuelPrice: 20000, oilEveryKm: 1300, oilCost: 100000, serviceYearly: 1200000, washMonthly: -5 });
+  assert.equal(round(r.items.find((i) => i.key === 'nhot').cost), 50000);
+  assert.equal(round(r.items.find((i) => i.key === 'bao-duong').cost), 100000);
+  assert.equal(r.items.find((i) => i.key === 'rua-xe'), undefined);
+});
+
+// ---------- Trả góp ----------
+test('niên kim: 30 triệu, 12 tháng, 1%/tháng = 2.665.464 đ', () => {
+  assert.equal(round(tragop.annuityPayment(30000000, 0.01, 12)), 2665464);
+});
+
+test('lãi 0% chia đều', () => {
+  assert.equal(tragop.annuityPayment(1200000, 0, 12), 100000);
+});
+
+test('gói B Air Blade 160: 1,5%/tháng giảm dần, 12 và 24 tháng', () => {
+  const b12 = tragop.plan({ price: 57090000, downPct: 30, months: 12, ratePct: 1.5 });
+  assert.equal(b12.down, 17127000);
+  assert.equal(b12.loan, 39963000);
+  assert.equal(b12.monthly, 3663808);
+  assert.equal(b12.interest, 4002691);
+  assert.equal(round(b12.realYearly * 100, 1), 18);
+  const b24 = tragop.plan({ price: 57090000, downPct: 30, months: 24, ratePct: 1.5 });
+  assert.equal(b24.monthly, 1995117);
+  assert.equal(b24.interest, 7919805);
+});
+
+test('lịch trả: 3 dòng đầu khớp, hết nợ ở tháng cuối', () => {
+  const rows = tragop.schedule(39963000, 0.015, 12);
+  assert.deepEqual(rows[0], { month: 1, payment: 3663808, principal: 3064363, interest: 599445, balance: 36898637 });
+  assert.deepEqual(rows[1], { month: 2, payment: 3663808, principal: 3110328, interest: 553480, balance: 33788309 });
+  assert.equal(rows[11].balance, 0);
+});
+
+test('lãi phẳng 1,5%/tháng ≈ 2,64%/tháng thật ≈ 31,7%/năm', () => {
+  const f = tragop.plan({ price: 57090000, downPct: 30, months: 12, ratePct: 1.5, method: 'phang' });
+  assert.equal(f.monthly, 3929695);
+  assert.equal(f.interest, 7193340);
+  assert.equal(round(f.realMonthly * 100, 2), 2.64);
+  assert.equal(round(f.realYearly * 100, 1), 31.7);
+});
+
+test('gói "0%" có bảo hiểm 5% và phí 15.000 đ/tháng: lãi thật ≈ 10,4%/năm, rẻ hơn gói B 1.824.541 đ', () => {
+  const a = tragop.plan({ price: 57090000, downPct: 30, months: 12, ratePct: 0, insurancePct: 5, feeMonthly: 15000 });
+  assert.equal(a.monthly, 3345250);
+  assert.equal(a.upfront, 1998150);
+  assert.equal(a.totalExtra, 2178150);
+  assert.equal(round(a.realYearly * 100, 1), 10.4);
+  const b = tragop.plan({ price: 57090000, downPct: 30, months: 12, ratePct: 1.5 });
+  assert.equal(b.interest - a.totalExtra, 1824541);
+});

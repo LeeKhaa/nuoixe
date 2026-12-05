@@ -1,0 +1,73 @@
+// Model xe: đọc data/xe.json, kiểm tra dữ liệu, tra cứu. Không có giao diện ở đây.
+import fs from 'node:fs';
+
+export const TYPES = { 'tay-ga': 'Tay ga', 'xe-so': 'Xe số', 'con-tay': 'Côn tay' };
+export const STATUS = { 'dang-ban': 'Đang bán', 'ngung-ban': 'Ngừng bán' };
+export const METHODS = { cu: 'cách đo cũ', udc: 'cách đo mới (UDC)' };
+
+const FILE = new URL('../../data/xe.json', import.meta.url);
+let cache;
+
+export function load() {
+  if (!cache) {
+    cache = JSON.parse(fs.readFileSync(FILE, 'utf8'));
+    const errors = validate(cache);
+    if (errors.length) throw new Error('data/xe.json sai:\n- ' + errors.join('\n- '));
+  }
+  return cache;
+}
+
+// Trả về danh sách lỗi (rỗng = dữ liệu hợp lệ). Quy tắc: số nào cũng phải có nguồn và ngày tra.
+export function validate(data) {
+  const errors = [];
+  const seen = new Set();
+  const isDate = (s) => /^\d{4}-\d{2}-\d{2}$/.test(s || '');
+  if (!isDate(data.updated)) errors.push('thiếu "updated" dạng YYYY-MM-DD');
+  for (const m of data.models || []) {
+    const id = m.slug || '(không có slug)';
+    if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(m.slug || '')) errors.push(`${id}: slug phải viết thường, nối bằng -`);
+    if (seen.has(m.slug)) errors.push(`${id}: slug bị trùng`);
+    seen.add(m.slug);
+    if (!m.brand || !m.name) errors.push(`${id}: thiếu hãng hoặc tên`);
+    if (!TYPES[m.type]) errors.push(`${id}: loại xe "${m.type}" không hợp lệ`);
+    if (!STATUS[m.status]) errors.push(`${id}: tình trạng "${m.status}" không hợp lệ`);
+    if (!m.sources?.length) errors.push(`${id}: thiếu nguồn`);
+    for (const s of m.sources || []) {
+      if (!/^https:\/\//.test(s.url || '')) errors.push(`${id}: nguồn "${s.name}" thiếu link https`);
+      if (!isDate(s.accessed)) errors.push(`${id}: nguồn "${s.name}" thiếu ngày tra`);
+    }
+    if (m.fuel) {
+      if (!(m.fuel.l100 > 0 && m.fuel.l100 < 10)) errors.push(`${id}: mức ăn xăng ngoài khoảng 0–10 L/100 km`);
+      if (!METHODS[m.fuel.method]) errors.push(`${id}: thiếu cách đo ăn xăng`);
+    }
+    if (m.tank != null && !(m.tank > 0 && m.tank < 20)) errors.push(`${id}: bình xăng ngoài khoảng 0–20 lít`);
+    if (m.price) {
+      if (!(m.price.min > 0 && m.price.max >= m.price.min)) errors.push(`${id}: khoảng giá sai`);
+      for (const v of m.versions || []) {
+        if (v.price < m.price.min || v.price > m.price.max) errors.push(`${id}: giá bản ${v.name} nằm ngoài khoảng giá`);
+      }
+    }
+    if (m.status === 'dang-ban' && (!m.fuel || !m.price || m.tank == null)) errors.push(`${id}: xe đang bán phải có mức ăn xăng, bình xăng và giá`);
+  }
+  return errors;
+}
+
+const withLabels = (m) => ({
+  ...m,
+  fullName: `${m.brand} ${m.name}`,
+  typeLabel: TYPES[m.type],
+  statusLabel: STATUS[m.status],
+  kmPerLitre: m.fuel ? Math.round((100 / m.fuel.l100) * 10) / 10 : null,
+});
+
+export function all() { return load().models.map(withLabels); }
+export function onSale() { return all().filter((m) => m.status === 'dang-ban'); }
+export function bySlug(slug) { return all().find((m) => m.slug === slug) || null; }
+export function byType(type) { return all().filter((m) => m.type === type); }
+export function updated() { return load().updated; }
+
+// Hai xe đo ăn xăng khác cách thì không so trực tiếp được: trả về câu cảnh báo, hoặc null.
+export function fuelWarning(a, b) {
+  if (!a?.fuel || !b?.fuel || a.fuel.method === b.fuel.method) return null;
+  return `${a.fullName ?? a.name} và ${b.fullName ?? b.name} đo mức ăn xăng theo cách khác nhau (${METHODS[a.fuel.method]} và ${METHODS[b.fuel.method]}), không so trực tiếp được.`;
+}
