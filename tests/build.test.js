@@ -71,7 +71,7 @@ test('trang chi phí: có form, kết quả mặc định tính sẵn, dữ li�
 });
 
 test('mọi ô nhập có nhãn, chỗ báo lỗi và gợi ý', () => {
-  const html = read('/chi-phi-nuoi-xe/index.html');
+  const html = read('/chi-phi-nuoi-xe/index.html') + read('/tra-gop-xe-may/index.html');
   for (const [, id] of html.matchAll(/<input class="field__input" id="([^"]+)"/g)) {
     assert.match(html, new RegExp(`<label class="field__label" for="${id}">`), `nhãn ${id}`);
     assert.match(html, new RegExp(`id="${id}-err"`), `lỗi ${id}`);
@@ -79,16 +79,37 @@ test('mọi ô nhập có nhãn, chỗ báo lỗi và gợi ý', () => {
 });
 
 test('model cho trình duyệt được chép sang dist/js/models, script trang tồn tại', () => {
-  for (const f of ['so.js', 'chiphi.model.js', 'chiphi.fields.js']) {
+  for (const f of ['so.js', 'chiphi.model.js', 'chiphi.fields.js', 'tragop.model.js', 'tragop.fields.js']) {
     assert.equal(read(`/js/models/${f}`), fs.readFileSync(new URL(`../app/models/${f}`, import.meta.url), 'utf8'), f);
   }
-  assert.ok(fs.existsSync(new URL('../dist/js/chi-phi.js', import.meta.url)));
+  for (const js of ['chi-phi.js', 'tra-gop.js']) assert.ok(fs.existsSync(new URL(`../dist/js/${js}`, import.meta.url)), js);
 });
 
 test('link nội bộ không gãy', () => {
-  const pagesHtml = ['/index.html', '/chi-phi-nuoi-xe/index.html', '/404.html'].map(read).join('\n');
+  const pagesHtml = ['/index.html', '/chi-phi-nuoi-xe/index.html', '/tra-gop-xe-may/index.html', '/404.html'].map(read).join('\n');
   for (const [, href] of pagesHtml.matchAll(/href="(\/[^"#?]*)"/g)) {
     const file = href.endsWith('/') ? `${href}index.html` : /\.[a-z0-9]+$/.test(href) ? href : `${href}/index.html`;
     assert.ok(fs.existsSync(new URL(`../dist${file}`, import.meta.url)), `gãy: ${href}`);
   }
+});
+
+// ---------- GĐ3: trang Trả góp ----------
+test('trang trả góp: form 2 gói, kết quả mặc định tính sẵn, câu giải thích, ghi chú tham khảo', () => {
+  const html = read('/tra-gop-xe-may/index.html');
+  assert.equal((html.match(/<h1[ >]/g) || []).length, 1);
+  for (const id of ['xe', 'price', 'method', 'method2', 'down', 'downU', 'down2', 'months', 'rate', 'rateU', 'rate2', 'insurance', 'processing', 'collection2']) assert.match(html, new RegExp(`id="${id}"`), id);
+  assert.match(html, /data-r="a-monthly">3\.345\.250\u00a0đ</, 'gói A mặc định');
+  assert.match(html, /data-r="b-monthly">3\.663\.808\u00a0đ</, 'gói B mặc định');
+  assert.match(html, /Gói A rẻ hơn gói B/);
+  assert.match(html, /quảng cáo 0% nhưng lãi suất thật/);
+  assert.match(html, /Bảo hiểm khoản vay 1\.998\.150/);
+  assert.match(html, /Số tham khảo, hợp đồng thật có thể khác/);
+  const json = JSON.parse(html.match(/<script type="application\/json" id="tragop-data">(.*?)<\/script>/s)[1]);
+  assert.equal(json.prices['air-blade-160.0'], 57090000);
+  assert.equal(json.prices['winner-150.0'], undefined, 'xe ngừng bán không có giá tham khảo');
+});
+
+test('menu và trang chủ dẫn tới trang trả góp', () => {
+  assert.match(read('/index.html'), /href="\/tra-gop-xe-may"/);
+  assert.match(read('/chi-phi-nuoi-xe/index.html'), /class="site-nav__link"[^>]*href="\/tra-gop-xe-may"|href="\/tra-gop-xe-may"[^>]*class="site-nav__link/);
 });

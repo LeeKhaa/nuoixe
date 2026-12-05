@@ -53,3 +53,29 @@
 .tool-page__faq { padding-bottom: 0; }
 .tool-page__faq h2 { margin: 0 0 var(--space-5); }
 @media (max-width: 899px) { .tool-side { position: static; } }
+
+/* ---------- Trả góp ---------- */
+.field__unit-select { flex: none; align-self: stretch; border: 0; border-left: 1px solid var(--line); border-radius: 0 var(--radius-md) var(--radius-md) 0; background: var(--surface); color: var(--ink); font: inherit; font-size: 14px; font-weight: 500; padding: 0 var(--space-3); cursor: pointer; }
+.field__unit-select:focus-visible { outline: 2px solid var(--focus); outline-offset: -2px; }
+.tg-plan legend .muted { display: block; font-weight: 400; margin-top: var(--space-1); }
+.tg-plan legend .muted[hidden] { display: none; }
+.tg-pay { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: var(--space-4); }
+.tg-pay__item { display: flex; flex-direction: column; gap: var(--space-1); }
+.tg-pay__item p { margin: 0; }
+.tg-pay__item .result__value { font-size: 32px; line-height: 40px; }
+.field__control .field__input { min-width: 0; }
+/* Ô tiêu đề dòng trong thân bảng: nhìn như ô thường, không gạch đậm như tiêu đề cột */
+.table tbody th { font-size: 15px; line-height: 22px; font-weight: 400; color: inherit; border-bottom: 1px solid var(--line); }
+.table tbody th.is-strong { font-weight: 700; }
+/* Bảng đặt trong khối kết quả nền tối */
+.result .table { color: var(--on-panel); }
+.result .table thead th { color: var(--panel-muted); border-bottom-color: var(--panel-track); }
+.result .table td, .result .table tbody th { border-bottom-color: var(--panel-track); }
+.result .table tbody tr:hover { background: transparent; }
+.result .table tbody tr:last-child > * { border-bottom: 0; }
+.tg-explain { margin: var(--space-2) 0 0; padding-left: var(--space-5); display: flex; flex-direction: column; gap: var(--space-2); }
+.tg-schedule { display: flex; flex-direction: column; gap: var(--space-3); padding-bottom: 0; }
+.tg-schedule h2 { margin: 0 0 var(--space-3); }
+.tg-schedule details[hidden] { display: none; }
+.tg-schedule .table-wrap { margin-top: var(--space-3); }
+.alert > div > p { margin: 0; }

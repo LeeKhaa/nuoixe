@@ -120,10 +120,10 @@ Nguyên tắc: **AI là lớp phụ**. AI lỗi hoặc hết hạn mức miễn 
 **Đầu ra:** trả mỗi tháng, tổng lãi + phí, tổng phải trả, đắt hơn mua thẳng bao nhiêu, **APR thật**, bảng lịch trả nợ (thu gọn). So sánh 2 phương án cạnh nhau (ví dụ: gói "0%" của đại lý vs vay giảm dần 1,5%/tháng).
 
 **Nghiệm thu:**
-- [ ] Vay 30.000.000 đ, 12 tháng, giảm dần 1%/tháng → 2.665.464 đ/tháng (sai số ≤ 1 đ).
-- [ ] Vay 30.000.000 đ, 12 tháng, lãi phẳng 1,5%/tháng → lãi thật ≈ 2,64%/tháng (≈ 31,7%/năm), gần gấp đôi con số quảng cáo, kèm một câu giải thích dễ hiểu.
-- [ ] Gói 0% có phí bảo hiểm khoản vay → APR > 0 và nêu rõ phí nào gây ra.
-- [ ] Ghi rõ "số tham khảo, hợp đồng thật có thể khác".
+- [x] Vay 30.000.000 đ, 12 tháng, giảm dần 1%/tháng → 2.665.464 đ/tháng (sai số ≤ 1 đ).
+- [x] Vay 30.000.000 đ, 12 tháng, lãi phẳng 1,5%/tháng → lãi thật ≈ 2,64%/tháng (≈ 31,7%/năm), gần gấp đôi con số quảng cáo, kèm một câu giải thích dễ hiểu.
+- [x] Gói 0% có phí bảo hiểm khoản vay → APR > 0 và nêu rõ phí nào gây ra.
+- [x] Ghi rõ "số tham khảo, hợp đồng thật có thể khác".
 
 ### F3 — Trang mẫu xe (`/xe/[ma-xe]`)
 

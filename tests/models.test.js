@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import * as xe from '../app/models/xe.model.js';
 import * as chiphi from '../app/models/chiphi.model.js';
 import * as tragop from '../app/models/tragop.model.js';
+import * as tgf from '../app/models/tragop.fields.js';
 
 const round = (n, d = 0) => Math.round(n * 10 ** d) / 10 ** d;
 
@@ -102,6 +103,45 @@ test('gói "0%" có bảo hiểm 5% và phí 15.000 đ/tháng: lãi thật ≈ 1
   assert.equal(round(a.realYearly * 100, 1), 10.4);
   const b = tragop.plan({ price: 57090000, downPct: 30, months: 12, ratePct: 1.5 });
   assert.equal(b.interest - a.totalExtra, 1824541);
+  assert.deepEqual(a.causes.map((c) => c.key), ['bao-hiem', 'thu-ho'], 'nêu rõ phí nào gây ra lãi thật');
+});
+
+// ---------- GĐ3: trả góp mở rộng ----------
+test('nghiệm thu F2: vay 30 triệu, 12 tháng, lãi phẳng 1,5% → ≈ 2,64%/tháng, 31,7%/năm', () => {
+  const f = tragop.plan({ price: 30000000, months: 12, ratePct: 1.5, method: 'phang' });
+  assert.equal(round(f.realMonthly * 100, 2), 2.64);
+  assert.equal(round(f.realYearly * 100, 1), 31.7);
+  assert.deepEqual(f.causes.map((c) => c.key), ['phang']);
+});
+
+test('trả trước bằng đồng; lãi theo năm đổi ra tháng', () => {
+  const a = tragop.plan({ price: 57090000, down: 17127000, months: 12, ratePct: 18, rateUnit: 'nam' });
+  assert.equal(a.loan, 39963000);
+  assert.equal(a.monthly, 3663808);
+});
+
+test('phí hồ sơ tính vào tiền trả lúc ký, tổng phải trả và lãi thật', () => {
+  const a = tragop.plan({ price: 30000000, months: 12, ratePct: 0, processingFee: 600000 });
+  assert.equal(a.upfront, 600000);
+  assert.equal(a.totalPaid, 30600000);
+  assert.equal(a.totalExtra, 600000);
+  assert.ok(a.realYearly > 0);
+  assert.deepEqual(a.causes.map((c) => c.key), ['ho-so']);
+});
+
+test('gói 0% không phí: lãi thật 0, không có nguyên nhân', () => {
+  const a = tragop.plan({ price: 30000000, months: 12, ratePct: 0 });
+  assert.equal(a.monthly, 2500000);
+  assert.equal(a.realYearly, 0);
+  assert.deepEqual(a.causes, []);
+});
+
+test('lịch trả lãi phẳng: lãi cố định, hết nợ tháng cuối', () => {
+  const rows = tragop.schedule(39963000, 0.015, 12, 'phang');
+  assert.equal(rows[0].interest, 599445);
+  assert.equal(rows[11].interest, 599445);
+  assert.equal(rows[11].balance, 0);
+  assert.equal(rows.reduce((s, r) => s + r.principal, 0), 39963000);
 });
 
 // ---------- GĐ2: chi phí mở rộng + đọc số ----------
@@ -146,4 +186,25 @@ test('viết số kiểu Việt', () => {
   assert.equal(so.formatSo(2.23, 2), '2,23');
   assert.equal(so.toInput(20000), '20.000');
   assert.equal(so.toInput(2.23), '2,23');
+});
+
+test('ô trả góp: kiểm theo đơn vị đang chọn, kỳ hạn số tròn, trả trước < giá xe', () => {
+  const down = tgf.FIELDS.find((f) => f.id === 'down');
+  assert.equal(tgf.checkField(down, '30', 'pct').value, 30);
+  assert.match(tgf.checkField(down, '95', 'pct').error, /90 %/);
+  assert.equal(tgf.checkField(down, '17.127.000', 'vnd').value, 17127000);
+  const months = tgf.FIELDS.find((f) => f.id === 'months');
+  assert.match(tgf.checkField(months, '12,5').error, /tròn/);
+  assert.match(tgf.checkField(months, '48').error, /6 đến 36/);
+  assert.deepEqual(tgf.crossCheck({ down: 60000000, downUnit: 'vnd' }, 57090000), { down: 'Trả trước phải ít hơn giá xe.' });
+  assert.deepEqual(tgf.crossCheck({ down: 30, downUnit: 'pct' }, 57090000), {});
+});
+
+test('giải thích lãi phẳng nêu lãi thật và số lần so với quảng cáo', () => {
+  const f = tragop.plan({ price: 30000000, months: 12, ratePct: 1.5, method: 'phang' });
+  const [line] = tgf.explain(f, 'Gói B');
+  assert.match(line, /lãi phẳng/);
+  assert.match(line, /2,64%\/tháng/);
+  assert.match(line, /31,7%\/năm/);
+  assert.match(line, /gấp 1,8 lần/);
 });

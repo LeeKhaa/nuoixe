@@ -1,14 +1,16 @@
 // Bảng URL → controller. Đọc file này là biết web có những trang nào.
 import * as page from './controllers/page.controller.js';
 import * as chiphi from './controllers/chiphi.controller.js';
+import * as tragop from './controllers/tragop.controller.js';
 
 export const routes = [
   { path: '/', handler: page.home },
   { path: '/chi-phi-nuoi-xe', handler: chiphi.chiPhi },
+  { path: '/tra-gop-xe-may', handler: tragop.traGop },
 ];
 
 // Trang lỗi 404 (xuất ra dist/404.html, Cloudflare Pages tự dùng)
 export const notFound = page.notFound;
 
 // Model dùng chung cho trình duyệt: build chép sang dist/js/models/
-export const browserModels = ['so.js', 'chiphi.model.js', 'chiphi.fields.js'];
+export const browserModels = ['so.js', 'chiphi.model.js', 'chiphi.fields.js', 'tragop.model.js', 'tragop.fields.js'];
