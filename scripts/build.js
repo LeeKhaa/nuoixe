@@ -1,0 +1,43 @@
+// Build: chạy mọi route trong app/routes.js → ghi ra dist/ thành HTML tĩnh.
+//   1. Xoá dist/, chép public/ sang
+//   2. Mỗi route: controller trả { view, data } → render → dist/<path>/index.html
+//   3. Trang 404 → dist/404.html
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { routes, notFound } from '../app/routes.js';
+import { render } from '../app/core/render.js';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const DIST = path.join(ROOT, 'dist');
+
+function outFile(urlPath) {
+  return urlPath === '/' ? path.join(DIST, 'index.html') : path.join(DIST, urlPath, 'index.html');
+}
+
+function write(file, html) {
+  fs.mkdirSync(path.dirname(file), { recursive: true });
+  fs.writeFileSync(file, html);
+}
+
+export async function build() {
+  fs.rmSync(DIST, { recursive: true, force: true });
+  fs.cpSync(path.join(ROOT, 'public'), DIST, { recursive: true });
+
+  const pages = [];
+  for (const route of routes) {
+    const { view, data } = await route.handler();
+    write(outFile(route.path), render(view, data));
+    pages.push(route.path);
+  }
+  const { view, data } = await notFound();
+  write(path.join(DIST, '404.html'), render(view, data));
+
+  return pages;
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  const t = Date.now();
+  const pages = await build();
+  console.log(`Đã build ${pages.length} trang + 404 vào dist/ (${Date.now() - t} ms)`);
+}

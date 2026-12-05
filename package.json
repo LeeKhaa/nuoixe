@@ -1,0 +1,17 @@
+{
+  "name": "nuoixe",
+  "private": true,
+  "type": "module",
+  "description": "Nuôi Xe – công cụ tính chi phí nuôi xe, trả góp xe máy",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.js",
+    "dev": "node scripts/build.js && node scripts/serve.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "devDependencies": {
+    "mustache": "^4.2.0"
+  }
+}

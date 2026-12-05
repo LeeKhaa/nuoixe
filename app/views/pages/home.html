@@ -1,0 +1,35 @@
+<section class="hero">
+  <div class="container hero__grid">
+    <div class="hero__text">
+      <p class="badge">Sắp ra mắt</p>
+      <h1>Nuôi xe máy mỗi tháng hết bao nhiêu?</h1>
+      <p class="lead">Tính đúng tiền xăng, bảo dưỡng, gửi xe và tiền trả góp của chiếc xe bạn đang đi hoặc sắp mua. Miễn phí, không cần đăng ký.</p>
+    </div>
+    <figure class="gauge" aria-hidden="true">
+      <svg viewBox="0 0 240 150">
+        <path class="gauge__track" d="M30 130 A90 90 0 0 1 210 130"/>
+        <path class="gauge__fill" d="M30 130 A90 90 0 0 1 165 52"/>
+        <text class="gauge__tick" x="22" y="148">E</text>
+        <text class="gauge__tick" x="210" y="148">F</text>
+        <line class="gauge__needle" x1="120" y1="130" x2="165" y2="58"/>
+        <circle class="gauge__hub" cx="120" cy="130" r="9"/>
+      </svg>
+      <figcaption>≈ ? đ/tháng</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>Công cụ đang làm</h2>
+    <ul class="cards">
+      {{#tools}}
+      <li class="card">
+        <h3>{{name}}</h3>
+        <p>{{desc}}</p>
+        <span class="tag">{{status}}</span>
+      </li>
+      {{/tools}}
+    </ul>
+  </div>
+</section>

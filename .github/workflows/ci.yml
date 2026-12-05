@@ -1,0 +1,18 @@
+# Kiểm tra mỗi lần đẩy code / mở Pull Request: build + chạy test.
+# (Deploy do Cloudflare Pages tự làm khi có code mới trên main.)
+name: Kiểm tra
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm test
