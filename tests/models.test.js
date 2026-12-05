@@ -103,3 +103,47 @@ test('gói "0%" có bảo hiểm 5% và phí 15.000 đ/tháng: lãi thật ≈ 1
   const b = tragop.plan({ price: 57090000, downPct: 30, months: 12, ratePct: 1.5 });
   assert.equal(b.interest - a.totalExtra, 1824541);
 });
+
+// ---------- GĐ2: chi phí mở rộng + đọc số ----------
+import * as so from '../app/models/so.js';
+
+test('nghiệm thu F1: 25 km/ngày, 26 ngày, 2,0 L/100 km, 20.000 đ/L → xăng 260.000 đ', () => {
+  assert.equal(round(chiphi.fuelMonthly({ kmPerDay: 25, daysPerMonth: 26, l100: 2.0, fuelPrice: 20000 }).cost), 260000);
+});
+
+test('km cuối tuần × 4,33 tuần', () => {
+  assert.equal(round(chiphi.kmMonthly({ kmPerDay: 10, daysPerMonth: 20, weekendKm: 30 }), 1), 329.9);
+});
+
+test('số lần đổ đầy bình mỗi tháng', () => {
+  const r = chiphi.monthly({ kmPerDay: 30, daysPerMonth: 26, l100: 2.23, fuelPrice: 20000, tank: 4.4 });
+  assert.equal(round(r.refuels, 2), 3.95);
+  assert.equal(chiphi.monthly({ kmPerDay: 30, l100: 2, fuelPrice: 20000 }).refuels, null);
+});
+
+test('so 2 xe: chênh tháng, năm, 3 năm', () => {
+  const a = chiphi.monthly({ kmPerDay: 30, daysPerMonth: 26, l100: 2.23, fuelPrice: 20000 });
+  const b = chiphi.monthly({ kmPerDay: 30, daysPerMonth: 26, l100: 2.20, fuelPrice: 20000 });
+  const d = chiphi.compare(a, b);
+  assert.equal(round(d.month), -4680);
+  assert.equal(round(d.year), -56160);
+  assert.equal(round(d.threeYears), -168480);
+});
+
+test('đọc số kiểu Việt', () => {
+  assert.deepEqual(so.parseSo('20.000'), { value: 20000, error: null });
+  assert.deepEqual(so.parseSo('2,23'), { value: 2.23, error: null });
+  assert.deepEqual(so.parseSo('2.23'), { value: 2.23, error: null });
+  assert.deepEqual(so.parseSo(' 1.200.000 đ'), { value: 1200000, error: null });
+  assert.deepEqual(so.parseSo(''), { value: null, error: null });
+  assert.ok(so.parseSo('abc').error);
+  assert.ok(so.parseSo('1,2,3').error);
+  assert.equal(so.parseSo('-5').value, -5, 'số âm đọc được, ô sẽ tự báo lỗi');
+});
+
+test('viết số kiểu Việt', () => {
+  assert.equal(so.formatVND(3663808), '3.663.808 đ');
+  assert.equal(so.formatSo(2.23, 2), '2,23');
+  assert.equal(so.toInput(20000), '20.000');
+  assert.equal(so.toInput(2.23), '2,23');
+});

@@ -57,3 +57,38 @@ test('CSS trang chỉ dùng biến, không viết mã màu trực tiếp', () =>
   const css = fs.readFileSync(new URL('../public/css/main.css', import.meta.url), 'utf8');
   assert.doesNotMatch(css, /#[0-9a-f]{3,8}\b/i);
 });
+
+// ---------- GĐ2: trang Chi phí nuôi xe ----------
+test('trang chi phí: có form, kết quả mặc định tính sẵn, dữ liệu cho JS', () => {
+  const html = read('/chi-phi-nuoi-xe/index.html');
+  assert.equal((html.match(/<h1[ >]/g) || []).length, 1);
+  for (const id of ['xe', 'xe2', 'km', 'days', 'price', 'l100', 'l1002', 'parking', 'oilKm']) assert.match(html, new RegExp(`id="${id}"`), id);
+  assert.match(html, /data-r="total">347\.880</, 'kết quả mặc định Air Blade 160, 30 km/ngày');
+  const json = JSON.parse(html.match(/<script type="application\/json" id="chiphi-data">(.*?)<\/script>/s)[1]);
+  assert.equal(json.cars['air-blade-160'].l100, 2.23);
+  assert.equal(json.cars['winner-150'], undefined, 'xe chưa có mức ăn xăng không có trong danh sách');
+  assert.match(html, /<link rel="canonical" href="https:\/\/nuoixe\.pages\.dev\/chi-phi-nuoi-xe">/);
+});
+
+test('mọi ô nhập có nhãn, chỗ báo lỗi và gợi ý', () => {
+  const html = read('/chi-phi-nuoi-xe/index.html');
+  for (const [, id] of html.matchAll(/<input class="field__input" id="([^"]+)"/g)) {
+    assert.match(html, new RegExp(`<label class="field__label" for="${id}">`), `nhãn ${id}`);
+    assert.match(html, new RegExp(`id="${id}-err"`), `lỗi ${id}`);
+  }
+});
+
+test('model cho trình duyệt được chép sang dist/js/models, script trang tồn tại', () => {
+  for (const f of ['so.js', 'chiphi.model.js', 'chiphi.fields.js']) {
+    assert.equal(read(`/js/models/${f}`), fs.readFileSync(new URL(`../app/models/${f}`, import.meta.url), 'utf8'), f);
+  }
+  assert.ok(fs.existsSync(new URL('../dist/js/chi-phi.js', import.meta.url)));
+});
+
+test('link nội bộ không gãy', () => {
+  const pagesHtml = ['/index.html', '/chi-phi-nuoi-xe/index.html', '/404.html'].map(read).join('\n');
+  for (const [, href] of pagesHtml.matchAll(/href="(\/[^"#?]*)"/g)) {
+    const file = href.endsWith('/') ? `${href}index.html` : /\.[a-z0-9]+$/.test(href) ? href : `${href}/index.html`;
+    assert.ok(fs.existsSync(new URL(`../dist${file}`, import.meta.url)), `gãy: ${href}`);
+  }
+});

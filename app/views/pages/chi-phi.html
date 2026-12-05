@@ -1,0 +1,93 @@
+<div class="container tool-page">
+  <div class="tool-page__head">
+    <nav class="breadcrumb" aria-label="Đường dẫn"><ol><li><a href="/">Trang chủ</a></li><li><span aria-current="page">Chi phí nuôi xe</span></li></ol></nav>
+    <h1 class="t-h1">Tính chi phí nuôi xe máy mỗi tháng</h1>
+    <p class="t-body-lg muted">Chọn xe, nhập quãng đường. Kết quả đổi ngay khi bạn gõ. Ô nào không biết thì để trống.</p>
+  </div>
+
+  <div class="tool-layout">
+    <form id="chiphi" class="tool-form" novalidate>
+      <div class="segmented" role="radiogroup" aria-label="Chế độ">
+        <button class="segmented__item" type="button" role="radio" aria-checked="true" data-mode="1">1 xe</button>
+        <button class="segmented__item" type="button" role="radio" aria-checked="false" data-mode="2">So 2 xe</button>
+      </div>
+
+      <fieldset class="tool-form__group">
+        <legend class="t-h3">Xe và quãng đường</legend>
+        <div class="field">
+          <label class="field__label" for="xe" data-label-a>Mẫu xe</label>
+          <select class="select" id="xe" name="xe">{{#carsA}}<optgroup label="{{brand}}">{{#cars}}<option value="{{slug}}"{{#selected}} selected{{/selected}}>{{label}}</option>{{/cars}}</optgroup>{{/carsA}}<option value="tu-nhap">Xe khác – tự nhập mức ăn xăng</option></select>
+        </div>
+        <div class="form-grid">
+          {{#fieldsA}}{{#required}}{{> partials/field}}{{/required}}{{/fieldsA}}
+          {{#fieldsXe}}{{> partials/field}}{{/fieldsXe}}
+        </div>
+      </fieldset>
+
+      <fieldset class="tool-form__group" id="xe-b" hidden>
+        <legend class="t-h3">Xe thứ hai</legend>
+        <div class="field">
+          <label class="field__label" for="xe2">Mẫu xe</label>
+          <select class="select" id="xe2" name="xe2">{{#carsB}}<optgroup label="{{brand}}">{{#cars}}<option value="{{slug}}"{{#selected}} selected{{/selected}}>{{label}}</option>{{/cars}}</optgroup>{{/carsB}}<option value="tu-nhap">Xe khác – tự nhập mức ăn xăng</option></select>
+        </div>
+        <div class="form-grid">
+          {{#fieldsB}}{{#required}}{{> partials/field}}{{/required}}{{/fieldsB}}
+        </div>
+      </fieldset>
+
+      <fieldset class="tool-form__group">
+        <legend class="t-h3">Chi phí khác <span class="t-small muted">(không bắt buộc)</span></legend>
+        <div class="form-grid">
+          {{#fieldsKhac}}{{> partials/field}}{{/fieldsKhac}}
+          {{#fieldsA}}{{^required}}{{> partials/field}}{{/required}}{{/fieldsA}}
+        </div>
+        <details class="tool-form__more" id="khac-b" hidden>
+          <summary>Nhớt, bảo dưỡng, bảo hiểm của xe thứ hai</summary>
+          <div class="form-grid">
+            {{#fieldsB}}{{^required}}{{> partials/field}}{{/required}}{{/fieldsB}}
+          </div>
+        </details>
+      </fieldset>
+
+      <div class="btn-row">
+        <button class="btn btn--secondary" type="button" id="chia-se">Chép link kết quả</button>
+        <button class="btn btn--ghost" type="button" id="dat-lai">Đặt lại</button>
+      </div>
+      <p class="t-small muted" id="chia-se-tb" role="status"></p>
+    </form>
+
+    <div class="tool-side">
+      <section class="result result--sticky" aria-labelledby="kq-title">
+        <div aria-live="polite" aria-atomic="true" class="result__summary">
+          <p class="result__label" id="kq-title" data-r="title">{{result.title}}</p>
+          <p class="result__value"><span data-r="total">{{result.total}}</span><small> đ/tháng</small></p>
+          <p class="result__sub" data-r="sub">≈ {{result.yearly}} mỗi năm · {{result.perKm}} mỗi km · {{result.km}} km/tháng</p>
+        </div>
+        <p class="result__error" data-r="error" hidden>Sửa các ô đang báo lỗi để xem kết quả.</p>
+        <div class="result__compare" data-r="compare" hidden>
+          <p class="result__compare-line"><span data-r="title2"></span> <b class="num" data-r="total2"></b></p>
+          <p class="result__compare-diff num" data-r="diff"></p>
+        </div>
+        <ul class="result__rows" data-r="rows">
+          {{#result.rows}}<li class="result__row"><span class="result__row-name">{{label}}</span><span class="result__row-value">{{value}}</span><span class="result__bar"><span style="--share: {{share}}"></span></span></li>{{/result.rows}}
+        </ul>
+        <p class="result__sub" data-r="fuel">{{result.litres}} lít xăng mỗi tháng · đổ đầy bình khoảng {{result.refuels}} lần</p>
+        <p class="result__note">Xăng = km/tháng × L/100 km ÷ 100 × giá xăng. Mức ăn xăng: số hãng công bố, tra {{sourceDate}}; thực tế thường khác.{{#fuelExample}} Giá xăng mặc định là số ví dụ, hãy sửa theo giá gần bạn.{{/fuelExample}}</p>
+      </section>
+      <div class="alert alert--warning" data-r="warn" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l10 18H2L12 3z"/><path d="M12 10v5M12 18h.01"/></svg>
+        <p data-r="warn-text"></p>
+      </div>
+    </div>
+  </div>
+
+  <section class="section tool-page__faq">
+    <h2 class="t-h2">Câu hỏi thường gặp</h2>
+    <div class="accordion">
+      {{#faq}}<details class="accordion__item"><summary>{{q}}</summary><div class="accordion__body"><p>{{a}}</p></div></details>{{/faq}}
+    </div>
+  </section>
+</div>
+
+<script type="application/json" id="chiphi-data">{{{clientJson}}}</script>
+<script type="module" src="/js/chi-phi.js"></script>

@@ -1,0 +1,6 @@
+<div class="field" data-field="{{id}}">
+  <label class="field__label" for="{{id}}">{{label}}</label>
+  <div class="field__control"><input class="field__input" id="{{id}}" name="{{name}}" inputmode="{{inputmode}}" autocomplete="off" value="{{value}}"{{#placeholder}} placeholder="{{placeholder}}"{{/placeholder}}{{#required}} aria-required="true"{{/required}} aria-describedby="{{id}}-hint {{id}}-err"><span class="field__unit">{{unit}}</span></div>
+  <p class="field__hint" id="{{id}}-hint">{{hint}}</p>
+  <p class="field__error" id="{{id}}-err" role="alert"></p>
+</div>

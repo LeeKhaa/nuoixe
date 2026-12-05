@@ -1,9 +1,10 @@
 <section class="hero">
   <div class="container grid-12 hero__grid">
     <div class="hero__text">
-      <span class="badge badge--primary" style="align-self: flex-start">Sắp ra mắt</span>
+      <span class="badge badge--primary" style="align-self: flex-start">Miễn phí, không cần đăng ký</span>
       <h1 class="t-display">Nuôi xe máy mỗi tháng hết bao nhiêu?</h1>
-      <p class="t-body-lg hero__lead">Tính tiền xăng, gửi xe, bảo dưỡng và tiền trả góp của chiếc xe bạn đang đi hoặc sắp mua. Số xe lấy từ trang chính thức của hãng. Miễn phí, không cần đăng ký.</p>
+      <p class="t-body-lg hero__lead">Tính tiền xăng, gửi xe, bảo dưỡng và tiền trả góp của chiếc xe bạn đang đi hoặc sắp mua. Số xe lấy từ trang chính thức của hãng.</p>
+      <div class="btn-row"><a class="btn btn--primary btn--lg" href="/chi-phi-nuoi-xe">Tính chi phí nuôi xe →</a></div>
       <p class="t-small muted" style="margin: 0">{{carCount}} mẫu xe Honda, Yamaha đang bán · số liệu tra ngày {{dataUpdated}}</p>
     </div>
     <div class="hero__aside">
@@ -25,15 +26,20 @@
 <section class="section">
   <div class="container">
     <div class="page-head">
-      <h2 class="t-h2">Công cụ đang làm</h2>
+      <h2 class="t-h2">Công cụ</h2>
       <p>Nhập vài con số, kết quả hiện ngay.</p>
     </div>
     <div class="grid-12 cards-3">
       {{#tools}}
-      <div class="tool-card">
+      {{#href}}<a class="tool-card{{#featured}} tool-card--featured{{/featured}}" href="{{href}}">
+        <h3 class="tool-card__title">{{name}}</h3>
+        <p class="tool-card__desc">{{desc}}</p>
+        <span class="tool-card__cta">Bắt đầu tính →</span>
+      </a>{{/href}}
+      {{^href}}<div class="tool-card">
         <h3 class="tool-card__title">{{name}} <span class="badge badge--neutral" style="vertical-align: middle">{{status}}</span></h3>
         <p class="tool-card__desc">{{desc}}</p>
-      </div>
+      </div>{{/href}}
       {{/tools}}
     </div>
   </div>

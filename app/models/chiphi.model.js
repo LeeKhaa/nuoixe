@@ -1,12 +1,19 @@
 // Model chi phí nuôi xe. Hàm thuần: nhận số, trả số. Không làm tròn ở giữa, chỉ làm tròn khi hiển thị.
+// Dùng chung cho build (Node) và trình duyệt (chép sang dist/js/models/): không import gì từ Node.
 
 const pos = (n) => (Number.isFinite(n) && n > 0 ? n : 0);
+export const WEEKS_PER_MONTH = 4.33;
 
-// Tiền xăng mỗi tháng = km/ngày × ngày/tháng × L/100km ÷ 100 × giá xăng
-export function fuelMonthly({ kmPerDay, daysPerMonth = 26, l100, fuelPrice }) {
-  const km = pos(kmPerDay) * pos(daysPerMonth);
-  const litres = (km * pos(l100)) / 100;
-  return { km, litres, cost: litres * pos(fuelPrice) };
+// km/tháng = km/ngày × ngày/tháng + km cuối tuần × 4,33
+export function kmMonthly({ kmPerDay, daysPerMonth = 26, weekendKm = 0 }) {
+  return pos(kmPerDay) * pos(daysPerMonth) + pos(weekendKm) * WEEKS_PER_MONTH;
+}
+
+// Tiền xăng mỗi tháng = km/tháng × L/100km ÷ 100 × giá xăng
+export function fuelMonthly(input) {
+  const km = kmMonthly(input);
+  const litres = (km * pos(input.l100)) / 100;
+  return { km, litres, cost: litres * pos(input.fuelPrice) };
 }
 
 // Tổng chi phí mỗi tháng. Khoản theo năm chia 12; nhớt tính theo số lần thay trong tháng.
@@ -25,9 +32,16 @@ export function monthly(input) {
   return {
     km: fuel.km,
     litres: fuel.litres,
+    refuels: pos(input.tank) ? fuel.litres / input.tank : null,
     items: items.map((i) => ({ ...i, share: total ? i.cost / total : 0 })),
     total,
     yearly: total * 12,
     perKm: fuel.km ? total / fuel.km : null,
   };
+}
+
+// Chênh lệch xe B so với xe A (dương = B đắt hơn).
+export function compare(a, b) {
+  const d = b.total - a.total;
+  return { month: d, year: d * 12, threeYears: d * 36 };
 }

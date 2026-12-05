@@ -5,7 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { routes, notFound } from '../app/routes.js';
+import { routes, notFound, browserModels } from '../app/routes.js';
 import { render } from '../app/core/render.js';
 import { tokensCss } from './tokens.js';
 
@@ -25,6 +25,8 @@ export async function build() {
   fs.rmSync(DIST, { recursive: true, force: true });
   fs.cpSync(path.join(ROOT, 'public'), DIST, { recursive: true });
   write(path.join(DIST, 'css', 'tokens.css'), tokensCss());
+  // Model thuần dùng lại trên trình duyệt: một công thức, không chép tay
+  for (const f of browserModels) fs.cpSync(path.join(ROOT, 'app/models', f), path.join(DIST, 'js/models', f));
 
   const pages = [];
   for (const route of routes) {

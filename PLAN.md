@@ -100,11 +100,11 @@ Nguyên tắc: **AI là lớp phụ**. AI lỗi hoặc hết hạn mức miễn 
 **Đầu ra:** số lớn "≈ X đ/tháng", chia theo khoản (thanh ngang), /năm, /km, lít xăng/tháng, số lần đổ xăng/tháng (nếu biết dung tích bình). Có 2 xe: chênh lệch/tháng, /năm, /3 năm.
 
 **Nghiệm thu:**
-- [ ] 25 km/ngày, 26 ngày, 2,0 L/100 km, 20.000 đ/L → xăng = 260.000 đ/tháng (đúng đến đồng).
-- [ ] Đổi bất kỳ ô nào, kết quả cập nhật ngay, không cần bấm.
-- [ ] Ô trống / số âm / chữ → báo lỗi tại ô, không ra NaN.
-- [ ] Link chia sẻ mở ra đúng các số đã nhập.
-- [ ] Dùng tốt trên màn 360px; điểm Lighthouse Performance ≥ 90 trên di động.
+- [x] 25 km/ngày, 26 ngày, 2,0 L/100 km, 20.000 đ/L → xăng = 260.000 đ/tháng (đúng đến đồng).
+- [x] Đổi bất kỳ ô nào, kết quả cập nhật ngay, không cần bấm.
+- [x] Ô trống / số âm / chữ → báo lỗi tại ô, không ra NaN.
+- [x] Link chia sẻ mở ra đúng các số đã nhập.
+- [ ] Dùng tốt trên màn 360px (✓ không tràn ngang); điểm Lighthouse Performance ≥ 90 trên di động (chưa đo, đo khi đã lên Cloudflare).
 
 ### F2 — Trả góp (`/tra-gop-xe-may`)
 

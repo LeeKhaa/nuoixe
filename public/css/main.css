@@ -28,3 +28,28 @@
   .hero__grid { padding-block: var(--space-7); }
   .hero__text, .hero__aside, .cards-3 > * { grid-column: 1 / -1; }
 }
+
+/* ---------- Trang công cụ ---------- */
+.tool-page { padding-block: var(--space-6) var(--space-8); }
+.tool-page__head { display: flex; flex-direction: column; gap: var(--space-4); margin-bottom: var(--space-6); }
+.tool-page__head h1, .tool-page__head p { margin: 0; }
+.tool-page__head p { max-width: 760px; }
+.tool-form { display: flex; flex-direction: column; gap: var(--space-6); }
+.tool-form > .segmented { align-self: flex-start; }
+.tool-form__group { border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-5); min-width: 0; }
+.tool-form__group legend { padding: 0; margin-bottom: var(--space-5); }
+.tool-form__group[hidden], .tool-form__more[hidden] { display: none; }
+.tool-form__more > summary { cursor: pointer; font-weight: 600; color: var(--primary); min-height: var(--touch-min); display: flex; align-items: center; }
+.tool-form__more > .form-grid { margin-top: var(--space-4); }
+.tool-side { display: flex; flex-direction: column; gap: var(--space-4); position: sticky; top: calc(var(--header-h) + var(--space-5)); }
+.tool-side .result--sticky { position: static; }
+.result__summary { display: flex; flex-direction: column; gap: var(--space-2); }
+.result__summary p { margin: 0; }
+.result__error { margin: 0; padding: var(--space-3) var(--space-4); border-radius: var(--radius-md); background: var(--panel-track); }
+.result__compare { display: flex; flex-direction: column; gap: var(--space-1); padding: var(--space-4); border-radius: var(--radius-lg); background: var(--panel-track); }
+.result__compare p { margin: 0; }
+.result__compare-diff { font-weight: 700; color: var(--result); }
+.result [hidden], .tool-side [hidden] { display: none; }
+.tool-page__faq { padding-bottom: 0; }
+.tool-page__faq h2 { margin: 0 0 var(--space-5); }
+@media (max-width: 899px) { .tool-side { position: static; } }
