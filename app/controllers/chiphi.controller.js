@@ -1,6 +1,6 @@
 // Trang công cụ Chi phí nuôi xe. Controller chỉ chuẩn bị dữ liệu: số mặc định, danh sách xe,
 // kết quả mặc định (tính bằng model để trang có số ngay cả khi chưa chạy JavaScript).
-import { ron95 } from '../models/xang.model.js';
+import { ron95, fuelNote } from '../models/xang.model.js';
 import * as xe from '../models/xe.model.js';
 import { monthly } from '../models/chiphi.model.js';
 import { FIELDS } from '../models/chiphi.fields.js';
@@ -55,7 +55,7 @@ export function chiPhi() {
     defaults: d,
     defaultCar: DEFAULT_CAR,
     defaultCarB: DEFAULT_CAR_B,
-    fuelExample: xang.example,
+    fuelExample: xang.example, fuelNote: fuelNote(),
     cars: Object.fromEntries(xe.all().filter((m) => m.fuel).map((m) => [m.slug, { name: m.fullName, l100: m.fuel.l100, method: m.fuel.method, tank: m.tank }])),
   };
 
@@ -69,7 +69,7 @@ export function chiPhi() {
         current: '/chi-phi-nuoi-xe',
         crumbs: [{ name: 'Chi phí nuôi xe', path: '/chi-phi-nuoi-xe' }],
       }),
-      fuelExample: xang.example,
+      fuelExample: xang.example, fuelNote: fuelNote(),
       carsA: carOptions(DEFAULT_CAR),
       carsB: carOptions(DEFAULT_CAR_B),
       fieldsXe: chung.slice(0, 4).map((f) => fieldView(f, d)),

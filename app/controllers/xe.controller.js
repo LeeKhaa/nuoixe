@@ -1,5 +1,5 @@
 // Trang mẫu xe /xe/[ma] và danh sách /xe. Mọi con số lấy từ data/xe.json (có nguồn) hoặc tính bằng model.
-import { ron95 } from '../models/xang.model.js';
+import { ron95, fuelNote } from '../models/xang.model.js';
 import * as xe from '../models/xe.model.js';
 import { monthly } from '../models/chiphi.model.js';
 import { plan } from '../models/tragop.model.js';
@@ -90,13 +90,13 @@ export function detail(slug) {
       subtitle: [m.typeLabel, m.cc ? `${formatSo(m.cc, 1)} cc` : null, m.status === 'ngung-ban' ? `Ngừng bán${m.years ? ` (bán ${m.years})` : ''}` : null].filter(Boolean).join(' · '),
       verifiedBadge: !m.verified,
       dataDate: formatDate(xe.updated()),
-      fuelExample: xang.example,
+      fuelExample: xang.example, fuelNote: fuelNote(),
       fuelPrice: formatVND(xang.price),
       stats: [
         { label: 'Giá đề xuất', value: formatTrRange(m.price.min, m.price.max), note: versions ? `${versions.length} phiên bản` : m.status === 'ngung-ban' ? 'lúc còn bán' : `${m.brand} công bố` },
         { label: 'Ăn xăng (hãng)', value: `${formatSo(m.fuel.l100, 2)} L/100 km`, note: `≈ ${formatSo(m.kmPerLitre, 1)} km/lít` },
         { label: 'Bình xăng', value: `${formatSo(m.tank, 1)} lít`, note: `đi được ≈ ${formatSo(m.tank * m.kmPerLitre)} km` },
-        { label: 'Đổ đầy bình', value: formatVND(m.tank * xang.price), note: `xăng ${formatVND(xang.price)}/lít${xang.example ? ' (ví dụ)' : ''}` },
+        { label: 'Đổ đầy bình', value: formatVND(m.tank * xang.price), note: `xăng ${formatVND(xang.price)}/lít (${fuelNote()})` },
       ],
       fuelRows: DISTANCES.map((km) => {
         const r = fuelMonth(m, km);
@@ -137,7 +137,7 @@ export function list() {
       count: cars.length,
       types,
       fuelPrice: formatVND(xang.price),
-      fuelExample: xang.example,
+      fuelExample: xang.example, fuelNote: fuelNote(),
       hasUdc: cars.some(udc),
       hosts: hosts.join(', '),
       dataDate: formatDate(xe.updated()),

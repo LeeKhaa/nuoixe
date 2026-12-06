@@ -1,6 +1,6 @@
 // Controller: nhận yêu cầu → (gọi model) → chọn view + dữ liệu cho view.
 // Không tự tính toán; công thức nằm trong app/models.
-import { ron95 } from '../models/xang.model.js';
+import { ron95, fuelNote } from '../models/xang.model.js';
 import * as xe from '../models/xe.model.js';
 import { monthly } from '../models/chiphi.model.js';
 import { formatSo, formatVND, formatTr } from '../models/so.js';
@@ -29,7 +29,7 @@ export function home() {
         href: `/xe/${ex.slug}`,
         total: formatSo(rows[1].total),
         rows: rows.map((r) => ({ label: `Đi ${r.km} km/ngày`, value: formatVND(r.total), share: `${((r.total / max) * 100).toFixed(1)}%` })),
-        note: `Tiền xăng, 26 ngày/tháng, ${formatSo(ex.fuel.l100, 2)} L/100 km, xăng ${formatVND(xang.price)}/lít${xang.example ? ' (số ví dụ)' : ''}.`,
+        note: `Tiền xăng, 26 ngày/tháng, ${formatSo(ex.fuel.l100, 2)} L/100 km, xăng ${formatVND(xang.price)}/lít (${fuelNote()}).`,
       },
       tools: [
         { name: 'Chi phí nuôi xe', desc: 'Xăng, gửi xe, nhớt, bảo dưỡng mỗi tháng hết bao nhiêu. So được 2 xe cạnh nhau.', href: '/chi-phi-nuoi-xe', cta: 'Bắt đầu tính', featured: true },

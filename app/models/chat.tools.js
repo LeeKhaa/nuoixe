@@ -4,7 +4,7 @@
 import * as xe from './xe.model.js';
 import { monthly } from './chiphi.model.js';
 import { plan } from './tragop.model.js';
-import { ron95 } from './xang.model.js';
+import { ron95, fuelNote } from './xang.model.js';
 import { formatSo, formatVND } from './so.js';
 
 const DAYS = 26;
@@ -142,8 +142,8 @@ const run = {
   },
   gia_xang() {
     const x = ron95();
-    const data = { gia_ron95: formatVND(x.price), la_so_vi_du: !!x.example };
-    return { data, summary: `Site đang tính với xăng ${data.gia_ron95}/lít${x.example ? ' (số ví dụ, hãy sửa theo giá gần bạn trong công cụ)' : ''}.`, links: [{ href: '/chi-phi-nuoi-xe', label: 'Công cụ chi phí' }] };
+    const data = { gia_ron95: formatVND(x.price), la_so_vi_du: !!x.example, ghi_chu: fuelNote() };
+    return { data, summary: `Site đang tính với xăng ${data.gia_ron95}/lít (${data.ghi_chu}${x.example ? ', hãy sửa theo giá gần bạn trong công cụ' : ''}).`, links: [{ href: '/chi-phi-nuoi-xe', label: 'Công cụ chi phí' }] };
   },
 };
 

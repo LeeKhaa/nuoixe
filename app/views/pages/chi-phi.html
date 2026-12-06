@@ -72,7 +72,7 @@
           {{#result.rows}}<li class="result__row"><span class="result__row-name">{{label}}</span><span class="result__row-value">{{value}}</span><span class="result__bar"><span style="--share: {{share}}"></span></span></li>{{/result.rows}}
         </ul>
         <p class="result__sub" data-r="fuel">{{result.litres}} lít xăng mỗi tháng · đổ đầy bình khoảng {{result.refuels}} lần</p>
-        <p class="result__note">Xăng = km/tháng × L/100 km ÷ 100 × giá xăng. Mức ăn xăng: số hãng công bố, tra {{sourceDate}}; thực tế thường khác.{{#fuelExample}} Giá xăng mặc định là số ví dụ, hãy sửa theo giá gần bạn.{{/fuelExample}}</p>
+        <p class="result__note">Xăng = km/tháng × L/100 km ÷ 100 × giá xăng. Mức ăn xăng: số hãng công bố, tra {{sourceDate}}; thực tế thường khác.{{#fuelExample}} Giá xăng mặc định là số ví dụ, hãy sửa theo giá gần bạn.{{/fuelExample}}{{^fuelExample}} Giá xăng mặc định: {{fuelNote}}; giá vùng xa có thể cao hơn, hãy sửa nếu cần.{{/fuelExample}}</p>
       </section>
       <div class="alert alert--warning" data-r="warn" hidden>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l10 18H2L12 3z"/><path d="M12 10v5M12 18h.01"/></svg>

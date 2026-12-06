@@ -1,0 +1,59 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { latestNotice, priceImage, parseOcr, verify, record, get, geminiRead } from '../scripts/cap-nhat-xang.js';
+
+const LIST = `<a href="/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-26-11-2026.html">a</a>
+<a href="/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-3-12-2026.html">b</a>
+<a href="/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-19-11-2026.html">c</a>`;
+
+test('xăng: chọn thông cáo mới nhất', () => {
+  const n = latestNotice(LIST);
+  assert.equal(n.effective, '2026-12-03T15:00');
+  assert.match(n.url, /^https:\/\/www\.petrolimex\.com\.vn\/ndi\/.*3-12-2026\.html$/);
+  assert.equal(latestNotice('<p>không có</p>'), null);
+});
+
+test('xăng: lấy ảnh bảng giá sau "mức giá mới như sau"', () => {
+  const html = '<img src="//x/logo.jpg"><p>Petrolimex điều chỉnh mức giá mới như sau:</p><p><img alt="" src="//files.petrolimex.com.vn/jpgs/a/b/2026-12-03.jpg"></p>';
+  assert.equal(priceImage(html), 'https://files.petrolimex.com.vn/jpgs/a/b/2026-12-03.jpg');
+  assert.equal(priceImage('<img src="/a.jpg">'), null);
+});
+
+test('xăng: đọc chữ OCR, bỏ RON 95-V', () => {
+  const ocr = 'Mặt hàng Vùng 1 Vùng 2\nXăng RON 95-V 22.180 22.620\nXăng E10 RON 95-Ill 21.050 21.470\nXăng E5 RON 92-II 20.310 20.710';
+  assert.deepEqual({ ...parseOcr(ocr), line: undefined }, { v1: 21050, v2: 21470, line: undefined });
+  assert.equal(parseOcr('Xăng RON 95-V 22.180 22.620'), null);
+  assert.equal(parseOcr('Xăng E10 RON 95-III 21.050'), null);
+});
+
+test('xăng: chỉ đạt khi hai cách đọc khớp và số hợp lý', () => {
+  const ok = { v1: 21050, v2: 21470 };
+  assert.deepEqual(verify({ ocr: ok, ai: { ...ok }, previous: { price: 20000, example: true } }), []);
+  assert.deepEqual(verify({ ocr: ok, ai: { ...ok }, previous: { price: 20800, example: false } }), []);
+  assert.match(verify({ ocr: ok, ai: { v1: 21500, v2: 21470 }, previous: null }).join(), /không khớp/);
+  assert.match(verify({ ocr: null, ai: ok, previous: null }).join(), /OCR/);
+  assert.match(verify({ ocr: ok, ai: null, previous: null }).join(), /Gemini/);
+  assert.match(verify({ ocr: { v1: 2105, v2: 2147 }, ai: { v1: 2105, v2: 2147 } }).join(), /ngoài khoảng/);
+  assert.match(verify({ ocr: { v1: 21050, v2: 20000 }, ai: { v1: 21050, v2: 20000 } }).join(), /vùng 2/);
+  assert.match(verify({ ocr: ok, ai: { ...ok }, previous: { price: 17000, example: false } }).join(), /đổi quá/);
+});
+
+test('xăng: bản ghi có nguồn và ngày', () => {
+  const r = record({ v1: 21050, v2: 21470, notice: { url: 'https://x', effective: '2026-12-03T15:00' }, today: '2026-12-06' });
+  assert.equal(r.ron95.price, 21050);
+  assert.equal(r.ron95.example, false);
+  assert.deepEqual(r.ron95.source, { name: 'Petrolimex', url: 'https://x', accessed: '2026-12-06' });
+});
+
+test('xăng: tải lại khi lỗi mạng', async () => {
+  let n = 0;
+  const fetchFn = async () => { if (++n < 3) throw new Error('timeout'); return { status: 200, text: async () => 'ok' }; };
+  assert.equal((await get('u', { fetchFn, wait: async () => {} })).body, 'ok');
+  await assert.rejects(get('u', { tries: 2, fetchFn: async () => { throw new Error('x'); }, wait: async () => {} }), /Không tải được/);
+});
+
+test('xăng: đọc JSON từ Gemini', async () => {
+  const fetchFn = async () => ({ ok: true, json: async () => ({ candidates: [{ content: { parts: [{ text: '{"vung1": "21.050", "vung2": 21470, "ten_dong": "Xăng E10 RON 95-III"}' }] } }] }) });
+  assert.deepEqual(await geminiRead(Buffer.from('x'), { key: 'k', fetchFn }), { v1: 21050, v2: 21470, row: 'Xăng E10 RON 95-III' });
+  await assert.rejects(geminiRead(Buffer.from('x'), { key: '' }), /GEMINI_API_KEY/);
+});

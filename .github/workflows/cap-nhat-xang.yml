@@ -1,13 +1,15 @@
-# Cập nhật giá xăng RON 95-III mỗi sáng từ nguồn chính thức. Giá đổi → ghi data/xang.json → Cloudflare build lại → mọi số trên web đổi theo.
-# Lỗi hoặc số bất thường → giữ giá cũ, mở Issue báo chủ web.
+# Cập nhật giá xăng RON 95-III mỗi sáng từ thông cáo chính thức của Petrolimex.
+# Giá đổi và đã kiểm tra (OCR + Gemini cùng ra một số, qua ngưỡng hợp lý) → ghi data/xang.json → Cloudflare build lại → mọi số trên web đổi theo.
+# Không chắc → giữ giá cũ, mở Issue báo chủ web (không trùng lặp).
 name: Cập nhật giá xăng
 on:
   schedule:
     - cron: '23 0 * * *' # 7:23 sáng giờ Việt Nam
+    - cron: '23 9 * * *' # 16:23: kỳ điều chỉnh thường áp dụng 15:00
   workflow_dispatch:
     inputs:
       do_thu:
-        description: 'Chỉ dò nguồn (không ghi gì)'
+        description: 'Chỉ dò nguồn (in kết quả đọc, không ghi gì)'
         type: boolean
         default: false
 permissions:
@@ -17,12 +19,47 @@ concurrency: cap-nhat-xang
 jobs:
   xang:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version-file: .nvmrc
+      - name: Cài OCR
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-vie
       - name: Dò nguồn
         if: ${{ inputs.do_thu }}
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: node scripts/cap-nhat-xang.js --do
+      - name: Cập nhật
+        id: xang
+        if: ${{ !inputs.do_thu }}
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node scripts/cap-nhat-xang.js
+      - name: Kiểm tra và đẩy lên
+        if: ${{ steps.xang.outputs.changed == 'true' }}
+        env:
+          SUMMARY: ${{ steps.xang.outputs.summary }}
+        run: |
+          npm test
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/xang.json
+          git commit -m "Cập nhật giá xăng: $SUMMARY"
+          git push origin HEAD:main
+      - name: Báo lỗi bằng Issue
+        if: ${{ failure() && steps.xang.outputs.error != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ERR: ${{ steps.xang.outputs.error }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          KY=$(echo "$ERR" | grep -oE '[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}' | head -1)
+          TITLE="Giá xăng chưa cập nhật tự động${KY:+ (kỳ $KY)}"
+          if gh api "repos/${{ github.repository }}/issues?state=open&per_page=100" --jq '.[].title' | grep -qxF "$TITLE"; then
+            echo "Đã có Issue: $TITLE"; exit 0
+          fi
+          BODY=$(printf '%s\n\nWeb vẫn giữ giá cũ. Hãy xem ảnh bảng giá, nếu cần thì sửa tay `data/xang.json` (giữ `source` và `effective`).\n\nLần chạy: %s' "$ERR" "$RUN")
+          gh api "repos/${{ github.repository }}/issues" -f title="$TITLE" -f body="$BODY"

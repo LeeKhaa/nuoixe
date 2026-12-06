@@ -1,6 +1,6 @@
 // Số dùng trong bài blog: tính bằng model của site, bài viết chỉ ghi {{khóa}}.
 // Đổi dữ liệu hay công thức → số trong bài tự đổi theo, không có số gõ tay.
-import { ron95 } from './xang.model.js';
+import { ron95, fuelNote } from './xang.model.js';
 import * as xe from './xe.model.js';
 import { monthly } from './chiphi.model.js';
 import { plan } from './tragop.model.js';
@@ -15,6 +15,7 @@ export function numbers() {
   const set = (k, v) => { n[k] = v; };
   const ab = xe.bySlug('air-blade-160');
   set('xang.gia', formatVND(xang.price));
+  set('xang.ghi-chu', fuelNote());
   set('ab160.ten', ab.fullName);
   set('ab160.gia', formatVND(ab.price.min));
   set('ab160.l100', formatSo(ab.fuel.l100, 2));
@@ -99,7 +100,7 @@ export const CAR_KEYS = {
   gop24: 'trả góp mỗi tháng: trả trước 30%, 24 tháng, lãi giảm dần 1,5%/tháng', 'gop24-lai': 'tổng lãi gói 24 tháng đó',
 };
 export const GENERAL_KEYS = {
-  'xang.gia': 'giá xăng RON 95 site đang dùng (đồng/lít)', 'ngay-du-lieu': 'ngày tra dữ liệu xe',
+  'xang.gia': 'giá xăng RON 95 site đang dùng (đồng/lít)', 'xang.ghi-chu': 'ghi chú nguồn giá xăng, vd. "giá Petrolimex vùng 1 từ 03/12/2026"; viết trong ngoặc sau {{xang.gia}}', 'ngay-du-lieu': 'ngày tra dữ liệu xe',
   'vay.so-vay': 'số vay ví dụ (Air Blade 160, trả trước 30%)', 'phang.tong-lai': 'tổng lãi phẳng 1,5%/tháng 12 tháng của khoản vay ví dụ',
   'giam.tong-lai': 'tổng lãi giảm dần 1,5%/tháng 12 tháng của khoản vay ví dụ', 'phang.lai-that-nam': 'lãi suất thật/năm của lãi phẳng 1,5%/tháng',
   'giam.lai-that-nam': 'lãi suất thật/năm của lãi giảm dần 1,5%/tháng', '0.lai-that-nam': 'lãi suất thật/năm của gói 0% có bảo hiểm 5% + phí thu hộ 15.000 đ/tháng',

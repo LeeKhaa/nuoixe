@@ -24,7 +24,7 @@
       <section class="xe-section" aria-labelledby="tien-xang">
         <h2 class="t-h2" id="tien-xang">Tiền xăng mỗi tháng</h2>
         <div class="table-wrap"><table class="table">
-          <caption>{{xe.name}}, đi 26 ngày/tháng, xăng {{fuelPrice}}/lít{{#fuelExample}} (số ví dụ){{/fuelExample}}. Chưa gồm gửi xe, nhớt, bảo dưỡng.</caption>
+          <caption>{{xe.name}}, đi 26 ngày/tháng, xăng {{fuelPrice}}/lít ({{fuelNote}}). Chưa gồm gửi xe, nhớt, bảo dưỡng.</caption>
           <thead><tr><th scope="col">Quãng đường</th><th scope="col" class="is-num hide-sm">Km/tháng</th><th scope="col" class="is-num">Lít/tháng</th><th scope="col" class="is-num">Tiền xăng</th></tr></thead>
           <tbody>{{#fuelRows}}<tr{{#selected}} class="is-selected"{{/selected}}><th scope="row">{{label}}</th><td class="is-num hide-sm">{{km}}</td><td class="is-num">{{litres}}</td><td class="is-num is-strong">{{cost}}</td></tr>{{/fuelRows}}</tbody>
         </table></div>
