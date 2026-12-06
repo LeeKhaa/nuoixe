@@ -151,6 +151,27 @@ export function hondaSplit(it, versions, specs) {
   }));
 }
 
+// Ô chọn phiên bản: <select name="version"><option value="103">Phiên bản Thể thao</option>…
+// Trang chỉ dựng sẵn giá của 1 phiên bản; phiên bản khác mở bằng ?version=ID.
+export function hondaVersionOptions(html) {
+  const sel = html.match(/<select name="version"[^>]*>([\s\S]*?)<\/select>/)?.[1] || '';
+  const seen = new Map();
+  for (const m of sel.matchAll(/<option value="(\d+)"[^>]*>([^<]+)<\/option>/g)) if (!seen.has(m[1])) seen.set(m[1], clean(m[2]));
+  return [...seen].map(([id, label]) => ({ id, label }));
+}
+
+async function hondaAllVersions(url, html, fetchText) {
+  const opts = hondaVersionOptions(html);
+  if (opts.length < 2) return hondaVersions(html);
+  const out = [];
+  for (const o of opts) {
+    const page = o === opts[0] ? html : await fetchText(`${url}${url.includes("?") ? "&" : "?"}version=${o.id}`);
+    const v = hondaVersions(page).find((x) => x.label === o.label);
+    if (v) out.push(v);
+  }
+  return out;
+}
+
 async function honda(fetchText, log) {
   const items = hondaList(await fetchText(HONDA));
   const out = [];
@@ -159,7 +180,7 @@ async function honda(fetchText, log) {
       const html = await fetchText(it.url);
       const text = clean(html.replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' '));
       const s = specsFrom(specTable(html), text);
-      for (const part of hondaSplit(it, hondaVersions(html), s)) {
+      for (const part of hondaSplit(it, await hondaAllVersions(it.url, html, fetchText), s)) {
         out.push({ brand: 'Honda', ...part, trunk: s.trunk ? { litres: s.trunk } : trunkFromText(text), brake: hondaBrake(text) });
       }
     } catch (e) { log(`Honda ${it.key}: ${e.message}`); }
