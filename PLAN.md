@@ -252,7 +252,7 @@ nuoixe/
 | Thống kê | Cloudflare Web Analytics + Google Search Console | 0đ | Không cookie |
 | CI, chạy định kỳ | GitHub Actions | 0đ | |
 | Từ khóa | Keyword Planner, Google Trends, Search Console | 0đ | Thay Ahrefs |
-| Tên miền | `nuoixe.pages.dev` (0đ) hoặc .vn (trả phí) | 0đ / có phí | Quyết định D1 |
+| Tên miền | `nuoixe.dieuphoixe.workers.dev` (0đ) hoặc .vn (trả phí) | 0đ / có phí | Quyết định D1 |
 
 **Không dùng Claude API** (không có gói miễn phí). Hạn mức miễn phí của Gemini và Groq hay thay đổi → kiểm tra lại số hiện tại trước GĐ7.
 
@@ -336,7 +336,7 @@ Nguyên tắc: **làm từ trong ra ngoài** — dữ liệu và công thức (m
 
 | GĐ | Tên | Thời gian | Kết quả người dùng thấy |
 |---|---|---|---|
-| 0 | Nền móng | 2–3 ngày | Trang "Sắp ra mắt" trên `nuoixe.pages.dev` |
+| 0 | Nền móng | 2–3 ngày | Trang "Sắp ra mắt" trên Cloudflare |
 | 1 | Models + dữ liệu | 3–4 ngày | (chưa thấy gì — toàn bộ công thức có test) |
 | 2 | Công cụ chi phí nuôi xe | 1 tuần | Tính được chi phí, so 2 xe, chia sẻ link |
 | 3 | Công cụ trả góp | 1 tuần | Tính trả góp, so 2 gói, thấy lãi thật |
@@ -351,7 +351,7 @@ Nguyên tắc: **làm từ trong ra ngoài** — dữ liệu và công thức (m
 ### GĐ0 — Nền móng
 - **Làm:** repo; tạo đủ thư mục MVC; `routes.js` + `scripts/build.js` tối thiểu (1 layout, 1 trang); CSS gốc (màu, chữ, khoảng cách, giao diện tối); bộ chạy test; nối Cloudflare Pages: đẩy lên `main` là tự build + deploy.
 - **File chính:** `app/routes.js`, `app/views/layouts/main.html`, `app/views/pages/home.html`, `scripts/build.js`, `public/css/`.
-- **Xong khi:** đẩy code lên → 1–2 phút sau `nuoixe.pages.dev` đổi theo.
+- **Xong khi:** đẩy code lên → 1–2 phút sau web trên Cloudflare đổi theo.
 
 ### GĐ1 — Models + dữ liệu
 - **Làm:** `chiPhi.model.js`, `traGop.model.js` (giảm dần, phẳng, APR thật), `xe.model.js`, `giaXang.model.js`; điền `data/xe.json` 10 xe có nguồn + ngày; `data/gia-xang.json`; test cho mọi công thức bằng các số nghiệm thu ở mục 6; script kiểm tra dữ liệu (báo lỗi nếu số thiếu nguồn).

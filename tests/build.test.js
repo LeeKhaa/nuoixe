@@ -1,5 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { site } from '../app/config.js';
 import fs from 'node:fs';
 import { build } from '../scripts/build.js';
 import { routes } from '../app/routes.js';
@@ -26,7 +27,7 @@ test('trang chủ có tiêu đề, mô tả, canonical, ngôn ngữ vi', () => {
   assert.match(html, /<html lang="vi"[ >]/);
   assert.match(html, /<title>Nuôi Xe – .+<\/title>/);
   assert.match(html, /<meta name="description" content=".{50,}">/);
-  assert.match(html, /<link rel="canonical" href="https:\/\/nuoixe\.pages\.dev\/">/);
+  assert.ok(html.includes(`<link rel="canonical" href="${site.url}/">`));
   assert.equal((html.match(/<h1[ >]/g) || []).length, 1, 'đúng 1 thẻ h1');
 });
 
@@ -67,7 +68,7 @@ test('trang chi phí: có form, kết quả mặc định tính sẵn, dữ li�
   const json = JSON.parse(html.match(/<script type="application\/json" id="chiphi-data">(.*?)<\/script>/s)[1]);
   assert.equal(json.cars['air-blade-160'].l100, 2.23);
   assert.equal(json.cars['winner-150'], undefined, 'xe chưa có mức ăn xăng không có trong danh sách');
-  assert.match(html, /<link rel="canonical" href="https:\/\/nuoixe\.pages\.dev\/chi-phi-nuoi-xe">/);
+  assert.ok(html.includes(`<link rel="canonical" href="${site.url}/chi-phi-nuoi-xe">`));
 });
 
 test('mọi ô nhập có nhãn, chỗ báo lỗi và gợi ý', () => {
