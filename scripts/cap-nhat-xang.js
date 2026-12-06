@@ -20,6 +20,18 @@ async function get(url) {
 }
 
 async function probe() {
+  const list = await get('https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi.html');
+  const links = [...new Set(list.body.match(/\/ndi\/thong-cao-bao-chi\/petrolimex-dieu-chinh-gia-xang-dau-[^"']+\.html/g) || [])];
+  console.log('Thông cáo:', links.slice(0, 3).join(' | '));
+  if (links[0]) {
+    const a = await get('https://www.petrolimex.com.vn' + links[0]);
+    const t = text(a.body);
+    const i = t.search(/RON\s*95/i);
+    console.log(`\n=== BÀI ${links[0]} HTTP ${a.status}\n${t.slice(Math.max(0, i - 1500), i + 2500)}`);
+    const tables = (a.body.match(/<table[\s\S]*?<\/table>/gi) || []);
+    console.log(`\n${tables.length} bảng. Bảng đầu (HTML rút gọn):\n${(tables[0] || '').replace(/\s+/g, ' ').slice(0, 3000)}`);
+  }
+  return;
   for (const s of SOURCES) {
     try {
       const { status, body } = await get(s.url);
