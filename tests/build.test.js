@@ -103,8 +103,8 @@ test('trang trả góp: form 2 gói, kết quả mặc định tính sẵn, câu
   const html = read('/tra-gop-xe-may/index.html');
   assert.equal((html.match(/<h1[ >]/g) || []).length, 1);
   for (const id of ['xe', 'price', 'method', 'method2', 'down', 'downU', 'down2', 'months', 'rate', 'rateU', 'rate2', 'insurance', 'processing', 'collection2']) assert.match(html, new RegExp(`id="${id}"`), id);
-  assert.match(html, /data-r="a-monthly">3\.345\.250\u00a0đ</, 'gói A mặc định');
-  assert.match(html, /data-r="b-monthly">3\.663\.808\u00a0đ</, 'gói B mặc định');
+  assert.match(html, /data-r="a-monthly"[^>]*>3\.345\.250\u00a0đ</, 'gói A mặc định');
+  assert.match(html, /data-r="b-monthly"[^>]*>3\.663\.808\u00a0đ</, 'gói B mặc định');
   assert.match(html, /Gói A rẻ hơn gói B/);
   assert.match(html, /quảng cáo 0% nhưng lãi suất thật/);
   assert.match(html, /Bảo hiểm khoản vay 1\.998\.150/);
