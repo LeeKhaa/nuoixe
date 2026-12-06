@@ -12,5 +12,5 @@ export const site = {
   // Mã Cloudflare Web Analytics (dashboard → Analytics & Logs → Web Analytics). null = chưa gắn.
   analyticsToken: null,
   // Mã xác minh Google Search Console (thẻ HTML, chỉ phần content). null = chưa gắn.
-  googleVerification: null,
+  googleVerification: 'KelbmGX_2E4iDV-EyGPRjW86ryfLUATaFq3SFer7c0Y',
 };
