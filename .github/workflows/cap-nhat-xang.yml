@@ -48,6 +48,7 @@ jobs:
         if: ${{ !inputs.do_thu }}
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
         run: node scripts/cap-nhat-xang.js ${{ inputs.ky_truoc && '--ky-truoc' || '' }}
       - name: Kiểm tra và đẩy lên
         if: ${{ steps.xang.outputs.changed == 'true' }}

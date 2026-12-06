@@ -94,7 +94,7 @@ async function geminiOnce(buf, { key = process.env.GEMINI_API_KEY, model = proce
   if (!key) throw new Error('chưa có GEMINI_API_KEY');
   const prompt = 'Ảnh là bảng giá bán lẻ xăng dầu của Petrolimex. Đọc đúng dòng "Xăng E10 RON 95 Mức 3" (còn gọi RON 95-III). KHÔNG lấy dòng "E10 RON 95 Mức 5", không lấy RON 92. Trả JSON {"vung1": số nguyên đồng/lít, "vung2": số nguyên đồng/lít, "ten_dong": "tên dòng đúng như trong ảnh"}. Không đoán; không đọc được thì trả {"vung1": null, "vung2": null}.';
   const r = await fetchFn(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
-    method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': key }, signal: AbortSignal.timeout(60000),
+    method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': key }, signal: AbortSignal.timeout(120000),
     body: JSON.stringify({ contents: [{ role: 'user', parts: [{ inline_data: { mime_type: 'image/jpeg', data: buf.toString('base64') } }, { text: prompt }] }], generationConfig: { temperature: 0, responseMimeType: 'application/json' } }),
   });
   if (!r.ok) throw new Error(`Gemini HTTP ${r.status}`);
@@ -104,12 +104,32 @@ async function geminiOnce(buf, { key = process.env.GEMINI_API_KEY, model = proce
   return { v1: j.vung1 == null ? null : toNum(j.vung1), v2: j.vung2 == null ? null : toNum(j.vung2), row: j.ten_dong || '' };
 }
 
+const PROMPT = 'Ảnh là bảng giá bán lẻ xăng dầu của Petrolimex. Đọc đúng dòng "Xăng E10 RON 95 Mức 3" (còn gọi RON 95-III). KHÔNG lấy dòng "E10 RON 95 Mức 5", không lấy RON 92. Trả JSON {"vung1": số nguyên đồng/lít, "vung2": số nguyên đồng/lít, "ten_dong": "tên dòng đúng như trong ảnh"}. Không đoán; không đọc được thì trả {"vung1": null, "vung2": null}.';
+
+// Gemini bận hoặc lỗi thì đọc ảnh bằng Groq (mô hình xem được ảnh). Vẫn chỉ là cách đọc thứ hai, phải khớp OCR.
+export async function groqRead(buf, { key = process.env.GROQ_API_KEY, model = process.env.GROQ_VISION_MODEL || 'meta-llama/llama-4-scout-17b-16e-instruct', fetchFn = fetch } = {}) {
+  if (!key) throw new Error('chưa có GROQ_API_KEY');
+  const r = await fetchFn('https://api.groq.com/openai/v1/chat/completions', {
+    method: 'POST', headers: { 'content-type': 'application/json', authorization: `Bearer ${key}` }, signal: AbortSignal.timeout(90000),
+    body: JSON.stringify({ model, temperature: 0, response_format: { type: 'json_object' }, messages: [{ role: 'user', content: [{ type: 'text', text: PROMPT }, { type: 'image_url', image_url: { url: `data:image/jpeg;base64,${buf.toString('base64')}` } }] }] }),
+  });
+  if (!r.ok) throw new Error(`Groq HTTP ${r.status}`);
+  const j = JSON.parse((await r.json()).choices?.[0]?.message?.content || '{}');
+  return { v1: j.vung1 == null ? null : toNum(j.vung1), v2: j.vung2 == null ? null : toNum(j.vung2), row: j.ten_dong || '' };
+}
+
+export async function aiRead(buf, { gemini = geminiRead, groq = groqRead, log = console.log } = {}) {
+  try { return { ...(await gemini(buf)), by: 'Gemini' }; } catch (e) { log('Gemini lỗi:', e.message); }
+  try { return { ...(await groq(buf)), by: 'Groq' }; } catch (e) { log('Groq lỗi:', e.message); }
+  return null;
+}
+
 // Kiểm tra số trước khi ghi. Trả danh sách lý do không đạt (rỗng = đạt).
 export function verify({ ocr, ai, previous }) {
   const e = [];
   if (!ocr) e.push('OCR không tìm thấy dòng RON 95-III có đủ 2 giá');
-  if (!ai || ai.v1 == null) e.push('Gemini không đọc được giá');
-  if (ocr && ai && ai.v1 != null && (ocr.v1 !== ai.v1 || ocr.v2 !== ai.v2)) e.push(`hai cách đọc không khớp: OCR ${ocr.v1}/${ocr.v2}, Gemini ${ai.v1}/${ai.v2}`);
+  if (!ai || ai.v1 == null) e.push('AI (Gemini, Groq) không đọc được giá');
+  if (ocr && ai && ai.v1 != null && (ocr.v1 !== ai.v1 || ocr.v2 !== ai.v2)) e.push(`hai cách đọc không khớp: OCR ${ocr.v1}/${ocr.v2}, ${ai.by || 'AI'} ${ai.v1}/${ai.v2}`);
   const v = ocr || ai;
   if (v && v.v1 != null) {
     if (v.v1 < LIMITS.min || v.v1 > LIMITS.max) e.push(`giá vùng 1 ${v.v1} ngoài khoảng ${LIMITS.min}–${LIMITS.max}`);
@@ -162,7 +182,8 @@ async function readNotice(notice, prev) {
     try { const o = ocrImage(buf, psm); ocr = parseOcr(o); console.log(`OCR psm ${psm}:`, ocr || o.slice(0, 800)); } catch (e) { console.log('OCR lỗi:', e.message); }
     if (ocr) break;
   }
-  try { ai = await geminiRead(buf); console.log('Gemini:', ai); } catch (e) { console.log('Gemini lỗi:', e.message); }
+  ai = await aiRead(buf);
+  console.log('AI đọc ảnh:', ai);
   const errors = verify({ ocr, ai, previous: prev });
   if (errors.length) throw Object.assign(new Error(`Kỳ ${notice.effective}: chưa cập nhật vì ${errors.join('; ')}. Ảnh: ${img} · Thông cáo: ${notice.url}`), { code: 2 });
   return ocr;

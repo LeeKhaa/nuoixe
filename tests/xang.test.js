@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { latestNotice, notices, previousOf, priceImage, parseOcr, verify, record, get, geminiRead } from '../scripts/cap-nhat-xang.js';
+import { aiRead, latestNotice, notices, previousOf, priceImage, parseOcr, verify, record, get, geminiRead } from '../scripts/cap-nhat-xang.js';
 
 const LIST = `<a href="/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-26-11-2026.html">a</a>
 <a href="/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-3-12-2026.html">b</a>
@@ -32,7 +32,7 @@ test('xăng: chỉ đạt khi hai cách đọc khớp và số hợp lý', () =>
   assert.deepEqual(verify({ ocr: ok, ai: { ...ok }, previous: { price: 20800, example: false } }), []);
   assert.match(verify({ ocr: ok, ai: { v1: 21500, v2: 21470 }, previous: null }).join(), /không khớp/);
   assert.match(verify({ ocr: null, ai: ok, previous: null }).join(), /OCR/);
-  assert.match(verify({ ocr: ok, ai: null, previous: null }).join(), /Gemini/);
+  assert.match(verify({ ocr: ok, ai: null, previous: null }).join(), /Gemini, Groq/);
   assert.match(verify({ ocr: { v1: 2105, v2: 2147 }, ai: { v1: 2105, v2: 2147 } }).join(), /ngoài khoảng/);
   assert.match(verify({ ocr: { v1: 21050, v2: 20000 }, ai: { v1: 21050, v2: 20000 } }).join(), /vùng 2/);
   assert.match(verify({ ocr: ok, ai: { ...ok }, previous: { price: 17000, example: false } }).join(), /đổi quá/);
@@ -86,4 +86,12 @@ test('xăng: Gemini bận thì thử lại', async () => {
   const fetchFn = async () => (++n < 2 ? { ok: false, status: 503 } : { ok: true, json: async () => ({ candidates: [{ content: { parts: [{ text: '{"vung1":18580,"vung2":18950}' }] } }] }) });
   assert.equal((await geminiRead(Buffer.from('x'), { key: 'k', fetchFn, wait: async () => {} })).v1, 18580);
   await assert.rejects(geminiRead(Buffer.from('x'), { key: 'k', fetchFn: async () => ({ ok: false, status: 400 }), wait: async () => {} }), /400/);
+});
+
+test('xăng: Gemini lỗi thì đọc ảnh bằng Groq', async () => {
+  const log = () => {};
+  const ok = { v1: 18580, v2: 18950, row: 'x' };
+  assert.equal((await aiRead(Buffer.from('x'), { gemini: async () => { throw new Error('timeout'); }, groq: async () => ok, log })).by, 'Groq');
+  assert.equal((await aiRead(Buffer.from('x'), { gemini: async () => ok, groq: async () => { throw new Error('no'); }, log })).by, 'Gemini');
+  assert.equal(await aiRead(Buffer.from('x'), { gemini: async () => { throw new Error('a'); }, groq: async () => { throw new Error('b'); }, log }), null);
 });
