@@ -112,21 +112,21 @@ export function hondaList(html) {
 // Phiên bản + giá: mỗi khối motor-360-container (một màu) có data-label_model và giá; gộp theo phiên bản, lấy giá thấp nhất
 export function hondaVersions(html) {
   const map = new Map();
-  for (const m of html.matchAll(/motor-360-container[^"]*"\s+data-label_model="([^"]+)"[\s\S]*?proposal-price">\s*([\d.]+)/g)) {
-    const label = clean(m[1]); const p = price(m[2]);
-    if (!p) continue;
-    map.set(label, Math.min(map.get(label) ?? Infinity, p));
+  for (const chunk of html.split('motor-360-container').slice(1)) {
+    const label = chunk.match(/^[^>]*data-label_model="([^"]+)"/)?.[1];
+    const p = price(chunk.match(/proposal-price">\s*([\d.]+)/)?.[1] || '');
+    if (!label || !p) continue;
+    const key = clean(label);
+    map.set(key, Math.min(map.get(key) ?? Infinity, p));
   }
   return [...map].map(([label, p]) => ({ label, price: p }));
 }
 
+// Honda không ghi phanh trong bảng thông số; chỉ biết có nhắc ABS / CBS trong phần giới thiệu.
+// Ghi câu chung (không đoán phiên bản nào có); xe đã kiểm tra tay có brakeManual giữ câu chi tiết.
 export function hondaBrake(text) {
-  const abs = text.match(/[^.]{0,160}chống bó cứng phanh[^.]{0,200}/i)?.[0] || '';
-  if (abs) {
-    const ban = abs.match(/phiên bản ([^,.;()]+?)(?: của| được|,|\.|$)/i)?.[1];
-    return { text: ban ? `ABS ở bản ${ban.replace(/\s*(và|&)\s*/g, ' và ')}` : 'Có ABS (xem phiên bản trên trang hãng)', abs: ban ? 'mot-so-ban' : 'co' };
-  }
-  if (/phanh kết hợp|CBS|Combi/i.test(text)) return { text: 'Phanh kết hợp CBS', abs: 'khong' };
+  if (/chống bó cứng phanh|phanh ABS|\bABS\b/i.test(text)) return { text: 'Có ABS (có thể chỉ ở một số phiên bản, xem trang hãng)', abs: 'mot-so-ban' };
+  if (/phanh kết hợp|\bCBS\b|Combi Brake/i.test(text)) return { text: 'Phanh kết hợp CBS', abs: 'khong' };
   return null;
 }
 
@@ -259,8 +259,9 @@ export function categoryFor(c, catLinks) {
   const slugOf = (u) => u.split('/').slice(-2)[0];
   const pre = catLinks.filter((u) => first.startsWith(`${slugOf(u)}-`)).sort((a, b) => slugOf(b).length - slugOf(a).length)[0];
   if (pre) return pre;
-  const key = c.name.toLowerCase().split(/\s+/)[0].replace(/[^a-z0-9]/g, '');
-  return catLinks.find((u) => slugOf(u).startsWith(key)) || null;
+  const norm = (x) => x.toLowerCase().replace(/[^a-z0-9]/g, '');
+  const whole = norm(c.name), head = norm(c.name.split(/\s+/)[0]);
+  return catLinks.find((u) => norm(slugOf(u)) === whole) || catLinks.find((u) => norm(slugOf(u)).startsWith(head)) || null;
 }
 
 // Phiên bản đang bán: bỏ bản khác dung tích (Exciter 150 trong dòng Exciter 155), bản cùng tên chỉ giữ đời mới nhất
@@ -279,12 +280,13 @@ export function currentVersions(detail, base) {
 }
 
 export function yamahaBrake(vs) {
-  const has = vs.map((v) => /ABS/i.test(`${v.specs.frontBrake} ${v.specs.rearBrake}`));
+  const has = vs.map((v) => /ABS/i.test(`${v.specs.frontBrake} ${v.specs.rearBrake} ${v.name}`));
   const front = vs[0]?.specs.frontBrake || '';
   const rear = vs[0]?.specs.rearBrake || '';
   if (!front) return null;
-  const kind = (s) => (/tang trống/i.test(s) ? 'tang trống' : /đĩa/i.test(s) ? 'đĩa' : s.toLowerCase());
-  const base = `${kind(front)[0].toUpperCase()}${kind(front).slice(1)} trước, ${kind(rear)} sau`;
+  const kind = (x) => { const d = /đĩa/i.test(x), t = /tang trống|đùm/i.test(x); return d && t ? 'đĩa hoặc tang trống (tùy bản)' : d ? 'đĩa' : t ? 'tang trống' : 'không rõ'; };
+  const f = kind(front);
+  const base = `${f[0].toUpperCase()}${f.slice(1)} trước, ${kind(rear)} sau`;
   if (has.every(Boolean)) return { text: `${base}, ABS`, abs: 'co' };
   if (has.some(Boolean)) return { text: `${base}; ABS ở bản ${vs.filter((_, i) => has[i]).map((v) => v.name).join(', ')}`, abs: 'mot-so-ban' };
   return { text: `${base}, không ABS`, abs: 'khong' };
@@ -294,7 +296,7 @@ export function yamahaBrake(vs) {
 const slugify = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/gi, 'd').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 export function merge(data, scraped, today) {
-  const errors = [], changes = [];
+  const errors = [], changes = [], skipped = [];
   const models = data.models.map((m) => ({ ...m }));
   for (const sc of scraped) {
     const s = sc.specs;
@@ -304,7 +306,7 @@ export function merge(data, scraped, today) {
     let m = models.find((x) => x.official?.key === sc.key && x.brand === sc.brand);
     const isNew = !m;
     if (isNew) {
-      if (!vers.length || !s.l100 || !s.tank) { errors.push(`${sc.brand} ${sc.name}: mẫu mới thiếu giá/ăn xăng/bình xăng, chưa thêm`); continue; }
+      if (!vers.length || !s.l100 || !s.tank) { skipped.push(`${sc.brand} ${sc.name}: hãng chưa công bố đủ giá/ăn xăng/bình xăng`); continue; }
       let slug = slugify(`${sc.name}`.replace(/^Honda |^Yamaha /i, ''));
       if (models.some((x) => x.slug === slug)) slug = slugify(`${sc.brand} ${sc.name}`);
       m = { slug, brand: sc.brand, name: sc.name.replace(/^Honda |^Yamaha /i, ''), type: sc.type, status: 'dang-ban', years: null, cc: null, fuel: null, tank: null, price: null, sources: [], verified: true };
@@ -344,7 +346,7 @@ export function merge(data, scraped, today) {
     m.verified = true;
     delete m.priceNote; // giá giờ lấy thẳng từ trang hãng
   }
-  return { data: { ...data, updated: today, models }, errors, changes };
+  return { data: { ...data, updated: today, models }, errors, changes, skipped };
 }
 
 async function main() {
@@ -364,6 +366,7 @@ async function main() {
   } else out('changed', 'false');
   out('summary', r.changes.length ? r.changes.join('\n') : 'Không đổi giá');
   console.log(r.changes.join('\n') || 'Không có thay đổi giá.');
+  if (r.skipped.length) console.log('Chưa thêm (thiếu số liệu):\n' + r.skipped.join('\n'));
   if (r.errors.length) { console.error(r.errors.join('\n')); out('error', r.errors.join('\n')); process.exitCode = 2; }
 }
 
