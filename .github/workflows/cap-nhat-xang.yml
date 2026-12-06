@@ -1,0 +1,28 @@
+# Cập nhật giá xăng RON 95-III mỗi sáng từ nguồn chính thức. Giá đổi → ghi data/xang.json → Cloudflare build lại → mọi số trên web đổi theo.
+# Lỗi hoặc số bất thường → giữ giá cũ, mở Issue báo chủ web.
+name: Cập nhật giá xăng
+on:
+  schedule:
+    - cron: '23 0 * * *' # 7:23 sáng giờ Việt Nam
+  workflow_dispatch:
+    inputs:
+      do_thu:
+        description: 'Chỉ dò nguồn (không ghi gì)'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  issues: write
+concurrency: cap-nhat-xang
+jobs:
+  xang:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - name: Dò nguồn
+        if: ${{ inputs.do_thu }}
+        run: node scripts/cap-nhat-xang.js --do
