@@ -5,7 +5,8 @@ import { formatVND, formatSo, toInput } from './models/so.js';
 import { FIELDS, paramOf, checkField, crossCheck } from './models/chiphi.fields.js';
 
 const DATA = JSON.parse(document.getElementById('chiphi-data').textContent);
-const STORE = 'nx-chiphi';
+const STORE = 'nx-chiphi2';
+const OLD_STORE = 'nx-chiphi'; // bản cũ luôn lưu giá xăng, kể cả khi người dùng không sửa
 const form = document.getElementById('chiphi');
 const $ = (sel, root = document) => root.querySelector(sel);
 const out = (k) => $(`[data-r="${k}"]`);
@@ -21,6 +22,8 @@ function toParams() {
   for (const f of FIELDS) {
     for (const car of f.group === 'xe' && two ? ['a', 'b'] : ['a']) {
       const v = input(idOf(f, car)).value.trim();
+      // Giá xăng cập nhật tự động mỗi ngày: chỉ nhớ khi người dùng tự sửa, để lần sau thấy giá mới
+      if (f.id === 'price' && checkField(f, v).value === DATA.defaults.price) continue;
       if (v !== '') p.set(paramOf(f, car), v);
     }
   }
@@ -218,7 +221,7 @@ $('#chia-se').addEventListener('click', async () => {
 });
 
 $('#dat-lai').addEventListener('click', () => {
-  try { localStorage.removeItem(STORE); } catch (e) { /* bỏ qua */ }
+  try { localStorage.removeItem(STORE); localStorage.removeItem(OLD_STORE); } catch (e) { /* bỏ qua */ }
   input('xe').value = DATA.defaultCar;
   input('xe2').value = DATA.defaultCarB;
   for (const f of FIELDS) {
@@ -235,7 +238,17 @@ $('#dat-lai').addEventListener('click', () => {
 // ---------- Khởi động: URL trước, rồi số đã nhớ trong máy ----------
 let start = new URLSearchParams(location.search);
 if (![...start.keys()].length) {
-  try { start = new URLSearchParams(localStorage.getItem(STORE) || ''); } catch (e) { /* bỏ qua */ }
+  try {
+    const old = localStorage.getItem(OLD_STORE);
+    if (old !== null) {
+      // Số nhớ từ bản cũ: bỏ giá xăng (lúc đó là giá mặc định cũ), giữ các ô khác
+      const p = new URLSearchParams(old);
+      p.delete(paramOf(FIELDS.find((f) => f.id === 'price'), 'a'));
+      localStorage.setItem(STORE, p.toString());
+      localStorage.removeItem(OLD_STORE);
+    }
+    start = new URLSearchParams(localStorage.getItem(STORE) || '');
+  } catch (e) { /* bỏ qua */ }
 }
 fromParams(start);
 update();
