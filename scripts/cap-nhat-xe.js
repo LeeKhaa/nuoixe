@@ -1,0 +1,313 @@
+// Đọc giá niêm yết từng phiên bản + thông số kỹ thuật từ trang chính thức của Honda Việt Nam và Yamaha Motor Việt Nam.
+//   node scripts/cap-nhat-xe.js --do        chỉ đọc, in JSON ra màn hình (không ghi gì)
+//   node scripts/cap-nhat-xe.js             đọc rồi cập nhật data/xe.json (giá, phiên bản, thông số; thêm mẫu mới)
+//
+// Phạm vi: xe xăng đến 175 cc (bằng A1) đang bán; bỏ phân khối lớn và xe điện (web tính tiền xăng).
+// Chỉ ghi số đọc được trên trang hãng. Không đọc được → để trống, không đoán.
+// Giá một phiên bản đổi quá 30% hoặc trang đổi cấu trúc → không ghi mẫu đó, báo lỗi (Action mở Issue).
+import fs from 'node:fs';
+
+const UA = 'Mozilla/5.0 (compatible; NuoiXeBot/1.0; +https://nuoixe.dieuphoixe.workers.dev/gioi-thieu)';
+const FILE = new URL('../data/xe.json', import.meta.url);
+export const HONDA = 'https://www.honda.com.vn/xe-may/san-pham';
+export const YAMAHA = 'https://yamaha-motor.com.vn/xe/';
+export const MAX_CC = 175;
+export const MAX_CHANGE = 0.3;
+const HONDA_TYPES = { 1: 'xe-so', 2: 'tay-ga', 3: 'con-tay' }; // ?category= trên trang Honda; 4 = phân khối lớn (bỏ)
+const YAMAHA_CATS = { 'xe-tay-ga': 'tay-ga', 'xe-so': 'xe-so', 'xe-the-thao': 'con-tay' }; // bỏ xe-dien
+const YAMAHA_CON_TAY = /exciter/i; // Yamaha xếp Exciter vào "xe số" nhưng là xe côn tay
+
+export async function get(url, { tries = 3, fetchFn = fetch, wait = (ms) => new Promise((r) => setTimeout(r, ms)) } = {}) {
+  let last;
+  for (let i = 0; i < tries; i++) {
+    try {
+      const r = await fetchFn(url, { headers: { 'user-agent': UA, 'accept-language': 'vi' }, signal: AbortSignal.timeout(30000) });
+      if (r.status === 200) return await r.text();
+      last = new Error(`HTTP ${r.status}`);
+      if (r.status < 500) break;
+    } catch (e) { last = e; }
+    if (i < tries - 1) await wait(5000 * (i + 1));
+  }
+  throw new Error(`Không tải được ${url}: ${last?.cause?.code || last?.message}`);
+}
+
+// ---------- Đọc chữ ----------
+const decode = (s) => s.replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#8211;/g, '–').replace(/&#(\d+);/g, (_, n) => String.fromCharCode(n));
+export const clean = (html) => decode(String(html).replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
+// "1.925", "1,975", "155.1", "6,59" → số. Dấu chấm/phẩy + đúng 3 chữ số sau = phân cách nghìn.
+export function num(s) {
+  if (s == null) return null;
+  const m = String(s).match(/\d+(?:[.,]\d+)*/);
+  if (!m) return null;
+  let t = m[0];
+  if (/^\d{1,3}([.,]\d{3})+$/.test(t) && !/^\d{1,3}[.,]\d{3}$/.test(t)) t = t.replace(/[.,]/g, ''); // 36.808.363
+  else if (/^\d{1,2}[.,]\d{3}$/.test(t) && Number(t.replace(/[.,]/g, '')) >= 1000) t = t.replace(/[.,]/g, ''); // 1.925 mm, 7.500 vòng
+  else t = t.replace(',', '.');
+  const n = Number(t);
+  return Number.isFinite(n) ? n : null;
+}
+const price = (s) => { const n = Number(String(s).replace(/\D/g, '')); return n >= 5e6 && n <= 5e8 ? n : null; };
+
+// Bảng thông số → { nhãn: giá trị } (Honda: spec-item-label/value; Yamaha: bảng th/td hoặc dt/dd)
+export function specTable(html) {
+  const out = {};
+  for (const m of html.matchAll(/spec-item-label">([\s\S]*?)<\/div>\s*<div[^>]*spec-item-value">([\s\S]*?)<\/div>/g)) out[clean(m[1])] = clean(m[2]);
+  for (const m of html.matchAll(/<tr[^>]*>\s*<t[hd][^>]*>([\s\S]*?)<\/t[hd]>\s*<td[^>]*>([\s\S]*?)<\/td>\s*<\/tr>/g)) { const k = clean(m[1]); if (k && !(k in out)) out[k] = clean(m[2]); }
+  for (const m of html.matchAll(/<dt[^>]*>([\s\S]*?)<\/dt>\s*<dd[^>]*>([\s\S]*?)<\/dd>/g)) { const k = clean(m[1]); if (k && !(k in out)) out[k] = clean(m[2]); }
+  return out;
+}
+const pick = (t, ...res) => { for (const re of res) for (const [k, v] of Object.entries(t)) if (re.test(k)) return v; return null; };
+
+// Thông số chuẩn hoá từ bảng của hãng
+export function specsFrom(t, pageText = '') {
+  const pw = pick(t, /^Công suất tối đa/i);
+  const tq = pick(t, /^(Moment|Mô men|Mô-men)/i);
+  const rpm = (s) => { const m = String(s || '').match(/\/\s*([\d.,]+)\s*(vòng|rpm)/i); return m ? num(m[1]) : null; };
+  const wLabel = Object.keys(t).find((k) => /^(Khối lượng|Trọng lượng)/i.test(k)) || null;
+  const l100raw = pick(t, /tiêu thụ nhiên liệu/i);
+  const s = {
+    cc: num(pick(t, /^Dung tích (xy|xi)[ -]?lanh/i)),
+    l100: num(l100raw),
+    udc: /\*/.test(l100raw || '') && /UDC/.test(pageText),
+    tank: num(pick(t, /^Dung tích bình xăng/i)),
+    power: pw && /kW/i.test(pw) ? { kw: num(pw), rpm: rpm(pw) } : null,
+    torque: tq ? { nm: num(tq), rpm: rpm(tq) } : null,
+    weight: wLabel ? { kg: num(t[wLabel]), label: wLabel.replace(/\s*\(.*\)$/, '') } : null,
+    seatHeight: num(pick(t, /^Độ cao yên/i)),
+    frontBrake: pick(t, /^Phanh trước/i),
+    rearBrake: pick(t, /^Phanh sau/i),
+    trunk: num(pick(t, /^(Ngăn chứa đồ|Dung tích cốp|Cốp)/i)),
+  };
+  if (s.power && !(s.power.kw > 1 && s.power.kw < 40)) s.power = null;
+  if (s.torque && !(s.torque.nm > 1 && s.torque.nm < 60)) s.torque = null;
+  if (s.weight && !(s.weight.kg > 50 && s.weight.kg < 300)) s.weight = null;
+  if (!(s.seatHeight > 600 && s.seatHeight < 950)) s.seatHeight = null;
+  if (!(s.l100 > 0.5 && s.l100 < 10)) s.l100 = null;
+  if (!(s.tank > 1 && s.tank < 20)) s.tank = null;
+  if (!(s.trunk > 1 && s.trunk < 60)) s.trunk = null;
+  return s;
+}
+
+// Cốp: câu kiểu "Hộc đựng đồ dung tích lớn 23,2 lít" / "cốp xe ... trên 37 lít" trong phần giới thiệu
+export function trunkFromText(text) {
+  const m = text.match(/(?:hộc đựng đồ dưới yên|hộc đựng đồ|cốp(?: xe| đựng đồ)?|ngăn chứa đồ)[^.]{0,80}?((?:trên|lên (?:đến|tới)|tới)\s*)?(\d{1,2}(?:[.,]\d)?)\s*(?:lít|L)\b/i);
+  if (!m) return null;
+  const litres = num(m[2]);
+  return litres > 5 && litres < 60 ? { litres, ...(m[1] ? { note: `${m[1].trim()} ${String(litres).replace('.', ',')} lít` } : {}) } : null;
+}
+
+// ---------- Honda ----------
+export function hondaList(html) {
+  const out = new Map();
+  for (const m of html.matchAll(/href="(https:\/\/www\.honda\.com\.vn\/xe-may\/san-pham\/([a-z0-9-]+)\?category=(\d))"[^>]*>([\s\S]{0,600}?)<\/a>/g)) {
+    const [, url, key, cat, inner] = m;
+    if (!HONDA_TYPES[cat] || out.has(key)) continue;
+    out.set(key, { url, key, type: HONDA_TYPES[cat], name: clean(inner).replace(/^Mới\s+/i, '') || null });
+  }
+  return [...out.values()];
+}
+
+// Phiên bản + giá: mỗi khối motor-360-container (một màu) có data-label_model và giá; gộp theo phiên bản, lấy giá thấp nhất
+export function hondaVersions(html) {
+  const map = new Map();
+  for (const m of html.matchAll(/motor-360-container[^"]*"\s+data-label_model="([^"]+)"[\s\S]*?proposal-price">\s*([\d.]+)/g)) {
+    const name = clean(m[1]).replace(/^Phiên bản\s+/i, ''); const p = price(m[2]);
+    if (!p) continue;
+    map.set(name, Math.min(map.get(name) ?? Infinity, p));
+  }
+  return [...map].map(([name, p]) => ({ name, price: p }));
+}
+
+export function hondaBrake(text) {
+  const abs = text.match(/[^.]{0,160}chống bó cứng phanh[^.]{0,200}/i)?.[0] || '';
+  if (abs) {
+    const ban = abs.match(/phiên bản ([^,.;()]+?)(?: của| được|,|\.|$)/i)?.[1];
+    return { text: ban ? `ABS ở bản ${ban.replace(/\s*(và|&)\s*/g, ' và ')}` : 'Có ABS (xem phiên bản trên trang hãng)', abs: ban ? 'mot-so-ban' : 'co' };
+  }
+  if (/phanh kết hợp|CBS|Combi/i.test(text)) return { text: 'Phanh kết hợp CBS', abs: 'khong' };
+  return null;
+}
+
+async function honda(fetchText, log) {
+  const items = hondaList(await fetchText(HONDA));
+  const out = [];
+  for (const it of items) {
+    try {
+      const html = await fetchText(it.url);
+      const text = clean(html.replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' '));
+      const s = specsFrom(specTable(html), text);
+      out.push({ brand: 'Honda', ...it, versions: hondaVersions(html), specs: s, trunk: s.trunk ? { litres: s.trunk } : trunkFromText(text), brake: hondaBrake(text) });
+    } catch (e) { log(`Honda ${it.key}: ${e.message}`); }
+  }
+  return out;
+}
+
+// ---------- Yamaha ----------
+export function yamahaCats(html) {
+  // Trong menu: nhóm loại xe (xe-tay-ga…) chứa link dòng xe (loai-xe/janus…)
+  const out = [];
+  const groups = html.split(/href="https:\/\/yamaha-motor\.com\.vn\/xe\/loai-xe\/(xe-tay-ga|xe-so|xe-dien|xe-the-thao)\/"/).slice(1);
+  for (let i = 0; i < groups.length; i += 2) {
+    const type = YAMAHA_CATS[groups[i]];
+    if (!type) continue;
+    for (const m of groups[i + 1].matchAll(/href="(https:\/\/yamaha-motor\.com\.vn\/xe\/([a-z0-9-]+)\/)"[^>]*>[\s\S]*?submenu-item__name">([^<]+)</g)) {
+      if (m[2] === 'loai-xe') continue;
+      out.push({ firstUrl: m[1], name: clean(m[3]), type });
+    }
+  }
+  return out;
+}
+
+// Trang dòng xe /xe/loai-xe/<dòng>/: các khối c-prodbox (phiên bản) – không lấy mục "Có thể bạn quan tâm"
+export function yamahaModelPage(html) {
+  const main = html.split(/CÓ THỂ BẠN QUAN T/i)[0];
+  const out = [];
+  for (const m of main.matchAll(/class="c-prodbox[^"]*">\s*<a href="(https:\/\/yamaha-motor\.com\.vn\/xe\/[a-z0-9-]+\/)">\s*<h3[^>]*>([^<]+)<\/h3>\s*<p[^>]*c-prodbox__price[^>]*>([\s\S]*?)<\/p>/g)) {
+    out.push({ url: m[1], name: clean(m[2]), price: price(clean(m[3])) });
+  }
+  return out;
+}
+export const yamahaPages = (html) => [...new Set([...html.matchAll(/href="(https:\/\/yamaha-motor\.com\.vn\/xe\/loai-xe\/[a-z0-9-]+\/page\/\d+\/)"/g)].map((m) => m[1]))];
+export const yamahaCategoryOf = (html) => html.match(/href="(https:\/\/yamaha-motor\.com\.vn\/xe\/loai-xe\/(?!xe-tay-ga|xe-so|xe-dien|xe-the-thao)[a-z0-9-]+\/)"[^>]*class="[^"]*(?:cate|breadcrumb)/)?.[1]
+  || html.match(/cate-year[\s\S]{0,600}?href="(https:\/\/yamaha-motor\.com\.vn\/xe\/loai-xe\/[a-z0-9-]+\/)"/)?.[1] || null;
+
+export function yamahaVersionName(title, modelName) {
+  // "Janus phiên bản đặc biệt 2025" → "Đặc biệt 2025"
+  const t = clean(title).replace(new RegExp(`^${modelName.split(' ')[0]}\\S*\\s*`, 'i'), '').replace(/^phiên bản\s+/i, '').trim();
+  return t ? t[0].toUpperCase() + t.slice(1) : 'Tiêu chuẩn';
+}
+
+async function yamaha(fetchText, log) {
+  const home = await fetchText(YAMAHA);
+  const cats = yamahaCats(home);
+  const catLinks = [...new Set([...home.matchAll(/href="(https:\/\/yamaha-motor\.com\.vn\/xe\/loai-xe\/([a-z0-9-]+)\/)"/g)].map((m) => m[1]))]
+    .filter((u) => !/loai-xe\/(xe-tay-ga|xe-so|xe-dien|xe-the-thao)\/$/.test(u));
+  const out = [];
+  for (const c of cats) {
+    try {
+      // Tìm trang dòng xe chứa phiên bản đầu tiên trong menu
+      const firstSlug = c.firstUrl.split('/').slice(-2)[0];
+      const key = c.name.toLowerCase().split(/\s+/)[0].replace(/[^a-z0-9]/g, '');
+      const catUrl = catLinks.find((u) => u.includes(`/loai-xe/${key}`)) || catLinks.find((u) => firstSlug.startsWith(u.split('/').slice(-2)[0]));
+      let versions = [];
+      if (catUrl) {
+        const first = await fetchText(catUrl);
+        versions = yamahaModelPage(first);
+        for (const p of yamahaPages(first)) versions.push(...yamahaModelPage(await fetchText(p)));
+      }
+      if (!versions.length) versions = [{ url: c.firstUrl, name: c.name, price: null }];
+      versions = [...new Map(versions.map((v) => [v.url, v])).values()];
+      // Thông số + giá chính xác: đọc từng trang phiên bản
+      const detail = [];
+      for (const v of versions) {
+        const html = await fetchText(v.url);
+        const text = clean(html.replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' '));
+        const title = clean(html.match(/<h1[^>]*class="ttl"[^>]*>([\s\S]*?)<\/h1>/)?.[1] || v.name);
+        const p = price(clean(html.match(/prodprice[^>]*>([\s\S]*?)<\/span>\s*<\/p>/)?.[1] || '')) || v.price;
+        const s = specsFrom(specTable(html), text);
+        detail.push({ url: v.url, name: yamahaVersionName(title, c.name), price: p, specs: s, text });
+      }
+      const priced = detail.filter((d) => d.price).sort((a, b) => a.price - b.price);
+      const base = priced[0] || detail[0];
+      const type = YAMAHA_CON_TAY.test(c.name) ? 'con-tay' : c.type;
+      const brakeOf = (s) => (s.frontBrake ? `${s.frontBrake.replace(/\s*;.*$/, '')} / ${s.rearBrake || '?'}` : null);
+      out.push({
+        brand: 'Yamaha', key: (catUrl || c.firstUrl).split('/').slice(-2)[0], url: base.url, category: catUrl, name: c.name, type,
+        versions: priced.map((d) => ({ name: d.name, price: d.price, url: d.url, ...(brakeOf(d.specs) ? { brake: brakeOf(d.specs) } : {}) })),
+        specs: base.specs,
+        trunk: base.specs.trunk ? { litres: base.specs.trunk } : trunkFromText(detail.map((d) => d.text).join(' ')),
+        brake: yamahaBrake(priced.length ? priced : detail),
+      });
+    } catch (e) { log(`Yamaha ${c.name}: ${e.message}`); }
+  }
+  return out;
+}
+
+export function yamahaBrake(vs) {
+  const has = vs.map((v) => /ABS/i.test(`${v.specs.frontBrake} ${v.specs.rearBrake}`));
+  const front = vs[0]?.specs.frontBrake || '';
+  const rear = vs[0]?.specs.rearBrake || '';
+  if (!front) return null;
+  const kind = (s) => (/tang trống/i.test(s) ? 'tang trống' : /đĩa/i.test(s) ? 'đĩa' : s.toLowerCase());
+  const base = `${kind(front)[0].toUpperCase()}${kind(front).slice(1)} trước, ${kind(rear)} sau`;
+  if (has.every(Boolean)) return { text: `${base}, ABS`, abs: 'co' };
+  if (has.some(Boolean)) return { text: `${base}; ABS ở bản ${vs.filter((_, i) => has[i]).map((v) => v.name).join(', ')}`, abs: 'mot-so-ban' };
+  return { text: `${base}, không ABS`, abs: 'khong' };
+}
+
+// ---------- Gộp vào data/xe.json ----------
+const slugify = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/gi, 'd').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
+export function merge(data, scraped, today) {
+  const errors = [], changes = [];
+  const models = data.models.map((m) => ({ ...m }));
+  for (const sc of scraped) {
+    const s = sc.specs;
+    if (s.cc && s.cc > MAX_CC) continue; // phân khối lớn
+    if (!s.cc && !s.l100) continue; // không phải xe xăng / trang không có bảng thông số
+    const vers = sc.versions.filter((v) => v.price);
+    let m = models.find((x) => x.official?.key === sc.key && x.brand === sc.brand);
+    const isNew = !m;
+    if (isNew) {
+      if (!vers.length || !s.l100 || !s.tank) { errors.push(`${sc.brand} ${sc.name}: mẫu mới thiếu giá/ăn xăng/bình xăng, chưa thêm`); continue; }
+      let slug = slugify(`${sc.name}`.replace(/^Honda |^Yamaha /i, ''));
+      if (models.some((x) => x.slug === slug)) slug = slugify(`${sc.brand} ${sc.name}`);
+      m = { slug, brand: sc.brand, name: sc.name.replace(/^Honda |^Yamaha /i, ''), type: sc.type, status: 'dang-ban', years: null, cc: null, fuel: null, tank: null, price: null, sources: [], verified: true };
+      models.push(m);
+      changes.push(`Thêm mẫu mới: ${sc.brand} ${m.name}`);
+    }
+    // Giá: so với giá cũ từng phiên bản
+    if (vers.length) {
+      const old = new Map((m.versions || []).map((v) => [v.name, v.price]));
+      const bad = vers.filter((v) => old.has(v.name) && Math.abs(v.price / old.get(v.name) - 1) > MAX_CHANGE);
+      if (bad.length) { errors.push(`${m.slug}: giá đổi quá ${MAX_CHANGE * 100}% (${bad.map((v) => `${v.name} ${old.get(v.name)} → ${v.price}`).join('; ')}), giữ giá cũ`); }
+      else {
+        const next = vers.map((v) => ({ name: v.name, price: v.price, ...(v.brake ? { brake: v.brake } : {}) }));
+        const min = Math.min(...next.map((v) => v.price)), max = Math.max(...next.map((v) => v.price));
+        const before = JSON.stringify([m.price, (m.versions || []).map((v) => [v.name, v.price])]);
+        const after = JSON.stringify([{ min, max }, next.map((v) => [v.name, v.price])]);
+        if (before !== after && !isNew) changes.push(`${m.slug}: giá ${m.price ? `${m.price.min}–${m.price.max}` : 'chưa có'} → ${min}–${max}`);
+        m.versions = next; m.price = { min, max };
+      }
+    }
+    // Thông số (chỉ ghi khi đọc được; số cũ giữ nguyên nếu lần này không đọc được)
+    if (s.l100) m.fuel = { l100: s.l100, method: s.udc ? 'udc' : (m.fuel?.method || 'cu') };
+    if (s.tank) m.tank = s.tank;
+    if (s.cc) m.cc = s.cc;
+    const sp = { ...(m.specs || {}) };
+    for (const k of ['power', 'torque', 'weight', 'seatHeight']) if (s[k]) sp[k] = s[k];
+    if (sc.trunk && !m.specs?.trunkManual) sp.trunk = sc.trunk;
+    if (sc.brake && !m.specs?.brakeManual) sp.brake = sc.brake;
+    sp.source = sc.url;
+    for (const k of Object.keys(sp)) if (sp[k] === undefined) delete sp[k];
+    m.specs = sp;
+    m.official = { key: sc.key, url: sc.url, ...(sc.category ? { category: sc.category } : {}) };
+    const label = sc.brand === 'Honda' ? 'Honda Việt Nam – trang sản phẩm' : 'Yamaha Motor Việt Nam – trang sản phẩm';
+    m.sources = [{ name: label, url: sc.url, accessed: today }, ...(m.sources || []).filter((x) => x.url !== sc.url && !/trang sản phẩm$/.test(x.name))];
+    m.verified = true;
+    delete m.priceNote; // giá giờ lấy thẳng từ trang hãng
+  }
+  return { data: { ...data, updated: today, models }, errors, changes };
+}
+
+async function main() {
+  const probe = process.argv.includes('--do');
+  const log = (s) => console.error(s);
+  const scraped = [...await honda((u) => get(u), log), ...await yamaha((u) => get(u), log)];
+  const out = (k, v) => process.env.GITHUB_OUTPUT && fs.appendFileSync(process.env.GITHUB_OUTPUT, `${k}<<EOF\n${v}\nEOF\n`);
+  if (probe) { console.log(JSON.stringify(scraped.map(({ text, ...x }) => x), null, 1)); return; }
+  if (scraped.length < 10) throw Object.assign(new Error(`Chỉ đọc được ${scraped.length} mẫu xe, có thể trang hãng đổi cấu trúc. Không cập nhật.`), { code: 2 });
+  const today = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10);
+  const data = JSON.parse(fs.readFileSync(FILE, 'utf8'));
+  const r = merge(data, scraped, today);
+  const before = JSON.stringify(data.models), after = JSON.stringify(r.data.models);
+  if (before !== after) {
+    fs.writeFileSync(FILE, JSON.stringify(r.data, null, 2) + '\n');
+    out('changed', 'true');
+  } else out('changed', 'false');
+  out('summary', r.changes.length ? r.changes.join('\n') : 'Không đổi giá');
+  console.log(r.changes.join('\n') || 'Không có thay đổi giá.');
+  if (r.errors.length) { console.error(r.errors.join('\n')); out('error', r.errors.join('\n')); process.exitCode = 2; }
+}
+
+if (import.meta.url === `file://${process.argv[1]}`) main().catch((e) => { console.error(`Lỗi: ${e.message}`); if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `error<<EOF\n${e.message}\nEOF\n`); process.exit(e.code === 2 ? 2 : 1); });

@@ -1,0 +1,57 @@
+# Cập nhật giá niêm yết từng phiên bản + thông số xe từ trang chính thức Honda / Yamaha Việt Nam, mỗi ngày.
+# Giá đổi (đã qua kiểm tra) → ghi data/xe.json → Cloudflare build lại. Bất thường → giữ số cũ, mở Issue.
+name: Cập nhật giá xe
+on:
+  schedule:
+    - cron: '41 1 * * *' # 8:41 sáng giờ Việt Nam
+  workflow_dispatch:
+    inputs:
+      do_thu:
+        description: 'Chỉ đọc (in JSON, không ghi gì)'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  issues: write
+concurrency: cap-nhat-xe
+jobs:
+  xe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - name: Dò
+        if: ${{ inputs.do_thu }}
+        run: node scripts/cap-nhat-xe.js --do
+      - name: Cập nhật
+        id: xe
+        if: ${{ !inputs.do_thu }}
+        run: node scripts/cap-nhat-xe.js
+      - name: Kiểm tra và đẩy lên
+        if: ${{ always() && steps.xe.outputs.changed == 'true' }}
+        env:
+          SUMMARY: ${{ steps.xe.outputs.summary }}
+        run: |
+          npm ci --no-audit --no-fund
+          npm test
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/xe.json
+          git commit -m "Cập nhật giá xe theo trang hãng" -m "$SUMMARY"
+          git push origin HEAD:main
+      - name: Báo bằng Issue
+        if: ${{ always() && steps.xe.outputs.error != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ERR: ${{ steps.xe.outputs.error }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          TITLE="Cập nhật giá xe cần xem lại ($(date -u +%Y-%m-%d))"
+          if gh api "repos/${{ github.repository }}/issues?state=open&per_page=100" --jq '.[].title' | grep -q '^Cập nhật giá xe cần xem lại'; then
+            echo "Đã có Issue đang mở"; exit 0
+          fi
+          BODY=$(printf '%s\n\nCác mẫu khác vẫn được cập nhật bình thường; mẫu báo lỗi giữ số cũ.\n\nLần chạy: %s' "$ERR" "$RUN")
+          gh api "repos/${{ github.repository }}/issues" -f title="$TITLE" -f body="$BODY"
