@@ -139,7 +139,7 @@ export function hondaSplit(it, versions, specs) {
   const groups = new Map();
   for (const v of versions) { const c = ccOf(v.label) || ''; if (!groups.has(c)) groups.set(c, []); groups.get(c).push(v); }
   const named = [...groups.keys()].filter(Boolean);
-  const nameOf = (v) => sentence(v.label.replace(/^.*?phiên bản\s+/i, '').replace(/^Phiên bản\s+/i, '')) || 'Tiêu chuẩn';
+  const nameOf = (v) => { const n = sentence(v.label.replace(/^.*?phiên bản\s+/i, '')); return !n || n.toLowerCase() === it.name.toLowerCase() ? 'Tiêu chuẩn' : n; };
   if (named.length < 2) return [{ ...it, versions: versions.map((v) => ({ name: nameOf(v), price: v.price })), specs }];
   const tableCc = specs.cc ? (specs.cc > 140 ? named.find((c) => Number(c) >= 140) : named.find((c) => Number(c) < 140)) : null;
   const base = it.name.replace(/\s*\d{3}i?\s*\/\s*\d{3}i?.*$/, '').trim();
@@ -322,10 +322,13 @@ export function merge(data, scraped, today) {
   for (const sc of scraped) {
     const s = sc.specs;
     if (s.cc && s.cc > MAX_CC) continue; // phân khối lớn
-    if (!s.cc && !s.l100) continue; // không phải xe xăng / trang không có bảng thông số
     const vers = sc.versions.filter((v) => v.price);
     let m = models.find((x) => x.official?.key === sc.key && x.brand === sc.brand);
     const isNew = !m;
+    if (isNew && !s.cc && !s.l100) { // xe điện, hoặc nửa không có bảng thông số của trang gộp 2 xe
+      if (sc.key.includes('#')) skipped.push(`${sc.brand} ${sc.name}: trang hãng chỉ có bảng thông số của bản kia`);
+      continue;
+    }
     if (isNew) {
       if (!vers.length || !s.l100 || !s.tank) { skipped.push(`${sc.brand} ${sc.name}: hãng chưa công bố đủ giá/ăn xăng/bình xăng`); continue; }
       let slug = slugify(`${sc.name}`.replace(/^Honda |^Yamaha /i, ''));
@@ -355,10 +358,11 @@ export function merge(data, scraped, today) {
     if (s.tank) m.tank = s.tank;
     if (s.cc) m.cc = s.cc;
     const sp = { ...(m.specs || {}) };
-    for (const k of ['power', 'torque', 'weight', 'seatHeight']) if (s[k]) sp[k] = s[k];
+    const readSpec = ['power', 'torque', 'weight', 'seatHeight'].filter((k) => s[k]);
+    for (const k of readSpec) sp[k] = s[k];
     if (sc.trunk && !m.specs?.trunkManual) sp.trunk = sc.trunk;
     if (sc.brake && !m.specs?.brakeManual) sp.brake = sc.brake;
-    sp.source = sc.url;
+    if (readSpec.length || !sp.source) sp.source = sc.url; // số cũ lấy nơi khác (catalog) thì giữ nguồn cũ
     for (const k of Object.keys(sp)) if (sp[k] === undefined) delete sp[k];
     m.specs = sp;
     m.official = { key: sc.key, url: sc.url, ...(sc.category ? { category: sc.category } : {}) };
