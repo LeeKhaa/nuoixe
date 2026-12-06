@@ -113,8 +113,8 @@ export function hondaList(html) {
 export function hondaVersions(html) {
   const map = new Map();
   for (const chunk of html.split('motor-360-container').slice(1)) {
-    const label = chunk.match(/^[^>]*data-label_model="([^"]+)"/)?.[1];
-    const p = price(chunk.match(/proposal-price">\s*([\d.]+)/)?.[1] || '');
+    const label = chunk.match(/^[^>]*data-label_model\s*=\s*"([^"]+)"/)?.[1];
+    const p = price(chunk.match(/proposal-price"\s*>\s*([\d.]+)/)?.[1] || '');
     if (!label || !p) continue;
     const key = clean(label);
     map.set(key, Math.min(map.get(key) ?? Infinity, p));
@@ -154,20 +154,20 @@ export function hondaSplit(it, versions, specs) {
 // Ô chọn phiên bản: <select name="version"><option value="103">Phiên bản Thể thao</option>…
 // Trang chỉ dựng sẵn giá của 1 phiên bản; phiên bản khác mở bằng ?version=ID.
 export function hondaVersionOptions(html) {
-  const sel = html.match(/<select name="version"[^>]*>([\s\S]*?)<\/select>/)?.[1] || '';
+  const sel = html.match(/<select\s+name\s*=\s*["']version["'][^>]*>([\s\S]*?)<\/select>/i)?.[1] || '';
   const seen = new Map();
-  for (const m of sel.matchAll(/<option value="(\d+)"[^>]*>([^<]+)<\/option>/g)) if (!seen.has(m[1])) seen.set(m[1], clean(m[2]));
+  for (const m of sel.matchAll(/<option\s+value\s*=\s*["']?(\d+)["']?[^>]*>([^<]+)<\/option>/gi)) if (!seen.has(m[1])) seen.set(m[1], clean(m[2]));
   return [...seen].map(([id, label]) => ({ id, label }));
 }
 
-async function hondaAllVersions(url, html, fetchText) {
+async function hondaAllVersions(url, html, fetchText, log = () => {}) {
   const opts = hondaVersionOptions(html);
-  if (opts.length < 2) return hondaVersions(html);
+  if (opts.length < 2) { if (/name=.version/.test(html)) log(`Honda ${url}: thấy ô phiên bản nhưng đọc được ${opts.length} lựa chọn`); return hondaVersions(html); }
   const out = [];
   for (const o of opts) {
     const page = o === opts[0] ? html : await fetchText(`${url}${url.includes("?") ? "&" : "?"}version=${o.id}`);
     const v = hondaVersions(page).find((x) => x.label === o.label);
-    if (v) out.push(v);
+    if (v) out.push(v); else log(`Honda ${url}: không thấy giá phiên bản ${o.label} (thấy: ${hondaVersions(page).map((x) => x.label).join(', ') || 'không có'})`);
   }
   return out;
 }
@@ -180,7 +180,7 @@ async function honda(fetchText, log) {
       const html = await fetchText(it.url);
       const text = clean(html.replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' '));
       const s = specsFrom(specTable(html), text);
-      for (const part of hondaSplit(it, await hondaAllVersions(it.url, html, fetchText), s)) {
+      for (const part of hondaSplit(it, await hondaAllVersions(it.url, html, fetchText, log), s)) {
         out.push({ brand: 'Honda', ...part, trunk: s.trunk ? { litres: s.trunk } : trunkFromText(text), brake: hondaBrake(text) });
       }
     } catch (e) { log(`Honda ${it.key}: ${e.message}`); }
