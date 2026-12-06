@@ -1,6 +1,6 @@
-<div class="field" data-field="{{id}}">
+<div class="field{{#action}} field--wide{{/action}}" data-field="{{id}}">
   <label class="field__label" for="{{id}}">{{label}}</label>
-  <div class="field__control"><input class="field__input" id="{{id}}" name="{{name}}" inputmode="{{inputmode}}" autocomplete="off" value="{{value}}"{{#placeholder}} placeholder="{{placeholder}}"{{/placeholder}}{{#required}} aria-required="true"{{/required}} aria-describedby="{{id}}-hint {{id}}-err">{{#hasUnits}}<select class="field__unit-select" id="{{id}}U" name="{{id}}U" aria-label="Đơn vị của ô {{label}}">{{#units}}<option value="{{value}}"{{#selected}} selected{{/selected}}>{{label}}</option>{{/units}}</select>{{/hasUnits}}{{^hasUnits}}<span class="field__unit">{{unit}}</span>{{/hasUnits}}</div>
+  {{#action}}<div class="field__row">{{/action}}<div class="field__control"><input class="field__input" id="{{id}}" name="{{name}}" inputmode="{{inputmode}}" autocomplete="off" value="{{value}}"{{#placeholder}} placeholder="{{placeholder}}"{{/placeholder}}{{#required}} aria-required="true"{{/required}} aria-describedby="{{id}}-hint {{id}}-err">{{#hasUnits}}<select class="field__unit-select" id="{{id}}U" name="{{id}}U" aria-label="Đơn vị của ô {{label}}">{{#units}}<option value="{{value}}"{{#selected}} selected{{/selected}}>{{label}}</option>{{/units}}</select>{{/hasUnits}}{{^hasUnits}}<span class="field__unit">{{unit}}</span>{{/hasUnits}}</div>{{#action}}<button class="btn btn--secondary field__action" type="button" id="{{id}}-act"{{#actionDisabled}} disabled{{/actionDisabled}}>{{action}}</button></div>{{/action}}
   <p class="field__hint" id="{{id}}-hint">{{hint}}</p>
   <p class="field__error" id="{{id}}-err" role="alert"></p>
 </div>

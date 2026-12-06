@@ -29,6 +29,8 @@ function carOptions(selected) {
   }));
 }
 
+export const priceHint = () => `Mới nhất: ${formatVND(xang.price)}/lít (${fuelNote()}).`;
+
 function fieldView(f, values, car = 'a', l100) {
   const id = f.id + (car === 'b' && f.group === 'xe' ? '2' : '');
   const value = f.id === 'l100' ? l100 : values[f.id];
@@ -36,9 +38,12 @@ function fieldView(f, values, car = 'a', l100) {
     id, name: id, label: f.label, unit: f.unit,
     inputmode: f.decimal ? 'decimal' : 'numeric',
     placeholder: f.placeholder || '',
-    hint: f.id === 'l100' ? 'Số hãng công bố.' : f.hint || '',
+    hint: f.id === 'l100' ? 'Số hãng công bố.' : f.id === 'price' && !xang.example ? priceHint() : f.hint || '',
     value: toInput(value),
     required: !!f.required,
+    // Nút đưa ô giá xăng về giá mới nhất (giá site tự cập nhật mỗi ngày); tắt khi đang dùng đúng giá đó
+    action: f.id === 'price' && !xang.example ? (value === xang.price ? 'Đang dùng giá mới nhất' : 'Dùng giá mới nhất') : '',
+    actionDisabled: f.id === 'price' && value === xang.price,
   };
 }
 

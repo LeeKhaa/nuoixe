@@ -130,7 +130,23 @@ function renderRows(r) {
   }));
 }
 
+// Nút "Dùng giá mới nhất" cạnh ô giá xăng
+const priceBtn = document.getElementById('price-act');
+const priceField = FIELDS.find((f) => f.id === 'price');
+function syncPriceBtn() {
+  if (!priceBtn) return;
+  const latest = checkField(priceField, input('price').value).value === DATA.defaults.price;
+  priceBtn.disabled = latest;
+  priceBtn.textContent = latest ? 'Đang dùng giá mới nhất' : 'Dùng giá mới nhất';
+}
+priceBtn?.addEventListener('click', () => {
+  input('price').value = toInput(DATA.defaults.price);
+  update();
+  input('price').focus();
+});
+
 function update() {
+  syncPriceBtn();
   const a = read('a');
   const b = two ? read('b') : { ok: true, values: {} };
   updateL100Hint('a');

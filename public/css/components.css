@@ -75,6 +75,10 @@ img, svg { display: block; max-width: 100%; }
   font: 500 16px var(--font-sans); font-variant-numeric: tabular-nums; outline: none;
 }
 .field__unit { padding: 0 var(--space-4) 0 0; color: var(--muted); font-size: 14px; white-space: nowrap; }
+.field--wide { grid-column: 1 / -1; }
+.field__row { display: flex; gap: var(--space-2); align-items: stretch; }
+.field__row .field__control { flex: 1; min-width: 0; }
+.field__action { flex: none; padding-inline: var(--space-3); font-size: 14px; }
 .field__hint { font-size: 14px; line-height: 20px; color: var(--muted); margin: 0; }
 .field__error { display: none; font-size: 14px; line-height: 20px; color: var(--danger); margin: 0; font-weight: 500; }
 .field--error .field__control { border-color: var(--danger); }
