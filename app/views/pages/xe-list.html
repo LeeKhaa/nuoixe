@@ -6,15 +6,11 @@
   </div>
 
   <div class="xe-list__tools" id="xe-tools" hidden>
-    <div class="xe-list__filters">
-      <div class="chips" role="group" aria-label="Lọc theo loại xe">
-        <button class="chip" type="button" aria-pressed="true" data-type="">Tất cả · <span data-n>{{count}}</span></button>
-        {{#types}}<button class="chip" type="button" aria-pressed="false" data-type="{{value}}">{{label}} · <span data-n>{{count}}</span></button>{{/types}}
-      </div>
-      <div class="chips" role="group" aria-label="Lọc theo hãng xe">
-        <button class="chip" type="button" aria-pressed="true" data-brand="">Mọi hãng · <span data-n>{{count}}</span></button>
-        {{#brands}}<button class="chip" type="button" aria-pressed="false" data-brand="{{value}}">{{value}} · <span data-n>{{count}}</span></button>{{/brands}}
-      </div>
+    <div class="chips" role="group" aria-label="Lọc theo loại xe và hãng">
+      <button class="chip" type="button" aria-pressed="true" data-all>Tất cả · {{count}}</button>
+      {{#types}}<button class="chip" type="button" aria-pressed="false" data-type="{{value}}">{{label}} · <span data-n>{{count}}</span></button>{{/types}}
+      <span class="chips__sep" aria-hidden="true"></span>
+      {{#brands}}<button class="chip" type="button" aria-pressed="false" data-brand="{{value}}">{{value}} · <span data-n>{{count}}</span></button>{{/brands}}
     </div>
     <div class="xe-list__sort"><label for="sx" class="t-small muted">Sắp xếp</label>
       <select class="select" id="sx"><option value="l100">Ăn xăng ít nhất</option><option value="price">Giá thấp nhất</option><option value="name">Tên A–Z</option></select>

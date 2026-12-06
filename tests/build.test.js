@@ -169,7 +169,7 @@ test('danh sách /xe: đủ xe, link tới từng trang; trang chủ và menu d�
   assert.ok(!html.includes('Tiền xăng/tháng'), 'bỏ cột tiền xăng');
   assert.match(html, /Giá niêm yết hãng \(tr\)/);
   for (const b of new Set(xe.withPage().map((m) => m.brand))) assert.match(html, new RegExp(`data-brand="${b}">${b} · <span data-n>\\d+</span>`), b);
-  assert.match(html, /aria-label="Lọc theo hãng xe"/);
+  assert.match(html, /aria-label="Lọc theo loại xe và hãng"/);
 });
 
 // ---------- GĐ5: SEO + trang pháp lý ----------

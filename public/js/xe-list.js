@@ -1,4 +1,4 @@
-// Lọc theo loại xe, theo hãng và sắp xếp bảng danh sách xe (không có JS thì bảng vẫn đủ, sắp theo ăn xăng).
+// Lọc theo loại xe, theo hãng (1 hàng nút; "Tất cả" bỏ cả hai lọc, bấm lại nút đang chọn để bỏ lọc đó) và sắp xếp bảng danh sách xe (không có JS thì bảng vẫn đủ, sắp theo ăn xăng).
 // Số trên mỗi nút lọc đếm theo bộ lọc còn lại (vd chọn Yamaha thì "Tay ga · n" là số xe tay ga của Yamaha).
 const tools = document.getElementById('xe-tools');
 const tbody = document.getElementById('xe-rows');
@@ -6,6 +6,7 @@ const empty = document.getElementById('xe-empty');
 const rows = [...tbody.rows];
 const typeChips = [...tools.querySelectorAll('[data-type]')];
 const brandChips = [...tools.querySelectorAll('[data-brand]')];
+const allChip = tools.querySelector('[data-all]');
 const sort = document.getElementById('sx');
 const params = new URLSearchParams(location.search);
 const has = (chips, key, v) => chips.some((c) => c.dataset[key] === v);
@@ -22,6 +23,7 @@ function apply() {
   let shown = 0;
   for (const r of rows) { r.hidden = !match(r, type, brand); if (!r.hidden) shown++; }
   empty.hidden = shown > 0;
+  allChip.setAttribute('aria-pressed', String(!type && !brand));
   for (const c of typeChips) {
     c.setAttribute('aria-pressed', String(c.dataset.type === type));
     c.querySelector('[data-n]').textContent = rows.filter((r) => match(r, c.dataset.type, brand)).length;
@@ -36,8 +38,9 @@ function apply() {
   history.replaceState(null, '', `${location.pathname}${q.size ? `?${q}` : ''}`);
 }
 
-for (const c of typeChips) c.addEventListener('click', () => { type = c.dataset.type; apply(); });
-for (const c of brandChips) c.addEventListener('click', () => { brand = c.dataset.brand; apply(); });
+allChip.addEventListener('click', () => { type = ''; brand = ''; apply(); });
+for (const c of typeChips) c.addEventListener('click', () => { type = type === c.dataset.type ? '' : c.dataset.type; apply(); });
+for (const c of brandChips) c.addEventListener('click', () => { brand = brand === c.dataset.brand ? '' : c.dataset.brand; apply(); });
 sort.addEventListener('change', apply);
 tools.hidden = false;
 if (type || brand) apply();

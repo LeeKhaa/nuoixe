@@ -112,7 +112,7 @@
 .xe-list__tools[hidden] { display: none; }
 .xe-list__sort { display: flex; align-items: center; gap: var(--space-3); }
 .xe-list__sort .select { width: 220px; }
-.xe-list__filters { display: flex; flex-direction: column; gap: var(--space-3); }
+.chips__sep { width: 1px; align-self: stretch; margin: 4px var(--space-2); background: var(--line-strong); }
 .xe-list__sub { display: block; font-size: 13px; line-height: 18px; color: var(--muted); font-weight: 400; }
 .xe-list__empty { padding: var(--space-5) 0; text-align: center; }
 .xe-list__empty[hidden] { display: none; }
