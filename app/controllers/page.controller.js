@@ -32,8 +32,8 @@ export function home() {
         note: `Tiền xăng, 26 ngày/tháng, ${formatSo(ex.fuel.l100, 2)} L/100 km, xăng ${formatVND(xang.price)}/lít (${fuelNote()}).`,
       },
       tools: [
-        { name: 'Chi phí nuôi xe', desc: 'Xăng, gửi xe, nhớt, bảo dưỡng mỗi tháng hết bao nhiêu. So được 2 xe cạnh nhau.', href: '/chi-phi-nuoi-xe', cta: 'Bắt đầu tính', featured: true },
-        { name: 'Trả góp xe máy', desc: 'Tiền trả mỗi tháng, tổng lãi và lãi suất thật của gói "0%". So 2 gói cạnh nhau.', href: '/tra-gop-xe-may', cta: 'Tính trả góp' },
+        { name: 'Chi phí nuôi xe', desc: 'Xăng, gửi xe, nhớt, bảo dưỡng mỗi tháng hết bao nhiêu. So tối đa 4 xe cạnh nhau.', href: '/chi-phi-nuoi-xe', cta: 'Bắt đầu tính', featured: true },
+        { name: 'Trả góp xe máy', desc: 'Tiền trả mỗi tháng, tổng lãi và lãi suất thật của gói "0%". So tối đa 3 gói cạnh nhau.', href: '/tra-gop-xe-may', cta: 'Tính trả góp' },
         { name: 'So sánh 2 xe', desc: 'Đặt 2 mẫu xe cạnh nhau: giá, ăn xăng, tổng tiền giá xe + xăng sau 3 năm.', href: '/so-sanh-xe', cta: 'So sánh ngay' },
       ],
       picks: PICKS.map((s) => xe.bySlug(s)).filter(xe.hasPage).map((m) => ({
