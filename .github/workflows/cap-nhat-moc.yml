@@ -1,0 +1,53 @@
+# Mỗi ngày đọc tin xe/pháp luật của vài báo lớn, tìm quy định mới về xe máy có ngày hiệu lực, đưa lên trang chủ.
+# Chỉ đăng khi câu trích có nguyên văn trong bài và ≥ 2 báo khác nhau cùng đưa tin (xem đầu scripts/cap-nhat-moc.js).
+# Có mốc mới tự đăng → mở Issue để chủ web xem lại.
+name: Cập nhật mốc quy định
+on:
+  schedule:
+    - cron: '13 2 * * *' # 9:13 sáng giờ Việt Nam
+  workflow_dispatch:
+    inputs:
+      do_thu:
+        description: 'Chỉ dò (in tin lọc được và kết quả AI, không ghi gì)'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  issues: write
+concurrency: cap-nhat-moc
+jobs:
+  moc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - name: Tìm mốc mới
+        id: moc
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: node scripts/cap-nhat-moc.js ${{ inputs.do_thu && '--do' || '' }}
+      - name: Kiểm tra và đẩy lên
+        if: ${{ !inputs.do_thu }}
+        run: |
+          if git diff --quiet -- data/moc-quy-dinh.json data/moc-ung-vien.json; then echo "Không có gì đổi"; exit 0; fi
+          npm ci --no-audit --no-fund
+          npm test
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/moc-quy-dinh.json data/moc-ung-vien.json
+          if git diff --cached --quiet -- data/moc-quy-dinh.json; then MSG="Mốc quy định: cập nhật danh sách tin đã đọc"; else MSG="Mốc quy định: thêm mốc mới từ tin báo"; fi
+          git commit -m "$MSG"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - name: Báo mốc mới bằng Issue
+        if: ${{ !inputs.do_thu && steps.moc.outputs.published != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LIST: ${{ steps.moc.outputs.published }}
+        run: |
+          BODY=$(printf 'Đã tự đăng lên trang chủ (mục "Mốc cần biết khi nuôi xe máy"):\n\n%s\n\nHãy mở link nguồn kiểm tra lại. Nếu sai: xóa mốc đó trong `data/moc-quy-dinh.json` và thêm link vào `blocked` trong `data/moc-ung-vien.json`.' "$LIST")
+          gh api "repos/${{ github.repository }}/issues" -f title="Mốc quy định mới tự đăng ($(TZ=Asia/Ho_Chi_Minh date +%d/%m/%Y))" -f body="$BODY"

@@ -12,14 +12,24 @@ export function validate(d = data) {
     if (!m.title) e.push(`${at}: thiếu title`);
     if (!m.desc) e.push(`${at}: thiếu desc`);
     if (!m.sources?.length || m.sources.some((s) => !s.name || !/^https:\/\//.test(s.url || ''))) e.push(`${at}: cần ít nhất 1 nguồn có tên và link https`);
-    if (!ISO.test(m.reviewed || '')) e.push(`${at}: chưa duyệt (thiếu reviewed YYYY-MM-DD)`);
+    // Mốc người duyệt: có reviewed. Mốc tự đăng (scripts/cap-nhat-moc.js): auto + checked + ≥ 2 báo khác nhau hoặc 1 nguồn .gov.vn
+    if (m.auto) {
+      const hosts = new Set((m.sources || []).map((s) => { try { return new URL(s.url).hostname.replace(/^www\./, ''); } catch { return ''; } }));
+      if (!ISO.test(m.checked || '')) e.push(`${at}: mốc tự đăng thiếu checked`);
+      if (hosts.size < 2 && ![...hosts].some((h) => h.endsWith('.gov.vn'))) e.push(`${at}: mốc tự đăng cần 2 báo khác nhau hoặc nguồn .gov.vn`);
+    } else if (!ISO.test(m.reviewed || '')) e.push(`${at}: chưa duyệt (thiếu reviewed YYYY-MM-DD)`);
   }
   return e;
 }
 
-// Đã áp dụng khi ngày hiệu lực ≤ hôm nay (giờ Việt Nam)
-export function list(today, d = data) {
-  return [...d.items].sort((a, b) => a.date.localeCompare(b.date)).map((m) => ({ ...m, done: m.date <= today }));
+// Hiện ở trang chủ: mốc trong 12 tháng qua và mọi mốc sắp tới, tối đa `max` mốc gần hôm nay nhất.
+// Đã áp dụng khi ngày hiệu lực ≤ hôm nay (giờ Việt Nam).
+export function list(today, d = data, max = 6) {
+  const from = `${Number(today.slice(0, 4)) - 1}${today.slice(4)}`;
+  const items = d.items.filter((m) => m.date >= from);
+  const dist = (m) => Math.abs(Date.parse(m.date) - Date.parse(today));
+  const keep = new Set([...items].sort((a, b) => dist(a) - dist(b)).slice(0, max));
+  return items.filter((m) => keep.has(m)).sort((a, b) => a.date.localeCompare(b.date)).map((m) => ({ ...m, done: m.date <= today }));
 }
 
 export const vnToday = (now = Date.now()) => new Date(now + 7 * 3600e3).toISOString().slice(0, 10);
