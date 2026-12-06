@@ -3,6 +3,9 @@ import * as blog from '../models/blog.model.js';
 import * as xe from '../models/xe.model.js';
 import { site } from '../config.js';
 import { meta, formatDate } from './shared.js';
+
+// "2026-12-06T18:43" → "2026-12-06T18:43:00+07:00"; chỉ có ngày thì giữ nguyên
+const isoVN = (d) => (d.includes('T') ? `${d}:00+07:00` : d);
 import { formatVND } from '../models/so.js';
 
 const svg = (d) => `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
@@ -30,7 +33,7 @@ export const fold = (s) => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g
 const row = (p) => ({
   slug: p.slug, href: `/blog/${p.slug}`, title: p.title, description: p.description,
   category: p.category, categoryLabel: p.categoryLabel, badge: BADGE[p.category],
-  date: formatDate(p.updated), updated: p.updated, find: fold(`${p.title} ${p.description} ${p.categoryLabel}`),
+  date: formatDate(p.updated.slice(0, 10)), updated: p.updated, find: fold(`${p.title} ${p.description} ${p.categoryLabel}`),
 });
 
 export function categories(posts) {
@@ -81,7 +84,7 @@ export function post(slug) {
   const url = `${site.url}/blog/${p.slug}`;
   const ld = [{
     '@context': 'https://schema.org', '@type': 'BlogPosting', headline: p.title, description: p.description,
-    datePublished: p.date, dateModified: p.updated, inLanguage: 'vi', mainEntityOfPage: url,
+    datePublished: isoVN(p.date), dateModified: isoVN(p.updated), inLanguage: 'vi', mainEntityOfPage: url,
     author: { '@type': 'Organization', name: site.name, url: `${site.url}/` },
     publisher: { '@type': 'Organization', name: site.name, url: `${site.url}/` },
   }];
@@ -96,7 +99,7 @@ export function post(slug) {
       ogType: 'article',
       noindex: !!p.draft,
       icons: ICONS,
-      post: { ...p, badge: BADGE[p.category], updatedText: formatDate(p.updated) },
+      post: { ...p, badge: BADGE[p.category], updatedText: formatDate(p.updated.slice(0, 10)) },
       tree: tree(p.slug),
       ...neighbours(p.slug),
       cars: p.cars.map((s) => xe.bySlug(s)).filter(xe.hasPage).map((m) => ({
@@ -113,7 +116,7 @@ export function rss() {
     <title>${esc(p.title)}</title>
     <link>${site.url}/blog/${p.slug}</link>
     <guid>${site.url}/blog/${p.slug}</guid>
-    <pubDate>${new Date(`${p.date}T07:00:00+07:00`).toUTCString()}</pubDate>
+    <pubDate>${new Date(isoVN(p.date.includes('T') ? p.date : `${p.date}T07:00`)).toUTCString()}</pubDate>
     <category>${esc(p.categoryLabel)}</category>
     <description>${esc(p.description)}</description>
   </item>`).join('\n');

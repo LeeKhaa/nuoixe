@@ -311,7 +311,11 @@ test('trang /blog: thanh chuyên mục có đếm, bảng bài 3 cột, không c
   assert.equal((html.match(/<tr data-muc=/g) || []).length, posts.length);
   assert.doesNotMatch(html, /phút đọc|blog-featured/);
   assert.match(html, /src="\/js\/blog\.js/);
+  // Bài mới nhất (theo ngày giờ đăng) nằm đầu danh sách
+  const dates = [...html.matchAll(/<tr data-muc="[^"]*" data-find="[^"]*" data-date="([^"]+)"/g)].map((m) => m[1]);
+  assert.deepEqual(dates, [...dates].sort().reverse());
   const post = read('/blog/tra-gop-0-phan-tram-co-that-khong/index.html');
+  assert.doesNotMatch(post, /AI soạn nháp|Số liệu tính bằng công cụ/);
   assert.match(post, /class="bl-tree/);
   assert.match(post, /aria-current="page">Trả góp 0% có thật là 0% không\?</);
   assert.match(post, /class="bl-toc"[\s\S]*href="#hoi-dap"/);

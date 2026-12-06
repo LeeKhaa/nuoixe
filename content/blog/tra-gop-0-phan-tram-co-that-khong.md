@@ -1,7 +1,7 @@
 ---
 title: "Trả góp 0% có thật là 0% không?"
 description: "Gói trả góp 0% nhưng phải mua bảo hiểm khoản vay và trả phí thu hộ thì lãi suất thật không còn là 0%. Cách tính và ví dụ với {{ab160.ten}}."
-date: 2026-12-06
+date: 2026-12-06T09:02
 reviewed: 2026-12-06
 category: tra-gop
 tool: /tra-gop-xe-may

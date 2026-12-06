@@ -49,6 +49,7 @@ test('merge bài nháp → ghi ngày duyệt, bỏ draft', () => {
   assert.match(out, /^---\ndate: 2026-12-06\nreviewed: 2026-12-07\n/);
   assert.ok(!out.includes('draft: true'));
   assert.equal(approve(out, '2026-12-08'), null); // đã duyệt rồi thì bỏ qua
+  assert.match(approve(draft(), '2026-12-07', '2026-12-07T18:43'), /^---\ndate: 2026-12-07T18:43\nreviewed: 2026-12-07\n/);
 });
 
 test('chọn chủ đề: bỏ chủ đề đã có bài, đang chờ duyệt hoặc đánh dấu bỏ', () => {

@@ -1,7 +1,7 @@
 ---
 title: "Cách tính tiền xăng đi làm mỗi tháng"
 description: "Công thức tính tiền xăng xe máy mỗi tháng từ quãng đường, mức ăn xăng và giá xăng, kèm bảng tiền xăng của vài mẫu xe phổ biến khi đi 30 km/ngày."
-date: 2026-12-06
+date: 2026-12-06T09:04
 reviewed: 2026-12-06
 category: chi-phi
 tool: /chi-phi-nuoi-xe

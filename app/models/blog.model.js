@@ -6,6 +6,7 @@ import { Marked } from 'marked';
 import { numbers, fill } from './blog.numbers.js';
 
 const DIR = new URL('../../content/blog/', import.meta.url);
+const DATE = /^\d{4}-\d{2}-\d{2}(T\d{2}:\d{2})?$/;
 export const CATEGORIES = { 'chi-phi': 'Chi phí', 'tra-gop': 'Trả góp', 'chon-xe': 'Chọn xe' };
 const TOOLS = {
   '/chi-phi-nuoi-xe': { title: 'Tính chi phí nuôi xe', desc: 'So tối đa 4 xe, tiền xăng, nhớt, gửi xe mỗi tháng' },
@@ -79,7 +80,9 @@ export function validate(front, file = '') {
   const e = [];
   if (!front.title) e.push(`${file}: thiếu title`);
   if (!front.description || front.description.length < 50) e.push(`${file}: description cần ≥ 50 ký tự`);
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(String(front.date || ''))) e.push(`${file}: date phải dạng YYYY-MM-DD`);
+  // Có thể kèm giờ (giờ Việt Nam) để xếp các bài cùng ngày: 2026-12-06T18:43
+  if (!DATE.test(String(front.date || ''))) e.push(`${file}: date phải dạng YYYY-MM-DD hoặc YYYY-MM-DDTHH:mm`);
+  if (front.updated && !DATE.test(String(front.updated))) e.push(`${file}: updated phải dạng YYYY-MM-DD hoặc YYYY-MM-DDTHH:mm`);
   if (!CATEGORIES[front.category]) e.push(`${file}: category phải là ${Object.keys(CATEGORIES).join(', ')}`);
   if (front.tool && !TOOLS[front.tool]) e.push(`${file}: tool "${front.tool}" không có`);
   // Bài lên site phải có người duyệt (PLAN A6). Bài nháp AI: draft: true, duyệt xong thêm reviewed và bỏ draft.
