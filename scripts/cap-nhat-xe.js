@@ -345,11 +345,11 @@ export function merge(data, scraped, today) {
       if (oldMin && Math.abs(newMin / oldMin - 1) > MAX_CHANGE) bad.push({ name: 'giá thấp nhất', price: newMin }), old.set('giá thấp nhất', oldMin);
       if (bad.length) { errors.push(`${m.slug}: giá đổi quá ${MAX_CHANGE * 100}% (${bad.map((v) => `${v.name} ${old.get(v.name)} → ${v.price}`).join('; ')}), giữ giá cũ`); }
       else {
-        const next = vers.map((v) => ({ name: v.name, price: v.price, ...(v.brake ? { brake: v.brake } : {}) }));
+        const next = vers.map((v) => ({ name: v.name, price: v.price, ...(v.brake ? { brake: v.brake } : {}) })).sort((a, b) => a.price - b.price); // rẻ nhất trước, như trước giờ
         const min = Math.min(...next.map((v) => v.price)), max = Math.max(...next.map((v) => v.price));
         const before = JSON.stringify([m.price, (m.versions || []).map((v) => [v.name, v.price])]);
         const after = JSON.stringify([{ min, max }, next.map((v) => [v.name, v.price])]);
-        if (before !== after && !isNew) changes.push(`${m.slug}: giá ${m.price ? `${m.price.min}–${m.price.max}` : 'chưa có'} → ${min}–${max}`);
+        if (before !== after && !isNew) changes.push(m.price && m.price.min === min && m.price.max === max ? `${m.slug}: cập nhật danh sách phiên bản (giá thấp–cao không đổi)` : `${m.slug}: giá ${m.price ? `${m.price.min}–${m.price.max}` : 'chưa có'} → ${min}–${max}`);
         m.versions = next; m.price = { min, max };
       }
     }

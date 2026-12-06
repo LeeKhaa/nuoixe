@@ -16,10 +16,9 @@
       },
       "tank": 3.7,
       "price": {
-        "min": 17960000,
-        "max": 18840000
+        "min": 17957455,
+        "max": 18841091
       },
-      "priceNote": "Xe dưới 125 cc: Honda đăng 2 cột giá theo VAT 8% và 10%; điều chỉnh giá áp dụng từ 01/07/2026.",
       "sources": [
         {
           "name": "Honda Việt Nam – trang sản phẩm",
@@ -47,8 +46,19 @@
         "source": "https://www.honda.com.vn/xe-may/san-pham/wave-alpha-110?category=1"
       },
       "official": {
-        "key": "wave-alpha-110"
-      }
+        "key": "wave-alpha-110",
+        "url": "https://www.honda.com.vn/xe-may/san-pham/wave-alpha-110?category=1"
+      },
+      "versions": [
+        {
+          "name": "Tiêu chuẩn",
+          "price": 17957455
+        },
+        {
+          "name": "Đặc biệt",
+          "price": 18841091
+        }
+      ]
     },
     {
       "slug": "vision",
@@ -64,10 +74,9 @@
       },
       "tank": 4.8,
       "price": {
-        "min": 31510000,
-        "max": 36810000
+        "min": 31506545,
+        "max": 36808363
       },
-      "priceNote": "Xe dưới 125 cc: Honda đăng 2 cột giá theo VAT 8% và 10%; điều chỉnh giá áp dụng từ 01/07/2026.",
       "sources": [
         {
           "name": "Honda Việt Nam – trang sản phẩm",
@@ -97,8 +106,27 @@
         "trunkManual": true
       },
       "official": {
-        "key": "vision"
-      }
+        "key": "vision",
+        "url": "https://www.honda.com.vn/xe-may/san-pham/vision?category=2"
+      },
+      "versions": [
+        {
+          "name": "Tiêu chuẩn",
+          "price": 31506545
+        },
+        {
+          "name": "Cao cấp",
+          "price": 33175637
+        },
+        {
+          "name": "Đặc biệt",
+          "price": 34550182
+        },
+        {
+          "name": "Thể thao",
+          "price": 36808363
+        }
+      ]
     },
     {
       "slug": "lead-125",
@@ -112,10 +140,10 @@
         "l100": 2.1,
         "method": "cu"
       },
-      "tank": 6.0,
+      "tank": 6,
       "price": {
-        "min": 39750000,
-        "max": 45840000
+        "min": 39753818,
+        "max": 45841091
       },
       "sources": [
         {
@@ -157,8 +185,23 @@
         "trunkManual": true
       },
       "official": {
-        "key": "lead-abs"
-      }
+        "key": "lead-abs",
+        "url": "https://www.honda.com.vn/xe-may/san-pham/lead-abs?category=2"
+      },
+      "versions": [
+        {
+          "name": "Tiêu chuẩn",
+          "price": 39753818
+        },
+        {
+          "name": "Cao cấp",
+          "price": 41913818
+        },
+        {
+          "name": "Đặc biệt",
+          "price": 45841091
+        }
+      ]
     },
     {
       "slug": "air-blade-125",
@@ -174,8 +217,8 @@
       },
       "tank": 4.4,
       "price": {
-        "min": 42400000,
-        "max": 48000000
+        "min": 42404727,
+        "max": 48001091
       },
       "sources": [
         {
@@ -189,7 +232,7 @@
           "accessed": "2026-12-06"
         }
       ],
-      "verified": false,
+      "verified": true,
       "specs": {
         "power": null,
         "torque": null,
@@ -208,8 +251,23 @@
         "trunkManual": true
       },
       "official": {
-        "key": "air-blade-160125#125"
-      }
+        "key": "air-blade-160125#125",
+        "url": "https://www.honda.com.vn/xe-may/san-pham/air-blade-160125?category=2"
+      },
+      "versions": [
+        {
+          "name": "Tiêu chuẩn",
+          "price": 42404727
+        },
+        {
+          "name": "Đặc biệt",
+          "price": 43582909
+        },
+        {
+          "name": "Thể thao",
+          "price": 48001091
+        }
+      ]
     },
     {
       "slug": "air-blade-160",
@@ -281,7 +339,8 @@
         "trunkManual": true
       },
       "official": {
-        "key": "air-blade-160125#160"
+        "key": "air-blade-160125#160",
+        "url": "https://www.honda.com.vn/xe-may/san-pham/air-blade-160125?category=2"
       }
     },
     {
@@ -345,8 +404,15 @@
         "trunkManual": true
       },
       "official": {
-        "key": "vario-160"
-      }
+        "key": "vario-160",
+        "url": "https://www.honda.com.vn/xe-may/san-pham/vario-160?category=2"
+      },
+      "versions": [
+        {
+          "name": "Thể thao",
+          "price": 56690000
+        }
+      ]
     },
     {
       "slug": "sh-mode-125",
@@ -358,13 +424,12 @@
       "cc": 124.8,
       "fuel": {
         "l100": 2.16,
-        "method": "cu",
-        "note": "Một phiên bản ghi 2,12 L/100 km."
+        "method": "cu"
       },
       "tank": 5.6,
       "price": {
-        "min": 59680000,
-        "max": 66360000
+        "min": 59684727,
+        "max": 66361091
       },
       "sources": [
         {
@@ -400,8 +465,27 @@
         "trunkManual": true
       },
       "official": {
-        "key": "sh-mode-125"
-      }
+        "key": "sh-mode-125",
+        "url": "https://www.honda.com.vn/xe-may/san-pham/sh-mode-125?category=2"
+      },
+      "versions": [
+        {
+          "name": "Tiêu chuẩn",
+          "price": 59684727
+        },
+        {
+          "name": "Cao cấp",
+          "price": 64692000
+        },
+        {
+          "name": "Đặc biệt",
+          "price": 65870182
+        },
+        {
+          "name": "Thể thao",
+          "price": 66361091
+        }
+      ]
     },
     {
       "slug": "winner-r",
@@ -413,8 +497,7 @@
       "cc": 149.2,
       "fuel": {
         "l100": 2.59,
-        "method": "udc",
-        "note": "Honda đo theo phương pháp UDC (cách mới); đời trước Winner X ghi 1,98 theo cách cũ. Honda cho biết mức tiêu thụ thực tế không chênh nhiều."
+        "method": "udc"
       },
       "tank": 4.5,
       "price": {
@@ -451,11 +534,11 @@
       "specs": {
         "power": {
           "kw": 11.5,
-          "rpm": 9000
+          "rpm": null
         },
         "torque": {
           "nm": 13.5,
-          "rpm": 7000
+          "rpm": null
         },
         "weight": {
           "kg": 124,
@@ -471,7 +554,8 @@
         "brakeManual": true
       },
       "official": {
-        "key": "winner-r"
+        "key": "winner-r",
+        "url": "https://www.honda.com.vn/xe-may/san-pham/winner-r?category=3"
       }
     },
     {
@@ -556,18 +640,17 @@
       "cc": 155.1,
       "fuel": {
         "l100": 2.07,
-        "method": "cu",
-        "note": "Bản cao cấp ghi 2,09 L/100 km."
+        "method": "cu"
       },
       "tank": 5.4,
       "price": {
         "min": 48200000,
-        "max": 60900000
+        "max": 55200000
       },
       "sources": [
         {
           "name": "Yamaha Motor Việt Nam – trang sản phẩm",
-          "url": "https://yamaha-motor.com.vn/xe/exciter-155-vva-phien-ban-tieu-chuan-mau-moi-b5vj/",
+          "url": "https://yamaha-motor.com.vn/xe/exciter-155-vva-phien-ban-gioi-han-moi-bnv5/",
           "accessed": "2026-12-06"
         }
       ],
@@ -582,7 +665,7 @@
           "rpm": 8000
         },
         "weight": {
-          "kg": 119,
+          "kg": 123,
           "label": "Trọng lượng ướt"
         },
         "seatHeight": 795,
@@ -591,12 +674,41 @@
           "text": "Đĩa trước, đĩa sau, không ABS (bản Tiêu chuẩn)",
           "abs": "khong"
         },
-        "source": "https://yamaha-motor.com.vn/xe/exciter-155-vva-phien-ban-tieu-chuan-mau-moi-b5vj/",
+        "source": "https://yamaha-motor.com.vn/xe/exciter-155-vva-phien-ban-gioi-han-moi-bnv5/",
         "brakeManual": true
       },
       "official": {
-        "key": "exciter"
-      }
+        "key": "exciter",
+        "url": "https://yamaha-motor.com.vn/xe/exciter-155-vva-phien-ban-gioi-han-moi-bnv5/",
+        "category": "https://yamaha-motor.com.vn/xe/loai-xe/exciter/"
+      },
+      "versions": [
+        {
+          "name": "Tiêu chuẩn",
+          "price": 48200000,
+          "brake": "Phanh đĩa đơn thủy lực / Phanh đĩa, cơ khí"
+        },
+        {
+          "name": "Cao cấp",
+          "price": 51200000,
+          "brake": "Phanh đĩa đơn thủy lực / Phanh đĩa, cơ khí"
+        },
+        {
+          "name": "Giới hạn ABS",
+          "price": 54200000,
+          "brake": "Phanh đĩa đơn thủy lực / Phanh đĩa, cơ khí"
+        },
+        {
+          "name": "Giới hạn ABS GP",
+          "price": 55200000,
+          "brake": "Phanh đĩa đơn thủy lực / Phanh đĩa, cơ khí"
+        },
+        {
+          "name": "Giới hạn ABS Monster",
+          "price": 55200000,
+          "brake": "Phanh đĩa đơn thủy lực / Phanh đĩa, cơ khí"
+        }
+      ]
     },
     {
       "slug": "nvx-155-vva",
@@ -650,8 +762,32 @@
         "trunkManual": true
       },
       "official": {
-        "key": "nvx"
-      }
+        "key": "nvx",
+        "url": "https://yamaha-motor.com.vn/xe/nvx-155-phien-ban-gp-2025-d111-2/",
+        "category": "https://yamaha-motor.com.vn/xe/loai-xe/nvx/"
+      },
+      "versions": [
+        {
+          "name": "ABS",
+          "price": 55300000,
+          "brake": "Phanh đĩa thuỷ lực, trang bị ABS, đường kính 230mm / Phanh cơ (đùm), đường kính 130mm"
+        },
+        {
+          "name": "Tiêu chuẩn",
+          "price": 56500000,
+          "brake": "Phanh đĩa đơn, dẫn động thuỷ lực, ABS / Phanh đĩa đơn, dẫn động thuỷ lực"
+        },
+        {
+          "name": "Thể thao SP",
+          "price": 68000000,
+          "brake": "Phanh đĩa đơn, dẫn động thuỷ lực, ABS / Phanh đĩa đơn, dẫn động thuỷ lực"
+        },
+        {
+          "name": "GP",
+          "price": 69000000,
+          "brake": "Phanh đĩa đơn, dẫn động thuỷ lực, ABS / Phanh đĩa đơn, dẫn động thuỷ lực"
+        }
+      ]
     },
     {
       "slug": "janus-125",
@@ -663,13 +799,12 @@
       "cc": 124.9,
       "fuel": {
         "l100": 1.98,
-        "method": "cu",
-        "note": "Bài viết của hãng có chỗ ghi 1,88 L/100 km."
+        "method": "cu"
       },
       "tank": 4.2,
       "price": {
-        "min": 29150000,
-        "max": 33380000
+        "min": 29160000,
+        "max": 33579000
       },
       "sources": [
         {
@@ -681,7 +816,7 @@
       "verified": true,
       "specs": {
         "power": {
-          "kw": 7.0,
+          "kw": 7,
           "rpm": 8000
         },
         "torque": {
@@ -705,7 +840,1228 @@
         "trunkManual": true
       },
       "official": {
-        "key": "janus-hoan-toan-moi"
+        "key": "janus-hoan-toan-moi",
+        "url": "https://yamaha-motor.com.vn/xe/janus-phien-ban-dac-biet-mau-moi-2025-bj7x-2/",
+        "category": "https://yamaha-motor.com.vn/xe/loai-xe/janus-hoan-toan-moi/"
+      },
+      "versions": [
+        {
+          "name": "Tiêu chuẩn",
+          "price": 29160000,
+          "brake": "Phanh đĩa dẫn động thủy lực / Phanh tang trống dẫn động cơ khí"
+        },
+        {
+          "name": "Đặc biệt",
+          "price": 33382000,
+          "brake": "Phanh đĩa dẫn động thủy lực / Phanh tang trống dẫn động cơ khí"
+        },
+        {
+          "name": "Giới hạn",
+          "price": 33579000,
+          "brake": "Phanh đĩa dẫn động thủy lực / Phanh tang trống dẫn động cơ khí"
+        }
+      ]
+    },
+    {
+      "slug": "vario-125",
+      "brand": "Honda",
+      "name": "Vario 125",
+      "type": "tay-ga",
+      "status": "dang-ban",
+      "years": null,
+      "cc": 125,
+      "fuel": {
+        "l100": 2.11,
+        "method": "cu"
+      },
+      "tank": 5.5,
+      "price": {
+        "min": 41913818,
+        "max": 42895637
+      },
+      "sources": [
+        {
+          "name": "Honda Việt Nam – trang sản phẩm",
+          "url": "https://www.honda.com.vn/xe-may/san-pham/vario-125?category=2",
+          "accessed": "2026-12-06"
+        }
+      ],
+      "verified": true,
+      "versions": [
+        {
+          "name": "Đặc biệt",
+          "price": 41913818
+        },
+        {
+          "name": "Street",
+          "price": 42895637
+        }
+      ],
+      "specs": {
+        "power": {
+          "kw": 8.48,
+          "rpm": 8500
+        },
+        "torque": {
+          "nm": 11.9,
+          "rpm": 5000
+        },
+        "weight": {
+          "kg": 111,
+          "label": "Khối lượng bản thân"
+        },
+        "seatHeight": 769,
+        "trunk": {
+          "litres": 18,
+          "note": "lên đến 18 lít"
+        },
+        "brake": {
+          "text": "Phanh kết hợp CBS",
+          "abs": "khong"
+        },
+        "source": "https://www.honda.com.vn/xe-may/san-pham/vario-125?category=2"
+      },
+      "official": {
+        "key": "vario-125",
+        "url": "https://www.honda.com.vn/xe-may/san-pham/vario-125?category=2"
+      }
+    },
+    {
+      "slug": "sh160i",
+      "brand": "Honda",
+      "name": "SH160i",
+      "type": "tay-ga",
+      "status": "dang-ban",
+      "years": null,
+      "cc": 156.9,
+      "fuel": {
+        "l100": 2.32,
+        "method": "cu"
+      },
+      "tank": 6.95,
+      "price": {
+        "min": 95290000,
+        "max": 104490000
+      },
+      "sources": [
+        {
+          "name": "Honda Việt Nam – trang sản phẩm",
+          "url": "https://www.honda.com.vn/xe-may/san-pham/sh-160i125i?category=2",
+          "accessed": "2026-12-06"
+        }
+      ],
+      "verified": true,
+      "versions": [
+        {
+          "name": "Tiêu chuẩn",
+          "price": 95290000
+        },
+        {
+          "name": "Cao cấp",
+          "price": 102790000
+        },
+        {
+          "name": "Đặc biệt",
+          "price": 103990000
+        },
+        {
+          "name": "Thể thao",
+          "price": 104490000
+        }
+      ],
+      "specs": {
+        "power": {
+          "kw": 12.4,
+          "rpm": 8500
+        },
+        "torque": {
+          "nm": 14.8,
+          "rpm": 6500
+        },
+        "weight": {
+          "kg": 134,
+          "label": "Khối lượng bản thân"
+        },
+        "seatHeight": 799,
+        "brake": {
+          "text": "Có ABS (có thể chỉ ở một số phiên bản, xem trang hãng)",
+          "abs": "mot-so-ban"
+        },
+        "source": "https://www.honda.com.vn/xe-may/san-pham/sh-160i125i?category=2"
+      },
+      "official": {
+        "key": "sh-160i125i#160",
+        "url": "https://www.honda.com.vn/xe-may/san-pham/sh-160i125i?category=2"
+      }
+    },
+    {
+      "slug": "super-cub-c125",
+      "brand": "Honda",
+      "name": "Super Cub C125",
+      "type": "xe-so",
+      "status": "dang-ban",
+      "years": null,
+      "cc": 123.9,
+      "fuel": {
+        "l100": 1.55,
+        "method": "cu"
+      },
+      "tank": 3.7,
+      "price": {
+        "min": 87372000,
+        "max": 88353818
+      },
+      "sources": [
+        {
+          "name": "Honda Việt Nam – trang sản phẩm",
+          "url": "https://www.honda.com.vn/xe-may/san-pham/super-cub-c125?category=1",
+          "accessed": "2026-12-06"
+        }
+      ],
+      "verified": true,
+      "versions": [
+        {
+          "name": "Tiêu chuẩn",
+          "price": 87372000
+        },
+        {
+          "name": "Đặc biệt",
+          "price": 88353818
+        }
+      ],
+      "specs": {
+        "power": {
+          "kw": 6.87,
+          "rpm": null
+        },
+        "torque": {
+          "nm": 10.15,
+          "rpm": null
+        },
+        "weight": {
+          "kg": 109,
+          "label": "Khối lượng bản thân"
+        },
+        "seatHeight": 780,
+        "source": "https://www.honda.com.vn/xe-may/san-pham/super-cub-c125?category=1"
+      },
+      "official": {
+        "key": "super-cub-c125",
+        "url": "https://www.honda.com.vn/xe-may/san-pham/super-cub-c125?category=1"
+      }
+    },
+    {
+      "slug": "ct125",
+      "brand": "Honda",
+      "name": "CT125",
+      "type": "xe-so",
+      "status": "dang-ban",
+      "years": null,
+      "cc": 123.9,
+      "fuel": {
+        "l100": 1.61,
+        "method": "cu"
+      },
+      "tank": 5.4,
+      "price": {
+        "min": 85997455,
+        "max": 85997455
+      },
+      "sources": [
+        {
+          "name": "Honda Việt Nam – trang sản phẩm",
+          "url": "https://www.honda.com.vn/xe-may/san-pham/ct125?category=1",
+          "accessed": "2026-12-06"
+        }
+      ],
+      "verified": true,
+      "versions": [
+        {
+          "name": "Ct125",
+          "price": 85997455
+        }
+      ],
+      "specs": {
+        "power": {
+          "kw": 6.76,
+          "rpm": 6250
+        },
+        "torque": {
+          "nm": 10.9,
+          "rpm": 4750
+        },
+        "weight": {
+          "kg": 117,
+          "label": "Khối lượng bản thân"
+        },
+        "seatHeight": 800,
+        "brake": {
+          "text": "Có ABS (có thể chỉ ở một số phiên bản, xem trang hãng)",
+          "abs": "mot-so-ban"
+        },
+        "source": "https://www.honda.com.vn/xe-may/san-pham/ct125?category=1"
+      },
+      "official": {
+        "key": "ct125",
+        "url": "https://www.honda.com.vn/xe-may/san-pham/ct125?category=1"
+      }
+    },
+    {
+      "slug": "future-125-fi",
+      "brand": "Honda",
+      "name": "Future 125 FI",
+      "type": "xe-so",
+      "status": "dang-ban",
+      "years": null,
+      "cc": 124.9,
+      "fuel": {
+        "l100": 1.47,
+        "method": "cu"
+      },
+      "tank": 4.6,
+      "price": {
+        "min": 30622909,
+        "max": 32292000
+      },
+      "sources": [
+        {
+          "name": "Honda Việt Nam – trang sản phẩm",
+          "url": "https://www.honda.com.vn/xe-may/san-pham/future-125-fi?category=1",
+          "accessed": "2026-12-06"
+        }
+      ],
+      "verified": true,
+      "versions": [
+        {
+          "name": "Tiêu chuẩn",
+          "price": 30622909
+        },
+        {
+          "name": "Cao cấp",
+          "price": 31801091
+        },
+        {
+          "name": "Đặc biệt",
+          "price": 32292000
+        }
+      ],
+      "specs": {
+        "power": {
+          "kw": 6.83,
+          "rpm": 7500
+        },
+        "torque": {
+          "nm": 10.2,
+          "rpm": 5500
+        },
+        "weight": {
+          "kg": 104,
+          "label": "Khối lượng bản thân"
+        },
+        "seatHeight": 756,
+        "source": "https://www.honda.com.vn/xe-may/san-pham/future-125-fi?category=1"
+      },
+      "official": {
+        "key": "future-125-fi",
+        "url": "https://www.honda.com.vn/xe-may/san-pham/future-125-fi?category=1"
+      }
+    },
+    {
+      "slug": "wave-alpha-phien-ban-co-dien",
+      "brand": "Honda",
+      "name": "Wave Alpha phiên bản cổ điển",
+      "type": "xe-so",
+      "status": "dang-ban",
+      "years": null,
+      "cc": 109.2,
+      "fuel": {
+        "l100": 1.72,
+        "method": "cu"
+      },
+      "tank": 3.7,
+      "price": {
+        "min": 19037455,
+        "max": 19037455
+      },
+      "sources": [
+        {
+          "name": "Honda Việt Nam – trang sản phẩm",
+          "url": "https://www.honda.com.vn/xe-may/san-pham/wave-alpha-phien-ban-co-dien?category=1",
+          "accessed": "2026-12-06"
+        }
+      ],
+      "verified": true,
+      "versions": [
+        {
+          "name": "Cổ điển",
+          "price": 19037455
+        }
+      ],
+      "specs": {
+        "power": {
+          "kw": 6.12,
+          "rpm": 7500
+        },
+        "torque": {
+          "nm": 8.44,
+          "rpm": 5500
+        },
+        "weight": {
+          "kg": 96,
+          "label": "Khối lượng bản thân"
+        },
+        "seatHeight": 770,
+        "source": "https://www.honda.com.vn/xe-may/san-pham/wave-alpha-phien-ban-co-dien?category=1"
+      },
+      "official": {
+        "key": "wave-alpha-phien-ban-co-dien",
+        "url": "https://www.honda.com.vn/xe-may/san-pham/wave-alpha-phien-ban-co-dien?category=1"
+      }
+    },
+    {
+      "slug": "blade",
+      "brand": "Honda",
+      "name": "Blade",
+      "type": "xe-so",
+      "status": "dang-ban",
+      "years": null,
+      "cc": 109.1,
+      "fuel": {
+        "l100": 1.85,
+        "method": "cu"
+      },
+      "tank": 3.7,
+      "price": {
+        "min": 18900000,
+        "max": 21943637
+      },
+      "sources": [
+        {
+          "name": "Honda Việt Nam – trang sản phẩm",
+          "url": "https://www.honda.com.vn/xe-may/san-pham/blade?category=1",
+          "accessed": "2026-12-06"
+        }
+      ],
+      "verified": true,
+      "versions": [
+        {
+          "name": "Tiêu chuẩn",
+          "price": 18900000
+        },
+        {
+          "name": "Đặc biệt",
+          "price": 20470909
+        },
+        {
+          "name": "Thể thao",
+          "price": 21943637
+        }
+      ],
+      "specs": {
+        "power": {
+          "kw": 6.18,
+          "rpm": 7500
+        },
+        "torque": {
+          "nm": 8.65,
+          "rpm": 5500
+        },
+        "weight": {
+          "kg": 99,
+          "label": "Khối lượng bản thân"
+        },
+        "seatHeight": 769,
+        "source": "https://www.honda.com.vn/xe-may/san-pham/blade?category=1"
+      },
+      "official": {
+        "key": "blade",
+        "url": "https://www.honda.com.vn/xe-may/san-pham/blade?category=1"
+      }
+    },
+    {
+      "slug": "wave-rsx",
+      "brand": "Honda",
+      "name": "Wave RSX",
+      "type": "xe-so",
+      "status": "dang-ban",
+      "years": null,
+      "cc": 109.2,
+      "fuel": {
+        "l100": 1.56,
+        "method": "cu"
+      },
+      "tank": 4,
+      "price": {
+        "min": 22130182,
+        "max": 25664727
+      },
+      "sources": [
+        {
+          "name": "Honda Việt Nam – trang sản phẩm",
+          "url": "https://www.honda.com.vn/xe-may/san-pham/wave-rsx?category=1",
+          "accessed": "2026-12-06"
+        }
+      ],
+      "verified": true,
+      "versions": [
+        {
+          "name": "Tiêu chuẩn",
+          "price": 22130182
+        },
+        {
+          "name": "Đặc biệt",
+          "price": 23701091
+        },
+        {
+          "name": "Thể thao",
+          "price": 25664727
+        }
+      ],
+      "specs": {
+        "power": {
+          "kw": 6.46,
+          "rpm": 7500
+        },
+        "torque": {
+          "nm": 8.7,
+          "rpm": 6000
+        },
+        "weight": {
+          "kg": 98,
+          "label": "Khối lượng bản thân"
+        },
+        "seatHeight": 760,
+        "source": "https://www.honda.com.vn/xe-may/san-pham/wave-rsx?category=1"
+      },
+      "official": {
+        "key": "wave-rsx",
+        "url": "https://www.honda.com.vn/xe-may/san-pham/wave-rsx?category=1"
+      }
+    },
+    {
+      "slug": "cbr150r",
+      "brand": "Honda",
+      "name": "CBR150R",
+      "type": "con-tay",
+      "status": "dang-ban",
+      "years": null,
+      "cc": 149.2,
+      "fuel": {
+        "l100": 2.91,
+        "method": "cu"
+      },
+      "tank": 12,
+      "price": {
+        "min": 72290000,
+        "max": 73790000
+      },
+      "sources": [
+        {
+          "name": "Honda Việt Nam – trang sản phẩm",
+          "url": "https://www.honda.com.vn/xe-may/san-pham/cbr150r?category=3",
+          "accessed": "2026-12-06"
+        }
+      ],
+      "verified": true,
+      "versions": [
+        {
+          "name": "Tiêu chuẩn",
+          "price": 72290000
+        },
+        {
+          "name": "Đặc biệt",
+          "price": 73290000
+        },
+        {
+          "name": "Thể thao",
+          "price": 73790000
+        }
+      ],
+      "specs": {
+        "power": {
+          "kw": 12.6,
+          "rpm": null
+        },
+        "torque": {
+          "nm": 14.4,
+          "rpm": null
+        },
+        "weight": {
+          "kg": 139,
+          "label": "Khối lượng bản thân"
+        },
+        "seatHeight": 788,
+        "brake": {
+          "text": "Có ABS (có thể chỉ ở một số phiên bản, xem trang hãng)",
+          "abs": "mot-so-ban"
+        },
+        "source": "https://www.honda.com.vn/xe-may/san-pham/cbr150r?category=3"
+      },
+      "official": {
+        "key": "cbr150r",
+        "url": "https://www.honda.com.vn/xe-may/san-pham/cbr150r?category=3"
+      }
+    },
+    {
+      "slug": "gear-125-hybrid",
+      "brand": "Yamaha",
+      "name": "GEAR 125 Hybrid",
+      "type": "tay-ga",
+      "status": "dang-ban",
+      "years": null,
+      "cc": 124.9,
+      "fuel": {
+        "l100": 1.7,
+        "method": "cu"
+      },
+      "tank": 5.1,
+      "price": {
+        "min": 30437000,
+        "max": 34364000
+      },
+      "sources": [
+        {
+          "name": "Yamaha Motor Việt Nam – trang sản phẩm",
+          "url": "https://yamaha-motor.com.vn/xe/gear-125-hybrid-phien-ban-cao-cap-df94/",
+          "accessed": "2026-12-06"
+        }
+      ],
+      "verified": true,
+      "versions": [
+        {
+          "name": "Tiêu chuẩn",
+          "price": 30437000,
+          "brake": "Phanh đĩa đơn thủy lực / Phanh tang trống dẫn động cơ khí"
+        },
+        {
+          "name": "Cao cấp",
+          "price": 34364000,
+          "brake": "Phanh đĩa đơn thủy lực / Phanh tang trống dẫn động cơ khí"
+        }
+      ],
+      "specs": {
+        "torque": {
+          "nm": 9.9,
+          "rpm": null
+        },
+        "weight": {
+          "kg": 96,
+          "label": "Trọng lượng"
+        },
+        "seatHeight": 750,
+        "trunk": {
+          "litres": 17.4
+        },
+        "brake": {
+          "text": "Đĩa trước, tang trống sau, không ABS",
+          "abs": "khong"
+        },
+        "source": "https://yamaha-motor.com.vn/xe/gear-125-hybrid-phien-ban-cao-cap-df94/"
+      },
+      "official": {
+        "key": "gear",
+        "url": "https://yamaha-motor.com.vn/xe/gear-125-hybrid-phien-ban-cao-cap-df94/",
+        "category": "https://yamaha-motor.com.vn/xe/loai-xe/gear/"
+      }
+    },
+    {
+      "slug": "nmax",
+      "brand": "Yamaha",
+      "name": "NMAX",
+      "type": "tay-ga",
+      "status": "dang-ban",
+      "years": null,
+      "cc": 155.1,
+      "fuel": {
+        "l100": 2.3,
+        "method": "cu"
+      },
+      "tank": 7.1,
+      "price": {
+        "min": 69000000,
+        "max": 79000000
+      },
+      "sources": [
+        {
+          "name": "Yamaha Motor Việt Nam – trang sản phẩm",
+          "url": "https://yamaha-motor.com.vn/xe/nmax-phien-ban-tech-max-dc21/",
+          "accessed": "2026-12-06"
+        }
+      ],
+      "verified": true,
+      "versions": [
+        {
+          "name": "Tiêu chuẩn",
+          "price": 69000000,
+          "brake": "Phanh đĩa, ABS / Phanh đĩa, ABS"
+        },
+        {
+          "name": "TECH MAX",
+          "price": 79000000,
+          "brake": "Đĩa, ABS / Đĩa, ABS"
+        }
+      ],
+      "specs": {
+        "power": {
+          "kw": 11.3,
+          "rpm": 8000
+        },
+        "torque": {
+          "nm": 14.2,
+          "rpm": 6500
+        },
+        "weight": {
+          "kg": 135,
+          "label": "Trọng lượng"
+        },
+        "seatHeight": 770,
+        "trunk": {
+          "litres": 24
+        },
+        "brake": {
+          "text": "Đĩa trước, đĩa sau, ABS",
+          "abs": "co"
+        },
+        "source": "https://yamaha-motor.com.vn/xe/nmax-phien-ban-tech-max-dc21/"
+      },
+      "official": {
+        "key": "nmax",
+        "url": "https://yamaha-motor.com.vn/xe/nmax-phien-ban-tech-max-dc21/",
+        "category": "https://yamaha-motor.com.vn/xe/loai-xe/nmax/"
+      }
+    },
+    {
+      "slug": "lexi",
+      "brand": "Yamaha",
+      "name": "Lexi",
+      "type": "tay-ga",
+      "status": "dang-ban",
+      "years": null,
+      "cc": 155.1,
+      "fuel": {
+        "l100": 2.19,
+        "method": "cu"
+      },
+      "tank": 4.2,
+      "price": {
+        "min": 48900000,
+        "max": 49900000
+      },
+      "sources": [
+        {
+          "name": "Yamaha Motor Việt Nam – trang sản phẩm",
+          "url": "https://yamaha-motor.com.vn/xe/lexi-155-vva-abs-phien-ban-cao-cap-moi-bvy4/",
+          "accessed": "2026-12-06"
+        }
+      ],
+      "verified": true,
+      "versions": [
+        {
+          "name": "Tiêu chuẩn",
+          "price": 48900000,
+          "brake": "Phanh đĩa, dẫn động thuỷ lực, trang bị ABS / Phanh tang trống, cơ khí"
+        },
+        {
+          "name": "Cao cấp",
+          "price": 49900000,
+          "brake": "Phanh đĩa, dẫn động thuỷ lực, trang bị ABS / Phanh tang trống, cơ khí"
+        }
+      ],
+      "specs": {
+        "power": {
+          "kw": 11.3,
+          "rpm": 8000
+        },
+        "torque": {
+          "nm": 14.2,
+          "rpm": 6500
+        },
+        "weight": {
+          "kg": 118,
+          "label": "Trọng lượng"
+        },
+        "seatHeight": 768,
+        "trunk": {
+          "litres": 25,
+          "note": "lên tới 25 lít"
+        },
+        "brake": {
+          "text": "Đĩa trước, tang trống sau, ABS",
+          "abs": "co"
+        },
+        "source": "https://yamaha-motor.com.vn/xe/lexi-155-vva-abs-phien-ban-cao-cap-moi-bvy4/"
+      },
+      "official": {
+        "key": "lexi",
+        "url": "https://yamaha-motor.com.vn/xe/lexi-155-vva-abs-phien-ban-cao-cap-moi-bvy4/",
+        "category": "https://yamaha-motor.com.vn/xe/loai-xe/lexi/"
+      }
+    },
+    {
+      "slug": "grande",
+      "brand": "Yamaha",
+      "name": "Grande",
+      "type": "tay-ga",
+      "status": "dang-ban",
+      "years": null,
+      "cc": 124.9,
+      "fuel": {
+        "l100": 1.73,
+        "method": "cu"
+      },
+      "tank": 4,
+      "price": {
+        "min": 46637000,
+        "max": 52037000
+      },
+      "sources": [
+        {
+          "name": "Yamaha Motor Việt Nam – trang sản phẩm",
+          "url": "https://yamaha-motor.com.vn/xe/grande-phien-ban-tieu-chuan-mau-moi-nhat-2025-bjjd/",
+          "accessed": "2026-12-06"
+        }
+      ],
+      "verified": true,
+      "versions": [
+        {
+          "name": "Tiêu chuẩn",
+          "price": 46637000,
+          "brake": "Phanh đĩa đơn thủy lực / Phanh tang trống"
+        },
+        {
+          "name": "Đặc biệt",
+          "price": 51546000,
+          "brake": "Phanh đĩa đơn thủy lực, ABS / Phanh tang trống"
+        },
+        {
+          "name": "Giới hạn",
+          "price": 52037000,
+          "brake": "Phanh đĩa đơn thủy lực, ABS / Phanh tang trống"
+        }
+      ],
+      "specs": {
+        "power": {
+          "kw": 6.05,
+          "rpm": null
+        },
+        "torque": {
+          "nm": 9.77,
+          "rpm": null
+        },
+        "weight": {
+          "kg": 100,
+          "label": "Trọng lượng ướt"
+        },
+        "trunk": {
+          "litres": 27
+        },
+        "brake": {
+          "text": "Đĩa trước, tang trống sau; ABS ở bản Đặc biệt, Giới hạn",
+          "abs": "mot-so-ban"
+        },
+        "source": "https://yamaha-motor.com.vn/xe/grande-phien-ban-tieu-chuan-mau-moi-nhat-2025-bjjd/"
+      },
+      "official": {
+        "key": "grande",
+        "url": "https://yamaha-motor.com.vn/xe/grande-phien-ban-tieu-chuan-mau-moi-nhat-2025-bjjd/",
+        "category": "https://yamaha-motor.com.vn/xe/loai-xe/grande/"
+      }
+    },
+    {
+      "slug": "freego",
+      "brand": "Yamaha",
+      "name": "Freego",
+      "type": "tay-ga",
+      "status": "dang-ban",
+      "years": null,
+      "cc": 124.9,
+      "fuel": {
+        "l100": 2.03,
+        "method": "cu"
+      },
+      "tank": 3.9,
+      "price": {
+        "min": 30731000,
+        "max": 34855000
+      },
+      "sources": [
+        {
+          "name": "Yamaha Motor Việt Nam – trang sản phẩm",
+          "url": "https://yamaha-motor.com.vn/xe/freego-s-abs-phien-ban-dac-biet-mau-moi-b4uc/",
+          "accessed": "2026-12-06"
+        }
+      ],
+      "verified": true,
+      "versions": [
+        {
+          "name": "Tiêu chuẩn",
+          "price": 30731000,
+          "brake": "Đĩa thuỷ lực / Phanh tang trống, cơ khí"
+        },
+        {
+          "name": "S ABS đặc biệt",
+          "price": 34855000,
+          "brake": "Đĩa thuỷ lực trang bị ABS / Phanh tang trống, cơ khí"
+        }
+      ],
+      "specs": {
+        "power": {
+          "kw": 7,
+          "rpm": 8000
+        },
+        "torque": {
+          "nm": 9,
+          "rpm": null
+        },
+        "weight": {
+          "kg": 102,
+          "label": "Trọng lượng ướt"
+        },
+        "seatHeight": 780,
+        "trunk": {
+          "litres": 25
+        },
+        "brake": {
+          "text": "Đĩa trước, tang trống sau; ABS ở bản S ABS đặc biệt",
+          "abs": "mot-so-ban"
+        },
+        "source": "https://yamaha-motor.com.vn/xe/freego-s-abs-phien-ban-dac-biet-mau-moi-b4uc/"
+      },
+      "official": {
+        "key": "freego",
+        "url": "https://yamaha-motor.com.vn/xe/freego-s-abs-phien-ban-dac-biet-mau-moi-b4uc/",
+        "category": "https://yamaha-motor.com.vn/xe/loai-xe/freego/"
+      }
+    },
+    {
+      "slug": "latte",
+      "brand": "Yamaha",
+      "name": "Latte",
+      "type": "tay-ga",
+      "status": "dang-ban",
+      "years": null,
+      "cc": 124.9,
+      "fuel": {
+        "l100": 1.8,
+        "method": "cu"
+      },
+      "tank": 5,
+      "price": {
+        "min": 38586000,
+        "max": 39077000
+      },
+      "sources": [
+        {
+          "name": "Yamaha Motor Việt Nam – trang sản phẩm",
+          "url": "https://yamaha-motor.com.vn/xe/latte-phien-ban-tieu-chuan-mau-moi-2025-b0r7/",
+          "accessed": "2026-12-06"
+        }
+      ],
+      "verified": true,
+      "versions": [
+        {
+          "name": "Tiêu chuẩn",
+          "price": 38586000,
+          "brake": "Phanh đĩa đơn thuỷ lực / Phanh cơ (đùm)"
+        },
+        {
+          "name": "Giới hạn",
+          "price": 39077000,
+          "brake": "Phanh đĩa đơn thuỷ lực / Phanh cơ (đùm)"
+        }
+      ],
+      "specs": {
+        "power": {
+          "kw": 6.05,
+          "rpm": null
+        },
+        "torque": {
+          "nm": 9.77,
+          "rpm": null
+        },
+        "weight": {
+          "kg": 100,
+          "label": "Trọng lượng ướt"
+        },
+        "seatHeight": 790,
+        "trunk": {
+          "litres": 37
+        },
+        "brake": {
+          "text": "Đĩa trước, tang trống sau, không ABS",
+          "abs": "khong"
+        },
+        "source": "https://yamaha-motor.com.vn/xe/latte-phien-ban-tieu-chuan-mau-moi-2025-b0r7/"
+      },
+      "official": {
+        "key": "latte",
+        "url": "https://yamaha-motor.com.vn/xe/latte-phien-ban-tieu-chuan-mau-moi-2025-b0r7/",
+        "category": "https://yamaha-motor.com.vn/xe/loai-xe/latte/"
+      }
+    },
+    {
+      "slug": "jupiter-finn",
+      "brand": "Yamaha",
+      "name": "Jupiter Finn",
+      "type": "xe-so",
+      "status": "dang-ban",
+      "years": null,
+      "cc": 113.7,
+      "fuel": {
+        "l100": 1.64,
+        "method": "cu"
+      },
+      "tank": 4,
+      "price": {
+        "min": 28277000,
+        "max": 28768000
+      },
+      "sources": [
+        {
+          "name": "Yamaha Motor Việt Nam – trang sản phẩm",
+          "url": "https://yamaha-motor.com.vn/xe/jupiter-finn-phien-ban-cao-cap-mau-moi-bpc6/",
+          "accessed": "2026-12-06"
+        }
+      ],
+      "verified": true,
+      "versions": [
+        {
+          "name": "Tiêu chuẩn",
+          "price": 28277000,
+          "brake": "Đĩa đơn thuỷ lực / Tang trống"
+        },
+        {
+          "name": "Cao cấp",
+          "price": 28768000,
+          "brake": "Đĩa đơn thuỷ lực / Tang trống"
+        }
+      ],
+      "specs": {
+        "power": {
+          "kw": 6.6,
+          "rpm": 7000
+        },
+        "torque": {
+          "nm": 9.2,
+          "rpm": 5500
+        },
+        "weight": {
+          "kg": 100,
+          "label": "Trọng lượng ướt"
+        },
+        "seatHeight": 775,
+        "brake": {
+          "text": "Đĩa trước, tang trống sau, không ABS",
+          "abs": "khong"
+        },
+        "source": "https://yamaha-motor.com.vn/xe/jupiter-finn-phien-ban-cao-cap-mau-moi-bpc6/"
+      },
+      "official": {
+        "key": "jupiter-finn",
+        "url": "https://yamaha-motor.com.vn/xe/jupiter-finn-phien-ban-cao-cap-mau-moi-bpc6/",
+        "category": "https://yamaha-motor.com.vn/xe/loai-xe/jupiter-finn/"
+      }
+    },
+    {
+      "slug": "sirius",
+      "brand": "Yamaha",
+      "name": "Sirius",
+      "type": "xe-so",
+      "status": "dang-ban",
+      "years": null,
+      "cc": 110.3,
+      "fuel": {
+        "l100": 2.08,
+        "method": "cu"
+      },
+      "tank": 4.2,
+      "price": {
+        "min": 19637000,
+        "max": 22975000
+      },
+      "sources": [
+        {
+          "name": "Yamaha Motor Việt Nam – trang sản phẩm",
+          "url": "https://yamaha-motor.com.vn/xe/sirius-rc-phien-ban-vanh-duc-mau-moi-2025-bgyf-g/",
+          "accessed": "2026-12-06"
+        }
+      ],
+      "verified": true,
+      "versions": [
+        {
+          "name": "Phanh cơ",
+          "price": 19637000,
+          "brake": "Phanh cơ (đùm) / Phanh cơ (đùm)"
+        },
+        {
+          "name": "Phanh đĩa",
+          "price": 22386000,
+          "brake": "Đĩa thủy lực / Phanh cơ (đùm)"
+        },
+        {
+          "name": "RC vành đúc",
+          "price": 22975000,
+          "brake": "Đĩa thuỷ lực / Phanh cơ (đùm)"
+        }
+      ],
+      "specs": {
+        "power": {
+          "kw": 5.9,
+          "rpm": null
+        },
+        "torque": {
+          "nm": 9,
+          "rpm": 5000
+        },
+        "weight": {
+          "kg": 100,
+          "label": "Trọng lượng ướt"
+        },
+        "seatHeight": 770,
+        "brake": {
+          "text": "Tang trống trước, tang trống sau, không ABS",
+          "abs": "khong"
+        },
+        "source": "https://yamaha-motor.com.vn/xe/sirius-rc-phien-ban-vanh-duc-mau-moi-2025-bgyf-g/"
+      },
+      "official": {
+        "key": "sirius",
+        "url": "https://yamaha-motor.com.vn/xe/sirius-rc-phien-ban-vanh-duc-mau-moi-2025-bgyf-g/",
+        "category": "https://yamaha-motor.com.vn/xe/loai-xe/sirius/"
+      }
+    },
+    {
+      "slug": "sirius-fi",
+      "brand": "Yamaha",
+      "name": "Sirius FI",
+      "type": "xe-so",
+      "status": "dang-ban",
+      "years": null,
+      "cc": 113.7,
+      "fuel": {
+        "l100": 1.65,
+        "method": "cu"
+      },
+      "tank": 4,
+      "price": {
+        "min": 21699000,
+        "max": 24840000
+      },
+      "sources": [
+        {
+          "name": "Yamaha Motor Việt Nam – trang sản phẩm",
+          "url": "https://yamaha-motor.com.vn/xe/sirius-fi-phien-ban-phanh-co-mau-moi-2025-bsaf/",
+          "accessed": "2026-12-06"
+        }
+      ],
+      "verified": true,
+      "versions": [
+        {
+          "name": "Phanh cơ",
+          "price": 21699000,
+          "brake": "Đĩa đơn thủy lực/ Tang trống / Tang trống/ Tang trống"
+        },
+        {
+          "name": "Phanh đĩa",
+          "price": 23662000,
+          "brake": "Đĩa đơn thủy lực/ Tang trống / Tang trống/ Tang trống"
+        },
+        {
+          "name": "Vành đúc",
+          "price": 24840000,
+          "brake": "Đĩa đơn thủy lực/ Tang trống / Tang trống/ Tang trống"
+        }
+      ],
+      "specs": {
+        "power": {
+          "kw": 6.4,
+          "rpm": 7000
+        },
+        "torque": {
+          "nm": 9.5,
+          "rpm": 5500
+        },
+        "weight": {
+          "kg": 98,
+          "label": "Trọng lượng ướt"
+        },
+        "seatHeight": 775,
+        "brake": {
+          "text": "Đĩa hoặc tang trống (tùy bản) trước, tang trống sau, không ABS",
+          "abs": "khong"
+        },
+        "source": "https://yamaha-motor.com.vn/xe/sirius-fi-phien-ban-phanh-co-mau-moi-2025-bsaf/"
+      },
+      "official": {
+        "key": "sirius-fi",
+        "url": "https://yamaha-motor.com.vn/xe/sirius-fi-phien-ban-phanh-co-mau-moi-2025-bsaf/",
+        "category": "https://yamaha-motor.com.vn/xe/loai-xe/sirius-fi/"
+      }
+    },
+    {
+      "slug": "yzf-r15",
+      "brand": "Yamaha",
+      "name": "YZF-R15",
+      "type": "con-tay",
+      "status": "dang-ban",
+      "years": null,
+      "cc": 155.1,
+      "fuel": {
+        "l100": 2.3,
+        "method": "cu"
+      },
+      "tank": 11,
+      "price": {
+        "min": 81000000,
+        "max": 89500000
+      },
+      "sources": [
+        {
+          "name": "Yamaha Motor Việt Nam – trang sản phẩm",
+          "url": "https://yamaha-motor.com.vn/xe/yzf-r15m-hoan-toan-moi-bnd2/",
+          "accessed": "2026-12-06"
+        }
+      ],
+      "verified": true,
+      "versions": [
+        {
+          "name": "Tiêu chuẩn",
+          "price": 81000000,
+          "brake": "Đĩa thuỷ lực (đường kính 282 mm) / Đĩa thuỷ lực (đường kính 220 mm)"
+        },
+        {
+          "name": "YZF-R15M",
+          "price": 89500000,
+          "brake": "Đĩa, ABS / Đĩa, ABS"
+        }
+      ],
+      "specs": {
+        "power": {
+          "kw": 14.2,
+          "rpm": 10000
+        },
+        "torque": {
+          "nm": 14.7,
+          "rpm": 8500
+        },
+        "weight": {
+          "kg": 137,
+          "label": "Trọng lượng ướt"
+        },
+        "seatHeight": 815,
+        "trunk": {
+          "litres": 27
+        },
+        "brake": {
+          "text": "Đĩa trước, đĩa sau; ABS ở bản YZF-R15M",
+          "abs": "mot-so-ban"
+        },
+        "source": "https://yamaha-motor.com.vn/xe/yzf-r15m-hoan-toan-moi-bnd2/"
+      },
+      "official": {
+        "key": "yzf-r15",
+        "url": "https://yamaha-motor.com.vn/xe/yzf-r15m-hoan-toan-moi-bnd2/",
+        "category": "https://yamaha-motor.com.vn/xe/loai-xe/yzf-r15/"
       }
     }
   ]
