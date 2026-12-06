@@ -46,6 +46,17 @@ export function validate(data) {
         if (v.price < m.price.min || v.price > m.price.max) errors.push(`${id}: giá bản ${v.name} nằm ngoài khoảng giá`);
       }
     }
+    if (m.specs) {
+      const sp = m.specs;
+      if (!/^https:\/\//.test(sp.source || '') || !(m.sources || []).some((x) => x.url === sp.source)) errors.push(`${id}: specs.source phải là link https có trong danh sách nguồn`);
+      const range = (v, lo, hi, name) => { if (v != null && !(v > lo && v < hi)) errors.push(`${id}: ${name} ngoài khoảng ${lo}–${hi}`); };
+      range(sp.power?.kw, 1, 40, 'công suất (kW)');
+      range(sp.torque?.nm, 1, 60, 'mô-men xoắn (Nm)');
+      range(sp.weight?.kg, 50, 300, 'khối lượng (kg)');
+      range(sp.seatHeight, 600, 950, 'chiều cao yên (mm)');
+      range(sp.trunk?.litres, 1, 60, 'cốp (lít)');
+      if (sp.brake && !['co', 'mot-so-ban', 'khong'].includes(sp.brake.abs)) errors.push(`${id}: brake.abs phải là co | mot-so-ban | khong`);
+    }
     if (m.status === 'dang-ban' && (!m.fuel || !m.price || m.tank == null)) errors.push(`${id}: xe đang bán phải có mức ăn xăng, bình xăng và giá`);
   }
   return errors;

@@ -2,7 +2,7 @@
   <div class="tool-page__head">
     {{> partials/breadcrumb}}
     <h1 class="t-h1">So sánh 2 xe máy</h1>
-    <p class="t-body-lg muted">Chọn 2 trong {{carCount}} mẫu xe. Bảng đặt giá, mức ăn xăng và tổng tiền giá xe + xăng cạnh nhau, ô tốt hơn được tô màu.</p>
+    <p class="t-body-lg muted">Chọn 2 trong {{carCount}} mẫu xe. Giá lăn bánh, thông số máy, phanh, yên, cốp và tiền xăng đặt cạnh nhau. Thông số lấy từ trang sản phẩm của hãng; ô tốt hơn được tô màu.</p>
   </div>
 
   <form id="sosanh" class="ss-form" novalidate>
@@ -23,6 +23,10 @@
       <p class="field__error" id="km-err" role="alert"></p>
     </div>
     <div class="field">
+      <label class="field__label" for="kv">Nơi đăng ký xe</label>
+      <select class="select" id="kv" name="kv">{{#areas}}<option value="{{value}}"{{#selected}} selected{{/selected}}>{{label}}</option>{{/areas}}</select>
+    </div>
+    <div class="field">
       <label class="field__label" for="nam">Tính trong</label>
       <select class="select" id="nam" name="nam">{{#years}}<option value="{{value}}"{{#selected}} selected{{/selected}}>{{value}} năm</option>{{/years}}</select>
     </div>
@@ -37,7 +41,7 @@
         <caption class="visually-hidden">So sánh giá, ăn xăng và chi phí của 2 xe. Ô tô màu là ô có số tốt hơn.</caption>
         <thead><tr><th scope="col">Khoản</th><th scope="col" class="is-num"><a href="{{result.a.href}}" data-r="a-name">{{result.a.name}}</a></th><th scope="col" class="is-num"><a href="{{result.b.href}}" data-r="b-name">{{result.b.name}}</a></th></tr></thead>
         <tbody data-r="rows">
-          {{#result.rows}}<tr data-row="{{key}}"{{#strong}} class="is-strong"{{/strong}}><th scope="row">{{label}}</th><td class="is-num{{#betterA}} is-better{{/betterA}}" data-c="a">{{a}}</td><td class="is-num{{#betterB}} is-better{{/betterB}}" data-c="b">{{b}}</td></tr>{{/result.rows}}
+          {{#result.rows}}{{#group}}<tr class="ss-group"><th scope="colgroup" colspan="3">{{group}}</th></tr>{{/group}}{{^group}}<tr data-row="{{key}}"{{#strong}} class="is-strong"{{/strong}}><th scope="row">{{label}}{{#hint}}<span class="ss-hint">{{hint}}</span>{{/hint}}</th><td class="is-num{{#betterA}} is-better{{/betterA}}" data-c="a">{{a}}</td><td class="is-num{{#betterB}} is-better{{/betterB}}" data-c="b">{{b}}</td></tr>{{/group}}{{/result.rows}}
         </tbody>
       </table>
     </div>
@@ -45,7 +49,12 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l10 18H2L12 3z"/><path d="M12 10v5M12 18h.01"/></svg>
       <p data-r="warn-text">{{result.warn}}</p>
     </div>
-    <p class="result__note">Chỉ gồm giá đề xuất thấp nhất của hãng và tiền xăng (26 ngày/tháng, mức ăn xăng hãng công bố, tra {{dataDate}}). Chưa gồm nhớt, bảo dưỡng, bảo hiểm, phí đăng ký, biển số: các khoản này chưa có nguồn đáng tin nên không đoán. Giá xăng {{fuelPrice}}/lít ({{fuelNote}}).</p>
+    <div class="result__note ss-notes">
+      <p><b>Nguồn thông số:</b> {{#result.sources}}<span data-r="src">{{name}}: <a href="{{url}}" rel="noopener" target="_blank">{{label}}</a>, tra {{date}}{{#note}} ({{note}}){{/note}}.</span> {{/result.sources}}Thông số theo phiên bản trên trang hãng; phiên bản khác có thể khác (nhất là phanh ABS).</p>
+      <p><b>Giá lăn bánh ước tính</b> = giá đề xuất thấp nhất + thuế phí nhà nước khi đăng ký lần đầu. <b>Chưa gồm chênh lệch giá đại lý</b> (thường cao hơn giá đề xuất, nhất là xe hot).</p>
+      <ul>{{#feeRules}}<li>{{label}}: {{rule}} Nguồn: <a href="{{url}}" rel="noopener" target="_blank">{{src}}</a>, tra {{date}}.</li>{{/feeRules}}</ul>
+      <p><b>Tiền xăng:</b> 26 ngày/tháng, mức ăn xăng hãng công bố, giá xăng {{fuelPrice}}/lít ({{fuelNote}}). Chưa gồm nhớt, bảo dưỡng.</p>
+    </div>
     <div class="btn-row">
       <a class="btn btn--primary" href="{{result.costLink}}" data-r="cost-link">Tính thêm gửi xe, nhớt, bảo dưỡng →</a>
       <button class="btn btn--secondary" type="button" id="chia-se">Chép link so sánh</button>

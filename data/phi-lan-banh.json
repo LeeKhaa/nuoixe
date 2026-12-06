@@ -1,0 +1,25 @@
+{
+  "updated": "2026-12-06",
+  "note": "Thuế phí nhà nước khi đăng ký xe máy mới (đăng ký lần đầu). Giá lăn bánh trên web = giá đề xuất + các khoản dưới đây; chưa gồm chênh lệch giá đại lý.",
+  "truocBa": {
+    "rate": 0.02,
+    "label": "Lệ phí trước bạ",
+    "rule": "2% khi đăng ký lần đầu, áp dụng chung cả nước từ 01/07/2025 (Nghị định 175/2025/NĐ-CP sửa Nghị định 10/2022/NĐ-CP). Tính trên bảng giá tính lệ phí trước bạ của tỉnh, thành; web dùng giá đề xuất để ước tính.",
+    "source": { "name": "Báo Dân trí", "url": "https://dantri.com.vn/o-to-xe-may/nguoi-dung-lo-ngai-mat-them-chi-phi-dang-ky-o-to-xe-may-tu-112026-20251212170353326.htm", "accessed": "2026-12-06" }
+  },
+  "bienSo": {
+    "label": "Lệ phí đăng ký, cấp biển số",
+    "rule": "Thông tư 155/2025/TT-BTC, áp dụng từ 01/01/2026.",
+    "areas": {
+      "kv1": { "label": "Hà Nội, TP.HCM", "tiers": [ { "upTo": 15000000, "fee": 700000 }, { "upTo": 40000000, "fee": 1400000 }, { "upTo": null, "fee": 2800000 } ] },
+      "kv2": { "label": "Tỉnh, thành khác", "tiers": [ { "upTo": null, "fee": 105000 } ] }
+    },
+    "source": { "name": "VTV.vn", "url": "https://vtv8.vtv.vn/le-phi-dang-ky-cap-bien-so-xe-may-tu-1-1-2026-quy-dinh-moi-theo-thong-tu-155-2025-tt-btc-107260106091053936.htm", "accessed": "2026-12-06" }
+  },
+  "baoHiem": {
+    "fee": 66000,
+    "label": "Bảo hiểm trách nhiệm dân sự bắt buộc (1 năm)",
+    "rule": "Xe máy trên 50 cc: 60.000 đ/năm chưa VAT, 66.000 đ gồm VAT (Nghị định 67/2023/NĐ-CP).",
+    "source": { "name": "MoMo", "url": "https://www.momo.vn/blog/bao-hiem-xe-may-co-bat-buoc-khong-c116dt1038", "accessed": "2026-12-06" }
+  }
+}

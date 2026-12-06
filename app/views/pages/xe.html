@@ -43,6 +43,15 @@
         {{^stopped}}{{#priceNote}}<p class="t-small muted">{{priceNote}}</p>{{/priceNote}}{{/stopped}}
       </section>
 
+      <section class="xe-section" aria-labelledby="thong-so">
+        <h2 class="t-h2" id="thong-so">Thông số kỹ thuật</h2>
+        <div class="table-wrap"><table class="table">
+          <caption>Theo {{specSource.name}} (<a href="{{specSource.url}}" rel="noopener" target="_blank">trang sản phẩm</a>), tra {{specSource.date}}. Mục hãng không công bố thì không ghi.{{#specNote}} {{specNote}}.{{/specNote}}</caption>
+          <tbody>{{#facts}}<tr><th scope="row">{{label}}</th><td class="is-num">{{value}}</td></tr>{{/facts}}</tbody>
+        </table></div>
+        {{^stopped}}<p><a href="{{links.compare}}">So sánh thông số với xe khác →</a></p>{{/stopped}}
+      </section>
+
       <section class="xe-section" aria-labelledby="hoi-dap">
         <h2 class="t-h2" id="hoi-dap">Câu hỏi thường gặp</h2>
         <div class="accordion">

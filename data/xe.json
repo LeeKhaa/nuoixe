@@ -1,113 +1,662 @@
 {
-  "updated": "2026-12-05",
-  "note": "Số hãng công bố. Đơn vị: giá (đồng), ăn xăng (lít/100 km), bình xăng (lít), dung tích (cc). null = chưa có nguồn, không đoán. verified=false: đã tra qua kết quả tìm kiếm, chưa mở trang gốc đối chiếu.",
+  "updated": "2026-12-06",
+  "note": "Số hãng công bố. Đơn vị: giá (đồng), ăn xăng (lít/100 km), bình xăng (lít), dung tích (cc). null = chưa có nguồn, không đoán. verified=false: đã tra qua kết quả tìm kiếm, chưa mở trang gốc đối chiếu. specs: thông số kỹ thuật lấy từ trang sản phẩm chính thức của hãng (specs.source); null = hãng không công bố, không đoán. Công suất lưu kW như hãng ghi.",
   "models": [
     {
-      "slug": "wave-alpha-110", "brand": "Honda", "name": "Wave Alpha 110", "type": "xe-so", "status": "dang-ban", "years": null, "cc": null,
-      "fuel": { "l100": 1.72, "method": "cu" }, "tank": 3.7,
-      "price": { "min": 17960000, "max": 18840000 },
+      "slug": "wave-alpha-110",
+      "brand": "Honda",
+      "name": "Wave Alpha 110",
+      "type": "xe-so",
+      "status": "dang-ban",
+      "years": null,
+      "cc": 109.2,
+      "fuel": {
+        "l100": 1.72,
+        "method": "cu"
+      },
+      "tank": 3.7,
+      "price": {
+        "min": 17960000,
+        "max": 18840000
+      },
       "priceNote": "Xe dưới 125 cc: Honda đăng 2 cột giá theo VAT 8% và 10%; điều chỉnh giá áp dụng từ 01/07/2026.",
-      "sources": [{ "name": "Honda Việt Nam", "url": "https://www.honda.com.vn", "accessed": "2026-12-05" }], "verified": false
+      "sources": [
+        {
+          "name": "Honda Việt Nam – trang sản phẩm",
+          "url": "https://www.honda.com.vn/xe-may/san-pham/wave-alpha-110?category=1",
+          "accessed": "2026-12-06"
+        }
+      ],
+      "verified": true,
+      "specs": {
+        "power": {
+          "kw": 6.12,
+          "rpm": 7500
+        },
+        "torque": {
+          "nm": 8.44,
+          "rpm": 5500
+        },
+        "weight": {
+          "kg": 96,
+          "label": "Khối lượng bản thân"
+        },
+        "seatHeight": 770,
+        "trunk": null,
+        "brake": null,
+        "source": "https://www.honda.com.vn/xe-may/san-pham/wave-alpha-110?category=1"
+      }
     },
     {
-      "slug": "vision", "brand": "Honda", "name": "Vision", "type": "tay-ga", "status": "dang-ban", "years": null, "cc": null,
-      "fuel": { "l100": 1.82, "method": "cu" }, "tank": 4.8,
-      "price": { "min": 31510000, "max": 36810000 },
+      "slug": "vision",
+      "brand": "Honda",
+      "name": "Vision",
+      "type": "tay-ga",
+      "status": "dang-ban",
+      "years": null,
+      "cc": 109.5,
+      "fuel": {
+        "l100": 1.82,
+        "method": "cu"
+      },
+      "tank": 4.8,
+      "price": {
+        "min": 31510000,
+        "max": 36810000
+      },
       "priceNote": "Xe dưới 125 cc: Honda đăng 2 cột giá theo VAT 8% và 10%; điều chỉnh giá áp dụng từ 01/07/2026.",
-      "sources": [{ "name": "Honda Việt Nam", "url": "https://www.honda.com.vn", "accessed": "2026-12-05" }], "verified": false
-    },
-    {
-      "slug": "lead-125", "brand": "Honda", "name": "Lead 125", "type": "tay-ga", "status": "dang-ban", "years": null, "cc": null,
-      "fuel": { "l100": 2.16, "method": "cu" }, "tank": 6.0,
-      "price": { "min": 39750000, "max": 45840000 },
-      "sources": [{ "name": "Honda Việt Nam", "url": "https://www.honda.com.vn", "accessed": "2026-12-05" }], "verified": false
-    },
-    {
-      "slug": "air-blade-125", "brand": "Honda", "name": "Air Blade 125", "type": "tay-ga", "status": "dang-ban", "years": null, "cc": null,
-      "fuel": { "l100": 2.12, "method": "cu" }, "tank": 4.4,
-      "price": { "min": 42400000, "max": 48000000 },
-      "sources": [{ "name": "Honda Việt Nam", "url": "https://www.honda.com.vn", "accessed": "2026-12-05" }], "verified": false
-    },
-    {
-      "slug": "air-blade-160", "brand": "Honda", "name": "Air Blade 160", "type": "tay-ga", "status": "dang-ban", "years": null, "cc": 156.9,
-      "fuel": { "l100": 2.23, "method": "cu" }, "tank": 4.4,
-      "price": { "min": 57090000, "max": 58790000 },
-      "versions": [
-        { "name": "Tiêu chuẩn", "price": 57090000 },
-        { "name": "Đặc biệt", "price": 58290000 },
-        { "name": "Thể thao", "price": 58790000 }
-      ],
-      "sources": [{ "name": "Honda Việt Nam", "url": "https://www.honda.com.vn", "accessed": "2026-12-05" }], "verified": false
-    },
-    {
-      "slug": "vario-160", "brand": "Honda", "name": "Vario 160", "type": "tay-ga", "status": "dang-ban", "years": null, "cc": 156.9,
-      "fuel": { "l100": 2.20, "method": "cu" }, "tank": 5.5,
-      "price": { "min": 56690000, "max": 56690000 },
       "sources": [
-        { "name": "Honda Việt Nam", "url": "https://www.honda.com.vn", "accessed": "2026-12-05" },
-        { "name": "RideApart – Honda Vario 160 ra mắt (động cơ 156,9 cc)", "url": "https://www.rideapart.com/news/565184/honda-vario-160-scooter-launched/", "accessed": "2026-12-06" },
-        { "name": "ZigWheels – Thông số Honda Vario 160", "url": "https://zigwheels.my/new-motorcycles/honda/vario-160/specifications", "accessed": "2026-12-06" }
-      ], "verified": false
+        {
+          "name": "Honda Việt Nam – trang sản phẩm",
+          "url": "https://www.honda.com.vn/xe-may/san-pham/vision?category=2",
+          "accessed": "2026-12-06"
+        }
+      ],
+      "verified": true,
+      "specs": {
+        "power": {
+          "kw": 6.59,
+          "rpm": 7500
+        },
+        "torque": {
+          "nm": 9.29,
+          "rpm": 6000
+        },
+        "weight": {
+          "kg": 97,
+          "label": "Khối lượng bản thân"
+        },
+        "seatHeight": 785,
+        "trunk": null,
+        "brake": null,
+        "source": "https://www.honda.com.vn/xe-may/san-pham/vision?category=2",
+        "trunkNote": "Hãng ghi \"để vừa mũ bảo hiểm\", không ghi số lít"
+      }
     },
     {
-      "slug": "sh-mode-125", "brand": "Honda", "name": "SH Mode 125", "type": "tay-ga", "status": "dang-ban", "years": null, "cc": null,
-      "fuel": { "l100": 2.16, "method": "cu", "note": "Một phiên bản ghi 2,12 L/100 km." }, "tank": 5.6,
-      "price": { "min": 59680000, "max": 66360000 },
-      "sources": [{ "name": "Honda Việt Nam", "url": "https://www.honda.com.vn", "accessed": "2026-12-05" }], "verified": false
+      "slug": "lead-125",
+      "brand": "Honda",
+      "name": "Lead 125",
+      "type": "tay-ga",
+      "status": "dang-ban",
+      "years": null,
+      "cc": 124.8,
+      "fuel": {
+        "l100": 2.1,
+        "method": "cu"
+      },
+      "tank": 6.0,
+      "price": {
+        "min": 39750000,
+        "max": 45840000
+      },
+      "sources": [
+        {
+          "name": "Honda Việt Nam – trang sản phẩm",
+          "url": "https://www.honda.com.vn/xe-may/san-pham/lead-abs?category=2",
+          "accessed": "2026-12-06"
+        },
+        {
+          "name": "Honda Việt Nam – tin ra mắt 2026",
+          "url": "https://www.honda.com.vn/xe-may/tin-tuc/honda-viet-nam-chinh-thuc-gioi-thieu-sh160i125i-air-blade-160125-va-lead-abs-moi-2026-tai-su-kien-khai-pha-dau-an-doc-ban",
+          "accessed": "2026-12-06"
+        }
+      ],
+      "verified": true,
+      "specs": {
+        "power": {
+          "kw": 8.22,
+          "rpm": 8500
+        },
+        "torque": {
+          "nm": 11.7,
+          "rpm": 5250
+        },
+        "weight": {
+          "kg": 114,
+          "label": "Khối lượng bản thân"
+        },
+        "seatHeight": 760,
+        "trunk": {
+          "litres": 37,
+          "note": "trên 37 lít"
+        },
+        "brake": {
+          "text": "ABS bánh trước ở bản Đặc biệt",
+          "abs": "mot-so-ban"
+        },
+        "source": "https://www.honda.com.vn/xe-may/san-pham/lead-abs?category=2"
+      }
     },
     {
-      "slug": "winner-r", "brand": "Honda", "name": "Winner R", "type": "con-tay", "status": "dang-ban", "years": "09/2025–nay", "cc": null,
-      "fuel": { "l100": 2.59, "method": "udc", "note": "Honda đo theo phương pháp UDC (cách mới); đời trước Winner X ghi 1,98 theo cách cũ. Honda cho biết mức tiêu thụ thực tế không chênh nhiều." }, "tank": 4.5,
-      "price": { "min": 46360000, "max": 50760000 },
+      "slug": "air-blade-125",
+      "brand": "Honda",
+      "name": "Air Blade 125",
+      "type": "tay-ga",
+      "status": "dang-ban",
+      "years": null,
+      "cc": null,
+      "fuel": {
+        "l100": 2.12,
+        "method": "cu"
+      },
+      "tank": 4.4,
+      "price": {
+        "min": 42400000,
+        "max": 48000000
+      },
+      "sources": [
+        {
+          "name": "Honda Việt Nam – trang sản phẩm",
+          "url": "https://www.honda.com.vn/xe-may/san-pham/air-blade-160125?category=2",
+          "accessed": "2026-12-06"
+        },
+        {
+          "name": "Honda Việt Nam – tin ra mắt 2026",
+          "url": "https://www.honda.com.vn/xe-may/tin-tuc/honda-viet-nam-chinh-thuc-gioi-thieu-sh160i125i-air-blade-160125-va-lead-abs-moi-2026-tai-su-kien-khai-pha-dau-an-doc-ban",
+          "accessed": "2026-12-06"
+        }
+      ],
+      "verified": false,
+      "specs": {
+        "power": null,
+        "torque": null,
+        "weight": null,
+        "seatHeight": null,
+        "trunk": {
+          "litres": 23.2
+        },
+        "brake": {
+          "text": "ABS bánh trước ở bản Thể thao",
+          "abs": "mot-so-ban"
+        },
+        "source": "https://www.honda.com.vn/xe-may/san-pham/air-blade-160125?category=2",
+        "note": "Trang Honda chỉ đăng bảng thông số bản 160; thông số máy riêng bản 125 chưa có nguồn chính thức"
+      }
+    },
+    {
+      "slug": "air-blade-160",
+      "brand": "Honda",
+      "name": "Air Blade 160",
+      "type": "tay-ga",
+      "status": "dang-ban",
+      "years": null,
+      "cc": 156.9,
+      "fuel": {
+        "l100": 2.23,
+        "method": "cu"
+      },
+      "tank": 4.4,
+      "price": {
+        "min": 57090000,
+        "max": 58790000
+      },
       "versions": [
-        { "name": "Tiêu chuẩn", "price": 46360000 },
-        { "name": "Đặc biệt", "price": 50260000 },
-        { "name": "Thể thao", "price": 50760000 }
+        {
+          "name": "Tiêu chuẩn",
+          "price": 57090000
+        },
+        {
+          "name": "Đặc biệt",
+          "price": 58290000
+        },
+        {
+          "name": "Thể thao",
+          "price": 58790000
+        }
       ],
       "sources": [
-        { "name": "Honda Việt Nam – Winner R", "url": "https://www.honda.com.vn/xe-may/san-pham/winner-r?category=3", "accessed": "2026-12-05" },
-        { "name": "VnExpress – Honda Winner R thế hệ mới", "url": "https://vnexpress.net/honda-winner-r-the-he-moi-bo-giap-moi-cho-trai-tim-cu-4939134.html", "accessed": "2026-12-05" }
-      ], "verified": false
+        {
+          "name": "Honda Việt Nam – trang sản phẩm",
+          "url": "https://www.honda.com.vn/xe-may/san-pham/air-blade-160125?category=2",
+          "accessed": "2026-12-06"
+        },
+        {
+          "name": "Honda Việt Nam – tin ra mắt 2026",
+          "url": "https://www.honda.com.vn/xe-may/tin-tuc/honda-viet-nam-chinh-thuc-gioi-thieu-sh160i125i-air-blade-160125-va-lead-abs-moi-2026-tai-su-kien-khai-pha-dau-an-doc-ban",
+          "accessed": "2026-12-06"
+        }
+      ],
+      "verified": true,
+      "specs": {
+        "power": {
+          "kw": 11.2,
+          "rpm": 8000
+        },
+        "torque": {
+          "nm": 14.8,
+          "rpm": 6000
+        },
+        "weight": {
+          "kg": 113,
+          "label": "Khối lượng bản thân"
+        },
+        "seatHeight": 775,
+        "trunk": {
+          "litres": 23.2
+        },
+        "brake": {
+          "text": "ABS bánh trước",
+          "abs": "co"
+        },
+        "source": "https://www.honda.com.vn/xe-may/san-pham/air-blade-160125?category=2"
+      }
     },
     {
-      "slug": "winner-x", "brand": "Honda", "name": "Winner X", "type": "con-tay", "status": "ngung-ban", "years": "2019–2025", "cc": 149.1,
-      "fuel": { "l100": 1.98, "method": "cu" }, "tank": 4.5,
-      "price": { "min": 46160000, "max": 50560000 },
+      "slug": "vario-160",
+      "brand": "Honda",
+      "name": "Vario 160",
+      "type": "tay-ga",
+      "status": "dang-ban",
+      "years": null,
+      "cc": 156.9,
+      "fuel": {
+        "l100": 2.2,
+        "method": "cu"
+      },
+      "tank": 5.5,
+      "price": {
+        "min": 56690000,
+        "max": 56690000
+      },
+      "sources": [
+        {
+          "name": "Honda Việt Nam – trang sản phẩm",
+          "url": "https://www.honda.com.vn/xe-may/san-pham/vario-160?category=2",
+          "accessed": "2026-12-06"
+        },
+        {
+          "name": "RideApart – Honda Vario 160 ra mắt (động cơ 156,9 cc)",
+          "url": "https://www.rideapart.com/news/565184/honda-vario-160-scooter-launched/",
+          "accessed": "2026-12-06"
+        },
+        {
+          "name": "ZigWheels – Thông số Honda Vario 160",
+          "url": "https://zigwheels.my/new-motorcycles/honda/vario-160/specifications",
+          "accessed": "2026-12-06"
+        }
+      ],
+      "verified": true,
+      "specs": {
+        "power": {
+          "kw": 11.3,
+          "rpm": 8500
+        },
+        "torque": {
+          "nm": 14.1,
+          "rpm": 6500
+        },
+        "weight": {
+          "kg": 118,
+          "label": "Khối lượng bản thân"
+        },
+        "seatHeight": 778,
+        "trunk": {
+          "litres": 17.9
+        },
+        "brake": {
+          "text": "ABS bánh trước",
+          "abs": "co"
+        },
+        "source": "https://www.honda.com.vn/xe-may/san-pham/vario-160?category=2"
+      }
+    },
+    {
+      "slug": "sh-mode-125",
+      "brand": "Honda",
+      "name": "SH Mode 125",
+      "type": "tay-ga",
+      "status": "dang-ban",
+      "years": null,
+      "cc": 124.8,
+      "fuel": {
+        "l100": 2.16,
+        "method": "cu",
+        "note": "Một phiên bản ghi 2,12 L/100 km."
+      },
+      "tank": 5.6,
+      "price": {
+        "min": 59680000,
+        "max": 66360000
+      },
+      "sources": [
+        {
+          "name": "Honda Việt Nam – trang sản phẩm",
+          "url": "https://www.honda.com.vn/xe-may/san-pham/sh-mode-125?category=2",
+          "accessed": "2026-12-06"
+        }
+      ],
+      "verified": true,
+      "specs": {
+        "power": {
+          "kw": 8.2,
+          "rpm": 8500
+        },
+        "torque": {
+          "nm": 11.7,
+          "rpm": 5000
+        },
+        "weight": {
+          "kg": 116,
+          "label": "Khối lượng bản thân"
+        },
+        "seatHeight": 765,
+        "trunk": {
+          "litres": 18.5
+        },
+        "brake": {
+          "text": "ABS bánh trước (hãng ghi chú: không phải mọi phiên bản)",
+          "abs": "mot-so-ban"
+        },
+        "source": "https://www.honda.com.vn/xe-may/san-pham/sh-mode-125?category=2"
+      }
+    },
+    {
+      "slug": "winner-r",
+      "brand": "Honda",
+      "name": "Winner R",
+      "type": "con-tay",
+      "status": "dang-ban",
+      "years": "09/2025–nay",
+      "cc": 149.2,
+      "fuel": {
+        "l100": 2.59,
+        "method": "udc",
+        "note": "Honda đo theo phương pháp UDC (cách mới); đời trước Winner X ghi 1,98 theo cách cũ. Honda cho biết mức tiêu thụ thực tế không chênh nhiều."
+      },
+      "tank": 4.5,
+      "price": {
+        "min": 46360000,
+        "max": 50760000
+      },
       "versions": [
-        { "name": "Tiêu chuẩn", "price": 46160000 },
-        { "name": "Đặc biệt", "price": 50060000 },
-        { "name": "Thể thao", "price": 50560000 }
+        {
+          "name": "Tiêu chuẩn",
+          "price": 46360000
+        },
+        {
+          "name": "Đặc biệt",
+          "price": 50260000
+        },
+        {
+          "name": "Thể thao",
+          "price": 50760000
+        }
+      ],
+      "sources": [
+        {
+          "name": "Honda Việt Nam – trang sản phẩm",
+          "url": "https://www.honda.com.vn/xe-may/san-pham/winner-r?category=3",
+          "accessed": "2026-12-06"
+        },
+        {
+          "name": "VnExpress – Honda Winner R thế hệ mới",
+          "url": "https://vnexpress.net/honda-winner-r-the-he-moi-bo-giap-moi-cho-trai-tim-cu-4939134.html",
+          "accessed": "2026-12-05"
+        }
+      ],
+      "verified": true,
+      "specs": {
+        "power": {
+          "kw": 11.5,
+          "rpm": 9000
+        },
+        "torque": {
+          "nm": 13.5,
+          "rpm": 7000
+        },
+        "weight": {
+          "kg": 124,
+          "label": "Khối lượng bản thân"
+        },
+        "seatHeight": 795,
+        "trunk": null,
+        "brake": {
+          "text": "ABS bánh trước ở bản Thể thao và Đặc biệt",
+          "abs": "mot-so-ban"
+        },
+        "source": "https://www.honda.com.vn/xe-may/san-pham/winner-r?category=3"
+      }
+    },
+    {
+      "slug": "winner-x",
+      "brand": "Honda",
+      "name": "Winner X",
+      "type": "con-tay",
+      "status": "ngung-ban",
+      "years": "2019–2025",
+      "cc": 149.1,
+      "fuel": {
+        "l100": 1.98,
+        "method": "cu"
+      },
+      "tank": 4.5,
+      "price": {
+        "min": 46160000,
+        "max": 50560000
+      },
+      "versions": [
+        {
+          "name": "Tiêu chuẩn",
+          "price": 46160000
+        },
+        {
+          "name": "Đặc biệt",
+          "price": 50060000
+        },
+        {
+          "name": "Thể thao",
+          "price": 50560000
+        }
       ],
       "priceNote": "Giá hãng đề xuất lúc còn bán (bản nâng cấp gần nhất). Lúc ra mắt 2019: 46 / 49 / 49,5 triệu. Đã được Winner R thay thế từ 09/2025.",
       "sources": [
-        { "name": "VnExpress – Honda Winner X bản nâng cấp giá từ 46,2 triệu", "url": "https://vnexpress.net/honda-winner-x-ban-nang-cap-gia-tu-46-2-trieu-dong-4686894.html", "accessed": "2026-12-05" },
-        { "name": "VnExpress – Winner X mới nâng cấp tiện nghi", "url": "https://vnexpress.net/honda-winner-x-moi-nang-cap-tien-nghi-gia-tu-46-trieu-dong-4407014.html", "accessed": "2026-12-05" },
-        { "name": "Chợ Tốt – Thông số Winner X", "url": "https://xe.chotot.com/kinh-nghiem/thong-so-xe-winner-x.html", "accessed": "2026-12-05" }
-      ], "verified": false
+        {
+          "name": "VnExpress – Honda Winner X bản nâng cấp giá từ 46,2 triệu",
+          "url": "https://vnexpress.net/honda-winner-x-ban-nang-cap-gia-tu-46-2-trieu-dong-4686894.html",
+          "accessed": "2026-12-05"
+        },
+        {
+          "name": "VnExpress – Winner X mới nâng cấp tiện nghi",
+          "url": "https://vnexpress.net/honda-winner-x-moi-nang-cap-tien-nghi-gia-tu-46-trieu-dong-4407014.html",
+          "accessed": "2026-12-05"
+        },
+        {
+          "name": "Chợ Tốt – Thông số Winner X",
+          "url": "https://xe.chotot.com/kinh-nghiem/thong-so-xe-winner-x.html",
+          "accessed": "2026-12-05"
+        }
+      ],
+      "verified": false
     },
     {
-      "slug": "winner-150", "brand": "Honda", "name": "Winner 150", "type": "con-tay", "status": "ngung-ban", "years": "04/2016–2019", "cc": null,
-      "fuel": null, "tank": null, "price": null,
+      "slug": "winner-150",
+      "brand": "Honda",
+      "name": "Winner 150",
+      "type": "con-tay",
+      "status": "ngung-ban",
+      "years": "04/2016–2019",
+      "cc": null,
+      "fuel": null,
+      "tank": null,
+      "price": null,
       "priceNote": "Chưa có nguồn chính thức cho giá, mức ăn xăng, bình xăng của đời này.",
-      "sources": [{ "name": "Wikipedia – Honda Winner", "url": "https://en.wikipedia.org/wiki/Honda_Winner", "accessed": "2026-12-05" }], "verified": false
+      "sources": [
+        {
+          "name": "Wikipedia – Honda Winner",
+          "url": "https://en.wikipedia.org/wiki/Honda_Winner",
+          "accessed": "2026-12-05"
+        }
+      ],
+      "verified": false
     },
     {
-      "slug": "exciter-155-vva", "brand": "Yamaha", "name": "Exciter 155 VVA", "type": "con-tay", "status": "dang-ban", "years": null, "cc": null,
-      "fuel": { "l100": 2.07, "method": "cu", "note": "Bản cao cấp ghi 2,09 L/100 km." }, "tank": 5.4,
-      "price": { "min": 48200000, "max": 60900000 },
-      "sources": [{ "name": "Yamaha Motor Việt Nam", "url": "https://yamaha-motor.com.vn", "accessed": "2026-12-05" }], "verified": false
+      "slug": "exciter-155-vva",
+      "brand": "Yamaha",
+      "name": "Exciter 155 VVA",
+      "type": "con-tay",
+      "status": "dang-ban",
+      "years": null,
+      "cc": 155.1,
+      "fuel": {
+        "l100": 2.07,
+        "method": "cu",
+        "note": "Bản cao cấp ghi 2,09 L/100 km."
+      },
+      "tank": 5.4,
+      "price": {
+        "min": 48200000,
+        "max": 60900000
+      },
+      "sources": [
+        {
+          "name": "Yamaha Motor Việt Nam – trang sản phẩm",
+          "url": "https://yamaha-motor.com.vn/xe/exciter-155-vva-phien-ban-tieu-chuan-mau-moi-b5vj/",
+          "accessed": "2026-12-06"
+        }
+      ],
+      "verified": true,
+      "specs": {
+        "power": {
+          "kw": 13.2,
+          "rpm": 9500
+        },
+        "torque": {
+          "nm": 14.4,
+          "rpm": 8000
+        },
+        "weight": {
+          "kg": 119,
+          "label": "Trọng lượng ướt"
+        },
+        "seatHeight": 795,
+        "trunk": null,
+        "brake": {
+          "text": "Đĩa trước, đĩa sau, không ABS (bản Tiêu chuẩn)",
+          "abs": "khong"
+        },
+        "source": "https://yamaha-motor.com.vn/xe/exciter-155-vva-phien-ban-tieu-chuan-mau-moi-b5vj/"
+      }
     },
     {
-      "slug": "nvx-155-vva", "brand": "Yamaha", "name": "NVX 155 VVA", "type": "tay-ga", "status": "dang-ban", "years": null, "cc": null,
-      "fuel": { "l100": 2.19, "method": "cu" }, "tank": 5.5,
-      "price": { "min": 55300000, "max": 69000000 },
-      "sources": [{ "name": "Yamaha Motor Việt Nam", "url": "https://yamaha-motor.com.vn", "accessed": "2026-12-05" }], "verified": false
+      "slug": "nvx-155-vva",
+      "brand": "Yamaha",
+      "name": "NVX 155 VVA",
+      "type": "tay-ga",
+      "status": "dang-ban",
+      "years": null,
+      "cc": 155.1,
+      "fuel": {
+        "l100": 2.21,
+        "method": "cu"
+      },
+      "tank": 5.5,
+      "price": {
+        "min": 55300000,
+        "max": 69000000
+      },
+      "sources": [
+        {
+          "name": "Yamaha Motor Việt Nam – trang sản phẩm",
+          "url": "https://yamaha-motor.com.vn/xe/nvx-155-phien-ban-gp-2025-d111-2/",
+          "accessed": "2026-12-06"
+        }
+      ],
+      "verified": true,
+      "specs": {
+        "power": {
+          "kw": 11.3,
+          "rpm": 8000
+        },
+        "torque": {
+          "nm": 14.2,
+          "rpm": 6500
+        },
+        "weight": {
+          "kg": 131,
+          "label": "Trọng lượng"
+        },
+        "seatHeight": 790,
+        "trunk": {
+          "litres": 25,
+          "note": "lên tới 25 lít"
+        },
+        "brake": {
+          "text": "ABS bánh trước, đĩa sau (bản GP)",
+          "abs": "co"
+        },
+        "source": "https://yamaha-motor.com.vn/xe/nvx-155-phien-ban-gp-2025-d111-2/"
+      }
     },
     {
-      "slug": "janus-125", "brand": "Yamaha", "name": "Janus 125", "type": "tay-ga", "status": "dang-ban", "years": null, "cc": null,
-      "fuel": { "l100": 1.98, "method": "cu", "note": "Bài viết của hãng có chỗ ghi 1,88 L/100 km." }, "tank": 4.2,
-      "price": { "min": 29150000, "max": 33380000 },
-      "sources": [{ "name": "Yamaha Motor Việt Nam", "url": "https://yamaha-motor.com.vn", "accessed": "2026-12-05" }], "verified": false
+      "slug": "janus-125",
+      "brand": "Yamaha",
+      "name": "Janus 125",
+      "type": "tay-ga",
+      "status": "dang-ban",
+      "years": null,
+      "cc": 124.9,
+      "fuel": {
+        "l100": 1.98,
+        "method": "cu",
+        "note": "Bài viết của hãng có chỗ ghi 1,88 L/100 km."
+      },
+      "tank": 4.2,
+      "price": {
+        "min": 29150000,
+        "max": 33380000
+      },
+      "sources": [
+        {
+          "name": "Yamaha Motor Việt Nam – trang sản phẩm",
+          "url": "https://yamaha-motor.com.vn/xe/janus-phien-ban-dac-biet-mau-moi-2025-bj7x-2/",
+          "accessed": "2026-12-06"
+        }
+      ],
+      "verified": true,
+      "specs": {
+        "power": {
+          "kw": 7.0,
+          "rpm": 8000
+        },
+        "torque": {
+          "nm": 9.6,
+          "rpm": 5500
+        },
+        "weight": {
+          "kg": 99,
+          "label": "Trọng lượng"
+        },
+        "seatHeight": 770,
+        "trunk": {
+          "litres": 15.3
+        },
+        "brake": {
+          "text": "Đĩa trước, tang trống sau, không ABS (bản Đặc biệt)",
+          "abs": "khong"
+        },
+        "source": "https://yamaha-motor.com.vn/xe/janus-phien-ban-dac-biet-mau-moi-2025-bj7x-2/"
+      }
     }
   ]
 }

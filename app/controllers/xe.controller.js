@@ -5,6 +5,7 @@ import { monthly } from '../models/chiphi.model.js';
 import { plan } from '../models/tragop.model.js';
 import { formatSo, formatVND, formatTr, formatTrRange } from '../models/so.js';
 import { meta, formatDate } from './shared.js';
+import { power, torque, trunk } from '../models/sosanh.model.js';
 
 const xang = ron95();
 const DAYS = 26;
@@ -25,6 +26,13 @@ export function facts(m) {
     { label: 'Dung tích bình xăng', value: `${formatSo(m.tank, 1)} lít` },
     { label: 'Một bình đầy đi được', value: `${formatSo(m.tank * m.kmPerLitre)} km`, derived: true },
     m.cc ? { label: 'Dung tích xi lanh', value: `${formatSo(m.cc, 1)} cc` } : null,
+    // Thông số trên trang sản phẩm của hãng (thiếu thì bỏ dòng, không đoán)
+    m.specs?.power ? { label: 'Công suất tối đa', value: power(m.specs.power) } : null,
+    m.specs?.torque ? { label: 'Mô-men xoắn cực đại', value: torque(m.specs.torque) } : null,
+    m.specs?.brake ? { label: 'Phanh', value: m.specs.brake.text } : null,
+    m.specs?.seatHeight ? { label: 'Chiều cao yên', value: `${formatSo(m.specs.seatHeight)} mm` } : null,
+    m.specs?.weight ? { label: m.specs.weight.label, value: `${formatSo(m.specs.weight.kg)} kg` } : null,
+    m.specs?.trunk ? { label: 'Cốp dưới yên', value: trunk(m.specs) } : null,
   ];
   return list.filter(Boolean);
 }
@@ -115,6 +123,9 @@ export function detail(slug) {
       peers: peers.map((p) => peerView(m, p)),
       faq: fq,
       sources,
+      facts: facts(m).filter((f) => !f.label.startsWith('Giá')),
+      specSource: (() => { const x = m.sources.find((y) => y.url === m.specs?.source) || m.sources[0]; return { name: x.name.replace(/ – .*/, ''), url: x.url, date: formatDate(x.accessed) }; })(),
+      specNote: m.specs?.note || '',
     },
   };
 }
