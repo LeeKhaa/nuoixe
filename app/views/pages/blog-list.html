@@ -1,0 +1,28 @@
+<div class="container blog-page">
+  <div class="xe-page__head">
+    {{> partials/breadcrumb}}
+    <h1 class="t-h1">Blog: tiền nuôi xe, trả góp, chọn xe</h1>
+    <p class="t-body-lg muted xe-page__lead">Bài ngắn, có số, có nguồn. Bài do AI soạn nháp; mọi con số trong bài được tính tự động bằng công cụ của Nuôi Xe, không gõ tay.</p>
+  </div>
+
+  {{#featured}}
+  <div class="grid-12 blog-top">
+    <a class="blog-featured" href="{{href}}">
+      <span class="badge badge--primary">{{category}}</span>
+      <span class="t-h2">{{title}}</span>
+      <span class="blog-featured__desc">{{description}}</span>
+      <span class="t-small blog-featured__meta">{{date}} · {{meta}}</span>
+    </a>
+    <div class="blog-side">
+      {{#side}}<a class="blog-side__item" href="{{href}}"><span class="t-caption muted">{{meta}}</span><span class="blog-side__title">{{title}}</span></a>{{/side}}
+    </div>
+  </div>
+  {{/featured}}
+
+  <section class="blog-all" aria-labelledby="tat-ca">
+    <h2 class="t-h2" id="tat-ca">Tất cả bài</h2>
+    <div class="blog-grid">
+      {{#posts}}<a class="tool-card blog-card" href="{{href}}"><span class="badge badge--primary">{{category}}</span><span class="tool-card__title">{{title}}</span><span class="tool-card__desc t-small">{{description}}</span><span class="t-caption muted blog-card__meta">{{date}} · {{meta}}</span></a>{{/posts}}
+    </div>
+  </section>
+</div>

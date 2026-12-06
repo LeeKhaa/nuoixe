@@ -5,6 +5,8 @@ import * as tragop from './controllers/tragop.controller.js';
 import * as xeCtrl from './controllers/xe.controller.js';
 import * as xe from './models/xe.model.js';
 import * as legal from './controllers/legal.controller.js';
+import * as blogCtrl from './controllers/blog.controller.js';
+import * as blog from './models/blog.model.js';
 
 export const routes = [
   { path: '/', handler: page.home },
@@ -13,6 +15,8 @@ export const routes = [
   { path: '/xe', handler: xeCtrl.list },
   // Mỗi xe đủ dữ liệu một trang /xe/[ma]
   ...xe.withPage().map((m) => ({ path: `/xe/${m.slug}`, handler: () => xeCtrl.detail(m.slug) })),
+  { path: '/blog', handler: blogCtrl.list },
+  ...blog.all().map((p) => ({ path: `/blog/${p.slug}`, handler: () => blogCtrl.post(p.slug) })),
   { path: '/gioi-thieu', handler: legal.gioiThieu },
   { path: '/lien-he', handler: legal.lienHe },
   { path: '/chinh-sach-bao-mat', handler: legal.baoMat },

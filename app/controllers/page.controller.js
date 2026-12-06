@@ -5,6 +5,7 @@ import * as xe from '../models/xe.model.js';
 import { monthly } from '../models/chiphi.model.js';
 import { formatSo, formatVND, formatTr } from '../models/so.js';
 import { meta } from './shared.js';
+import * as blog from '../models/blog.model.js';
 import { site } from '../config.js';
 
 const xang = JSON.parse(fs.readFileSync(new URL('../../data/xang.json', import.meta.url), 'utf8')).ron95;
@@ -41,6 +42,7 @@ export function home() {
         l100: formatSo(m.fuel.l100, 2), fuel: formatVND(fuel30(m).total),
       })),
       fuelPrice: formatVND(xang.price),
+      posts: blog.all().slice(0, 3).map((p) => ({ href: `/blog/${p.slug}`, title: p.title, meta: `${p.categoryLabel} · ${p.minutes} phút đọc` })),
     },
   };
 }

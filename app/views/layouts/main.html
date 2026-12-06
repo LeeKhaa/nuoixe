@@ -8,7 +8,8 @@
   {{#noindex}}<meta name="robots" content="noindex">{{/noindex}}
   {{^noindex}}<link rel="canonical" href="{{canonical}}">{{/noindex}}
   {{#site.googleVerification}}<meta name="google-site-verification" content="{{site.googleVerification}}">{{/site.googleVerification}}
-  <meta property="og:type" content="website">
+  <meta property="og:type" content="{{#ogType}}{{ogType}}{{/ogType}}{{^ogType}}website{{/ogType}}">
+  <link rel="alternate" type="application/rss+xml" title="{{site.name}} – Blog" href="/rss.xml">
   <meta property="og:site_name" content="{{site.name}}">
   <meta property="og:title" content="{{pageTitle}}">
   <meta property="og:description" content="{{description}}">

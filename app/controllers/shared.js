@@ -10,6 +10,7 @@ export const NAV = [
   { label: 'Xe máy', href: '/xe' },
   { label: 'Chi phí nuôi xe', href: '/chi-phi-nuoi-xe' },
   { label: 'Trả góp', href: '/tra-gop-xe-may' },
+  { label: 'Blog', href: '/blog' },
 ];
 
 // crumbs: [{ name, path }] từ cấp trên xuống trang hiện tại (không gồm Trang chủ).

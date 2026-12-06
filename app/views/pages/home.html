@@ -59,3 +59,17 @@
     </ul>
   </div>
 </section>
+
+{{#posts.length}}
+<section class="section home-cars">
+  <div class="container">
+    <div class="home-cars__head">
+      <div class="page-head"><h2 class="t-h2">Bài mới</h2><p>Bài ngắn, có số, có nguồn.</p></div>
+      <a class="btn btn--ghost" href="/blog">Tất cả bài →</a>
+    </div>
+    <div class="blog-grid">
+      {{#posts}}<a class="blog-side__item" href="{{href}}"><span class="t-caption muted">{{meta}}</span><span class="blog-side__title">{{title}}</span></a>{{/posts}}
+    </div>
+  </div>
+</section>
+{{/posts.length}}

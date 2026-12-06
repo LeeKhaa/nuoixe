@@ -202,3 +202,37 @@ test('trang pháp lý có trong chân trang; font lưu tại chỗ, không gọi
   }
   assert.match(read('/dieu-khoan/index.html'), /id="lien-ket-tiep-thi"/);
 });
+
+// ---------- GĐ6: Blog ----------
+test('4 bài blog có trang, có trong sitemap và RSS; không còn {{ }} chưa điền', async () => {
+  const blog = await import('../app/models/blog.model.js');
+  const posts = blog.all();
+  assert.ok(posts.length >= 4, `cần ≥ 4 bài, có ${posts.length}`);
+  const xml = read('/sitemap.xml');
+  const rssXml = read('/rss.xml');
+  for (const p of posts) {
+    const html = read(`/blog/${p.slug}/index.html`);
+    assert.ok(!html.includes('{{'), p.slug);
+    assert.ok(xml.includes(`<loc>${site.url}/blog/${p.slug}</loc>`), p.slug);
+    assert.ok(rssXml.includes(`<link>${site.url}/blog/${p.slug}</link>`), p.slug);
+    const ld = [...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].flatMap((x) => JSON.parse(x[1]));
+    assert.ok(ld.some((x) => x['@type'] === 'BlogPosting'), p.slug);
+    assert.ok(p.toc.length >= 2, `${p.slug}: mục lục`);
+    for (const t of p.toc) assert.match(html, new RegExp(`<h2 id="${t.id}">`), `${p.slug}#${t.id}`);
+  }
+  assert.match(read('/blog/index.html'), /href="\/blog\/lai-phang-va-lai-giam-dan"/);
+});
+
+test('số trong bài lãi phẳng khớp model trả góp', () => {
+  const html = read('/blog/lai-phang-va-lai-giam-dan/index.html');
+  for (const n of ['3.929.695', '7.193.340', '3.663.808', '4.002.691', '31,7%', '2,64%', '7.919.805']) assert.ok(html.includes(n), n);
+  const zero = read('/blog/tra-gop-0-phan-tram-co-that-khong/index.html');
+  for (const n of ['2.178.150', '10,4%', '1.824.541', '1.998.150']) assert.ok(zero.includes(n), n);
+  assert.ok(read('/blog/cach-tinh-tien-xang-di-lam/index.html').includes('260.000'));
+});
+
+test('bài có khóa số lạ thì build báo lỗi', async () => {
+  const { fill } = await import('../app/models/blog.numbers.js');
+  assert.throws(() => fill('Giá {{khong-co}}', {}, 'x.md'), /khong-co/);
+  assert.equal(fill('A {{ a.b }}', { 'a.b': '1' }), 'A 1');
+});

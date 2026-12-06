@@ -1,0 +1,37 @@
+<div class="container blog-page">
+  <div class="grid-12 post-layout">
+    <article class="post">
+      {{> partials/breadcrumb}}
+      <span class="badge badge--primary post__badge">{{post.categoryLabel}}</span>
+      <h1 class="t-h1">{{post.title}}</h1>
+      <p class="t-small muted post__meta">{{post.dateText}}{{#post.updatedText}} · cập nhật {{post.updatedText}}{{/post.updatedText}} · {{post.minutes}} phút đọc · AI soạn nháp, số liệu tính tự động bằng công cụ Nuôi Xe</p>
+      {{#post.summary}}<div class="alert alert--info"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7h.01"/></svg><p><span class="alert__title">Trả lời ngắn:</span> {{post.summary}}</p></div>{{/post.summary}}
+      <div class="post__body">{{{post.html}}}</div>
+
+      {{#post.tool}}<a class="tool-card tool-card--featured post__cta" href="{{href}}"><span class="post__cta-text"><span class="t-label">Tính thử ngay</span><span class="tool-card__title">{{title}}</span><span class="tool-card__desc">{{desc}}</span></span><span class="tool-card__cta">Mở công cụ →</span></a>{{/post.tool}}
+
+      {{#post.faq.length}}
+      <section aria-labelledby="hoi-dap">
+        <h2 class="t-h2" id="hoi-dap">Câu hỏi thường gặp</h2>
+        <div class="accordion">{{#post.faq}}<details class="accordion__item"><summary>{{q}}</summary><div class="accordion__body"><p>{{a}}</p></div></details>{{/post.faq}}</div>
+      </section>
+      {{/post.faq.length}}
+
+      {{#cars.length}}<p class="t-small muted">Xe nhắc tới trong bài: {{#cars}}<a href="{{href}}">{{name}}</a> {{/cars}}</p>{{/cars.length}}
+
+      {{#related.length}}
+      <section class="post__related" aria-labelledby="bai-lien-quan">
+        <h2 class="t-h3" id="bai-lien-quan">Bài liên quan</h2>
+        {{#related}}<a class="blog-side__item" href="{{href}}"><span class="t-caption muted">{{meta}}</span><span class="blog-side__title">{{title}}</span></a>{{/related}}
+      </section>
+      {{/related.length}}
+    </article>
+
+    {{#post.toc.length}}
+    <aside class="post-toc">
+      <p class="t-label">Trong bài</p>
+      <nav aria-label="Mục lục">{{#post.toc}}<a href="#{{id}}">{{title}}</a>{{/post.toc}}</nav>
+    </aside>
+    {{/post.toc.length}}
+  </div>
+</div>
