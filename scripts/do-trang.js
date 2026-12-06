@@ -28,8 +28,9 @@ if (mode === 'links') {
   const links = [...new Set([...r.body.matchAll(/href="([^"#]+)"/g)].map((m) => new URL(m[1], r.url).href))];
   console.log(links.filter((l) => !arg || l.includes(arg)).join('\n'));
 } else {
-  const text = toText(r.body);
+  const text = toText(r.body).replace(/&([a-z]+);/gi, (m, n) => ({ ocirc: "ô", acirc: "â", ecirc: "ê", aacute: "á", agrave: "à", iacute: "í", oacute: "ó", ograve: "ò", uacute: "ú", ugrave: "ù", eacute: "é", egrave: "è", otilde: "õ", atilde: "ã", igrave: "ì", yacute: "ý", ndash: "–", quot: "\"" })[n] || m);
   if (!arg) console.log(text.slice(0, 12000));
+  else if (arg === "*") console.log(text.split("\n").filter((l) => l.length > 200).join("\n"));
   else {
     const i = text.search(new RegExp(arg, 'i'));
     console.log(i < 0 ? `(không thấy "${arg}") ${text.slice(0, 1500)}` : text.slice(Math.max(0, i - 200), i + 6000));
