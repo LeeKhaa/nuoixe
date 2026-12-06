@@ -102,7 +102,7 @@ Không ghi `reviewed`. Chỉ người dùng duyệt mới được thêm.
 
 1. Tạo nhánh `nhap/<slug>` từ main, commit "Bài nháp: <title>" (gồm cả `data/so-lieu-blog.json` nếu có số mới), đẩy lên và mở Pull Request vào main.
 2. Gửi người dùng:
-   - link xem trước Cloudflare của nhánh, thêm `/blog/<slug>`;
+   - link xem trước (Cloudflare tự dựng sau khoảng 2 phút, kiểm tra check "Workers Builds: nuoixe" của commit đã thành công): `https://nhap-<slug>-nuoixe.dieuphoixe.workers.dev/blog/<slug>`;
    - title, description (đã điền số), từ khóa chính và phụ;
    - danh sách số đã dùng và nguồn của từng số, **đánh dấu riêng số mới research** (kèm link và đoạn trích) để người dùng liếc qua khi duyệt;
    - chỗ nào bạn chưa chắc, cần người dùng xem kỹ.
