@@ -104,7 +104,7 @@ Nguyên tắc: **AI là lớp phụ**. AI lỗi hoặc hết hạn mức miễn 
 - [x] Đổi bất kỳ ô nào, kết quả cập nhật ngay, không cần bấm.
 - [x] Ô trống / số âm / chữ → báo lỗi tại ô, không ra NaN.
 - [x] Link chia sẻ mở ra đúng các số đã nhập.
-- [ ] Dùng tốt trên màn 360px (✓ không tràn ngang); điểm Lighthouse Performance ≥ 90 trên di động (chưa đo, đo khi đã lên Cloudflare).
+- [x] Dùng tốt trên màn 360px (✓ không tràn ngang); điểm Lighthouse Performance ≥ 90 trên di động (đo 06/12/2026 trang /chi-phi-nuoi-xe: 100 cả 4 mục).
 
 ### F2 — Trả góp (`/tra-gop-xe-may`)
 
