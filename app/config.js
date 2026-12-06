@@ -10,7 +10,7 @@ export const site = {
   // Nơi báo số sai công khai (cần tài khoản GitHub)
   issuesUrl: 'https://github.com/LeeKhaa/nuoixe/issues',
   // Mã Cloudflare Web Analytics (dashboard → Analytics & Logs → Web Analytics). null = chưa gắn.
-  analyticsToken: null,
+  analyticsToken: '682c25d533764016ae9f6056eb301ff7',
   // Mã xác minh Google Search Console (thẻ HTML, chỉ phần content). null = chưa gắn.
   googleVerification: 'KelbmGX_2E4iDV-EyGPRjW86ryfLUATaFq3SFer7c0Y',
 };
