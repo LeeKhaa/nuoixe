@@ -1,4 +1,56 @@
 {
   "note": "Số liệu do người hoặc Claude research để dùng trong bài blog, ghi trong bài dạng {{sl.<key>}}. Mỗi số phải có nguồn https, đoạn trích nguyên văn chứa số đó và ngày tra. Không có nguồn đạt chuẩn thì không thêm.",
-  "items": []
+  "items": [
+    {
+      "key": "gui-xe-thang-hn",
+      "value": 200000,
+      "unit": "đ",
+      "note": "Giá trông giữ xe máy theo tháng trên lòng đường, hè phố (điểm đầu tư bằng ngân sách) tại các tuyến phố trong Vành đai I Hà Nội, ngoài khu vực đô thị lõi hạn chế. Quyết định 5794/QĐ-UBND, hiệu lực từ 15/10/2026.",
+      "checked": "2026-12-06",
+      "sources": [
+        {
+          "url": "https://baophapluat.vn/quy-dinh-moi-ve-gia-trong-giu-o-to-xe-may-tai-ha-noi.html",
+          "quote": "Tại các tuyến đường, phố còn lại, trừ khu vực hạn chế, mức giá trông giữ xe đạp, xe máy theo lượt tương tự, gồm 10.000 đồng/lượt ban ngày, 15.000 đồng/lượt ban đêm và 25.000 đồng/lượt cả ngày và đêm. Riêng giá trông giữ theo tháng là 200.000 đồng."
+        },
+        {
+          "url": "https://tienphong.vn/ha-noi-gia-trong-o-to-trong-vanh-dai-i-tang-gap-ruoi-post1885618.tpo",
+          "quote": "theo tháng là 250.000 đồng tại các tuyến phố cần hạn chế và 200.000 đồng tại các tuyến đường, phố còn lại."
+        }
+      ]
+    },
+    {
+      "key": "gui-xe-thang-hn-loi",
+      "value": 250000,
+      "unit": "đ",
+      "note": "Giá trông giữ xe máy theo tháng trên lòng đường, hè phố tại các tuyến phố cần hạn chế thuộc khu vực đô thị lõi Hà Nội. Quyết định 5794/QĐ-UBND, hiệu lực từ 15/10/2026.",
+      "checked": "2026-12-06",
+      "sources": [
+        {
+          "url": "https://baophapluat.vn/quy-dinh-moi-ve-gia-trong-giu-o-to-xe-may-tai-ha-noi.html",
+          "quote": "Đối với xe đạp, xe máy, tại các tuyến phố thuộc khu vực đô thị lõi cần hạn chế phương tiện, giá trông giữ ban ngày là 10.000 đồng/lượt; ban đêm 15.000 đồng/lượt; cả ngày và đêm 25.000 đồng/lượt; giá trông giữ theo tháng là 250.000 đồng."
+        },
+        {
+          "url": "https://tienphong.vn/ha-noi-gia-trong-o-to-trong-vanh-dai-i-tang-gap-ruoi-post1885618.tpo",
+          "quote": "theo tháng là 250.000 đồng tại các tuyến phố cần hạn chế và 200.000 đồng tại các tuyến đường, phố còn lại."
+        }
+      ]
+    },
+    {
+      "key": "gui-xe-luot-hn",
+      "value": 25000,
+      "unit": "đ",
+      "note": "Giá trông giữ xe máy một lượt cả ngày và đêm trên lòng đường, hè phố Hà Nội (Quyết định 5794/QĐ-UBND).",
+      "checked": "2026-12-06",
+      "sources": [
+        {
+          "url": "https://baophapluat.vn/quy-dinh-moi-ve-gia-trong-giu-o-to-xe-may-tai-ha-noi.html",
+          "quote": "gồm 10.000 đồng/lượt ban ngày, 15.000 đồng/lượt ban đêm và 25.000 đồng/lượt cả ngày và đêm."
+        },
+        {
+          "url": "https://tienphong.vn/ha-noi-gia-trong-o-to-trong-vanh-dai-i-tang-gap-ruoi-post1885618.tpo",
+          "quote": "giá trông giữ theo lượt ngày là 10.000 đồng, lượt đêm là 15.000 đồng, lượt ngày và đêm là 25.000 đồng"
+        }
+      ]
+    }
+  ]
 }
