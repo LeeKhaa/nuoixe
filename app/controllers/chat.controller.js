@@ -34,8 +34,9 @@ export function finalize(question, out) {
   const links = mergeLinks(out.calls.map((c) => c.result.links || []));
   const sources = [question, ...out.calls.map((c) => c.args), ...ok.map((c) => c.result.data), ...out.calls.map((c) => c.result.error || '')];
   const text = (out.text || '').replace(/[*#`|]/g, '').trim();
-  if (text && checkNumbers(text, sources).ok) return { answer: text, links: links.length ? links : [LINKS.chiPhi, LINKS.traGop], checked: true };
-  if (ok.length) return { answer: ok.map((c) => c.result.summary).join(' '), links, checked: false };
+  const check = checkNumbers(text, sources);
+  if (text && check.ok) return { answer: text, links: links.length ? links : [LINKS.chiPhi, LINKS.traGop], checked: true };
+  if (ok.length) return { answer: ok.map((c) => c.result.summary).join(' '), links, checked: false, bad: check.bad };
   const err = out.calls.find((c) => c.result.error);
   if (err) return { answer: err.result.error, links: links.length ? links : [LINKS.xe], checked: false };
   return { answer: 'Mình chỉ đưa số tính bằng công cụ của site. Bạn cho mình biết tên xe và số km mỗi ngày, hoặc giá xe và lãi suất, mình tính ngay nhé.', links: [LINKS.chiPhi, LINKS.traGop], checked: false };
@@ -98,7 +99,7 @@ export async function handle(request, env = {}, deps = {}) {
     return json({ id, ...RESTING, source: 'nghi' });
   }
   const result = finalize(question, out);
-  console.log('chat:', JSON.stringify({ provider: out.provider, tools: out.calls.map((c) => c.name), checked: result.checked, ...(out.errors?.length ? { loi_truoc_do: out.errors } : {}) }));
+  console.log('chat:', JSON.stringify({ provider: out.provider, tools: out.calls.map((c) => c.name), checked: result.checked, ...(result.bad?.length ? { so_la: result.bad.slice(0, 5) } : {}), ...(out.errors?.length ? { loi_truoc_do: out.errors } : {}) }));
   if (cKey && out.calls.length) await kv.put(cKey, JSON.stringify({ answer: result.answer, links: result.links }), { expirationTtl: 86400 });
   return json({ id, answer: result.answer, links: result.links, source: 'ai' });
 }

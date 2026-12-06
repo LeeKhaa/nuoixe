@@ -6,6 +6,8 @@
   "main": "worker/index.js",
   // Lưu log của /api/* (xem ở Observability). Không ghi câu hỏi hay IP vào log.
   "observability": { "enabled": true },
+  // Cho Cloudflare chạy /api ở nơi gần máy chủ AI hơn (Gemini không nhận yêu cầu từ một số vùng, vd. Hồng Kông)
+  "placement": { "mode": "smart" },
   "compatibility_date": "2026-12-01",
   "vars": {
     "GEMINI_MODEL": "gemini-flash-lite-latest",
