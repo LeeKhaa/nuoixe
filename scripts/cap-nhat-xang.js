@@ -36,8 +36,18 @@ async function probe() {
     const t = text(a.body);
     const i = t.search(/RON\s*95/i);
     console.log(`\n=== BÀI ${links[0]} HTTP ${a.status}\n${t.slice(Math.max(0, i - 1500), i + 2500)}`);
-    const tables = (a.body.match(/<table[\s\S]*?<\/table>/gi) || []);
-    console.log(`\n${tables.length} bảng. Bảng đầu (HTML rút gọn):\n${(tables[0] || '').replace(/\s+/g, ' ').slice(0, 3000)}`);
+    const j = a.body.indexOf('mức giá mới như sau');
+    console.log(`\nHTML sau "mức giá mới như sau":\n${a.body.slice(j, j + 2500).replace(/\s+/g, ' ')}`);
+    const menu = [...a.body.matchAll(/<a[^>]*href="([^"]+)"[^>]*>\s*Giá bán lẻ xăng dầu/gi)].map((m) => m[1]);
+    console.log('\nLink "Giá bán lẻ xăng dầu":', menu.join(' | '));
+    const pr = a.body.indexOf('pricePetrol');
+    console.log('\nQuanh pricePetrol:', a.body.slice(Math.max(0, pr - 300), pr + 1500).replace(/\s+/g, ' '));
+    for (const u of menu.slice(0, 1)) {
+      const g = await get(u.startsWith('http') ? u : u.startsWith('//') ? 'https:' + u : 'https://www.petrolimex.com.vn' + u);
+      const gt = text(g.body);
+      const k = gt.search(/RON\s*95/i);
+      console.log(`\n=== TRANG GIÁ ${u} HTTP ${g.status}: ${k < 0 ? 'không thấy RON 95' : gt.slice(Math.max(0, k - 300), k + 800)}`);
+    }
   }
   return;
   for (const s of SOURCES) {
