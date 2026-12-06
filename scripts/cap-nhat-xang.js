@@ -14,9 +14,17 @@ export const SOURCES = [
 const UA = 'Mozilla/5.0 (compatible; NuoiXeBot/1.0; +https://nuoixe.dieuphoixe.workers.dev/gioi-thieu)';
 export const text = (html) => html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#160;/g, ' ').replace(/\s+/g, ' ');
 
-async function get(url) {
-  const r = await fetch(url, { headers: { 'user-agent': UA, 'accept-language': 'vi' }, signal: AbortSignal.timeout(20000) });
-  return { status: r.status, body: await r.text() };
+// Thử lại 4 lần (chờ 5, 15, 30 giây): trang Petrolimex đôi khi không phản hồi
+export async function get(url, { tries = 4, fetchFn = fetch, wait = (ms) => new Promise((r) => setTimeout(r, ms)) } = {}) {
+  let last;
+  for (let i = 0; i < tries; i++) {
+    try {
+      const r = await fetchFn(url, { headers: { 'user-agent': UA, 'accept-language': 'vi' }, signal: AbortSignal.timeout(30000) });
+      if (r.status >= 500) throw new Error(`HTTP ${r.status}`);
+      return { status: r.status, body: await r.text() };
+    } catch (e) { last = e; if (i < tries - 1) await wait([5000, 15000, 30000][i]); }
+  }
+  throw new Error(`Không tải được ${url}: ${last?.cause?.code || last?.message}`);
 }
 
 async function probe() {
