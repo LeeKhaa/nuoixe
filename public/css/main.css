@@ -40,11 +40,12 @@
 .hm-tool__cta { margin-top: auto; display: inline-flex; gap: 6px; align-items: center; font-size: 14px; font-weight: 600; color: var(--primary); }
 .hm-tool__cta svg { width: 16px; height: 16px; }
 .hm-duo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-5); align-items: start; }
-/* Mỗi khung cao theo nội dung của nó; quá 4 dòng thì cuộn trong khung (home.js đặt chiều cao vừa 4 dòng, đây là dự phòng khi không có JS) */
-.hm-scroll { max-height: 480px; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--line-strong) transparent; }
+/* Hai khung cao bằng nhau; khung quá 4 dòng thì cuộn trong khung (home.js tính chiều cao, max-height là dự phòng khi không có JS) */
+.hm-duo .hm-panel { display: flex; flex-direction: column; }
+.hm-scroll { flex: 1 1 auto; min-height: 0; max-height: 480px; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--line-strong) transparent; }
 .hm-scroll:focus-visible { outline: 2px solid var(--focus); outline-offset: -2px; }
 .hm-scroll .hm-grid thead th { position: sticky; top: 0; z-index: 1; }
-.hm-duo .hm-panel__f { border-top: 1px solid var(--line); }
+.hm-duo .hm-panel__f { margin-top: auto; border-top: 1px solid var(--line); }
 .hm-grid { width: 100%; border-collapse: collapse; }
 .hm-grid th, .hm-grid td { padding: 11px 18px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; font-size: 15px; font-weight: 400; }
 .hm-grid thead th { background: var(--surface); font-size: 12px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); padding-block: 9px; }
