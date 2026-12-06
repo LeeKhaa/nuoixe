@@ -1,0 +1,26 @@
+# Dò trang nguồn bằng tay (mở được trang hãng mà máy làm việc không vào được). Chỉ in ra log, không ghi gì.
+name: Dò trang nguồn
+on:
+  workflow_dispatch:
+    inputs:
+      lenh:
+        description: 'Mỗi dòng: links <url> [mẫu] hoặc text <url> [từ khóa]'
+        required: true
+permissions:
+  contents: read
+jobs:
+  do:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - name: Dò
+        env:
+          LENH: ${{ inputs.lenh }}
+        run: |
+          printf '%s\n' "$LENH" | tr ';' '\n' | while read -r mode url arg; do
+            [ -n "$url" ] && node scripts/do-trang.js "$mode" "$url" "$arg" || true
+          done

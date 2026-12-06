@@ -1,0 +1,37 @@
+// Dò trang nguồn (chạy trên GitHub Actions, nơi mở được trang hãng). Chỉ đọc và in ra, không ghi gì.
+//   node scripts/do-trang.js links <url> [mẫu-link]   in các link trong trang (lọc theo mẫu)
+//   node scripts/do-trang.js text <url> [từ-khóa]      in chữ của trang (quanh từ khóa nếu có)
+const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36';
+
+async function get(url) {
+  for (let i = 0; i < 3; i++) {
+    try {
+      const r = await fetch(url, { headers: { 'user-agent': UA, 'accept-language': 'vi' }, signal: AbortSignal.timeout(30000) });
+      return { status: r.status, url: r.url, body: await r.text() };
+    } catch (e) { if (i === 2) return { status: 0, url, body: '', error: e.cause?.code || e.message }; await new Promise((r) => setTimeout(r, 5000)); }
+  }
+}
+
+export function toText(html) {
+  return html
+    .replace(/<(script|style|noscript|svg)[\s\S]*?<\/\1>/gi, ' ')
+    .replace(/<(br|\/p|\/div|\/li|\/tr|\/h\d|\/td|\/th|\/dt|\/dd)[^>]*>/gi, (m) => (/td|th|dt|dd/i.test(m) ? ' | ' : '\n'))
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&#(\d+);/g, (_, n) => String.fromCharCode(n))
+    .split('\n').map((l) => l.replace(/\s+/g, ' ').trim()).filter((l) => l && l !== '|').join('\n');
+}
+
+const [mode, url, arg] = process.argv.slice(2);
+const r = await get(url);
+console.log(`=== ${url} → HTTP ${r.status} ${r.url !== url ? `(chuyển tới ${r.url})` : ''} ${r.error || ''} · ${r.body.length} byte`);
+if (mode === 'links') {
+  const links = [...new Set([...r.body.matchAll(/href="([^"#]+)"/g)].map((m) => new URL(m[1], r.url).href))];
+  console.log(links.filter((l) => !arg || l.includes(arg)).join('\n'));
+} else {
+  const text = toText(r.body);
+  if (!arg) console.log(text.slice(0, 12000));
+  else {
+    const i = text.search(new RegExp(arg, 'i'));
+    console.log(i < 0 ? `(không thấy "${arg}") ${text.slice(0, 1500)}` : text.slice(Math.max(0, i - 200), i + 6000));
+  }
+}
