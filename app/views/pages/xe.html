@@ -65,7 +65,7 @@
       <section aria-labelledby="cung-phan-khuc">
         <h2 class="t-h3" id="cung-phan-khuc">Xe cùng phân khúc</h2>
         <ul class="peer-list">
-          {{#peers}}<li class="peer"><span class="peer__name"><a href="{{href}}">{{name}}</a><span class="t-small muted">{{meta}}</span></span><a class="btn btn--secondary btn--sm" href="{{compare}}" aria-label="So chi phí với {{name}}">So sánh</a></li>{{/peers}}
+          {{#peers}}<li class="peer"><span class="peer__name"><a href="{{href}}">{{name}}</a><span class="t-small muted">{{meta}}</span></span><a class="btn btn--secondary btn--sm" href="{{compare}}">So sánh<span class="visually-hidden"> chi phí với {{name}}</span></a></li>{{/peers}}
         </ul>
       </section>
       {{/peers.length}}

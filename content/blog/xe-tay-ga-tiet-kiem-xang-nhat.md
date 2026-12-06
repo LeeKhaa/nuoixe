@@ -39,7 +39,7 @@ Dù sở hữu khối động cơ dung tích lớn hơn Vision, [{{janus-125.ten
 ### 3. Bộ đôi Honda Air Blade 125 và Honda Lead 125
 Trong nhóm xe ga tầm trung phục vụ gia đình hoặc nam giới, [{{air-blade-125.ten}}](/xe/air-blade-125) có mức tiêu thụ {{air-blade-125.l100}} lít/100 km, trong khi [{{lead-125.ten}}](/xe/lead-125) tiêu hao {{lead-125.l100}} lít/100 km. Dung tích bình xăng của Lead lớn hơn với {{lead-125.binh}} lít, tốn {{lead-125.day-binh}} cho mỗi lần đổ đầy, giúp bạn đi được chặng đường dài mà không phải ghé cây xăng nhiều lần.
 
-Với những ai chuộng động cơ mạnh mẽ hơn như [{{vario-160.ten}}](/xe/vario-160), mức tiêu thụ nhiên liệu công bố là {{vario-160.l100}} lít/100 km, vẫn ở mức hợp lý đối với dòng xe phân khối lớn trong đô thị.
+Với những ai chuộng động cơ mạnh mẽ hơn như [{{vario-160.ten}}](/xe/vario-160), mức tiêu thụ nhiên liệu công bố là {{vario-160.l100}} lít/100 km, vẫn ở mức hợp lý với một xe dung tích lớn hơn chạy trong phố.
 
 ## Tiền xăng hàng tháng chênh lệch thế nào theo nhu cầu đi lại?
 
@@ -60,7 +60,7 @@ Với những ai chuộng động cơ mạnh mẽ hơn như [{{vario-160.ten}}](
   - {{lead-125.ten}}: {{lead-125.xang50}}/tháng
   - {{vario-160.ten}}: {{vario-160.xang50}}/tháng
 
-Sự chênh lệch giữa chiếc xe tay ga ăn ít xăng nhất và một mẫu xe phân khối lớn hơn có thể lên tới vài chục nghìn đến cả trăm nghìn đồng mỗi tháng. Bạn có thể sử dụng công cụ tính [chi phí nuôi xe máy](/chi-phi-nuoi-xe) để nhập đúng quãng đường di chuyển của riêng mình và dự tính tổng chi phí gồm cả bảo dưỡng, nhớt máy.
+Đi càng nhiều, khoảng chênh càng rõ: đi 50 km/ngày, {{vision.ten}} tốn khoảng {{vision.xang50}} mỗi tháng, còn {{vario-160.ten}} tốn khoảng {{vario-160.xang50}}. Bạn có thể sử dụng công cụ tính [chi phí nuôi xe máy](/chi-phi-nuoi-xe) để nhập đúng quãng đường di chuyển của riêng mình và dự tính tổng chi phí gồm cả bảo dưỡng, nhớt máy.
 
 ## Những điều cần lưu ý khi xem số liệu tiết kiệm xăng
 

@@ -389,7 +389,7 @@ Nguyên tắc: **làm từ trong ra ngoài** — dữ liệu và công thức (m
 
 ### GĐ9 — Hoàn thiện + ra mắt
 - **Làm:** thử trên điện thoại thật (iPhone, Android); kiểm tra truy cập (bàn phím, tương phản); tối ưu tốc độ, ảnh; trang lỗi; gắn link affiliate (Accesstrade, Shopee) có nhãn; đọc lại toàn bộ chữ trên site.
-- **Xong khi:** Lighthouse ≥ 90 cả 4 mục trên di động; không lỗi trên console; danh sách kiểm tra ra mắt hoàn tất.
+- **Xong khi:** Lighthouse ≥ 90 cả 4 mục trên di động; không lỗi trên console; danh sách kiểm tra ra mắt hoàn tất (`RA-MAT.md`).
 
 ### Sau ra mắt (theo dữ liệu traffic)
 So sánh 3 năm (F4) + trang `/so-sanh/a-vs-b`; thêm mẫu xe; các tính năng AI để sau (A4, A5, A7, A8); nối dữ liệu với app Sổ Xe; mở rộng ô tô.

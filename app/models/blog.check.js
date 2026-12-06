@@ -59,6 +59,11 @@ export function checkDraft(raw, { keyword = '', existing = [], nums = numbers() 
     return !(Number.isInteger(v) && v <= 12) && !ALLOWED.has(v) && !carNums.has(v);
   }))];
   if (bad.length) e.push(`có số tự viết không qua ô {{khóa}}: ${bad.slice(0, 8).join(', ')}. Thay bằng khóa phù hợp hoặc bỏ đi.`);
+  // Số viết bằng chữ ("vài triệu đồng", "cả trăm nghìn") cũng là số tự viết
+  const wordNums = [...new Set((plain.match(/(?:vài|mấy|hàng|cả|một|hai|ba|năm|chục|trăm)\s+(?:chục\s+|trăm\s+)?(?:nghìn|ngàn|triệu|tỷ)(?:\s+đồng)?/gi) || []).map((x) => x.toLowerCase()))];
+  if (wordNums.length) e.push(`có số tiền viết bằng chữ: "${wordNums.slice(0, 4).join('", "')}". Dùng ô {{khóa}} hoặc bỏ câu đó.`);
+  // Thuật ngữ dễ sai: xe phân khối lớn ở Việt Nam thường là từ 175cc trở lên; site chưa có xe nào như vậy
+  if (/phân khối lớn|\bPKL\b/i.test(plain)) e.push('không gọi xe trên site là "phân khối lớn" (thường chỉ xe từ 175cc). Viết "xe dung tích lớn hơn" hoặc nêu tên xe.');
 
   // Link: chỉ link nội bộ có thật
   const slugs = new Set(xe.withPage().map((c) => c.slug));

@@ -20,6 +20,8 @@ test('bắt số AI tự viết, khóa lạ, link ngoài, thiếu từ khóa, tr
   has(checkDraft(draft({ extra: ' [xe lạ](/xe/xe-bay)' }), { keyword: 'vision hay lead', existing, nums }), 'link không hợp lệ');
   has(checkDraft(draft({ title: 'Nên mua xe tay ga nào cho người đi làm phố?' }), { keyword: 'vision hay lead', existing, nums }), 'title phải chứa');
   has(checkDraft(draft({ title: 'Lãi phẳng và lãi giảm dần: gói nào rẻ hơn với vision hay lead?' }), { keyword: 'vision hay lead', existing, nums }), 'quá giống');
+  has(checkDraft(draft({ extra: ' Hai xe chênh nhau vài triệu đồng.' }), { keyword: 'vision hay lead', existing, nums }), 'bằng chữ');
+  has(checkDraft(draft({ extra: ' Lead là dòng xe phân khối lớn.' }), { keyword: 'vision hay lead', existing, nums }), 'phân khối lớn');
   has(checkDraft('không có phần đầu', { nums }), 'YAML');
 });
 
