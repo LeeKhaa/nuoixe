@@ -5,7 +5,7 @@
     <p class="t-body-lg muted">Chọn xe, nhập quãng đường. Kết quả đổi ngay khi bạn gõ. Ô nào không biết thì để trống.</p>
   </div>
 
-  <div class="tool-layout">
+  <div class="tool-layout tool-layout--wide">
     <form id="chiphi" class="tool-form" novalidate>
       <div class="segmented" role="radiogroup" aria-label="Chế độ">
         <button class="segmented__item" type="button" role="radio" aria-checked="true" data-mode="1">1 xe</button>
@@ -14,11 +14,11 @@
 
       <fieldset class="tool-form__group">
         <legend class="t-h3">Xe và quãng đường</legend>
-        <div class="field">
+        <div class="form-grid form-grid--4">
+          <div class="field field--wide">
           <label class="field__label" for="xe" data-label-a>Mẫu xe</label>
           <select class="select" id="xe" name="xe">{{#carsA}}<optgroup label="{{brand}}">{{#cars}}<option value="{{slug}}"{{#selected}} selected{{/selected}}>{{label}}</option>{{/cars}}</optgroup>{{/carsA}}<option value="tu-nhap">Xe khác – tự nhập mức ăn xăng</option></select>
         </div>
-        <div class="form-grid">
           {{#fieldsA}}{{#required}}{{> partials/field}}{{/required}}{{/fieldsA}}
           {{#fieldsXe}}{{> partials/field}}{{/fieldsXe}}
         </div>
@@ -26,24 +26,24 @@
 
       <fieldset class="tool-form__group" id="xe-b" hidden>
         <legend class="t-h3">Xe thứ hai</legend>
-        <div class="field">
+        <div class="form-grid form-grid--4">
+          <div class="field field--wide">
           <label class="field__label" for="xe2">Mẫu xe</label>
           <select class="select" id="xe2" name="xe2">{{#carsB}}<optgroup label="{{brand}}">{{#cars}}<option value="{{slug}}"{{#selected}} selected{{/selected}}>{{label}}</option>{{/cars}}</optgroup>{{/carsB}}<option value="tu-nhap">Xe khác – tự nhập mức ăn xăng</option></select>
         </div>
-        <div class="form-grid">
           {{#fieldsB}}{{#required}}{{> partials/field}}{{/required}}{{/fieldsB}}
         </div>
       </fieldset>
 
       <fieldset class="tool-form__group">
         <legend class="t-h3">Chi phí khác <span class="t-small muted">(không bắt buộc)</span></legend>
-        <div class="form-grid">
+        <div class="form-grid form-grid--3">
           {{#fieldsKhac}}{{> partials/field}}{{/fieldsKhac}}
           {{#fieldsA}}{{^required}}{{> partials/field}}{{/required}}{{/fieldsA}}
         </div>
         <details class="tool-form__more" id="khac-b" hidden>
           <summary>Nhớt, bảo dưỡng, bảo hiểm của xe thứ hai</summary>
-          <div class="form-grid">
+          <div class="form-grid form-grid--3">
             {{#fieldsB}}{{^required}}{{> partials/field}}{{/required}}{{/fieldsB}}
           </div>
         </details>

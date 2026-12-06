@@ -33,7 +33,7 @@
 .tool-page { padding-block: var(--space-6) var(--space-8); }
 .tool-page__head { display: flex; flex-direction: column; gap: var(--space-4); margin-bottom: var(--space-6); }
 .tool-page__head h1, .tool-page__head p { margin: 0; }
-.tool-page__head p { max-width: 760px; }
+.tool-page__head p { max-width: 960px; }
 .tool-form { display: flex; flex-direction: column; gap: var(--space-6); }
 .tool-form > .segmented { align-self: flex-start; }
 .tool-form__group { border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-5); min-width: 0; }
@@ -84,7 +84,7 @@
 .xe-page { padding-block: var(--space-6) var(--space-8); display: flex; flex-direction: column; gap: var(--space-7); }
 .xe-page__head { display: flex; flex-direction: column; gap: var(--space-4); }
 .xe-page__head h1, .xe-page__head p { margin: 0; }
-.xe-page__lead { max-width: 760px; }
+.xe-page__lead { max-width: 960px; }
 .xe-page__title { display: flex; align-items: flex-end; justify-content: space-between; gap: var(--space-6); flex-wrap: wrap; }
 .xe-page__title > div:first-child { display: flex; flex-direction: column; gap: var(--space-2); }
 .xe-page__sub { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); }
@@ -258,3 +258,18 @@ body.has-result-bar .chat-launcher { bottom: calc(76px + var(--space-3)); }
 .ss-form { grid-template-columns: minmax(0, 1.3fr) auto minmax(0, 1.3fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 0.8fr); }
 @media (max-width: 1099px) { .ss-form { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); } .ss-form > .field:nth-of-type(n+3) { grid-column: auto; } }
 @media (max-width: 599px) { .ss-form { grid-template-columns: 1fr; } }
+
+/* ---------- Trang chi phí: cột ô nhập rộng, 3–4 ô một hàng để thấy hết không cần cuộn ---------- */
+.tool-layout--wide { grid-template-columns: minmax(0, 1.55fr) minmax(400px, 1fr); }
+.form-grid--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.form-grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.form-grid--4 > .field--wide { grid-column: span 2; }
+.tool-layout--wide .tool-form { gap: var(--space-5); }
+.tool-layout--wide .tool-form__group { gap: var(--space-4); }
+.tool-layout--wide .tool-form__group legend { margin-bottom: var(--space-4); }
+@media (max-width: 1199px) {
+  .tool-layout--wide { grid-template-columns: minmax(0, 1.3fr) minmax(340px, 1fr); }
+  .form-grid--4, .form-grid--3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 899px) { .tool-layout--wide { grid-template-columns: 1fr; } }
+@media (max-width: 599px) { .form-grid--4, .form-grid--3 { grid-template-columns: 1fr; } .form-grid--4 > .field--wide { grid-column: auto; } }
