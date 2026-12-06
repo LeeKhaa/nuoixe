@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { latestNotice, priceImage, parseOcr, verify, record, get, geminiRead } from '../scripts/cap-nhat-xang.js';
+import { latestNotice, notices, previousOf, priceImage, parseOcr, verify, record, get, geminiRead } from '../scripts/cap-nhat-xang.js';
 
 const LIST = `<a href="/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-26-11-2026.html">a</a>
 <a href="/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-3-12-2026.html">b</a>
@@ -43,6 +43,17 @@ test('xăng: bản ghi có nguồn và ngày', () => {
   assert.equal(r.ron95.price, 21050);
   assert.equal(r.ron95.example, false);
   assert.deepEqual(r.ron95.source, { name: 'Petrolimex', url: 'https://x', accessed: '2026-12-06' });
+});
+
+test('xăng: giữ kỳ trước khi có kỳ mới, bỏ qua số ví dụ', () => {
+  assert.deepEqual(notices(LIST).map((n) => n.effective), ['2026-12-03T15:00', '2026-11-26T15:00', '2026-11-19T15:00']);
+  const old = { price: 19050, priceRegion2: 19430, effective: '2026-11-26T15:00', example: false, source: { url: 'https://y' } };
+  const prev = previousOf(old);
+  assert.deepEqual(prev, { price: 19050, priceRegion2: 19430, effective: '2026-11-26T15:00', url: 'https://y' });
+  const r = record({ v1: 18580, v2: 18950, notice: { url: 'https://x', effective: '2026-12-03T15:00' }, today: '2026-12-06', previous: prev });
+  assert.equal(r.ron95.previous.price, 19050);
+  assert.equal(previousOf({ ...old, example: true }), null);
+  assert.equal('previous' in record({ v1: 1, v2: 1, notice: { url: '', effective: '' }, today: '' }).ron95, false);
 });
 
 test('xăng: tải lại khi lỗi mạng', async () => {

@@ -1,6 +1,7 @@
 // Cập nhật giá xăng E10 RON 95-III (vùng 1) từ thông cáo báo chí của Petrolimex vào data/xang.json.
 //   node scripts/cap-nhat-xang.js          kiểm tra kỳ điều chỉnh mới nhất; có giá mới đã kiểm tra → ghi file
 //   node scripts/cap-nhat-xang.js --do     chỉ dò (in nội dung nguồn), không ghi gì
+//   node scripts/cap-nhat-xang.js --ky-truoc  đọc thêm kỳ liền trước kỳ đang dùng (để hiện mức tăng/giảm), chạy 1 lần khi file chưa có "previous"
 //
 // Bảng giá trong thông cáo là ẢNH, nên đọc bằng 2 cách độc lập: OCR Tesseract và Gemini (đọc ảnh).
 // Chỉ ghi khi hai cách ra CÙNG số và số qua kiểm tra (khoảng hợp lý, vùng 2 ≥ vùng 1, không đổi quá 15%).
@@ -31,14 +32,17 @@ export async function get(url, { tries = 4, fetchFn = fetch, binary = false, wai
 }
 
 // Link thông cáo "…dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-03-12-2026.html" → kỳ mới nhất + thời điểm áp dụng
-export function latestNotice(html) {
+export function latestNotice(html) { return notices(html)[0] || null; }
+
+// Mọi kỳ điều chỉnh có trên trang danh sách, mới nhất trước
+export function notices(html) {
   const links = [...new Set(html.match(/\/ndi\/thong-cao-bao-chi\/petrolimex-dieu-chinh-gia-xang-dau-tu-\d{1,2}-gio-\d{1,2}-phut-ngay-\d{1,2}-\d{1,2}-\d{4}[^"'\s]*?\.html/g) || [])];
   const parsed = links.map((url) => {
     const [, h, mi, d, mo, y] = url.match(/tu-(\d{1,2})-gio-(\d{1,2})-phut-ngay-(\d{1,2})-(\d{1,2})-(\d{4})/);
     const p = (n) => String(n).padStart(2, '0');
     return { url: SITE + url, effective: `${y}-${p(mo)}-${p(d)}T${p(h)}:${p(mi)}` };
   });
-  return parsed.sort((a, b) => b.effective.localeCompare(a.effective))[0] || null;
+  return parsed.sort((a, b) => b.effective.localeCompare(a.effective));
 }
 
 // Ảnh bảng giá: ảnh đầu tiên sau câu "mức giá mới như sau"
@@ -115,13 +119,20 @@ export function verify({ ocr, ai, previous }) {
   return e;
 }
 
-export function record({ v1, v2, notice, today }) {
+// Kỳ trước để web hiện mức tăng/giảm. Chỉ giữ khi là giá thật đã kiểm tra.
+export function previousOf(ron95) {
+  if (!ron95 || ron95.example || !ron95.price || !ron95.effective) return null;
+  return { price: ron95.price, priceRegion2: ron95.priceRegion2, effective: ron95.effective, url: ron95.source?.url };
+}
+
+export function record({ v1, v2, notice, today, previous = null }) {
   return {
     note: 'Cập nhật tự động mỗi ngày bởi scripts/cap-nhat-xang.js (GitHub Actions) từ thông cáo báo chí Petrolimex. Không sửa tay trừ khi tắt cập nhật tự động.',
     ron95: {
       price: v1, example: false, product: 'Xăng E10 RON 95 Mức 3 (RON 95-III)', region: 'Vùng 1', priceRegion2: v2,
       effective: notice.effective,
       source: { name: 'Petrolimex', url: notice.url, accessed: today },
+      ...(previous ? { previous } : {}),
     },
   };
 }
@@ -141,13 +152,8 @@ async function probe() {
   try { console.log('Gemini:', await geminiRead(buf)); } catch (e) { console.log('Gemini lỗi:', e.message); }
 }
 
-async function main() {
-  const out = (k, v) => process.env.GITHUB_OUTPUT && fs.appendFileSync(process.env.GITHUB_OUTPUT, `${k}=${v}\n`);
-  const prev = JSON.parse(fs.readFileSync(FILE, 'utf8')).ron95;
-  const notice = latestNotice((await get(LIST)).body);
-  if (!notice) throw Object.assign(new Error('Không tìm thấy thông cáo điều chỉnh giá nào trên trang Petrolimex (có thể trang đã đổi cấu trúc).'), { code: 2 });
-  if (prev.effective === notice.effective && !prev.example) { console.log(`Giá không đổi (kỳ ${notice.effective}).`); out('changed', 'false'); return; }
-  console.log(`Kỳ mới: ${notice.effective} ${notice.url}`);
+// Đọc giá trong ảnh bảng giá của một kỳ bằng 2 cách; không khớp hoặc bất thường thì ném lỗi
+async function readNotice(notice, prev) {
   const img = priceImage((await get(notice.url)).body);
   if (!img) throw Object.assign(new Error(`Không thấy ảnh bảng giá trong ${notice.url}`), { code: 2 });
   const buf = (await get(img, { binary: true })).body;
@@ -159,15 +165,44 @@ async function main() {
   try { ai = await geminiRead(buf); console.log('Gemini:', ai); } catch (e) { console.log('Gemini lỗi:', e.message); }
   const errors = verify({ ocr, ai, previous: prev });
   if (errors.length) throw Object.assign(new Error(`Kỳ ${notice.effective}: chưa cập nhật vì ${errors.join('; ')}. Ảnh: ${img} · Thông cáo: ${notice.url}`), { code: 2 });
+  return ocr;
+}
+
+// Bổ sung kỳ liền trước kỳ đang dùng (một lần), cùng cách kiểm tra như kỳ mới
+async function fillPrevious() {
+  const out = (k, v) => process.env.GITHUB_OUTPUT && fs.appendFileSync(process.env.GITHUB_OUTPUT, `${k}=${v}\n`);
+  const data = JSON.parse(fs.readFileSync(FILE, 'utf8'));
+  const cur = data.ron95;
+  if (cur.example) throw new Error('Giá đang dùng là số ví dụ, chưa có kỳ trước để so.');
+  if (cur.previous) { console.log('Đã có kỳ trước:', cur.previous); out('changed', 'false'); return; }
+  const before = notices((await get(LIST)).body).find((n) => n.effective < cur.effective);
+  if (!before) throw Object.assign(new Error(`Không thấy kỳ nào trước ${cur.effective} trên trang Petrolimex.`), { code: 2 });
+  console.log(`Kỳ trước: ${before.effective} ${before.url}`);
+  const r = await readNotice(before, cur);
+  data.ron95.previous = { price: r.v1, priceRegion2: r.v2, effective: before.effective, url: before.url };
+  fs.writeFileSync(FILE, JSON.stringify(data, null, 2) + '\n');
+  console.log(`Đã thêm kỳ trước: ${r.v1} đ/lít từ ${before.effective}.`);
+  out('changed', 'true');
+  out('summary', `thêm kỳ trước ${r.v1.toLocaleString('vi-VN')} đ/lít (${before.effective.replace('T', ' ')})`);
+}
+
+async function main() {
+  const out = (k, v) => process.env.GITHUB_OUTPUT && fs.appendFileSync(process.env.GITHUB_OUTPUT, `${k}=${v}\n`);
+  const prev = JSON.parse(fs.readFileSync(FILE, 'utf8')).ron95;
+  const notice = latestNotice((await get(LIST)).body);
+  if (!notice) throw Object.assign(new Error('Không tìm thấy thông cáo điều chỉnh giá nào trên trang Petrolimex (có thể trang đã đổi cấu trúc).'), { code: 2 });
+  if (prev.effective === notice.effective && !prev.example) { console.log(`Giá không đổi (kỳ ${notice.effective}).`); out('changed', 'false'); return; }
+  console.log(`Kỳ mới: ${notice.effective} ${notice.url}`);
+  const ocr = await readNotice(notice, prev);
   const today = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10);
-  fs.writeFileSync(FILE, JSON.stringify(record({ v1: ocr.v1, v2: ocr.v2, notice, today }), null, 2) + '\n');
+  fs.writeFileSync(FILE, JSON.stringify(record({ v1: ocr.v1, v2: ocr.v2, notice, today, previous: previousOf(prev) }), null, 2) + '\n');
   console.log(`Đã cập nhật: ${ocr.v1} đ/lít (vùng 1), ${ocr.v2} đ/lít (vùng 2), từ ${notice.effective}.`);
   out('changed', 'true');
   out('summary', `${ocr.v1.toLocaleString('vi-VN')} đ/lít từ ${notice.effective.replace('T', ' ')}`);
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
-  (process.argv.includes('--do') ? probe() : main()).catch((e) => {
+  (process.argv.includes('--do') ? probe() : process.argv.includes('--ky-truoc') ? fillPrevious() : main()).catch((e) => {
     console.error(`Lỗi: ${e.message}`);
     if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `error<<EOF\n${e.message}\nEOF\n`);
     process.exit(e.code === 2 ? 2 : 1);

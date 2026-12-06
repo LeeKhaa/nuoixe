@@ -12,6 +12,10 @@ on:
         description: 'Chỉ dò nguồn (in kết quả đọc, không ghi gì)'
         type: boolean
         default: false
+      ky_truoc:
+        description: 'Đọc thêm giá kỳ liền trước (để web hiện mức tăng/giảm)'
+        type: boolean
+        default: false
 permissions:
   contents: write
   issues: write
@@ -44,7 +48,7 @@ jobs:
         if: ${{ !inputs.do_thu }}
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: node scripts/cap-nhat-xang.js
+        run: node scripts/cap-nhat-xang.js ${{ inputs.ky_truoc && '--ky-truoc' || '' }}
       - name: Kiểm tra và đẩy lên
         if: ${{ steps.xang.outputs.changed == 'true' }}
         env:
