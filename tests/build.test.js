@@ -44,13 +44,12 @@ test('trang chủ có tiêu đề, mô tả, canonical, ngôn ngữ vi', () => {
 test('trang chủ: giá xăng kỳ này, thuế phí khi mua xe, mốc quy định có nguồn', async () => {
   const html = read('/index.html');
   const moc = await import('../app/models/moc.model.js');
-  const { rollOn } = await import('../app/models/lanbanh.model.js');
   const fees = JSON.parse(fs.readFileSync(new URL('../data/phi-lan-banh.json', import.meta.url), 'utf8'));
   const x = ron95();
   assert.ok(html.includes(`<strong>${formatSo(x.price)}</strong>`), 'giá xăng');
   assert.match(html, /id="hm-next" data-iso="\d{4}-\d{2}-\d{2}">Thứ Năm /);
-  const vision = xe.bySlug('vision');
-  for (const area of ['kv1', 'kv2']) assert.ok(html.includes(`+${formatSo(rollOn(vision.price.min, area, fees).extra)}\u00a0đ`) || html.includes(`+${formatSo(rollOn(vision.price.min, area, fees).extra)} đ`), area);
+  assert.doesNotMatch(html, /Ví dụ: |hm-fuel__imp|Đi 30 km\/ngày bằng/);
+  assert.ok(html.includes(`${fees.baoHiem.fee.toLocaleString('vi-VN').replace(/,/g, '.')}`), 'bảo hiểm');
   assert.deepEqual(moc.validate(), []);
   for (const m of moc.list('2026-12-06')) {
     assert.ok(html.includes(m.title), m.title);

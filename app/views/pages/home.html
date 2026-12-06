@@ -14,14 +14,13 @@
     <section class="hm-fuel" aria-labelledby="gia-xang">
       <div class="hm-panel__h"><h2 id="gia-xang">{{{icons.fuel}}}Giá xăng kỳ này</h2>{{#source}}<a class="hm-src" href="{{source}}" rel="noopener" target="_blank">Nguồn: Petrolimex ↗</a>{{/source}}</div>
       <div class="hm-fuel__b">
-        <p class="hm-fuel__price"><strong>{{price}}</strong><span>đ/lít</span>{{#dir}}<span class="hm-delta hm-delta--{{dir}}"><span aria-hidden="true">{{arrow}}</span><span class="visually-hidden">{{impactWord}}</span> {{diff}} đ</span>{{/dir}}</p>
+        <p class="hm-fuel__price"><strong>{{price}}</strong><span>đ/lít</span>{{#dir}}<span class="hm-delta hm-delta--{{dir}}"><span aria-hidden="true">{{arrow}}</span><span class="visually-hidden">{{word}}</span> {{diff}} đ</span>{{/dir}}</p>
         <p class="hm-fuel__sub">{{product}} · {{region}}{{#prevPrice}} · so với kỳ trước ({{prevPrice}}){{/prevPrice}}{{#same}} · không đổi so với kỳ trước{{/same}}</p>
       </div>
       <dl class="hm-kv">
         <div><dt>Áp dụng từ</dt><dd>{{time}} · {{date}}</dd><dd class="hm-kv__note">{{weekday}}</dd></div>
         {{#next}}<div><dt>Kỳ điều chỉnh tới</dt><dd id="hm-next" data-iso="{{iso}}">{{weekday}} {{date}}</dd><dd class="hm-kv__note">giá xăng đổi vào thứ Năm hằng tuần</dd></div>{{/next}}
       </dl>
-      <p class="hm-fuel__imp">Đi 30 km/ngày bằng {{carName}}: tiền xăng mỗi tháng {{#impact}}<b>{{impactWord}} khoảng {{impact}}</b>, còn {{monthly}}{{/impact}}{{^impact}}<b>{{monthly}}</b>{{/impact}}.</p>
     </section>
     {{/fuel}}
   </div>
@@ -45,7 +44,6 @@
           <tr><th scope="row"><b>Lệ phí trước bạ</b><small>2% giá xe, áp dụng cả nước từ 01/07/2025</small></th><td class="is-num">{{rate}}</td><td class="is-num">{{rate}}</td></tr>
           <tr><th scope="row"><b>Đăng ký, cấp biển số</b><small>Thông tư 155/2025/TT-BTC, từ 01/01/2026</small></th><td class="is-num">{{plate1}}<small>theo giá xe</small></td><td class="is-num">{{plate2}}</td></tr>
           <tr><th scope="row"><b>Bảo hiểm TNDS bắt buộc</b><small>xe trên 50 cc, 1 năm, gồm VAT</small></th><td class="is-num">{{insurance}}</td><td class="is-num">{{insurance}}</td></tr>
-          <tr class="hm-grid__ex"><th scope="row"><b>Ví dụ: {{car.name}}</b><small>giá niêm yết {{car.price}}</small></th><td class="is-num"><b>+{{car.kv1.extra}}</b><small>lăn bánh ≈ {{car.kv1.total}} tr</small></td><td class="is-num"><b>+{{car.kv2.extra}}</b><small>lăn bánh ≈ {{car.kv2.total}} tr</small></td></tr>
         </tbody>
       </table>
       <div class="hm-panel__f"><span>Biển số {{kv1}}: {{tierText}}. Chưa gồm chênh giá đại lý. Nguồn: {{#sources}}<a href="{{url}}" rel="noopener" target="_blank">{{name}}</a> {{/sources}}</span><a class="hm-link" href="/so-sanh-xe">Giá lăn bánh từng xe →</a></div>
