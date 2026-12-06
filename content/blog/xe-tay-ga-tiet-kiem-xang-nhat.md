@@ -1,6 +1,6 @@
 ---
 date: 2026-12-06
-draft: true
+reviewed: 2026-12-06
 keyword: "xe tay ga tiết kiệm xăng nhất"
 title: "Top xe tay ga tiết kiệm xăng nhất hiện nay"
 description: "Tìm xe tay ga tiết kiệm xăng nhất hiện nay? So sánh mức tiêu hao nhiên liệu, chi phí đổ xăng hàng tháng giữa Vision, Janus, Lead, Air Blade chi tiết."
