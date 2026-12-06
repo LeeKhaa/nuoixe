@@ -5,6 +5,7 @@ import * as xe from './xe.model.js';
 import { monthly } from './chiphi.model.js';
 import { plan } from './tragop.model.js';
 import { formatSo, formatVND } from './so.js';
+import phi from '../../data/phi-lan-banh.json' with { type: 'json' };
 import fs from 'node:fs';
 
 // Số research cho blog (data/so-lieu-blog.json): mỗi số có nguồn, đoạn trích nguyên văn và ngày tra.
@@ -46,6 +47,9 @@ export function numbers() {
   const n = {};
   const set = (k, v) => { n[k] = v; };
   const ab = xe.bySlug('air-blade-160');
+  const bhThang = phi.baoHiem.fee / 12;
+  set('phi.bao-hiem', formatVND(phi.baoHiem.fee));
+  set('phi.bao-hiem-thang', formatVND(bhThang));
   set('xang.gia', formatVND(xang.price));
   set('xang.ghi-chu', fuelNote());
   set('ab160.ten', ab.fullName);
@@ -105,6 +109,7 @@ export function numbers() {
       xang15: formatVND(fuel(15, m.fuel.l100).total), xang30: formatVND(fuel(30, m.fuel.l100).total), xang50: formatVND(fuel(50, m.fuel.l100).total),
       'tra-truoc': formatVND(g12.down), gop12: formatVND(g12.monthly), 'gop12-lai': formatVND(g12.interest),
       gop24: formatVND(g24.monthly), 'gop24-lai': formatVND(g24.interest),
+      nuoi30: formatVND(fuel(30, m.fuel.l100).total + bhThang),
     };
     for (const [k, val] of Object.entries(v)) set(`${m.slug}.${k}`, val);
   }
@@ -135,8 +140,10 @@ export const CAR_KEYS = {
   xang15: 'tiền xăng/tháng khi đi 15 km/ngày, 26 ngày', xang30: 'tiền xăng/tháng khi đi 30 km/ngày, 26 ngày', xang50: 'tiền xăng/tháng khi đi 50 km/ngày, 26 ngày',
   'tra-truoc': 'trả trước 30% giá thấp nhất', gop12: 'trả góp mỗi tháng: trả trước 30%, 12 tháng, lãi giảm dần 1,5%/tháng', 'gop12-lai': 'tổng lãi gói 12 tháng đó',
   gop24: 'trả góp mỗi tháng: trả trước 30%, 24 tháng, lãi giảm dần 1,5%/tháng', 'gop24-lai': 'tổng lãi gói 24 tháng đó',
+  nuoi30: 'tiền xăng (30 km/ngày, 26 ngày) + bảo hiểm bắt buộc chia 12, mỗi tháng; chưa gồm gửi xe, nhớt, bảo dưỡng',
 };
 export const GENERAL_KEYS = {
+  'phi.bao-hiem': 'bảo hiểm TNDS bắt buộc xe máy trên 50 cc, 1 năm, gồm VAT (Nghị định 67/2023)', 'phi.bao-hiem-thang': 'bảo hiểm đó chia 12 tháng',
   'xang.gia': 'giá xăng RON 95 site đang dùng (đồng/lít)', 'xang.ghi-chu': 'ghi chú nguồn giá xăng, vd. "giá Petrolimex vùng 1 từ 03/12/2026"; viết trong ngoặc sau {{xang.gia}}', 'ngay-du-lieu': 'ngày tra dữ liệu xe',
   'vay.so-vay': 'số vay ví dụ (Air Blade 160, trả trước 30%)', 'phang.tong-lai': 'tổng lãi phẳng 1,5%/tháng 12 tháng của khoản vay ví dụ',
   'giam.tong-lai': 'tổng lãi giảm dần 1,5%/tháng 12 tháng của khoản vay ví dụ', 'phang.lai-that-nam': 'lãi suất thật/năm của lãi phẳng 1,5%/tháng',
