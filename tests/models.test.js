@@ -208,3 +208,26 @@ test('giải thích lãi phẳng nêu lãi thật và số lần so với quản
   assert.match(line, /31,7%\/năm/);
   assert.match(line, /gấp 1,8 lần/);
 });
+
+test('chi phí nhiều xe: xe rẻ nhất, chênh lệch, bảng đủ hàng', async () => {
+  const { costTable } = await import('../app/models/chiphi.table.js');
+  const base = { kmPerDay: 30, daysPerMonth: 26, fuelPrice: 20000, parkingMonthly: 150000 };
+  const a = chiphi.monthly({ ...base, l100: 2.23 });
+  const b = chiphi.monthly({ ...base, l100: 1.82 });
+  const r = chiphi.rankMany([a, b, null]);
+  assert.equal(r.cheapest, 1);
+  assert.equal(Math.round(r.diffs[0]), Math.round(a.total - b.total));
+  assert.equal(r.diffs[2], null);
+  assert.equal(chiphi.rankMany([a]).cheapest, null, '1 xe thì không có "rẻ nhất"');
+  const t = costTable([a, b, null], ['A', 'B', 'C']);
+  assert.deepEqual(t.head.map((h) => h.tag), ['', 'Rẻ nhất', '']);
+  assert.deepEqual(t.rows.map((x) => x.key), ['xang', 'nhot', 'bao-duong', 'bao-hiem', 'gui-rua', 'total', 'diff', 'year', 'litres', 'perKm']);
+  const row = (k) => t.rows.find((x) => x.key === k).cells.map((c) => c.text);
+  assert.equal(row('gui-rua')[0], '150.000 đ');
+  assert.equal(row('nhot')[0], '–', 'khoản để trống ghi –');
+  assert.equal(row('diff')[1], '—');
+  assert.match(row('diff')[0], /^\+.*\/tháng$/);
+  assert.equal(row('total')[2], '–', 'xe đang lỗi ô nhập');
+  assert.equal(t.rows.find((x) => x.key === 'total').cells[0].share, '100.0%');
+  assert.ok(!costTable([a], ['A']).rows.some((x) => x.key === 'diff'));
+});

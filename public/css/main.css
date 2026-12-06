@@ -259,17 +259,76 @@ body.has-result-bar .chat-launcher { bottom: calc(76px + var(--space-3)); }
 @media (max-width: 1099px) { .ss-form { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); } .ss-form > .field:nth-of-type(n+3) { grid-column: auto; } }
 @media (max-width: 599px) { .ss-form { grid-template-columns: 1fr; } }
 
-/* ---------- Trang chi phí: cột ô nhập rộng, 3–4 ô một hàng để thấy hết không cần cuộn ---------- */
-.tool-layout--wide { grid-template-columns: minmax(0, 1.55fr) minmax(400px, 1fr); }
-.form-grid--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-.form-grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.form-grid--4 > .field--wide { grid-column: span 2; }
-.tool-layout--wide .tool-form { gap: var(--space-5); }
-.tool-layout--wide .tool-form__group { gap: var(--space-4); }
-.tool-layout--wide .tool-form__group legend { margin-bottom: var(--space-4); }
+/* ---------- Trang chi phí nuôi xe: 1 thông số chung → 2 chọn xe → 3 bảng so ---------- */
+.cp-form { display: flex; flex-direction: column; }
+.cp-sec { display: flex; flex-direction: column; gap: var(--space-4); padding-block: var(--space-6); border-top: 1px solid var(--line); }
+.cp-sec__title { margin: 0; display: flex; align-items: baseline; flex-wrap: wrap; gap: var(--space-3); }
+.cp-num { display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--ink); color: var(--bg); font-size: 14px; line-height: 1; font-weight: 700; flex: none; align-self: center; }
+.cp-sub { font-size: 15px; font-weight: 400; color: var(--muted); }
+.cp-label { margin: var(--space-2) 0 0; font-size: 13px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+.cp-label span { text-transform: none; letter-spacing: 0; font-weight: 400; }
+.cp-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: var(--space-4) var(--space-5); }
+.cp-grid > .field--wide { grid-column: span 2; }
+.cp-cars { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-4); align-items: stretch; }
+.cp-car { display: flex; flex-direction: column; gap: var(--space-3); padding: var(--space-4); border: 1px solid var(--line-strong); border-radius: var(--radius-lg); background: var(--bg); min-width: 0; }
+.cp-car__head { display: flex; justify-content: space-between; align-items: flex-start; gap: var(--space-3); }
+.cp-car__name { font-size: 16px; line-height: 22px; }
+.cp-car__x { flex: none; width: 32px; height: 32px; border: 0; border-radius: 50%; background: var(--surface); color: var(--muted); font-size: 20px; line-height: 1; cursor: pointer; }
+.cp-car__x:hover { background: var(--primary-soft); color: var(--on-primary-soft); }
+.cp-car__x:disabled { visibility: hidden; }
+.cp-car__field .field__label { font-size: 13px; color: var(--muted); font-weight: 600; }
+.cp-car__field .field__hint { font-size: 13px; line-height: 18px; }
+.cp-add-wrap { position: relative; min-height: 120px; }
+.cp-add-wrap[hidden] { display: none; }
+.cp-add { width: 100%; height: 100%; min-height: 120px; border: 2px dashed var(--line-strong); border-radius: var(--radius-lg); background: transparent; color: var(--primary); font: 700 16px/22px var(--font-sans); cursor: pointer; }
+.cp-add:hover, .cp-add[aria-expanded="true"] { background: var(--primary-soft); border-color: var(--primary); }
+.cp-pick { position: absolute; z-index: 20; top: calc(100% + var(--space-2)); right: 0; width: min(440px, 90vw); display: flex; flex-direction: column; gap: var(--space-3); padding: var(--space-4); background: var(--bg); border: 1px solid var(--line-strong); border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); }
+.cp-pick[hidden] { display: none; }
+.cp-pick__q { width: 100%; border: 0; background: transparent; font: inherit; padding: 0 var(--space-4); min-height: var(--control-h); color: var(--ink); outline: none; }
+.cp-pick__list { list-style: none; margin: 0; padding: 0; max-height: 300px; overflow-y: auto; display: flex; flex-direction: column; }
+.cp-pick__item { width: 100%; display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-3); padding: var(--space-3); border: 0; border-radius: var(--radius-md); background: transparent; color: var(--ink); font: 600 15px/20px var(--font-sans); text-align: left; cursor: pointer; }
+.cp-pick__item span { font-weight: 400; font-size: 13px; color: var(--muted); white-space: nowrap; }
+.cp-pick__item:hover, .cp-pick__item:focus-visible { background: var(--surface); outline: none; }
+.cp-pick__empty { padding: var(--space-3); color: var(--muted); font-size: 14px; }
+.cp-full { margin: 0; }
+.cp-full[hidden], .cp-error[hidden] { display: none; }
+.cp-error { margin: 0; padding: var(--space-3) var(--space-4); border-radius: var(--radius-md); background: var(--danger-soft); color: var(--danger); font-weight: 600; }
+.cp-table { table-layout: fixed; }
+.cp-table thead th:first-child { width: 220px; }
+.cp-table th[scope="row"] { width: 220px; font-weight: 600; color: var(--ink); font-size: 15px; white-space: nowrap; }
+.cp-table thead th { vertical-align: bottom; }
+.cp-col { color: var(--ink) !important; font-size: 15px !important; white-space: normal !important; }
+.cp-tag { display: block; font-size: 12px; font-weight: 700; color: var(--primary); }
+.cp-tag:empty { display: none; }
+.cp-table .is-best { background: var(--primary-soft); }
+.cp-total th, .cp-total td { border-top: 2px solid var(--ink); font-size: 18px; font-weight: 700; }
+.cp-bar { display: block; height: 6px; margin-top: 6px; border-radius: 3px; background: var(--surface); }
+.cp-bar > span { display: block; height: 100%; border-radius: inherit; background: var(--primary); transition: width var(--duration-base) var(--ease-standard); }
+.cp-row--diff td { color: var(--danger); font-weight: 600; }
+.cp-row--diff td.is-best { color: var(--muted); font-weight: 400; }
+.cp-muted th[scope="row"], .cp-muted td { color: var(--muted); font-size: 14px; font-weight: 400; }
+.cp-own { margin-left: var(--space-1); padding: 1px 6px; border-radius: var(--radius-sm); background: var(--ink); color: var(--bg); font-size: 12px; font-weight: 600; }
+.cp-link { display: block; margin-left: auto; padding: 0; border: 0; background: none; color: var(--primary); font: 400 13px/18px var(--font-sans); text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
+.cp-oil { display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: var(--space-1) var(--space-3); margin-top: var(--space-2); }
+.cp-oil > .cp-link, .cp-oil > .cp-oil__err { flex-basis: 100%; text-align: right; }
+.cp-oil__in { display: flex; align-items: center; gap: var(--space-1); font-size: 13px; color: var(--muted); }
+.cp-oil__in input { width: 84px; height: 32px; padding: 0 var(--space-2); border: 1px solid var(--line-strong); border-radius: var(--radius-sm); background: var(--bg); color: var(--ink); font: 400 14px/20px var(--font-sans); text-align: right; }
+.cp-oil__in input[aria-invalid="true"] { border-color: var(--danger); }
+.cp-oil__err { margin: 0; font-size: 12px; line-height: 16px; color: var(--danger); }
+.cp-oil__err:empty { display: none; }
+.cp .alert[hidden] { display: none; }
 @media (max-width: 1199px) {
-  .tool-layout--wide { grid-template-columns: minmax(0, 1.3fr) minmax(340px, 1fr); }
-  .form-grid--4, .form-grid--3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cp-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .cp-cars { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
-@media (max-width: 899px) { .tool-layout--wide { grid-template-columns: 1fr; } }
-@media (max-width: 599px) { .form-grid--4, .form-grid--3 { grid-template-columns: 1fr; } .form-grid--4 > .field--wide { grid-column: auto; } }
+@media (max-width: 599px) {
+  .cp-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cp-grid > .field--wide { grid-column: 1 / -1; }
+  .cp-cars { grid-template-columns: 1fr; }
+  .cp-pick { left: 0; right: auto; width: 100%; }
+  /* Bảng vuốt ngang; cột tên khoản đứng yên bên trái */
+  .cp-table th[scope="row"] { position: sticky; left: 0; z-index: 1; background: var(--bg); width: auto; min-width: 128px; white-space: normal; }
+  .cp-table { table-layout: auto; }
+  .cp-table thead th:first-child { width: auto; }
+  .cp-col { min-width: 140px; }
+}

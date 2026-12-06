@@ -30,4 +30,4 @@ export const routes = [
 export const notFound = page.notFound;
 
 // Model dùng chung cho trình duyệt: build chép sang dist/js/models/
-export const browserModels = ['so.js', 'chiphi.model.js', 'chiphi.fields.js', 'tragop.model.js', 'tragop.fields.js', 'sosanh.model.js', 'lanbanh.model.js'];
+export const browserModels = ['so.js', 'chiphi.model.js', 'chiphi.fields.js', 'chiphi.table.js', 'tragop.model.js', 'tragop.fields.js', 'sosanh.model.js', 'lanbanh.model.js'];

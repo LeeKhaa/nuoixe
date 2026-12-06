@@ -70,13 +70,20 @@ test('CSS trang chỉ dùng biến, không viết mã màu trực tiếp', () =>
 });
 
 // ---------- GĐ2: trang Chi phí nuôi xe ----------
-test('trang chi phí: có form, kết quả mặc định tính sẵn, dữ liệu cho JS', () => {
+test('trang chi phí: thông số chung, chọn tới 4 xe, bảng so tính sẵn, dữ liệu cho JS', () => {
   const html = read('/chi-phi-nuoi-xe/index.html');
   assert.equal((html.match(/<h1[ >]/g) || []).length, 1);
-  for (const id of ['xe', 'xe2', 'km', 'days', 'price', 'l100', 'l1002', 'parking', 'oilKm']) assert.match(html, new RegExp(`id="${id}"`), id);
-  assert.match(html, new RegExp(`data-r="total">${re(fuelVnd(30, 2.23))}<`), 'kết quả mặc định Air Blade 160, 30 km/ngày');
+  for (const id of ['km', 'days', 'weekend', 'price', 'parking', 'wash', 'oilCost', 'oilKm', 'service', 'insurance', 'l100', 'cp-add', 'cp-pick', 'cp-q', 'cp-table']) assert.match(html, new RegExp(`id="${id}"`), id);
+  assert.equal((html.match(/class="cp-car"/g) || []).length, 1, 'mặc định 1 xe');
+  // Hàng xăng và hàng tổng của bảng mặc định (Air Blade 160, 30 km/ngày) đã tính sẵn lúc build
+  assert.match(html, new RegExp(`cp-row--xang"><th scope="row">Xăng</th><td class="is-num"><span class="cp-v">${re(fuelVnd(30, 2.23))}\u00a0đ<`), 'tiền xăng mặc định');
+  assert.match(html, /cp-row--total cp-total"><th scope="row">Tổng mỗi tháng<\/th>/);
+  assert.doesNotMatch(html, /cp-row--diff/, '1 xe thì không có hàng chênh lệch');
+  assert.match(html, /tối đa 4 xe · đã chọn 1/);
+  for (const k of ['Honda', 'Yamaha']) assert.match(html, new RegExp(`data-brand="${k}">${k}</button>`), k);
   const json = JSON.parse(html.match(/<script type="application\/json" id="chiphi-data">(.*?)<\/script>/s)[1]);
   assert.equal(json.cars['air-blade-160'].l100, 2.23);
+  assert.equal(json.cars['air-blade-160'].brand, 'Honda');
   assert.equal(json.cars['winner-150'], undefined, 'xe chưa có mức ăn xăng không có trong danh sách');
   assert.ok(html.includes(`<link rel="canonical" href="${site.url}/chi-phi-nuoi-xe">`));
 });
@@ -90,7 +97,7 @@ test('mọi ô nhập có nhãn, chỗ báo lỗi và gợi ý', () => {
 });
 
 test('model cho trình duyệt được chép sang dist/js/models, script trang tồn tại', () => {
-  for (const f of ['so.js', 'chiphi.model.js', 'chiphi.fields.js', 'tragop.model.js', 'tragop.fields.js']) {
+  for (const f of ['so.js', 'chiphi.model.js', 'chiphi.fields.js', 'chiphi.table.js', 'tragop.model.js', 'tragop.fields.js']) {
     const strip = (s) => s.replace(/\?v=[0-9a-f]{10}/g, ''); // bỏ mã phiên bản gắn lúc build
     assert.equal(strip(read(`/js/models/${f}`)), fs.readFileSync(new URL(`../app/models/${f}`, import.meta.url), 'utf8'), f);
   }

@@ -2,7 +2,8 @@
 // Dùng chung cho controller (vẽ form) và trình duyệt (kiểm lỗi từng ô).
 import { parseSo } from './so.js';
 
-// group: 'chung' (dùng cho cả 2 xe) hoặc 'xe' (mỗi xe một bộ; xe B thêm hậu tố 2 vào id và param)
+// group: 'chung' (nhập 1 lần, áp dụng cho mọi xe) hoặc 'xe' (mỗi xe một ô; xe thứ i > 1 thêm hậu tố i vào id và param).
+// Nhớt dùng chung, nhưng mỗi xe có thể sửa riêng trong bảng (param ntr, nkr + hậu tố).
 export const FIELDS = [
   { id: 'km', group: 'chung', label: 'Quãng đường mỗi ngày', unit: 'km/ngày', min: 0.1, max: 500, required: true, decimal: true, hint: 'Tính cả đi và về.' },
   { id: 'days', param: 'ng', group: 'chung', label: 'Số ngày đi mỗi tháng', unit: 'ngày', min: 1, max: 31, required: true },
@@ -11,13 +12,20 @@ export const FIELDS = [
   { id: 'parking', param: 'gui', group: 'chung', label: 'Gửi xe', unit: 'đ/tháng', min: 0, max: 10000000 },
   { id: 'wash', param: 'rua', group: 'chung', label: 'Rửa xe', unit: 'đ/tháng', min: 0, max: 10000000 },
   { id: 'l100', param: 'l', group: 'xe', label: 'Mức ăn xăng', unit: 'L/100 km', min: 0.5, max: 10, required: true, decimal: true },
-  { id: 'oilCost', param: 'nt', group: 'xe', label: 'Thay nhớt, mỗi lần', unit: 'đ', min: 0, max: 5000000 },
-  { id: 'oilKm', param: 'nk', group: 'xe', label: 'Thay nhớt sau mỗi', unit: 'km', min: 300, max: 20000, hint: 'Chu kỳ ghi trong sổ bảo hành xe.' },
-  { id: 'service', param: 'bd', group: 'xe', label: 'Bảo dưỡng khác', unit: 'đ/năm', min: 0, max: 50000000 },
-  { id: 'insurance', param: 'bh', group: 'xe', label: 'Bảo hiểm', unit: 'đ/năm', min: 0, max: 10000000 },
+  { id: 'oilCost', param: 'nt', group: 'chung', label: 'Thay nhớt, mỗi lần', unit: 'đ', min: 0, max: 5000000 },
+  { id: 'oilKm', param: 'nk', group: 'chung', label: 'Thay nhớt sau mỗi', unit: 'km', min: 300, max: 20000, hint: 'Xem sổ bảo hành xe.' },
+  { id: 'service', param: 'bd', group: 'chung', label: 'Bảo dưỡng khác', unit: 'đ/năm', min: 0, max: 50000000 },
+  { id: 'insurance', param: 'bh', group: 'chung', label: 'Bảo hiểm', unit: 'đ/năm', min: 0, max: 10000000 },
 ];
 
-export const paramOf = (f, car = 'a') => (f.param || f.id) + (car === 'b' && f.group === 'xe' ? '2' : '');
+export const MAX_CARS = 4;
+export const suffix = (i) => (i > 0 ? String(i + 1) : ''); // xe 1: '', xe 2: '2'…
+export const paramOf = (f, i = 0) => (f.param || f.id) + (f.group === 'xe' ? suffix(i) : '');
+// Nhớt sửa riêng cho 1 xe: dùng lại giới hạn của ô nhớt chung
+export const OWN_OIL = [
+  { id: 'oilCost', param: 'ntr', label: 'Tiền mỗi lần thay nhớt', unit: 'đ', min: 0, max: 5000000 },
+  { id: 'oilKm', param: 'nkr', label: 'Thay nhớt sau mỗi', unit: 'km', min: 300, max: 20000 },
+];
 
 // Kiểm 1 ô. Trả { value, error }: value null = ô trống (hợp lệ nếu không bắt buộc).
 export function checkField(f, raw) {

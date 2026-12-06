@@ -45,3 +45,12 @@ export function compare(a, b) {
   const d = b.total - a.total;
   return { month: d, year: d * 12, threeYears: d * 36 };
 }
+
+// So nhiều xe: xe rẻ nhất và mỗi xe đắt hơn xe đó bao nhiêu. results[i] = null nếu xe đó chưa tính được.
+export function rankMany(results) {
+  const totals = results.map((r) => (r ? r.total : null));
+  const valid = totals.filter((t) => t !== null);
+  if (valid.length < 2) return { cheapest: null, diffs: totals.map(() => null) };
+  const min = Math.min(...valid);
+  return { cheapest: totals.indexOf(min), diffs: totals.map((t) => (t === null ? null : t - min)) };
+}
