@@ -81,7 +81,7 @@ export function check(r, text, today) {
     if (r.date < `${y - 1}${today.slice(4)}` || r.date > `${y + 6}-12-31`) e.push('ngày quá xa');
   }
   if (!r.title || r.title.length > 100) e.push('tiêu đề trống hoặc quá dài');
-  if (!r.desc || r.desc.length > 220) e.push('mô tả trống hoặc quá dài');
+  if (!r.desc || r.desc.length > 90) e.push('mô tả trống hoặc quá dài (tối đa 90 ký tự)');
   if (!r.quote || !norm(text).includes(norm(r.quote))) e.push('câu trích không có nguyên văn trong bài');
   else if (!e.length && !quoteHasDate(r.quote, r.date)) e.push('câu trích không chứa ngày hiệu lực');
   return e;
@@ -128,7 +128,7 @@ export const SYSTEM = `Bạn đọc một bài báo tiếng Việt và chỉ tr�
 Việc: xác định bài có nói về MỘT quy định của nhà nước (luật, nghị định, thông tư, nghị quyết, quyết định của cơ quan có thẩm quyền) đã ban hành, ảnh hưởng tới người đi xe máy ở Việt Nam (chi phí: xăng, thuế phí, biển số, bảo hiểm, đăng kiểm, phạt; hoặc việc được đi xe ở đâu, khi nào), và có NGÀY HIỆU LỰC cụ thể ghi trong bài.
 Không tính: đề xuất, dự thảo, ý kiến, tin giá xe, tin ra mắt xe, tin tai nạn, quy định chỉ cho ô tô.
 Trả JSON đúng dạng:
-{"relevant": true|false, "date": "YYYY-MM-DD", "title": "tên mốc ngắn, tối đa 90 ký tự, nêu đúng việc gì ở đâu", "desc": "1 câu tối đa 200 ký tự: nội dung chính, đúng như bài", "quote": "MỘT câu chép NGUYÊN VĂN từ bài, có chứa ngày hiệu lực"}
+{"relevant": true|false, "date": "YYYY-MM-DD", "title": "tên mốc ngắn, tối đa 90 ký tự, nêu đúng việc gì ở đâu", "desc": "1 câu ngắn tối đa 80 ký tự (hiện trên 1 dòng): nội dung chính, đúng như bài", "quote": "MỘT câu chép NGUYÊN VĂN từ bài, có chứa ngày hiệu lực"}
 Nếu không đủ điều kiện: {"relevant": false}.`;
 
 export function parseJson(text) {

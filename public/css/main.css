@@ -61,7 +61,7 @@
 .hm-tl__d { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
 .hm-tl time { font-weight: 700; font-size: 15px; font-variant-numeric: tabular-nums; }
 .hm-tl b { display: block; font-size: 15px; line-height: 22px; }
-.hm-tl p { margin: 4px 0 0; font-size: 14px; line-height: 20px; color: var(--muted); }
+.hm-tl p { margin: 4px 0 0; font-size: 14px; line-height: 20px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .hm-tl__src { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-top: 4px; }
 .hm-tl__src a { font-size: 13px; color: var(--muted); }
 @media (max-width: 1199px) {
