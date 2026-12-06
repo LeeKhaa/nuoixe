@@ -1,0 +1,24 @@
+<div class="container text-page">
+  {{> partials/breadcrumb}}
+  <h1 class="t-h1">Giới thiệu Nuôi Xe</h1>
+  <div class="prose">
+    <p class="t-body-lg">Nuôi Xe giúp bạn biết trước một chiếc xe máy tốn bao nhiêu tiền mỗi tháng: tiền xăng, gửi xe, nhớt, bảo dưỡng, và tiền trả góp nếu mua góp. Miễn phí, không cần đăng ký, không quảng cáo chen ngang.</p>
+
+    <h2>Số liệu lấy từ đâu</h2>
+    <p>Giá đề xuất, mức ăn xăng và dung tích bình của {{carCount}} mẫu xe được tra từ trang chính thức của hãng và báo uy tín ({{hosts}}). Mỗi trang xe ghi nguồn và ngày tra; số liệu xe cập nhật lần cuối ngày {{dataUpdated}}.</p>
+    <p>Số nào chưa tìm được nguồn thì để trống, không ước chừng. Xe nào thiếu số liệu thì chưa có trang riêng.</p>
+    <p>Hiện {{carCount}} mẫu xe đều mang nhãn <b>"Đã tra, chờ đối chiếu"</b>: số đã tra từ nguồn nhưng chưa được người thứ hai kiểm lại. Nếu thấy số sai, hãy <a href="/lien-he">báo cho chúng tôi</a>.</p>
+
+    <h2>Cách tính</h2>
+    <ul>
+      <li><b>Tiền xăng</b> = km mỗi tháng × mức ăn xăng (L/100 km) ÷ 100 × giá xăng.</li>
+      <li><b>Mức ăn xăng</b> là số hãng đo trong điều kiện chuẩn, nên thực tế thường khác. Honda đo một số xe mới theo cách mới (UDC) cho ra số cao hơn cách cũ; trang có ghi chú khi gặp trường hợp này.</li>
+      <li><b>Trả góp lãi giảm dần</b>: tiền trả đều mỗi tháng = P × r ÷ (1 − (1 + r)<sup>−n</sup>). <b>Lãi phẳng</b>: P ÷ n + P × r.</li>
+      <li><b>Lãi suất thật</b> là mức lãi giảm dần tương đương, sau khi trừ các khoản trả lúc ký (bảo hiểm khoản vay, phí hồ sơ) khỏi số tiền vay và cộng phí thu hộ vào mỗi kỳ.</li>
+    </ul>
+    <p>Kết quả là số tham khảo. Giá ở cửa hàng, hợp đồng trả góp và mức ăn xăng thực tế có thể khác.</p>
+
+    <h2>Độc lập</h2>
+    <p>Nuôi Xe là dự án cá nhân, không thuộc hãng xe, cửa hàng hay công ty tài chính nào. Nếu sau này có liên kết tiếp thị, liên kết đó sẽ được ghi nhãn rõ và không ảnh hưởng tới con số (xem <a href="/dieu-khoan#lien-ket-tiep-thi">Điều khoản</a>).</p>
+  </div>
+</div>

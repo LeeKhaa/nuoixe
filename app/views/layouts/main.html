@@ -7,6 +7,7 @@
   <meta name="description" content="{{description}}">
   {{#noindex}}<meta name="robots" content="noindex">{{/noindex}}
   {{^noindex}}<link rel="canonical" href="{{canonical}}">{{/noindex}}
+  {{#site.googleVerification}}<meta name="google-site-verification" content="{{site.googleVerification}}">{{/site.googleVerification}}
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="{{site.name}}">
   <meta property="og:title" content="{{pageTitle}}">
@@ -24,9 +25,9 @@
     })();
   </script>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+  <link rel="preload" href="/fonts/be-vietnam-pro-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/be-vietnam-pro-vietnamese-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/fonts.css">
   <link rel="stylesheet" href="/css/tokens.css">
   <link rel="stylesheet" href="/css/components.css">
   <link rel="stylesheet" href="/css/main.css">
@@ -39,5 +40,7 @@
 {{{body}}}
   </main>
   {{> partials/footer}}
+  {{#site.analyticsToken}}<!-- Cloudflare Web Analytics: không cookie, không theo dõi cá nhân -->
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{site.analyticsToken}}"}'></script>{{/site.analyticsToken}}
 </body>
 </html>

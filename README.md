@@ -60,4 +60,11 @@ Cài một lần:
    - Deploy command: `npx wrangler deploy` (để mặc định)
 3. **Deploy** → web chạy ở `https://nuoixe.<tên-tài-khoản>.workers.dev`. Sửa `url` trong `app/config.js` cho khớp (hoặc tên miền riêng nếu có).
 
+**Thống kê, Search Console, liên hệ:** điền trong `app/config.js`, đẩy lên là xong.
+- `analyticsToken`: Cloudflare → Analytics & Logs → Web Analytics → Add a site → chép token trong đoạn mã.
+- `googleVerification`: Search Console → thêm thuộc tính "Tiền tố URL" → xác minh bằng "Thẻ HTML" → chép phần `content`. Sau đó gửi `sitemap.xml`.
+- `contactEmail`: email hiện trên trang Liên hệ (để `null` nếu chưa muốn công khai).
+
+`sitemap.xml` và `robots.txt` tự sinh lúc build từ `app/routes.js`.
+
 Sau đó: mỗi lần đẩy code lên `main`, Cloudflare tự build + deploy; nhánh khác có link xem trước riêng. GitHub Actions chạy test cho mọi lần đẩy.

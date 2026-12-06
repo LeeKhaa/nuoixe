@@ -1,6 +1,6 @@
 <div class="container xe-page">
   <div class="xe-page__head">
-    <nav class="breadcrumb" aria-label="Đường dẫn"><ol><li><a href="/">Trang chủ</a></li><li><a href="/xe">Xe máy</a></li><li><span aria-current="page">{{xe.name}}</span></li></ol></nav>
+    {{> partials/breadcrumb}}
     <div class="xe-page__title">
       <div>
         <h1 class="t-h1">{{xe.fullName}}</h1>
@@ -72,5 +72,5 @@
     </aside>
   </div>
 
-  <p class="t-small muted xe-page__sources">Nguồn: {{#sources}}<a href="{{url}}" rel="noopener" target="_blank">{{host}}</a> (tra {{date}}){{^last}} · {{/last}}{{/sources}}. Thấy số sai? Hãy báo cho chúng tôi.</p>
+  <p class="t-small muted xe-page__sources">Nguồn: {{#sources}}<a href="{{url}}" rel="noopener" target="_blank">{{host}}</a> (tra {{date}}){{^last}} · {{/last}}{{/sources}}. Thấy số sai? <a href="/lien-he">Báo cho chúng tôi</a>.</p>
 </div>

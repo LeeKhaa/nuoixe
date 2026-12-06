@@ -5,6 +5,7 @@ import * as xe from '../models/xe.model.js';
 import { monthly } from '../models/chiphi.model.js';
 import { formatSo, formatVND, formatTr } from '../models/so.js';
 import { meta } from './shared.js';
+import { site } from '../config.js';
 
 const xang = JSON.parse(fs.readFileSync(new URL('../../data/xang.json', import.meta.url), 'utf8')).ron95;
 const EXAMPLE_CAR = 'air-blade-160';
@@ -20,7 +21,7 @@ export function home() {
   return {
     view: 'pages/home',
     data: {
-      ...meta({ path: '/', description: 'Nuôi xe máy mỗi tháng hết bao nhiêu? Tính tiền xăng, gửi xe, bảo dưỡng theo mẫu xe của bạn. Tính trả góp và lãi suất thật. Miễn phí, không cần đăng ký.' }),
+      ...meta({ path: '/', ld: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: `${site.url}/`, inLanguage: 'vi' }], description: 'Nuôi xe máy mỗi tháng hết bao nhiêu? Tính tiền xăng, gửi xe, bảo dưỡng theo mẫu xe của bạn. Tính trả góp và lãi suất thật. Miễn phí, không cần đăng ký.' }),
       carCount: cars.length,
       example: {
         name: ex.name,

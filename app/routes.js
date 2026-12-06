@@ -4,6 +4,7 @@ import * as chiphi from './controllers/chiphi.controller.js';
 import * as tragop from './controllers/tragop.controller.js';
 import * as xeCtrl from './controllers/xe.controller.js';
 import * as xe from './models/xe.model.js';
+import * as legal from './controllers/legal.controller.js';
 
 export const routes = [
   { path: '/', handler: page.home },
@@ -12,9 +13,13 @@ export const routes = [
   { path: '/xe', handler: xeCtrl.list },
   // Mỗi xe đủ dữ liệu một trang /xe/[ma]
   ...xe.withPage().map((m) => ({ path: `/xe/${m.slug}`, handler: () => xeCtrl.detail(m.slug) })),
+  { path: '/gioi-thieu', handler: legal.gioiThieu },
+  { path: '/lien-he', handler: legal.lienHe },
+  { path: '/chinh-sach-bao-mat', handler: legal.baoMat },
+  { path: '/dieu-khoan', handler: legal.dieuKhoan },
 ];
 
-// Trang lỗi 404 (xuất ra dist/404.html, Cloudflare Pages tự dùng)
+// Trang lỗi 404 (xuất ra dist/404.html, Cloudflare tự dùng)
 export const notFound = page.notFound;
 
 // Model dùng chung cho trình duyệt: build chép sang dist/js/models/

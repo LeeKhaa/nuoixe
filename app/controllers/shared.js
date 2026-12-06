@@ -12,8 +12,20 @@ export const NAV = [
   { label: 'Trả góp', href: '/tra-gop-xe-may' },
 ];
 
-export function meta({ title, description, path, current }) {
+// crumbs: [{ name, path }] từ cấp trên xuống trang hiện tại (không gồm Trang chủ).
+// ld: dữ liệu có cấu trúc riêng của trang (Product, FAQPage…). BreadcrumbList tự thêm từ crumbs.
+export function meta({ title, description, path, current, crumbs = [], ld = [] }) {
+  const trail = [{ name: 'Trang chủ', path: '/' }, ...crumbs];
+  const all = [...ld];
+  if (crumbs.length) {
+    all.push({
+      '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+      itemListElement: trail.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: site.url + (c.path === '/' ? '/' : c.path) })),
+    });
+  }
   return {
+    breadcrumb: crumbs.length ? trail.map((c, i) => ({ ...c, current: i === trail.length - 1 })) : null,
+    jsonLd: all.length ? JSON.stringify(all.length === 1 ? all[0] : all).replace(/</g, '\\u003c') : null,
     site,
     pageTitle: title ? `${title} – ${site.name}` : `${site.name} – ${site.tagline}`,
     description: description || site.tagline,

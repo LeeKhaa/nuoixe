@@ -91,6 +91,7 @@ export function traGop() {
         description: 'Mua xe máy trả góp mỗi tháng trả bao nhiêu, tổng lãi bao nhiêu? So gói 0% với vay lãi giảm dần, xem lãi suất thật sau khi cộng các loại phí. Miễn phí.',
         path: '/tra-gop-xe-may',
         current: '/tra-gop-xe-may',
+        crumbs: [{ name: 'Trả góp xe máy', path: '/tra-gop-xe-may' }],
       }),
       priceOptions: priceOptions(d.priceKey),
       fieldsChung: chung.map((f) => fieldView(f, d)),

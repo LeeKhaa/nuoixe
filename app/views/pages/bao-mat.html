@@ -1,0 +1,31 @@
+<div class="container text-page">
+  {{> partials/breadcrumb}}
+  <h1 class="t-h1">Chính sách bảo mật</h1>
+  <div class="prose">
+    <p class="muted">Có hiệu lực từ {{effective}}.</p>
+    <p class="t-body-lg">Tóm tắt: Nuôi Xe không có tài khoản, không có form thu thông tin, không đặt cookie theo dõi. Số bạn nhập vào công cụ nằm trên máy của bạn.</p>
+
+    <h2>Số bạn nhập vào công cụ</h2>
+    <p>Quãng đường, giá xăng, giá xe, lãi suất… được tính ngay trên trình duyệt của bạn, không gửi về máy chủ nào.</p>
+    <ul>
+      <li>Để lần sau mở lại vẫn còn, các số này được lưu trong bộ nhớ của trình duyệt (localStorage) trên chính máy bạn. Bấm <b>Đặt lại</b> trong công cụ để xóa.</li>
+      <li>Các số cũng nằm trên địa chỉ trang (URL) để bạn chép link chia sẻ. Ai có link sẽ thấy đúng các số đó, nên đừng nhập thông tin riêng tư vào ô số.</li>
+      <li>Lựa chọn giao diện sáng/tối cũng lưu trong trình duyệt.</li>
+    </ul>
+
+    <h2>Dữ liệu kỹ thuật khi bạn truy cập</h2>
+    <p>Web chạy trên Cloudflare. Như mọi máy chủ web, Cloudflare nhận địa chỉ IP, loại trình duyệt và trang được mở để phục vụ trang và chống tấn công, theo <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener" target="_blank">chính sách bảo mật của Cloudflare</a>. Nuôi Xe không dùng dữ liệu này để nhận diện bạn.</p>
+    {{#analytics}}<p>Chúng tôi dùng Cloudflare Web Analytics để đếm lượt xem trang. Công cụ này không dùng cookie và không theo dõi bạn qua các trang web khác.</p>{{/analytics}}
+    {{^analytics}}<p>Hiện web chưa gắn công cụ thống kê nào. Nếu gắn, chúng tôi chỉ dùng loại không cookie (Cloudflare Web Analytics) và sẽ cập nhật trang này.</p>{{/analytics}}
+    <p>Font chữ được lưu ngay trên web này, không tải từ Google hay bên thứ ba.</p>
+
+    <h2>Liên kết ra ngoài</h2>
+    <p>Các link nguồn (trang hãng xe, báo) dẫn sang trang web khác, có chính sách riêng của họ.</p>
+
+    <h2>Khi có tính năng mới</h2>
+    <p>Nếu sau này có tính năng cần gửi dữ liệu đi (ví dụ trợ lý hỏi đáp, hay form để lại số điện thoại), chúng tôi sẽ cập nhật chính sách này trước khi bật, nói rõ thu gì, để làm gì, lưu bao lâu và xin đồng ý của bạn theo quy định pháp luật Việt Nam về bảo vệ dữ liệu cá nhân.</p>
+
+    <h2>Liên hệ</h2>
+    <p>Câu hỏi về chính sách này: xem trang <a href="/lien-he">Liên hệ</a>.</p>
+  </div>
+</div>

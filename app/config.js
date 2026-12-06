@@ -5,4 +5,12 @@ export const site = {
   url: 'https://nuoixe.dieuphoixe.workers.dev',
   lang: 'vi',
   year: new Date().getFullYear(),
+  // Email nhận góp ý / báo số sai. null = chưa có (trang Liên hệ ghi "đang cập nhật").
+  contactEmail: null,
+  // Nơi báo số sai công khai (cần tài khoản GitHub)
+  issuesUrl: 'https://github.com/LeeKhaa/nuoixe/issues',
+  // Mã Cloudflare Web Analytics (dashboard → Analytics & Logs → Web Analytics). null = chưa gắn.
+  analyticsToken: null,
+  // Mã xác minh Google Search Console (thẻ HTML, chỉ phần content). null = chưa gắn.
+  googleVerification: null,
 };

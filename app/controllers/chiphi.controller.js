@@ -67,6 +67,7 @@ export function chiPhi() {
         description: 'Nuôi xe máy mỗi tháng hết bao nhiêu? Tính tiền xăng, gửi xe, nhớt, bảo dưỡng theo mẫu xe và quãng đường của bạn. So 2 xe cạnh nhau. Miễn phí.',
         path: '/chi-phi-nuoi-xe',
         current: '/chi-phi-nuoi-xe',
+        crumbs: [{ name: 'Chi phí nuôi xe', path: '/chi-phi-nuoi-xe' }],
       }),
       fuelExample: xang.example,
       carsA: carOptions(DEFAULT_CAR),

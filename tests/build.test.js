@@ -134,7 +134,7 @@ test('mỗi trang xe có ≥ 6 số liệu riêng, nguồn có link + ngày, str
     assert.ok(html.includes(`<link rel="canonical" href="${site.url}/xe/${m.slug}">`), m.slug);
     for (const s of m.sources) assert.ok(html.includes(`href="${s.url}"`), `${m.slug}: thiếu link nguồn ${s.url}`);
     const ld = [...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].flatMap((x) => JSON.parse(x[1]));
-    assert.deepEqual(ld.map((x) => x['@type']).sort(), ['FAQPage', 'Product'], m.slug);
+    assert.deepEqual(ld.map((x) => x['@type']).sort(), ['BreadcrumbList', 'FAQPage', 'Product'], m.slug);
     assert.ok(ld.find((x) => x['@type'] === 'FAQPage').mainEntity.length >= 3);
   }
 });
@@ -157,4 +157,48 @@ test('danh sách /xe: đủ xe, link tới từng trang; trang chủ và menu d�
   for (const m of xe.withPage()) assert.match(html, new RegExp(`href="/xe/${m.slug}"`), m.slug);
   assert.match(read('/index.html'), /href="\/xe"/);
   assert.match(read('/tra-gop-xe-may/index.html'), /class="site-nav__link" href="\/xe"/);
+});
+
+// ---------- GĐ5: SEO + trang pháp lý ----------
+test('sitemap.xml có mọi trang (trừ 404), robots.txt trỏ tới sitemap', async () => {
+  const { routes } = await import('../app/routes.js');
+  const xml = read('/sitemap.xml');
+  for (const r of routes) assert.ok(xml.includes(`<loc>${site.url}${r.path}</loc>`), r.path);
+  assert.ok(!xml.includes('404'));
+  assert.equal((xml.match(/<url>/g) || []).length, routes.length);
+  assert.ok(read('/robots.txt').includes(`Sitemap: ${site.url}/sitemap.xml`));
+});
+
+test('mọi trang: 1 thẻ h1, title, description, canonical khớp đường dẫn, lang vi', async () => {
+  const { routes } = await import('../app/routes.js');
+  for (const r of routes) {
+    const html = read(r.path === '/' ? '/index.html' : `${r.path}/index.html`);
+    assert.equal((html.match(/<h1[ >]/g) || []).length, 1, r.path);
+    assert.match(html, /<title>[^<]{10,}<\/title>/, r.path);
+    assert.match(html, /<meta name="description" content="[^"]{30,}">/, r.path);
+    assert.ok(html.includes(`<link rel="canonical" href="${site.url}${r.path}">`), r.path);
+    assert.match(html, /<html lang="vi"/, r.path);
+  }
+});
+
+test('trang có đường dẫn (breadcrumb) có BreadcrumbList khớp; JSON-LD hợp lệ', async () => {
+  const { routes } = await import('../app/routes.js');
+  for (const r of routes.filter((x) => x.path !== '/')) {
+    const html = read(`${r.path}/index.html`);
+    assert.match(html, /class="breadcrumb"/, r.path);
+    const ld = [...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].flatMap((x) => JSON.parse(x[1]));
+    const bc = ld.find((x) => x['@type'] === 'BreadcrumbList');
+    assert.ok(bc, r.path);
+    assert.equal(bc.itemListElement.at(-1).item, site.url + r.path, r.path);
+  }
+});
+
+test('trang pháp lý có trong chân trang; font lưu tại chỗ, không gọi Google Fonts', () => {
+  const home = read('/index.html');
+  for (const p of ['/gioi-thieu', '/lien-he', '/chinh-sach-bao-mat', '/dieu-khoan']) assert.match(home, new RegExp(`href="${p}"`), p);
+  assert.ok(!home.includes('fonts.googleapis.com'));
+  for (const [, href] of read('/css/fonts.css').matchAll(/url\((\/fonts\/[^)]+)\)/g)) {
+    assert.ok(fs.existsSync(new URL(`../dist${href}`, import.meta.url)), href);
+  }
+  assert.match(read('/dieu-khoan/index.html'), /id="lien-ket-tiep-thi"/);
 });

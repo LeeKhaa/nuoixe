@@ -1,6 +1,6 @@
 <div class="container xe-page">
   <div class="xe-page__head">
-    <nav class="breadcrumb" aria-label="Đường dẫn"><ol><li><a href="/">Trang chủ</a></li><li><span aria-current="page">Xe máy</span></li></ol></nav>
+    {{> partials/breadcrumb}}
     <h1 class="t-h1">Giá và mức ăn xăng {{count}} mẫu xe máy</h1>
     <p class="t-body-lg muted xe-page__lead">Số hãng công bố. Tiền xăng tính cho 30 km/ngày, 26 ngày/tháng, xăng {{fuelPrice}}/lít{{#fuelExample}} (số ví dụ){{/fuelExample}}. Bấm tên xe để xem chi tiết.</p>
   </div>

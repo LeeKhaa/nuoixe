@@ -14,7 +14,6 @@ export const LOAN = { downPct: 30, ratePct: 1.5, months: [12, 24] }; // ví dụ
 const fuelMonth = (m, km) => monthly({ kmPerDay: km, daysPerMonth: DAYS, l100: m.fuel.l100, fuelPrice: xang.price });
 const host = (url) => new URL(url).hostname.replace(/^www\./, '');
 const udc = (m) => m.fuel.method === 'udc';
-const json = (o) => JSON.stringify(o).replace(/</g, '\\u003c');
 
 // Các số liệu riêng của xe (gốc có nguồn, hoặc tính thẳng từ số gốc). Test kiểm mỗi trang ≥ 6 số.
 export function facts(m) {
@@ -84,8 +83,9 @@ export function detail(slug) {
         description: `${m.fullName} giá ${formatTrRange(m.price.min, m.price.max)}, ăn xăng ${formatSo(m.fuel.l100, 2)} L/100 km (≈ ${formatSo(m.kmPerLitre, 1)} km/lít). Tiền xăng mỗi tháng, đổ đầy bình bao nhiêu tiền, ví dụ trả góp.`,
         path: `/xe/${m.slug}`,
         current: '/xe',
+        crumbs: [{ name: 'Xe máy', path: '/xe' }, { name: m.name, path: `/xe/${m.slug}` }],
+        ld: jsonLd,
       }),
-      jsonLd: json(jsonLd),
       xe: m,
       subtitle: [m.typeLabel, m.cc ? `${formatSo(m.cc, 1)} cc` : null, m.status === 'ngung-ban' ? `Ngừng bán${m.years ? ` (bán ${m.years})` : ''}` : null].filter(Boolean).join(' · '),
       verifiedBadge: !m.verified,
@@ -132,6 +132,7 @@ export function list() {
         description: `Bảng giá đề xuất, mức ăn xăng hãng công bố, dung tích bình và tiền xăng mỗi tháng của ${cars.length} mẫu xe máy Honda, Yamaha.`,
         path: '/xe',
         current: '/xe',
+        crumbs: [{ name: 'Xe máy', path: '/xe' }],
       }),
       count: cars.length,
       types,

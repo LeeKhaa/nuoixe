@@ -1,0 +1,19 @@
+<div class="container text-page">
+  {{> partials/breadcrumb}}
+  <h1 class="t-h1">Liên hệ</h1>
+  <div class="prose">
+    <p class="t-body-lg">Thấy số liệu sai, công cụ tính chưa đúng, hay muốn có thêm mẫu xe? Hãy cho chúng tôi biết.</p>
+    {{#issuesUrl}}<p><a class="btn btn--primary" href="{{issuesUrl}}/new" rel="noopener" target="_blank">Báo lỗi hoặc góp ý trên GitHub →</a></p>
+    <p class="muted">Cần tài khoản GitHub (miễn phí). Nội dung bạn gửi ở đó ai cũng xem được, nên đừng ghi thông tin cá nhân.</p>{{/issuesUrl}}
+    {{#contactEmail}}<p>Email: <a href="mailto:{{contactEmail}}">{{contactEmail}}</a></p>{{/contactEmail}}
+    {{^contactEmail}}<p class="muted">Địa chỉ email liên hệ đang được cập nhật.</p>{{/contactEmail}}
+    <h2>Khi báo số liệu sai</h2>
+    <p>Để sửa nhanh, bạn gửi kèm:</p>
+    <ul>
+      <li>Trang có số sai (ví dụ: trang Honda Vision).</li>
+      <li>Con số đúng theo bạn.</li>
+      <li>Nguồn: link trang hãng, ảnh bảng giá hoặc giấy tờ xe.</li>
+    </ul>
+    <p>Chúng tôi chỉ đăng số có nguồn, nên nguồn giúp sửa được ngay.</p>
+  </div>
+</div>
