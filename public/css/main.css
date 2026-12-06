@@ -134,6 +134,10 @@
 .prose ul { padding-left: var(--space-5); display: flex; flex-direction: column; gap: var(--space-2); }
 .prose a { color: var(--primary); font-weight: 500; }
 
+/* Chân trang luôn nằm dưới đáy khi trang ít nội dung */
+body { min-height: 100vh; display: flex; flex-direction: column; }
+body > main { flex: 1 0 auto; }
+
 /* ---------- Blog ---------- */
 /* Trang chủ dùng lại blog-grid + blog-side__item */
 .blog-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-5); }
@@ -146,7 +150,6 @@
 .bl-head__in { display: flex; justify-content: space-between; align-items: flex-end; gap: var(--space-6); padding-block: var(--space-6); }
 .bl-head__in .breadcrumb { margin: 0 0 var(--space-1); }
 .bl-head__title { margin: 0 0 var(--space-1); font-size: 28px; line-height: 36px; }
-.bl-head__in p { margin: 0; }
 .bl-head__act { display: flex; gap: var(--space-2); align-items: center; }
 .bl-search { position: relative; width: 440px; max-width: 100%; }
 .bl-search input { width: 100%; height: 40px; border: 1px solid var(--line-strong); border-radius: var(--radius-sm); padding: 0 44px 0 38px; font: 15px var(--font-sans); background: var(--bg); color: var(--ink); }
@@ -154,8 +157,6 @@
 .bl-search input::-webkit-search-cancel-button { display: none; }
 .bl-search svg { position: absolute; left: 12px; top: 11px; color: var(--muted); pointer-events: none; }
 .bl-search kbd { position: absolute; right: 10px; top: 9px; font: 12px var(--font-sans); border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 4px; padding: 1px 6px; color: var(--muted); background: var(--surface); }
-.bl-btn { display: inline-flex; gap: var(--space-2); align-items: center; height: 40px; padding: 0 14px; border: 1px solid var(--line-strong); border-radius: var(--radius-sm); color: var(--ink); text-decoration: none; font-size: 14px; font-weight: 600; background: var(--bg); }
-.bl-btn:hover { border-color: var(--ink); }
 .bl-ws { display: grid; grid-template-columns: 264px minmax(0, 1fr); gap: var(--space-6); padding-block: var(--space-5) var(--space-8); align-items: start; }
 .bl-nav { border: 1px solid var(--line); border-radius: var(--radius-md); overflow: hidden; position: sticky; top: calc(var(--header-h) + var(--space-5)); background: var(--bg); }
 .bl-nav__h { margin: 0; padding: 12px 16px; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); background: var(--surface); border-bottom: 1px solid var(--line); }
@@ -255,7 +256,6 @@
   .bl-nav > .bl-nav__l:first-of-type { flex-direction: row; flex-wrap: wrap; }
   .bl-ws .bl-nav__sep, .bl-ws .bl-nav__sep + .bl-nav__l { display: none; }
   .bl-grid__cat, .bl-grid__date { display: none; }
-  .bl-panel__ft span:last-child { display: none; }
   .blog-grid { grid-template-columns: 1fr; }
   .post__body { font-size: 17px; line-height: 28px; }
   .bl-art__title { font-size: 28px; line-height: 36px; }

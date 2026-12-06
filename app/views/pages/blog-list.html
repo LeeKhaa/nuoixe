@@ -3,11 +3,9 @@
     <div>
       {{> partials/breadcrumb}}
       <h1 class="bl-head__title">Blog</h1>
-      <p class="muted">Giải thích chi phí nuôi xe, trả góp và cách chọn xe bằng số liệu thật.</p>
     </div>
     <div class="bl-head__act">
       <label class="bl-search">{{{icons.search}}}<span class="visually-hidden">Tìm bài viết</span><input id="bl-q" type="search" placeholder="Tìm bài viết…" autocomplete="off"><kbd aria-hidden="true">/</kbd></label>
-      <a class="bl-btn" href="/rss.xml">{{{icons.rss}}}RSS</a>
     </div>
   </div>
 </section>
@@ -40,7 +38,7 @@
         <tr id="bl-empty" hidden><td colspan="3" class="bl-empty">Không có bài nào khớp. <a href="/blog" data-clear>Xóa bộ lọc</a></td></tr>
       </tbody>
     </table>
-    <div class="bl-panel__ft"><span id="bl-shown">Hiển thị {{total}} / {{total}} bài</span><span>AI soạn nháp · người duyệt trước khi đăng · số liệu tính tự động</span></div>
+    <div class="bl-panel__ft"><span id="bl-shown">Hiển thị {{total}} / {{total}} bài</span></div>
   </section>
 </div>
 <script type="module" src="/js/blog.js"></script>
