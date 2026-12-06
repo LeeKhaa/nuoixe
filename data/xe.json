@@ -45,6 +45,9 @@
         "trunk": null,
         "brake": null,
         "source": "https://www.honda.com.vn/xe-may/san-pham/wave-alpha-110?category=1"
+      },
+      "official": {
+        "key": "wave-alpha-110"
       }
     },
     {
@@ -90,7 +93,11 @@
         "trunk": null,
         "brake": null,
         "source": "https://www.honda.com.vn/xe-may/san-pham/vision?category=2",
-        "trunkNote": "Hãng ghi \"để vừa mũ bảo hiểm\", không ghi số lít"
+        "trunkNote": "Hãng ghi \"để vừa mũ bảo hiểm\", không ghi số lít",
+        "trunkManual": true
+      },
+      "official": {
+        "key": "vision"
       }
     },
     {
@@ -145,7 +152,12 @@
           "text": "ABS bánh trước ở bản Đặc biệt",
           "abs": "mot-so-ban"
         },
-        "source": "https://www.honda.com.vn/xe-may/san-pham/lead-abs?category=2"
+        "source": "https://www.honda.com.vn/xe-may/san-pham/lead-abs?category=2",
+        "brakeManual": true,
+        "trunkManual": true
+      },
+      "official": {
+        "key": "lead-abs"
       }
     },
     {
@@ -191,7 +203,12 @@
           "abs": "mot-so-ban"
         },
         "source": "https://www.honda.com.vn/xe-may/san-pham/air-blade-160125?category=2",
-        "note": "Trang Honda chỉ đăng bảng thông số bản 160; thông số máy riêng bản 125 chưa có nguồn chính thức"
+        "note": "Trang Honda chỉ đăng bảng thông số bản 160; thông số máy riêng bản 125 chưa có nguồn chính thức",
+        "brakeManual": true,
+        "trunkManual": true
+      },
+      "official": {
+        "key": "air-blade-160125#125"
       }
     },
     {
@@ -259,7 +276,12 @@
           "text": "ABS bánh trước",
           "abs": "co"
         },
-        "source": "https://www.honda.com.vn/xe-may/san-pham/air-blade-160125?category=2"
+        "source": "https://www.honda.com.vn/xe-may/san-pham/air-blade-160125?category=2",
+        "brakeManual": true,
+        "trunkManual": true
+      },
+      "official": {
+        "key": "air-blade-160125#160"
       }
     },
     {
@@ -318,7 +340,12 @@
           "text": "ABS bánh trước",
           "abs": "co"
         },
-        "source": "https://www.honda.com.vn/xe-may/san-pham/vario-160?category=2"
+        "source": "https://www.honda.com.vn/xe-may/san-pham/vario-160?category=2",
+        "brakeManual": true,
+        "trunkManual": true
+      },
+      "official": {
+        "key": "vario-160"
       }
     },
     {
@@ -368,7 +395,12 @@
           "text": "ABS bánh trước (hãng ghi chú: không phải mọi phiên bản)",
           "abs": "mot-so-ban"
         },
-        "source": "https://www.honda.com.vn/xe-may/san-pham/sh-mode-125?category=2"
+        "source": "https://www.honda.com.vn/xe-may/san-pham/sh-mode-125?category=2",
+        "brakeManual": true,
+        "trunkManual": true
+      },
+      "official": {
+        "key": "sh-mode-125"
       }
     },
     {
@@ -435,7 +467,11 @@
           "text": "ABS bánh trước ở bản Thể thao và Đặc biệt",
           "abs": "mot-so-ban"
         },
-        "source": "https://www.honda.com.vn/xe-may/san-pham/winner-r?category=3"
+        "source": "https://www.honda.com.vn/xe-may/san-pham/winner-r?category=3",
+        "brakeManual": true
+      },
+      "official": {
+        "key": "winner-r"
       }
     },
     {
@@ -555,7 +591,11 @@
           "text": "Đĩa trước, đĩa sau, không ABS (bản Tiêu chuẩn)",
           "abs": "khong"
         },
-        "source": "https://yamaha-motor.com.vn/xe/exciter-155-vva-phien-ban-tieu-chuan-mau-moi-b5vj/"
+        "source": "https://yamaha-motor.com.vn/xe/exciter-155-vva-phien-ban-tieu-chuan-mau-moi-b5vj/",
+        "brakeManual": true
+      },
+      "official": {
+        "key": "exciter"
       }
     },
     {
@@ -605,7 +645,12 @@
           "text": "ABS bánh trước, đĩa sau (bản GP)",
           "abs": "co"
         },
-        "source": "https://yamaha-motor.com.vn/xe/nvx-155-phien-ban-gp-2025-d111-2/"
+        "source": "https://yamaha-motor.com.vn/xe/nvx-155-phien-ban-gp-2025-d111-2/",
+        "brakeManual": true,
+        "trunkManual": true
+      },
+      "official": {
+        "key": "nvx"
       }
     },
     {
@@ -655,7 +700,12 @@
           "text": "Đĩa trước, tang trống sau, không ABS (bản Đặc biệt)",
           "abs": "khong"
         },
-        "source": "https://yamaha-motor.com.vn/xe/janus-phien-ban-dac-biet-mau-moi-2025-bj7x-2/"
+        "source": "https://yamaha-motor.com.vn/xe/janus-phien-ban-dac-biet-mau-moi-2025-bj7x-2/",
+        "brakeManual": true,
+        "trunkManual": true
+      },
+      "official": {
+        "key": "janus-hoan-toan-moi"
       }
     }
   ]
