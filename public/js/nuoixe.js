@@ -35,3 +35,28 @@
   }
   window.NuoiXe = { formatNumber: formatNumber, formatVND: formatVND, formatMillion: formatMillion, parseNumber: parseNumber, setTheme: setTheme };
 })();
+
+/* Bảng cuộn ngang (màn hình hẹp): cho dùng bàn phím cuộn được và đọc được tên vùng. */
+(function () {
+  function mark() {
+    document.querySelectorAll('.table-wrap').forEach(function (w) {
+      var scroll = w.scrollWidth > w.clientWidth + 1;
+      if (scroll) {
+        w.setAttribute('tabindex', '0');
+        w.setAttribute('role', 'region');
+        if (!w.hasAttribute('aria-label')) {
+          var t = w.querySelector('caption') || w.closest('section, details, .card')?.querySelector('h2, h3, summary');
+          w.setAttribute('aria-label', (t ? t.textContent.trim() + ': ' : '') + 'bảng, cuộn ngang để xem thêm');
+        }
+      } else if (w.getAttribute('tabindex') === '0') {
+        w.removeAttribute('tabindex'); w.removeAttribute('role');
+      }
+    });
+  }
+  var timer;
+  function later() { clearTimeout(timer); timer = setTimeout(mark, 150); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mark); else mark();
+  window.addEventListener('resize', later);
+  // Công cụ tính vẽ lại bảng / ẩn hiện kết quả → kiểm tra lại
+  if (window.MutationObserver) new MutationObserver(later).observe(document.body || document.documentElement, { childList: true, subtree: true, attributes: true, attributeFilter: ['hidden', 'open'] });
+})();

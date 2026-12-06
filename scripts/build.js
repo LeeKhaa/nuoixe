@@ -2,7 +2,9 @@
 //   1. Xoá dist/, chép public/ sang, sinh css/tokens.css từ design/tokens.json
 //   2. Mỗi route: controller trả { view, data } → render → dist/<path>/index.html
 //   3. Trang 404 → dist/404.html; sitemap.xml, robots.txt, rss.xml
+//   4. Gắn ?v=<mã> vào mọi link CSS/JS (đổi code là trình duyệt tải bản mới, nên CSS/JS được cache lâu)
 import fs from 'node:fs';
+import crypto from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { routes, notFound, browserModels } from '../app/routes.js';
@@ -41,8 +43,30 @@ export async function build() {
   write(path.join(DIST, 'sitemap.xml'), sitemap(pages));
   write(path.join(DIST, 'robots.txt'), robots());
   write(path.join(DIST, 'rss.xml'), rss());
-
+  versionAssets();
   return pages;
+}
+
+const walk = (dir) => fs.readdirSync(dir, { withFileTypes: true }).flatMap((d) => (d.isDirectory() ? walk(path.join(dir, d.name)) : [path.join(dir, d.name)]));
+
+// Một mã phiên bản cho cả bản build = băm nội dung mọi file CSS/JS.
+export function versionAssets(dist = DIST) {
+  const files = walk(dist);
+  const assets = files.filter((f) => /\.(css|js)$/.test(f)).sort();
+  const hash = crypto.createHash('sha256');
+  for (const f of assets) hash.update(fs.readFileSync(f));
+  const v = hash.digest('hex').slice(0, 10);
+  for (const f of assets.filter((f) => f.endsWith('.js'))) {
+    const src = fs.readFileSync(f, 'utf8');
+    const out = src.replace(/((?:from|import)\s*\(?\s*)(['"])(\.{1,2}\/[^'"?]+\.js)\2/g, `$1$2$3?v=${v}$2`);
+    if (out !== src) fs.writeFileSync(f, out);
+  }
+  for (const f of files.filter((f) => f.endsWith('.html'))) {
+    const src = fs.readFileSync(f, 'utf8');
+    const out = src.replace(/((?:href|src)=")(\/(?:css|js)\/[^"?]+\.(?:css|js))"/g, `$1$2?v=${v}"`);
+    if (out !== src) fs.writeFileSync(f, out);
+  }
+  return v;
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

@@ -83,7 +83,8 @@ test('mọi ô nhập có nhãn, chỗ báo lỗi và gợi ý', () => {
 
 test('model cho trình duyệt được chép sang dist/js/models, script trang tồn tại', () => {
   for (const f of ['so.js', 'chiphi.model.js', 'chiphi.fields.js', 'tragop.model.js', 'tragop.fields.js']) {
-    assert.equal(read(`/js/models/${f}`), fs.readFileSync(new URL(`../app/models/${f}`, import.meta.url), 'utf8'), f);
+    const strip = (s) => s.replace(/\?v=[0-9a-f]{10}/g, ''); // bỏ mã phiên bản gắn lúc build
+    assert.equal(strip(read(`/js/models/${f}`)), fs.readFileSync(new URL(`../app/models/${f}`, import.meta.url), 'utf8'), f);
   }
   for (const js of ['chi-phi.js', 'tra-gop.js']) assert.ok(fs.existsSync(new URL(`../dist/js/${js}`, import.meta.url)), js);
 });
@@ -244,4 +245,18 @@ test('bài blog chưa duyệt thì không lên site (trừ bản nháp)', async 
   assert.deepEqual(blog.validate({ ...base, reviewed: '2026-12-06' }, 'a.md'), []);
   assert.deepEqual(blog.validate({ ...base, draft: true }, 'a.md'), []);
   for (const p of blog.all()) assert.match(String(p.reviewed), /^\d{4}-\d{2}-\d{2}$/, p.slug);
+});
+
+test('mọi link CSS/JS có mã phiên bản ?v= (vì CSS/JS được cache 1 năm)', () => {
+  const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(`${d}/${e.name}`) : [`${d}/${e.name}`]));
+  const files = walk(new URL('../dist', import.meta.url).pathname);
+  for (const f of files.filter((f) => f.endsWith('.html'))) {
+    const refs = [...fs.readFileSync(f, 'utf8').matchAll(/(?:href|src)="(\/(?:css|js)\/[^"]+)"/g)].map((m) => m[1]);
+    for (const r of refs) assert.match(r, /\?v=[0-9a-f]{10}$/, `${f}: ${r}`);
+  }
+  for (const f of files.filter((f) => f.endsWith('.js'))) {
+    const refs = [...fs.readFileSync(f, 'utf8').matchAll(/(?:from|import)\s*\(?\s*['"](\.{1,2}\/[^'"]+)['"]/g)].map((m) => m[1]);
+    for (const r of refs) assert.match(r, /\.js\?v=[0-9a-f]{10}$/, `${f}: ${r}`);
+  }
+  assert.match(read('/_headers'), /\/js\/\*\n\s+Cache-Control: public, max-age=31536000, immutable/);
 });

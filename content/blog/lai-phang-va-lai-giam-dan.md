@@ -31,7 +31,7 @@ Tổng tiền lãi: **{{giam.tong-lai}}**.
 
 ## Đặt cạnh nhau
 
-| | Lãi phẳng | Lãi giảm dần |
+| Mục | Lãi phẳng | Lãi giảm dần |
 |---|---:|---:|
 | Trả mỗi tháng | {{phang.tra-thang}} | {{giam.tra-thang}} |
 | Tổng tiền lãi | {{phang.tong-lai}} | {{giam.tong-lai}} |
