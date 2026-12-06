@@ -1,6 +1,7 @@
 // Dò trang nguồn (chạy trên GitHub Actions, nơi mở được trang hãng). Chỉ đọc và in ra, không ghi gì.
 //   node scripts/do-trang.js links <url> [mẫu-link]   in các link trong trang (lọc theo mẫu)
-//   node scripts/do-trang.js text <url> [từ-khóa]      in chữ của trang (quanh từ khóa nếu có)
+//   node scripts/do-trang.js text <url> [từ-khóa]      in chữ của trang (quanh từ khóa nếu có; * = các đoạn văn dài)
+//   node scripts/do-trang.js raw <url> <regex>         in mã HTML quanh chỗ khớp (dữ liệu nằm trong script)
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36';
 
 async function get(url) {
@@ -24,7 +25,9 @@ export function toText(html) {
 const [mode, url, arg] = process.argv.slice(2);
 const r = await get(url);
 console.log(`=== ${url} → HTTP ${r.status} ${r.url !== url ? `(chuyển tới ${r.url})` : ''} ${r.error || ''} · ${r.body.length} byte`);
-if (mode === 'links') {
+if (mode === 'raw') {
+  for (const m of r.body.matchAll(new RegExp(`.{0,300}${arg}.{0,300}`, 'gis'))) console.log('---', m[0].replace(/\s+/g, ' '));
+} else if (mode === 'links') {
   const links = [...new Set([...r.body.matchAll(/href="([^"#]+)"/g)].map((m) => new URL(m[1], r.url).href))];
   console.log(links.filter((l) => !arg || l.includes(arg)).join('\n'));
 } else {
