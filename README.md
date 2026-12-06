@@ -48,16 +48,16 @@ Theo **Nuôi Xe Design System** (bản máy tính trước). Dùng class có s�
 - `verified: false` = đã tra qua kết quả tìm kiếm, chưa mở trang gốc đối chiếu. Đối chiếu xong thì đổi `true`.
 - `npm test` tự kiểm tra các quy tắc trên.
 
-## Deploy (Cloudflare Pages, miễn phí)
+## Deploy (Cloudflare Workers, miễn phí)
+
+Cấu hình nằm trong `wrangler.jsonc` (web tĩnh từ thư mục `dist`, trang lỗi `404.html`).
 
 Cài một lần:
-1. Cloudflare Dashboard → **Workers & Pages** → **Create** → **Pages** → **Connect to Git** → chọn repo `nuoixe`.
-2. Cấu hình build:
-   - Production branch: `main`
-   - Framework preset: `None`
+1. Cloudflare Dashboard → **Workers & Pages** → **Create** → **Import a repository** → chọn repo `nuoixe`.
+2. Cấu hình:
+   - Project name: `nuoixe`
    - Build command: `npm run build`
-   - Build output directory: `dist`
-   - Biến môi trường: `NODE_VERSION` = `22`
-3. **Save and Deploy** → web chạy ở `https://nuoixe.pages.dev` (nếu tên đã có người dùng, Cloudflare thêm hậu tố; khi đó sửa `url` trong `app/config.js`).
+   - Deploy command: `npx wrangler deploy` (để mặc định)
+3. **Deploy** → web chạy ở `https://nuoixe.<tên-tài-khoản>.workers.dev`. Sửa `url` trong `app/config.js` cho khớp (hoặc tên miền riêng nếu có).
 
 Sau đó: mỗi lần đẩy code lên `main`, Cloudflare tự build + deploy; nhánh khác có link xem trước riêng. GitHub Actions chạy test cho mọi lần đẩy.

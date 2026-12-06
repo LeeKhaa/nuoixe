@@ -1,0 +1,9 @@
+// Cấu hình Cloudflare Workers: web tĩnh, build ra thư mục dist (npm run build).
+{
+  "name": "nuoixe",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  }
+}
