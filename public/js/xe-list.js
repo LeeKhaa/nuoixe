@@ -1,20 +1,43 @@
-// Lọc theo loại xe và sắp xếp bảng danh sách xe (không có JS thì bảng vẫn đủ, sắp theo ăn xăng).
+// Lọc theo loại xe, theo hãng và sắp xếp bảng danh sách xe (không có JS thì bảng vẫn đủ, sắp theo ăn xăng).
+// Số trên mỗi nút lọc đếm theo bộ lọc còn lại (vd chọn Yamaha thì "Tay ga · n" là số xe tay ga của Yamaha).
 const tools = document.getElementById('xe-tools');
 const tbody = document.getElementById('xe-rows');
+const empty = document.getElementById('xe-empty');
 const rows = [...tbody.rows];
-const chips = [...tools.querySelectorAll('[data-type]')];
+const typeChips = [...tools.querySelectorAll('[data-type]')];
+const brandChips = [...tools.querySelectorAll('[data-brand]')];
 const sort = document.getElementById('sx');
-let type = '';
+const params = new URLSearchParams(location.search);
+const has = (chips, key, v) => chips.some((c) => c.dataset[key] === v);
+let type = has(typeChips, 'type', params.get('loai')) ? params.get('loai') : '';
+let brand = has(brandChips, 'brand', params.get('hang')) ? params.get('hang') : '';
+
+const match = (r, t, b) => (!t || r.dataset.type === t) && (!b || r.dataset.brand === b);
 
 function apply() {
   const key = sort.value;
   const cmp = key === 'name' ? (a, b) => a.dataset.name.localeCompare(b.dataset.name, 'vi')
     : (a, b) => Number(a.dataset[key === 'price' ? 'price' : 'l100']) - Number(b.dataset[key === 'price' ? 'price' : 'l100']);
   tbody.append(...rows.sort(cmp));
-  for (const r of rows) r.hidden = !!type && r.dataset.type !== type;
-  for (const c of chips) c.setAttribute('aria-pressed', String(c.dataset.type === type));
+  let shown = 0;
+  for (const r of rows) { r.hidden = !match(r, type, brand); if (!r.hidden) shown++; }
+  empty.hidden = shown > 0;
+  for (const c of typeChips) {
+    c.setAttribute('aria-pressed', String(c.dataset.type === type));
+    c.querySelector('[data-n]').textContent = rows.filter((r) => match(r, c.dataset.type, brand)).length;
+  }
+  for (const c of brandChips) {
+    c.setAttribute('aria-pressed', String(c.dataset.brand === brand));
+    c.querySelector('[data-n]').textContent = rows.filter((r) => match(r, type, c.dataset.brand)).length;
+  }
+  const q = new URLSearchParams(location.search);
+  type ? q.set('loai', type) : q.delete('loai');
+  brand ? q.set('hang', brand) : q.delete('hang');
+  history.replaceState(null, '', `${location.pathname}${q.size ? `?${q}` : ''}`);
 }
 
-for (const c of chips) c.addEventListener('click', () => { type = c.dataset.type; apply(); });
+for (const c of typeChips) c.addEventListener('click', () => { type = c.dataset.type; apply(); });
+for (const c of brandChips) c.addEventListener('click', () => { brand = c.dataset.brand; apply(); });
 sort.addEventListener('change', apply);
 tools.hidden = false;
+if (type || brand) apply();

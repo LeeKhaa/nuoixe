@@ -34,9 +34,9 @@
       </section>
 
       <section class="xe-section" aria-labelledby="gia">
-        <h2 class="t-h2" id="gia">Phiên bản và giá đề xuất</h2>
+        <h2 class="t-h2" id="gia">Phiên bản và giá niêm yết</h2>
         <div class="table-wrap"><table class="table">
-          <caption>Giá {{xe.brand}} đề xuất, chưa gồm lệ phí trước bạ, biển số. Giá ở cửa hàng có thể khác.</caption>
+          <caption>{{#priceFrom}}Giá niêm yết trên <a href="{{url}}" rel="noopener" target="_blank">trang {{name}}</a>, tra ngày {{date}}, tự cập nhật hằng ngày.{{/priceFrom}}{{^priceFrom}}Giá {{xe.brand}} đề xuất.{{/priceFrom}} Chưa gồm lệ phí trước bạ, biển số. Giá ở cửa hàng có thể khác.</caption>
           <thead><tr><th scope="col">Phiên bản</th><th scope="col" class="is-num">Giá</th></tr></thead>
           <tbody>{{#versions}}<tr><th scope="row">{{name}}</th><td class="is-num is-strong">{{price}}</td></tr>{{/versions}}</tbody>
         </table></div>

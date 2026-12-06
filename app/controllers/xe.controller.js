@@ -113,6 +113,7 @@ export function detail(slug) {
       udc: udc(m),
       versions: versions ? versions.map((v) => ({ name: v.name, price: formatVND(v.price) })) : [{ name: m.price.min === m.price.max ? 'Giá đề xuất' : 'Từ', price: formatVND(m.price.min) + (m.price.min === m.price.max ? '' : ` đến ${formatVND(m.price.max)}`) }],
       priceNote: m.priceNote || '',
+      priceFrom: m.official ? { name: m.sources[0].name.replace(/ – .*/, ''), url: m.sources[0].url, date: formatDate(m.sources[0].accessed) } : null,
       stopped: m.status === 'ngung-ban',
       loan: { downPct: LOAN.downPct, down: formatVND(down), rate: formatSo(LOAN.ratePct, 1), base: versions ? `Bản ${versions[0].name}` : 'Giá thấp nhất', items: loans },
       links: {
@@ -134,33 +135,34 @@ export function detail(slug) {
 export function list() {
   const cars = xe.withPage().sort((a, b) => a.fuel.l100 - b.fuel.l100);
   const types = Object.entries(xe.TYPES).map(([value, label]) => ({ value, label, count: cars.filter((c) => c.type === value).length })).filter((t) => t.count);
-  const hosts = [...new Set(cars.flatMap((c) => c.sources.map((s) => host(s.url))))];
+  const brands = [...new Set(cars.map((c) => c.brand))].map((value) => ({ value, count: cars.filter((c) => c.brand === value).length }));
+  const priceHost = (c) => host(c.sources[0].url);
+  const officialHosts = [...new Set(cars.filter((c) => c.official).map(priceHost))];
+  const otherHosts = [...new Set(cars.filter((c) => !c.official).map(priceHost))];
   return {
     view: 'pages/xe-list',
     data: {
       ...meta({
         title: `Giá và mức ăn xăng ${cars.length} mẫu xe máy`,
-        description: `Bảng giá đề xuất, mức ăn xăng hãng công bố, dung tích bình và tiền xăng mỗi tháng của ${cars.length} mẫu xe máy Honda, Yamaha.`,
+        description: `Bảng giá niêm yết theo trang hãng, mức ăn xăng, dung tích bình xăng của ${cars.length} mẫu xe máy ${brands.map((b) => b.value).join(', ')}. Lọc theo loại xe và hãng.`,
         path: '/xe',
         current: '/xe',
         crumbs: [{ name: 'Xe máy', path: '/xe' }],
       }),
       count: cars.length,
-      types,
-      fuelPrice: formatVND(xang.price),
-      fuelExample: xang.example, fuelNote: fuelNote(),
+      types, brands,
       hasUdc: cars.some(udc),
-      hosts: hosts.join(', '),
+      officialHosts: officialHosts.join(', '), otherHosts: otherHosts.join(', '),
       dataDate: formatDate(xe.updated()),
       cars: cars.map((c) => ({
-        slug: c.slug, name: c.fullName, type: c.type, typeLabel: c.typeLabel,
+        slug: c.slug, name: c.fullName, brand: c.brand, type: c.type, typeLabel: c.typeLabel,
         stopped: c.status === 'ngung-ban',
         price: formatTrRange(c.price.min, c.price.max).replace(' tr', ''),
         priceMin: c.price.min,
         l100: formatSo(c.fuel.l100, 2) + (udc(c) ? '*' : ''),
         l100Raw: c.fuel.l100,
         tank: formatSo(c.tank, 1),
-        fuel: formatVND(fuelMonth(c, 30).total) + (udc(c) ? '*' : ''),
+        versions: (c.versions?.length || 0) > 1 ? c.versions.length : null,
       })),
     },
   };

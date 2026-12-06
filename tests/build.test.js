@@ -166,6 +166,10 @@ test('danh sách /xe: đủ xe, link tới từng trang; trang chủ và menu d�
   for (const m of xe.withPage()) assert.match(html, new RegExp(`href="/xe/${m.slug}"`), m.slug);
   assert.match(read('/index.html'), /href="\/xe"/);
   assert.match(read('/tra-gop-xe-may/index.html'), /class="site-nav__link" href="\/xe"/);
+  assert.ok(!html.includes('Tiền xăng/tháng'), 'bỏ cột tiền xăng');
+  assert.match(html, /Giá niêm yết hãng \(tr\)/);
+  for (const b of new Set(xe.withPage().map((m) => m.brand))) assert.match(html, new RegExp(`data-brand="${b}">${b} · <span data-n>\\d+</span>`), b);
+  assert.match(html, /aria-label="Lọc theo hãng xe"/);
 });
 
 // ---------- GĐ5: SEO + trang pháp lý ----------
