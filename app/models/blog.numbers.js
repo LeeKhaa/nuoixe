@@ -61,11 +61,19 @@ export function numbers() {
   set('ab30.tien', formatVND(fab.total));
   set('ab.day-binh', formatVND(ab.tank * xang.price));
   set('ab.binh', formatSo(ab.tank, 1));
-  for (const slug of ['wave-alpha-110', 'vision', 'janus-125', 'vario-160', 'exciter-155-vva', 'winner-x', 'winner-r']) {
-    const m = xe.bySlug(slug);
-    set(`${slug}.ten`, m.fullName);
-    set(`${slug}.l100`, formatSo(m.fuel.l100, 2));
-    set(`${slug}.xang30`, formatVND(fuel(30, m.fuel.l100).total));
+  // Mọi mẫu xe có trang: {slug}.ten, .gia, .l100, .xang30, .gop12… (xem CAR_KEYS)
+  for (const m of xe.withPage()) {
+    const g = (months) => plan({ price: m.price.min, downPct: 30, months, ratePct: 1.5 });
+    const g12 = g(12), g24 = g(24);
+    const v = {
+      ten: m.fullName, gia: formatVND(m.price.min), 'gia-cao': formatVND(m.price.max),
+      l100: formatSo(m.fuel.l100, 2), kml: formatSo(m.kmPerLitre, 1), binh: formatSo(m.tank, 1),
+      'day-binh': formatVND(m.tank * xang.price),
+      xang15: formatVND(fuel(15, m.fuel.l100).total), xang30: formatVND(fuel(30, m.fuel.l100).total), xang50: formatVND(fuel(50, m.fuel.l100).total),
+      'tra-truoc': formatVND(g12.down), gop12: formatVND(g12.monthly), 'gop12-lai': formatVND(g12.interest),
+      gop24: formatVND(g24.monthly), 'gop24-lai': formatVND(g24.interest),
+    };
+    for (const [k, val] of Object.entries(v)) set(`${m.slug}.${k}`, val);
   }
   const wx = xe.bySlug('winner-x'), wr = xe.bySlug('winner-r');
   set('winner.chenh-l100', formatSo(wr.fuel.l100 - wx.fuel.l100, 2));
@@ -81,3 +89,19 @@ export function fill(text, nums, file = '') {
     return nums[k];
   });
 }
+
+// Giải nghĩa khóa số để đưa cho AI viết nháp (AI chỉ được ghi {{khóa}}, không tự viết số).
+export const CAR_KEYS = {
+  ten: 'tên đầy đủ', gia: 'giá đề xuất thấp nhất', 'gia-cao': 'giá đề xuất cao nhất', l100: 'ăn xăng L/100 km (hãng công bố)',
+  kml: 'số km mỗi lít', binh: 'dung tích bình xăng (lít)', 'day-binh': 'tiền đổ đầy bình',
+  xang15: 'tiền xăng/tháng khi đi 15 km/ngày, 26 ngày', xang30: 'tiền xăng/tháng khi đi 30 km/ngày, 26 ngày', xang50: 'tiền xăng/tháng khi đi 50 km/ngày, 26 ngày',
+  'tra-truoc': 'trả trước 30% giá thấp nhất', gop12: 'trả góp mỗi tháng: trả trước 30%, 12 tháng, lãi giảm dần 1,5%/tháng', 'gop12-lai': 'tổng lãi gói 12 tháng đó',
+  gop24: 'trả góp mỗi tháng: trả trước 30%, 24 tháng, lãi giảm dần 1,5%/tháng', 'gop24-lai': 'tổng lãi gói 24 tháng đó',
+};
+export const GENERAL_KEYS = {
+  'xang.gia': 'giá xăng RON 95 site đang dùng (đồng/lít)', 'ngay-du-lieu': 'ngày tra dữ liệu xe',
+  'vay.so-vay': 'số vay ví dụ (Air Blade 160, trả trước 30%)', 'phang.tong-lai': 'tổng lãi phẳng 1,5%/tháng 12 tháng của khoản vay ví dụ',
+  'giam.tong-lai': 'tổng lãi giảm dần 1,5%/tháng 12 tháng của khoản vay ví dụ', 'phang.lai-that-nam': 'lãi suất thật/năm của lãi phẳng 1,5%/tháng',
+  'giam.lai-that-nam': 'lãi suất thật/năm của lãi giảm dần 1,5%/tháng', '0.lai-that-nam': 'lãi suất thật/năm của gói 0% có bảo hiểm 5% + phí thu hộ 15.000 đ/tháng',
+  '0.tong-them': 'tổng tiền trả thêm của gói 0% đó so với mua thẳng',
+};

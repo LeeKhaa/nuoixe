@@ -52,6 +52,20 @@ Theo **Nuôi Xe Design System** (bản máy tính trước). Dùng class có s�
 
 - Số liệu viết dạng `{{khóa}}`, điền lúc build từ `app/models/blog.numbers.js` (khóa sai thì build báo lỗi).
 - **Bài phải có người duyệt mới lên site:** đọc kỹ rồi thêm `reviewed: YYYY-MM-DD` vào phần đầu. Bài chưa duyệt để `draft: true` (không build ra trang).
+- Mỗi mẫu xe có sẵn khóa số `{{<mã-xe>.ten|gia|l100|xang30|gop12…}}` (xem `CAR_KEYS` trong `blog.numbers.js`).
+
+### AI viết nháp (GĐ8)
+
+1. Chủ đề nằm trong `content/chu-de.csv` (từ khóa, chủ đề, chuyên mục, mã xe, công cụ). Ghi `bo` ở cột `trang_thai` để bỏ một chủ đề.
+2. GitHub Action **"Viết nháp bài blog"** chạy sáng thứ Hai (hoặc tự bấm ở tab Actions → Run workflow, điền từ khóa nếu muốn chủ đề riêng):
+   AI viết → `app/models/blog.check.js` kiểm tra (SEO, độ dài, ≥ 3 ô số, không số tự viết, chỉ link nội bộ có thật, không trùng bài) → sai thì gửi lỗi cho AI sửa, tối đa 3 lần → mở Pull Request nhánh `nhap/<slug>` với bài `draft: true` và bản đọc thử đã điền số.
+3. **Duyệt:** đọc trong Pull Request, sửa nếu cần, bấm **Merge** → Action **"Duyệt bài nháp"** tự ghi `reviewed` và bỏ `draft` → bài lên web. Không dùng thì **Close** (tuần sau AI viết lại chủ đề đó, trừ khi ghi `bo`).
+
+Cài một lần:
+- GitHub repo → Settings → Secrets and variables → Actions → **New repository secret**: `GEMINI_API_KEY`, `GROQ_API_KEY`.
+- GitHub repo → Settings → Actions → General → Workflow permissions: chọn **Read and write permissions** và tích **Allow GitHub Actions to create and approve pull requests**.
+
+Chạy trên máy: `.dev.vars` có khóa → `npm run viet-nhap` (hoặc `-- --tu-khoa "…" --xe "vision lead-125"`). Xem bài nháp: `BLOG_DRAFTS=1 npm run dev`.
 
 ## Deploy (Cloudflare Workers, miễn phí)
 

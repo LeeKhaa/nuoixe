@@ -1,0 +1,79 @@
+# AI viết nháp 1 bài blog → mở Pull Request để người duyệt. Bài chỉ lên web khi bạn bấm Merge.
+# Chạy tự động sáng thứ Hai (chủ đề tiếp theo trong content/chu-de.csv), hoặc tự bấm: tab Actions → "Viết nháp bài blog" → Run workflow.
+# Cần GitHub Secrets: GEMINI_API_KEY và/hoặc GROQ_API_KEY (Settings → Secrets and variables → Actions).
+name: Viết nháp bài blog
+on:
+  schedule:
+    - cron: '17 1 * * 1' # 8:17 sáng thứ Hai, giờ Việt Nam
+  workflow_dispatch:
+    inputs:
+      tu_khoa:
+        description: 'Từ khóa chính (để trống = lấy chủ đề tiếp theo trong content/chu-de.csv)'
+        required: false
+      chu_de:
+        description: 'Chủ đề / tiêu đề gợi ý'
+        required: false
+      chuyen_muc:
+        description: 'Chuyên mục'
+        type: choice
+        options: [chon-xe, chi-phi, tra-gop]
+        default: chon-xe
+      xe:
+        description: 'Mã xe liên quan, cách nhau bằng dấu cách (vd. vision lead-125)'
+        required: false
+      cong_cu:
+        description: 'Công cụ dẫn tới'
+        type: choice
+        options: [/chi-phi-nuoi-xe, /tra-gop-xe-may]
+        default: /chi-phi-nuoi-xe
+permissions:
+  contents: write
+  pull-requests: write
+concurrency: viet-nhap
+jobs:
+  viet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: AI viết nháp và tự kiểm tra
+        id: viet
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          TU_KHOA: ${{ inputs.tu_khoa }}
+          CHU_DE: ${{ inputs.chu_de }}
+          CHUYEN_MUC: ${{ inputs.chuyen_muc }}
+          XE: ${{ inputs.xe }}
+          CONG_CU: ${{ inputs.cong_cu }}
+        run: |
+          # Bỏ qua chủ đề đang có bài nháp chờ duyệt (nhánh nhap/…)
+          skip=$(git ls-remote --heads origin 'nhap/*' | sed 's#.*refs/heads/nhap/##' | tr '\n' ' ')
+          args=(--pr-body "$RUNNER_TEMP/pr.md" --bo-qua "$skip")
+          if [ -n "$TU_KHOA" ]; then
+            args+=(--tu-khoa "$TU_KHOA" --chu-de "$CHU_DE" --chuyen-muc "$CHUYEN_MUC" --xe "$XE" --cong-cu "$CONG_CU")
+          fi
+          node scripts/viet-nhap.js "${args[@]}"
+      - name: Kiểm tra build (cả bản có bài nháp)
+        run: |
+          npm test
+          BLOG_DRAFTS=1 npm run build
+      - name: Mở Pull Request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SLUG: ${{ steps.viet.outputs.slug }}
+          TITLE: ${{ steps.viet.outputs.title }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          branch="nhap/$SLUG"
+          git checkout -b "$branch"
+          git add "content/blog/$SLUG.md"
+          git commit -m "Bài nháp: $TITLE"
+          git push origin "$branch"
+          gh api "repos/$GITHUB_REPOSITORY/pulls" -f title="Bài nháp: $TITLE" -f head="$branch" -f base=main -F body=@"$RUNNER_TEMP/pr.md" --jq .html_url

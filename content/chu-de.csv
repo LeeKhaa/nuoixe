@@ -1,0 +1,11 @@
+tu_khoa,chu_de,chuyen_muc,xe,cong_cu,trang_thai
+vision hay lead,"Vision hay Lead: xe nào hợp đi làm trong phố?",chon-xe,vision lead-125,/chi-phi-nuoi-xe,
+xe tay ga tiết kiệm xăng nhất,"Xe tay ga nào tiết kiệm xăng nhất hiện nay?",chon-xe,vision lead-125 air-blade-125 vario-160 janus-125,/chi-phi-nuoi-xe,
+trả góp xe máy 12 tháng hay 24 tháng,"Trả góp xe máy 12 tháng hay 24 tháng thì lợi hơn?",tra-gop,air-blade-160 vision,/tra-gop-xe-may,
+chi phí nuôi xe máy 1 tháng,"Nuôi xe máy 1 tháng hết bao nhiêu tiền?",chi-phi,vision wave-alpha-110,/chi-phi-nuoi-xe,
+air blade 160 hay vario 160,"Air Blade 160 hay Vario 160: so giá và tiền xăng",chon-xe,air-blade-160 vario-160,/chi-phi-nuoi-xe,
+mua xe máy cho sinh viên,"Mua xe máy cho sinh viên: chọn xe nào để tốn ít tiền nhất?",chon-xe,wave-alpha-110 vision janus-125,/chi-phi-nuoi-xe,
+xe máy chạy grab tốn bao nhiêu xăng,"Chạy xe ôm công nghệ: tiền xăng mỗi tháng bao nhiêu?",chi-phi,wave-alpha-110 vision winner-x,/chi-phi-nuoi-xe,
+trả trước bao nhiêu khi mua xe trả góp,"Mua xe trả góp nên trả trước bao nhiêu phần trăm?",tra-gop,vision air-blade-160,/tra-gop-xe-may,
+winner x hay exciter 155,"Winner X hay Exciter 155: xe côn tay nào tốn ít tiền hơn?",chon-xe,winner-x exciter-155-vva,/chi-phi-nuoi-xe,
+xe số tiết kiệm xăng,"Xe số tiết kiệm xăng: Wave Alpha có còn đáng mua?",chon-xe,wave-alpha-110,/chi-phi-nuoi-xe,

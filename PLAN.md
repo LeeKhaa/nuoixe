@@ -384,7 +384,7 @@ Nguyên tắc: **làm từ trong ra ngoài** — dữ liệu và công thức (m
 - **Xong khi:** đạt nghiệm thu A1; tắt khóa AI thì web vẫn dùng bình thường.
 
 ### GĐ8 — AI viết nháp blog
-- **Làm:** `content/chu-de.csv`; `scripts/viet-nhap.js` (chọn chủ đề → gọi `ai.service` → chèn số từ models → lưu `.md` nháp); script kiểm tra bài (độ dài, ≥ 3 số liệu từ site, có link công cụ, không trùng); GitHub Action chạy hằng tuần và mở Pull Request.
+- **Làm:** `content/chu-de.csv`; `scripts/viet-nhap.js` (chọn chủ đề → gọi `ai.service.write` → AI chỉ ghi ô `{{khóa}}`, số do models tính → lưu `.md` nháp); `app/models/blog.check.js` (độ dài, SEO, ≥ 3 số liệu từ site, không số tự viết, link nội bộ, không trùng; sai thì AI sửa tối đa 3 lần); GitHub Action hằng tuần + chạy tay mở Pull Request; merge → Action tự ghi ngày duyệt. Không làm trang admin: GitHub lo đăng nhập, lịch sử, duyệt.
 - **Xong khi:** chạy 1 lệnh ra bài nháp đạt kiểm tra; bạn duyệt → merge → bài lên mạng.
 
 ### GĐ9 — Hoàn thiện + ra mắt

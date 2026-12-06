@@ -1,0 +1,87 @@
+// Kiểm tra bài nháp do AI viết trước khi đưa người duyệt: cấu trúc, SEO, số, link, trùng bài.
+// Trả danh sách lỗi (rỗng = đạt). Lỗi viết rõ để gửi lại cho AI sửa.
+import { parse as parseYaml } from 'yaml';
+import { numbers, fill } from './blog.numbers.js';
+import { validate, slugify } from './blog.model.js';
+import * as xe from './xe.model.js';
+
+const INTERNAL = ['/chi-phi-nuoi-xe', '/tra-gop-xe-may', '/xe', '/blog', '/gioi-thieu'];
+// Số được viết thẳng: giả định đầu vào của các ô số (km/ngày, ngày/tháng, %, kỳ hạn), số nhỏ, năm
+const ALLOWED = new Set([15, 25, 26, 30, 50, 24, 36, 100, 1.5, 2026]);
+const fold = (s) => String(s || '').normalize('NFC').toLowerCase();
+const words = (s) => slugify(String(s || '')).split('-').filter(Boolean);
+const toNum = (t) => Number(t.replace(/\.(?=\d{3}\b)/g, '').replace(',', '.'));
+
+export const LIMITS = { title: [30, 65], description: [110, 160], words: [700, 1800], placeholders: 3, faq: 2, h2: 3 };
+
+export function checkDraft(raw, { keyword = '', existing = [], nums = numbers() } = {}) {
+  const e = [];
+  const m = String(raw).match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
+  if (!m) return ['Thiếu phần đầu YAML nằm giữa hai dòng ---'];
+  const keys = [...new Set([...raw.matchAll(/\{\{\s*([\w.-]+)\s*\}\}/g)].map((x) => x[1]))];
+  const unknown = keys.filter((k) => !(k in nums));
+  if (unknown.length) return [`Khóa số không tồn tại: ${unknown.join(', ')}. Chỉ dùng khóa trong danh sách được cho.`];
+  let front;
+  try { front = parseYaml(fill(m[1], nums)); } catch (err) { return [`Phần đầu YAML sai cú pháp: ${err.message.split('\n')[0]}`]; }
+  if (!front || typeof front !== 'object') return ['Phần đầu YAML rỗng'];
+  const bodyRaw = m[2];
+  const body = fill(bodyRaw, nums);
+  e.push(...validate(front, '').map((x) => x.replace(/^: /, '')));
+
+  // SEO
+  const [tMin, tMax] = LIMITS.title, [dMin, dMax] = LIMITS.description;
+  const title = String(front.title || ''), desc = String(front.description || '');
+  if (title.length < tMin || title.length > tMax) e.push(`title dài ${title.length} ký tự, cần ${tMin}–${tMax}`);
+  if (desc.length < dMin || desc.length > dMax) e.push(`description dài ${desc.length} ký tự (sau khi điền số), cần ${dMin}–${dMax}`);
+  const kw = words(keyword);
+  const has = (text) => kw.every((w) => words(text).includes(w));
+  if (kw.length) {
+    if (!has(title)) e.push(`title phải chứa từ khóa "${keyword}"`);
+    const first = body.split(/\n\s*\n/).find((p) => p.trim() && !p.startsWith('#')) || '';
+    if (!has(first)) e.push(`đoạn mở đầu phải chứa từ khóa "${keyword}"`);
+  }
+  if (/^# /m.test(body)) e.push('không dùng tiêu đề cấp 1 (#) trong bài, chỉ dùng ## và ###');
+  const h2 = (body.match(/^## /gm) || []).length;
+  if (h2 < LIMITS.h2) e.push(`cần ít nhất ${LIMITS.h2} mục ## (đang có ${h2})`);
+  const n = body.replace(/[#*|`>\-[\]()]/g, ' ').split(/\s+/).filter(Boolean).length;
+  if (n < LIMITS.words[0] || n > LIMITS.words[1]) e.push(`bài dài ${n} chữ, cần ${LIMITS.words[0]}–${LIMITS.words[1]}`);
+  const faq = Array.isArray(front.faq) ? front.faq : [];
+  if (faq.length < LIMITS.faq || faq.some((f) => !f?.q || !f?.a)) e.push(`faq cần ít nhất ${LIMITS.faq} câu, mỗi câu có q và a`);
+  if (!front.summary) e.push('thiếu summary (tóm tắt 1–2 câu)');
+
+  // Số: phải lấy từ ô {{khóa}}
+  const bodyKeys = keys.filter((k) => bodyRaw.includes(k));
+  if (bodyKeys.length < LIMITS.placeholders) e.push(`cần ít nhất ${LIMITS.placeholders} số lấy từ ô {{khóa}} trong thân bài (đang có ${bodyKeys.length})`);
+  const carNums = new Set(xe.all().flatMap((c) => (c.name.match(/\d+/g) || []).map(Number)));
+  const plain = raw.replace(/\{\{[^}]*\}\}/g, ' ').replace(/^(date|reviewed|updated):.*$/gm, '').replace(/\]\([^)]*\)/g, ']').replace(/^(tool|cars):.*$/gm, '');
+  const bad = [...new Set((plain.match(/\d[\d.,]*\d|\d/g) || []).filter((t) => {
+    const v = toNum(t);
+    return !(Number.isInteger(v) && v <= 12) && !ALLOWED.has(v) && !carNums.has(v);
+  }))];
+  if (bad.length) e.push(`có số tự viết không qua ô {{khóa}}: ${bad.slice(0, 8).join(', ')}. Thay bằng khóa phù hợp hoặc bỏ đi.`);
+
+  // Link: chỉ link nội bộ có thật
+  const slugs = new Set(xe.withPage().map((c) => c.slug));
+  const links = [...body.matchAll(/\]\(([^)\s]+)\)/g)].map((x) => x[1]);
+  const badLinks = links.filter((h) => {
+    if (!h.startsWith('/')) return true;
+    const p = h.split(/[?#]/)[0];
+    if (INTERNAL.includes(p)) return false;
+    if (p.startsWith('/xe/')) return !slugs.has(p.slice(4));
+    if (p.startsWith('/blog/')) return !existing.some((x) => x.slug === p.slice(6));
+    return true;
+  });
+  if (badLinks.length) e.push(`link không hợp lệ (chỉ dùng link nội bộ có thật): ${badLinks.join(', ')}`);
+  if (!links.some((h) => ['/chi-phi-nuoi-xe', '/tra-gop-xe-may'].includes(h.split('?')[0]))) e.push('cần ít nhất 1 link tới công cụ /chi-phi-nuoi-xe hoặc /tra-gop-xe-may trong thân bài');
+  for (const c of front.cars || []) if (!slugs.has(c)) e.push(`cars có xe không tồn tại: ${c}`);
+
+  // Trùng bài cũ
+  const tw = new Set(words(title));
+  for (const x of existing) {
+    const xw = new Set(words(x.title));
+    const inter = [...tw].filter((w) => xw.has(w)).length;
+    const jac = inter / (new Set([...tw, ...xw]).size || 1);
+    if (jac >= 0.6) e.push(`title quá giống bài đã có: "${x.title}"`);
+  }
+  return e;
+}

@@ -2,6 +2,7 @@
   <div class="grid-12 post-layout">
     <article class="post">
       {{> partials/breadcrumb}}
+      {{#post.draft}}<div class="alert alert--warning" role="note"><p><b>Bản nháp chờ duyệt.</b> Trang này chỉ có ở link xem trước, chưa lên web thật.</p></div>{{/post.draft}}
       <span class="badge badge--primary post__badge">{{post.categoryLabel}}</span>
       <h1 class="t-h1">{{post.title}}</h1>
       <p class="t-small muted post__meta">{{post.dateText}}{{#post.updatedText}} · cập nhật {{post.updatedText}}{{/post.updatedText}} · {{post.minutes}} phút đọc · AI soạn nháp, số liệu tính tự động bằng công cụ Nuôi Xe</p>

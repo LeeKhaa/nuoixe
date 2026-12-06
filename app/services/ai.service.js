@@ -5,8 +5,8 @@
 const MAX_ROUNDS = 2;
 const TIMEOUT = 15000;
 
-async function post(url, headers, body, fetchFn) {
-  const res = await fetchFn(url, { method: 'POST', headers: { 'content-type': 'application/json', ...headers }, body: JSON.stringify(body), signal: AbortSignal.timeout(TIMEOUT) });
+async function post(url, headers, body, fetchFn, timeout = TIMEOUT) {
+  const res = await fetchFn(url, { method: 'POST', headers: { 'content-type': 'application/json', ...headers }, body: JSON.stringify(body), signal: AbortSignal.timeout(timeout) });
   if (!res.ok) {
     // Lấy câu báo lỗi ngắn của nhà cung cấp (không chứa khóa) để ghi log
     const why = await res.text().then((t) => { try { return JSON.parse(t).error?.message || t; } catch (e) { return t; } }).catch(() => '');
@@ -82,6 +82,41 @@ export async function ask(env, input) {
   const errors = [];
   for (const [name, run] of chain) {
     try { return { ...(await run(input)), errors }; } catch (e) { errors.push(`${name}: ${e.message}`); }
+  }
+  throw new Error(`Không gọi được AI: ${errors.join('; ') || 'chưa có khóa'}`);
+}
+
+// Viết văn bản dài (bài nháp blog), không dùng công cụ. Gemini trước, lỗi thì Groq.
+// messages: [{ role: 'user'|'assistant', content }] để gửi lại lỗi cho AI sửa.
+const WRITE_TIMEOUT = 180000;
+export async function write(env, { system, messages, fetchFn = fetch }) {
+  const chain = [
+    env.GEMINI_API_KEY && ['gemini', async () => {
+      const model = env.BLOG_GEMINI_MODEL || 'gemini-flash-latest';
+      const data = await post(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, { 'x-goog-api-key': env.GEMINI_API_KEY }, {
+        systemInstruction: { parts: [{ text: system }] },
+        contents: messages.map((m) => ({ role: m.role === 'assistant' ? 'model' : 'user', parts: [{ text: m.content }] })),
+        generationConfig: { temperature: 0.6, maxOutputTokens: 12000 },
+      }, fetchFn, WRITE_TIMEOUT);
+      return (data.candidates?.[0]?.content?.parts || []).map((p) => (p.thought ? '' : p.text || '')).join('').trim();
+    }],
+    env.GROQ_API_KEY && ['groq', async () => {
+      const model = env.BLOG_GROQ_MODEL || 'openai/gpt-oss-120b';
+      const data = await post('https://api.groq.com/openai/v1/chat/completions', { authorization: `Bearer ${env.GROQ_API_KEY}` }, {
+        model, temperature: 0.6, max_completion_tokens: 12000,
+        messages: [{ role: 'system', content: system }, ...messages],
+        ...(model.startsWith('openai/gpt-oss') ? { reasoning_effort: 'medium' } : {}),
+      }, fetchFn, WRITE_TIMEOUT);
+      return (data.choices?.[0]?.message?.content || '').trim();
+    }],
+  ].filter(Boolean);
+  const errors = [];
+  for (const [name, run] of chain) {
+    try {
+      const text = await run();
+      if (text) return { text, provider: name, errors };
+      errors.push(`${name}: trả rỗng`);
+    } catch (e) { errors.push(`${name}: ${e.message}`); }
   }
   throw new Error(`Không gọi được AI: ${errors.join('; ') || 'chưa có khóa'}`);
 }

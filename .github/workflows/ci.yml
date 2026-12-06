@@ -1,5 +1,5 @@
 # Kiểm tra mỗi lần đẩy code / mở Pull Request: build + chạy test.
-# (Deploy do Cloudflare Pages tự làm khi có code mới trên main.)
+# (Deploy do Cloudflare Workers tự làm khi có code mới trên main.)
 name: Kiểm tra
 on:
   push:

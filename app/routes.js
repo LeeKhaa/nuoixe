@@ -17,6 +17,7 @@ export const routes = [
   ...xe.withPage().map((m) => ({ path: `/xe/${m.slug}`, handler: () => xeCtrl.detail(m.slug) })),
   { path: '/blog', handler: blogCtrl.list },
   ...blog.all().map((p) => ({ path: `/blog/${p.slug}`, handler: () => blogCtrl.post(p.slug) })),
+  ...blog.drafts().map((p) => ({ path: `/blog/${p.slug}`, handler: () => blogCtrl.post(p.slug), draft: true })),
   { path: '/gioi-thieu', handler: legal.gioiThieu },
   { path: '/lien-he', handler: legal.lienHe },
   { path: '/chinh-sach-bao-mat', handler: legal.baoMat },

@@ -45,6 +45,7 @@ export function post(slug) {
         crumbs: [{ name: 'Blog', path: '/blog' }, { name: p.title, path: `/blog/${p.slug}` }], ld,
       }),
       ogType: 'article',
+      noindex: !!p.draft,
       post: { ...p, dateText: formatDate(p.date), updatedText: p.updated !== p.date ? formatDate(p.updated) : null },
       cars: p.cars.map((s) => xe.bySlug(s)).filter(xe.hasPage).map((m) => ({ name: m.fullName, href: `/xe/${m.slug}` })),
       related: blog.related(p).map(card),

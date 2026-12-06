@@ -1,0 +1,31 @@
+# Bấm Merge Pull Request bài nháp (nhánh nhap/…) = đã duyệt: tự ghi "reviewed: <ngày>", bỏ "draft: true" → bài lên web.
+name: Duyệt bài nháp
+on:
+  pull_request:
+    types: [closed]
+permissions:
+  contents: write
+jobs:
+  duyet:
+    if: github.event.pull_request.merged && startsWith(github.event.pull_request.head.ref, 'nhap/')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - name: Ghi ngày duyệt và đẩy lên main
+        env:
+          HEAD_REF: ${{ github.event.pull_request.head.ref }}
+        run: |
+          slug="${HEAD_REF#nhap/}"
+          node scripts/duyet-bai.js "$slug"
+          if git diff --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -am "Duyệt bài: $slug"
+          git push origin main
+          git push origin --delete "$HEAD_REF" || true

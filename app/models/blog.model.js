@@ -39,9 +39,15 @@ function render(md) {
   return { html: marked.parse(md), toc };
 }
 
-let cache;
-export function all() {
-  if (cache) return cache;
+// Bản xem trước của nhánh bài nháp (nhap/…) hoặc BLOG_DRAFTS=1: build cả bài nháp (noindex, không vào danh sách)
+export const showDrafts = () => process.env.BLOG_DRAFTS === '1' || String(process.env.WORKERS_CI_BRANCH || '').startsWith('nhap/');
+
+let cache, parsed;
+export const all = () => (cache ||= parse().filter((p) => !p.draft));
+export const drafts = () => (showDrafts() ? parse().filter((p) => p.draft) : []);
+
+function parse() {
+  if (parsed) return parsed;
   const nums = numbers();
   const files = fs.existsSync(DIR) ? fs.readdirSync(DIR).filter((f) => f.endsWith('.md') && !f.startsWith('_')) : [];
   const posts = files.map((f) => {
@@ -66,9 +72,9 @@ export function all() {
       html, toc,
       minutes: Math.max(1, Math.round(words / 200)),
     };
-  }).filter((p) => !p.draft);
-  cache = posts.sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title, 'vi'));
-  return cache;
+  });
+  parsed = posts.sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title, 'vi'));
+  return parsed;
 }
 
 export function validate(front, file = '') {
@@ -83,7 +89,18 @@ export function validate(front, file = '') {
   return e;
 }
 
-export const bySlug = (slug) => all().find((p) => p.slug === slug) || null;
+export const bySlug = (slug) => all().find((p) => p.slug === slug) || drafts().find((p) => p.slug === slug) || null;
+
+// Danh sách mọi bài (cả nháp): slug + tiêu đề, để kiểm tra trùng khi viết bài mới
+export function index() {
+  const nums = numbers();
+  if (!fs.existsSync(DIR)) return [];
+  return fs.readdirSync(DIR).filter((f) => f.endsWith('.md') && !f.startsWith('_')).map((f) => {
+    const m = fs.readFileSync(new URL(f, DIR), 'utf8').match(/^---\n([\s\S]*?)\n---/);
+    const front = m ? parseYaml(fill(m[1], nums, f)) : {};
+    return { slug: f.replace(/\.md$/, ''), title: String(front.title || ''), draft: !!front.draft };
+  });
+}
 
 // Bài liên quan: cùng chuyên mục trước, rồi bài mới nhất
 export function related(post, n = 3) {

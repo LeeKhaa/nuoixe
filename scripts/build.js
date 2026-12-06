@@ -34,7 +34,7 @@ export async function build() {
   for (const route of routes) {
     const { view, data } = await route.handler();
     write(outFile(route.path), render(view, data));
-    pages.push(route.path);
+    if (!route.draft) pages.push(route.path); // bài nháp không vào sitemap
   }
   const { view, data } = await notFound();
   write(path.join(DIST, '404.html'), render(view, data));
