@@ -34,7 +34,7 @@ export function home() {
       tools: [
         { name: 'Chi phí nuôi xe', desc: 'Xăng, gửi xe, nhớt, bảo dưỡng mỗi tháng hết bao nhiêu. So được 2 xe cạnh nhau.', href: '/chi-phi-nuoi-xe', cta: 'Bắt đầu tính', featured: true },
         { name: 'Trả góp xe máy', desc: 'Tiền trả mỗi tháng, tổng lãi và lãi suất thật của gói "0%". So 2 gói cạnh nhau.', href: '/tra-gop-xe-may', cta: 'Tính trả góp' },
-        { name: 'So sánh 2 xe', desc: 'Đặt 2 mẫu xe cạnh nhau: giá, xăng, chi phí 3 năm.', status: 'Sắp có' },
+        { name: 'So sánh 2 xe', desc: 'Đặt 2 mẫu xe cạnh nhau: giá, ăn xăng, tổng tiền giá xe + xăng sau 3 năm.', href: '/so-sanh-xe', cta: 'So sánh ngay' },
       ],
       picks: PICKS.map((s) => xe.bySlug(s)).filter(xe.hasPage).map((m) => ({
         name: m.fullName, href: `/xe/${m.slug}`, cost: `/chi-phi-nuoi-xe?xe=${m.slug}`,

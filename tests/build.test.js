@@ -268,3 +268,14 @@ test('mọi link CSS/JS có mã phiên bản ?v= (vì CSS/JS được cache 1 n�
   }
   assert.match(read('/_headers'), /\/js\/\*\n\s+Cache-Control: public, max-age=31536000, immutable/);
 });
+
+test('trang /so-sanh-xe: có kết quả dựng sẵn, nút So sánh trên trang xe và trang chủ dẫn tới', () => {
+  const html = read('/so-sanh-xe/index.html');
+  assert.match(html, /<h1[^>]*>So sánh 2 xe máy<\/h1>/);
+  assert.match(html, /data-r="summary"[^>]*>Sau 3 năm, /);
+  assert.equal((html.match(/<tr data-row=/g) || []).length, 9);
+  assert.match(html, /Chưa gồm nhớt, bảo dưỡng/);
+  assert.match(read('/index.html'), /href="\/so-sanh-xe"/);
+  assert.match(read('/xe/air-blade-160/index.html'), /href="\/so-sanh-xe\?a=air-blade-160&amp;b=/);
+  assert.ok(fs.existsSync(new URL('../dist/js/models/sosanh.model.js', import.meta.url)));
+});

@@ -2,6 +2,7 @@
 import * as page from './controllers/page.controller.js';
 import * as chiphi from './controllers/chiphi.controller.js';
 import * as tragop from './controllers/tragop.controller.js';
+import * as sosanh from './controllers/sosanh.controller.js';
 import * as xeCtrl from './controllers/xe.controller.js';
 import * as xe from './models/xe.model.js';
 import * as legal from './controllers/legal.controller.js';
@@ -12,6 +13,7 @@ export const routes = [
   { path: '/', handler: page.home },
   { path: '/chi-phi-nuoi-xe', handler: chiphi.chiPhi },
   { path: '/tra-gop-xe-may', handler: tragop.traGop },
+  { path: '/so-sanh-xe', handler: sosanh.soSanh },
   { path: '/xe', handler: xeCtrl.list },
   // Mỗi xe đủ dữ liệu một trang /xe/[ma]
   ...xe.withPage().map((m) => ({ path: `/xe/${m.slug}`, handler: () => xeCtrl.detail(m.slug) })),
@@ -28,4 +30,4 @@ export const routes = [
 export const notFound = page.notFound;
 
 // Model dùng chung cho trình duyệt: build chép sang dist/js/models/
-export const browserModels = ['so.js', 'chiphi.model.js', 'chiphi.fields.js', 'tragop.model.js', 'tragop.fields.js'];
+export const browserModels = ['so.js', 'chiphi.model.js', 'chiphi.fields.js', 'tragop.model.js', 'tragop.fields.js', 'sosanh.model.js'];

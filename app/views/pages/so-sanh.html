@@ -1,0 +1,58 @@
+<div class="container tool-page">
+  <div class="tool-page__head">
+    {{> partials/breadcrumb}}
+    <h1 class="t-h1">So sánh 2 xe máy</h1>
+    <p class="t-body-lg muted">Chọn 2 trong {{carCount}} mẫu xe. Bảng đặt giá, mức ăn xăng và tổng tiền giá xe + xăng cạnh nhau, ô tốt hơn được tô màu.</p>
+  </div>
+
+  <form id="sosanh" class="ss-form" novalidate>
+    <div class="field">
+      <label class="field__label" for="a">Xe thứ nhất</label>
+      <select class="select" id="a" name="a">{{#carsA}}<optgroup label="{{brand}}">{{#cars}}<option value="{{slug}}"{{#selected}} selected{{/selected}}>{{label}}</option>{{/cars}}</optgroup>{{/carsA}}</select>
+    </div>
+    <button class="btn btn--secondary ss-form__swap" type="button" id="doi-cho" aria-label="Đổi chỗ 2 xe" title="Đổi chỗ 2 xe">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h13l-4-4M17 17H4l4 4"/></svg>
+    </button>
+    <div class="field">
+      <label class="field__label" for="b">Xe thứ hai</label>
+      <select class="select" id="b" name="b">{{#carsB}}<optgroup label="{{brand}}">{{#cars}}<option value="{{slug}}"{{#selected}} selected{{/selected}}>{{label}}</option>{{/cars}}</optgroup>{{/carsB}}</select>
+    </div>
+    <div class="field">
+      <label class="field__label" for="km">Quãng đường mỗi ngày</label>
+      <div class="field__control"><input class="field__input" id="km" name="km" inputmode="decimal" autocomplete="off" value="{{km}}" aria-describedby="km-err"><span class="field__unit">km/ngày</span></div>
+      <p class="field__error" id="km-err" role="alert"></p>
+    </div>
+    <div class="field">
+      <label class="field__label" for="nam">Tính trong</label>
+      <select class="select" id="nam" name="nam">{{#years}}<option value="{{value}}"{{#selected}} selected{{/selected}}>{{value}} năm</option>{{/years}}</select>
+    </div>
+  </form>
+
+  <section class="result ss-result" id="ket-qua" aria-labelledby="kq-title">
+    <h2 class="visually-hidden" id="kq-title">Kết quả so sánh</h2>
+    <p class="ss-result__summary" data-r="summary" aria-live="polite">{{result.summary}}</p>
+    <p class="result__error" data-r="error" hidden>Nhập quãng đường mỗi ngày từ 1 đến 500 km để xem kết quả.</p>
+    <div class="table-wrap" data-r="table-wrap">
+      <table class="table ss-table">
+        <caption class="visually-hidden">So sánh giá, ăn xăng và chi phí của 2 xe. Ô tô màu là ô có số tốt hơn.</caption>
+        <thead><tr><th scope="col">Khoản</th><th scope="col" class="is-num"><a href="{{result.a.href}}" data-r="a-name">{{result.a.name}}</a></th><th scope="col" class="is-num"><a href="{{result.b.href}}" data-r="b-name">{{result.b.name}}</a></th></tr></thead>
+        <tbody data-r="rows">
+          {{#result.rows}}<tr data-row="{{key}}"{{#strong}} class="is-strong"{{/strong}}><th scope="row">{{label}}</th><td class="is-num{{#betterA}} is-better{{/betterA}}" data-c="a">{{a}}</td><td class="is-num{{#betterB}} is-better{{/betterB}}" data-c="b">{{b}}</td></tr>{{/result.rows}}
+        </tbody>
+      </table>
+    </div>
+    <div class="alert alert--warning" data-r="warn"{{^result.warn}} hidden{{/result.warn}}>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l10 18H2L12 3z"/><path d="M12 10v5M12 18h.01"/></svg>
+      <p data-r="warn-text">{{result.warn}}</p>
+    </div>
+    <p class="result__note">Chỉ gồm giá đề xuất thấp nhất của hãng và tiền xăng (26 ngày/tháng, mức ăn xăng hãng công bố, tra {{dataDate}}). Chưa gồm nhớt, bảo dưỡng, bảo hiểm, phí đăng ký, biển số: các khoản này chưa có nguồn đáng tin nên không đoán. Giá xăng {{fuelPrice}}/lít ({{fuelNote}}).</p>
+    <div class="btn-row">
+      <a class="btn btn--primary" href="{{result.costLink}}" data-r="cost-link">Tính thêm gửi xe, nhớt, bảo dưỡng →</a>
+      <button class="btn btn--secondary" type="button" id="chia-se">Chép link so sánh</button>
+    </div>
+    <p class="t-small muted" id="chia-se-tb" role="status"></p>
+  </section>
+</div>
+
+<script type="application/json" id="sosanh-data">{{{clientJson}}}</script>
+<script type="module" src="/js/so-sanh.js"></script>

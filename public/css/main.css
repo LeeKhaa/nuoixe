@@ -210,3 +210,36 @@ body.has-result-bar .chat-launcher { bottom: calc(76px + var(--space-3)); }
   .chat-launcher span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 }
 @media (max-width: 359px) { .result-bar__value { font-size: 15px; } .result-bar__btn { padding-inline: var(--space-3); } }
+
+/* ---------- So sánh 2 xe ---------- */
+.ss-form { display: grid; grid-template-columns: minmax(0, 1.4fr) auto minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, 0.8fr); gap: var(--space-4); align-items: start; margin-bottom: var(--space-6); }
+.ss-form__swap { margin-top: 28px; min-width: var(--control-h); padding: 0; }
+.ss-result { display: flex; flex-direction: column; gap: var(--space-4); }
+.ss-result__summary { margin: 0; font-size: 18px; line-height: 28px; font-weight: 600; color: var(--ink); }
+.ss-table { font-size: 16px; }
+.ss-table thead th { font-size: 15px; color: var(--ink); }
+.ss-table thead th a { color: inherit; }
+.ss-table tbody th { font-weight: 500; color: var(--ink); border-bottom: 1px solid var(--line); font-size: 15px; white-space: normal; }
+.ss-table td.is-better { font-weight: 700; }
+.ss-table td.is-better::after { content: " ✓"; }
+.ss-table tr.is-strong th, .ss-table tr.is-strong td { font-weight: 700; font-size: 17px; border-top: 2px solid var(--ink); }
+@media (max-width: 899px) {
+  .ss-form { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); }
+  .ss-form > .field:nth-of-type(n+3) { grid-column: span 1; }
+}
+@media (max-width: 599px) {
+  .ss-form { grid-template-columns: 1fr; }
+  .ss-form__swap { margin-top: 0; justify-self: start; }
+}
+.ss-table tbody th { min-width: 132px; }
+.ss-table td.is-better { color: var(--success); }
+@media (max-width: 599px) {
+  .ss-result { padding: var(--space-4); }
+  .ss-table { font-size: 14px; }
+  .ss-table thead th, .ss-table thead th.is-num { font-size: 13px; white-space: normal; }
+  .ss-table td.is-num { font-size: 13px; }
+  .ss-table th, .ss-table td { padding: var(--space-2) var(--space-2); }
+  .ss-table tbody th { min-width: 96px; font-size: 13px; line-height: 18px; }
+  .ss-table td.is-better::after { content: ""; }
+  .ss-table tr.is-strong th, .ss-table tr.is-strong td { font-size: 15px; }
+}

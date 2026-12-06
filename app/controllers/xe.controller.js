@@ -34,7 +34,7 @@ function peerView(m, p) {
     name: p.fullName,
     href: `/xe/${p.slug}`,
     meta: `${formatSo(p.fuel.l100, 2)} L/100 km · từ ${formatTr(p.price.min)} tr${p.status === 'ngung-ban' ? ' · ngừng bán' : ''}`,
-    compare: `/chi-phi-nuoi-xe?xe=${m.slug}&xe2=${p.slug}`,
+    compare: `/so-sanh-xe?a=${m.slug}&b=${p.slug}`,
   };
 }
 
@@ -110,7 +110,7 @@ export function detail(slug) {
       links: {
         cost: `/chi-phi-nuoi-xe?xe=${m.slug}`,
         loan: `/tra-gop-xe-may?xe=${m.slug}.0&gia=${m.price.min}`,
-        compare: peers[0] ? `/chi-phi-nuoi-xe?xe=${m.slug}&xe2=${peers[0].slug}` : null,
+        compare: peers[0] ? `/so-sanh-xe?a=${m.slug}&b=${peers[0].slug}` : null,
       },
       peers: peers.map((p) => peerView(m, p)),
       faq: fq,
