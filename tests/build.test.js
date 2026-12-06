@@ -1,6 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { site } from '../app/config.js';
+import * as xe from '../app/models/xe.model.js';
+import * as xeCtrl from '../app/controllers/xe.controller.js';
 import fs from 'node:fs';
 import { build } from '../scripts/build.js';
 import { routes } from '../app/routes.js';
@@ -87,7 +89,8 @@ test('model cho trình duyệt được chép sang dist/js/models, script trang 
 });
 
 test('link nội bộ không gãy', () => {
-  const pagesHtml = ['/index.html', '/chi-phi-nuoi-xe/index.html', '/tra-gop-xe-may/index.html', '/404.html'].map(read).join('\n');
+  const pagesHtml = ['/index.html', '/chi-phi-nuoi-xe/index.html', '/tra-gop-xe-may/index.html', '/404.html', '/xe/index.html',
+    ...fs.readdirSync(new URL('../dist/xe/', import.meta.url)).filter((d) => !d.includes('.')).map((d) => `/xe/${d}/index.html`)].map(read).join('\n');
   for (const [, href] of pagesHtml.matchAll(/href="(\/[^"#?]*)"/g)) {
     const file = href.endsWith('/') ? `${href}index.html` : /\.[a-z0-9]+$/.test(href) ? href : `${href}/index.html`;
     assert.ok(fs.existsSync(new URL(`../dist${file}`, import.meta.url)), `gãy: ${href}`);
@@ -113,4 +116,45 @@ test('trang trả góp: form 2 gói, kết quả mặc định tính sẵn, câu
 test('menu và trang chủ dẫn tới trang trả góp', () => {
   assert.match(read('/index.html'), /href="\/tra-gop-xe-may"/);
   assert.match(read('/chi-phi-nuoi-xe/index.html'), /class="site-nav__link"[^>]*href="\/tra-gop-xe-may"|href="\/tra-gop-xe-may"[^>]*class="site-nav__link/);
+});
+
+// ---------- GĐ4: trang xe, danh sách, trang chủ ----------
+test('mỗi xe đủ dữ liệu có 1 trang; xe thiếu dữ liệu không có trang', () => {
+  const slugs = xe.withPage().map((m) => m.slug);
+  assert.ok(slugs.length >= 10, `cần ≥ 10 trang xe, có ${slugs.length}`);
+  for (const s of slugs) assert.ok(fs.existsSync(new URL(`../dist/xe/${s}/index.html`, import.meta.url)), s);
+  assert.ok(!fs.existsSync(new URL('../dist/xe/winner-150/index.html', import.meta.url)), 'winner-150 thiếu số, không tạo trang');
+});
+
+test('mỗi trang xe có ≥ 6 số liệu riêng, nguồn có link + ngày, structured data Product + FAQPage', () => {
+  for (const m of xe.withPage()) {
+    assert.ok(xeCtrl.facts(m).length >= 6, `${m.slug}: ${xeCtrl.facts(m).length} số`);
+    const html = read(`/xe/${m.slug}/index.html`);
+    assert.equal((html.match(/<h1[ >]/g) || []).length, 1, m.slug);
+    assert.ok(html.includes(`<link rel="canonical" href="${site.url}/xe/${m.slug}">`), m.slug);
+    for (const s of m.sources) assert.ok(html.includes(`href="${s.url}"`), `${m.slug}: thiếu link nguồn ${s.url}`);
+    const ld = [...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].flatMap((x) => JSON.parse(x[1]));
+    assert.deepEqual(ld.map((x) => x['@type']).sort(), ['FAQPage', 'Product'], m.slug);
+    assert.ok(ld.find((x) => x['@type'] === 'FAQPage').mainEntity.length >= 3);
+  }
+});
+
+test('trang Air Blade 160: số khớp model (xăng 30 km/ngày, đổ đầy bình, trả góp 12 tháng)', () => {
+  const html = read('/xe/air-blade-160/index.html');
+  assert.match(html, /347\.880\u00a0đ/);
+  assert.match(html, /88\.000\u00a0đ/);
+  assert.match(html, /3\.663\.808\u00a0đ/);
+  assert.match(html, /href="\/chi-phi-nuoi-xe\?xe=air-blade-160"/);
+});
+
+test('trang Winner R ghi rõ cách đo mới; Winner X ghi ngừng bán', () => {
+  assert.match(read('/xe/winner-r/index.html'), /cách mới \(UDC\)/);
+  assert.match(read('/xe/winner-x/index.html'), /Xe đã ngừng bán/);
+});
+
+test('danh sách /xe: đủ xe, link tới từng trang; trang chủ và menu dẫn tới /xe', () => {
+  const html = read('/xe/index.html');
+  for (const m of xe.withPage()) assert.match(html, new RegExp(`href="/xe/${m.slug}"`), m.slug);
+  assert.match(read('/index.html'), /href="\/xe"/);
+  assert.match(read('/tra-gop-xe-may/index.html'), /class="site-nav__link" href="\/xe"/);
 });

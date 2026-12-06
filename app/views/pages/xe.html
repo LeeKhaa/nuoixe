@@ -1,0 +1,76 @@
+<div class="container xe-page">
+  <div class="xe-page__head">
+    <nav class="breadcrumb" aria-label="Đường dẫn"><ol><li><a href="/">Trang chủ</a></li><li><a href="/xe">Xe máy</a></li><li><span aria-current="page">{{xe.name}}</span></li></ol></nav>
+    <div class="xe-page__title">
+      <div>
+        <h1 class="t-h1">{{xe.fullName}}</h1>
+        <p class="muted xe-page__sub">{{subtitle}} · số liệu tra ngày {{dataDate}} {{#verifiedBadge}}<span class="badge badge--warning">Đã tra, chờ đối chiếu</span>{{/verifiedBadge}}</p>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn--primary" href="{{links.cost}}">Tính chi phí nuôi chiếc này →</a>
+        {{#links.compare}}<a class="btn btn--secondary" href="{{links.compare}}">So với xe khác</a>{{/links.compare}}
+      </div>
+    </div>
+  </div>
+
+  {{#stopped}}<div class="alert alert--warning"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l10 18H2L12 3z"/><path d="M12 10v5M12 18h.01"/></svg><p><span class="alert__title">Xe đã ngừng bán.</span> {{priceNote}}</p></div>{{/stopped}}
+
+  <div class="stats">
+    {{#stats}}<div class="stat"><span class="stat__label">{{label}}</span><span class="stat__value">{{value}}</span><span class="stat__note">{{note}}</span></div>{{/stats}}
+  </div>
+
+  <div class="grid-12 xe-page__body">
+    <div class="xe-page__main">
+      <section class="xe-section" aria-labelledby="tien-xang">
+        <h2 class="t-h2" id="tien-xang">Tiền xăng mỗi tháng</h2>
+        <div class="table-wrap"><table class="table">
+          <caption>{{xe.name}}, đi 26 ngày/tháng, xăng {{fuelPrice}}/lít{{#fuelExample}} (số ví dụ){{/fuelExample}}. Chưa gồm gửi xe, nhớt, bảo dưỡng.</caption>
+          <thead><tr><th scope="col">Quãng đường</th><th scope="col" class="is-num hide-sm">Km/tháng</th><th scope="col" class="is-num">Lít/tháng</th><th scope="col" class="is-num">Tiền xăng</th></tr></thead>
+          <tbody>{{#fuelRows}}<tr{{#selected}} class="is-selected"{{/selected}}><th scope="row">{{label}}</th><td class="is-num hide-sm">{{km}}</td><td class="is-num">{{litres}}</td><td class="is-num is-strong">{{cost}}</td></tr>{{/fuelRows}}</tbody>
+        </table></div>
+        {{#xe.fuel.note}}<p class="t-small muted">Ghi chú mức ăn xăng: {{xe.fuel.note}}</p>{{/xe.fuel.note}}
+        {{#udc}}<p class="t-small muted">Mức ăn xăng của {{xe.name}} đo theo cách mới (UDC) của Honda, thường cao hơn cách đo cũ. Đừng so trực tiếp với xe đo cách cũ.</p>{{/udc}}
+        <p><a href="{{links.cost}}">Tính thêm gửi xe, nhớt, bảo dưỡng theo cách đi của bạn →</a></p>
+      </section>
+
+      <section class="xe-section" aria-labelledby="gia">
+        <h2 class="t-h2" id="gia">Phiên bản và giá đề xuất</h2>
+        <div class="table-wrap"><table class="table">
+          <caption>Giá {{xe.brand}} đề xuất, chưa gồm lệ phí trước bạ, biển số. Giá ở cửa hàng có thể khác.</caption>
+          <thead><tr><th scope="col">Phiên bản</th><th scope="col" class="is-num">Giá</th></tr></thead>
+          <tbody>{{#versions}}<tr><th scope="row">{{name}}</th><td class="is-num is-strong">{{price}}</td></tr>{{/versions}}</tbody>
+        </table></div>
+        {{^stopped}}{{#priceNote}}<p class="t-small muted">{{priceNote}}</p>{{/priceNote}}{{/stopped}}
+      </section>
+
+      <section class="xe-section" aria-labelledby="hoi-dap">
+        <h2 class="t-h2" id="hoi-dap">Câu hỏi thường gặp</h2>
+        <div class="accordion">
+          {{#faq}}<details class="accordion__item"><summary>{{q}}</summary><div class="accordion__body"><p>{{a}}</p></div></details>{{/faq}}
+        </div>
+      </section>
+    </div>
+
+    <aside class="xe-page__side">
+      <section class="xe-card" aria-labelledby="vd-tra-gop">
+        <h2 class="t-h3" id="vd-tra-gop">Ví dụ trả góp</h2>
+        <p class="t-small muted">{{loan.base}}, trả trước {{loan.downPct}}% ({{loan.down}}), lãi giảm dần {{loan.rate}}%/tháng. Lãi suất chỉ là ví dụ, gói thật có thể khác.</p>
+        <div class="xe-card__loans">
+          {{#loan.items}}<div class="stat"><span class="stat__label">{{months}} tháng</span><span class="stat__value">{{monthly}}</span><span class="stat__note">Tổng lãi {{interest}}</span></div>{{/loan.items}}
+        </div>
+        <a class="btn btn--ghost xe-card__link" href="{{links.loan}}">Tự tính gói của bạn →</a>
+      </section>
+
+      {{#peers.length}}
+      <section aria-labelledby="cung-phan-khuc">
+        <h2 class="t-h3" id="cung-phan-khuc">Xe cùng phân khúc</h2>
+        <ul class="peer-list">
+          {{#peers}}<li class="peer"><span class="peer__name"><a href="{{href}}">{{name}}</a><span class="t-small muted">{{meta}}</span></span><a class="btn btn--secondary btn--sm" href="{{compare}}" aria-label="So chi phí với {{name}}">So sánh</a></li>{{/peers}}
+        </ul>
+      </section>
+      {{/peers.length}}
+    </aside>
+  </div>
+
+  <p class="t-small muted xe-page__sources">Nguồn: {{#sources}}<a href="{{url}}" rel="noopener" target="_blank">{{host}}</a> (tra {{date}}){{^last}} · {{/last}}{{/sources}}. Thấy số sai? Hãy báo cho chúng tôi.</p>
+</div>

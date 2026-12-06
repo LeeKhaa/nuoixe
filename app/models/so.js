@@ -28,3 +28,13 @@ export function toInput(n) {
   if (!Number.isFinite(n)) return '';
   return Number.isInteger(n) ? nf(0).format(n) : String(n).replace('.', ',');
 }
+
+// Số triệu gọn: 57090000 → "57,09" · 48200000 → "48,2"
+export function formatTr(n) {
+  return formatSo(Math.round(n / 10000) / 100, 2).replace(/,?0+$/, '');
+}
+
+// Khoảng giá: "57,09–58,79 tr" hoặc "56,69 tr"
+export function formatTrRange(min, max) {
+  return min === max || !max ? `${formatTr(min)} tr` : `${formatTr(min)}–${formatTr(max)} tr`;
+}

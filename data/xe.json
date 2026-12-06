@@ -40,10 +40,14 @@
       "sources": [{ "name": "Honda Việt Nam", "url": "https://www.honda.com.vn", "accessed": "2026-12-05" }], "verified": false
     },
     {
-      "slug": "vario-160", "brand": "Honda", "name": "Vario 160", "type": "tay-ga", "status": "dang-ban", "years": null, "cc": null,
+      "slug": "vario-160", "brand": "Honda", "name": "Vario 160", "type": "tay-ga", "status": "dang-ban", "years": null, "cc": 156.9,
       "fuel": { "l100": 2.20, "method": "cu" }, "tank": 5.5,
       "price": { "min": 56690000, "max": 56690000 },
-      "sources": [{ "name": "Honda Việt Nam", "url": "https://www.honda.com.vn", "accessed": "2026-12-05" }], "verified": false
+      "sources": [
+        { "name": "Honda Việt Nam", "url": "https://www.honda.com.vn", "accessed": "2026-12-05" },
+        { "name": "RideApart – Honda Vario 160 ra mắt (động cơ 156,9 cc)", "url": "https://www.rideapart.com/news/565184/honda-vario-160-scooter-launched/", "accessed": "2026-12-06" },
+        { "name": "ZigWheels – Thông số Honda Vario 160", "url": "https://zigwheels.my/new-motorcycles/honda/vario-160/specifications", "accessed": "2026-12-06" }
+      ], "verified": false
     },
     {
       "slug": "sh-mode-125", "brand": "Honda", "name": "SH Mode 125", "type": "tay-ga", "status": "dang-ban", "years": null, "cc": null,

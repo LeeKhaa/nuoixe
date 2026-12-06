@@ -1,0 +1,30 @@
+<div class="container xe-page">
+  <div class="xe-page__head">
+    <nav class="breadcrumb" aria-label="Đường dẫn"><ol><li><a href="/">Trang chủ</a></li><li><span aria-current="page">Xe máy</span></li></ol></nav>
+    <h1 class="t-h1">Giá và mức ăn xăng {{count}} mẫu xe máy</h1>
+    <p class="t-body-lg muted xe-page__lead">Số hãng công bố. Tiền xăng tính cho 30 km/ngày, 26 ngày/tháng, xăng {{fuelPrice}}/lít{{#fuelExample}} (số ví dụ){{/fuelExample}}. Bấm tên xe để xem chi tiết.</p>
+  </div>
+
+  <div class="xe-list__tools" id="xe-tools" hidden>
+    <div class="chips" role="group" aria-label="Lọc theo loại xe">
+      <button class="chip" type="button" aria-pressed="true" data-type="">Tất cả · {{count}}</button>
+      {{#types}}<button class="chip" type="button" aria-pressed="false" data-type="{{value}}">{{label}} · {{count}}</button>{{/types}}
+    </div>
+    <div class="xe-list__sort"><label for="sx" class="t-small muted">Sắp xếp</label>
+      <select class="select" id="sx"><option value="l100">Ăn xăng ít nhất</option><option value="price">Giá thấp nhất</option><option value="name">Tên A–Z</option></select>
+    </div>
+  </div>
+
+  <div class="table-wrap">
+    <table class="table">
+      <caption>Nguồn: {{hosts}}, tra ngày {{dataDate}}. Giá là giá hãng đề xuất (tr = triệu đồng), chưa gồm lệ phí trước bạ, biển số.</caption>
+      <thead><tr><th scope="col">Mẫu xe</th><th scope="col">Loại</th><th scope="col" class="is-num">Giá đề xuất (tr)</th><th scope="col" class="is-num">Ăn xăng (L/100 km)</th><th scope="col" class="is-num">Bình xăng (lít)</th><th scope="col" class="is-num">Tiền xăng/tháng</th><th scope="col"><span class="visually-hidden">Thao tác</span></th></tr></thead>
+      <tbody id="xe-rows">
+        {{#cars}}<tr data-type="{{type}}" data-l100="{{l100Raw}}" data-price="{{priceMin}}" data-name="{{name}}"><th scope="row"><a href="/xe/{{slug}}">{{name}}</a>{{#stopped}} <span class="badge badge--neutral">Ngừng bán</span>{{/stopped}}</th><td><span class="badge badge--neutral">{{typeLabel}}</span></td><td class="is-num">{{price}}</td><td class="is-num">{{l100}}</td><td class="is-num">{{tank}}</td><td class="is-num is-strong">{{fuel}}</td><td class="xe-list__act"><a class="btn btn--secondary btn--sm" href="/chi-phi-nuoi-xe?xe={{slug}}" aria-label="Tính chi phí nuôi {{name}}">Tính chi phí</a></td></tr>{{/cars}}
+      </tbody>
+    </table>
+  </div>
+
+  {{#hasUdc}}<div class="alert alert--warning xe-page__note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l10 18H2L12 3z"/><path d="M12 10v5M12 18h.01"/></svg><p><span class="alert__title">* Đo theo cách mới (UDC) của Honda</span> nên con số cao hơn các xe đo cách cũ. Đừng so trực tiếp; xem ghi chú ở trang xe.</p></div>{{/hasUdc}}
+</div>
+<script type="module" src="/js/xe-list.js"></script>

@@ -2,11 +2,16 @@
 import * as page from './controllers/page.controller.js';
 import * as chiphi from './controllers/chiphi.controller.js';
 import * as tragop from './controllers/tragop.controller.js';
+import * as xeCtrl from './controllers/xe.controller.js';
+import * as xe from './models/xe.model.js';
 
 export const routes = [
   { path: '/', handler: page.home },
   { path: '/chi-phi-nuoi-xe', handler: chiphi.chiPhi },
   { path: '/tra-gop-xe-may', handler: tragop.traGop },
+  { path: '/xe', handler: xeCtrl.list },
+  // Mỗi xe đủ dữ liệu một trang /xe/[ma]
+  ...xe.withPage().map((m) => ({ path: `/xe/${m.slug}`, handler: () => xeCtrl.detail(m.slug) })),
 ];
 
 // Trang lỗi 404 (xuất ra dist/404.html, Cloudflare Pages tự dùng)

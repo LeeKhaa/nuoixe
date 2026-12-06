@@ -71,3 +71,16 @@ export function fuelWarning(a, b) {
   if (!a?.fuel || !b?.fuel || a.fuel.method === b.fuel.method) return null;
   return `${a.fullName ?? a.name} và ${b.fullName ?? b.name} đo mức ăn xăng theo cách khác nhau (${METHODS[a.fuel.method]} và ${METHODS[b.fuel.method]}), không so trực tiếp được.`;
 }
+
+// Xe đủ dữ liệu để có trang riêng: có giá, mức ăn xăng và bình xăng (thiếu thì không tạo trang mỏng).
+export const hasPage = (m) => !!(m?.fuel && m.price && m.tank);
+export function withPage() { return all().filter(hasPage); }
+
+// Xe cùng loại, giá gần nhất (tối đa n chiếc), ưu tiên xe đang bán.
+export function peers(m, n = 3) {
+  return withPage()
+    .filter((x) => x.slug !== m.slug && x.type === m.type)
+    .sort((a, b) => (a.status === 'dang-ban' ? 0 : 1) - (b.status === 'dang-ban' ? 0 : 1)
+      || Math.abs(a.price.min - m.price.min) - Math.abs(b.price.min - m.price.min))
+    .slice(0, n);
+}

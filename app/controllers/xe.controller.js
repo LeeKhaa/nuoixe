@@ -1,0 +1,155 @@
+// Trang mẫu xe /xe/[ma] và danh sách /xe. Mọi con số lấy từ data/xe.json (có nguồn) hoặc tính bằng model.
+import fs from 'node:fs';
+import * as xe from '../models/xe.model.js';
+import { monthly } from '../models/chiphi.model.js';
+import { plan } from '../models/tragop.model.js';
+import { formatSo, formatVND, formatTr, formatTrRange } from '../models/so.js';
+import { meta, formatDate } from './shared.js';
+
+const xang = JSON.parse(fs.readFileSync(new URL('../../data/xang.json', import.meta.url), 'utf8')).ron95;
+const DAYS = 26;
+export const DISTANCES = [15, 30, 50];
+export const LOAN = { downPct: 30, ratePct: 1.5, months: [12, 24] }; // ví dụ minh họa, ghi rõ trên trang
+
+const fuelMonth = (m, km) => monthly({ kmPerDay: km, daysPerMonth: DAYS, l100: m.fuel.l100, fuelPrice: xang.price });
+const host = (url) => new URL(url).hostname.replace(/^www\./, '');
+const udc = (m) => m.fuel.method === 'udc';
+const json = (o) => JSON.stringify(o).replace(/</g, '\\u003c');
+
+// Các số liệu riêng của xe (gốc có nguồn, hoặc tính thẳng từ số gốc). Test kiểm mỗi trang ≥ 6 số.
+export function facts(m) {
+  const list = [
+    { label: 'Giá đề xuất thấp nhất', value: formatVND(m.price.min) },
+    m.price.max !== m.price.min ? { label: 'Giá đề xuất cao nhất', value: formatVND(m.price.max) } : null,
+    { label: 'Mức ăn xăng hãng công bố', value: `${formatSo(m.fuel.l100, 2)} L/100 km` },
+    { label: 'Đi được mỗi lít', value: `${formatSo(m.kmPerLitre, 1)} km`, derived: true },
+    { label: 'Dung tích bình xăng', value: `${formatSo(m.tank, 1)} lít` },
+    { label: 'Một bình đầy đi được', value: `${formatSo(m.tank * m.kmPerLitre)} km`, derived: true },
+    m.cc ? { label: 'Dung tích xi lanh', value: `${formatSo(m.cc, 1)} cc` } : null,
+  ];
+  return list.filter(Boolean);
+}
+
+function peerView(m, p) {
+  return {
+    name: p.fullName,
+    href: `/xe/${p.slug}`,
+    meta: `${formatSo(p.fuel.l100, 2)} L/100 km · từ ${formatTr(p.price.min)} tr${p.status === 'ngung-ban' ? ' · ngừng bán' : ''}`,
+    compare: `/chi-phi-nuoi-xe?xe=${m.slug}&xe2=${p.slug}`,
+  };
+}
+
+function faq(m, peer) {
+  const f30 = fuelMonth(m, 30);
+  const list = [
+    { q: `${m.name} đi 1 lít xăng được bao nhiêu km?`,
+      a: `Khoảng ${formatSo(m.kmPerLitre, 1)} km/lít, theo mức ${formatSo(m.fuel.l100, 2)} L/100 km ${m.brand} công bố${udc(m) ? ' (đo theo cách mới UDC, thường cao hơn cách đo cũ)' : ''}. Thực tế còn tùy cách chạy, tải và đường.` },
+    { q: `Đổ đầy bình ${m.name} hết bao nhiêu tiền?`,
+      a: `Bình xăng ${formatSo(m.tank, 1)} lít. Với xăng ${formatVND(xang.price)}/lít là khoảng ${formatVND(m.tank * xang.price)}, đi được khoảng ${formatSo(m.tank * m.kmPerLitre)} km.` },
+    { q: `Đi làm 30 km/ngày bằng ${m.name} tốn bao nhiêu tiền xăng một tháng?`,
+      a: `Đi ${DAYS} ngày là ${formatSo(f30.km)} km, hết ${formatSo(f30.litres, 1)} lít, khoảng ${formatVND(f30.total)} với xăng ${formatVND(xang.price)}/lít. Chưa gồm gửi xe, nhớt, bảo dưỡng.` },
+  ];
+  if (peer) {
+    const warn = xe.fuelWarning(m, peer);
+    list.push({ q: `${m.name} và ${peer.name} xe nào tốn xăng hơn?`,
+      a: warn ? `${warn} Bạn có thể nhập mức ăn xăng đo thực tế vào công cụ để so.`
+        : `Theo số hãng công bố: ${m.name} ${formatSo(m.fuel.l100, 2)} L/100 km, ${peer.name} ${formatSo(peer.fuel.l100, 2)} L/100 km. Đi 30 km/ngày, chênh khoảng ${formatVND(Math.abs(f30.total - fuelMonth(peer, 30).total))} tiền xăng mỗi tháng.` });
+  }
+  return list;
+}
+
+export function detail(slug) {
+  const m = xe.bySlug(slug);
+  const peers = xe.peers(m);
+  const fq = faq(m, peers[0]);
+  const loans = LOAN.months.map((months) => {
+    const p = plan({ price: m.price.min, downPct: LOAN.downPct, months, ratePct: LOAN.ratePct });
+    return { months, monthly: formatVND(p.monthly), interest: `${formatTr(p.interest)} tr` };
+  });
+  const down = plan({ price: m.price.min, downPct: LOAN.downPct, months: 12, ratePct: 0 }).down;
+  const versions = m.versions?.length ? m.versions : null;
+  const sources = m.sources.map((s, i, all) => ({ ...s, host: host(s.url), date: formatDate(s.accessed), last: i === all.length - 1 }));
+
+  const jsonLd = [
+    { '@context': 'https://schema.org', '@type': 'Product', name: m.fullName, brand: { '@type': 'Brand', name: m.brand }, category: `Xe máy ${m.typeLabel.toLowerCase()}`,
+      ...(m.status === 'dang-ban' ? { offers: { '@type': 'AggregateOffer', priceCurrency: 'VND', lowPrice: m.price.min, highPrice: m.price.max, offerCount: versions ? versions.length : 1 } } : {}) },
+    { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: fq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+  ];
+
+  return {
+    view: 'pages/xe',
+    data: {
+      ...meta({
+        title: `${m.fullName}: giá, ăn xăng, chi phí nuôi mỗi tháng`,
+        description: `${m.fullName} giá ${formatTrRange(m.price.min, m.price.max)}, ăn xăng ${formatSo(m.fuel.l100, 2)} L/100 km (≈ ${formatSo(m.kmPerLitre, 1)} km/lít). Tiền xăng mỗi tháng, đổ đầy bình bao nhiêu tiền, ví dụ trả góp.`,
+        path: `/xe/${m.slug}`,
+        current: '/xe',
+      }),
+      jsonLd: json(jsonLd),
+      xe: m,
+      subtitle: [m.typeLabel, m.cc ? `${formatSo(m.cc, 1)} cc` : null, m.status === 'ngung-ban' ? `Ngừng bán${m.years ? ` (bán ${m.years})` : ''}` : null].filter(Boolean).join(' · '),
+      verifiedBadge: !m.verified,
+      dataDate: formatDate(xe.updated()),
+      fuelExample: xang.example,
+      fuelPrice: formatVND(xang.price),
+      stats: [
+        { label: 'Giá đề xuất', value: formatTrRange(m.price.min, m.price.max), note: versions ? `${versions.length} phiên bản` : m.status === 'ngung-ban' ? 'lúc còn bán' : `${m.brand} công bố` },
+        { label: 'Ăn xăng (hãng)', value: `${formatSo(m.fuel.l100, 2)} L/100 km`, note: `≈ ${formatSo(m.kmPerLitre, 1)} km/lít` },
+        { label: 'Bình xăng', value: `${formatSo(m.tank, 1)} lít`, note: `đi được ≈ ${formatSo(m.tank * m.kmPerLitre)} km` },
+        { label: 'Đổ đầy bình', value: formatVND(m.tank * xang.price), note: `xăng ${formatVND(xang.price)}/lít${xang.example ? ' (ví dụ)' : ''}` },
+      ],
+      fuelRows: DISTANCES.map((km) => {
+        const r = fuelMonth(m, km);
+        return { label: `Đi ${km} km/ngày`, km: formatSo(r.km), litres: formatSo(r.litres, 1), cost: formatVND(r.total), selected: km === 30 };
+      }),
+      udc: udc(m),
+      versions: versions ? versions.map((v) => ({ name: v.name, price: formatVND(v.price) })) : [{ name: m.price.min === m.price.max ? 'Giá đề xuất' : 'Từ', price: formatVND(m.price.min) + (m.price.min === m.price.max ? '' : ` đến ${formatVND(m.price.max)}`) }],
+      priceNote: m.priceNote || '',
+      stopped: m.status === 'ngung-ban',
+      loan: { downPct: LOAN.downPct, down: formatVND(down), rate: formatSo(LOAN.ratePct, 1), base: versions ? `Bản ${versions[0].name}` : 'Giá thấp nhất', items: loans },
+      links: {
+        cost: `/chi-phi-nuoi-xe?xe=${m.slug}`,
+        loan: `/tra-gop-xe-may?xe=${m.slug}.0&gia=${m.price.min}`,
+        compare: peers[0] ? `/chi-phi-nuoi-xe?xe=${m.slug}&xe2=${peers[0].slug}` : null,
+      },
+      peers: peers.map((p) => peerView(m, p)),
+      faq: fq,
+      sources,
+    },
+  };
+}
+
+// Danh sách xe: sắp theo mức ăn xăng (ít nhất trước). Lọc/sắp lại bằng JS trên trình duyệt.
+export function list() {
+  const cars = xe.withPage().sort((a, b) => a.fuel.l100 - b.fuel.l100);
+  const types = Object.entries(xe.TYPES).map(([value, label]) => ({ value, label, count: cars.filter((c) => c.type === value).length })).filter((t) => t.count);
+  const hosts = [...new Set(cars.flatMap((c) => c.sources.map((s) => host(s.url))))];
+  return {
+    view: 'pages/xe-list',
+    data: {
+      ...meta({
+        title: `Giá và mức ăn xăng ${cars.length} mẫu xe máy`,
+        description: `Bảng giá đề xuất, mức ăn xăng hãng công bố, dung tích bình và tiền xăng mỗi tháng của ${cars.length} mẫu xe máy Honda, Yamaha.`,
+        path: '/xe',
+        current: '/xe',
+      }),
+      count: cars.length,
+      types,
+      fuelPrice: formatVND(xang.price),
+      fuelExample: xang.example,
+      hasUdc: cars.some(udc),
+      hosts: hosts.join(', '),
+      dataDate: formatDate(xe.updated()),
+      cars: cars.map((c) => ({
+        slug: c.slug, name: c.fullName, type: c.type, typeLabel: c.typeLabel,
+        stopped: c.status === 'ngung-ban',
+        price: formatTrRange(c.price.min, c.price.max).replace(' tr', ''),
+        priceMin: c.price.min,
+        l100: formatSo(c.fuel.l100, 2) + (udc(c) ? '*' : ''),
+        l100Raw: c.fuel.l100,
+        tank: formatSo(c.tank, 1),
+        fuel: formatVND(fuelMonth(c, 30).total) + (udc(c) ? '*' : ''),
+      })),
+    },
+  };
+}

@@ -132,7 +132,7 @@ Mỗi trang có: giá đề xuất + giá đại lý tham khảo (có ngày), m�
 
 **Quy tắc dữ liệu:** con số nào không có nguồn và ngày cập nhật thì **không xuất bản**. Trang nào thiếu dữ liệu thì không tạo (tránh trang "chỉ thay tên xe" — Google coi là nội dung mỏng).
 
-**Nghiệm thu:** [ ] Mỗi trang có ≥ 6 số liệu riêng có nguồn. [ ] Có thẻ title/meta/structured data (Product + FAQPage). [ ] Có trong sitemap.
+**Nghiệm thu:** [x] Mỗi trang có ≥ 6 số liệu riêng có nguồn. [x] Có thẻ title/meta/structured data (Product + FAQPage). [ ] Có trong sitemap (làm ở GĐ5).
 
 ### F4 — So sánh 3 năm (`/so-sanh-xe`)
 

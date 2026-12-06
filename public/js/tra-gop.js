@@ -37,7 +37,12 @@ function toParams() {
 function fromParams(p) {
   const setSel = (name, v) => { if (v !== null && [...el(name).options].some((o) => o.value === v)) el(name).value = v; };
   setSel('xe', p.get('xe'));
-  if (p.has('gia')) el('price').value = p.get('gia');
+  if (p.has('gia')) {
+    const g = checkField(priceField, p.get('gia'));
+    el('price').value = g.value !== null ? toInput(g.value) : p.get('gia');
+    // Giá đến từ trang xe không có trong danh sách (vd. xe ngừng bán): ghi là tự nhập
+    if (el('xe').value !== p.get('xe')) el('xe').value = 'tu-nhap';
+  }
   for (const key of ['a', 'b']) {
     const sfx = key === 'b' ? '2' : '';
     setSel(methodId(key), p.get('kl' + sfx));

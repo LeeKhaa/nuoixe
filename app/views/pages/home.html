@@ -4,21 +4,21 @@
       <span class="badge badge--primary" style="align-self: flex-start">Miễn phí, không cần đăng ký</span>
       <h1 class="t-display">Nuôi xe máy mỗi tháng hết bao nhiêu?</h1>
       <p class="t-body-lg hero__lead">Tính tiền xăng, gửi xe, bảo dưỡng và tiền trả góp của chiếc xe bạn đang đi hoặc sắp mua. Số xe lấy từ trang chính thức của hãng.</p>
-      <div class="btn-row"><a class="btn btn--primary btn--lg" href="/chi-phi-nuoi-xe">Tính chi phí nuôi xe →</a></div>
-      <p class="t-small muted" style="margin: 0">{{carCount}} mẫu xe Honda, Yamaha đang bán · số liệu tra ngày {{dataUpdated}}</p>
+      <div class="btn-row">
+        <a class="btn btn--primary btn--lg" href="/chi-phi-nuoi-xe">Tính chi phí nuôi xe →</a>
+        <a class="btn btn--secondary btn--lg" href="/tra-gop-xe-may">Tính trả góp</a>
+      </div>
+      <p class="t-small muted" style="margin: 0"><a href="/xe">{{carCount}} mẫu xe Honda, Yamaha</a> · số liệu tra ngày {{dataUpdated}}</p>
     </div>
     <div class="hero__aside">
-      <figure class="gauge" aria-hidden="true">
-        <svg viewBox="0 0 240 150">
-          <path class="gauge__track" d="M30 130 A90 90 0 0 1 210 130"/>
-          <path class="gauge__fill" d="M30 130 A90 90 0 0 1 165 52"/>
-          <text class="gauge__tick" x="22" y="148">E</text>
-          <text class="gauge__tick" x="210" y="148">F</text>
-          <line class="gauge__needle" x1="120" y1="130" x2="165" y2="58"/>
-          <circle class="gauge__hub" cx="120" cy="130" r="9"/>
-        </svg>
-        <figcaption>≈ ? đ/tháng</figcaption>
-      </figure>
+      <section class="result" aria-label="Ví dụ kết quả">
+        <p class="result__label">Ví dụ: tiền xăng <a href="{{example.href}}">{{example.name}}</a> mỗi tháng</p>
+        <p class="result__value">{{example.total}}<small> đ</small></p>
+        <ul class="result__rows">
+          {{#example.rows}}<li class="result__row"><span class="result__row-name">{{label}}</span><span class="result__row-value">{{value}}</span><span class="result__bar"><span style="--share: {{share}}"></span></span></li>{{/example.rows}}
+        </ul>
+        <p class="result__note">{{example.note}}</p>
+      </section>
     </div>
   </div>
 </section>
@@ -34,7 +34,7 @@
       {{#href}}<a class="tool-card{{#featured}} tool-card--featured{{/featured}}" href="{{href}}">
         <h3 class="tool-card__title">{{name}}</h3>
         <p class="tool-card__desc">{{desc}}</p>
-        <span class="tool-card__cta">Bắt đầu tính →</span>
+        <span class="tool-card__cta">{{cta}} →</span>
       </a>{{/href}}
       {{^href}}<div class="tool-card">
         <h3 class="tool-card__title">{{name}} <span class="badge badge--neutral" style="vertical-align: middle">{{status}}</span></h3>
@@ -42,5 +42,20 @@
       </div>{{/href}}
       {{/tools}}
     </div>
+  </div>
+</section>
+
+<section class="section home-cars">
+  <div class="container">
+    <div class="home-cars__head">
+      <div class="page-head">
+        <h2 class="t-h2">Xem nhanh vài mẫu xe</h2>
+        <p>Tiền xăng nếu đi 30 km/ngày, 26 ngày/tháng, xăng {{fuelPrice}}/lít.</p>
+      </div>
+      <a class="btn btn--ghost" href="/xe">Xem cả {{carCount}} mẫu xe →</a>
+    </div>
+    <ul class="car-list">
+      {{#picks}}<li class="car-row"><span class="car-row__name"><a href="{{href}}">{{name}}</a><span class="car-row__meta">{{meta}}</span></span><span class="car-row__num"><b>{{l100}}</b><span>L/100 km</span></span><span class="car-row__num"><b>{{fuel}}</b><span>xăng/tháng</span></span><a class="btn btn--secondary btn--sm" href="{{cost}}" aria-label="Tính chi phí nuôi {{name}}">Tính chi phí</a></li>{{/picks}}
+    </ul>
   </div>
 </section>
