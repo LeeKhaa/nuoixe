@@ -1,78 +1,61 @@
-<div class="container tool-page">
+<div class="container tool-page cp tg">
   <div class="tool-page__head">
     {{> partials/breadcrumb}}
     <h1 class="t-h1">Tính trả góp xe máy</h1>
-    <p class="t-body-lg muted">Nhập giá xe và điều kiện của từng gói. Bạn sẽ thấy tiền trả mỗi tháng, tổng lãi, tổng phí và lãi suất thật sau khi cộng hết các khoản.</p>
+    <p class="t-body-lg muted">Chọn xe, nhập điều kiện của từng gói vay (tối đa {{maxPlans}} gói). Bảng bên dưới cho biết mỗi tháng trả bao nhiêu, tổng phải trả và lãi suất thật sau khi cộng hết phí.</p>
   </div>
 
-  <div class="tool-layout">
-    <form id="tragop" class="tool-form" novalidate>
-      <div class="segmented" role="radiogroup" aria-label="Chế độ">
-        <button class="segmented__item" type="button" role="radio" aria-checked="false" data-mode="1">1 gói</button>
-        <button class="segmented__item" type="button" role="radio" aria-checked="true" data-mode="2">So 2 gói</button>
-      </div>
-
-      <fieldset class="tool-form__group">
-        <legend class="t-h3">Xe</legend>
+  <form id="tragop" class="cp-form" novalidate>
+    <section class="cp-sec" aria-labelledby="tg-1">
+      <h2 class="t-h3 cp-sec__title" id="tg-1"><span class="cp-num" aria-hidden="true">1</span>Xe và giá <span class="cp-sub">dùng chung cho mọi gói</span></h2>
+      <div class="tg-row1">
         <div class="field">
           <label class="field__label" for="xe">Giá tham khảo theo mẫu xe</label>
           <select class="select" id="xe" name="xe">{{#priceOptions}}<optgroup label="{{brand}}">{{#items}}<option value="{{key}}"{{#selected}} selected{{/selected}}>{{text}}</option>{{/items}}</optgroup>{{/priceOptions}}<option value="tu-nhap">Tự nhập giá</option></select>
-          <p class="field__hint">Giá đề xuất của hãng, tra {{sourceDate}}. Giá ở cửa hàng thường khác.</p>
+          <p class="field__hint">Giá niêm yết của hãng, tra {{sourceDate}}. Giá ở cửa hàng thường khác.</p>
         </div>
-        {{#fieldsChung}}{{> partials/field}}{{/fieldsChung}}
-      </fieldset>
+        {{#priceField}}{{> partials/field}}{{/priceField}}
+      </div>
+    </section>
 
-      {{#plans}}
-      <fieldset class="tool-form__group tg-plan" id="goi-{{key}}" data-plan="{{key}}">
-        <legend class="t-h3">{{label}} <span class="t-small muted">{{desc}}</span></legend>
-        <div class="field">
-          <label class="field__label" for="{{methodId}}">Cách tính lãi</label>
-          <select class="select" id="{{methodId}}" name="{{methodId}}">{{#methods}}<option value="{{value}}"{{#selected}} selected{{/selected}}>{{label}}</option>{{/methods}}</select>
-        </div>
-        <div class="form-grid">
-          {{#fields}}{{> partials/field}}{{/fields}}
-        </div>
-      </fieldset>
-      {{/plans}}
+    <section class="cp-sec" aria-labelledby="tg-2">
+      <h2 class="t-h3 cp-sec__title" id="tg-2"><span class="cp-num" aria-hidden="true">2</span>Các gói vay <span class="cp-sub" data-r="count">tối đa {{maxPlans}} gói · đã có {{count}}</span></h2>
+      <div class="table-wrap">
+        <table class="table tg-in" id="tg-in">
+          <caption class="visually-hidden">Điều kiện của từng gói vay</caption>
+          <thead><tr><th scope="col">Điều kiện</th>{{#planHeads}}<th scope="col"><div class="tg-gh"><span class="tg-letter">{{letter}}</span><button class="cp-car__x" type="button" aria-label="Bỏ {{label}}">×</button></div></th>{{/planHeads}}{{#canAdd}}<th scope="col" class="tg-addcol"><button class="tg-add" type="button" id="tg-add">+ Thêm gói</button></th>{{/canAdd}}</tr></thead>
+          <tbody>{{#inputRows}}<tr data-row="{{f}}"><th scope="row">{{label}}{{#hint}}<span class="tg-hint">{{hint}}</span>{{/hint}}</th>{{#cells}}<td>{{{html}}}</td>{{/cells}}{{#canAdd}}<td class="tg-addcol"></td>{{/canAdd}}</tr>{{/inputRows}}</tbody>
+        </table>
+      </div>
+      <p class="t-small muted cp-full" data-r="full" hidden>Đã đủ {{maxPlans}} gói. Bỏ bớt một gói (nút ×) để thêm gói khác.</p>
+    </section>
 
+    <section class="cp-sec" id="ket-qua" aria-labelledby="tg-3">
+      <h2 class="t-h3 cp-sec__title" id="tg-3"><span class="cp-num" aria-hidden="true">3</span>So các gói <span class="cp-sub">gói rẻ nhất = tổng phải trả ít nhất</span></h2>
+      <p class="cp-error" data-r="error" role="status" hidden>Sửa các ô đang báo lỗi để xem đủ kết quả.</p>
+      <div class="table-wrap" aria-live="polite">
+        <table class="table cp-table tg-out" id="tg-out">
+          <thead><tr><th scope="col">Khoản</th>{{#result.table.head}}<th scope="col" class="is-num cp-col{{#best}} is-best{{/best}}"><span class="cp-name">{{label}}</span><span class="cp-tag">{{tag}}</span></th>{{/result.table.head}}{{#result.filler}}<th scope="col" class="tg-filler"></th>{{/result.filler}}</tr></thead>
+          <tbody>{{#result.table.rows}}<tr data-row="{{key}}" class="cp-row--{{key}}{{#total}} cp-total{{/total}}{{#big}} tg-big{{/big}}{{#strong}} tg-strong{{/strong}}"><th scope="row">{{label}}</th>{{#cells}}<td class="is-num{{#best}} is-best{{/best}}"><span class="cp-v">{{text}}</span>{{#low}}<span class="tg-low">trả tháng thấp nhất</span>{{/low}}{{#share}}<span class="cp-bar"><span style="width: {{share}}"></span></span>{{/share}}</td>{{/cells}}{{#result.filler}}<td class="tg-filler"></td>{{/result.filler}}</tr>{{/result.table.rows}}</tbody>
+          <caption>Số tham khảo, hợp đồng thật có thể khác. Lãi suất thật: mức lãi giảm dần tương đương, sau khi trừ các khoản trả lúc ký khỏi số tiền vay. Số mặc định chỉ là ví dụ minh họa, không phải gói của cửa hàng nào.</caption>
+        </table>
+      </div>
+      <p class="tg-verdict" data-r="verdict"{{^result.verdict}} hidden{{/result.verdict}}>{{result.verdict}}</p>
+      <div class="tg-why-wrap" data-r="why-wrap">
+        <h3 class="t-h3 tg-why-title">Vì sao lãi thật khác lãi quảng cáo</h3>
+        <div class="tg-why" data-r="why">{{#result.explain}}<div class="alert alert--info tg-why__box"><div><p class="t-label">{{label}}</p>{{#lines.length}}<ul class="tg-explain">{{#lines}}<li>{{.}}</li>{{/lines}}</ul>{{/lines.length}}{{^lines.length}}<p class="tg-explain-none">Không có phí nào làm lãi thật cao hơn lãi quảng cáo.</p>{{/lines.length}}</div></div>{{/result.explain}}</div>
+      </div>
       <div class="btn-row">
         <button class="btn btn--secondary" type="button" id="chia-se">Chép link kết quả</button>
         <button class="btn btn--ghost" type="button" id="dat-lai">Đặt lại</button>
       </div>
       <p class="t-small muted" id="chia-se-tb" role="status"></p>
-    </form>
-
-    <div class="tool-side">
-      <section class="result result--sticky" id="ket-qua" aria-labelledby="kq-title">
-        <p class="result__label" id="kq-title">Trả mỗi tháng</p>
-        <div class="tg-pay" aria-live="polite" aria-atomic="true">
-          <div class="tg-pay__item" data-bar-item><p class="result__label" data-bar-label>Gói A</p><p class="result__value" data-r="a-monthly" data-bar-value>{{result.a.monthly}}</p><p class="result__sub">Lãi thật <b data-r="a-apr">{{result.a.apr}}</b></p></div>
-          <div class="tg-pay__item" data-r="b-col" data-bar-item><p class="result__label" data-bar-label>Gói B</p><p class="result__value" data-r="b-monthly" data-bar-value>{{result.b.monthly}}</p><p class="result__sub">Lãi thật <b data-r="b-apr">{{result.b.apr}}</b></p></div>
-        </div>
-        <p class="result__error" data-r="error" hidden>Sửa các ô đang báo lỗi để xem kết quả.</p>
-        <div class="table-wrap" data-r="table-wrap">
-          <table class="table tg-table">
-            <caption class="visually-hidden">So sánh chi tiết các gói trả góp</caption>
-            <thead><tr><th scope="col">Khoản</th><th scope="col" class="is-num">Gói A</th><th scope="col" class="is-num" data-r="b-col">Gói B</th></tr></thead>
-            <tbody data-r="rows">
-              {{#result.rows}}<tr data-row="{{key}}"><th scope="row"{{#strong}} class="is-strong"{{/strong}}>{{label}}</th><td class="is-num{{#strong}} is-strong{{/strong}}" data-c="a">{{value}}</td><td class="is-num{{#strong}} is-strong{{/strong}}" data-c="b" data-r="b-col">{{b}}</td></tr>{{/result.rows}}
-            </tbody>
-          </table>
-        </div>
-        <p class="result__compare-diff" data-r="compare">{{result.compare}}</p>
-        <p class="result__note">Số tham khảo, hợp đồng thật có thể khác. Lãi suất thật: mức lãi giảm dần tương đương, sau khi trừ các khoản trả lúc ký khỏi số tiền vay. Số mặc định chỉ là ví dụ minh họa, không phải gói của cửa hàng nào.</p>
-      </section>
-      <div class="alert alert--info" data-r="explain-box"{{^result.explain}} hidden{{/result.explain}}>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7h.01"/></svg>
-        <div><p class="t-label">Vì sao lãi thật khác lãi quảng cáo</p><ul class="tg-explain" data-r="explain">{{#result.explain}}<li>{{.}}</li>{{/result.explain}}</ul></div>
-      </div>
-    </div>
-  </div>
+    </section>
+  </form>
 
   <section class="section tg-schedule" aria-labelledby="lich-tra">
     <h2 class="t-h2" id="lich-tra">Lịch trả nợ từng tháng</h2>
-    <details class="accordion__item" data-schedule="a"><summary>Gói A</summary><div class="table-wrap"><table class="table"><thead><tr><th scope="col">Tháng</th><th scope="col" class="is-num">Trả kỳ này</th><th scope="col" class="is-num">Tiền gốc</th><th scope="col" class="is-num">Tiền lãi</th><th scope="col" class="is-num">Phí thu hộ</th><th scope="col" class="is-num">Còn nợ</th></tr></thead><tbody></tbody></table></div></details>
-    <details class="accordion__item" data-schedule="b"><summary>Gói B</summary><div class="table-wrap"><table class="table"><thead><tr><th scope="col">Tháng</th><th scope="col" class="is-num">Trả kỳ này</th><th scope="col" class="is-num">Tiền gốc</th><th scope="col" class="is-num">Tiền lãi</th><th scope="col" class="is-num">Phí thu hộ</th><th scope="col" class="is-num">Còn nợ</th></tr></thead><tbody></tbody></table></div></details>
+    <div data-r="schedules">{{#result.schedules}}<details class="accordion__item" data-schedule="{{i}}"><summary>{{label}} – {{months}} kỳ</summary><div class="table-wrap"><table class="table"><thead><tr><th scope="col">Tháng</th><th scope="col" class="is-num">Trả kỳ này</th><th scope="col" class="is-num">Tiền gốc</th><th scope="col" class="is-num">Tiền lãi</th><th scope="col" class="is-num">Phí thu hộ</th><th scope="col" class="is-num">Còn nợ</th></tr></thead><tbody></tbody></table></div></details>{{/result.schedules}}</div>
     <noscript><p class="muted">Bật JavaScript để xem lịch trả nợ.</p></noscript>
   </section>
 

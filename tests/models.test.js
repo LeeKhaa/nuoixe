@@ -231,3 +231,29 @@ test('chi phí nhiều xe: xe rẻ nhất, chênh lệch, bảng đủ hàng', a
   assert.equal(t.rows.find((x) => x.key === 'total').cells[0].share, '100.0%');
   assert.ok(!costTable([a], ['A']).rows.some((x) => x.key === 'diff'));
 });
+
+test('trả góp nhiều gói: gói rẻ nhất theo tổng phải trả, cảnh báo gói trả tháng thấp mà tốn hơn', () => {
+  const price = 57090000;
+  const ins = [
+    { downPct: 30, months: 12, ratePct: 0, method: 'giam-dan', insurancePct: 5, feeMonthly: 15000 },
+    { downPct: 30, months: 12, ratePct: 1.5, method: 'giam-dan' },
+    { downPct: 20, months: 18, ratePct: 1.2, method: 'phang', processingFee: 500000, feeMonthly: 11000 },
+  ];
+  const ps = ins.map((x) => tragop.plan({ price, ...x }));
+  assert.equal(tgf.cheapestOf(ps), 0);
+  assert.equal(tgf.cheapestOf([ps[0]]), null);
+  const t = tgf.planTable(ps, ['A', 'B', 'C']);
+  const cells = (k) => t.rows.find((r) => r.key === k).cells;
+  assert.deepEqual(t.head.map((h) => h.tag), ['Rẻ nhất', '', '']);
+  assert.deepEqual(cells('monthly').map((c) => !!c.low), [false, false, true], 'gói C trả tháng ít nhất nhưng không rẻ nhất');
+  assert.equal(cells('diff')[0].text, '—');
+  assert.equal(cells('diff')[1].text, '+1.824.541 đ');
+  assert.equal(cells('total')[2].share, '100.0%');
+  const v = tgf.verdict(ps, ins.map((x) => ({ months: x.months, method: x.method })));
+  assert.match(v, /^Gói A rẻ nhất cả kỳ\. Gói C trả mỗi tháng ít nhất nhưng tổng phải trả nhiều hơn Gói A 8\.385\.002 đ vì kỳ hạn dài hơn và tính lãi phẳng\.$/);
+  assert.equal(tgf.verdict([ps[0]], [ins[0]]), '');
+  assert.ok(!tgf.planTable([ps[0]], ['A']).rows.some((r) => r.key === 'diff'));
+  assert.equal(tgf.planTable([ps[0], null], ['A', 'B']).rows[0].cells[1].text, '–');
+  assert.equal(tgf.paramOf(tgf.FIELDS.find((f) => f.id === 'down'), 2), 'tt3');
+  assert.equal(tgf.idOf(tgf.FIELDS.find((f) => f.id === 'down'), 'b'), 'down2', 'vẫn nhận "b" như bản cũ');
+});

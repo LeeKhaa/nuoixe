@@ -91,7 +91,7 @@ test('trang chi phí: thông số chung, chọn tới 4 xe, bảng so tính sẵ
 test('mọi ô nhập có nhãn, chỗ báo lỗi và gợi ý', () => {
   const html = read('/chi-phi-nuoi-xe/index.html') + read('/tra-gop-xe-may/index.html');
   for (const [, id] of html.matchAll(/<input class="field__input" id="([^"]+)"/g)) {
-    assert.match(html, new RegExp(`<label class="field__label" for="${id}">`), `nhãn ${id}`);
+    assert.match(html, new RegExp(`<label class="field__label[^"]*" for="${id}"`), `nhãn ${id}`);
     assert.match(html, new RegExp(`id="${id}-err"`), `lỗi ${id}`);
   }
 });
@@ -114,19 +114,25 @@ test('link nội bộ không gãy', () => {
 });
 
 // ---------- GĐ3: trang Trả góp ----------
-test('trang trả góp: form 2 gói, kết quả mặc định tính sẵn, câu giải thích, ghi chú tham khảo', () => {
+test('trang trả góp: bảng nhập các gói (mỗi gói 1 cột), bảng so tính sẵn, câu kết luận, giải thích', () => {
   const html = read('/tra-gop-xe-may/index.html');
   assert.equal((html.match(/<h1[ >]/g) || []).length, 1);
-  for (const id of ['xe', 'price', 'method', 'method2', 'down', 'downU', 'down2', 'months', 'rate', 'rateU', 'rate2', 'insurance', 'processing', 'collection2']) assert.match(html, new RegExp(`id="${id}"`), id);
-  assert.match(html, /data-r="a-monthly"[^>]*>3\.345\.250\u00a0đ</, 'gói A mặc định');
-  assert.match(html, /data-r="b-monthly"[^>]*>3\.663\.808\u00a0đ</, 'gói B mặc định');
-  assert.match(html, /Gói A rẻ hơn gói B/);
+  for (const id of ['xe', 'price', 'ten', 'ten2', 'method', 'method2', 'down', 'downU', 'down2', 'months', 'rate', 'rateU', 'rate2', 'insurance', 'processing', 'collection2', 'tg-add', 'tg-in', 'tg-out']) assert.match(html, new RegExp(`id="${id}"`), id);
+  assert.doesNotMatch(html, /id="down3"/, 'mặc định 2 gói');
+  assert.match(html, /tối đa 3 gói · đã có 2/);
+  assert.match(html, /cp-row--monthly tg-big"><th scope="row">Trả mỗi tháng<\/th><td class="is-num is-best"><span class="cp-v">3\.345\.250\u00a0đ</, 'gói A mặc định, rẻ nhất');
+  assert.match(html, /<span class="cp-v">3\.663\.808\u00a0đ</, 'gói B mặc định');
+  assert.match(html, /Gói A · Ví dụ 0% có phí<\/span><span class="cp-tag">Rẻ nhất</);
+  assert.match(html, /<span class="cp-v">\+1\.824\.541\u00a0đ</, 'đắt hơn gói rẻ nhất');
+  assert.match(html, /Gói A rẻ nhất cả kỳ\./);
   assert.match(html, /quảng cáo 0% nhưng lãi suất thật/);
   assert.match(html, /Bảo hiểm khoản vay 1\.998\.150/);
   assert.match(html, /Số tham khảo, hợp đồng thật có thể khác/);
+  assert.match(html, /data-schedule="1"/);
   const json = JSON.parse(html.match(/<script type="application\/json" id="tragop-data">(.*?)<\/script>/s)[1]);
   assert.equal(json.prices['air-blade-160.0'], 57090000);
   assert.equal(json.prices['winner-150.0'], undefined, 'xe ngừng bán không có giá tham khảo');
+  assert.equal(json.defaults.plans.length, 2);
 });
 
 test('menu và trang chủ dẫn tới trang trả góp', () => {

@@ -2,7 +2,7 @@
 // Dùng chung cho controller (vẽ trang lúc build) và trình duyệt (kiểm lỗi, vẽ lại kết quả).
 import { parseSo, formatSo, formatVND } from './so.js';
 
-// group 'chung': 1 ô cho cả trang · group 'goi': mỗi gói một bộ (gói B thêm hậu tố 2 vào id và param)
+// group 'chung': 1 ô cho cả trang · group 'goi': mỗi gói một bộ (gói thứ i > 1 thêm hậu tố i vào id và param: down2, tt2…)
 // units: ô có chọn đơn vị (select tên id + 'U'); giới hạn min/max theo từng đơn vị.
 export const FIELDS = [
   { id: 'price', param: 'gia', group: 'chung', label: 'Giá xe', unit: 'đ', min: 1000000, max: 2000000000, required: true, hint: 'Giá bạn được báo ở cửa hàng, gồm cả phí ra biển nếu trả góp cả phần đó.' },
@@ -21,8 +21,13 @@ export const METHODS = [
   { value: 'phang', label: 'Phẳng (tính trên số vay ban đầu)' },
 ];
 
-export const idOf = (f, plan = 'a') => f.id + (plan === 'b' && f.group === 'goi' ? '2' : '');
-export const paramOf = (f, plan = 'a') => (f.param || f.id) + (plan === 'b' && f.group === 'goi' ? '2' : '');
+export const MAX_PLANS = 3;
+export const LETTERS = 'ABC';
+// Gói thứ i (0, 1, 2) → hậu tố '', '2', '3'. Nhận cả 'a' / 'b' như bản 2 gói trước đây.
+export const suffix = (i) => { const n = i === 'a' ? 0 : i === 'b' ? 1 : i; return n > 0 ? String(n + 1) : ''; };
+export const idOf = (f, i = 0) => f.id + (f.group === 'goi' ? suffix(i) : '');
+export const paramOf = (f, i = 0) => (f.param || f.id) + (f.group === 'goi' ? suffix(i) : '');
+export const planLabel = (i, name) => `Gói ${LETTERS[i]}${name ? ` · ${name}` : ''}`;
 const fmt = (n) => String(n).replace('.', ',').replace(/\B(?=(\d{3})+(?!\d))/g, '.');
 
 // Kiểm 1 ô. unit: giá trị đơn vị đang chọn (với ô có units). Trả { value, error }.
@@ -92,9 +97,60 @@ export function explain(p, name = 'Gói này') {
   return lines;
 }
 
-// Câu so sánh 2 gói (theo tổng phải trả)
-export function compareLine(a, b) {
-  const d = a.totalPaid - b.totalPaid;
-  if (d === 0) return 'Hai gói tốn bằng nhau.';
-  return d < 0 ? `Gói A rẻ hơn gói B ${formatVND(-d)} cả kỳ.` : `Gói B rẻ hơn gói A ${formatVND(d)} cả kỳ.`;
+// Bảng so các gói (mỗi gói 1 cột), đã định dạng. Dùng chung cho HTML dựng lúc build và trình duyệt.
+// plans[i]: kết quả plan() hoặc null nếu ô của gói đó đang lỗi. Gói rẻ nhất = tổng phải trả ít nhất.
+const NONE = '–';
+export function cheapestOf(plans) {
+  const t = plans.map((p) => (p ? p.totalPaid : null)).filter((x) => x !== null);
+  if (t.length < 2) return null;
+  return plans.findIndex((p) => p && p.totalPaid === Math.min(...t));
+}
+export function planTable(plans, labels) {
+  const many = plans.length > 1;
+  const cheapest = cheapestOf(plans);
+  const valid = plans.filter(Boolean);
+  const minMonthly = Math.min(...valid.map((p) => p.monthly));
+  // "thấp nhất" chỉ ghi khi gói trả tháng ít nhất KHÔNG phải gói rẻ nhất cả kỳ (cái bẫy cần thấy)
+  const lowIdx = many && valid.length > 1 ? plans.findIndex((p) => p && p.monthly === minMonthly) : -1;
+  const best = (i) => cheapest === i;
+  const max = Math.max(0, ...valid.map((p) => p.totalPaid));
+  const row = (key, label, fn, extra = {}) => ({ key, label, ...extra, cells: plans.map((p, i) => ({ text: p ? fn(p, i) : NONE, best: best(i) })) });
+  const rows = [
+    { ...row('monthly', 'Trả mỗi tháng', (p) => formatVND(p.monthly), { big: true }),
+      cells: plans.map((p, i) => ({ text: p ? formatVND(p.monthly) : NONE, best: best(i), low: lowIdx === i && lowIdx !== cheapest })) },
+    row('down', 'Trả trước', (p) => formatVND(p.down)),
+    row('loan', 'Số tiền vay', (p) => formatVND(p.loan)),
+    row('upfront', 'Trả thêm lúc ký', (p) => formatVND(p.upfront)),
+    row('interest', 'Tổng tiền lãi', (p) => formatVND(p.interest)),
+    row('fees', 'Tổng các loại phí', (p) => formatVND(p.fees)),
+    { ...row('total', 'Tổng phải trả', (p) => formatVND(p.totalPaid), { total: true }),
+      cells: plans.map((p, i) => ({ text: p ? formatVND(p.totalPaid) : NONE, best: best(i), share: p && max ? `${((p.totalPaid / max) * 100).toFixed(1)}%` : '0%' })) },
+  ];
+  if (many) {
+    const min = cheapest === null ? null : plans[cheapest].totalPaid;
+    rows.push(row('diff', 'Đắt hơn gói rẻ nhất', (p, i) => (min === null ? NONE : i === cheapest ? '—' : Math.round(p.totalPaid - min) === 0 ? 'Bằng nhau' : `+${formatVND(p.totalPaid - min)}`), { diff: true }));
+  }
+  rows.push(row('extra', 'Đắt hơn mua thẳng', (p) => formatVND(p.totalExtra)));
+  rows.push(row('apr', 'Lãi suất thật', (p) => `${pct(p.realYearly)}/năm`, { strong: true }));
+  return { head: labels.map((label, i) => ({ label, best: best(i), tag: best(i) ? 'Rẻ nhất' : '' })), rows };
+}
+
+// Câu kết luận dưới bảng: gói nào rẻ nhất cả kỳ, và cảnh báo khi gói trả tháng ít nhất lại tốn hơn.
+// inputs[i]: { months, method } của gói i (để nói lý do), letters: 'A', 'B'…
+export function verdict(plans, inputs) {
+  const c = cheapestOf(plans);
+  if (c === null) return '';
+  const L = (i) => `Gói ${LETTERS[i]}`;
+  const others = plans.map((p, i) => i).filter((i) => i !== c && plans[i]);
+  if (others.every((i) => Math.round(plans[i].totalPaid - plans[c].totalPaid) === 0)) return 'Các gói tốn bằng nhau cả kỳ.';
+  let s = `${L(c)} rẻ nhất cả kỳ.`;
+  const minM = Math.min(...plans.filter(Boolean).map((p) => p.monthly));
+  const low = plans.findIndex((p) => p && p.monthly === minM);
+  if (low !== c && plans[low].monthly < plans[c].monthly) {
+    const why = [];
+    if (inputs[low].months > inputs[c].months) why.push('kỳ hạn dài hơn');
+    if (inputs[low].method === 'phang' && inputs[c].method !== 'phang') why.push('tính lãi phẳng');
+    s += ` ${L(low)} trả mỗi tháng ít nhất nhưng tổng phải trả nhiều hơn ${L(c)} ${formatVND(plans[low].totalPaid - plans[c].totalPaid)}${why.length ? ` vì ${why.join(' và ')}` : ''}.`;
+  }
+  return s;
 }

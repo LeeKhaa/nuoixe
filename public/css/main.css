@@ -57,12 +57,6 @@
 /* ---------- Trả góp ---------- */
 .field__unit-select { flex: none; align-self: stretch; border: 0; border-left: 1px solid var(--line); border-radius: 0 var(--radius-md) var(--radius-md) 0; background: var(--surface); color: var(--ink); font: inherit; font-size: 14px; font-weight: 500; padding: 0 var(--space-3); cursor: pointer; }
 .field__unit-select:focus-visible { outline: 2px solid var(--focus); outline-offset: -2px; }
-.tg-plan legend .muted { display: block; font-weight: 400; margin-top: var(--space-1); }
-.tg-plan legend .muted[hidden] { display: none; }
-.tg-pay { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: var(--space-4); }
-.tg-pay__item { display: flex; flex-direction: column; gap: var(--space-1); }
-.tg-pay__item p { margin: 0; }
-.tg-pay__item .result__value { font-size: 32px; line-height: 40px; }
 .field__control .field__input { min-width: 0; }
 /* Ô tiêu đề dòng trong thân bảng: nhìn như ô thường, không gạch đậm như tiêu đề cột */
 .table tbody th { font-size: 15px; line-height: 22px; font-weight: 400; color: inherit; border-bottom: 1px solid var(--line); }
@@ -331,4 +325,40 @@ body.has-result-bar .chat-launcher { bottom: calc(76px + var(--space-3)); }
   .cp-table { table-layout: auto; }
   .cp-table thead th:first-child { width: auto; }
   .cp-col { min-width: 140px; }
+}
+
+/* ---------- Trang trả góp: 1 xe và giá → 2 bảng nhập các gói (mỗi gói 1 cột) → 3 bảng so ---------- */
+.tg-row1 { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 3fr); gap: var(--space-5); align-items: start; }
+.tg-in, .tg-out { table-layout: fixed; }
+.tg-in thead th:first-child, .tg-in th[scope="row"], .tg-out thead th:first-child, .tg-out th[scope="row"] { width: 240px; }
+.tg-in th[scope="row"] { font-weight: 600; color: var(--ink); font-size: 15px; white-space: normal; vertical-align: middle; }
+.tg-in td { padding: var(--space-2) var(--space-3); vertical-align: middle; }
+.tg-in td .field { gap: 0; }
+.tg-in .field__control, .tg-in .select { min-height: 44px; height: 44px; }
+.tg-in .field__error:empty { display: none; }
+.tg-hint { display: block; font-weight: 400; font-size: 13px; line-height: 18px; color: var(--muted); }
+.tg-gh { display: flex; justify-content: space-between; align-items: center; gap: var(--space-2); }
+.tg-letter { display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: var(--radius-sm); background: var(--ink); color: var(--bg); font-size: 14px; font-weight: 700; }
+.tg-add { width: 100%; min-height: 40px; border: 2px dashed var(--line-strong); border-radius: var(--radius-lg); background: transparent; color: var(--primary); font: 700 15px/20px var(--font-sans); cursor: pointer; }
+.tg-add:hover { background: var(--primary-soft); border-color: var(--primary); }
+.tg-big td { font-size: 24px; line-height: 32px; font-weight: 800; }
+.tg-big th[scope="row"] { font-size: 16px; }
+.tg-low { display: block; font-size: 12px; line-height: 16px; font-weight: 700; color: var(--muted); }
+.tg-low[hidden] { display: none; }
+.tg-strong td { font-weight: 700; }
+.tg-verdict { margin: 0; padding: var(--space-4) var(--space-5); border-radius: var(--radius-lg); background: var(--surface); font-size: 15px; }
+.tg-verdict[hidden], .tg-why-wrap[hidden] { display: none; }
+.tg-why-title { margin: var(--space-3) 0 var(--space-3); }
+.tg-why { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-4); }
+.tg-why__box { margin: 0; }
+.tg-explain-none { margin: var(--space-2) 0 0; font-size: 14px; }
+.tg-schedule summary { font-weight: 600; }
+@media (max-width: 1199px) { .tg-row1 { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); } .tg-why { grid-template-columns: 1fr; } }
+@media (max-width: 599px) {
+  .tg-row1 { grid-template-columns: 1fr; }
+  .tg-in, .tg-out { table-layout: auto; }
+  .tg-in thead th:first-child, .tg-in th[scope="row"], .tg-out thead th:first-child, .tg-out th[scope="row"] { width: auto; min-width: 120px; position: sticky; left: 0; z-index: 1; background: var(--bg); }
+  .tg-in td { min-width: 170px; }
+  .tg-out .cp-col, .tg-out td { min-width: 140px; }
+  .tg-filler { display: none; }
 }
