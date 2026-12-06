@@ -41,6 +41,7 @@
 {{{body}}}
   </main>
   {{> partials/footer}}
+  {{#site.chatEnabled}}{{^noindex}}{{> partials/chat}}{{/noindex}}{{/site.chatEnabled}}
   {{#site.analyticsToken}}<!-- Cloudflare Web Analytics: không cookie, không theo dõi cá nhân -->
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{site.analyticsToken}}"}'></script>{{/site.analyticsToken}}
 </body>

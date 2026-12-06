@@ -1,16 +1,15 @@
-// Model xe: đọc data/xe.json, kiểm tra dữ liệu, tra cứu. Không có giao diện ở đây.
-import fs from 'node:fs';
+// Model xe: đọc data/xe.json (import JSON: chạy được cả lúc build lẫn trong Worker), kiểm tra dữ liệu, tra cứu. Không có giao diện ở đây.
+import raw from '../../data/xe.json' with { type: 'json' };
 
 export const TYPES = { 'tay-ga': 'Tay ga', 'xe-so': 'Xe số', 'con-tay': 'Côn tay' };
 export const STATUS = { 'dang-ban': 'Đang bán', 'ngung-ban': 'Ngừng bán' };
 export const METHODS = { cu: 'cách đo cũ', udc: 'cách đo mới (UDC)' };
 
-const FILE = new URL('../../data/xe.json', import.meta.url);
 let cache;
 
 export function load() {
   if (!cache) {
-    cache = JSON.parse(fs.readFileSync(FILE, 'utf8'));
+    cache = raw;
     const errors = validate(cache);
     if (errors.length) throw new Error('data/xe.json sai:\n- ' + errors.join('\n- '));
   }

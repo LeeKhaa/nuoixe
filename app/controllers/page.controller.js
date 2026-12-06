@@ -1,6 +1,6 @@
 // Controller: nhận yêu cầu → (gọi model) → chọn view + dữ liệu cho view.
 // Không tự tính toán; công thức nằm trong app/models.
-import fs from 'node:fs';
+import { ron95 } from '../models/xang.model.js';
 import * as xe from '../models/xe.model.js';
 import { monthly } from '../models/chiphi.model.js';
 import { formatSo, formatVND, formatTr } from '../models/so.js';
@@ -8,7 +8,7 @@ import { meta } from './shared.js';
 import * as blog from '../models/blog.model.js';
 import { site } from '../config.js';
 
-const xang = JSON.parse(fs.readFileSync(new URL('../../data/xang.json', import.meta.url), 'utf8')).ron95;
+const xang = ron95();
 const EXAMPLE_CAR = 'air-blade-160';
 // Vài mẫu xe đại diện mỗi loại để xem nhanh (không phải xếp hạng lượt xem)
 const PICKS = ['vision', 'air-blade-160', 'exciter-155-vva', 'wave-alpha-110'];

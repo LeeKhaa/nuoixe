@@ -1,0 +1,83 @@
+// Gọi AI: Gemini trước, lỗi thì Groq, lỗi nữa thì ném lỗi (controller trả lời "trợ lý đang nghỉ").
+// Chỉ file này được gọi AI. Đổi nhà cung cấp chỉ sửa ở đây.
+// Mỗi nhà cung cấp tự chạy vòng "AI chọn công cụ → code tính → AI viết câu trả lời" theo định dạng riêng.
+
+const MAX_ROUNDS = 2;
+const TIMEOUT = 15000;
+
+async function post(url, headers, body, fetchFn) {
+  const res = await fetchFn(url, { method: 'POST', headers: { 'content-type': 'application/json', ...headers }, body: JSON.stringify(body), signal: AbortSignal.timeout(TIMEOUT) });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  return res.json();
+}
+
+export async function gemini({ key, model, system, history, question, tools, execute, fetchFn = fetch }) {
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;
+  const contents = [...history.map((m) => ({ role: m.role === 'assistant' ? 'model' : 'user', parts: [{ text: m.content }] })), { role: 'user', parts: [{ text: question }] }];
+  const decl = tools.map((t) => (Object.keys(t.parameters.properties || {}).length ? { name: t.name, description: t.description, parameters: t.parameters } : { name: t.name, description: t.description }));
+  const calls = [];
+  for (let round = 0; round <= MAX_ROUNDS; round++) {
+    const data = await post(url, { 'x-goog-api-key': key }, {
+      systemInstruction: { parts: [{ text: system }] }, contents,
+      tools: [{ functionDeclarations: decl }],
+      generationConfig: { temperature: 0.2, maxOutputTokens: 600 },
+    }, fetchFn);
+    const content = data.candidates?.[0]?.content;
+    const parts = content?.parts || [];
+    const fcs = parts.filter((p) => p.functionCall);
+    if (!fcs.length || round === MAX_ROUNDS) {
+      const text = parts.map((p) => p.text || '').join('').trim();
+      if (!text && !calls.length) throw new Error('Gemini trả rỗng');
+      return { text, calls, provider: 'gemini' };
+    }
+    contents.push(content); // giữ nguyên phần AI trả (kể cả chữ ký suy luận) để gửi lại
+    const responses = fcs.map((p) => {
+      const result = execute(p.functionCall.name, p.functionCall.args || {});
+      calls.push({ name: p.functionCall.name, args: p.functionCall.args || {}, result });
+      return { functionResponse: { name: p.functionCall.name, response: { result: result.error ? { loi: result.error } : result.data } } };
+    });
+    contents.push({ role: 'user', parts: responses });
+  }
+}
+
+export async function groq({ key, model, system, history, question, tools, execute, fetchFn = fetch }) {
+  const url = 'https://api.groq.com/openai/v1/chat/completions';
+  const messages = [{ role: 'system', content: system }, ...history.map((m) => ({ role: m.role, content: m.content })), { role: 'user', content: question }];
+  const defs = tools.map((t) => ({ type: 'function', function: { name: t.name, description: t.description, parameters: t.parameters } }));
+  const extra = model.startsWith('openai/gpt-oss') ? { reasoning_effort: 'low' } : {};
+  const calls = [];
+  for (let round = 0; round <= MAX_ROUNDS; round++) {
+    const data = await post(url, { authorization: `Bearer ${key}` }, {
+      model, messages, temperature: 0.2, max_completion_tokens: 800,
+      ...(round < MAX_ROUNDS ? { tools: defs, tool_choice: 'auto' } : {}), ...extra,
+    }, fetchFn);
+    const msg = data.choices?.[0]?.message || {};
+    const tcs = msg.tool_calls || [];
+    if (!tcs.length) {
+      const text = (msg.content || '').trim();
+      if (!text && !calls.length) throw new Error('Groq trả rỗng');
+      return { text, calls, provider: 'groq' };
+    }
+    messages.push({ role: 'assistant', content: msg.content || null, tool_calls: tcs });
+    for (const tc of tcs) {
+      let args = {};
+      try { args = JSON.parse(tc.function.arguments || '{}'); } catch (e) { /* tham số hỏng: để trống */ }
+      const result = execute(tc.function.name, args);
+      calls.push({ name: tc.function.name, args, result });
+      messages.push({ role: 'tool', tool_call_id: tc.id, content: JSON.stringify(result.error ? { loi: result.error } : result.data) });
+    }
+  }
+}
+
+// Thử lần lượt các nhà cung cấp có khóa. Không có khóa nào hoặc tất cả lỗi → ném lỗi.
+export async function ask(env, input) {
+  const chain = [
+    env.GEMINI_API_KEY && ((i) => gemini({ ...i, key: env.GEMINI_API_KEY, model: env.GEMINI_MODEL || 'gemini-flash-lite-latest' })),
+    env.GROQ_API_KEY && ((i) => groq({ ...i, key: env.GROQ_API_KEY, model: env.GROQ_MODEL || 'openai/gpt-oss-20b' })),
+  ].filter(Boolean);
+  const errors = [];
+  for (const run of chain) {
+    try { return await run(input); } catch (e) { errors.push(e.message); }
+  }
+  throw new Error(`Không gọi được AI: ${errors.join('; ') || 'chưa có khóa'}`);
+}

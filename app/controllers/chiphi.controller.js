@@ -1,13 +1,13 @@
 // Trang công cụ Chi phí nuôi xe. Controller chỉ chuẩn bị dữ liệu: số mặc định, danh sách xe,
 // kết quả mặc định (tính bằng model để trang có số ngay cả khi chưa chạy JavaScript).
-import fs from 'node:fs';
+import { ron95 } from '../models/xang.model.js';
 import * as xe from '../models/xe.model.js';
 import { monthly } from '../models/chiphi.model.js';
 import { FIELDS } from '../models/chiphi.fields.js';
 import { formatVND, formatSo, toInput } from '../models/so.js';
 import { meta, formatDate } from './shared.js';
 
-const xang = JSON.parse(fs.readFileSync(new URL('../../data/xang.json', import.meta.url), 'utf8')).ron95;
+const xang = ron95();
 export const DEFAULT_CAR = 'air-blade-160';
 export const DEFAULT_CAR_B = 'vario-160';
 

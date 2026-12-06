@@ -27,7 +27,7 @@ design/tokens.json Màu, chữ, khoảng cách — nguồn duy nhất, build sin
 content/blog/      Bài viết (Markdown)
 public/            CSS, ảnh, JS trình duyệt — chép nguyên sang dist/
                    css/components.css (design system) · css/main.css (riêng từng trang)
-functions/api/     API chạy trên Cloudflare (chatbot, GĐ7)
+worker/index.js    Cửa vào Cloudflare Worker: /api/chat, /api/feedback → controller; còn lại là file tĩnh
 scripts/           build.js (xuất HTML tĩnh ra dist/), serve.js (xem thử), tokens.js
 tests/             Kiểm tra tự động (node:test)
 ```
@@ -66,5 +66,22 @@ Cài một lần:
 - `contactEmail`: email hiện trên trang Liên hệ (để `null` nếu chưa muốn công khai).
 
 `sitemap.xml` và `robots.txt` tự sinh lúc build từ `app/routes.js`.
+
+## Trợ lý AI (`/api/chat`)
+
+Luồng: câu trả lời sẵn (chào hỏi, câu lạc đề, câu lừa AI: không gọi AI) → bộ nhớ đệm KV → giới hạn lượt → Turnstile (nếu bật) → AI chọn công cụ, **code tính số** → kiểm mọi con số trong câu trả lời phải có trong kết quả công cụ, không thì dùng câu tóm tắt do code soạn. AI lỗi / hết lượt → "Trợ lý đang nghỉ", các công cụ vẫn chạy.
+
+Cài trên Cloudflare (Workers & Pages → `nuoixe` → **Settings → Variables and Secrets**). **Khóa API chỉ đặt ở đây, không dán vào chat, không commit.**
+
+| Tên | Loại | Ghi chú |
+|---|---|---|
+| `GEMINI_API_KEY` | Secret | aistudio.google.com → Get API key (miễn phí) |
+| `GROQ_API_KEY` | Secret | console.groq.com → API Keys (miễn phí), dự phòng khi Gemini lỗi |
+| `TURNSTILE_SECRET` | Secret | Tùy chọn, chống bot. Kèm `turnstileSiteKey` trong `app/config.js` |
+| `GEMINI_MODEL`, `GROQ_MODEL`, `LIMIT_PER_USER`, `LIMIT_TOTAL` | Biến thường | Đặt sẵn trong `wrangler.jsonc` |
+
+Bộ nhớ KV (đệm câu trả lời, đếm lượt, 👍/👎): Storage & Databases → **KV** → Create (tên `nuoixe-chat`) → chép **ID** vào dòng `kv_namespaces` trong `wrangler.jsonc` (bỏ `//`). Chưa có KV thì trợ lý vẫn chạy nhưng không giới hạn lượt và không đệm.
+
+Chấm trợ lý với AI thật (30 câu trong `tests/chat-cases.json`): tạo file `.dev.vars` (đã gitignore) chứa `GEMINI_API_KEY=...` / `GROQ_API_KEY=...`, rồi `npm run chat:eval` (thêm `-- --groq` hoặc `-- --gemini` để thử riêng). Tắt trợ lý: `chatEnabled: false` trong `app/config.js`.
 
 Sau đó: mỗi lần đẩy code lên `main`, Cloudflare tự build + deploy; nhánh khác có link xem trước riêng. GitHub Actions chạy test cho mọi lần đẩy.

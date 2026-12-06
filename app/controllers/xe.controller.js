@@ -1,12 +1,12 @@
 // Trang mẫu xe /xe/[ma] và danh sách /xe. Mọi con số lấy từ data/xe.json (có nguồn) hoặc tính bằng model.
-import fs from 'node:fs';
+import { ron95 } from '../models/xang.model.js';
 import * as xe from '../models/xe.model.js';
 import { monthly } from '../models/chiphi.model.js';
 import { plan } from '../models/tragop.model.js';
 import { formatSo, formatVND, formatTr, formatTrRange } from '../models/so.js';
 import { meta, formatDate } from './shared.js';
 
-const xang = JSON.parse(fs.readFileSync(new URL('../../data/xang.json', import.meta.url), 'utf8')).ron95;
+const xang = ron95();
 const DAYS = 26;
 export const DISTANCES = [15, 30, 50];
 export const LOAN = { downPct: 30, ratePct: 1.5, months: [12, 24] }; // ví dụ minh họa, ghi rõ trên trang

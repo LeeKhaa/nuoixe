@@ -197,7 +197,7 @@ Bạn đọc, sửa, thêm trải nghiệm thật → Merge → tự deploy
 
 ### 8.1 Cách chạy
 - **Trang web** (trang chủ, công cụ, trang xe, blog): controller chạy **một lần lúc build**, ghép model + view → xuất file HTML tĩnh. Trang nhẹ, tốt cho SEO, không tốn hạn mức nào.
-- **Chatbot**: một đường dẫn duy nhất `/api/chat` chạy thật trên Cloudflare Pages Functions, đi qua controller → service → model.
+- **Chatbot**: một đường dẫn duy nhất `/api/chat` chạy trên Cloudflare Workers (`worker/index.js`), đi qua controller → service → model.
 - **Form tính trên trình duyệt** dùng lại chính file model → mỗi công thức chỉ viết một lần.
 
 ```
@@ -231,7 +231,7 @@ nuoixe/
 ├─ data/                 ← xe.json, gia-xang.json, cau-tra-loi-san.json
 ├─ content/blog/         ← bài viết .md
 ├─ public/               ← css, ảnh, js trình duyệt (form tính, khung chat)
-├─ functions/api/chat.js ← cửa vào Cloudflare, chỉ chuyển tiếp sang chat.controller
+├─ worker/index.js       ← cửa vào Cloudflare Worker, chuyển /api/* sang chat.controller
 ├─ scripts/              ← build.js (xuất HTML), viet-nhap.js (AI viết nháp)
 └─ tests/                ← test models, test 30 câu chatbot, smoke test giao diện
 ```
@@ -244,7 +244,7 @@ nuoixe/
 |---|---|---|---|
 | Lưu code | GitHub | 0đ | |
 | Hosting web | **Cloudflare Pages** | 0đ | |
-| Backend chatbot | **Cloudflare Pages Functions** | 0đ | Hạn mức request/ngày ở gói Free |
+| Backend chatbot | **Cloudflare Workers** | 0đ | Hạn mức request/ngày ở gói Free |
 | Lưu đếm lượt, cache câu trả lời | Cloudflare KV | 0đ | |
 | AI chính | **Google Gemini (bản Flash) – gói miễn phí** | 0đ | Tiếng Việt tốt, gọi công cụ được. Dữ liệu gói free có thể được Google dùng → không gửi thông tin cá nhân |
 | AI dự phòng | **Groq – gói miễn phí** (model mở) | 0đ | Rất nhanh; tiếng Việt kém Gemini một chút |
@@ -380,7 +380,7 @@ Nguyên tắc: **làm từ trong ra ngoài** — dữ liệu và công thức (m
 - **Xong khi:** 4 bài đầu lên mạng và có trong sitemap.
 
 ### GĐ7 — Chatbot
-- **Làm:** `ai.service.js` (Gemini → lỗi thì Groq → lỗi nữa thì báo "đang nghỉ"); `chat.controller.js` (kho câu trả lời sẵn → cache KV → giới hạn lượt → Turnstile → AI + 4 công cụ gọi model); `functions/api/chat.js`; khung chat (`partials/chat.html` + `public/js/chat.js`), nút 👍/👎; bộ 30 câu kiểm thử.
+- **Làm:** `ai.service.js` (Gemini → lỗi thì Groq → lỗi nữa thì báo "đang nghỉ"); `chat.controller.js` (kho câu trả lời sẵn → cache KV → giới hạn lượt → Turnstile → AI + 4 công cụ gọi model); `worker/index.js` (Cloudflare Worker); khung chat (`partials/chat.html` + `public/js/chat.js`), nút 👍/👎; bộ 30 câu kiểm thử.
 - **Xong khi:** đạt nghiệm thu A1; tắt khóa AI thì web vẫn dùng bình thường.
 
 ### GĐ8 — AI viết nháp blog

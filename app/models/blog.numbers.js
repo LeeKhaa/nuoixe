@@ -1,12 +1,12 @@
 // Số dùng trong bài blog: tính bằng model của site, bài viết chỉ ghi {{khóa}}.
 // Đổi dữ liệu hay công thức → số trong bài tự đổi theo, không có số gõ tay.
-import fs from 'node:fs';
+import { ron95 } from './xang.model.js';
 import * as xe from './xe.model.js';
 import { monthly } from './chiphi.model.js';
 import { plan } from './tragop.model.js';
 import { formatSo, formatVND } from './so.js';
 
-const xang = JSON.parse(fs.readFileSync(new URL('../../data/xang.json', import.meta.url), 'utf8')).ron95;
+const xang = ron95();
 const pct = (x, d = 1) => `${formatSo(x * 100, d)}%`;
 const fuel = (km, l100) => monthly({ kmPerDay: km, daysPerMonth: 26, l100, fuelPrice: xang.price });
 

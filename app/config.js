@@ -12,5 +12,9 @@ export const site = {
   // Mã Cloudflare Web Analytics (dashboard → Analytics & Logs → Web Analytics). null = chưa gắn.
   analyticsToken: '682c25d533764016ae9f6056eb301ff7',
   // Mã xác minh Google Search Console (thẻ HTML, chỉ phần content). null = chưa gắn.
+  // Trợ lý AI: hiện nút chat. Khóa AI đặt trong Cloudflare (Secrets), không ở đây.
+  chatEnabled: true,
+  // Khóa công khai Cloudflare Turnstile (chống bot). null = chưa dùng.
+  turnstileSiteKey: null,
   googleVerification: 'KelbmGX_2E4iDV-EyGPRjW86ryfLUATaFq3SFer7c0Y',
 };

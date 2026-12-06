@@ -1,9 +1,23 @@
-// Cấu hình Cloudflare Workers: web tĩnh, build ra thư mục dist (npm run build).
+// Cấu hình Cloudflare Workers: web tĩnh trong dist (npm run build) + /api/* chạy worker/index.js (trợ lý).
+// Khóa AI KHÔNG ghi ở đây: đặt trong Cloudflare → Worker nuoixe → Settings → Variables and Secrets
+// (GEMINI_API_KEY, GROQ_API_KEY, tùy chọn TURNSTILE_SECRET).
 {
   "name": "nuoixe",
+  "main": "worker/index.js",
   "compatibility_date": "2026-12-01",
+  "vars": {
+    "GEMINI_MODEL": "gemini-flash-lite-latest",
+    "GROQ_MODEL": "openai/gpt-oss-20b",
+    "LIMIT_PER_USER": "20",
+    "LIMIT_TOTAL": "400"
+  },
+  // Bộ nhớ đếm lượt + câu trả lời đã lưu (Cloudflare KV). Tạo namespace trong dashboard rồi bỏ // và điền id:
+  // "kv_namespaces": [{ "binding": "CHAT_KV", "id": "<id>" }],
   "assets": {
+    "binding": "ASSETS",
     "directory": "./dist",
+    // Chỉ /api/* chạy code; trang tĩnh phục vụ thẳng (không tốn lượt Worker)
+    "run_worker_first": ["/api/*"],
     "not_found_handling": "404-page",
     // /chi-phi-nuoi-xe (không dấu / cuối) khớp link nội bộ và canonical, không chuyển hướng thêm
     "html_handling": "drop-trailing-slash"
