@@ -7,6 +7,14 @@ import fs from 'node:fs';
 import { build } from '../scripts/build.js';
 import { routes } from '../app/routes.js';
 import { render } from '../app/core/render.js';
+import { ron95 } from '../app/models/xang.model.js';
+import { fuelMonthly } from '../app/models/chiphi.model.js';
+import { formatSo } from '../app/models/so.js';
+
+// Giá xăng cập nhật tự động mỗi ngày → số kỳ vọng tính từ giá hiện tại, không viết cứng
+const PRICE = ron95().price;
+const re = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const fuelVnd = (km, l100) => formatSo(Math.round(fuelMonthly({ kmPerDay: km, daysPerMonth: 26, l100, fuelPrice: PRICE }).cost));
 
 const pages = await build();
 const read = (p) => fs.readFileSync(new URL(`../dist${p}`, import.meta.url), 'utf8');
@@ -66,7 +74,7 @@ test('trang chi phí: có form, kết quả mặc định tính sẵn, dữ li�
   const html = read('/chi-phi-nuoi-xe/index.html');
   assert.equal((html.match(/<h1[ >]/g) || []).length, 1);
   for (const id of ['xe', 'xe2', 'km', 'days', 'price', 'l100', 'l1002', 'parking', 'oilKm']) assert.match(html, new RegExp(`id="${id}"`), id);
-  assert.match(html, /data-r="total">347\.880</, 'kết quả mặc định Air Blade 160, 30 km/ngày');
+  assert.match(html, new RegExp(`data-r="total">${re(fuelVnd(30, 2.23))}<`), 'kết quả mặc định Air Blade 160, 30 km/ngày');
   const json = JSON.parse(html.match(/<script type="application\/json" id="chiphi-data">(.*?)<\/script>/s)[1]);
   assert.equal(json.cars['air-blade-160'].l100, 2.23);
   assert.equal(json.cars['winner-150'], undefined, 'xe chưa có mức ăn xăng không có trong danh sách');
@@ -142,8 +150,8 @@ test('mỗi trang xe có ≥ 6 số liệu riêng, nguồn có link + ngày, str
 
 test('trang Air Blade 160: số khớp model (xăng 30 km/ngày, đổ đầy bình, trả góp 12 tháng)', () => {
   const html = read('/xe/air-blade-160/index.html');
-  assert.match(html, /347\.880\u00a0đ/);
-  assert.match(html, /88\.000\u00a0đ/);
+  assert.match(html, new RegExp(`${re(fuelVnd(30, 2.23))}\u00a0đ`));
+  assert.match(html, new RegExp(`${re(formatSo(Math.round(4.4 * PRICE)))}\u00a0đ`));
   assert.match(html, /3\.663\.808\u00a0đ/);
   assert.match(html, /href="\/chi-phi-nuoi-xe\?xe=air-blade-160"/);
 });
@@ -229,7 +237,7 @@ test('số trong bài lãi phẳng khớp model trả góp', () => {
   for (const n of ['3.929.695', '7.193.340', '3.663.808', '4.002.691', '31,7%', '2,64%', '7.919.805']) assert.ok(html.includes(n), n);
   const zero = read('/blog/tra-gop-0-phan-tram-co-that-khong/index.html');
   for (const n of ['2.178.150', '10,4%', '1.824.541', '1.998.150']) assert.ok(zero.includes(n), n);
-  assert.ok(read('/blog/cach-tinh-tien-xang-di-lam/index.html').includes('260.000'));
+  assert.ok(read('/blog/cach-tinh-tien-xang-di-lam/index.html').includes(fuelVnd(25, 2.0)));
 });
 
 test('bài có khóa số lạ thì build báo lỗi', async () => {
