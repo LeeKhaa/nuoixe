@@ -20,7 +20,7 @@ test('xăng: lấy ảnh bảng giá sau "mức giá mới như sau"', () => {
 });
 
 test('xăng: đọc chữ OCR, bỏ RON 95-V', () => {
-  const ocr = 'Mặt hàng Vùng 1 Vùng 2\nXăng RON 95-V 22.180 22.620\nXăng E10 RON 95-Ill 21.050 21.470\n|XăngE10RON95MứcSB | Đồnglit | 20880 | 21290 |\nXăng E5 RON 92-II 20.310 20.710';
+  const ocr = 'Mặt hàng Vùng 1 Vùng 2\nXăng RON 95-V 22.180 22.620\nXăng E10 RON 95-Ill 21.050 21.470\nXăng E5 RON 92-II 20.310 20.710';
   assert.deepEqual({ ...parseOcr(ocr), line: undefined }, { v1: 21050, v2: 21470, line: undefined });
   assert.equal(parseOcr('Xăng RON 95-V 22.180 22.620'), null);
   assert.equal(parseOcr('Xăng E10 RON 95-III 21.050'), null);
@@ -58,7 +58,21 @@ test('xăng: đọc JSON từ Gemini', async () => {
   await assert.rejects(geminiRead(Buffer.from('x'), { key: '' }), /GEMINI_API_KEY/);
 });
 
-test('xăng: OCR dính chữ, số không có dấu chấm', () => {
-  assert.deepEqual({ ...parseOcr('|XăngE10RON95MứcSB | Đồnglit | 20880 | 21290 |'), line: 0 }, { v1: 20880, v2: 21290, line: 0 });
-  assert.deepEqual({ ...parseOcr('Xăng E10 RON 95 Mức 3 | đồng/lít | 18.580 | 18.950'), line: 0 }, { v1: 18580, v2: 18950, line: 0 });
+test('xăng: bảng thật 03/12/2026 (OCR psm 4) → dòng Mức 3, không lấy Mức 5', () => {
+  const ocr = `Mặt hàng (Đã bao gồm thué| Vùng 1 Vùng 2
+Xăng E10 RON 95 Mức 5 Déngllit 20.880 21.290
+Xăng E10 RON 95 Mức 3 Déngllit 18.580 18.950
+Xăng E5 RON 92 Mức 2 Déngllit 17.840 18.190
+Điêzen 0,001S Mức 5 Déng/lit 26.880 27.410`;
+  const r = parseOcr(ocr);
+  assert.deepEqual([r.v1, r.v2], [18580, 18950]);
+  // Nhãn mức bị OCR đọc sai (psm 6: "MứcSB") → không đoán
+  assert.equal(parseOcr('|XăngE10RON95MứcSB | Đồnglit | 20880 | 21290 |'), null);
+});
+
+test('xăng: Gemini bận thì thử lại', async () => {
+  let n = 0;
+  const fetchFn = async () => (++n < 2 ? { ok: false, status: 503 } : { ok: true, json: async () => ({ candidates: [{ content: { parts: [{ text: '{"vung1":18580,"vung2":18950}' }] } }] }) });
+  assert.equal((await geminiRead(Buffer.from('x'), { key: 'k', fetchFn, wait: async () => {} })).v1, 18580);
+  await assert.rejects(geminiRead(Buffer.from('x'), { key: 'k', fetchFn: async () => ({ ok: false, status: 400 }), wait: async () => {} }), /400/);
 });

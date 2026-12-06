@@ -51,13 +51,16 @@ export function priceImage(html) {
 
 const toNum = (s) => Number(String(s).replace(/[.,\s]/g, ''));
 
-// Từ chữ OCR: dòng xăng E10 RON 95 (ảnh ghi "Xăng E10 RON 95 Mức 3" hoặc "95-III"; không lẫn RON 95-V, E5 RON 92)
+// Từ chữ OCR: dòng "Xăng E10 RON 95 Mức 3" (= RON 95-III). Bảng có cả "E10 RON 95 Mức 5" giá cao hơn,
+// nên bắt buộc thấy rõ "Mức 3" hoặc "-III"; không chắc thì trả null (thà không cập nhật còn hơn lấy nhầm dòng).
 // → 2 số đầu tiên dạng 23.450 / 23450 = vùng 1, vùng 2
 export function parseOcr(ocr) {
   const lines = String(ocr).split(/\r?\n/).map((l) => l.replace(/\s+/g, ' '));
-  const line = lines.find((l) => /E\s?1\s?0/i.test(l) && /95/.test(l) && !/95\s*[-–]\s*V\b/i.test(l));
-  if (!line) return null;
-  const rest = line.slice(line.search(/95/) + 2).replace(/^\s*(M[ứưu]c\s*\S|[-–]?\s*[IVl1]{1,3}\b)/i, ' '); // bỏ phần nhãn "Mức 3"/"-III"
+  const LEVEL = /95\s*(M[ứưu]c\s*3\b|[-–]\s*(III|Ill|lll|IIl|lIl)\b)/i;
+  const found = lines.filter((l) => /E\s?1\s?0/i.test(l) && LEVEL.test(l));
+  if (found.length !== 1) return null;
+  const line = found[0];
+  const rest = line.slice(line.search(LEVEL)).replace(LEVEL, ' ');
   const nums = (rest.match(/(?<![\d.,])\d{2}[.,]?\s?\d{3}(?![\d.,])/g) || []).map(toNum);
   return nums.length >= 2 ? { v1: nums[0], v2: nums[1], line: line.trim() } : null;
 }
@@ -73,9 +76,19 @@ function ocrImage(buf, psm = '6') {
 }
 
 // Gemini đọc ảnh, trả JSON. Chỉ là một trong hai cách đọc: số phải khớp OCR mới được dùng.
-export async function geminiRead(buf, { key = process.env.GEMINI_API_KEY, model = process.env.GEMINI_VISION_MODEL || 'gemini-flash-latest', fetchFn = fetch } = {}) {
+export async function geminiRead(buf, opts = {}) {
+  const { tries = 3, wait = (ms) => new Promise((r) => setTimeout(r, ms)) } = opts;
+  for (let i = 1; ; i++) {
+    try { return await geminiOnce(buf, opts); } catch (e) {
+      if (i >= tries || !/HTTP (429|5\d\d)|timeout|aborted/i.test(e.message)) throw e; // Gemini bận: chờ rồi thử lại
+      await wait(20000 * i);
+    }
+  }
+}
+
+async function geminiOnce(buf, { key = process.env.GEMINI_API_KEY, model = process.env.GEMINI_VISION_MODEL || 'gemini-flash-latest', fetchFn = fetch } = {}) {
   if (!key) throw new Error('chưa có GEMINI_API_KEY');
-  const prompt = 'Ảnh là bảng giá bán lẻ xăng dầu của Petrolimex. Đọc đúng dòng "Xăng E10 RON 95-III" (không phải RON 95-V, không phải RON 92). Trả JSON {"vung1": số nguyên đồng/lít, "vung2": số nguyên đồng/lít, "ten_dong": "tên dòng đúng như trong ảnh"}. Không đoán; không đọc được thì trả {"vung1": null, "vung2": null}.';
+  const prompt = 'Ảnh là bảng giá bán lẻ xăng dầu của Petrolimex. Đọc đúng dòng "Xăng E10 RON 95 Mức 3" (còn gọi RON 95-III). KHÔNG lấy dòng "E10 RON 95 Mức 5", không lấy RON 92. Trả JSON {"vung1": số nguyên đồng/lít, "vung2": số nguyên đồng/lít, "ten_dong": "tên dòng đúng như trong ảnh"}. Không đoán; không đọc được thì trả {"vung1": null, "vung2": null}.';
   const r = await fetchFn(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
     method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': key }, signal: AbortSignal.timeout(60000),
     body: JSON.stringify({ contents: [{ role: 'user', parts: [{ inline_data: { mime_type: 'image/jpeg', data: buf.toString('base64') } }, { text: prompt }] }], generationConfig: { temperature: 0, responseMimeType: 'application/json' } }),
@@ -106,7 +119,7 @@ export function record({ v1, v2, notice, today }) {
   return {
     note: 'Cập nhật tự động mỗi ngày bởi scripts/cap-nhat-xang.js (GitHub Actions) từ thông cáo báo chí Petrolimex. Không sửa tay trừ khi tắt cập nhật tự động.',
     ron95: {
-      price: v1, example: false, product: 'Xăng E10 RON 95-III', region: 'Vùng 1', priceRegion2: v2,
+      price: v1, example: false, product: 'Xăng E10 RON 95 Mức 3 (RON 95-III)', region: 'Vùng 1', priceRegion2: v2,
       effective: notice.effective,
       source: { name: 'Petrolimex', url: notice.url, accessed: today },
     },
@@ -122,7 +135,7 @@ async function probe() {
   if (!img) return;
   const buf = (await get(img, { binary: true })).body;
   fs.writeFileSync('bang-gia.jpg', buf); // Action tải lên làm artifact để người xem đối chiếu
-  for (const psm of ['6', '4']) {
+  for (const psm of ['4', '6']) {
     try { const o = ocrImage(buf, psm); console.log(`--- OCR psm ${psm} ---\n${o}\n--- đọc được:`, parseOcr(o)); } catch (e) { console.log('OCR lỗi:', e.message); }
   }
   try { console.log('Gemini:', await geminiRead(buf)); } catch (e) { console.log('Gemini lỗi:', e.message); }
@@ -139,7 +152,10 @@ async function main() {
   if (!img) throw Object.assign(new Error(`Không thấy ảnh bảng giá trong ${notice.url}`), { code: 2 });
   const buf = (await get(img, { binary: true })).body;
   let ocr = null, ai = null;
-  try { const o = ocrImage(buf); ocr = parseOcr(o); console.log('OCR:', ocr || o.slice(0, 600)); } catch (e) { console.log('OCR lỗi:', e.message); }
+  for (const psm of ['4', '6']) {
+    try { const o = ocrImage(buf, psm); ocr = parseOcr(o); console.log(`OCR psm ${psm}:`, ocr || o.slice(0, 800)); } catch (e) { console.log('OCR lỗi:', e.message); }
+    if (ocr) break;
+  }
   try { ai = await geminiRead(buf); console.log('Gemini:', ai); } catch (e) { console.log('Gemini lỗi:', e.message); }
   const errors = verify({ ocr, ai, previous: prev });
   if (errors.length) throw Object.assign(new Error(`Kỳ ${notice.effective}: chưa cập nhật vì ${errors.join('; ')}. Ảnh: ${img} · Thông cáo: ${notice.url}`), { code: 2 });
