@@ -28,11 +28,10 @@ export const FEEDS = [
   'https://www.sggp.org.vn/rss/phap-luat-112.rss',
   'https://www.vietnamplus.vn/rss/otoxemay-364.rss',
   'https://www.vietnamplus.vn/rss/xahoi/giaothong-358.rss',
-  'https://daibieunhandan.vn/rss/xa-hoi/giao-thong',
-  'https://daibieunhandan.vn/rss/an-toan-giao-thong/hoan-thien-chinh-sach-ve-giao-thong',
 ];
 const NAMES = { 'vnexpress.net': 'VnExpress', 'tuoitre.vn': 'Tuổi Trẻ', 'dantri.com.vn': 'Dân trí', 'thanhnien.vn': 'Thanh Niên' };
-const MAX_ARTICLES = 20; // mỗi lần chạy, để không tốn hạn mức AI miễn phí
+const MAX_ARTICLES = 20;
+const PAUSE_MS = 15000; // nghỉ giữa hai lần gọi AI (Groq miễn phí giới hạn số chữ mỗi phút) // mỗi lần chạy, để không tốn hạn mức AI miễn phí
 
 const VEHICLE = /xe máy|xe mô tô|mô tô|xe gắn máy|xe hai bánh|xăng|biển số|trước bạ|khí thải|phát thải|giấy phép lái xe|bằng lái|đăng kiểm|bảo hiểm xe/i;
 const RULE = /từ ngày|có hiệu lực|áp dụng từ|bắt đầu từ|kể từ|nghị định|thông tư|nghị quyết|quyết định|quy định mới|lộ trình|cấm|bắt buộc|lệ phí|mức phạt/i;
@@ -162,7 +161,11 @@ async function main({ dry = false } = {}) {
   console.log(`${items.length} tin, ${todo.length} tin cần đọc.`);
 
   const published = [];
-  for (const it of todo) {
+  let aiFails = 0;
+  for (const [i, it] of todo.entries()) {
+    // AI miễn phí giới hạn số lượt mỗi phút: nghỉ giữa hai bài; AI lỗi 3 lần liền (hết hạn mức) thì dừng, bài chưa đọc để lần sau
+    if (i) await new Promise((r) => setTimeout(r, PAUSE_MS));
+    if (aiFails >= 3) { console.log('AI hết hạn mức, để các bài còn lại cho lần chạy sau.'); break; }
     let text;
     try { text = articleText(await get(it.link)); } catch (e) { console.log(`Không tải được ${it.link}: ${e.message}`); continue; }
     cand.seen.push(it.link);
@@ -171,7 +174,8 @@ async function main({ dry = false } = {}) {
     try {
       const { text: ans } = await write(process.env, { system: SYSTEM, messages: [{ role: 'user', content: `Tiêu đề: ${it.title}\n\n${text}` }] });
       r = parseJson(ans);
-    } catch (e) { console.log(`AI lỗi (${it.link}): ${e.message}`); cand.seen.pop(); continue; }
+      aiFails = 0;
+    } catch (e) { console.log(`AI lỗi (${it.link}): ${e.message}`); cand.seen.pop(); aiFails++; continue; }
     const why = check(r, text, today);
     console.log(`${why.length ? '✗' : '✓'} ${it.title}\n   ${it.link}\n   ${why.length ? why.join('; ') : `${r.date} · ${r.title}`}`);
     if (why.length || dry) continue;
