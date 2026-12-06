@@ -7,7 +7,11 @@ const TIMEOUT = 15000;
 
 async function post(url, headers, body, fetchFn) {
   const res = await fetchFn(url, { method: 'POST', headers: { 'content-type': 'application/json', ...headers }, body: JSON.stringify(body), signal: AbortSignal.timeout(TIMEOUT) });
-  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  if (!res.ok) {
+    // Lấy câu báo lỗi ngắn của nhà cung cấp (không chứa khóa) để ghi log
+    const why = await res.text().then((t) => { try { return JSON.parse(t).error?.message || t; } catch (e) { return t; } }).catch(() => '');
+    throw new Error(`HTTP ${res.status} ${String(why).replace(/\s+/g, ' ').slice(0, 160)}`.trim());
+  }
   return res.json();
 }
 
@@ -72,12 +76,12 @@ export async function groq({ key, model, system, history, question, tools, execu
 // Thử lần lượt các nhà cung cấp có khóa. Không có khóa nào hoặc tất cả lỗi → ném lỗi.
 export async function ask(env, input) {
   const chain = [
-    env.GEMINI_API_KEY && ((i) => gemini({ ...i, key: env.GEMINI_API_KEY, model: env.GEMINI_MODEL || 'gemini-flash-lite-latest' })),
-    env.GROQ_API_KEY && ((i) => groq({ ...i, key: env.GROQ_API_KEY, model: env.GROQ_MODEL || 'openai/gpt-oss-20b' })),
+    env.GEMINI_API_KEY && ['gemini', (i) => gemini({ ...i, key: env.GEMINI_API_KEY, model: env.GEMINI_MODEL || 'gemini-flash-lite-latest' })],
+    env.GROQ_API_KEY && ['groq', (i) => groq({ ...i, key: env.GROQ_API_KEY, model: env.GROQ_MODEL || 'openai/gpt-oss-20b' })],
   ].filter(Boolean);
   const errors = [];
-  for (const run of chain) {
-    try { return await run(input); } catch (e) { errors.push(e.message); }
+  for (const [name, run] of chain) {
+    try { return { ...(await run(input)), errors }; } catch (e) { errors.push(`${name}: ${e.message}`); }
   }
   throw new Error(`Không gọi được AI: ${errors.join('; ') || 'chưa có khóa'}`);
 }

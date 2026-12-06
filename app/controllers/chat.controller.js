@@ -98,7 +98,7 @@ export async function handle(request, env = {}, deps = {}) {
     return json({ id, ...RESTING, source: 'nghi' });
   }
   const result = finalize(question, out);
-  console.log('chat:', JSON.stringify({ provider: out.provider, tools: out.calls.map((c) => c.name), checked: result.checked }));
+  console.log('chat:', JSON.stringify({ provider: out.provider, tools: out.calls.map((c) => c.name), checked: result.checked, ...(out.errors?.length ? { loi_truoc_do: out.errors } : {}) }));
   if (cKey && out.calls.length) await kv.put(cKey, JSON.stringify({ answer: result.answer, links: result.links }), { expirationTtl: 86400 });
   return json({ id, answer: result.answer, links: result.links, source: 'ai' });
 }

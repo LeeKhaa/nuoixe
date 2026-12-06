@@ -12,7 +12,7 @@ const fakeKV = () => {
   return { m, get: async (k, t) => (m.has(k) ? (t === 'json' ? JSON.parse(m.get(k)) : m.get(k)) : null), put: async (k, v) => { m.set(k, v); } };
 };
 const req = (body, ip = '1.2.3.4') => new Request('https://x/api/chat', { method: 'POST', headers: { 'content-type': 'application/json', 'cf-connecting-ip': ip }, body: JSON.stringify(body) });
-const jsonRes = (o, ok = true, status = 200) => ({ ok, status, json: async () => o });
+const jsonRes = (o, ok = true, status = 200) => ({ ok, status, json: async () => o, text: async () => JSON.stringify(o) });
 
 test('tìm xe theo tên người dùng gõ', () => {
   assert.equal(findCar('ab160')?.slug, 'air-blade-160');
@@ -76,11 +76,12 @@ test('Gemini: vòng gọi công cụ rồi viết câu trả lời', async () =>
 });
 
 test('chuỗi dự phòng: Gemini lỗi → Groq; cả hai lỗi → ném lỗi', async () => {
-  const fetchFn = async (url) => (url.includes('groq') ? jsonRes({ choices: [{ message: { content: 'Chào từ Groq' } }] }) : jsonRes({}, false, 429));
+  const fetchFn = async (url) => (url.includes('groq') ? jsonRes({ choices: [{ message: { content: 'Chào từ Groq' } }] }) : jsonRes({ error: { message: 'API key not valid' } }, false, 400));
   const env = { GEMINI_API_KEY: 'g', GROQ_API_KEY: 'q' };
   const input = { system: 's', history: [], question: 'x', tools: TOOLS, execute, fetchFn };
   const out = await ask(env, input);
   assert.equal(out.provider, 'groq');
+  assert.match(out.errors[0], /^gemini: HTTP 400 API key not valid/); // ghi lý do Gemini lỗi
   await assert.rejects(ask(env, { ...input, fetchFn: async () => jsonRes({}, false, 500) }));
   await assert.rejects(ask({}, input), /chưa có khóa/);
   // Groq: tham số JSON hỏng vẫn chạy được
