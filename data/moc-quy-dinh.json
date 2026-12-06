@@ -1,0 +1,35 @@
+{
+  "updated": "2026-12-06",
+  "note": "Mốc quy định ảnh hưởng chi phí và việc đi xe máy, hiện ở trang chủ. Sửa tay: mỗi mốc phải có nguồn và ngày người duyệt (reviewed). Trạng thái Đã áp dụng / Sắp tới tính tự động theo ngày.",
+  "items": [
+    {
+      "date": "2026-06-01",
+      "title": "Xăng E10 bán trên toàn quốc",
+      "desc": "Xăng không chì phối trộn thành E10. Xăng E5 RON 92 vẫn được bán đến hết năm 2030.",
+      "sources": [
+        { "name": "Sở TT Hà Tĩnh (Thông tư 50/TT-BCT)", "url": "https://hatinh.gov.vn/vi/bai-viet/bo-cong-thuong-chot-lo-trinh-cung-ung-xang-e10-tren-toan-quoc-tu-0162026" },
+        { "name": "VOH", "url": "https://voh.com.vn/xa-hoi/tu-162026-ap-dung-xang-e10-tren-toan-quoc-637915.html" }
+      ],
+      "reviewed": "2026-12-06"
+    },
+    {
+      "date": "2026-07-01",
+      "title": "Hà Nội thí điểm vùng phát thải thấp",
+      "desc": "Hạn chế xe máy chạy xăng theo khung giờ tại một số khu vực trong vành đai 1.",
+      "sources": [
+        { "name": "VnExpress", "url": "https://vnexpress.net/ha-noi-cam-xe-may-xang-trong-vanh-dai-1-theo-khung-gio-tu-1-7-2026-4986524.html" },
+        { "name": "VietnamPlus", "url": "https://www.vietnamplus.vn/ha-noi-lam-ro-thong-tin-han-che-xe-may-chay-xang-trong-khu-vuc-vanh-dai-1-tu-17-post1103389.vnp" }
+      ],
+      "reviewed": "2026-12-06"
+    },
+    {
+      "date": "2028-01-01",
+      "title": "Hà Nội cấm xe máy xăng không đạt khí thải mức 3 vào vành đai 1",
+      "desc": "Theo QCVN 99:2025/BNNMT. Nên hỏi rõ mức khí thải của xe trước khi mua, nhất là xe cũ.",
+      "sources": [
+        { "name": "Tuổi Trẻ", "url": "https://tuoitre.vn/ha-noi-se-cam-xe-may-xang-khong-dat-chuan-vao-vanh-dai-1-tu-nam-2028-2026061516230952.htm" }
+      ],
+      "reviewed": "2026-12-06"
+    }
+  ]
+}

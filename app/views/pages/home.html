@@ -1,75 +1,66 @@
-<section class="hero">
-  <div class="container grid-12 hero__grid">
-    <div class="hero__text">
-      <span class="badge badge--primary" style="align-self: flex-start">Miễn phí, không cần đăng ký</span>
-      <h1 class="t-display">Nuôi xe máy mỗi tháng hết bao nhiêu?</h1>
-      <p class="t-body-lg hero__lead">Tính tiền xăng, gửi xe, bảo dưỡng và tiền trả góp của chiếc xe bạn đang đi hoặc sắp mua. Số xe lấy từ trang chính thức của hãng.</p>
+<section class="hm-hero">
+  <div class="container hm-hero__in">
+    <div class="hm-hero__text">
+      <span class="badge badge--primary">Miễn phí, không cần đăng ký</span>
+      <h1 class="hm-hero__title">Nuôi xe máy mỗi tháng hết bao nhiêu?</h1>
+      <p class="hm-hero__lead">Tính tiền xăng, gửi xe, bảo dưỡng và tiền trả góp của chiếc xe bạn đang đi hoặc sắp mua. Số xe lấy từ trang chính thức của hãng.</p>
       <div class="btn-row">
         <a class="btn btn--primary btn--lg" href="/chi-phi-nuoi-xe">Tính chi phí nuôi xe →</a>
         <a class="btn btn--secondary btn--lg" href="/tra-gop-xe-may">Tính trả góp</a>
       </div>
-      <p class="t-small muted" style="margin: 0"><a href="/xe">{{carCount}} mẫu xe Honda, Yamaha</a> · số liệu tra ngày {{dataUpdated}}</p>
     </div>
-    <div class="hero__aside">
-      <section class="result" aria-label="Ví dụ kết quả">
-        <p class="result__label">Ví dụ: tiền xăng <a href="{{example.href}}">{{example.name}}</a> mỗi tháng</p>
-        <p class="result__value">{{example.total}}<small> đ</small></p>
-        <ul class="result__rows">
-          {{#example.rows}}<li class="result__row"><span class="result__row-name">{{label}}</span><span class="result__row-value">{{value}}</span><span class="result__bar"><span style="--share: {{share}}"></span></span></li>{{/example.rows}}
-        </ul>
-        <p class="result__note">{{example.note}}</p>
-      </section>
-    </div>
-  </div>
-</section>
 
-<section class="section">
-  <div class="container">
-    <div class="page-head">
-      <h2 class="t-h2">Công cụ</h2>
-      <p>Nhập vài con số, kết quả hiện ngay.</p>
-    </div>
-    <div class="grid-12 cards-3">
-      {{#tools}}
-      {{#href}}<a class="tool-card{{#featured}} tool-card--featured{{/featured}}" href="{{href}}">
-        <h3 class="tool-card__title">{{name}}</h3>
-        <p class="tool-card__desc">{{desc}}</p>
-        <span class="tool-card__cta">{{cta}} →</span>
-      </a>{{/href}}
-      {{^href}}<div class="tool-card">
-        <h3 class="tool-card__title">{{name}} <span class="badge badge--neutral" style="vertical-align: middle">{{status}}</span></h3>
-        <p class="tool-card__desc">{{desc}}</p>
-      </div>{{/href}}
-      {{/tools}}
-    </div>
-  </div>
-</section>
-
-<section class="section home-cars">
-  <div class="container">
-    <div class="home-cars__head">
-      <div class="page-head">
-        <h2 class="t-h2">Xem nhanh vài mẫu xe</h2>
-        <p>Tiền xăng nếu đi 30 km/ngày, 26 ngày/tháng, xăng {{fuelPrice}}/lít.</p>
+    {{#fuel}}
+    <section class="hm-fuel" aria-labelledby="gia-xang">
+      <div class="hm-panel__h"><h2 id="gia-xang">{{{icons.fuel}}}Giá xăng kỳ này</h2>{{#source}}<a class="hm-src" href="{{source}}" rel="noopener" target="_blank">Nguồn: Petrolimex ↗</a>{{/source}}</div>
+      <div class="hm-fuel__b">
+        <p class="hm-fuel__price"><strong>{{price}}</strong><span>đ/lít</span>{{#dir}}<span class="hm-delta hm-delta--{{dir}}"><span aria-hidden="true">{{arrow}}</span><span class="visually-hidden">{{impactWord}}</span> {{diff}} đ</span>{{/dir}}</p>
+        <p class="hm-fuel__sub">{{product}} · {{region}}{{#prevPrice}} · so với kỳ trước ({{prevPrice}}){{/prevPrice}}{{#same}} · không đổi so với kỳ trước{{/same}}</p>
       </div>
-      <a class="btn btn--ghost" href="/xe">Xem cả {{carCount}} mẫu xe →</a>
-    </div>
-    <ul class="car-list">
-      {{#picks}}<li class="car-row"><span class="car-row__name"><a href="{{href}}">{{name}}</a><span class="car-row__meta">{{meta}}</span></span><span class="car-row__num"><b>{{l100}}</b><span>L/100 km</span></span><span class="car-row__num"><b>{{fuel}}</b><span>xăng/tháng</span></span><a class="btn btn--secondary btn--sm" href="{{cost}}" aria-label="Tính chi phí nuôi {{name}}">Tính chi phí</a></li>{{/picks}}
-    </ul>
+      <dl class="hm-kv">
+        <div><dt>Áp dụng từ</dt><dd>{{time}} · {{date}}</dd><dd class="hm-kv__note">{{weekday}}</dd></div>
+        {{#next}}<div><dt>Kỳ điều chỉnh tới</dt><dd id="hm-next" data-iso="{{iso}}">{{weekday}} {{date}}</dd><dd class="hm-kv__note">giá xăng đổi vào thứ Năm hằng tuần</dd></div>{{/next}}
+      </dl>
+      <p class="hm-fuel__imp">Đi 30 km/ngày bằng {{carName}}: tiền xăng mỗi tháng {{#impact}}<b>{{impactWord}} khoảng {{impact}}</b>, còn {{monthly}}{{/impact}}{{^impact}}<b>{{monthly}}</b>{{/impact}}.</p>
+    </section>
+    {{/fuel}}
   </div>
 </section>
 
-{{#posts.length}}
-<section class="section home-cars">
-  <div class="container">
-    <div class="home-cars__head">
-      <div class="page-head"><h2 class="t-h2">Bài mới</h2><p>Bài ngắn, có số, có nguồn.</p></div>
-      <a class="btn btn--ghost" href="/blog">Tất cả bài →</a>
+<div class="container hm-body">
+  <section aria-labelledby="cong-cu">
+    <h2 class="hm-h2" id="cong-cu">Công cụ</h2>
+    <div class="hm-tools">
+      {{#tools}}<a class="hm-tool" href="{{href}}"><span class="hm-ic">{{{icon}}}</span><b>{{name}}</b><span class="hm-tool__desc">{{desc}}</span><span class="hm-tool__cta">{{cta}} {{{icons.arrow}}}</span></a>{{/tools}}
     </div>
-    <div class="blog-grid">
-      {{#posts}}<a class="blog-side__item" href="{{href}}"><span class="t-caption muted">{{meta}}</span><span class="blog-side__title">{{title}}</span></a>{{/posts}}
-    </div>
+  </section>
+
+  <div class="hm-duo">
+    {{#fees}}
+    <section class="hm-panel" aria-labelledby="thue-phi">
+      <div class="hm-panel__h"><h2 id="thue-phi">Mua xe mới phải trả thêm gì?</h2><span class="hm-muted">thuế phí nhà nước · cập nhật {{updated}}</span></div>
+      <table class="hm-grid">
+        <thead><tr><th scope="col">Khoản</th><th scope="col" class="is-num">{{kv1}}</th><th scope="col" class="is-num">{{kv2}}</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><b>Lệ phí trước bạ</b><small>2% giá xe, áp dụng cả nước từ 01/07/2025</small></th><td class="is-num">{{rate}}</td><td class="is-num">{{rate}}</td></tr>
+          <tr><th scope="row"><b>Đăng ký, cấp biển số</b><small>Thông tư 155/2025/TT-BTC, từ 01/01/2026</small></th><td class="is-num">{{plate1}}<small>theo giá xe</small></td><td class="is-num">{{plate2}}</td></tr>
+          <tr><th scope="row"><b>Bảo hiểm TNDS bắt buộc</b><small>xe trên 50 cc, 1 năm, gồm VAT</small></th><td class="is-num">{{insurance}}</td><td class="is-num">{{insurance}}</td></tr>
+          <tr class="hm-grid__ex"><th scope="row"><b>Ví dụ: {{car.name}}</b><small>giá niêm yết {{car.price}}</small></th><td class="is-num"><b>+{{car.kv1.extra}}</b><small>lăn bánh ≈ {{car.kv1.total}} tr</small></td><td class="is-num"><b>+{{car.kv2.extra}}</b><small>lăn bánh ≈ {{car.kv2.total}} tr</small></td></tr>
+        </tbody>
+      </table>
+      <div class="hm-panel__f"><span>Biển số {{kv1}}: {{tierText}}. Chưa gồm chênh giá đại lý. Nguồn: {{#sources}}<a href="{{url}}" rel="noopener" target="_blank">{{name}}</a> {{/sources}}</span><a class="hm-link" href="/so-sanh-xe">Giá lăn bánh từng xe →</a></div>
+    </section>
+    {{/fees}}
+
+    <section class="hm-panel" aria-labelledby="moc">
+      <div class="hm-panel__h"><h2 id="moc">Mốc cần biết khi nuôi xe máy</h2><span class="hm-muted">quy định mới</span></div>
+      <ol class="hm-tl">
+        {{#milestones}}<li data-date="{{date}}">
+          <div class="hm-tl__d"><time datetime="{{date}}">{{dateText}}</time><span class="badge {{#done}}badge--success{{/done}}{{^done}}badge--warning{{/done}}" data-status>{{#done}}Đã áp dụng{{/done}}{{^done}}Sắp tới{{/done}}</span></div>
+          <div><b>{{title}}</b><p>{{desc}}</p><span class="hm-tl__src">{{#sources}}<a href="{{url}}" rel="noopener" target="_blank">{{name}} ↗</a>{{/sources}}</span></div>
+        </li>{{/milestones}}
+      </ol>
+    </section>
   </div>
-</section>
-{{/posts.length}}
+</div>
+<script type="module" src="/js/home.js"></script>

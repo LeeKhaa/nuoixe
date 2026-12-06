@@ -9,3 +9,22 @@ export function fuelNote(x = data.ron95) {
   const [d] = String(x.effective).split('T');
   return `giá ${x.source?.name || 'Petrolimex'} vùng 1 từ ${d.split('-').reverse().join('/')}`;
 }
+
+// Kỳ trước (nếu có) và mức chênh: âm là giảm
+export function change(x = data.ron95) {
+  const p = x.previous;
+  if (x.example || !p?.price) return null;
+  return { previous: p, diff: x.price - p.price };
+}
+
+// Thứ Năm định kỳ tiếp theo (giá xăng điều chỉnh vào thứ Năm hằng tuần): sau ngày áp dụng kỳ hiện tại và từ hôm nay trở đi
+export function nextAdjustment(effectiveIso, todayIso) {
+  const eff = effectiveIso.slice(0, 10);
+  const d = new Date(`${todayIso > eff ? todayIso : eff}T00:00:00Z`);
+  const start = todayIso > eff ? 0 : 1;
+  for (let i = start; i < start + 8; i++) {
+    const t = new Date(d.getTime() + i * 864e5);
+    if (t.getUTCDay() === 4 && t.toISOString().slice(0, 10) > eff) return t.toISOString().slice(0, 10);
+  }
+  return null;
+}

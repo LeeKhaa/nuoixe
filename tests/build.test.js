@@ -41,6 +41,41 @@ test('trang chủ có tiêu đề, mô tả, canonical, ngôn ngữ vi', () => {
   assert.equal((html.match(/<h1[ >]/g) || []).length, 1, 'đúng 1 thẻ h1');
 });
 
+test('trang chủ: giá xăng kỳ này, thuế phí khi mua xe, mốc quy định có nguồn', async () => {
+  const html = read('/index.html');
+  const moc = await import('../app/models/moc.model.js');
+  const { rollOn } = await import('../app/models/lanbanh.model.js');
+  const fees = JSON.parse(fs.readFileSync(new URL('../data/phi-lan-banh.json', import.meta.url), 'utf8'));
+  const x = ron95();
+  assert.ok(html.includes(`<strong>${formatSo(x.price)}</strong>`), 'giá xăng');
+  assert.match(html, /id="hm-next" data-iso="\d{4}-\d{2}-\d{2}">Thứ Năm /);
+  const vision = xe.bySlug('vision');
+  for (const area of ['kv1', 'kv2']) assert.ok(html.includes(`+${formatSo(rollOn(vision.price.min, area, fees).extra)}\u00a0đ`) || html.includes(`+${formatSo(rollOn(vision.price.min, area, fees).extra)} đ`), area);
+  assert.deepEqual(moc.validate(), []);
+  for (const m of moc.list('2026-12-06')) {
+    assert.ok(html.includes(m.title), m.title);
+    for (const src of m.sources) assert.ok(html.includes(`href="${src.url}"`), src.url);
+  }
+  assert.doesNotMatch(html, /Ăn xăng ít nhất|Bài mới|car-row/);
+});
+
+test('mốc quy định: thiếu nguồn hoặc chưa duyệt thì báo lỗi; trạng thái theo ngày', async () => {
+  const moc = await import('../app/models/moc.model.js');
+  const item = { date: '2028-01-01', title: 'a', desc: 'b', sources: [{ name: 'x', url: 'https://x' }], reviewed: '2026-12-06' };
+  assert.deepEqual(moc.validate({ items: [item] }), []);
+  assert.match(moc.validate({ items: [{ ...item, sources: [] }] }).join(), /nguồn/);
+  assert.match(moc.validate({ items: [{ ...item, reviewed: '' }] }).join(), /duyệt/);
+  assert.deepEqual(moc.list('2027-12-31', { items: [item] }).map((m) => m.done), [false]);
+  assert.deepEqual(moc.list('2028-01-01', { items: [item] }).map((m) => m.done), [true]);
+});
+
+test('giá xăng: kỳ điều chỉnh tới là thứ Năm sau kỳ đang áp dụng', async () => {
+  const { nextAdjustment } = await import('../app/models/xang.model.js');
+  assert.equal(nextAdjustment('2026-12-03T15:00', '2026-12-06'), '2026-12-10');
+  assert.equal(nextAdjustment('2026-12-03T15:00', '2026-12-03'), '2026-12-10');
+  assert.equal(nextAdjustment('2026-12-03T15:00', '2026-12-11'), '2026-12-17');
+});
+
 test('trang 404 không cho Google index', () => {
   const html = read('/404.html');
   assert.match(html, /<meta name="robots" content="noindex">/);
