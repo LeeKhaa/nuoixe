@@ -32,6 +32,13 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: node scripts/cap-nhat-xang.js --do
+      - name: Lưu ảnh bảng giá
+        if: ${{ inputs.do_thu }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: bang-gia
+          path: bang-gia.jpg
+          if-no-files-found: ignore
       - name: Cập nhật
         id: xang
         if: ${{ !inputs.do_thu }}

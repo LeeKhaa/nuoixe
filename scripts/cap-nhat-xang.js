@@ -51,19 +51,25 @@ export function priceImage(html) {
 
 const toNum = (s) => Number(String(s).replace(/[.,\s]/g, ''));
 
-// Từ chữ OCR: dòng "Xăng E10 RON 95-III" (không lẫn 95-V) → 2 số đầu tiên dạng 23.450 = vùng 1, vùng 2
+// Từ chữ OCR: dòng xăng E10 RON 95 (ảnh ghi "Xăng E10 RON 95 Mức 3" hoặc "95-III"; không lẫn RON 95-V, E5 RON 92)
+// → 2 số đầu tiên dạng 23.450 / 23450 = vùng 1, vùng 2
 export function parseOcr(ocr) {
-  const lines = String(ocr).split(/\r?\n/);
-  const line = lines.find((l) => /95\s*[-–]?\s*(III|Ill|lll|II1|1II|111)\b/i.test(l));
+  const lines = String(ocr).split(/\r?\n/).map((l) => l.replace(/\s+/g, ' '));
+  const line = lines.find((l) => /E\s?1\s?0/i.test(l) && /95/.test(l) && !/95\s*[-–]\s*V\b/i.test(l));
   if (!line) return null;
-  const nums = (line.match(/\b\d{2}[.,]\s?\d{3}\b/g) || []).map(toNum);
+  const rest = line.slice(line.search(/95/) + 2).replace(/^\s*(M[ứưu]c\s*\S|[-–]?\s*[IVl1]{1,3}\b)/i, ' '); // bỏ phần nhãn "Mức 3"/"-III"
+  const nums = (rest.match(/(?<![\d.,])\d{2}[.,]?\s?\d{3}(?![\d.,])/g) || []).map(toNum);
   return nums.length >= 2 ? { v1: nums[0], v2: nums[1], line: line.trim() } : null;
 }
 
-function ocrImage(buf) {
-  const file = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'xang-')), 'bang-gia.jpg');
+// Phóng to 3 lần, chuyển xám rồi mới OCR: ảnh gốc nhỏ, chữ dính nhau thì Tesseract đọc sót dòng
+function ocrImage(buf, psm = '6') {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'xang-'));
+  const file = path.join(dir, 'bang-gia.jpg'), big = path.join(dir, 'bang-gia.png');
   fs.writeFileSync(file, buf);
-  return execFileSync('tesseract', [file, 'stdout', '-l', 'vie+eng', '--psm', '6'], { encoding: 'utf8', timeout: 60000 });
+  let src = file;
+  try { execFileSync('convert', [file, '-resize', '300%', '-colorspace', 'Gray', '-sharpen', '0x1', big], { timeout: 60000 }); src = big; } catch { /* không có ImageMagick: OCR ảnh gốc */ }
+  return execFileSync('tesseract', [src, 'stdout', '-l', 'vie+eng', '--psm', psm], { encoding: 'utf8', timeout: 60000 });
 }
 
 // Gemini đọc ảnh, trả JSON. Chỉ là một trong hai cách đọc: số phải khớp OCR mới được dùng.
@@ -115,7 +121,10 @@ async function probe() {
   console.log('Ảnh bảng giá:', img);
   if (!img) return;
   const buf = (await get(img, { binary: true })).body;
-  try { const o = ocrImage(buf); console.log('--- OCR ---\n' + o + '\n--- đọc được:', parseOcr(o)); } catch (e) { console.log('OCR lỗi:', e.message); }
+  fs.writeFileSync('bang-gia.jpg', buf); // Action tải lên làm artifact để người xem đối chiếu
+  for (const psm of ['6', '4']) {
+    try { const o = ocrImage(buf, psm); console.log(`--- OCR psm ${psm} ---\n${o}\n--- đọc được:`, parseOcr(o)); } catch (e) { console.log('OCR lỗi:', e.message); }
+  }
   try { console.log('Gemini:', await geminiRead(buf)); } catch (e) { console.log('Gemini lỗi:', e.message); }
 }
 
