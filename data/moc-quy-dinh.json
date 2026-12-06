@@ -7,8 +7,14 @@
       "title": "Xăng E10 bán trên toàn quốc",
       "desc": "Xăng không chì phối trộn thành E10. Xăng E5 RON 92 vẫn được bán đến hết năm 2030.",
       "sources": [
-        { "name": "Sở TT Hà Tĩnh (Thông tư 50/TT-BCT)", "url": "https://hatinh.gov.vn/vi/bai-viet/bo-cong-thuong-chot-lo-trinh-cung-ung-xang-e10-tren-toan-quoc-tu-0162026" },
-        { "name": "VOH", "url": "https://voh.com.vn/xa-hoi/tu-162026-ap-dung-xang-e10-tren-toan-quoc-637915.html" }
+        {
+          "name": "Sở TT Hà Tĩnh (Thông tư 50/TT-BCT)",
+          "url": "https://hatinh.gov.vn/vi/bai-viet/bo-cong-thuong-chot-lo-trinh-cung-ung-xang-e10-tren-toan-quoc-tu-0162026"
+        },
+        {
+          "name": "VOH",
+          "url": "https://voh.com.vn/xa-hoi/tu-162026-ap-dung-xang-e10-tren-toan-quoc-637915.html"
+        }
       ],
       "reviewed": "2026-12-06"
     },
@@ -17,19 +23,164 @@
       "title": "Hà Nội thí điểm vùng phát thải thấp",
       "desc": "Hạn chế xe máy chạy xăng theo khung giờ tại một số khu vực trong vành đai 1.",
       "sources": [
-        { "name": "VnExpress", "url": "https://vnexpress.net/ha-noi-cam-xe-may-xang-trong-vanh-dai-1-theo-khung-gio-tu-1-7-2026-4986524.html" },
-        { "name": "VietnamPlus", "url": "https://www.vietnamplus.vn/ha-noi-lam-ro-thong-tin-han-che-xe-may-chay-xang-trong-khu-vuc-vanh-dai-1-tu-17-post1103389.vnp" }
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/ha-noi-cam-xe-may-xang-trong-vanh-dai-1-theo-khung-gio-tu-1-7-2026-4986524.html"
+        },
+        {
+          "name": "VietnamPlus",
+          "url": "https://www.vietnamplus.vn/ha-noi-lam-ro-thong-tin-han-che-xe-may-chay-xang-trong-khu-vuc-vanh-dai-1-tu-17-post1103389.vnp"
+        }
       ],
       "reviewed": "2026-12-06"
+    },
+    {
+      "date": "2026-07-01",
+      "title": "Xe máy mới trên 50 cc phải đạt khí thải Mức 4",
+      "desc": "Áp dụng cho xe mô tô sản xuất hoặc nhập khẩu từ ngày này (Quyết định 13/2026/QĐ-TTg). Xe đang đi không phải đổi.",
+      "sources": [
+        {
+          "name": "Báo Văn hóa",
+          "url": "https://baovanhoa.vn/tu-17-ha-noi-tphcm-se-kiem-dinh-khi-thai-xe-mo-to-xe-gan-may-217465.html"
+        },
+        {
+          "name": "Đại biểu Nhân dân",
+          "url": "https://daibieunhandan.vn/ha-noi-va-tp-ho-chi-minh-se-kiem-dinh-khi-thai-xe-mo-to-xe-gan-may-tu-ngay-1-7-2027-10417046.html"
+        }
+      ],
+      "auto": true,
+      "checked": "2026-12-06"
+    },
+    {
+      "date": "2026-10-09",
+      "title": "Quy chuẩn mới cho động cơ, ắc quy xe máy điện",
+      "desc": "QCVN 30 và 31:2026/BXD áp cho động cơ, ắc quy mới khi sản xuất, nhập khẩu. Xe điện đang dùng không phải thay pin hay động cơ.",
+      "sources": [
+        {
+          "name": "Báo Văn hóa",
+          "url": "https://baovanhoa.vn/xe-may-dien-co-quy-chuan-moi-tu-910-xe-dang-di-co-bi-anh-huong-270811.html"
+        },
+        {
+          "name": "Báo Lào Cai",
+          "url": "https://baolaocai.vn/xe-may-dien-co-quy-chuan-moi-tu-910-chu-xe-co-phai-thay-pin-post911077.html"
+        }
+      ],
+      "auto": true,
+      "checked": "2026-12-06"
+    },
+    {
+      "date": "2026-10-15",
+      "title": "Hà Nội tăng giá trông giữ xe trên lòng đường, hè phố",
+      "desc": "Xe máy gửi tháng trong vành đai 1: 200.000 đ, phố hạn chế khu vực lõi 250.000 đ; theo lượt cả ngày đêm 25.000 đ. Bãi tư nhân, chung cư tự đặt giá.",
+      "sources": [
+        {
+          "name": "Báo Pháp Luật VN",
+          "url": "https://baophapluat.vn/quy-dinh-moi-ve-gia-trong-giu-o-to-xe-may-tai-ha-noi.html"
+        },
+        {
+          "name": "Tiền Phong",
+          "url": "https://tienphong.vn/ha-noi-gia-trong-o-to-trong-vanh-dai-i-tang-gap-ruoi-post1885618.tpo"
+        }
+      ],
+      "auto": true,
+      "checked": "2026-12-06"
+    },
+    {
+      "date": "2027-07-01",
+      "title": "Hà Nội, TP.HCM bắt đầu kiểm định khí thải xe máy",
+      "desc": "Xe máy đang lưu hành phải kiểm định khí thải theo Quyết định 13/2026/QĐ-TTg.",
+      "sources": [
+        {
+          "name": "SGGP",
+          "url": "https://www.sggp.org.vn/ha-noi-tphcm-kiem-dinh-khi-thai-xe-may-tu-ngay-1-7-2027-post846727.html"
+        },
+        {
+          "name": "Đại biểu Nhân dân",
+          "url": "https://daibieunhandan.vn/ha-noi-va-tp-ho-chi-minh-se-kiem-dinh-khi-thai-xe-mo-to-xe-gan-may-tu-ngay-1-7-2027-10417046.html"
+        }
+      ],
+      "auto": true,
+      "checked": "2026-12-06"
+    },
+    {
+      "date": "2027-07-01",
+      "title": "Xe gắn máy mới (dưới 50 cc) phải đạt khí thải Mức 4",
+      "desc": "Áp dụng cho xe gắn máy sản xuất hoặc nhập khẩu từ ngày này.",
+      "sources": [
+        {
+          "name": "Báo Văn hóa",
+          "url": "https://baovanhoa.vn/tu-17-ha-noi-tphcm-se-kiem-dinh-khi-thai-xe-mo-to-xe-gan-may-217465.html"
+        },
+        {
+          "name": "Đại biểu Nhân dân",
+          "url": "https://daibieunhandan.vn/ha-noi-va-tp-ho-chi-minh-se-kiem-dinh-khi-thai-xe-mo-to-xe-gan-may-tu-ngay-1-7-2027-10417046.html"
+        }
+      ],
+      "auto": true,
+      "checked": "2026-12-06"
     },
     {
       "date": "2028-01-01",
       "title": "Hà Nội cấm xe máy xăng không đạt khí thải mức 3 vào vành đai 1",
       "desc": "Theo QCVN 99:2025/BNNMT. Nên hỏi rõ mức khí thải của xe trước khi mua, nhất là xe cũ.",
       "sources": [
-        { "name": "Tuổi Trẻ", "url": "https://tuoitre.vn/ha-noi-se-cam-xe-may-xang-khong-dat-chuan-vao-vanh-dai-1-tu-nam-2028-2026061516230952.htm" }
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/ha-noi-se-cam-xe-may-xang-khong-dat-chuan-vao-vanh-dai-1-tu-nam-2028-2026061516230952.htm"
+        }
       ],
       "reviewed": "2026-12-06"
+    },
+    {
+      "date": "2028-01-01",
+      "title": "Hà Nội, TP.HCM: xe máy phải đạt khí thải từ Mức 2",
+      "desc": "Xe máy tham gia giao thông ở hai thành phố phải đạt Mức 2 trở lên. Vùng phát thải thấp của Hà Nội theo quy định riêng của thành phố.",
+      "sources": [
+        {
+          "name": "SGGP",
+          "url": "https://www.sggp.org.vn/ha-noi-tphcm-kiem-dinh-khi-thai-xe-may-tu-ngay-1-7-2027-post846727.html"
+        },
+        {
+          "name": "Báo Văn hóa",
+          "url": "https://baovanhoa.vn/tu-17-ha-noi-tphcm-se-kiem-dinh-khi-thai-xe-mo-to-xe-gan-may-217465.html"
+        }
+      ],
+      "auto": true,
+      "checked": "2026-12-06"
+    },
+    {
+      "date": "2028-07-01",
+      "title": "Các thành phố trực thuộc trung ương khác kiểm định khí thải xe máy",
+      "desc": "Mở rộng kiểm định khí thải xe máy ra các thành phố trực thuộc trung ương còn lại; địa phương được áp dụng sớm hơn.",
+      "sources": [
+        {
+          "name": "SGGP",
+          "url": "https://www.sggp.org.vn/ha-noi-tphcm-kiem-dinh-khi-thai-xe-may-tu-ngay-1-7-2027-post846727.html"
+        },
+        {
+          "name": "Đại biểu Nhân dân",
+          "url": "https://daibieunhandan.vn/ha-noi-va-tp-ho-chi-minh-se-kiem-dinh-khi-thai-xe-mo-to-xe-gan-may-tu-ngay-1-7-2027-10417046.html"
+        }
+      ],
+      "auto": true,
+      "checked": "2026-12-06"
+    },
+    {
+      "date": "2030-07-01",
+      "title": "Các tỉnh còn lại kiểm định khí thải xe máy",
+      "desc": "Kiểm định khí thải xe máy áp dụng ở các tỉnh còn lại; tỉnh có thể quy định sớm hơn.",
+      "sources": [
+        {
+          "name": "SGGP",
+          "url": "https://www.sggp.org.vn/ha-noi-tphcm-kiem-dinh-khi-thai-xe-may-tu-ngay-1-7-2027-post846727.html"
+        },
+        {
+          "name": "Đại biểu Nhân dân",
+          "url": "https://daibieunhandan.vn/ha-noi-va-tp-ho-chi-minh-se-kiem-dinh-khi-thai-xe-mo-to-xe-gan-may-tu-ngay-1-7-2027-10417046.html"
+        }
+      ],
+      "auto": true,
+      "checked": "2026-12-06"
     }
   ]
 }

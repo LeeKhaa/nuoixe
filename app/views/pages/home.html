@@ -38,26 +38,26 @@
     {{#fees}}
     <section class="hm-panel" aria-labelledby="thue-phi">
       <div class="hm-panel__h"><h2 id="thue-phi">Mua xe mới phải trả thêm gì?</h2><span class="hm-muted">thuế phí nhà nước · cập nhật {{updated}}</span></div>
-      <table class="hm-grid">
+      <div class="hm-scroll" tabindex="0" role="region" aria-label="Bảng thuế phí khi mua xe"><table class="hm-grid">
         <thead><tr><th scope="col">Khoản</th><th scope="col" class="is-num">{{kv1}}</th><th scope="col" class="is-num">{{kv2}}</th></tr></thead>
         <tbody>
           <tr><th scope="row"><b>Lệ phí trước bạ</b><small>2% giá xe, áp dụng cả nước từ 01/07/2025</small></th><td class="is-num">{{rate}}</td><td class="is-num">{{rate}}</td></tr>
-          <tr><th scope="row"><b>Đăng ký, cấp biển số</b><small>Thông tư 155/2025/TT-BTC, từ 01/01/2026</small></th><td class="is-num">{{plate1}}<small>theo giá xe</small></td><td class="is-num">{{plate2}}</td></tr>
+          {{#plates}}<tr><th scope="row"><b>Biển số, xe giá {{label}}</b><small>Thông tư 155/2025/TT-BTC, từ 01/01/2026</small></th><td class="is-num">{{fee1}}</td><td class="is-num">{{fee2}}</td></tr>{{/plates}}
           <tr><th scope="row"><b>Bảo hiểm TNDS bắt buộc</b><small>xe trên 50 cc, 1 năm, gồm VAT</small></th><td class="is-num">{{insurance}}</td><td class="is-num">{{insurance}}</td></tr>
         </tbody>
-      </table>
-      <div class="hm-panel__f"><span>Biển số {{kv1}}: {{tierText}}. Chưa gồm chênh giá đại lý. Nguồn: {{#sources}}<a href="{{url}}" rel="noopener" target="_blank">{{name}}</a> {{/sources}}</span><a class="hm-link" href="/so-sanh-xe">Giá lăn bánh từng xe →</a></div>
+      </table></div>
+      <div class="hm-panel__f"><span>Chưa gồm chênh giá đại lý. Nguồn: {{#sources}}<a href="{{url}}" rel="noopener" target="_blank">{{name}}</a> {{/sources}}</span><a class="hm-link" href="/so-sanh-xe">Giá lăn bánh từng xe →</a></div>
     </section>
     {{/fees}}
 
     <section class="hm-panel" aria-labelledby="moc">
       <div class="hm-panel__h"><h2 id="moc">Mốc cần biết khi nuôi xe máy</h2><span class="hm-muted">quy định mới</span></div>
-      <ol class="hm-tl">
+      <div class="hm-scroll" tabindex="0" role="region" aria-label="Danh sách mốc quy định"><ol class="hm-tl">
         {{#milestones}}<li data-date="{{date}}">
           <div class="hm-tl__d"><time datetime="{{date}}">{{dateText}}</time><span class="badge {{#done}}badge--success{{/done}}{{^done}}badge--warning{{/done}}" data-status>{{#done}}Đã áp dụng{{/done}}{{^done}}Sắp tới{{/done}}</span></div>
           <div><b>{{title}}</b><p>{{desc}}</p><span class="hm-tl__src">{{#sources}}<a href="{{url}}" rel="noopener" target="_blank">{{name}} ↗</a>{{/sources}}</span></div>
         </li>{{/milestones}}
-      </ol>
+      </ol></div>
     </section>
   </div>
 </div>

@@ -22,9 +22,9 @@ export function validate(d = data) {
   return e;
 }
 
-// Hiện ở trang chủ: mốc trong 12 tháng qua và mọi mốc sắp tới, tối đa `max` mốc gần hôm nay nhất.
+// Hiện ở trang chủ: mốc trong 12 tháng qua và mọi mốc sắp tới, tối đa `max` mốc gần hôm nay nhất (khung trang chủ tự cuộn khi dài).
 // Đã áp dụng khi ngày hiệu lực ≤ hôm nay (giờ Việt Nam).
-export function list(today, d = data, max = 6) {
+export function list(today, d = data, max = 30) {
   const from = `${Number(today.slice(0, 4)) - 1}${today.slice(4)}`;
   const items = d.items.filter((m) => m.date >= from);
   const dist = (m) => Math.abs(Date.parse(m.date) - Date.parse(today));

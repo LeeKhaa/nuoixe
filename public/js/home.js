@@ -15,3 +15,16 @@ document.querySelectorAll('.hm-tl li[data-date]').forEach((li) => {
   b.textContent = 'Đã áp dụng';
   b.classList.replace('badge--warning', 'badge--success');
 });
+
+// Khung có hơn 4 dòng: chỉ hiện vừa 4 dòng, phần còn lại cuộn trong khung
+const ROWS = 4;
+function fitRows() {
+  document.querySelectorAll('.hm-scroll').forEach((box) => {
+    const rows = box.querySelectorAll('tbody tr, li');
+    if (rows.length <= ROWS) { box.style.maxHeight = 'none'; return; }
+    box.style.maxHeight = `${rows[ROWS].getBoundingClientRect().top - box.getBoundingClientRect().top + box.scrollTop}px`;
+  });
+}
+fitRows();
+document.fonts?.ready.then(fitRows);
+addEventListener('resize', fitRows);

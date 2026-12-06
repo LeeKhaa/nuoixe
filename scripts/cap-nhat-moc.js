@@ -24,9 +24,15 @@ export const FEEDS = [
   'https://dantri.com.vn/rss/o-to-xe-may.rss',
   'https://dantri.com.vn/rss/phap-luat.rss',
   'https://thanhnien.vn/rss/xe.rss',
+  'https://www.sggp.org.vn/rss/giao-thong-525.rss',
+  'https://www.sggp.org.vn/rss/phap-luat-112.rss',
+  'https://www.vietnamplus.vn/rss/otoxemay-364.rss',
+  'https://www.vietnamplus.vn/rss/xahoi/giaothong-358.rss',
+  'https://daibieunhandan.vn/rss/xa-hoi/giao-thong',
+  'https://daibieunhandan.vn/rss/an-toan-giao-thong/hoan-thien-chinh-sach-ve-giao-thong',
 ];
 const NAMES = { 'vnexpress.net': 'VnExpress', 'tuoitre.vn': 'Tuổi Trẻ', 'dantri.com.vn': 'Dân trí', 'thanhnien.vn': 'Thanh Niên' };
-const MAX_ARTICLES = 12; // mỗi lần chạy, để không tốn hạn mức AI miễn phí
+const MAX_ARTICLES = 20; // mỗi lần chạy, để không tốn hạn mức AI miễn phí
 
 const VEHICLE = /xe máy|xe mô tô|mô tô|xe gắn máy|xe hai bánh|xăng|biển số|trước bạ|khí thải|phát thải|giấy phép lái xe|bằng lái|đăng kiểm|bảo hiểm xe/i;
 const RULE = /từ ngày|có hiệu lực|áp dụng từ|bắt đầu từ|kể từ|nghị định|thông tư|nghị quyết|quyết định|quy định mới|lộ trình|cấm|bắt buộc|lệ phí|mức phạt/i;
