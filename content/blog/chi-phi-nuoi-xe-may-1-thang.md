@@ -2,7 +2,7 @@
 title: "Chi phí nuôi xe máy 1 tháng hết bao nhiêu tiền?"
 description: "Chi phí nuôi xe máy 1 tháng gồm xăng, gửi xe, bảo hiểm, nhớt. Đi 30 km/ngày, Honda Vision hết khoảng {{vision.nuoi30}} tiền xăng và bảo hiểm."
 date: 2026-12-06
-draft: true
+reviewed: 2026-12-06
 keyword: "chi phí nuôi xe máy 1 tháng"
 category: chi-phi
 tool: /chi-phi-nuoi-xe
