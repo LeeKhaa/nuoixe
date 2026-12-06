@@ -191,3 +191,22 @@
 .msg a { color: inherit; }
 .chat-panel__foot a { color: inherit; }
 #chat-turnstile:empty { display: none; }
+
+/* ---------- Thanh kết quả dính cuối màn hình (điện thoại) ---------- */
+.result-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: var(--z-header); display: flex; align-items: center; gap: var(--space-3);
+  padding: var(--space-3) var(--space-4); padding-bottom: calc(var(--space-3) + env(safe-area-inset-bottom)); background: var(--panel); color: var(--on-panel); box-shadow: var(--shadow-md); }
+.result-bar[hidden] { display: none; }
+.result-bar__items { flex: 1; min-width: 0; display: flex; gap: var(--space-3); }
+.result-bar__item { display: flex; flex-direction: column; min-width: 0; }
+.result-bar__label { font-size: 13px; line-height: 18px; color: var(--panel-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.result-bar__value { font-size: 17px; line-height: 24px; font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.result-bar__btn { flex: none; min-height: var(--touch-min); padding-inline: var(--space-4); }
+body.has-result-bar { padding-bottom: 76px; }
+body.has-result-bar .chat-launcher { bottom: calc(76px + var(--space-3)); }
+#ket-qua:focus { outline: none; }
+@media (max-width: 599px) {
+  /* Nút trợ lý chỉ còn biểu tượng để không che ô nhập */
+  .chat-launcher { width: 52px; padding: 0; justify-content: center; }
+  .chat-launcher span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+}
+@media (max-width: 359px) { .result-bar__value { font-size: 15px; } .result-bar__btn { padding-inline: var(--space-3); } }

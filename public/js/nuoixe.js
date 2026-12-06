@@ -60,3 +60,51 @@
   // Công cụ tính vẽ lại bảng / ẩn hiện kết quả → kiểm tra lại
   if (window.MutationObserver) new MutationObserver(later).observe(document.body || document.documentElement, { childList: true, subtree: true, attributes: true, attributeFilter: ['hidden', 'open'] });
 })();
+
+/* Thanh kết quả dính cuối màn hình (điện thoại): hiện số ở các phần tử [data-bar-item] khi khung #ket-qua khuất. */
+(function () {
+  var result = document.getElementById('ket-qua');
+  if (!result || !document.querySelector('[data-bar-item]') || !window.IntersectionObserver) return;
+  var mq = window.matchMedia('(max-width: 899px)');
+  var bar = document.createElement('div');
+  bar.className = 'result-bar';
+  bar.hidden = true;
+  bar.innerHTML = '<div class="result-bar__items" aria-hidden="true"></div><a class="btn btn--primary result-bar__btn" href="#ket-qua">Chi tiết</a>';
+  document.body.appendChild(bar);
+  var items = bar.firstChild;
+  var inView = true;
+  function visible(el) { return !el.closest('[hidden]'); }
+  function fill() {
+    var err = result.querySelector('.result__error');
+    var parts = [];
+    if (err && visible(err)) parts.push(['', err.textContent.trim()]);
+    else document.querySelectorAll('[data-bar-item]').forEach(function (it) {
+      if (!visible(it)) return;
+      var l = it.querySelector('[data-bar-label]'), v = it.querySelector('[data-bar-value]');
+      if (v) parts.push([l ? l.textContent.trim() : '', v.textContent.replace(/\s+/g, ' ').trim()]);
+    });
+    // 2 gói: bỏ chữ "đ" ở số cho vừa màn hình hẹp, ghi đơn vị ở nhãn
+    if (parts.length > 1) parts = parts.map(function (p) { return /\sđ$/.test(p[1]) ? [p[0] + ' · đ/tháng', p[1].replace(/\sđ$/, '')] : p; });
+    items.replaceChildren.apply(items, parts.map(function (p) {
+      var s = document.createElement('span');
+      s.className = 'result-bar__item';
+      if (p[0]) { var l = document.createElement('span'); l.className = 'result-bar__label'; l.textContent = p[0]; s.appendChild(l); }
+      var b = document.createElement('b'); b.className = 'result-bar__value'; b.textContent = p[1]; s.appendChild(b);
+      return s;
+    }));
+  }
+  function show() {
+    var on = mq.matches && !inView;
+    bar.hidden = !on;
+    document.body.classList.toggle('has-result-bar', on);
+    if (on) fill();
+  }
+  new IntersectionObserver(function (es) { inView = es[0].isIntersecting; show(); }, { threshold: 0.15 }).observe(result);
+  new MutationObserver(function () { if (!bar.hidden) fill(); }).observe(result, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['hidden'] });
+  (mq.addEventListener ? mq.addEventListener('change', show) : mq.addListener(show));
+  bar.querySelector('a').addEventListener('click', function (e) {
+    e.preventDefault();
+    result.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+    result.setAttribute('tabindex', '-1'); result.focus({ preventScroll: true });
+  });
+})();

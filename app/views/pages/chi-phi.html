@@ -57,10 +57,10 @@
     </form>
 
     <div class="tool-side">
-      <section class="result result--sticky" aria-labelledby="kq-title">
+      <section class="result result--sticky" id="ket-qua" aria-labelledby="kq-title" data-bar-item>
         <div aria-live="polite" aria-atomic="true" class="result__summary">
-          <p class="result__label" id="kq-title" data-r="title">{{result.title}}</p>
-          <p class="result__value"><span data-r="total">{{result.total}}</span><small> đ/tháng</small></p>
+          <p class="result__label" id="kq-title" data-r="title" data-bar-label>{{result.title}}</p>
+          <p class="result__value" data-bar-value><span data-r="total">{{result.total}}</span><small> đ/tháng</small></p>
           <p class="result__sub" data-r="sub">≈ {{result.yearly}} mỗi năm · {{result.perKm}} mỗi km · {{result.km}} km/tháng</p>
         </div>
         <p class="result__error" data-r="error" hidden>Sửa các ô đang báo lỗi để xem kết quả.</p>
