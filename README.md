@@ -67,6 +67,8 @@ Cài một lần:
 
 Chạy trên máy: `.dev.vars` có khóa → `npm run viet-nhap` (hoặc `-- --tu-khoa "…" --xe "vision lead-125"`). Xem bài nháp: `BLOG_DRAFTS=1 npm run dev`.
 
+**Viết bài bằng Claude Code (tài khoản Pro):** mở phiên Claude Code với repo này, gõ `/viet-bai <chủ đề>`. Claude soạn theo `.claude/commands/viet-bai.md` (chuẩn SEO, số qua ô `{{…}}`; số chưa có thì tự tra nguồn và ghi vào `data/so-lieu-blog.json` kèm link, trích dẫn, ngày tra), kiểm bằng `node scripts/kiem-bai.js`, đẩy nhánh `nhap/<slug>` và mở Pull Request. Nói "duyệt" trong chat → Claude merge, bài lên web. Xem các khóa số: `node scripts/kiem-bai.js --khoa`.
+
 ## Deploy (Cloudflare Workers, miễn phí)
 
 Cấu hình nằm trong `wrangler.jsonc` (web tĩnh từ thư mục `dist`, trang lỗi `404.html`).

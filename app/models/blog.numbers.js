@@ -5,6 +5,38 @@ import * as xe from './xe.model.js';
 import { monthly } from './chiphi.model.js';
 import { plan } from './tragop.model.js';
 import { formatSo, formatVND } from './so.js';
+import fs from 'node:fs';
+
+// Số research cho blog (data/so-lieu-blog.json): mỗi số có nguồn, đoạn trích nguyên văn và ngày tra.
+const SL_FILE = new URL('../../data/so-lieu-blog.json', import.meta.url);
+const digits = (s) => String(s).replace(/\D/g, '');
+export function validateResearched(it) {
+  const e = [];
+  const k = it?.key || '?';
+  if (!/^[a-z0-9][a-z0-9-]*$/.test(String(it?.key || ''))) e.push(`${k}: key chỉ gồm chữ thường không dấu, số, gạch ngang`);
+  if (typeof it?.value !== 'number' || !Number.isFinite(it.value) || it.value < 0) e.push(`${k}: value phải là số`);
+  if (!it?.unit || typeof it.unit !== 'string') e.push(`${k}: thiếu unit (vd. "đ", "km", "tháng")`);
+  if (!it?.note) e.push(`${k}: thiếu note (số này là gì)`);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(String(it?.checked || ''))) e.push(`${k}: checked phải dạng YYYY-MM-DD`);
+  const src = Array.isArray(it?.sources) ? it.sources : [];
+  if (!src.length) e.push(`${k}: cần ít nhất 1 nguồn`);
+  for (const s of src) {
+    if (!/^https:\/\//.test(String(s?.url || ''))) e.push(`${k}: nguồn phải là link https`);
+    // Đoạn trích phải chứa đúng con số (bỏ dấu chấm, phẩy, chữ đơn vị khi so)
+    if (!s?.quote || (typeof it?.value === 'number' && !digits(s.quote).includes(digits(String(it.value).replace('.', ''))))) e.push(`${k}: đoạn trích nguồn ${s?.url || ''} phải chứa nguyên văn con số ${it?.value}`);
+  }
+  return e;
+}
+export function researched(file = SL_FILE) {
+  if (!fs.existsSync(file)) return [];
+  const items = JSON.parse(fs.readFileSync(file, 'utf8')).items || [];
+  const errs = items.flatMap(validateResearched);
+  const dup = items.map((x) => x.key).filter((x, i, a) => a.indexOf(x) !== i);
+  if (dup.length) errs.push(`key trùng: ${[...new Set(dup)].join(', ')}`);
+  if (errs.length) throw new Error(`data/so-lieu-blog.json:\n- ${errs.join('\n- ')}`);
+  return items;
+}
+const show = (it) => (it.unit === 'đ' ? formatVND(it.value) : `${formatSo(it.value, Number.isInteger(it.value) ? 0 : 1)} ${it.unit}`);
 
 const xang = ron95();
 const pct = (x, d = 1) => `${formatSo(x * 100, d)}%`;
@@ -80,6 +112,11 @@ export function numbers() {
   set('winner.chenh-l100', formatSo(wr.fuel.l100 - wx.fuel.l100, 2));
   set('winner.chenh-pct', pct(wr.fuel.l100 / wx.fuel.l100 - 1, 0));
   set('ngay-du-lieu', xe.updated().split('-').reverse().join('/'));
+  // Số research: {{sl.<key>}} = giá trị kèm đơn vị, {{sl.<key>.ngay}} = ngày tra
+  for (const it of researched()) {
+    set(`sl.${it.key}`, show(it));
+    set(`sl.${it.key}.ngay`, it.checked.split('-').reverse().join('/'));
+  }
   return n;
 }
 

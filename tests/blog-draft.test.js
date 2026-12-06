@@ -66,3 +66,32 @@ test('nội dung Pull Request: bản đọc thử đã điền số, link tuyệ
   assert.ok(body.includes('](https://nuoixe.dieuphoixe.workers.dev/chi-phi-nuoi-xe'));
   assert.ok(body.includes('Merge pull request'));
 });
+
+test('số research (so-lieu-blog.json): bắt buộc nguồn, trích dẫn chứa số, ngày tra', async () => {
+  const { validateResearched } = await import('../app/models/blog.numbers.js');
+  const ok = { key: 'thay-nhot', value: 120000, unit: 'đ', note: 'giá thay nhớt', checked: '2026-12-06', sources: [{ url: 'https://example.vn/a', quote: 'phí thay nhớt 120.000 đồng' }] };
+  assert.deepEqual(validateResearched(ok), []);
+  const has = (it, s) => assert.ok(validateResearched(it).some((e) => e.includes(s)), s);
+  has({ ...ok, sources: [] }, 'ít nhất 1 nguồn');
+  has({ ...ok, sources: [{ url: 'http://example.vn', quote: '120.000' }] }, 'https');
+  has({ ...ok, sources: [{ url: 'https://example.vn', quote: 'khoảng 100 nghìn' }] }, 'nguyên văn');
+  has({ ...ok, checked: 'hôm nay' }, 'checked');
+  has({ ...ok, key: 'Thay Nhớt' }, 'key');
+  assert.deepEqual(validateResearched({ ...ok, value: 1.5, unit: '%', sources: [{ url: 'https://x.vn', quote: 'lãi 1,5%/tháng' }] }), []);
+});
+
+test('kiem-bai: kiểm file theo dòng keyword, liệt kê khóa', async () => {
+  const fs = await import('node:fs');
+  const os = await import('node:os');
+  const path = await import('node:path');
+  const { checkFile, listKeys } = await import('../scripts/kiem-bai.js');
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'kb-'));
+  const f = path.join(dir, 'vision-hay-lead.md');
+  fs.writeFileSync(f, draft());
+  assert.deepEqual(checkFile(f, { nums, existing }), []);
+  fs.writeFileSync(f, draft().replace(/^keyword:.*\n/m, ''));
+  assert.ok(checkFile(f, { nums, existing }).some((e) => e.includes('keyword')));
+  const keys = listKeys(nums);
+  assert.match(keys, /\{\{xang\.gia\}\}/);
+  assert.match(keys, /Số research/);
+});
