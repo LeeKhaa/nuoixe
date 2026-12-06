@@ -11,8 +11,8 @@
     "LIMIT_PER_USER": "20",
     "LIMIT_TOTAL": "400"
   },
-  // Bộ nhớ đếm lượt + câu trả lời đã lưu (Cloudflare KV). Tạo namespace trong dashboard rồi bỏ // và điền id:
-  // "kv_namespaces": [{ "binding": "CHAT_KV", "id": "<id>" }],
+  // Bộ nhớ đếm lượt + câu trả lời đã lưu (Cloudflare KV, namespace nuoixe-chat)
+  "kv_namespaces": [{ "binding": "CHAT_KV", "id": "40417487bfa04ec48e3cb9223780c88e" }],
   "assets": {
     "binding": "ASSETS",
     "directory": "./dist",
