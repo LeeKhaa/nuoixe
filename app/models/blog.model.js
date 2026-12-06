@@ -78,6 +78,8 @@ export function validate(front, file = '') {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(String(front.date || ''))) e.push(`${file}: date phải dạng YYYY-MM-DD`);
   if (!CATEGORIES[front.category]) e.push(`${file}: category phải là ${Object.keys(CATEGORIES).join(', ')}`);
   if (front.tool && !TOOLS[front.tool]) e.push(`${file}: tool "${front.tool}" không có`);
+  // Bài lên site phải có người duyệt (PLAN A6). Bài nháp AI: draft: true, duyệt xong thêm reviewed và bỏ draft.
+  if (!front.draft && !/^\d{4}-\d{2}-\d{2}$/.test(String(front.reviewed || ''))) e.push(`${file}: chưa duyệt. Đọc kỹ bài rồi thêm "reviewed: YYYY-MM-DD", hoặc để "draft: true"`);
   return e;
 }
 

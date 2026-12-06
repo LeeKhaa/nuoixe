@@ -236,3 +236,12 @@ test('bài có khóa số lạ thì build báo lỗi', async () => {
   assert.throws(() => fill('Giá {{khong-co}}', {}, 'x.md'), /khong-co/);
   assert.equal(fill('A {{ a.b }}', { 'a.b': '1' }), 'A 1');
 });
+
+test('bài blog chưa duyệt thì không lên site (trừ bản nháp)', async () => {
+  const blog = await import('../app/models/blog.model.js');
+  const base = { title: 'T', description: 'x'.repeat(60), date: '2026-12-06', category: 'chi-phi' };
+  assert.ok(blog.validate(base, 'a.md').some((e) => e.includes('chưa duyệt')));
+  assert.deepEqual(blog.validate({ ...base, reviewed: '2026-12-06' }, 'a.md'), []);
+  assert.deepEqual(blog.validate({ ...base, draft: true }, 'a.md'), []);
+  for (const p of blog.all()) assert.match(String(p.reviewed), /^\d{4}-\d{2}-\d{2}$/, p.slug);
+});

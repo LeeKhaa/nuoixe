@@ -2,6 +2,7 @@
 title: "Lãi phẳng và lãi giảm dần: gói nào rẻ hơn?"
 description: "Cùng 1,5%/tháng nhưng lãi phẳng tính trên số vay ban đầu nên lãi thật gần gấp đôi. Ví dụ tính sẵn với {{ab160.ten}} trả góp 12 tháng."
 date: 2026-12-06
+reviewed: 2026-12-06
 category: tra-gop
 tool: /tra-gop-xe-may
 cars: [air-blade-160]

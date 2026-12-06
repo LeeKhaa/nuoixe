@@ -2,6 +2,7 @@
 title: "Vì sao số ăn xăng của Winner R cao hơn Winner X?"
 description: "Honda công bố Winner R ăn {{winner-r.l100}} L/100 km, cao hơn Winner X đời trước ({{winner-x.l100}}). Lý do chính là cách đo khác nhau, nên đừng so trực tiếp hai con số."
 date: 2026-12-06
+reviewed: 2026-12-06
 category: chon-xe
 tool: /xe
 cars: [winner-r, winner-x]

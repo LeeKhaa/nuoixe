@@ -48,6 +48,11 @@ Theo **Nuôi Xe Design System** (bản máy tính trước). Dùng class có s�
 - `verified: false` = đã tra qua kết quả tìm kiếm, chưa mở trang gốc đối chiếu. Đối chiếu xong thì đổi `true`.
 - `npm test` tự kiểm tra các quy tắc trên.
 
+## Blog (`content/blog/*.md`)
+
+- Số liệu viết dạng `{{khóa}}`, điền lúc build từ `app/models/blog.numbers.js` (khóa sai thì build báo lỗi).
+- **Bài phải có người duyệt mới lên site:** đọc kỹ rồi thêm `reviewed: YYYY-MM-DD` vào phần đầu. Bài chưa duyệt để `draft: true` (không build ra trang).
+
 ## Deploy (Cloudflare Workers, miễn phí)
 
 Cấu hình nằm trong `wrangler.jsonc` (web tĩnh từ thư mục `dist`, trang lỗi `404.html`).
