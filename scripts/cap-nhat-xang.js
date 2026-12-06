@@ -27,8 +27,11 @@ async function probe() {
       const hits = [...t.matchAll(/RON\s*95/gi)].slice(0, 3).map((m) => t.slice(Math.max(0, m.index - 80), m.index + 220));
       console.log(`\n=== ${s.name} ${s.url} → HTTP ${status}, ${body.length} byte, ${hits.length} chỗ "RON 95"`);
       for (const h of hits) console.log(`  … ${h}`);
-      const apis = [...new Set((body.match(/https?:\/\/[^"' ]*(?:api|apis|json)[^"' ]*/gi) || []))].slice(0, 8);
-      if (apis.length) console.log('  link api/json trong trang:', apis.join(' | '));
+      const apis = [...new Set((body.match(/["'(][^"'()\s]*(?:api|apis|json|gia|price|cms)[^"'()\s]*["')]/gi) || []))].slice(0, 25);
+      if (apis.length) console.log('  chuỗi nghi là API:', apis.join(' | '));
+      const scripts = [...body.matchAll(/<script[^>]*src="([^"]+)"/gi)].map((m) => m[1]);
+      console.log('  script:', scripts.join(' | '));
+      if (process.env.DUMP && s.url === process.env.DUMP) console.log(body.slice(0, 20000));
     } catch (e) { console.log(`\n=== ${s.name} ${s.url} → lỗi ${e.message}`); }
   }
 }
