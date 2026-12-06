@@ -1,38 +1,52 @@
-<div class="container blog-page">
-  <div class="grid-12 post-layout">
-    <article class="post">
-      {{> partials/breadcrumb}}
-      {{#post.draft}}<div class="alert alert--warning" role="note"><p><b>Bản nháp chờ duyệt.</b> Trang này chỉ có ở link xem trước, chưa lên web thật.</p></div>{{/post.draft}}
-      <span class="badge badge--primary post__badge">{{post.categoryLabel}}</span>
-      <h1 class="t-h1">{{post.title}}</h1>
-      <p class="t-small muted post__meta">{{post.dateText}}{{#post.updatedText}} · cập nhật {{post.updatedText}}{{/post.updatedText}} · {{post.minutes}} phút đọc · AI soạn nháp, số liệu tính tự động bằng công cụ Nuôi Xe</p>
-      {{#post.summary}}<div class="alert alert--info"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7h.01"/></svg><p><span class="alert__title">Trả lời ngắn:</span> {{post.summary}}</p></div>{{/post.summary}}
-      <div class="post__body">{{{post.html}}}</div>
+<div class="bl-progress" aria-hidden="true"><i id="bl-bar"></i></div>
+<div class="container bl-post">
+  <aside class="bl-nav bl-side">
+    <details class="bl-coll" data-desktop-open>
+      <summary class="bl-nav__h">Bài viết</summary>
+      <nav class="bl-nav__l bl-tree" aria-label="Bài viết theo chuyên mục">
+        {{#tree}}<p class="bl-tree__g">{{{icon}}}{{label}}</p>{{#posts}}<a href="{{href}}"{{#current}} aria-current="page"{{/current}}>{{title}}</a>{{/posts}}{{/tree}}
+      </nav>
+      <nav class="bl-nav__l bl-nav__sep"><a href="/blog">{{{icons.all}}}<span>Tất cả bài</span></a></nav>
+    </details>
+  </aside>
 
-      {{#post.tool}}<a class="tool-card tool-card--featured post__cta" href="{{href}}"><span class="post__cta-text"><span class="t-label">Tính thử ngay</span><span class="tool-card__title">{{title}}</span><span class="tool-card__desc">{{desc}}</span></span><span class="tool-card__cta">Mở công cụ →</span></a>{{/post.tool}}
+  <article class="bl-art">
+    {{> partials/breadcrumb}}
+    {{#post.draft}}<div class="alert alert--warning" role="note"><p><b>Bản nháp chờ duyệt.</b> Trang này chỉ có ở link xem trước, chưa lên web thật.</p></div>{{/post.draft}}
+    <header class="bl-art__head">
+      <span class="badge {{post.badge}}">{{post.categoryLabel}}</span>
+      <h1 class="bl-art__title">{{post.title}}</h1>
+      <p class="bl-meta">
+        <span>{{{icons.tra-gop}}}Cập nhật <time datetime="{{post.updated}}">{{post.updatedText}}</time></span>
+        <span>{{{icons.doc}}}AI soạn nháp{{^post.draft}}, người duyệt{{/post.draft}}</span>
+        <span>{{{icons.calc}}}Số liệu tính bằng công cụ Nuôi Xe</span>
+      </p>
+    </header>
+    {{#post.summary}}<div class="alert alert--info"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7h.01"/></svg><p><span class="alert__title">Trả lời ngắn:</span> {{post.summary}}</p></div>{{/post.summary}}
+    <div class="post__body">{{{post.html}}}</div>
 
-      {{#post.faq.length}}
-      <section aria-labelledby="hoi-dap">
-        <h2 class="t-h2" id="hoi-dap">Câu hỏi thường gặp</h2>
-        <div class="accordion">{{#post.faq}}<details class="accordion__item"><summary>{{q}}</summary><div class="accordion__body"><p>{{a}}</p></div></details>{{/post.faq}}</div>
-      </section>
-      {{/post.faq.length}}
+    {{#post.faq.length}}
+    <section class="bl-faq" aria-labelledby="hoi-dap">
+      <h2 class="t-h2" id="hoi-dap">Câu hỏi thường gặp</h2>
+      <div class="accordion">{{#post.faq}}<details class="accordion__item"><summary>{{q}}</summary><div class="accordion__body"><p>{{a}}</p></div></details>{{/post.faq}}</div>
+    </section>
+    {{/post.faq.length}}
 
-      {{#cars.length}}<p class="t-small muted">Xe nhắc tới trong bài: {{#cars}}<a href="{{href}}">{{name}}</a> {{/cars}}</p>{{/cars.length}}
+    <nav class="bl-pn" aria-label="Bài trước và bài sau">
+      {{#prev}}<a href="{{href}}" rel="prev"><small>← Bài trước</small><strong>{{title}}</strong></a>{{/prev}}{{^prev}}<span></span>{{/prev}}
+      {{#next}}<a class="bl-pn__next" href="{{href}}" rel="next"><small>Bài sau →</small><strong>{{title}}</strong></a>{{/next}}
+    </nav>
+  </article>
 
-      {{#related.length}}
-      <section class="post__related" aria-labelledby="bai-lien-quan">
-        <h2 class="t-h3" id="bai-lien-quan">Bài liên quan</h2>
-        {{#related}}<a class="blog-side__item" href="{{href}}"><span class="t-caption muted">{{meta}}</span><span class="blog-side__title">{{title}}</span></a>{{/related}}
-      </section>
-      {{/related.length}}
-    </article>
-
+  <aside class="bl-rail">
     {{#post.toc.length}}
-    <aside class="post-toc">
-      <p class="t-label">Trong bài</p>
-      <nav aria-label="Mục lục">{{#post.toc}}<a href="#{{id}}">{{title}}</a>{{/post.toc}}</nav>
-    </aside>
+    <details class="bl-coll" data-desktop-open>
+      <summary class="bl-lbl">Trong bài</summary>
+      <nav class="bl-toc" aria-label="Mục lục">{{#post.toc}}<a href="#{{id}}">{{title}}</a>{{/post.toc}}{{#post.faq.length}}<a href="#hoi-dap">Câu hỏi thường gặp</a>{{/post.faq.length}}</nav>
+    </details>
     {{/post.toc.length}}
-  </div>
+    {{#post.tool}}<div><p class="bl-lbl">Công cụ trong bài</p><div class="bl-card"><a href="{{href}}">{{{icons.calc}}}<span><b>{{title}}</b><small>{{desc}}</small></span>{{{icons.arrow}}}</a></div></div>{{/post.tool}}
+    {{#cars.length}}<div><p class="bl-lbl">Xe nhắc tới</p><div class="bl-card">{{#cars}}<a href="{{href}}">{{{icons.chon-xe}}}<span><b>{{name}}</b><small>{{price}}</small></span>{{{icons.arrow}}}</a>{{/cars}}</div></div>{{/cars.length}}
+  </aside>
 </div>
+<script type="module" src="/js/blog.js"></script>

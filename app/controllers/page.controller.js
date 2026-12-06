@@ -42,7 +42,7 @@ export function home() {
         l100: formatSo(m.fuel.l100, 2), fuel: formatVND(fuel30(m).total),
       })),
       fuelPrice: formatVND(xang.price),
-      posts: blog.all().slice(0, 3).map((p) => ({ href: `/blog/${p.slug}`, title: p.title, meta: `${p.categoryLabel} · ${p.minutes} phút đọc` })),
+      posts: blog.all().slice(0, 3).map((p) => ({ href: `/blog/${p.slug}`, title: p.title, meta: p.categoryLabel })),
     },
   };
 }

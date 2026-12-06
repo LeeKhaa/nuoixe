@@ -8,9 +8,9 @@ import { numbers, fill } from './blog.numbers.js';
 const DIR = new URL('../../content/blog/', import.meta.url);
 export const CATEGORIES = { 'chi-phi': 'Chi phí', 'tra-gop': 'Trả góp', 'chon-xe': 'Chọn xe' };
 const TOOLS = {
-  '/chi-phi-nuoi-xe': { title: 'Tính chi phí nuôi xe của bạn', desc: 'Chọn xe, nhập quãng đường. Có cả gửi xe, nhớt, bảo dưỡng.' },
-  '/tra-gop-xe-may': { title: 'So 2 gói trả góp của bạn', desc: 'Nhập giá xe và điều kiện từng gói, xem lãi suất thật.' },
-  '/xe': { title: 'Xem giá và mức ăn xăng các mẫu xe', desc: 'Bảng so giá đề xuất, mức ăn xăng, bình xăng.' },
+  '/chi-phi-nuoi-xe': { title: 'Tính chi phí nuôi xe', desc: 'So tối đa 4 xe, tiền xăng, nhớt, gửi xe mỗi tháng' },
+  '/tra-gop-xe-may': { title: 'Tính trả góp xe máy', desc: 'So tối đa 3 gói, ra lãi suất thật' },
+  '/xe': { title: 'Giá và mức ăn xăng các xe', desc: 'Giá niêm yết hãng, mức ăn xăng, bình xăng' },
 };
 
 // "Lãi phẳng tính thế nào?" → "lai-phang-tinh-the-nao"
@@ -59,7 +59,6 @@ function parse() {
     const errors = validate(front, f);
     if (errors.length) throw new Error(errors.join('\n'));
     const { html, toc } = render(body);
-    const words = body.replace(/[#*|`>\-[\]()]/g, ' ').split(/\s+/).filter(Boolean).length;
     return {
       ...front,
       slug: f.replace(/\.md$/, ''),
@@ -70,7 +69,6 @@ function parse() {
       faq: front.faq || [],
       cars: front.cars || [],
       html, toc,
-      minutes: Math.max(1, Math.round(words / 200)),
     };
   });
   parsed = posts.sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title, 'vi'));
@@ -100,11 +98,4 @@ export function index() {
     const front = m ? parseYaml(fill(m[1], nums, f)) : {};
     return { slug: f.replace(/\.md$/, ''), title: String(front.title || ''), draft: !!front.draft };
   });
-}
-
-// Bài liên quan: cùng chuyên mục trước, rồi bài mới nhất
-export function related(post, n = 3) {
-  return all().filter((p) => p.slug !== post.slug)
-    .sort((a, b) => (b.category === post.category) - (a.category === post.category) || b.date.localeCompare(a.date))
-    .slice(0, n);
 }

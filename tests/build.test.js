@@ -263,6 +263,31 @@ test('bài có khóa số lạ thì build báo lỗi', async () => {
   assert.equal(fill('A {{ a.b }}', { 'a.b': '1' }), 'A 1');
 });
 
+test('trang /blog: thanh chuyên mục có đếm, bảng bài 3 cột, không còn thời gian đọc', async () => {
+  const blog = await import('../app/models/blog.model.js');
+  const posts = blog.all();
+  const html = read('/blog/index.html');
+  assert.match(html, /id="bl-q"/);
+  assert.match(html, new RegExp(`data-muc=""[^>]*>[\\s\\S]*?Tất cả bài</span><span class="bl-n">${posts.length}<`));
+  for (const [key, label] of Object.entries(blog.CATEGORIES)) {
+    const n = posts.filter((p) => p.category === key).length;
+    assert.ok(html.includes(`href="/blog?muc=${key}" data-muc="${key}"`), key);
+    assert.match(html, new RegExp(`${label}</span><span class="bl-n">${n}<`), label);
+  }
+  assert.equal((html.match(/<tr data-muc=/g) || []).length, posts.length);
+  assert.doesNotMatch(html, /phút đọc|blog-featured/);
+  assert.match(html, /src="\/js\/blog\.js/);
+  const post = read('/blog/tra-gop-0-phan-tram-co-that-khong/index.html');
+  assert.match(post, /class="bl-tree/);
+  assert.match(post, /aria-current="page">Trả góp 0% có thật là 0% không\?</);
+  assert.match(post, /class="bl-toc"[\s\S]*href="#hoi-dap"/);
+  assert.match(post, /Tính trả góp xe máy/);
+  assert.match(post, /href="\/xe\/air-blade-160"/);
+  assert.match(post, /rel="(prev|next)"/);
+  assert.doesNotMatch(post, /phút đọc/);
+  assert.ok(fs.existsSync(new URL('../dist/js/blog.js', import.meta.url)));
+});
+
 test('bài blog chưa duyệt thì không lên site (trừ bản nháp)', async () => {
   const blog = await import('../app/models/blog.model.js');
   const base = { title: 'T', description: 'x'.repeat(60), date: '2026-12-06', category: 'chi-phi' };

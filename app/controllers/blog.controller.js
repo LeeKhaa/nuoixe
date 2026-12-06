@@ -3,14 +3,44 @@ import * as blog from '../models/blog.model.js';
 import * as xe from '../models/xe.model.js';
 import { site } from '../config.js';
 import { meta, formatDate } from './shared.js';
+import { formatVND } from '../models/so.js';
 
-const card = (p) => ({
+const svg = (d) => `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+export const ICONS = {
+  all: svg('<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>'),
+  'chi-phi': svg('<rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M16 15h2"/>'),
+  'tra-gop': svg('<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>'),
+  'chon-xe': svg('<circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="M9 17h6l-3-7h4M6 17l4-7"/>'),
+  calc: svg('<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/>'),
+  doc: svg('<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/>'),
+  search: svg('<circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>'),
+  rss: svg('<path d="M5 19h.01M5 12a7 7 0 0 1 7 7M5 5a14 14 0 0 1 14 14"/>'),
+  arrow: svg('<path d="M5 12h14M13 6l6 6-6 6"/>'),
+};
+const BADGE = { 'chi-phi': 'badge--primary', 'tra-gop': 'badge--success', 'chon-xe': 'badge--neutral' };
+const TOOL_LINKS = [
+  { href: '/chi-phi-nuoi-xe', name: 'Chi phí nuôi xe', icon: ICONS['chi-phi'] },
+  { href: '/tra-gop-xe-may', name: 'Tính trả góp', icon: ICONS.calc },
+  { href: '/so-sanh-xe', name: 'So sánh xe', icon: ICONS['chon-xe'] },
+];
+// Bỏ dấu để tìm "lai phang" ra "Lãi phẳng"
+export const fold = (s) => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase();
+
+const row = (p) => ({
   slug: p.slug, href: `/blog/${p.slug}`, title: p.title, description: p.description,
-  category: p.categoryLabel, meta: `${p.categoryLabel} · ${p.minutes} phút đọc`, date: formatDate(p.date),
+  category: p.category, categoryLabel: p.categoryLabel, badge: BADGE[p.category],
+  date: formatDate(p.updated), updated: p.updated, find: fold(`${p.title} ${p.description} ${p.categoryLabel}`),
 });
 
+export function categories(posts) {
+  return [
+    { key: '', label: 'Tất cả bài', count: posts.length, icon: ICONS.all },
+    ...Object.entries(blog.CATEGORIES).map(([key, label]) => ({ key, label, count: posts.filter((p) => p.category === key).length, icon: ICONS[key] })),
+  ];
+}
+
 export function list() {
-  const posts = blog.all().map(card);
+  const all = blog.all();
   return {
     view: 'pages/blog-list',
     data: {
@@ -20,11 +50,29 @@ export function list() {
         path: '/blog', current: '/blog',
         crumbs: [{ name: 'Blog', path: '/blog' }],
       }),
-      featured: posts[0] || null,
-      side: posts.slice(1, 4),
-      posts,
+      icons: ICONS,
+      cats: categories(all),
+      tools: TOOL_LINKS,
+      posts: all.map(row),
+      total: all.length,
     },
   };
+}
+
+// Cây bài theo chuyên mục cho thanh trái trang bài viết
+function tree(current) {
+  const all = blog.all();
+  return Object.entries(blog.CATEGORIES).map(([key, label]) => ({
+    key, label, icon: ICONS[key],
+    posts: all.filter((p) => p.category === key).map((p) => ({ href: `/blog/${p.slug}`, title: p.title, current: p.slug === current })),
+  })).filter((g) => g.posts.length);
+}
+
+function neighbours(slug) {
+  const all = blog.all();
+  const i = all.findIndex((p) => p.slug === slug);
+  const link = (p) => (p ? { href: `/blog/${p.slug}`, title: p.title } : null);
+  return i < 0 ? { prev: null, next: null } : { prev: link(all[i - 1]), next: link(all[i + 1]) };
 }
 
 export function post(slug) {
@@ -46,9 +94,14 @@ export function post(slug) {
       }),
       ogType: 'article',
       noindex: !!p.draft,
-      post: { ...p, dateText: formatDate(p.date), updatedText: p.updated !== p.date ? formatDate(p.updated) : null },
-      cars: p.cars.map((s) => xe.bySlug(s)).filter(xe.hasPage).map((m) => ({ name: m.fullName, href: `/xe/${m.slug}` })),
-      related: blog.related(p).map(card),
+      icons: ICONS,
+      post: { ...p, badge: BADGE[p.category], updatedText: formatDate(p.updated) },
+      tree: tree(p.slug),
+      ...neighbours(p.slug),
+      cars: p.cars.map((s) => xe.bySlug(s)).filter(xe.hasPage).map((m) => ({
+        name: m.fullName, href: `/xe/${m.slug}`,
+        price: `Từ ${formatVND(m.price.min)} · ${m.official ? 'giá hãng' : 'giá đề xuất'}`,
+      })),
     },
   };
 }

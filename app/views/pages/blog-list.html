@@ -1,28 +1,46 @@
-<div class="container blog-page">
-  <div class="xe-page__head">
-    {{> partials/breadcrumb}}
-    <h1 class="t-h1">Blog: tiền nuôi xe, trả góp, chọn xe</h1>
-    <p class="t-body-lg muted xe-page__lead">Bài ngắn, có số, có nguồn. Bài do AI soạn nháp; mọi con số trong bài được tính tự động bằng công cụ của Nuôi Xe, không gõ tay.</p>
-  </div>
-
-  {{#featured}}
-  <div class="grid-12 blog-top">
-    <a class="blog-featured" href="{{href}}">
-      <span class="badge badge--primary">{{category}}</span>
-      <span class="t-h2">{{title}}</span>
-      <span class="blog-featured__desc">{{description}}</span>
-      <span class="t-small blog-featured__meta">{{date}} · {{meta}}</span>
-    </a>
-    <div class="blog-side">
-      {{#side}}<a class="blog-side__item" href="{{href}}"><span class="t-caption muted">{{meta}}</span><span class="blog-side__title">{{title}}</span></a>{{/side}}
+<section class="bl-head">
+  <div class="container bl-head__in">
+    <div>
+      {{> partials/breadcrumb}}
+      <h1 class="bl-head__title">Blog</h1>
+      <p class="muted">Giải thích chi phí nuôi xe, trả góp và cách chọn xe bằng số liệu thật.</p>
+    </div>
+    <div class="bl-head__act">
+      <label class="bl-search">{{{icons.search}}}<span class="visually-hidden">Tìm bài viết</span><input id="bl-q" type="search" placeholder="Tìm bài viết…" autocomplete="off"><kbd aria-hidden="true">/</kbd></label>
+      <a class="bl-btn" href="/rss.xml">{{{icons.rss}}}RSS</a>
     </div>
   </div>
-  {{/featured}}
+</section>
 
-  <section class="blog-all" aria-labelledby="tat-ca">
-    <h2 class="t-h2" id="tat-ca">Tất cả bài</h2>
-    <div class="blog-grid">
-      {{#posts}}<a class="tool-card blog-card" href="{{href}}"><span class="badge badge--primary">{{category}}</span><span class="tool-card__title">{{title}}</span><span class="tool-card__desc t-small">{{description}}</span><span class="t-caption muted blog-card__meta">{{date}} · {{meta}}</span></a>{{/posts}}
+<div class="container bl-ws">
+  <aside class="bl-nav" aria-label="Chuyên mục và công cụ">
+    <p class="bl-nav__h">Chuyên mục</p>
+    <nav class="bl-nav__l" id="bl-cats">
+      {{#cats}}<a href="/blog{{#key}}?muc={{key}}{{/key}}" data-muc="{{key}}"{{^key}} aria-current="page"{{/key}}>{{{icon}}}<span>{{label}}</span><span class="bl-n">{{count}}</span></a>{{/cats}}
+    </nav>
+    <p class="bl-nav__h bl-nav__sep">Công cụ liên quan</p>
+    <nav class="bl-nav__l">
+      {{#tools}}<a href="{{href}}">{{{icon}}}<span>{{name}}</span></a>{{/tools}}
+    </nav>
+  </aside>
+
+  <section class="bl-panel" aria-label="Danh sách bài viết">
+    <div class="bl-panel__tb">
+      <p class="t-small" id="bl-count" aria-live="polite"><strong>{{total}} bài viết</strong></p>
+      <label class="t-small muted">Sắp xếp <select id="bl-sort" class="bl-select"><option value="">Mới cập nhật</option><option value="az">Tên A–Z</option></select></label>
     </div>
+    <table class="bl-grid">
+      <thead><tr><th scope="col">Bài viết</th><th scope="col" class="bl-grid__cat">Chuyên mục</th><th scope="col" class="bl-grid__date">Cập nhật</th></tr></thead>
+      <tbody id="bl-rows">
+        {{#posts}}<tr data-muc="{{category}}" data-find="{{find}}" data-date="{{updated}}">
+          <td><a class="bl-title" href="{{href}}">{{{icons.doc}}}<span><b data-hl>{{title}}</b><span data-hl>{{description}}</span></span></a></td>
+          <td class="bl-grid__cat"><span class="badge {{badge}}">{{categoryLabel}}</span></td>
+          <td class="bl-grid__date"><time datetime="{{updated}}">{{date}}</time></td>
+        </tr>{{/posts}}
+        <tr id="bl-empty" hidden><td colspan="3" class="bl-empty">Không có bài nào khớp. <a href="/blog" data-clear>Xóa bộ lọc</a></td></tr>
+      </tbody>
+    </table>
+    <div class="bl-panel__ft"><span id="bl-shown">Hiển thị {{total}} / {{total}} bài</span><span>AI soạn nháp · người duyệt trước khi đăng · số liệu tính tự động</span></div>
   </section>
 </div>
+<script type="module" src="/js/blog.js"></script>
