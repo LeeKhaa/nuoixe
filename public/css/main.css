@@ -732,3 +732,9 @@ body.has-result-bar .chat-launcher { bottom: calc(76px + var(--space-3)); }
   .tk-card .table th:first-child, .tk-card .table td:first-child { padding-left: 14px; }
   .tk-card .table th:last-child, .tk-card .table td:last-child { padding-right: 14px; }
 }
+/* Điện thoại: tiêu đề Mốc cần biết 1 hàng, link khí thải xuống hàng riêng bên dưới */
+@media (max-width: 599px) {
+  .hm-panel__h:has(.hm-panel__more) { flex-wrap: wrap; row-gap: 4px; }
+  .hm-panel__h:has(.hm-panel__more) h2 { flex: 1 1 100%; }
+  .hm-panel__more { font-size: 14px; }
+}
