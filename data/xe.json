@@ -669,7 +669,10 @@
           "label": "Trọng lượng ướt"
         },
         "seatHeight": 795,
-        "trunk": null,
+        "trunk": {
+          "litres": 37,
+          "note": "lên đến 37 lít"
+        },
         "brake": {
           "text": "Đĩa trước, đĩa sau, không ABS (bản Tiêu chuẩn)",
           "abs": "khong"
