@@ -108,3 +108,20 @@
     result.setAttribute('tabindex', '-1'); result.focus({ preventScroll: true });
   });
 })();
+
+/* Ngày hôm nay theo giờ Việt Nam cạnh logo: "Thứ Hai, 7 tháng 12, 2026" */
+(function () {
+  var el = document.getElementById('site-date');
+  if (!el) return;
+  var DAYS = ['Chủ Nhật', 'Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sáu', 'Thứ Bảy'];
+  function show() {
+    var d = new Date(Date.now() + 7 * 3600e3); // giờ Việt Nam (UTC+7), đọc bằng getUTC*
+    var iso = d.toISOString().slice(0, 10);
+    if (el.getAttribute('datetime') === iso) return;
+    el.setAttribute('datetime', iso);
+    el.textContent = DAYS[d.getUTCDay()] + ', ' + d.getUTCDate() + ' tháng ' + (d.getUTCMonth() + 1) + ', ' + d.getUTCFullYear();
+    el.hidden = false;
+  }
+  show();
+  setInterval(show, 60000); // qua nửa đêm thì tự đổi ngày
+})();
