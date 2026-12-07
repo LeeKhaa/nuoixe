@@ -515,3 +515,20 @@ body.has-result-bar .chat-launcher { bottom: calc(76px + var(--space-3)); }
   .site-footer__grid ul { flex-direction: row; flex-wrap: wrap; gap: var(--space-2) var(--space-4); }
   .site-footer__legal { margin-top: var(--space-4); padding-top: var(--space-3); flex-direction: column; gap: var(--space-1); }
 }
+
+/* Điện thoại: bài blog, thanh đọc, khung trợ lý */
+@media (max-width: 899px) {
+  .bl-progress { top: 56px; }
+}
+@media (max-width: 599px) {
+  .breadcrumb ol { flex-wrap: nowrap; white-space: nowrap; }
+  .breadcrumb li { flex: none; }
+  .breadcrumb li:last-child { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+  .bl-art__head { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; column-gap: var(--space-3); }
+  .bl-art__head .badge { grid-row: 1; grid-column: 1; }
+  .bl-art__head .bl-meta { grid-row: 1; grid-column: 2; }
+  .bl-art__title { grid-row: 2; grid-column: 1 / -1; }
+  .chat-panel__input { font-size: 16px; }
+  .chat-panel { bottom: auto; height: var(--chat-vh, 100%); }
+  body.chat-open { overflow: hidden; }
+}

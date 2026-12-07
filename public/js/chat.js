@@ -9,8 +9,20 @@ function setOpen(open) {
   panel.hidden = !open;
   opener.hidden = open;
   opener.setAttribute('aria-expanded', String(open));
+  document.body.classList.toggle('chat-open', open);
+  fitViewport();
   if (open) { input.focus(); loadTurnstile(); } else opener.focus();
 }
+
+// Điện thoại: khung trợ lý theo đúng phần màn hình còn lại khi bàn phím mở
+function fitViewport() {
+  const vv = window.visualViewport;
+  if (!vv || panel.hidden || !matchMedia('(max-width: 599px)').matches) { panel.style.removeProperty('--chat-vh'); panel.style.top = ''; return; }
+  panel.style.setProperty('--chat-vh', `${vv.height}px`);
+  panel.style.top = `${vv.offsetTop}px`;
+}
+window.visualViewport?.addEventListener('resize', fitViewport);
+window.visualViewport?.addEventListener('scroll', fitViewport);
 
 // Turnstile chỉ tải khi mở trợ lý và web đã có khóa
 function loadTurnstile() {
