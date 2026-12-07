@@ -1,0 +1,17 @@
+{
+  "note": "Lịch sử giá xăng E10 RON 95-III theo từng kỳ điều chỉnh, ghi tự động bởi scripts/cap-nhat-xang.js từ thông cáo Petrolimex. Bắt đầu lưu từ kỳ 26/11/2026.",
+  "items": [
+    {
+      "effective": "2026-12-03T15:00",
+      "price": 18580,
+      "priceRegion2": 18950,
+      "url": "https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-03-12-2026.html"
+    },
+    {
+      "effective": "2026-11-26T15:00",
+      "price": 19050,
+      "priceRegion2": 19430,
+      "url": "https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-26-11-2026.html"
+    }
+  ]
+}

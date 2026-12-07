@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { aiRead, latestNotice, notices, previousOf, priceImage, parseOcr, verify, record, get, geminiRead } from '../scripts/cap-nhat-xang.js';
+import { addHistory, aiRead, latestNotice, notices, previousOf, priceImage, parseOcr, verify, record, get, geminiRead } from '../scripts/cap-nhat-xang.js';
 
 const LIST = `<a href="/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-26-11-2026.html">a</a>
 <a href="/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-3-12-2026.html">b</a>
@@ -94,4 +94,11 @@ test('xăng: Gemini lỗi thì đọc ảnh bằng Groq', async () => {
   assert.equal((await aiRead(Buffer.from('x'), { gemini: async () => { throw new Error('timeout'); }, groq: async () => ok, log })).by, 'Groq');
   assert.equal((await aiRead(Buffer.from('x'), { gemini: async () => ok, groq: async () => { throw new Error('no'); }, log })).by, 'Gemini');
   assert.equal(await aiRead(Buffer.from('x'), { gemini: async () => { throw new Error('a'); }, groq: async () => { throw new Error('b'); }, log }), null);
+});
+
+test('lịch sử giá xăng: thêm kỳ mới, không trùng kỳ, mới nhất trước', () => {
+  let h = addHistory(null, { effective: '2026-11-26T15:00', price: 19050, priceRegion2: 19430, url: 'a' });
+  h = addHistory(h, { effective: '2026-12-03T15:00', price: 18580, priceRegion2: 18950, url: 'b' });
+  h = addHistory(h, { effective: '2026-12-03T15:00', price: 18580, priceRegion2: 18950, url: 'b' });
+  assert.deepEqual(h.items.map((x) => x.effective), ['2026-12-03T15:00', '2026-11-26T15:00']);
 });

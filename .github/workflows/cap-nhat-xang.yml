@@ -59,7 +59,7 @@ jobs:
           npm test
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/xang.json
+          git add data/xang.json data/lich-su-xang.json
           git commit -m "Cập nhật giá xăng: $SUMMARY"
           git push origin HEAD:main
       - name: Báo lỗi bằng Issue

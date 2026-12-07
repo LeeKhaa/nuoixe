@@ -145,6 +145,22 @@ export function previousOf(ron95) {
   return { price: ron95.price, priceRegion2: ron95.priceRegion2, effective: ron95.effective, url: ron95.source?.url };
 }
 
+// Lịch sử giá xăng: mỗi kỳ điều chỉnh 1 dòng, mới nhất trước, không trùng kỳ.
+export const HISTORY = 'data/lich-su-xang.json';
+export function addHistory(hist, item) {
+  const items = (hist?.items || []).filter((x) => x.effective !== item.effective);
+  items.push(item);
+  items.sort((a, b) => b.effective.localeCompare(a.effective));
+  return {
+    note: 'Lịch sử giá xăng E10 RON 95-III theo từng kỳ điều chỉnh, ghi tự động bởi scripts/cap-nhat-xang.js từ thông cáo Petrolimex. Bắt đầu lưu từ kỳ 26/11/2026.',
+    items,
+  };
+}
+function saveHistory(item) {
+  const hist = fs.existsSync(HISTORY) ? JSON.parse(fs.readFileSync(HISTORY, 'utf8')) : null;
+  fs.writeFileSync(HISTORY, JSON.stringify(addHistory(hist, item), null, 2) + '\n');
+}
+
 export function record({ v1, v2, notice, today, previous = null }) {
   return {
     note: 'Cập nhật tự động mỗi ngày bởi scripts/cap-nhat-xang.js (GitHub Actions) từ thông cáo báo chí Petrolimex. Không sửa tay trừ khi tắt cập nhật tự động.',
@@ -202,6 +218,7 @@ async function fillPrevious() {
   const r = await readNotice(before, cur);
   data.ron95.previous = { price: r.v1, priceRegion2: r.v2, effective: before.effective, url: before.url };
   fs.writeFileSync(FILE, JSON.stringify(data, null, 2) + '\n');
+  saveHistory({ effective: before.effective, price: r.v1, priceRegion2: r.v2, url: before.url });
   console.log(`Đã thêm kỳ trước: ${r.v1} đ/lít từ ${before.effective}.`);
   out('changed', 'true');
   out('summary', `thêm kỳ trước ${r.v1.toLocaleString('vi-VN')} đ/lít (${before.effective.replace('T', ' ')})`);
@@ -217,6 +234,7 @@ async function main() {
   const ocr = await readNotice(notice, prev);
   const today = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10);
   fs.writeFileSync(FILE, JSON.stringify(record({ v1: ocr.v1, v2: ocr.v2, notice, today, previous: previousOf(prev) }), null, 2) + '\n');
+  saveHistory({ effective: notice.effective, price: ocr.v1, priceRegion2: ocr.v2, url: notice.url });
   console.log(`Đã cập nhật: ${ocr.v1} đ/lít (vùng 1), ${ocr.v2} đ/lít (vùng 2), từ ${notice.effective}.`);
   out('changed', 'true');
   out('summary', `${ocr.v1.toLocaleString('vi-VN')} đ/lít từ ${notice.effective.replace('T', ' ')}`);
