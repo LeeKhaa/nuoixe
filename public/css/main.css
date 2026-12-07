@@ -738,3 +738,9 @@ body.has-result-bar .chat-launcher { bottom: calc(76px + var(--space-3)); }
   .hm-panel__h:has(.hm-panel__more) h2 { flex: 1 1 100%; }
   .hm-panel__more { font-size: 14px; }
 }
+/* Thẻ công cụ trang chủ: icon và tên cùng 1 hàng */
+.hm-tool { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; column-gap: 12px; row-gap: 8px; }
+.hm-tool > .hm-ic { grid-row: 1; }
+.hm-tool > b { grid-row: 1; line-height: 22px; }
+.hm-tool__desc, .hm-tool__cta { grid-column: 1 / -1; }
+.hm-tool__cta { align-self: end; }
