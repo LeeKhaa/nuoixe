@@ -87,6 +87,29 @@ export function numbers() {
   set('0.re-hon-giam', formatVND(red.totalExtra - zero.totalExtra));
   set('0sach.tra-thang', formatVND(zeroClean.monthly));
 
+  // Trả trước bao nhiêu: cùng xe ví dụ, lãi giảm dần 1,5%/tháng, các mức trả trước khác nhau
+  for (const p of [0, 20, 30, 40, 50]) {
+    const g12 = plan({ ...base, downPct: p, ratePct: 1.5 });
+    const g24 = plan({ ...base, downPct: p, months: 24, ratePct: 1.5 });
+    set(`tt${p}.pct`, `${p}%`);
+    set(`tt${p}.tra-truoc`, formatVND(g12.down));
+    set(`tt${p}.so-vay`, formatVND(g12.loan));
+    set(`tt${p}.gop12`, formatVND(g12.monthly));
+    set(`tt${p}.lai12`, formatVND(g12.interest));
+    set(`tt${p}.gop24`, formatVND(g24.monthly));
+    set(`tt${p}.lai24`, formatVND(g24.interest));
+  }
+  const ttLai = (downPct, months) => plan({ ...base, downPct, months, ratePct: 1.5 }).interest;
+  set('tt.bot-lai-30-50-12', formatVND(ttLai(30, 12) - ttLai(50, 12)));
+  set('tt.bot-lai-30-50-24', formatVND(ttLai(30, 24) - ttLai(50, 24)));
+  set('tt.them-lai-30-0-12', formatVND(ttLai(0, 12) - ttLai(30, 12)));
+  set('tt.chenh-tra-truoc-30-50', formatVND(Math.round((ab.price.min * 20) / 100)));
+  // Lãi của mỗi 1 triệu đồng vay thêm (giảm dần 1,5%/tháng)
+  const per = (months) => plan({ price: 1e6, downPct: 0, months, ratePct: 1.5 }).interest;
+  set('tt.trieu', formatVND(1e6));
+  set('tt.lai-moi-trieu12', formatVND(per(12)));
+  set('tt.lai-moi-trieu24', formatVND(per(24)));
+
   // Tiền xăng
   const f25 = fuel(25, 2.0);
   const fab = fuel(30, ab.fuel.l100);
