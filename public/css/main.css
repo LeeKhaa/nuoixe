@@ -508,6 +508,7 @@ body.has-result-bar .chat-launcher { bottom: calc(76px + var(--space-3)); }
   .xe-page--list .table th:nth-child(5), .xe-page--list .table td:nth-child(5),
   .xe-page--list .table th:nth-child(6), .xe-page--list .table td:nth-child(6) { display: none; }
   .xe-page--list .table th { white-space: normal; }
+  .xe-page--list .table caption, .xe-page--list .xe-page__note { display: none; }
   .xe-page--list .table td, .xe-page--list .table tbody th { font-size: 14px; padding-inline: var(--space-2); }
   .hm-grid th, .hm-grid td { padding: 9px 10px; font-size: 14px; }
   .hm-grid thead th { font-size: 11px; white-space: normal; }
