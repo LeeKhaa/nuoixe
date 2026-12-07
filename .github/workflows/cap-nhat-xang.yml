@@ -27,7 +27,7 @@ concurrency: cap-nhat-xang
 jobs:
   xang:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -39,6 +39,7 @@ jobs:
         if: ${{ inputs.do_thu }}
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
         run: node scripts/cap-nhat-xang.js --do
       - name: Lưu ảnh bảng giá
         if: ${{ inputs.do_thu }}

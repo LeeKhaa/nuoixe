@@ -108,7 +108,16 @@ async function geminiOnce(buf, { key = process.env.GEMINI_API_KEY, model = proce
 const PROMPT = 'Ảnh là bảng giá bán lẻ xăng dầu của Petrolimex. Đọc đúng dòng "Xăng E10 RON 95 Mức 3" (còn gọi RON 95-III). KHÔNG lấy dòng "E10 RON 95 Mức 5", không lấy RON 92. Trả JSON {"vung1": số nguyên đồng/lít, "vung2": số nguyên đồng/lít, "ten_dong": "tên dòng đúng như trong ảnh"}. Không đoán; không đọc được thì trả {"vung1": null, "vung2": null}.';
 
 // Gemini bận hoặc lỗi thì đọc ảnh bằng Groq (mô hình xem được ảnh). Vẫn chỉ là cách đọc thứ hai, phải khớp OCR.
-export async function groqRead(buf, { key = process.env.GROQ_API_KEY, model = process.env.GROQ_VISION_MODEL || 'meta-llama/llama-4-scout-17b-16e-instruct', fetchFn = fetch } = {}) {
+// Groq hay bỏ mô hình cũ (llama-4-scout tắt từ 17/07/2026): thử lần lượt, mô hình nào báo 404/400 thì sang mô hình sau.
+export const GROQ_VISION = ['qwen/qwen3.8-27b', 'meta-llama/llama-4-maverick-17b-128e-instruct'];
+export async function groqRead(buf, { models = process.env.GROQ_VISION_MODEL ? [process.env.GROQ_VISION_MODEL] : GROQ_VISION, ...o } = {}) {
+  let last;
+  for (const model of models) {
+    try { return await groqOnce(buf, { ...o, model }); } catch (e) { last = e; if (!/HTTP (400|404)/.test(e.message)) throw e; console.log(`Groq ${model}: ${e.message}, thử mô hình khác`); }
+  }
+  throw last;
+}
+async function groqOnce(buf, { key = process.env.GROQ_API_KEY, model, fetchFn = fetch } = {}) {
   if (!key) throw new Error('chưa có GROQ_API_KEY');
   const r = await fetchFn('https://api.groq.com/openai/v1/chat/completions', {
     method: 'POST', headers: { 'content-type': 'application/json', authorization: `Bearer ${key}` }, signal: AbortSignal.timeout(90000),
@@ -187,6 +196,7 @@ async function probe() {
     try { const o = ocrImage(buf, psm); console.log(`--- OCR psm ${psm} ---\n${o}\n--- đọc được:`, parseOcr(o)); } catch (e) { console.log('OCR lỗi:', e.message); }
   }
   try { console.log('Gemini:', await geminiRead(buf)); } catch (e) { console.log('Gemini lỗi:', e.message); }
+  for (const model of GROQ_VISION) { try { console.log(`Groq ${model}:`, await groqOnce(buf, { model })); } catch (e) { console.log(`Groq ${model} lỗi:`, e.message); } }
 }
 
 // Đọc giá trong ảnh bảng giá của một kỳ bằng 2 cách; không khớp hoặc bất thường thì ném lỗi
@@ -235,6 +245,7 @@ async function fillHistory() {
   for (const n of list) {
     // Kỳ đã biết gần nhất để kiểm tra mức đổi không quá ngưỡng
     const near = hist.items.slice().sort((a, b) => Math.abs(Date.parse(a.effective) - Date.parse(n.effective)) - Math.abs(Date.parse(b.effective) - Date.parse(n.effective)))[0];
+    if (added || list.indexOf(n)) await new Promise((r) => setTimeout(r, 30000)); // nghỉ 30 giây giữa các kỳ: AI miễn phí giới hạn lượt/phút
     try {
       const r = await readNotice(n, near ? { price: near.price } : null);
       saveHistory({ effective: n.effective, price: r.v1, priceRegion2: r.v2, url: n.url });

@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { addHistory, aiRead, latestNotice, notices, previousOf, priceImage, parseOcr, verify, record, get, geminiRead } from '../scripts/cap-nhat-xang.js';
+import { groqRead, addHistory, aiRead, latestNotice, notices, previousOf, priceImage, parseOcr, verify, record, get, geminiRead } from '../scripts/cap-nhat-xang.js';
 
 const LIST = `<a href="/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-26-11-2026.html">a</a>
 <a href="/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-3-12-2026.html">b</a>
@@ -101,4 +101,16 @@ test('lịch sử giá xăng: thêm kỳ mới, không trùng kỳ, mới nhất
   h = addHistory(h, { effective: '2026-12-03T15:00', price: 18580, priceRegion2: 18950, url: 'b' });
   h = addHistory(h, { effective: '2026-12-03T15:00', price: 18580, priceRegion2: 18950, url: 'b' });
   assert.deepEqual(h.items.map((x) => x.effective), ['2026-12-03T15:00', '2026-11-26T15:00']);
+});
+
+test('Groq: mô hình đã tắt (404) thì thử mô hình sau', async () => {
+  const seen = [];
+  const fetchFn = async (url, init) => {
+    const m = JSON.parse(init.body).model; seen.push(m);
+    if (m === 'cu') return new Response('{}', { status: 404 });
+    return new Response(JSON.stringify({ choices: [{ message: { content: '{"vung1":18580,"vung2":18950,"ten_dong":"x"}' } }] }), { status: 200 });
+  };
+  const r = await groqRead(Buffer.from('x'), { models: ['cu', 'moi'], key: 'k', fetchFn });
+  assert.deepEqual(seen, ['cu', 'moi']);
+  assert.equal(r.v1, 18580);
 });
