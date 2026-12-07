@@ -1,8 +1,8 @@
 ---
 title: "Trả góp xe máy 12 tháng hay 24 tháng: chọn kỳ hạn nào?"
 description: "Trả góp xe máy 12 tháng hay 24 tháng: vay 24 tháng nhẹ hơn {{ky.nhe-12-24}} mỗi tháng nhưng tốn thêm {{ky.them-lai-12-24}} tiền lãi. Bảng so và cách chọn."
-date: 2026-12-07T22:14
-draft: true
+date: 2026-12-07T22:17
+reviewed: 2026-12-07
 keyword: "trả góp xe máy 12 tháng hay 24 tháng"
 category: tra-gop
 tool: /tra-gop-xe-may
