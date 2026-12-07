@@ -8,6 +8,9 @@
         <a class="btn btn--primary btn--lg" href="/chi-phi-nuoi-xe">Tính chi phí nuôi xe →</a>
         <a class="btn btn--secondary btn--lg" href="/tra-gop-xe-may">Tính trả góp</a>
       </div>
+      <nav class="hm-quick" aria-label="Công cụ">
+        {{#tools}}<a href="{{href}}"><span class="hm-ic">{{{icon}}}</span>{{short}}</a>{{/tools}}
+      </nav>
     </div>
 
     {{#fuel}}
@@ -27,7 +30,7 @@
 </section>
 
 <div class="container hm-body">
-  <section aria-labelledby="cong-cu">
+  <section class="hm-tools-sec" aria-labelledby="cong-cu">
     <h2 class="hm-h2" id="cong-cu">Công cụ</h2>
     <div class="hm-tools">
       {{#tools}}<a class="hm-tool" href="{{href}}"><span class="hm-ic">{{{icon}}}</span><b>{{name}}</b><span class="hm-tool__desc">{{desc}}</span><span class="hm-tool__cta">{{cta}} {{{icons.arrow}}}</span></a>{{/tools}}

@@ -61,10 +61,10 @@ export function home(today = moc.vnToday()) {
       fees: feesBlock(),
       milestones: moc.list(today).map((m) => ({ ...m, dateText: formatDate(m.date) })),
       tools: [
-        { name: 'Chi phí nuôi xe', desc: 'Xăng, nhớt, bảo dưỡng, gửi xe mỗi tháng. So tối đa 4 xe.', href: '/chi-phi-nuoi-xe', cta: 'Mở công cụ', icon: ICONS['chi-phi'] },
-        { name: 'Trả góp xe máy', desc: 'Tiền trả mỗi tháng, tổng lãi, lãi suất thật. So tối đa 3 gói.', href: '/tra-gop-xe-may', cta: 'Mở công cụ', icon: ICONS.calc },
-        { name: 'So sánh 2 xe', desc: 'Giá lăn bánh, thông số, tiền xăng đặt cạnh nhau.', href: '/so-sanh-xe', cta: 'Mở công cụ', icon: ICONS.compare },
-        { name: 'Giá và ăn xăng các xe', desc: `Bảng ${cars.length} mẫu xe, giá từng phiên bản, thông số.`, href: '/xe', cta: 'Xem bảng xe', icon: ICONS['chon-xe'] },
+        { name: 'Chi phí nuôi xe', short: 'Chi phí nuôi xe', desc: 'Xăng, nhớt, bảo dưỡng, gửi xe mỗi tháng. So tối đa 4 xe.', href: '/chi-phi-nuoi-xe', cta: 'Mở công cụ', icon: ICONS['chi-phi'] },
+        { name: 'Trả góp xe máy', short: 'Trả góp', desc: 'Tiền trả mỗi tháng, tổng lãi, lãi suất thật. So tối đa 3 gói.', href: '/tra-gop-xe-may', cta: 'Mở công cụ', icon: ICONS.calc },
+        { name: 'So sánh 2 xe', short: 'So sánh xe', desc: 'Giá lăn bánh, thông số, tiền xăng đặt cạnh nhau.', href: '/so-sanh-xe', cta: 'Mở công cụ', icon: ICONS.compare },
+        { name: 'Giá và ăn xăng các xe', short: 'Giá xe máy', desc: `Bảng ${cars.length} mẫu xe, giá từng phiên bản, thông số.`, href: '/xe', cta: 'Xem bảng xe', icon: ICONS['chon-xe'] },
       ],
     },
   };

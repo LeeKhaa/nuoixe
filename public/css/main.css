@@ -33,6 +33,7 @@
 .hm-h2 { margin: 0 0 var(--space-3); font-size: 20px; line-height: 28px; }
 .hm-tools { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-4); }
 .hm-tool { display: flex; flex-direction: column; gap: 10px; padding: 18px; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--bg); color: var(--ink); text-decoration: none; }
+.hm-quick { display: none; }
 .hm-tool:hover { border-color: var(--primary); box-shadow: var(--shadow-sm); }
 .hm-ic { width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center; background: var(--primary-soft); color: var(--primary); }
 .hm-tool b { font-size: 16px; }
@@ -545,4 +546,17 @@ body.has-result-bar .chat-launcher { bottom: calc(76px + var(--space-3)); }
   .xe-list__sort { display: flex; align-items: center; gap: var(--space-3); }
   .xe-list__sort .select { flex: 1 1 auto; min-height: 40px; font-size: 15px; }
   .hm-fuel .hm-kv { display: none; }
+}
+
+/* Điện thoại: 4 công cụ ngay dưới tiêu đề, thay 2 nút và khung "Công cụ" */
+@media (max-width: 599px) {
+  .hm-hero__text .btn-row, .hm-tools-sec { display: none; }
+  .hm-quick { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3); width: 100%; }
+  .hm-quick a { display: flex; align-items: center; gap: 10px; min-height: 56px; padding: 10px 12px; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--bg); color: var(--ink); font-size: 15px; font-weight: 700; line-height: 20px; text-decoration: none; white-space: nowrap; }
+  .hm-quick a:active { border-color: var(--primary); }
+  .hm-quick .hm-ic { width: 32px; height: 32px; flex: none; }
+}
+@media (max-width: 374px) {
+  .hm-quick a { justify-content: center; }
+  .hm-quick .hm-ic { display: none; }
 }
