@@ -1,0 +1,22 @@
+{
+  "updated": "2026-12-07",
+  "note": "Giá bán lẻ điện sinh hoạt bậc thang (đồng/kWh, chưa VAT) theo Quyết định 2892/QĐ-BCT, áp dụng từ 01/11/2026. Web dùng để tính tiền sạc xe điện ở nhà = tiền điện cả nhà tăng thêm.",
+  "effective": "2026-11-01",
+  "tiers": [
+    { "upTo": 100, "price": 1901 },
+    { "upTo": 200, "price": 2289 },
+    { "upTo": 400, "price": 2894 },
+    { "upTo": 700, "price": 3456 },
+    { "upTo": null, "price": 3844 }
+  ],
+  "vat": 0.1,
+  "vatRule": "Bộ Tài chính: điện chịu thuế giá trị gia tăng 10% theo Luật Thuế giá trị gia tăng. Một số báo tính hóa đơn với VAT 8% (giảm thuế theo Nghị quyết 204/2025/QH15); nếu hóa đơn nhà bạn ghi 8% thì tiền sạc thấp hơn khoảng 2%.",
+  "defaultKwh": 250,
+  "defaultNote": "số ví dụ, không phải số trung bình chính thức",
+  "sources": [
+    { "name": "Báo Công an Nhân dân", "url": "https://cand.vn/evn-chinh-thuc-cong-bo-bieu-gia-dien-sinh-hoat-sau-khi-giam-gia-dien-post826778.html", "accessed": "2026-12-07" },
+    { "name": "Bnews (TTXVN)", "url": "https://bnews.vn/evn-thong-tin-chi-tiet-cach-tinh-tien-dien-theo-bieu-gia-5-bac-moi/443070.html", "accessed": "2026-12-07" },
+    { "name": "Đời sống và Pháp luật", "url": "https://doisongphapluat.com.vn/chi-tiet-bieu-gia-dien-5-bac-moi-nhat-ap-dung-voi-dien-sinh-hoat-tu-1-11-2026-a737393.html", "accessed": "2026-12-07" }
+  ],
+  "vatSource": { "name": "Doanh nghiệp và Hội nhập (Bộ Tài chính trả lời cử tri)", "url": "https://doanhnghiephoinhap.vn/vi-sao-gia-dien-van-chiu-thue-vat-10-va-chua-the-ap-dung-mot-gia-118808.html", "accessed": "2026-12-07" }
+}

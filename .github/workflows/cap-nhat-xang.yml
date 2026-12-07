@@ -16,6 +16,10 @@ on:
         description: 'Đọc thêm giá kỳ liền trước (để web hiện mức tăng/giảm)'
         type: boolean
         default: false
+      lich_su:
+        description: 'Đọc bù các kỳ cũ còn trên trang Petrolimex vào lịch sử giá'
+        type: boolean
+        default: false
 permissions:
   contents: write
   issues: write
@@ -49,7 +53,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-        run: node scripts/cap-nhat-xang.js ${{ inputs.ky_truoc && '--ky-truoc' || '' }}
+        run: node scripts/cap-nhat-xang.js ${{ inputs.ky_truoc && '--ky-truoc' || '' }} ${{ inputs.lich_su && '--lich-su' || '' }}
       - name: Kiểm tra và đẩy lên
         if: ${{ steps.xang.outputs.changed == 'true' }}
         env:

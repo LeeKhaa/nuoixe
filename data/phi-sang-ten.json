@@ -1,0 +1,26 @@
+{
+  "updated": "2026-12-07",
+  "note": "Khoản người mua xe máy cũ nộp khi sang tên: lệ phí trước bạ lần 2 + lệ phí cấp đổi chứng nhận đăng ký. Chưa gồm phí công chứng hợp đồng mua bán.",
+  "truocBa2": {
+    "rate": 0.01,
+    "rule": "Xe máy nộp lệ phí trước bạ từ lần thứ 2 trở đi: 1% (Nghị định 10/2022/NĐ-CP).",
+    "source": { "name": "Luật Minh Khuê", "url": "https://luatminhkhue.vn/muc-le-phi-truoc-ba-phai-nop-khi-mua-ban-xe-may-moi-nhat.aspx", "accessed": "2026-12-07" }
+  },
+  "remain": {
+    "rule": "Giá tính lệ phí trước bạ xe đã dùng = giá xe mới trong bảng giá của Bộ Tài chính × tỷ lệ chất lượng còn lại theo thời gian đã dùng (Thông tư 13/2022/TT-BTC, khoản 3 Điều 3).",
+    "levels": [
+      { "label": "Trong 1 năm", "rate": 0.9 },
+      { "label": "Trên 1 đến 3 năm", "rate": 0.7 },
+      { "label": "Trên 3 đến 6 năm", "rate": 0.5 },
+      { "label": "Trên 6 đến 10 năm", "rate": 0.3 },
+      { "label": "Trên 10 năm", "rate": 0.2 }
+    ],
+    "source": { "name": "Toàn văn Thông tư 13/2022/TT-BTC (VCCI)", "url": "https://vanban.vcci.com.vn/thong-tu-132022tt-btc-huong-dan-nghi-dinh-102022nd-cp-quy-dinh-ve-le-phi-truoc-ba", "accessed": "2026-12-07" }
+  },
+  "dangKy": {
+    "rule": "Sang tên, di chuyển xe áp dụng lệ phí cấp đổi chứng nhận đăng ký xe (điểm a khoản 4 Điều 4 Thông tư 155/2025/TT-BTC, từ 01/01/2026).",
+    "keep": { "label": "Giữ biển cũ", "fee": 35000, "item": "Cấp đổi chứng nhận đăng ký không kèm biển số" },
+    "change": { "label": "Đổi biển mới", "fee": 70000, "item": "Cấp đổi chứng nhận đăng ký kèm biển số (xe mô tô)" },
+    "source": { "name": "Cổng Thông tin Chính phủ", "url": "https://xaydungchinhsach.chinhphu.vn/muc-thu-le-phi-dang-ky-xe-bien-so-xe-tu-1-1-2026-119260109175159984.htm", "accessed": "2026-12-07" }
+  }
+}

@@ -1,0 +1,53 @@
+<div class="container tool-page">
+  <div class="tool-page__head">
+    {{> partials/breadcrumb}}
+    <h1 class="t-h2">Xe điện hay xe xăng: tiền điện, tiền xăng mỗi tháng</h1>
+  </div>
+
+  <div class="tk-grid">
+    <form id="xe-dien" class="tk-form" novalidate>
+      <div class="field">
+        <label class="field__label" for="dien">Xe điện</label>
+        <select class="select" id="dien" name="dien">{{#eCars}}<option value="{{slug}}"{{#selected}} selected{{/selected}}>{{label}}</option>{{/eCars}}<option value="tu-nhap">Xe khác: tự nhập Wh/km</option></select>
+      </div>
+      <div class="field" data-r="whkm-field" hidden>
+        <label class="field__label" for="whkm">Mức tiêu thụ điện của xe</label>
+        <div class="field__control"><input class="field__input" id="whkm" name="whkm" inputmode="decimal" autocomplete="off" aria-describedby="whkm-err whkm-hint"><span class="field__unit">Wh/km</span></div>
+        <p class="field__hint" id="whkm-hint">Xem thông số "Mức tiêu thụ năng lượng" trên trang hãng.</p>
+        <p class="field__error" id="whkm-err" role="alert"></p>
+      </div>
+      <div class="field">
+        <label class="field__label" for="xang">So với xe xăng</label>
+        <select class="select" id="xang" name="xang">{{#gCars}}<optgroup label="{{brand}}">{{#cars}}<option value="{{slug}}"{{#selected}} selected{{/selected}}>{{label}}</option>{{/cars}}</optgroup>{{/gCars}}</select>
+      </div>
+      <fieldset class="tk-set"><legend class="field__label">Mỗi ngày đi</legend>
+        <div class="chips" data-group="km">{{#kms}}<button class="chip" type="button" data-v="{{value}}" aria-pressed="{{#on}}true{{/on}}{{^on}}false{{/on}}">{{value}} km</button>{{/kms}}</div></fieldset>
+      <div class="field">
+        <label class="field__label" for="kwh">Điện nhà bạn mỗi tháng (chưa sạc xe)</label>
+        <div class="field__control"><input class="field__input" id="kwh" name="kwh" inputmode="decimal" autocomplete="off" placeholder="{{kwh}}" aria-describedby="kwh-hint kwh-err"><span class="field__unit">kWh</span></div>
+        <p class="field__hint" id="kwh-hint">Xem dòng "Điện năng tiêu thụ" trên hóa đơn tiền điện. Để trống: web tính với {{kwh}} kWh ({{defaultNote}}).</p>
+        <p class="field__error" id="kwh-err" role="alert"></p>
+      </div>
+    </form>
+
+    <div class="tk-col" id="ket-qua">
+      <section class="tk-card" aria-labelledby="xd-title">
+        <div class="tk-card__h"><h2 id="xd-title">Mỗi tháng (<span data-r="km">{{result.km}}</span> km/ngày)</h2><span class="badge badge--neutral">{{days}} ngày</span></div>
+        <div class="tk-big"><small data-r="cheaper">{{result.cheaper}}</small><strong data-r="save" aria-live="polite">{{result.save}}</strong></div>
+        <dl class="tk-rows" data-r="rows">{{#result.rows}}<div><dt>{{label}}</dt><dd>{{value}}</dd></div>{{/result.rows}}</dl>
+        <p class="tk-tier" data-r="tier">{{result.tier}} Nhà dùng càng nhiều điện thì sạc xe càng đắt.</p>
+        <details class="tk-note">
+          <summary>Cách tính · Nguồn</summary>
+          <p><b>Tiền sạc ở nhà</b> = tiền điện cả nhà khi cộng điện sạc xe − tiền điện khi chưa có xe, theo giá bậc thang của EVN (từ {{effective}}), cộng VAT {{vatPct}}%. Điện sạc = km/ngày × {{days}} ngày × mức tiêu thụ hãng công bố. Chưa gồm hao hụt khi sạc, thay pin; sạc ở trạm công cộng có bảng giá riêng.</p>
+          <table class="table tk-mini"><thead><tr><th>Bậc</th><th>Điện mỗi tháng</th><th class="is-num">đ/kWh (chưa VAT)</th></tr></thead><tbody>{{#tiers}}<tr><td>{{n}}</td><td>{{range}}</td><td class="is-num">{{price}}</td></tr>{{/tiers}}</tbody></table>
+          <p>{{vatRule}} Nguồn VAT: <a href="{{vatSource.url}}" rel="noopener" target="_blank">{{vatSource.name}}</a>.</p>
+          <p>Giá điện: {{#dienSources}}<a href="{{url}}" rel="noopener" target="_blank">{{name}}</a> (tra {{date}}) · {{/dienSources}}Xe điện: <a href="{{e.src.url}}" rel="noopener" target="_blank">{{e.src.name}}</a> (tra {{e.src.date}}): {{e.range}}, sạc {{e.charge}}. Tiền xăng: mức hãng công bố, xăng {{fuelPrice}}/lít.</p>
+        </details>
+      </section>
+      <p class="tk-links"><a href="/kiem-dinh-khi-thai">Xe xăng của bạn kiểm định khí thải khi nào →</a><a href="/gia-xang">Giá xăng các kỳ →</a></p>
+    </div>
+  </div>
+</div>
+
+<script type="application/json" id="xd-data">{{{clientJson}}}</script>
+<script type="module" src="/js/xe-dien.js"></script>

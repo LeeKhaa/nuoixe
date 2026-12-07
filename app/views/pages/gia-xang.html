@@ -1,0 +1,39 @@
+<div class="container tool-page">
+  <div class="tool-page__head">
+    {{> partials/breadcrumb}}
+    <h1 class="t-h2">Giá xăng hôm nay và lịch sử điều chỉnh</h1>
+  </div>
+
+  <div class="tk-col">
+    <section class="tk-card" aria-labelledby="gx-now">
+      <div class="tk-card__h"><h2 id="gx-now">Xăng E10 RON 95-III · vùng 1</h2>{{#source}}<a class="badge badge--neutral" href="{{url}}" rel="noopener" target="_blank">Petrolimex ↗</a>{{/source}}</div>
+      <div class="tk-big"><small>Áp dụng từ {{time}} {{date}}</small><strong>{{price}}/lít</strong></div>
+      <dl class="tk-rows">
+        {{#change}}<div><dt>So với kỳ trước ({{date}})</dt><dd class="{{#down}}gx-down{{/down}}{{^down}}{{^same}}gx-up{{/same}}{{/down}}">{{#same}}không đổi{{/same}}{{^same}}{{#down}}▼ giảm{{/down}}{{^down}}▲ tăng{{/down}} {{diff}}{{/same}}</dd></div>{{/change}}
+        <div><dt>Vùng 2 (xa kho, vùng sâu)</dt><dd>{{region2}}/lít</dd></div>
+        {{#next}}<div><dt>Kỳ điều chỉnh tới</dt><dd>Thứ Năm {{next}}</dd></div>{{/next}}
+      </dl>
+    </section>
+
+    <section class="tk-card" aria-labelledby="gx-chart">
+      <div class="tk-card__h"><h2 id="gx-chart">Giá qua các kỳ</h2><span class="t-small muted">vùng 1, đ/lít</span></div>
+      {{#chartD}}<svg class="gx-chart gx-chart--d" viewBox="0 0 {{w}} {{h}}" role="img" aria-label="Biểu đồ giá xăng các kỳ gần nhất">
+        <line x1="0" x2="{{w}}" y1="{{base}}" y2="{{base}}" class="gx-axis"/>
+        <path d="{{path}}" class="gx-line"/>
+        {{#points}}<circle cx="{{cx}}" cy="{{cy}}" r="{{#last}}6{{/last}}{{^last}}4.5{{/last}}" class="gx-dot{{#last}} is-last{{/last}}"/>{{#showValue}}<text x="{{cx}}" y="{{cy}}" dy="-12" class="gx-val{{#last}} is-last{{/last}}">{{text}}</text>{{/showValue}}{{#showLabel}}<text x="{{cx}}" y="{{base}}" dy="18" class="gx-lbl">{{label}}</text>{{/showLabel}}{{/points}}
+      </svg>{{/chartD}}
+      {{#chartM}}<svg class="gx-chart gx-chart--m" viewBox="0 0 {{w}} {{h}}" role="img" aria-label="Biểu đồ giá xăng các kỳ gần nhất">
+        <line x1="0" x2="{{w}}" y1="{{base}}" y2="{{base}}" class="gx-axis"/>
+        <path d="{{path}}" class="gx-line"/>
+        {{#points}}<circle cx="{{cx}}" cy="{{cy}}" r="{{#last}}6{{/last}}{{^last}}4.5{{/last}}" class="gx-dot{{#last}} is-last{{/last}}"/>{{#showValue}}<text x="{{cx}}" y="{{cy}}" dy="-12" class="gx-val{{#last}} is-last{{/last}}">{{text}}</text>{{/showValue}}{{#showLabel}}<text x="{{cx}}" y="{{base}}" dy="18" class="gx-lbl">{{label}}</text>{{/showLabel}}{{/points}}
+      </svg>{{/chartM}}
+      <div class="table-wrap"><table class="table">
+        <caption class="visually-hidden">Giá xăng E10 RON 95-III các kỳ điều chỉnh</caption>
+        <thead><tr><th scope="col">Kỳ áp dụng</th><th scope="col" class="is-num">Vùng 1</th><th scope="col" class="is-num">Vùng 2</th><th scope="col" class="is-num">So kỳ trước</th></tr></thead>
+        <tbody>{{#rows}}<tr><th scope="row"><a href="{{url}}" rel="noopener" target="_blank"><time datetime="{{iso}}">{{time}} {{date}}</time></a></th><td class="is-num">{{v1}}</td><td class="is-num">{{v2}}</td><td class="is-num{{#down}} gx-down{{/down}}{{#up}} gx-up{{/up}}">{{delta}}</td></tr>{{/rows}}</tbody>
+      </table></div>
+      <p class="tk-note">Số đọc từ thông cáo của Petrolimex (bấm ngày để mở thông cáo gốc). Web lưu từ kỳ {{since}}, mỗi kỳ mới tự thêm vào. Giá xăng điều chỉnh vào thứ Năm hằng tuần, áp dụng từ 15:00.</p>
+    </section>
+    <p class="tk-links"><a href="/chi-phi-nuoi-xe">Tính tiền xăng mỗi tháng cho xe của bạn →</a><a href="/xe-dien-hay-xe-xang">So với xe máy điện →</a></p>
+  </div>
+</div>

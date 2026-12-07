@@ -1,6 +1,7 @@
 // Cập nhật giá xăng E10 RON 95-III (vùng 1) từ thông cáo báo chí của Petrolimex vào data/xang.json.
 //   node scripts/cap-nhat-xang.js          kiểm tra kỳ điều chỉnh mới nhất; có giá mới đã kiểm tra → ghi file
 //   node scripts/cap-nhat-xang.js --do     chỉ dò (in nội dung nguồn), không ghi gì
+//   node scripts/cap-nhat-xang.js --lich-su   đọc các kỳ cũ còn trên trang Petrolimex mà lịch sử chưa có (cùng cách kiểm tra OCR + AI)
 //   node scripts/cap-nhat-xang.js --ky-truoc  đọc thêm kỳ liền trước kỳ đang dùng (để hiện mức tăng/giảm), chạy 1 lần khi file chưa có "previous"
 //
 // Bảng giá trong thông cáo là ẢNH, nên đọc bằng 2 cách độc lập: OCR Tesseract và Gemini (đọc ảnh).
@@ -224,6 +225,29 @@ async function fillPrevious() {
   out('summary', `thêm kỳ trước ${r.v1.toLocaleString('vi-VN')} đ/lít (${before.effective.replace('T', ' ')})`);
 }
 
+// Đọc bù các kỳ cũ còn trên trang danh sách của Petrolimex. Kỳ nào không qua kiểm tra thì bỏ qua (không ghi số chưa chắc).
+async function fillHistory() {
+  const out = (k, v) => process.env.GITHUB_OUTPUT && fs.appendFileSync(process.env.GITHUB_OUTPUT, `${k}=${v}\n`);
+  const hist = fs.existsSync(HISTORY) ? JSON.parse(fs.readFileSync(HISTORY, 'utf8')) : { items: [] };
+  const have = new Set(hist.items.map((i) => i.effective));
+  const list = notices((await get(LIST)).body).filter((n) => !have.has(n.effective));
+  let added = 0;
+  for (const n of list) {
+    // Kỳ đã biết gần nhất để kiểm tra mức đổi không quá ngưỡng
+    const near = hist.items.slice().sort((a, b) => Math.abs(Date.parse(a.effective) - Date.parse(n.effective)) - Math.abs(Date.parse(b.effective) - Date.parse(n.effective)))[0];
+    try {
+      const r = await readNotice(n, near ? { price: near.price } : null);
+      saveHistory({ effective: n.effective, price: r.v1, priceRegion2: r.v2, url: n.url });
+      hist.items.push({ effective: n.effective, price: r.v1 });
+      added++;
+      console.log(`Thêm kỳ ${n.effective}: ${r.v1}/${r.v2}`);
+    } catch (e) { console.log(`Bỏ qua kỳ ${n.effective}: ${e.message}`); }
+  }
+  console.log(`Đã thêm ${added} kỳ.`);
+  out('changed', String(added > 0));
+  if (added) out('summary', `thêm ${added} kỳ cũ vào lịch sử`);
+}
+
 async function main() {
   const out = (k, v) => process.env.GITHUB_OUTPUT && fs.appendFileSync(process.env.GITHUB_OUTPUT, `${k}=${v}\n`);
   const prev = JSON.parse(fs.readFileSync(FILE, 'utf8')).ron95;
@@ -241,7 +265,7 @@ async function main() {
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
-  (process.argv.includes('--do') ? probe() : process.argv.includes('--ky-truoc') ? fillPrevious() : main()).catch((e) => {
+  (process.argv.includes('--do') ? probe() : process.argv.includes('--ky-truoc') ? fillPrevious() : process.argv.includes('--lich-su') ? fillHistory() : main()).catch((e) => {
     console.error(`Lỗi: ${e.message}`);
     if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `error<<EOF\n${e.message}\nEOF\n`);
     process.exit(e.code === 2 ? 2 : 1);

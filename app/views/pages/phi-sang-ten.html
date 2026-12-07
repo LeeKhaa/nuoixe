@@ -1,0 +1,42 @@
+<div class="container tool-page">
+  <div class="tool-page__head">
+    {{> partials/breadcrumb}}
+    <h1 class="t-h2">Phí sang tên xe máy cũ</h1>
+  </div>
+
+  <div class="tk-grid">
+    <form id="sang-ten" class="tk-form" novalidate>
+      <div class="field">
+        <label class="field__label" for="xe">Mẫu xe</label>
+        <select class="select" id="xe" name="xe">{{#cars}}<optgroup label="{{brand}}">{{#cars}}<option value="{{slug}}"{{#selected}} selected{{/selected}}>{{label}}</option>{{/cars}}</optgroup>{{/cars}}<option value="tu-nhap">Xe khác: tự nhập giá xe mới</option></select>
+      </div>
+      <div class="field" data-r="gia-field" hidden>
+        <label class="field__label" for="gia">Giá xe mới</label>
+        <div class="field__control"><input class="field__input" id="gia" name="gia" inputmode="decimal" autocomplete="off" aria-describedby="gia-err"><span class="field__unit">đ</span></div>
+        <p class="field__error" id="gia-err" role="alert"></p>
+      </div>
+      <fieldset class="tk-set"><legend class="field__label">Xe đã dùng</legend>
+        <div class="chips" data-group="level">{{#levels}}<button class="chip" type="button" data-v="{{i}}" aria-pressed="{{#on}}true{{/on}}{{^on}}false{{/on}}">{{label}}</button>{{/levels}}</div></fieldset>
+      <fieldset class="tk-set"><legend class="field__label">Biển số</legend>
+        <div class="chips" data-group="plate">{{#plates}}<button class="chip" type="button" data-v="{{v}}" aria-pressed="{{#on}}true{{/on}}{{^on}}false{{/on}}">{{label}}</button>{{/plates}}</div></fieldset>
+    </form>
+
+    <div class="tk-col" id="ket-qua">
+      <section class="tk-card" aria-labelledby="st-title">
+        <div class="tk-card__h"><h2 id="st-title" data-r="title">{{result.title}}</h2></div>
+        <div class="tk-big"><small>Người mua nộp khi sang tên</small><strong data-r="total" aria-live="polite">{{result.total}}</strong></div>
+        <dl class="tk-rows" data-r="rows">{{#result.rows}}<div><dt>{{label}}</dt><dd>{{value}}</dd></div>{{/result.rows}}</dl>
+        <details class="tk-note">
+          <summary>Cách tính · Nguồn</summary>
+          <ul><li>{{rules.truocBa}}</li><li>{{rules.remain}} Web dùng giá đề xuất của hãng để ước tính; số thật theo bảng giá của Bộ Tài chính có thể khác.</li><li>{{rules.dangKy}} Giữ biển cũ: {{rules.keep}}; đổi biển mới: {{rules.change}}.</li></ul>
+          <table class="table tk-mini"><thead><tr><th>Thời gian đã dùng</th><th class="is-num">Tỷ lệ còn lại</th></tr></thead><tbody>{{#rules.levels}}<tr><td>{{label}}</td><td class="is-num">{{pct}}</td></tr>{{/rules.levels}}</tbody></table>
+          <p>Chưa gồm phí công chứng hợp đồng mua bán. Nguồn: {{#sources}}<a href="{{url}}" rel="noopener" target="_blank">{{name}}</a> (tra {{date}}) · {{/sources}}</p>
+        </details>
+      </section>
+      <p class="tk-links"><a href="/kiem-dinh-khi-thai">Xe cũ có phải kiểm định khí thải không →</a><a href="/gia-lan-banh">Giá lăn bánh xe mới →</a></p>
+    </div>
+  </div>
+</div>
+
+<script type="application/json" id="st-data">{{{clientJson}}}</script>
+<script type="module" src="/js/sang-ten.js"></script>

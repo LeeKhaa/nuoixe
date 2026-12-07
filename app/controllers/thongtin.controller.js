@@ -1,0 +1,160 @@
+// 3 trang: Giá xăng và lịch sử, Xe điện hay xe xăng, Phí sang tên xe cũ.
+// Kết quả dựng sẵn bằng model; JS trên trang tính lại khi đổi lựa chọn.
+import { ron95, nextAdjustment } from '../models/xang.model.js';
+import * as xe from '../models/xe.model.js';
+import { lineChart } from '../models/bieudo.js';
+import { chargeCost, monthKwh, DAYS } from '../models/dien.model.js';
+import { transfer } from '../models/sangten.model.js';
+import { vnToday } from '../models/moc.model.js';
+import hist from '../../data/lich-su-xang.json' with { type: 'json' };
+import dien from '../../data/dien.json' with { type: 'json' };
+import xeDienData from '../../data/xe-dien.json' with { type: 'json' };
+import sangTenRules from '../../data/phi-sang-ten.json' with { type: 'json' };
+import { formatVND, formatSo } from '../models/so.js';
+import { meta, formatDate } from './shared.js';
+
+const json = (o) => JSON.stringify(o).replace(/</g, '\\u003c');
+const src = (s) => ({ ...s, date: s.accessed ? formatDate(s.accessed) : '' });
+const dm = (iso) => formatDate(iso.slice(0, 10)).slice(0, 5); // 03/12
+const KMS = [10, 20, 30, 50];
+const onSale = () => xe.withPage().filter((m) => m.status === 'dang-ban');
+
+// ---------- Giá xăng ----------
+// Lịch sử: file lịch sử + kỳ hiện tại (phòng khi lịch sử chưa kịp ghi), mới nhất trước, không trùng kỳ
+export function fuelHistory(x = ron95(), items = hist.items) {
+  const all = [...items];
+  if (!x.example && x.effective && !all.some((i) => i.effective === x.effective)) all.push({ effective: x.effective, price: x.price, priceRegion2: x.priceRegion2, url: x.source?.url });
+  return all.sort((a, b) => b.effective.localeCompare(a.effective));
+}
+
+export function giaXang(today = vnToday()) {
+  const x = ron95();
+  const items = fuelHistory(x);
+  const old = [...items].reverse(); // cũ → mới cho biểu đồ
+  const chart = (n, w) => lineChart(old.slice(-n).map((i) => ({ label: dm(i.effective), value: i.price, text: formatSo(i.price) })), { w });
+  const prev = items[1];
+  const next = nextAdjustment(x.effective, today);
+  return {
+    view: 'pages/gia-xang',
+    data: {
+      ...meta({
+        title: 'Giá xăng hôm nay và lịch sử điều chỉnh giá xăng E10 RON 95',
+        description: `Giá xăng E10 RON 95-III kỳ này ${formatVND(x.price)}/lít (vùng 1, Petrolimex, từ ${formatDate(x.effective.slice(0, 10))}). Biểu đồ và bảng giá qua từng kỳ điều chỉnh, mỗi kỳ có link thông cáo gốc.`,
+        path: '/gia-xang',
+        current: '/gia-xang',
+        crumbs: [{ name: 'Giá xăng', path: '/gia-xang' }],
+      }),
+      price: formatVND(x.price), region2: formatVND(x.priceRegion2),
+      time: x.effective.slice(11, 16), date: formatDate(x.effective.slice(0, 10)),
+      product: x.product, source: x.source,
+      change: prev ? { down: x.price < prev.price, same: x.price === prev.price, diff: formatVND(Math.abs(x.price - prev.price)), date: formatDate(prev.effective.slice(0, 10)) } : null,
+      next: next ? formatDate(next) : null,
+      chartD: chart(12, 1160), chartM: chart(8, 360),
+      count: items.length,
+      rows: items.map((i, k) => {
+        const p = items[k + 1];
+        return { time: i.effective.slice(11, 16), date: formatDate(i.effective.slice(0, 10)), iso: i.effective.slice(0, 10), v1: formatVND(i.price), v2: formatVND(i.priceRegion2), url: i.url,
+          delta: p ? (i.price === p.price ? 'không đổi' : `${i.price < p.price ? '▼' : '▲'} ${formatVND(Math.abs(i.price - p.price))}`) : '–', down: p && i.price < p.price, up: p && i.price > p.price };
+      }),
+      since: formatDate(items.at(-1).effective.slice(0, 10)),
+    },
+  };
+}
+
+// ---------- Xe điện hay xe xăng ----------
+export const XD_DEFAULT = { dien: 'neos', xang: 'vision', km: 30, kwh: dien.defaultKwh };
+const gasCars = () => onSale().map((m) => ({ slug: m.slug, name: m.fullName, l100: m.fuel.l100, method: m.fuel.method, price: Math.min(...(m.versions?.length ? m.versions.map((v) => v.price) : [m.price.min])) }));
+
+export function xdView(e, g, km, kwh, fuelPrice = ron95().price) {
+  const charge = monthKwh(km, e.whkm);
+  const c = chargeCost(kwh, charge, dien);
+  const litres = km * DAYS * g.l100 / 100;
+  const gas = litres * fuelPrice;
+  const r1k = (n) => Math.round(n / 1000) * 1000;
+  const save = gas - c.withVat;
+  return {
+    km, save: formatVND(r1k(Math.abs(save))), cheaper: save >= 0 ? 'Xe điện rẻ hơn mỗi tháng' : 'Xe xăng rẻ hơn mỗi tháng',
+    rows: [
+      { label: `Tiền điện ${e.name} (${formatSo(charge, 1)} kWh)`, value: formatVND(r1k(c.withVat)) },
+      { label: `Tiền xăng ${g.name} (${formatSo(litres, 1)} lít)`, value: formatVND(r1k(gas)) },
+      { label: `Sau 3 năm, ${save >= 0 ? 'xe điện' : 'xe xăng'} rẻ hơn`, value: formatVND(Math.round(Math.abs(save) * 36 / 1e5) * 1e5) },
+      { label: `Giá xe ${e.name}`, value: formatVND(e.price) },
+      { label: `Giá xe ${g.name}`, value: formatVND(g.price) },
+    ],
+    tier: c.fromTier === c.toTier ? `Điện sạc rơi vào bậc ${c.toTier} (${formatSo(dien.tiers[c.toTier - 1].price)} đ/kWh chưa VAT).` : `Điện sạc rơi vào bậc ${c.fromTier} và bậc ${c.toTier}: nhà vượt sang bậc giá cao hơn khi sạc xe.`,
+  };
+}
+
+export function xeDien() {
+  const d = XD_DEFAULT;
+  const e = { ...xeDienData.models.find((m) => m.slug === d.dien) };
+  e.name = `${e.brand} ${e.name}`;
+  const cars = gasCars();
+  const g = cars.find((c) => c.slug === d.xang);
+  return {
+    view: 'pages/xe-dien',
+    data: {
+      ...meta({
+        title: 'Xe máy điện hay xe xăng: tiền sạc điện, tiền xăng mỗi tháng',
+        description: 'So tiền sạc xe máy điện ở nhà (giá điện bậc thang EVN từ 01/11/2026) với tiền xăng xe máy Honda, Yamaha mỗi tháng và sau 3 năm. Nhập số kWh trên hóa đơn để tính đúng bậc giá.',
+        path: '/xe-dien-hay-xe-xang',
+        current: '/xe-dien-hay-xe-xang',
+        crumbs: [{ name: 'Xe điện hay xe xăng', path: '/xe-dien-hay-xe-xang' }],
+      }),
+      eCars: xeDienData.models.map((m) => ({ slug: m.slug, label: `${m.brand} ${m.name} – ${formatSo(m.whkm, 2)} Wh/km`, selected: m.slug === d.dien })),
+      gCars: [...new Set(cars.map((c) => c.name.split(' ')[0]))].map((brand) => ({ brand, cars: cars.filter((c) => c.name.startsWith(brand)).map((c) => ({ slug: c.slug, label: `${c.name.replace(`${brand} `, '')} – ${formatSo(c.l100, 2)} L/100 km`, selected: c.slug === d.xang })) })),
+      kms: KMS.map((k) => ({ value: k, on: k === d.km })),
+      kwh: d.kwh, defaultNote: dien.defaultNote,
+      result: xdView(e, g, d.km, d.kwh),
+      e: { ...e, src: src(e.source) },
+      tiers: dien.tiers.map((t, i, all) => ({ n: i + 1, range: t.upTo === null ? `Từ ${formatSo(all[i - 1].upTo + 1)} kWh` : `${i ? formatSo(all[i - 1].upTo + 1) : '0'}–${formatSo(t.upTo)} kWh`, price: formatSo(t.price) })),
+      vatPct: formatSo(dien.vat * 100), vatRule: dien.vatRule, vatSource: src(dien.vatSource),
+      dienSources: dien.sources.map(src), effective: formatDate(dien.effective), days: DAYS,
+      fuelPrice: formatVND(ron95().price),
+      clientJson: json({ dien, eCars: Object.fromEntries(xeDienData.models.map((m) => [m.slug, { name: `${m.brand} ${m.name}`, whkm: m.whkm, price: m.price }])), gCars: Object.fromEntries(cars.map((c) => [c.slug, c])), fuelPrice: ron95().price }),
+    },
+  };
+}
+
+// ---------- Phí sang tên ----------
+export const ST_DEFAULT = { xe: 'vision', level: 2, plate: 'keep' };
+
+export function stView(name, price, level, plate) {
+  const r = transfer(price, level, plate, sangTenRules);
+  const lv = sangTenRules.remain.levels[level];
+  return {
+    title: `${name} · dùng ${lv.label.toLowerCase()}`, total: formatVND(r.total),
+    rows: [
+      { label: 'Giá xe mới (giá đề xuất bản rẻ nhất)', value: formatVND(price) },
+      { label: `Giá tính trước bạ (× ${formatSo(r.rate * 100)}% còn lại)`, value: formatVND(r.base) },
+      { label: `Lệ phí trước bạ lần 2 (${formatSo(sangTenRules.truocBa2.rate * 100)}%)`, value: formatVND(r.truocBa) },
+      { label: r.regItem, value: formatVND(r.reg) },
+    ],
+  };
+}
+
+export function sangTen() {
+  const d = ST_DEFAULT;
+  const cars = xe.withPage().map((m) => ({ slug: m.slug, brand: m.brand, name: m.fullName, short: m.name, price: Math.min(...(m.versions?.length ? m.versions.map((v) => v.price) : [m.price.min])) }));
+  const m = cars.find((c) => c.slug === d.xe);
+  const R = sangTenRules;
+  return {
+    view: 'pages/phi-sang-ten',
+    data: {
+      ...meta({
+        title: 'Phí sang tên xe máy cũ: trước bạ 1%, lệ phí đăng ký',
+        description: 'Tính tiền sang tên xe máy cũ: lệ phí trước bạ lần 2 (1% giá trị còn lại theo số năm đã dùng) và lệ phí cấp đổi đăng ký 35.000 đ hoặc 70.000 đ theo Thông tư 155/2025/TT-BTC.',
+        path: '/phi-sang-ten-xe',
+        current: '/phi-sang-ten-xe',
+        crumbs: [{ name: 'Phí sang tên', path: '/phi-sang-ten-xe' }],
+      }),
+      cars: [...new Set(cars.map((c) => c.brand))].map((brand) => ({ brand, cars: cars.filter((c) => c.brand === brand).map((c) => ({ slug: c.slug, label: `${c.short} – ${formatVND(c.price)}`, selected: c.slug === d.xe })) })),
+      levels: R.remain.levels.map((l, i) => ({ i, label: l.label.includes(' đến ') ? l.label.replace('Trên ', '').replace(' đến ', '–') : l.label, on: i === d.level })),
+      plates: ['keep', 'change'].map((v) => ({ v, label: R.dangKy[v].label, on: v === d.plate })),
+      result: stView(m.name, m.price, d.level, d.plate),
+      rules: { truocBa: R.truocBa2.rule, remain: R.remain.rule, dangKy: R.dangKy.rule, levels: R.remain.levels.map((l) => ({ label: l.label, pct: `${formatSo(l.rate * 100)}%` })), keep: formatVND(R.dangKy.keep.fee), change: formatVND(R.dangKy.change.fee) },
+      sources: [R.truocBa2.source, R.remain.source, R.dangKy.source].map(src),
+      clientJson: json({ rules: R, cars: Object.fromEntries(cars.map((c) => [c.slug, { name: c.name, price: c.price }])) }),
+    },
+  };
+}

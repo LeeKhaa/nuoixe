@@ -1,0 +1,17 @@
+{
+  "updated": "2026-12-07",
+  "note": "Xe máy điện có mức tiêu thụ điện (Wh/km) do hãng công bố trên trang chính thức. Honda Việt Nam chưa bán xe điện; trang VinFast chặn truy cập tự động nên chưa có số.",
+  "models": [
+    {
+      "slug": "neos",
+      "brand": "Yamaha",
+      "name": "NEO's",
+      "whkm": 31.24,
+      "price": 36900000,
+      "range": "Trên 60 km mỗi lần sạc (chế độ tiết kiệm ECO)",
+      "charge": "9 tiếng",
+      "battery": "51,1 V, 23,2 Ah",
+      "source": { "name": "Yamaha Motor Việt Nam", "url": "https://yamaha-motor.com.vn/xe/neos-2026-bfmg/", "accessed": "2026-12-07" }
+    }
+  ]
+}

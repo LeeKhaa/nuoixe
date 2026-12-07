@@ -67,6 +67,8 @@ export function home(today = moc.vnToday()) {
         { name: 'Giá lăn bánh', short: 'Giá lăn bánh', desc: 'Giá xe + trước bạ + biển số + bảo hiểm, từng phiên bản.', href: '/gia-lan-banh', cta: 'Mở công cụ', icon: ICONS.doc },
         { name: 'Tìm xe hợp với bạn', short: 'Tìm xe', desc: 'Theo ngân sách, số km mỗi ngày: 5 xe rẻ nhất sau 3 năm.', href: '/tim-xe', cta: 'Mở công cụ', icon: ICONS.search },
         { name: 'Kiểm định khí thải', short: 'Khí thải', desc: 'Xe bạn phải kiểm định từ khi nào, mức khí thải bao nhiêu.', href: '/kiem-dinh-khi-thai', cta: 'Mở công cụ', icon: ICONS.fuel, desktop: true },
+        { name: 'Xe điện hay xe xăng', short: 'Xe điện', desc: 'Tiền sạc ở nhà theo giá điện bậc thang so với tiền xăng.', href: '/xe-dien-hay-xe-xang', cta: 'Mở công cụ', icon: ICONS.bolt, desktop: true },
+        { name: 'Phí sang tên xe cũ', short: 'Sang tên', desc: 'Trước bạ 1% theo số năm đã dùng + lệ phí đăng ký.', href: '/phi-sang-ten-xe', cta: 'Mở công cụ', icon: ICONS.swap, desktop: true },
         { name: 'Giá và ăn xăng các xe', short: 'Giá xe máy', desc: `Bảng ${cars.length} mẫu xe, giá từng phiên bản, thông số.`, href: '/xe', cta: 'Xem bảng xe', icon: ICONS['chon-xe'] },
       ],
     },

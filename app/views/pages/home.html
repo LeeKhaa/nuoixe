@@ -18,7 +18,7 @@
       <div class="hm-panel__h"><h2 id="gia-xang">{{{icons.fuel}}}Giá xăng kỳ này</h2>{{#source}}<a class="hm-src" href="{{source}}" rel="noopener" target="_blank">Nguồn: Petrolimex ↗</a>{{/source}}</div>
       <div class="hm-fuel__b">
         <p class="hm-fuel__price"><strong>{{price}}</strong><span>đ/lít</span>{{#dir}}<span class="hm-delta hm-delta--{{dir}}"><span aria-hidden="true">{{arrow}}</span><span class="visually-hidden">{{word}}</span> {{diff}} đ</span>{{/dir}}</p>
-        <p class="hm-fuel__sub">{{product}} · {{region}}{{#prevPrice}} · so với kỳ trước ({{prevPrice}}){{/prevPrice}}{{#same}} · không đổi so với kỳ trước{{/same}}</p>
+        <p class="hm-fuel__sub">{{product}} · {{region}}{{#prevPrice}} · so với kỳ trước ({{prevPrice}}){{/prevPrice}}{{#same}} · không đổi so với kỳ trước{{/same}} · <a href="/gia-xang">Lịch sử giá →</a></p>
       </div>
       <dl class="hm-kv">
         <div><dt>Áp dụng từ</dt><dd>{{time}} · {{date}}</dd><dd class="hm-kv__note">{{weekday}}</dd></div>
@@ -49,7 +49,7 @@
           <tr><th scope="row"><b>Bảo hiểm TNDS bắt buộc</b><small>xe trên 50 cc, 1 năm, gồm VAT</small></th><td class="is-num">{{insurance}}</td><td class="is-num">{{insurance}}</td></tr>
         </tbody>
       </table></div>
-      <div class="hm-panel__f"><span>Chưa gồm chênh giá đại lý. Nguồn: {{#sources}}<a href="{{url}}" rel="noopener" target="_blank">{{name}}</a> {{/sources}}</span><a class="hm-link" href="/so-sanh-xe">Giá lăn bánh từng xe →</a></div>
+      <div class="hm-panel__f"><span>Chưa gồm chênh giá đại lý. Nguồn: {{#sources}}<a href="{{url}}" rel="noopener" target="_blank">{{name}}</a> {{/sources}}</span><a class="hm-link" href="/gia-lan-banh">Giá lăn bánh từng xe →</a></div>
     </section>
     {{/fees}}
 

@@ -46,3 +46,56 @@ test('khí thải: ngày bắt đầu theo nơi, hạn 18 tháng, mức theo nă
   for (const s of [...rules.sources, ...rules.citySources]) assert.ok(s.url.startsWith('https://') && s.accessed);
 });
 
+
+import { bill, chargeCost, monthKwh } from '../app/models/dien.model.js';
+import { transfer } from '../app/models/sangten.model.js';
+import { lineChart } from '../app/models/bieudo.js';
+import { fuelHistory } from '../app/controllers/thongtin.controller.js';
+import dien from '../data/dien.json' with { type: 'json' };
+import sangTen from '../data/phi-sang-ten.json' with { type: 'json' };
+import xeDien from '../data/xe-dien.json' with { type: 'json' };
+
+test('giá điện bậc thang: khớp ví dụ EVN (300 kWh = 708.400 đ chưa VAT)', () => {
+  assert.equal(bill(300, dien.tiers), 708400);
+  assert.equal(bill(100, dien.tiers), 190100);
+  assert.equal(bill(0, dien.tiers), 0);
+  assert.equal(bill(1000, dien.tiers), 190100 + 228900 + 578800 + 1036800 + 300 * 3844);
+});
+
+test('tiền sạc xe = phần tiền điện tăng thêm; vượt bậc thì chia đúng 2 bậc', () => {
+  const a = chargeCost(250, 24.4, dien);
+  assert.equal(Math.round(a.extra * 10), Math.round(24.4 * 2894 * 10));
+  assert.deepEqual([a.fromTier, a.toTier], [3, 3]);
+  const b = chargeCost(190, 24.4, dien);
+  assert.equal(Math.round(b.extra), Math.round(10 * 2289 + 14.4 * 2894));
+  assert.deepEqual([b.fromTier, b.toTier], [2, 3]);
+  assert.equal(Math.round(b.withVat), Math.round(b.extra * (1 + dien.vat)));
+  assert.equal(monthKwh(30, 31.24), 30 * 26 * 31.24 / 1000);
+  for (const m of xeDien.models) assert.ok(m.whkm > 0 && m.source.url.startsWith('https://') && m.source.accessed);
+  for (const s of [...dien.sources, dien.vatSource]) assert.ok(s.url.startsWith('https://') && s.accessed);
+});
+
+test('phí sang tên: 1% × giá mới × tỷ lệ còn lại + 35.000 (giữ biển) / 70.000 (đổi biển)', () => {
+  assert.deepEqual(sangTen.remain.levels.map((l) => l.rate), [0.9, 0.7, 0.5, 0.3, 0.2]);
+  const r = transfer(30000000, 2, 'keep', sangTen);
+  assert.equal(r.base, 15000000);
+  assert.equal(r.truocBa, 150000);
+  assert.equal(r.total, 185000);
+  assert.equal(transfer(30000000, 4, 'change', sangTen).total, 60000 + 70000);
+});
+
+test('biểu đồ đường: điểm cao nhất ở trên, nhiều kỳ chỉ ghi số ở cao, thấp, hiện tại', () => {
+  const c = lineChart([{ label: 'a', value: 19000 }, { label: 'b', value: 18000 }]);
+  assert.ok(c.points[0].cy < c.points[1].cy);
+  assert.match(c.path, /^M[\d.]+ [\d.]+ L/);
+  const many = lineChart(Array.from({ length: 20 }, (_, i) => ({ label: String(i), value: 18000 + (i % 5) * 100 })));
+  const shown = many.points.filter((p) => p.showValue);
+  assert.ok(shown.length <= 3 && many.points.at(-1).showValue);
+  assert.equal(lineChart([{ label: 'a', value: 1 }]).points.length, 1);
+});
+
+test('lịch sử giá xăng: thêm kỳ hiện tại nếu file lịch sử chưa có, mới nhất trước', () => {
+  const h = fuelHistory({ effective: '2026-12-10T15:00', price: 18000, priceRegion2: 18400, source: { url: 'u' } }, [{ effective: '2026-12-03T15:00', price: 18580 }]);
+  assert.deepEqual(h.map((i) => i.effective), ['2026-12-10T15:00', '2026-12-03T15:00']);
+  assert.equal(fuelHistory({ example: true }, [{ effective: 'x', price: 1 }]).length, 1);
+});

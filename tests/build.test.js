@@ -378,3 +378,19 @@ test('3 trang công cụ có kết quả dựng sẵn, nguồn; trang chủ và 
   assert.match(read('/xe/vision/index.html'), /href="\/gia-lan-banh\?xe=vision"/);
   for (const m of ['timxe.model.js', 'khithai.model.js']) assert.ok(fs.existsSync(new URL(`../dist/js/models/${m}`, import.meta.url)));
 });
+
+test('trang giá xăng, xe điện, phí sang tên: kết quả dựng sẵn, có nguồn; trang chủ dẫn tới', () => {
+  const gx = read('/gia-xang/index.html');
+  assert.match(gx, /class="gx-chart gx-chart--d"/);
+  assert.match(gx, /petrolimex\.com\.vn\/ndi\/thong-cao-bao-chi/);
+  const xd = read('/xe-dien-hay-xe-xang/index.html');
+  assert.match(xd, /data-r="save"[^>]*>[\d.]+\sđ</);
+  assert.match(xd, /yamaha-motor\.com\.vn\/xe\/neos/);
+  assert.match(xd, /cand\.vn/);
+  const st = read('/phi-sang-ten-xe/index.html');
+  assert.match(st, /data-r="total"[^>]*>[\d.]+\sđ</);
+  assert.match(st, /Thông tư 155\/2025\/TT-BTC/);
+  const home = read('/index.html');
+  for (const h of ['/gia-xang', '/xe-dien-hay-xe-xang', '/phi-sang-ten-xe']) assert.match(home, new RegExp(`href="${h}"`));
+  for (const m of ['dien.model.js', 'sangten.model.js']) assert.ok(fs.existsSync(new URL(`../dist/js/models/${m}`, import.meta.url)));
+});
