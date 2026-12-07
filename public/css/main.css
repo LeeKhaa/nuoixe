@@ -494,7 +494,8 @@ body.has-result-bar .chat-launcher { bottom: calc(76px + var(--space-3)); }
   /* Trang chủ */
   .hm-hero__text > .badge, .hm-hero__lead { display: none; }
   .hm-hero__in { padding-block: var(--space-5); }
-  .hm-hero__title { font-size: 28px; line-height: 36px; }
+  .hm-hero__title { font-size: min(26px, 6.6vw); line-height: 1.3; white-space: nowrap; }
+  .hm-hero__opt { display: none; }
   .hm-hero__text .btn-row { width: 100%; flex-wrap: nowrap; margin-top: 0; }
   .hm-hero__text .btn-row .btn { flex: 1 1 0; padding-inline: var(--space-3); font-size: 15px; }
   .hm-tools { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3); }
