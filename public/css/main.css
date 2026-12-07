@@ -76,6 +76,7 @@
   .hm-grid th, .hm-grid td { padding-inline: 12px; }
   .hm-panel__f { flex-direction: column; align-items: flex-start; }
   .hm-tl li { grid-template-columns: minmax(0, 1fr); gap: var(--space-2); }
+  .hm-tl__d { flex-direction: row; align-items: center; gap: var(--space-3); }
 }
 
 /* ---------- Trang công cụ ---------- */
