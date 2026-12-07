@@ -109,6 +109,23 @@ export function numbers() {
   set('tt.trieu', formatVND(1e6));
   set('tt.lai-moi-trieu12', formatVND(per(12)));
   set('tt.lai-moi-trieu24', formatVND(per(24)));
+  set('tt.lai-moi-trieu36', formatVND(per(36)));
+
+  // Kỳ hạn 12/24/36 tháng: cùng xe ví dụ, trả trước 30%, lãi giảm dần 1,5%/tháng
+  const red36 = plan({ ...base, months: 36, ratePct: 1.5 });
+  const abFuel = fuel(30, ab.fuel.l100).total + bhThang;
+  for (const [k, p] of [['12', red], ['24', red24], ['36', red36]]) {
+    set(`ky${k}.tra-thang`, formatVND(p.monthly));
+    set(`ky${k}.tong-lai`, formatVND(p.interest));
+    set(`ky${k}.tong-tra`, formatVND(p.totalPaid));
+    set(`ky${k}.ra-thang`, formatVND(p.monthly + abFuel));
+  }
+  set('ky.nhe-12-24', formatVND(red.monthly - red24.monthly));
+  set('ky.them-lai-12-24', formatVND(red24.interest - red.interest));
+  set('ky.nhe-24-36', formatVND(red24.monthly - red36.monthly));
+  set('ky.them-lai-24-36', formatVND(red36.interest - red24.interest));
+  set('ky.lai-24-gap-12', `${formatSo(red24.interest / red.interest, 1)} lần`);
+  set('ky.nuoi30', formatVND(abFuel));
 
   // Tiền xăng
   const f25 = fuel(25, 2.0);
