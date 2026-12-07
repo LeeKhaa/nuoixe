@@ -43,7 +43,7 @@ function feesBlock() {
     insurance: formatVND(fees.baoHiem.fee), tierText,
     // Mỗi bậc biển số một dòng: Hà Nội, TP.HCM theo giá xe; tỉnh khác một mức
     plates: kv1.tiers.map((t, i) => ({
-      label: t.upTo ? `${i ? `từ trên ${formatTr(kv1.tiers[i - 1].upTo)} đến ` : 'đến '}${formatTr(t.upTo)} triệu` : `trên ${formatTr(kv1.tiers[i - 1].upTo)} triệu`,
+      label: t.upTo ? `${i ? `${formatTr(kv1.tiers[i - 1].upTo)}–` : 'đến '}${formatTr(t.upTo)} triệu` : `trên ${formatTr(kv1.tiers[i - 1].upTo)} triệu`,
       fee1: formatVND(t.fee), fee2: formatVND(kv2.tiers[0].fee),
     })),
     sources: [fees.truocBa.source, fees.bienSo.source, fees.baoHiem.source],

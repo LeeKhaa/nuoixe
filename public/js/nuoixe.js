@@ -125,3 +125,19 @@
   show();
   setInterval(show, 60000); // qua nửa đêm thì tự đổi ngày
 })();
+
+/* Menu trên điện thoại: nút ☰ mở/đóng danh sách trang */
+(function () {
+  var btn = document.querySelector('.site-header__menu');
+  var nav = document.getElementById('site-nav');
+  if (!btn || !nav) return;
+  function set(open) {
+    nav.classList.toggle('is-open', open);
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.setAttribute('aria-label', open ? 'Đóng menu' : 'Mở menu');
+  }
+  btn.addEventListener('click', function () { set(btn.getAttribute('aria-expanded') !== 'true'); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && nav.classList.contains('is-open')) { set(false); btn.focus(); } });
+  document.addEventListener('click', function (e) { if (nav.classList.contains('is-open') && !nav.contains(e.target) && !btn.contains(e.target)) set(false); });
+  addEventListener('resize', function () { if (innerWidth > 899) set(false); });
+})();

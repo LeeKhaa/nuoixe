@@ -229,6 +229,12 @@ img, svg { display: block; max-width: 100%; }
   .site-header__inner { height: 56px; }
   .site-nav, .site-header__cta { display: none; }
   .site-header__menu { display: grid; }
+  .site-header__menu .i-close, .site-header__menu[aria-expanded="true"] .i-open { display: none; }
+  .site-header__menu[aria-expanded="true"] .i-close { display: block; }
+  /* Menu điện thoại: thả xuống dưới đầu trang */
+  .site-nav.is-open { display: flex; flex-direction: column; align-items: stretch; gap: 0; position: absolute; top: 100%; left: 0; right: 0; margin: 0; padding: var(--space-2) var(--gutter) var(--space-3); background: var(--bg); border-bottom: 1px solid var(--line); box-shadow: var(--shadow-sm); }
+  .site-nav.is-open .site-nav__link { min-height: var(--touch-min); padding: 0 var(--space-3); font-size: 16px; border-radius: var(--radius-sm); }
+  .site-nav.is-open .site-nav__link[aria-current="page"] { box-shadow: inset 3px 0 0 var(--primary); background: var(--primary-soft); color: var(--on-primary-soft); }
 }
 
 /* ---------- SiteFooter ---------- */

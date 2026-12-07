@@ -486,3 +486,32 @@ body.has-result-bar .chat-launcher { bottom: calc(76px + var(--space-3)); }
   .tg-out .cp-col, .tg-out td { min-width: 140px; }
   .tg-filler { display: none; }
 }
+
+/* ---------- Điện thoại (≤ 599px): bớt chữ phụ, giữ số liệu và đường đi chính ---------- */
+@media (max-width: 599px) {
+  /* Trang chủ */
+  .hm-hero__text > .badge, .hm-hero__lead { display: none; }
+  .hm-hero__in { padding-block: var(--space-5); }
+  .hm-hero__title { font-size: 28px; line-height: 36px; }
+  .hm-hero__text .btn-row { width: 100%; flex-wrap: nowrap; margin-top: 0; }
+  .hm-hero__text .btn-row .btn { flex: 1 1 0; padding-inline: var(--space-3); font-size: 15px; }
+  .hm-tools { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3); }
+  .hm-tool { padding: 14px; gap: 8px; }
+  .hm-tool__desc, .hm-tool__cta { display: none; }
+  .hm-grid th small { display: none; }
+  .hm-panel__h .hm-muted { display: none; }
+  /* Bảng xe: chỉ giữ tên, giá, ăn xăng (lọc loại xe đã có ở nút phía trên) */
+  .xe-page .table th:nth-child(2), .xe-page .table td:nth-child(2),
+  .xe-page .table th:nth-child(5), .xe-page .table td:nth-child(5),
+  .xe-page .table th:nth-child(6), .xe-page .table td:nth-child(6) { display: none; }
+  .xe-page .table th { white-space: normal; }
+  .xe-page .table td, .xe-page .table tbody th { font-size: 14px; padding-inline: var(--space-2); }
+  .hm-grid th, .hm-grid td { padding: 9px 10px; font-size: 14px; }
+  .hm-grid thead th { font-size: 11px; white-space: normal; }
+  /* Chân trang: menu ☰ đã có các trang chính, chỉ giữ thông tin pháp lý */
+  .site-footer { margin-top: var(--space-6); padding-block: var(--space-5); font-size: 13px; }
+  .site-footer__grid { grid-template-columns: minmax(0, 1fr); gap: var(--space-3); }
+  .site-footer__grid > div p, .site-footer__grid > nav:not(:last-child), .site-footer__grid h2 { display: none; }
+  .site-footer__grid ul { flex-direction: row; flex-wrap: wrap; gap: var(--space-2) var(--space-4); }
+  .site-footer__legal { margin-top: var(--space-4); padding-top: var(--space-3); flex-direction: column; gap: var(--space-1); }
+}
