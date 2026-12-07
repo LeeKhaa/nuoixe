@@ -551,17 +551,13 @@ body.has-result-bar .chat-launcher { bottom: calc(76px + var(--space-3)); }
   .hm-fuel .hm-kv { display: none; }
 }
 
-/* Điện thoại: 4 công cụ ngay dưới tiêu đề, thay 2 nút và khung "Công cụ" */
+/* Điện thoại: đủ công cụ ngay dưới tiêu đề (3 cột, biểu tượng trên, tên dưới), thay khung "Công cụ" */
 @media (max-width: 599px) {
-  .hm-hero__text .btn-row, .hm-tools-sec { display: none; }
-  .hm-quick { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3); width: 100%; }
-  .hm-quick a { display: flex; align-items: center; gap: 10px; min-height: 56px; padding: 10px 12px; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--bg); color: var(--ink); font-size: 15px; font-weight: 700; line-height: 20px; text-decoration: none; white-space: nowrap; }
+  .hm-tools-sec { display: none; }
+  .hm-quick { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-2); width: 100%; }
+  .hm-quick a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; min-height: 84px; padding: 10px 6px; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--bg); color: var(--ink); font-size: 13px; font-weight: 700; line-height: 17px; text-align: center; text-decoration: none; }
   .hm-quick a:active { border-color: var(--primary); }
   .hm-quick .hm-ic { width: 32px; height: 32px; flex: none; }
-}
-@media (max-width: 374px) {
-  .hm-quick a { justify-content: center; }
-  .hm-quick .hm-ic { display: none; }
 }
 
 /* ---------- Điện thoại: thanh tab dưới, nút trợ lý trên thanh đầu, bảng không tràn ---------- */
