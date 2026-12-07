@@ -738,12 +738,17 @@ body.has-result-bar .chat-launcher { bottom: calc(76px + var(--space-3)); }
   .hm-panel__h:has(.hm-panel__more) h2 { flex: 1 1 100%; }
   .hm-panel__more { font-size: 14px; }
 }
-/* Thẻ công cụ trang chủ: icon và tên cùng 1 hàng */
-.hm-tool { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; column-gap: 12px; row-gap: 8px; }
-.hm-tool > .hm-ic { grid-row: 1; }
-.hm-tool > b { grid-row: 1; line-height: 22px; }
-.hm-tool__desc, .hm-tool__cta { grid-column: 1 / -1; }
-.hm-tool__cta { align-self: end; }
+/* Thẻ công cụ trang chủ: 1 hàng gọn: icon, tên + mô tả ngắn, mũi tên (cả thẻ là link) */
+.hm-tools { gap: var(--space-3); }
+.hm-tool { flex-direction: row; align-items: center; gap: 12px; padding: 12px 14px; min-width: 0; }
+.hm-tool > .hm-ic { width: 32px; height: 32px; flex: none; }
+.hm-tool > .hm-ic svg { width: 18px; height: 18px; }
+.hm-tool__x { display: flex; flex-direction: column; flex: 1 1 auto; min-width: 0; }
+.hm-tool b { font-size: 15px; line-height: 20px; }
+.hm-tool__desc { font-size: 13px; line-height: 18px; }
+.hm-tool b, .hm-tool__desc { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.hm-tool > svg { width: 16px; height: 16px; flex: none; color: var(--muted); }
+.hm-tool:hover > svg { color: var(--primary); }
 
 /* ---------- Giá xăng (biểu đồ đường), xe điện, sang tên ---------- */
 .gx-chart { display: block; width: 100%; height: auto; padding: 8px 12px 0; }
