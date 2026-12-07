@@ -76,7 +76,7 @@
   .hm-grid th, .hm-grid td { padding-inline: 12px; }
   .hm-panel__f { flex-direction: column; align-items: flex-start; }
   .hm-tl li { grid-template-columns: minmax(0, 1fr); gap: var(--space-2); }
-  .hm-tl__d { flex-direction: row; align-items: center; gap: var(--space-3); }
+  .hm-tl__d { flex-direction: row; align-items: center; justify-content: space-between; gap: var(--space-3); }
 }
 
 /* ---------- Trang công cụ ---------- */
@@ -544,6 +544,5 @@ body.has-result-bar .chat-launcher { bottom: calc(76px + var(--space-3)); }
   .xe-list__tools .chips__sep { margin-inline: var(--space-1); }
   .xe-list__sort { display: flex; align-items: center; gap: var(--space-3); }
   .xe-list__sort .select { flex: 1 1 auto; min-height: 40px; font-size: 15px; }
-  .xe-page__head .btn-row { display: none; }
   .hm-fuel .hm-kv { display: none; }
 }
