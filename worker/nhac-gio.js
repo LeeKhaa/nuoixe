@@ -1,5 +1,5 @@
 // Nhắc giờ dự phòng cho GitHub Actions: lịch "schedule" của GitHub hay trễ, có hôm bỏ hẳn.
-// Cloudflare chạy hàm này mỗi giờ (phút 50, xem "triggers" trong wrangler.jsonc). Việc nào đã quá giờ hẹn ~1 tiếng
+// Cloudflare chạy hàm này mỗi giờ (phút 50, Cron Trigger đặt trong trang Cloudflare, xem wrangler.jsonc). Việc nào đã quá giờ hẹn ~1 tiếng
 // mà GitHub chưa chạy lần nào (kể cả đang chạy) thì bấm chạy (workflow_dispatch). Đã chạy rồi thì thôi → không chạy 2 lần.
 // Cần secret GH_TOKEN (Cloudflare → Worker nuoixe → Settings → Variables and Secrets):
 // token GitHub loại fine-grained, chỉ repo nuoixe, quyền Actions: Read and write. Không có token thì bỏ qua.

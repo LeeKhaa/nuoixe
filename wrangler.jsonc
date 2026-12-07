@@ -9,9 +9,8 @@
   // Cho Cloudflare chạy /api ở nơi gần máy chủ AI hơn (Gemini không nhận yêu cầu từ một số vùng, vd. Hồng Kông)
   "placement": { "mode": "smart" },
   "compatibility_date": "2026-12-01",
-  // Mỗi giờ phút 50: kiểm tra việc tự động trên GitHub đã chạy đúng giờ chưa, chưa thì bấm chạy (worker/nhac-gio.js).
-  // Cần secret GH_TOKEN đặt trong Cloudflare, không ghi ở đây.
-  "triggers": { "crons": ["50 * * * *"] },
+  // Nhắc giờ GitHub (worker/nhac-gio.js): lịch chạy "50 * * * *" đặt trong Cloudflare → Worker nuoixe → Settings →
+  // Trigger events → Cron Triggers (ghi ở đây thì bản dựng Workers Builds bị lỗi). Cần secret GH_TOKEN.
   "vars": {
     "GEMINI_MODEL": "gemini-flash-lite-latest",
     "GROQ_MODEL": "openai/gpt-oss-20b",
