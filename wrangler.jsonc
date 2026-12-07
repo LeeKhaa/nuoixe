@@ -1,6 +1,6 @@
 // Cấu hình Cloudflare Workers: web tĩnh trong dist (npm run build) + /api/* chạy worker/index.js (trợ lý).
 // Khóa AI KHÔNG ghi ở đây: đặt trong Cloudflare → Worker nuoixe → Settings → Variables and Secrets
-// (GEMINI_API_KEY, GROQ_API_KEY, tùy chọn TURNSTILE_SECRET).
+// (GEMINI_API_KEY, GROQ_API_KEY, tùy chọn TURNSTILE_SECRET, GH_TOKEN cho nhắc giờ GitHub).
 {
   "name": "nuoixe",
   "main": "worker/index.js",
@@ -9,6 +9,9 @@
   // Cho Cloudflare chạy /api ở nơi gần máy chủ AI hơn (Gemini không nhận yêu cầu từ một số vùng, vd. Hồng Kông)
   "placement": { "mode": "smart" },
   "compatibility_date": "2026-12-01",
+  // Mỗi giờ phút 50: kiểm tra việc tự động trên GitHub đã chạy đúng giờ chưa, chưa thì bấm chạy (worker/nhac-gio.js).
+  // Cần secret GH_TOKEN đặt trong Cloudflare, không ghi ở đây.
+  "triggers": { "crons": ["50 * * * *"] },
   "vars": {
     "GEMINI_MODEL": "gemini-flash-lite-latest",
     "GROQ_MODEL": "openai/gpt-oss-20b",
