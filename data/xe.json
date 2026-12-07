@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "note": "Số hãng công bố. Đơn vị: giá (đồng), ăn xăng (lít/100 km), bình xăng (lít), dung tích (cc). null = chưa có nguồn, không đoán. verified=false: đã tra qua kết quả tìm kiếm, chưa mở trang gốc đối chiếu. specs: thông số kỹ thuật lấy từ trang sản phẩm chính thức của hãng (specs.source); null = hãng không công bố, không đoán. Công suất lưu kW như hãng ghi.",
   "models": [
     {
@@ -23,7 +23,7 @@
         {
           "name": "Honda Việt Nam – trang sản phẩm",
           "url": "https://www.honda.com.vn/xe-may/san-pham/wave-alpha-110?category=1",
-          "accessed": "2026-12-06"
+          "accessed": "2026-12-07"
         }
       ],
       "verified": true,
@@ -81,7 +81,7 @@
         {
           "name": "Honda Việt Nam – trang sản phẩm",
           "url": "https://www.honda.com.vn/xe-may/san-pham/vision?category=2",
-          "accessed": "2026-12-06"
+          "accessed": "2026-12-07"
         }
       ],
       "verified": true,
@@ -149,7 +149,7 @@
         {
           "name": "Honda Việt Nam – trang sản phẩm",
           "url": "https://www.honda.com.vn/xe-may/san-pham/lead-abs?category=2",
-          "accessed": "2026-12-06"
+          "accessed": "2026-12-07"
         },
         {
           "name": "Honda Việt Nam – tin ra mắt 2026",
@@ -224,7 +224,7 @@
         {
           "name": "Honda Việt Nam – trang sản phẩm",
           "url": "https://www.honda.com.vn/xe-may/san-pham/air-blade-160125?category=2",
-          "accessed": "2026-12-06"
+          "accessed": "2026-12-07"
         },
         {
           "name": "Honda Việt Nam – tin ra mắt 2026",
@@ -304,7 +304,7 @@
         {
           "name": "Honda Việt Nam – trang sản phẩm",
           "url": "https://www.honda.com.vn/xe-may/san-pham/air-blade-160125?category=2",
-          "accessed": "2026-12-06"
+          "accessed": "2026-12-07"
         },
         {
           "name": "Honda Việt Nam – tin ra mắt 2026",
@@ -364,7 +364,7 @@
         {
           "name": "Honda Việt Nam – trang sản phẩm",
           "url": "https://www.honda.com.vn/xe-may/san-pham/vario-160?category=2",
-          "accessed": "2026-12-06"
+          "accessed": "2026-12-07"
         },
         {
           "name": "RideApart – Honda Vario 160 ra mắt (động cơ 156,9 cc)",
@@ -435,7 +435,7 @@
         {
           "name": "Honda Việt Nam – trang sản phẩm",
           "url": "https://www.honda.com.vn/xe-may/san-pham/sh-mode-125?category=2",
-          "accessed": "2026-12-06"
+          "accessed": "2026-12-07"
         }
       ],
       "verified": true,
@@ -522,7 +522,7 @@
         {
           "name": "Honda Việt Nam – trang sản phẩm",
           "url": "https://www.honda.com.vn/xe-may/san-pham/winner-r?category=3",
-          "accessed": "2026-12-06"
+          "accessed": "2026-12-07"
         },
         {
           "name": "VnExpress – Honda Winner R thế hệ mới",
@@ -651,7 +651,7 @@
         {
           "name": "Yamaha Motor Việt Nam – trang sản phẩm",
           "url": "https://yamaha-motor.com.vn/xe/exciter-155-vva-phien-ban-gioi-han-moi-bnv5/",
-          "accessed": "2026-12-06"
+          "accessed": "2026-12-07"
         }
       ],
       "verified": true,
@@ -731,7 +731,7 @@
         {
           "name": "Yamaha Motor Việt Nam – trang sản phẩm",
           "url": "https://yamaha-motor.com.vn/xe/nvx-155-phien-ban-gp-2025-d111-2/",
-          "accessed": "2026-12-06"
+          "accessed": "2026-12-07"
         }
       ],
       "verified": true,
@@ -810,7 +810,7 @@
         {
           "name": "Yamaha Motor Việt Nam – trang sản phẩm",
           "url": "https://yamaha-motor.com.vn/xe/janus-phien-ban-dac-biet-mau-moi-2025-bj7x-2/",
-          "accessed": "2026-12-06"
+          "accessed": "2026-12-07"
         }
       ],
       "verified": true,
@@ -883,7 +883,7 @@
         {
           "name": "Honda Việt Nam – trang sản phẩm",
           "url": "https://www.honda.com.vn/xe-may/san-pham/vario-125?category=2",
-          "accessed": "2026-12-06"
+          "accessed": "2026-12-07"
         }
       ],
       "verified": true,
@@ -947,7 +947,7 @@
         {
           "name": "Honda Việt Nam – trang sản phẩm",
           "url": "https://www.honda.com.vn/xe-may/san-pham/sh-160i125i?category=2",
-          "accessed": "2026-12-06"
+          "accessed": "2026-12-07"
         }
       ],
       "verified": true,
@@ -1015,7 +1015,7 @@
         {
           "name": "Honda Việt Nam – trang sản phẩm",
           "url": "https://www.honda.com.vn/xe-may/san-pham/super-cub-c125?category=1",
-          "accessed": "2026-12-06"
+          "accessed": "2026-12-07"
         }
       ],
       "verified": true,
@@ -1071,13 +1071,13 @@
         {
           "name": "Honda Việt Nam – trang sản phẩm",
           "url": "https://www.honda.com.vn/xe-may/san-pham/ct125?category=1",
-          "accessed": "2026-12-06"
+          "accessed": "2026-12-07"
         }
       ],
       "verified": true,
       "versions": [
         {
-          "name": "Ct125",
+          "name": "Tiêu chuẩn",
           "price": 85997455
         }
       ],
@@ -1127,7 +1127,7 @@
         {
           "name": "Honda Việt Nam – trang sản phẩm",
           "url": "https://www.honda.com.vn/xe-may/san-pham/future-125-fi?category=1",
-          "accessed": "2026-12-06"
+          "accessed": "2026-12-07"
         }
       ],
       "verified": true,
@@ -1187,7 +1187,7 @@
         {
           "name": "Honda Việt Nam – trang sản phẩm",
           "url": "https://www.honda.com.vn/xe-may/san-pham/wave-alpha-phien-ban-co-dien?category=1",
-          "accessed": "2026-12-06"
+          "accessed": "2026-12-07"
         }
       ],
       "verified": true,
@@ -1239,7 +1239,7 @@
         {
           "name": "Honda Việt Nam – trang sản phẩm",
           "url": "https://www.honda.com.vn/xe-may/san-pham/blade?category=1",
-          "accessed": "2026-12-06"
+          "accessed": "2026-12-07"
         }
       ],
       "verified": true,
@@ -1299,7 +1299,7 @@
         {
           "name": "Honda Việt Nam – trang sản phẩm",
           "url": "https://www.honda.com.vn/xe-may/san-pham/wave-rsx?category=1",
-          "accessed": "2026-12-06"
+          "accessed": "2026-12-07"
         }
       ],
       "verified": true,
@@ -1359,7 +1359,7 @@
         {
           "name": "Honda Việt Nam – trang sản phẩm",
           "url": "https://www.honda.com.vn/xe-may/san-pham/cbr150r?category=3",
-          "accessed": "2026-12-06"
+          "accessed": "2026-12-07"
         }
       ],
       "verified": true,
@@ -1423,7 +1423,7 @@
         {
           "name": "Yamaha Motor Việt Nam – trang sản phẩm",
           "url": "https://yamaha-motor.com.vn/xe/gear-125-hybrid-phien-ban-cao-cap-df94/",
-          "accessed": "2026-12-06"
+          "accessed": "2026-12-07"
         }
       ],
       "verified": true,
@@ -1485,7 +1485,7 @@
         {
           "name": "Yamaha Motor Việt Nam – trang sản phẩm",
           "url": "https://yamaha-motor.com.vn/xe/nmax-phien-ban-tech-max-dc21/",
-          "accessed": "2026-12-06"
+          "accessed": "2026-12-07"
         }
       ],
       "verified": true,
@@ -1551,7 +1551,7 @@
         {
           "name": "Yamaha Motor Việt Nam – trang sản phẩm",
           "url": "https://yamaha-motor.com.vn/xe/lexi-155-vva-abs-phien-ban-cao-cap-moi-bvy4/",
-          "accessed": "2026-12-06"
+          "accessed": "2026-12-07"
         }
       ],
       "verified": true,
@@ -1582,8 +1582,7 @@
         },
         "seatHeight": 768,
         "trunk": {
-          "litres": 25,
-          "note": "lên tới 25 lít"
+          "litres": 25
         },
         "brake": {
           "text": "Đĩa trước, tang trống sau, ABS",
@@ -1618,7 +1617,7 @@
         {
           "name": "Yamaha Motor Việt Nam – trang sản phẩm",
           "url": "https://yamaha-motor.com.vn/xe/grande-phien-ban-tieu-chuan-mau-moi-nhat-2025-bjjd/",
-          "accessed": "2026-12-06"
+          "accessed": "2026-12-07"
         }
       ],
       "verified": true,
@@ -1688,7 +1687,7 @@
         {
           "name": "Yamaha Motor Việt Nam – trang sản phẩm",
           "url": "https://yamaha-motor.com.vn/xe/freego-s-abs-phien-ban-dac-biet-mau-moi-b4uc/",
-          "accessed": "2026-12-06"
+          "accessed": "2026-12-07"
         }
       ],
       "verified": true,
@@ -1754,7 +1753,7 @@
         {
           "name": "Yamaha Motor Việt Nam – trang sản phẩm",
           "url": "https://yamaha-motor.com.vn/xe/latte-phien-ban-tieu-chuan-mau-moi-2025-b0r7/",
-          "accessed": "2026-12-06"
+          "accessed": "2026-12-07"
         }
       ],
       "verified": true,
@@ -1820,7 +1819,7 @@
         {
           "name": "Yamaha Motor Việt Nam – trang sản phẩm",
           "url": "https://yamaha-motor.com.vn/xe/jupiter-finn-phien-ban-cao-cap-mau-moi-bpc6/",
-          "accessed": "2026-12-06"
+          "accessed": "2026-12-07"
         }
       ],
       "verified": true,
@@ -1854,7 +1853,11 @@
           "text": "Đĩa trước, tang trống sau, không ABS",
           "abs": "khong"
         },
-        "source": "https://yamaha-motor.com.vn/xe/jupiter-finn-phien-ban-cao-cap-mau-moi-bpc6/"
+        "source": "https://yamaha-motor.com.vn/xe/jupiter-finn-phien-ban-cao-cap-mau-moi-bpc6/",
+        "trunk": {
+          "litres": 25,
+          "note": "lên tới 25 lít"
+        }
       },
       "official": {
         "key": "jupiter-finn",
@@ -1883,7 +1886,7 @@
         {
           "name": "Yamaha Motor Việt Nam – trang sản phẩm",
           "url": "https://yamaha-motor.com.vn/xe/sirius-rc-phien-ban-vanh-duc-mau-moi-2025-bgyf-g/",
-          "accessed": "2026-12-06"
+          "accessed": "2026-12-07"
         }
       ],
       "verified": true,
@@ -1922,7 +1925,11 @@
           "text": "Tang trống trước, tang trống sau, không ABS",
           "abs": "khong"
         },
-        "source": "https://yamaha-motor.com.vn/xe/sirius-rc-phien-ban-vanh-duc-mau-moi-2025-bgyf-g/"
+        "source": "https://yamaha-motor.com.vn/xe/sirius-rc-phien-ban-vanh-duc-mau-moi-2025-bgyf-g/",
+        "trunk": {
+          "litres": 25,
+          "note": "lên tới 25 lít"
+        }
       },
       "official": {
         "key": "sirius",
@@ -1951,7 +1958,7 @@
         {
           "name": "Yamaha Motor Việt Nam – trang sản phẩm",
           "url": "https://yamaha-motor.com.vn/xe/sirius-fi-phien-ban-phanh-co-mau-moi-2025-bsaf/",
-          "accessed": "2026-12-06"
+          "accessed": "2026-12-07"
         }
       ],
       "verified": true,
@@ -2019,7 +2026,7 @@
         {
           "name": "Yamaha Motor Việt Nam – trang sản phẩm",
           "url": "https://yamaha-motor.com.vn/xe/yzf-r15m-hoan-toan-moi-bnd2/",
-          "accessed": "2026-12-06"
+          "accessed": "2026-12-07"
         }
       ],
       "verified": true,
