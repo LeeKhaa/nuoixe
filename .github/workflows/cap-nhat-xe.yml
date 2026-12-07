@@ -1,9 +1,9 @@
-# Cập nhật giá niêm yết từng phiên bản + thông số xe từ trang chính thức Honda / Yamaha Việt Nam, mỗi ngày.
+# Cập nhật giá niêm yết từng phiên bản + thông số xe từ trang chính thức Honda / Yamaha Việt Nam, mỗi tuần 1 lần (thứ Hai).
 # Giá đổi (đã qua kiểm tra) → ghi data/xe.json → Cloudflare build lại. Bất thường → giữ số cũ, mở Issue.
 name: Cập nhật giá xe
 on:
   schedule:
-    - cron: '41 1 * * *' # 8:41 sáng giờ Việt Nam
+    - cron: '41 1 * * 1' # 8:41 sáng thứ Hai giờ Việt Nam (1 tuần 1 lần)
   workflow_dispatch:
     inputs:
       do_thu:

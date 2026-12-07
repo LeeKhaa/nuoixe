@@ -12,10 +12,10 @@ test('nhắc giờ: giờ hẹn khớp cron trong .github/workflows', () => {
   }
 });
 
-test('nhắc giờ: lần 01:50 xét việc hẹn giờ 00; thứ Hai 02:50 có viết nháp, thứ Ba không', () => {
+test('nhắc giờ: lần 01:50 xét việc hẹn giờ 00; thứ Hai 02:50 có viết nháp và giá xe, thứ Ba không có', () => {
   assert.deepEqual(dueJobs(new Date('2026-12-07T01:50:00Z')).map((j) => j.since), ['2026-12-07T00:23:00Z']);
   assert.deepEqual(dueJobs(new Date('2026-12-07T02:50:00Z')).map((j) => j.file), ['viet-nhap.yml', 'cap-nhat-xe.yml']);
-  assert.deepEqual(dueJobs(new Date('2026-12-08T02:50:00Z')).map((j) => j.file), ['cap-nhat-xe.yml']);
+  assert.deepEqual(dueJobs(new Date('2026-12-08T02:50:00Z')), []);
   assert.deepEqual(dueJobs(new Date('2026-12-07T05:50:00Z')), []);
 });
 
