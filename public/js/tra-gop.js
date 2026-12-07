@@ -19,6 +19,7 @@ const outTable = $('#tg-out');
 
 // Mỗi gói: chữ trong các ô { name, method, down, downUnit, months, rate, rateUnit, insurance, processing, collection }
 let plans = [];
+let show = 0; // gói đang xem trên điện thoại (mỗi lần 1 cột)
 const fromDefaults = (d) => ({
   name: d.name || '', method: d.method,
   ...Object.fromEntries(planFields.flatMap((f) => [[f.id, toInput(d[f.id] ?? NaN)], ...(f.units ? [[f.id + 'Unit', d[f.id + 'Unit']]] : [])])),
@@ -126,12 +127,14 @@ function addPlan() {
   const prev = plans[plans.length - 1];
   // Gói mới chép sẵn trả trước và kỳ hạn của gói trước, các ô khác để trống
   plans.push({ ...fromDefaults({ method: 'giam-dan', downUnit: prev.downUnit, rateUnit: 'thang' }), down: prev.down, months: prev.months });
+  show = plans.length - 1;
   rebuild();
   el(`ten${suffix(plans.length - 1)}`).focus();
 }
 
 function removePlan(i) {
   plans.splice(i, 1);
+  show = Math.min(show, plans.length - 1);
   rebuild();
   ($('#tg-add') || el(`ten${suffix(Math.min(i, plans.length - 1))}`)).focus();
 }
@@ -234,7 +237,9 @@ function update() {
   const read = plans.map((v, i) => readPlan(i, price));
   const ps = read.map((r) => (price !== null && r.ok ? plan(toPlanInput(price, r.v)) : null));
   out('error').hidden = ps.every(Boolean);
-  fillOutput(planTable(ps, plans.map((v, i) => labelOf(i))));
+  const table = planTable(ps, plans.map((v, i) => labelOf(i)));
+  fillOutput(table);
+  renderTabs(table.head.findIndex((h) => h.best));
   const verdictText = ps.every(Boolean) ? verdict(ps, read.map((r) => r.v)) : '';
   out('verdict').textContent = verdictText;
   out('verdict').hidden = !verdictText;
@@ -249,6 +254,26 @@ function update() {
   out('why-wrap').hidden = !ps.some(Boolean);
   ps.forEach((p, i) => fillSchedule(i, p, p ? read[i].v.collection || 0 : 0));
   save();
+}
+
+// Điện thoại: hàng nút Gói A | Gói B | Gói C, chỉ hiện cột của gói đang chọn
+function renderTabs(best) {
+  form.dataset.show = String(show);
+  for (const box of $$('.tg-tabs')) {
+    const btns = plans.map((v, i) => {
+      const b = mk('button', { type: 'button', className: 'tg-tab' }, `Gói ${LETTERS[i]}`);
+      if (i === best && plans.length > 1) b.append(mk('span', { className: 'tg-tab__best', textContent: 'Rẻ nhất' }));
+      b.setAttribute('aria-pressed', String(i === show));
+      b.addEventListener('click', () => { show = i; renderTabs(best); });
+      return b;
+    });
+    if (plans.length < MAX_PLANS) {
+      const add = mk('button', { type: 'button', className: 'tg-tab tg-tab--add', textContent: '+ Thêm gói' });
+      add.addEventListener('click', addPlan);
+      btns.push(add);
+    }
+    box.replaceChildren(...btns);
+  }
 }
 
 function rebuild() { buildInputs(); buildOutput(); update(); }

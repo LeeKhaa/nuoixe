@@ -11,10 +11,12 @@
       <div class="cp-grid">
         {{#fieldsDi}}{{> partials/field}}{{/fieldsDi}}
       </div>
-      <p class="cp-label">Chi phí khác <span>(không bắt buộc, để trống là 0)</span></p>
-      <div class="cp-grid">
-        {{#fieldsKhac}}{{> partials/field}}{{/fieldsKhac}}
-      </div>
+      <details class="cp-more" open data-mobile-collapse>
+        <summary class="cp-label">Chi phí khác <span>(không bắt buộc, để trống là 0)</span></summary>
+        <div class="cp-grid">
+          {{#fieldsKhac}}{{> partials/field}}{{/fieldsKhac}}
+        </div>
+      </details>
     </section>
 
     <section class="cp-sec" aria-labelledby="cp-2">

@@ -64,7 +64,8 @@
 /* Thanh kết quả dính cuối màn hình (điện thoại): hiện số ở các phần tử [data-bar-item] khi khung #ket-qua khuất. */
 (function () {
   var result = document.getElementById('ket-qua');
-  if (!result || !document.querySelector('[data-bar-item]') || !window.IntersectionObserver) return;
+  var ROWS = '#ket-qua tr.cp-total, #ket-qua tr.tg-big';
+  if (!result || !document.querySelector('[data-bar-item], ' + ROWS) || !window.IntersectionObserver) return;
   var mq = window.matchMedia('(max-width: 899px)');
   var bar = document.createElement('div');
   bar.className = 'result-bar';
@@ -83,6 +84,19 @@
       var l = it.querySelector('[data-bar-label]'), v = it.querySelector('[data-bar-value]');
       if (v) parts.push([l ? l.textContent.trim() : '', v.textContent.replace(/\s+/g, ' ').trim()]);
     });
+    // Bảng so (Chi phí, Trả góp): lấy hàng tổng, nhãn là tên cột (xe hoặc gói)
+    if (!parts.length) {
+      var row = document.querySelector(ROWS);
+      var head = row && row.closest('table').tHead && row.closest('table').tHead.rows[0];
+      if (row && head) Array.prototype.forEach.call(row.cells, function (td, i) {
+        if (!i || td.tagName !== 'TD' || td.classList.contains('tg-filler') || td.classList.contains('tg-addcol')) return;
+        var v = (td.querySelector('.cp-v') || td).textContent.replace(/\s+/g, ' ').trim();
+        var th = head.cells[i]; if (!th || !v) return;
+        var n = th.querySelector('.cp-name'); var name = n ? n.textContent : (th.firstChild ? th.firstChild.textContent : '');
+        parts.push([name.trim(), v]);
+      });
+      parts = parts.slice(0, 3);
+    }
     // 2 gói: bỏ chữ "đ" ở số cho vừa màn hình hẹp, ghi đơn vị ở nhãn
     if (parts.length > 1) parts = parts.map(function (p) { return /\sđ$/.test(p[1]) ? [p[0] + ' · đ/tháng', p[1].replace(/\sđ$/, '')] : p; });
     items.replaceChildren.apply(items, parts.map(function (p) {
@@ -140,4 +154,33 @@
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && nav.classList.contains('is-open')) { set(false); btn.focus(); } });
   document.addEventListener('click', function (e) { if (nav.classList.contains('is-open') && !nav.contains(e.target) && !btn.contains(e.target)) set(false); });
   addEventListener('resize', function () { if (innerWidth > 899) set(false); });
+})();
+
+// Điện thoại: khung "thêm" (như Chi phí khác) đóng sẵn, trừ khi đã có số người dùng nhập
+(function () {
+  if (!window.matchMedia('(max-width: 599px)').matches) return;
+  window.addEventListener('load', function () {
+    document.querySelectorAll('details[data-mobile-collapse]').forEach(function (d) {
+      var filled = Array.prototype.some.call(d.querySelectorAll('input'), function (i) { return i.value.trim() !== ''; });
+      var bad = d.querySelector('[aria-invalid="true"]');
+      if (!filled && !bad) d.open = false;
+    });
+  });
+})();
+
+// Điện thoại: chú thích nguồn dài dưới bảng gom vào 1 dòng "Nguồn và cách tính", bấm mới mở
+(function () {
+  if (!window.matchMedia('(max-width: 599px)').matches) return;
+  function fold() {
+    var list = document.querySelectorAll('.tool-page table > caption:not(.visually-hidden), .xe-page table > caption:not(.visually-hidden), .ss-notes');
+    Array.prototype.forEach.call(list, function (box) {
+      if (box.querySelector('.nx-src')) return;
+      var d = document.createElement('details'); d.className = 'nx-src';
+      var s = document.createElement('summary'); s.textContent = 'Nguồn và cách tính';
+      var body = document.createElement('div'); body.className = 'nx-src__body';
+      while (box.firstChild) body.appendChild(box.firstChild);
+      d.appendChild(s); d.appendChild(body); box.appendChild(d);
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fold); else fold();
 })();
