@@ -501,11 +501,11 @@ body.has-result-bar .chat-launcher { bottom: calc(76px + var(--space-3)); }
   .hm-grid th small { display: none; }
   .hm-panel__h .hm-muted { display: none; }
   /* Bảng xe: chỉ giữ tên, giá, ăn xăng (lọc loại xe đã có ở nút phía trên) */
-  .xe-page .table th:nth-child(2), .xe-page .table td:nth-child(2),
-  .xe-page .table th:nth-child(5), .xe-page .table td:nth-child(5),
-  .xe-page .table th:nth-child(6), .xe-page .table td:nth-child(6) { display: none; }
-  .xe-page .table th { white-space: normal; }
-  .xe-page .table td, .xe-page .table tbody th { font-size: 14px; padding-inline: var(--space-2); }
+  .xe-page--list .table th:nth-child(2), .xe-page--list .table td:nth-child(2),
+  .xe-page--list .table th:nth-child(5), .xe-page--list .table td:nth-child(5),
+  .xe-page--list .table th:nth-child(6), .xe-page--list .table td:nth-child(6) { display: none; }
+  .xe-page--list .table th { white-space: normal; }
+  .xe-page--list .table td, .xe-page--list .table tbody th { font-size: 14px; padding-inline: var(--space-2); }
   .hm-grid th, .hm-grid td { padding: 9px 10px; font-size: 14px; }
   .hm-grid thead th { font-size: 11px; white-space: normal; }
   /* Chân trang: menu ☰ đã có các trang chính, chỉ giữ thông tin pháp lý */
@@ -531,4 +531,17 @@ body.has-result-bar .chat-launcher { bottom: calc(76px + var(--space-3)); }
   .chat-panel__input { font-size: 16px; }
   .chat-panel { bottom: auto; height: var(--chat-vh, 100%); }
   body.chat-open { overflow: hidden; }
+}
+
+/* Điện thoại: bộ lọc trang Xe máy, đầu trang chi tiết xe */
+@media (max-width: 599px) {
+  .xe-list__tools { gap: var(--space-3); }
+  .xe-list__tools .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); scroll-padding-inline: var(--gutter); }
+  .xe-list__tools .chips, .xe-list__sort { flex: 1 1 100%; min-width: 0; }
+  .xe-list__tools .chips::-webkit-scrollbar { display: none; }
+  .xe-list__tools .chip { flex: none; min-height: 36px; padding: 0 var(--space-3); font-size: 14px; white-space: nowrap; }
+  .xe-list__tools .chips__sep { margin-inline: var(--space-1); }
+  .xe-list__sort { display: flex; align-items: center; gap: var(--space-3); }
+  .xe-list__sort .select { flex: 1 1 auto; min-height: 40px; font-size: 15px; }
+  .xe-page__head .btn-row { display: none; }
 }
