@@ -1,14 +1,7 @@
-<section class="bl-head">
-  <div class="container bl-head__in">
-    <div>
-      {{> partials/breadcrumb}}
-      <h1 class="bl-head__title">Blog</h1>
-    </div>
-    <div class="bl-head__act">
-      <label class="bl-search">{{{icons.search}}}<span class="visually-hidden">Tìm bài viết</span><input id="bl-q" type="search" placeholder="Tìm bài viết…" autocomplete="off"><kbd aria-hidden="true">/</kbd></label>
-    </div>
-  </div>
-</section>
+<div class="container bl-head">
+  {{> partials/breadcrumb}}
+  <h1 class="visually-hidden">Blog</h1>
+</div>
 
 <div class="container bl-ws">
   <aside class="bl-nav" aria-label="Chuyên mục và công cụ">
@@ -25,6 +18,7 @@
   <section class="bl-panel" aria-label="Danh sách bài viết">
     <div class="bl-panel__tb">
       <p class="t-small" id="bl-count" aria-live="polite"><strong>{{total}} bài viết</strong></p>
+      <label class="bl-search">{{{icons.search}}}<span class="visually-hidden">Tìm bài viết</span><input id="bl-q" type="search" placeholder="Tìm bài viết…" autocomplete="off"><kbd aria-hidden="true">/</kbd></label>
       <label class="t-small muted">Sắp xếp <select id="bl-sort" class="bl-select"><option value="">Mới cập nhật</option><option value="az">Tên A–Z</option></select></label>
     </div>
     <table class="bl-grid">
