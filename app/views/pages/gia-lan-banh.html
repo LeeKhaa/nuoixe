@@ -1,0 +1,49 @@
+<div class="container tool-page">
+  <div class="tool-page__head">
+    {{> partials/breadcrumb}}
+    <h1 class="t-h2">Giá lăn bánh xe máy</h1>
+  </div>
+
+  <div class="tk-grid">
+    <form id="lan-banh" class="tk-form" novalidate>
+      <div class="field">
+        <label class="field__label" for="xe">Mẫu xe</label>
+        <select class="select" id="xe" name="xe">{{#cars}}<optgroup label="{{brand}}">{{#cars}}<option value="{{slug}}"{{#selected}} selected{{/selected}}>{{label}}</option>{{/cars}}</optgroup>{{/cars}}</select>
+      </div>
+      <div class="field">
+        <label class="field__label" for="ban">Phiên bản</label>
+        <select class="select" id="ban" name="ban">{{#versions}}<option value="{{i}}"{{#selected}} selected{{/selected}}>{{label}}</option>{{/versions}}</select>
+      </div>
+      <fieldset class="tk-set">
+        <legend class="field__label">Nơi đăng ký</legend>
+        <div class="chips" data-group="kv">{{#areas}}<button class="chip" type="button" data-v="{{value}}" aria-pressed="{{#on}}true{{/on}}{{^on}}false{{/on}}">{{label}}</button>{{/areas}}</div>
+      </fieldset>
+    </form>
+
+    <div class="tk-col" id="ket-qua">
+      <section class="tk-card" aria-labelledby="lb-name">
+        <div class="tk-card__h"><h2 id="lb-name"><a href="{{result.href}}" data-r="link"><span data-r="name">{{result.name}}</span> <span data-r="version">{{result.version}}</span></a></h2><span class="badge badge--neutral" data-r="area">{{result.areaLabel}}</span></div>
+        <div class="tk-big"><small>Giá lăn bánh ước tính</small><strong data-r="total" aria-live="polite">{{result.total}}</strong></div>
+        <dl class="tk-rows" data-r="rows">{{#result.rows}}<div><dt>{{label}}</dt><dd>{{value}}</dd></div>{{/result.rows}}</dl>
+        <details class="tk-note">
+          <summary>Chưa gồm chênh giá đại lý · Nguồn và cách tính</summary>
+          <p><b>Giá lăn bánh ước tính</b> = giá đề xuất của hãng + thuế phí nhà nước khi đăng ký lần đầu. Giá ở cửa hàng thường cao hơn giá đề xuất, nhất là xe hot.</p>
+          <ul>{{#feeRules}}<li>{{label}}: {{rule}} Nguồn: <a href="{{url}}" rel="noopener" target="_blank">{{src}}</a>, tra {{date}}.</li>{{/feeRules}}</ul>
+        </details>
+      </section>
+
+      <section class="tk-card" aria-labelledby="lb-all">
+        <div class="tk-card__h"><h2 id="lb-all">Mọi phiên bản</h2></div>
+        <div class="table-wrap"><table class="table">
+          <caption class="visually-hidden">Giá lăn bánh từng phiên bản theo nơi đăng ký</caption>
+          <thead><tr><th scope="col">Phiên bản</th><th scope="col" class="is-num">HN, TP.HCM</th><th scope="col" class="is-num">Tỉnh khác</th></tr></thead>
+          <tbody data-r="table">{{#result.table}}<tr><th scope="row">{{name}}</th><td class="is-num">{{kv1}}</td><td class="is-num">{{kv2}}</td></tr>{{/result.table}}</tbody>
+        </table></div>
+      </section>
+      <p class="tk-links"><a href="/tra-gop-xe-may" data-r="loan">Tính trả góp xe này →</a><a href="/chi-phi-nuoi-xe" data-r="cost">Chi phí nuôi mỗi tháng →</a></p>
+    </div>
+  </div>
+</div>
+
+<script type="application/json" id="lb-data">{{{clientJson}}}</script>
+<script type="module" src="/js/lan-banh.js"></script>

@@ -9,7 +9,7 @@ import { routes } from '../app/routes.js';
 import { render } from '../app/core/render.js';
 import { ron95 } from '../app/models/xang.model.js';
 import { fuelMonthly } from '../app/models/chiphi.model.js';
-import { formatSo } from '../app/models/so.js';
+import { formatSo, formatVND } from '../app/models/so.js';
 
 // Giá xăng cập nhật tự động mỗi ngày → số kỳ vọng tính từ giá hiện tại, không viết cứng
 const PRICE = ron95().price;
@@ -361,4 +361,20 @@ test('trang /so-sanh-xe: có kết quả dựng sẵn, nút So sánh trên trang
   assert.match(read('/index.html'), /href="\/so-sanh-xe"/);
   assert.match(read('/xe/air-blade-160/index.html'), /href="\/so-sanh-xe\?a=air-blade-160&amp;b=/);
   assert.ok(fs.existsSync(new URL('../dist/js/models/sosanh.model.js', import.meta.url)));
+});
+
+test('3 trang công cụ có kết quả dựng sẵn, nguồn; trang chủ và trang xe dẫn tới', () => {
+  const lb = read('/gia-lan-banh/index.html');
+  const vis = xe.bySlug('vision').versions[0].price;
+  assert.ok(lb.includes(`data-r="total" aria-live="polite">${formatVND(vis + Math.round(vis * 0.02) + 1400000 + 66000)}<`));
+  assert.match(lb, /Chưa gồm chênh giá đại lý/);
+  const tx = read('/tim-xe/index.html');
+  assert.equal((tx.match(/<li class="tk-car/g) || []).length, 5);
+  const kt = read('/kiem-dinh-khi-thai/index.html');
+  assert.match(kt, /Có\. Phải kiểm định khí thải từ 01\/07\/2027/);
+  assert.match(kt, /ketoananpha\.vn\/quyet-dinh-13-2026-qd-ttg/);
+  const home = read('/index.html');
+  for (const h of ['/gia-lan-banh', '/tim-xe', '/kiem-dinh-khi-thai']) assert.match(home, new RegExp(`href="${h}"`));
+  assert.match(read('/xe/vision/index.html'), /href="\/gia-lan-banh\?xe=vision"/);
+  for (const m of ['timxe.model.js', 'khithai.model.js']) assert.ok(fs.existsSync(new URL(`../dist/js/models/${m}`, import.meta.url)));
 });

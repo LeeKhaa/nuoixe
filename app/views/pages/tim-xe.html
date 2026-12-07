@@ -1,0 +1,34 @@
+<div class="container tool-page">
+  <div class="tool-page__head">
+    {{> partials/breadcrumb}}
+    <h1 class="t-h2">Tìm xe hợp với bạn</h1>
+  </div>
+
+  <div class="tk-grid">
+    <form id="tim-xe" class="tk-form" novalidate>
+      <fieldset class="tk-set"><legend class="field__label">Ngân sách mua xe</legend>
+        <div class="chips" data-group="budget">{{#budgets}}<button class="chip" type="button" data-v="{{value}}" aria-pressed="{{#on}}true{{/on}}{{^on}}false{{/on}}">{{label}}</button>{{/budgets}}</div></fieldset>
+      <fieldset class="tk-set"><legend class="field__label">Mỗi ngày đi</legend>
+        <div class="chips" data-group="km">{{#kms}}<button class="chip" type="button" data-v="{{value}}" aria-pressed="{{#on}}true{{/on}}{{^on}}false{{/on}}">{{value}} km</button>{{/kms}}</div></fieldset>
+      <fieldset class="tk-set"><legend class="field__label">Loại xe</legend>
+        <div class="chips" data-group="type">{{#types}}<button class="chip" type="button" data-v="{{value}}" aria-pressed="{{#on}}true{{/on}}{{^on}}false{{/on}}">{{label}}</button>{{/types}}</div></fieldset>
+      <fieldset class="tk-set"><legend class="field__label">Nơi đăng ký</legend>
+        <div class="chips" data-group="area">{{#areas}}<button class="chip" type="button" data-v="{{value}}" aria-pressed="{{#on}}true{{/on}}{{^on}}false{{/on}}">{{label}}</button>{{/areas}}</div></fieldset>
+    </form>
+
+    <section class="tk-card" id="ket-qua" aria-labelledby="tx-title">
+      <div class="tk-card__h"><h2 id="tx-title" aria-live="polite"><span data-r="count">{{count}}</span> xe hợp nhất</h2><span class="t-small muted">xếp theo tổng chi phí {{years}} năm</span></div>
+      <ol class="tk-cars" data-r="list">{{#list}}<li class="tk-car{{#top}} is-top{{/top}}"><span class="tk-rank">{{n}}</span><span class="tk-car__main"><a href="{{href}}">{{name}}</a>{{#udc}}<span class="badge badge--neutral">đo cách mới</span>{{/udc}}<span class="tk-car__meta">{{meta}}</span></span><span class="tk-sum"><b>{{total}}</b><span>{{years}} năm</span></span></li>{{/list}}</ol>
+      <p class="tk-empty" data-r="empty"{{#count}} hidden{{/count}}>Chưa có xe nào trong khoảng giá và loại xe này. Thử nới ngân sách hoặc chọn “Tất cả”.</p>
+      <details class="tk-note">
+        <summary>Cách xếp · Nguồn</summary>
+        <p><b>Tổng {{years}} năm</b> = giá lăn bánh bản rẻ nhất + tiền xăng ({{days}} ngày/tháng, mức ăn xăng hãng công bố, xăng {{fuelPrice}}/lít, {{fuelNote}}). Chưa gồm nhớt, bảo dưỡng, gửi xe và chênh giá đại lý. Ngân sách tính theo giá đề xuất bản rẻ nhất. Xét {{carCount}} xe Honda, Yamaha đang bán có đủ số liệu.</p>
+        <p>Xe ghi “đo cách mới” đo mức ăn xăng theo cách mới (UDC) của Honda, thường cao hơn cách đo cũ.</p>
+        <ul>{{#feeRules}}<li>{{label}}: {{rule}} Nguồn: <a href="{{url}}" rel="noopener" target="_blank">{{src}}</a>, tra {{date}}.</li>{{/feeRules}}</ul>
+      </details>
+    </section>
+  </div>
+</div>
+
+<script type="application/json" id="tx-data">{{{clientJson}}}</script>
+<script type="module" src="/js/tim-xe.js"></script>

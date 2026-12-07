@@ -6,6 +6,8 @@ import { plan } from '../models/tragop.model.js';
 import { formatSo, formatVND, formatTr, formatTrRange } from '../models/so.js';
 import { meta, formatDate } from './shared.js';
 import { power, torque, trunk } from '../models/sosanh.model.js';
+import { rollOn } from '../models/lanbanh.model.js';
+import fees from '../../data/phi-lan-banh.json' with { type: 'json' };
 
 const xang = ron95();
 const DAYS = 26;
@@ -115,6 +117,7 @@ export function detail(slug) {
       priceNote: m.priceNote || '',
       priceFrom: m.official ? { name: m.sources[0].name.replace(/ – .*/, ''), url: m.sources[0].url, date: formatDate(m.sources[0].accessed) } : null,
       stopped: m.status === 'ngung-ban',
+      rollon: m.status === 'dang-ban' ? (() => { const v = versions ? versions[0] : { name: '', price: m.price.min }; return { version: v.name ? `bản ${v.name}` : '', kv1: formatVND(rollOn(v.price, 'kv1', fees).total), kv2: formatVND(rollOn(v.price, 'kv2', fees).total), href: `/gia-lan-banh?xe=${m.slug}` }; })() : null,
       loan: { downPct: LOAN.downPct, down: formatVND(down), rate: formatSo(LOAN.ratePct, 1), base: versions ? `Bản ${versions[0].name}` : 'Giá thấp nhất', items: loans },
       links: {
         cost: `/chi-phi-nuoi-xe?xe=${m.slug}`,

@@ -17,3 +17,14 @@ export function rollOn(price, area, fees) {
   const extra = items.reduce((s, i) => s + i.cost, 0);
   return { price, items, extra, total: price + extra };
 }
+
+// Bậc biển số đang áp: số thứ tự bậc và tên ngắn ("xe 15–40 triệu"); tỉnh 1 mức thì không ghi bậc.
+export function plateTier(price, area, fees) {
+  const tiers = fees.bienSo.areas[area].tiers;
+  const i = tiers.findIndex((t) => t.upTo === null || price <= t.upTo);
+  if (tiers.length === 1) return { index: i, label: '' };
+  const tr = (n) => String(n / 1e6);
+  const t = tiers[i];
+  const label = !i ? `xe đến ${tr(t.upTo)} triệu` : t.upTo === null ? `xe trên ${tr(tiers[i - 1].upTo)} triệu` : `xe ${tr(tiers[i - 1].upTo)}–${tr(t.upTo)} triệu`;
+  return { index: i, label };
+}

@@ -9,7 +9,7 @@
         <a class="btn btn--secondary btn--lg" href="/tra-gop-xe-may">Tính trả góp</a>
       </div>
       <nav class="hm-quick" aria-label="Công cụ">
-        {{#tools}}<a href="{{href}}"><span class="hm-ic">{{{icon}}}</span>{{short}}</a>{{/tools}}
+        {{#tools}}{{^desktop}}<a href="{{href}}"><span class="hm-ic">{{{icon}}}</span>{{short}}</a>{{/desktop}}{{/tools}}
       </nav>
     </div>
 
@@ -54,7 +54,7 @@
     {{/fees}}
 
     <section class="hm-panel" aria-labelledby="moc">
-      <div class="hm-panel__h"><h2 id="moc">Mốc cần biết khi nuôi xe máy</h2><span class="hm-muted">quy định mới</span></div>
+      <div class="hm-panel__h"><h2 id="moc">Mốc cần biết khi nuôi xe máy</h2><a class="hm-link" href="/kiem-dinh-khi-thai">Xe tôi có phải kiểm định khí thải? →</a></div>
       <div class="hm-scroll" tabindex="0" role="region" aria-label="Danh sách mốc quy định"><ol class="hm-tl">
         {{#milestones}}<li data-date="{{date}}">
           <div class="hm-tl__d"><time datetime="{{date}}">{{dateText}}</time><span class="badge {{#done}}badge--success{{/done}}{{^done}}badge--warning{{/done}}" data-status>{{#done}}Đã áp dụng{{/done}}{{^done}}Sắp tới{{/done}}</span></div>

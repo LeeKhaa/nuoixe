@@ -1,0 +1,65 @@
+{
+  "updated": "2026-12-07",
+  "note": "Lộ trình kiểm định khí thải xe máy đang lưu hành theo Quyết định 13/2026/QĐ-TTg (ký 02/04/2026, hiệu lực 16/05/2026). Chỉ ghi điều văn bản nói rõ; chu kỳ kiểm định và giá dịch vụ văn bản chưa quy định nên web không ghi.",
+  "decision": {
+    "name": "Quyết định 13/2026/QĐ-TTg",
+    "signed": "2026-04-02",
+    "effective": "2026-05-16",
+    "source": { "name": "Toàn văn (Kế toán An Pha)", "url": "https://ketoananpha.vn/quyet-dinh-13-2026-qd-ttg", "accessed": "2026-12-07" }
+  },
+  "places": [
+    { "value": "ha-noi", "label": "Hà Nội", "group": "hn-hcm" },
+    { "value": "tp-hcm", "label": "TP.HCM", "group": "hn-hcm" },
+    { "value": "hai-phong", "label": "Hải Phòng", "group": "tp-tw" },
+    { "value": "hue", "label": "Huế", "group": "tp-tw" },
+    { "value": "da-nang", "label": "Đà Nẵng", "group": "tp-tw" },
+    { "value": "can-tho", "label": "Cần Thơ", "group": "tp-tw" },
+    { "value": "tinh-khac", "label": "Tỉnh khác", "group": "tinh" }
+  ],
+  "start": {
+    "hn-hcm": { "date": "2027-07-01", "rule": "Điều 4 khoản 1 điểm a: Hà Nội và TP.HCM từ 01/07/2027." },
+    "tp-tw": { "date": "2028-07-01", "rule": "Điều 4 khoản 1 điểm b: các thành phố trực thuộc trung ương còn lại từ 01/07/2028.", "earlier": true },
+    "tinh": { "date": "2030-07-01", "rule": "Điều 4 khoản 1 điểm c: các tỉnh còn lại từ 01/07/2030.", "earlier": true }
+  },
+  "graceMonths": 18,
+  "graceRule": "Điều 6 khoản 2: trong 18 tháng kể từ ngày bắt đầu áp dụng, xe phải hoàn thành kiểm định khí thải; sau đó lực lượng chức năng kiểm tra, xử lý.",
+  "minLevel": { "group": "hn-hcm", "date": "2028-01-01", "level": 2, "rule": "Điều 4 khoản 9: từ 01/01/2028, xe máy lưu thông ở Hà Nội, TP.HCM phải đạt khí thải Mức 2 trở lên." },
+  "freeFirst": "Điều 5 khoản 8 điểm d: UBND tỉnh, thành bố trí nguồn lực để miễn phí kiểm định khí thải lần đầu.",
+  "kinds": [
+    {
+      "value": "mo-to", "label": "Xe máy trên 50 cc", "legal": "xe mô tô",
+      "levels": [
+        { "from": null, "to": "2007-12-31", "level": 1 },
+        { "from": "2008-01-01", "to": "2016-12-31", "level": 2 },
+        { "from": "2017-01-01", "to": "2026-06-30", "level": 3 },
+        { "from": "2026-07-01", "to": null, "level": 4 }
+      ]
+    },
+    {
+      "value": "gan-may", "label": "Xe 50 cc", "legal": "xe gắn máy",
+      "levels": [
+        { "from": null, "to": "2015-12-31", "level": 1 },
+        { "from": "2016-01-01", "to": "2016-12-31", "level": null },
+        { "from": "2017-01-01", "to": "2027-06-30", "level": 2 },
+        { "from": "2027-07-01", "to": null, "level": 4 }
+      ]
+    }
+  ],
+  "sources": [
+    { "name": "Toàn văn Quyết định 13/2026/QĐ-TTg (Kế toán An Pha)", "url": "https://ketoananpha.vn/quyet-dinh-13-2026-qd-ttg", "accessed": "2026-12-07" },
+    { "name": "SGGP", "url": "https://www.sggp.org.vn/ha-noi-tphcm-kiem-dinh-khi-thai-xe-may-tu-ngay-1-7-2027-post846727.html", "accessed": "2026-12-07" },
+    { "name": "Đại biểu Nhân dân", "url": "https://daibieunhandan.vn/ha-noi-va-tp-ho-chi-minh-se-kiem-dinh-khi-thai-xe-mo-to-xe-gan-may-tu-ngay-1-7-2027-10417046.html", "accessed": "2026-12-07" },
+    { "name": "Báo Văn hóa", "url": "https://baovanhoa.vn/tu-17-ha-noi-tphcm-se-kiem-dinh-khi-thai-xe-mo-to-xe-gan-may-217465.html", "accessed": "2026-12-07" }
+  ],
+  "citySources": [
+    { "name": "VCCI (6 thành phố trực thuộc trung ương)", "url": "https://www.vcci.com.vn/tin-tuc/thanh-pho-truc-thuoc-tw-nao-lon-nhat-viet-nam-sau-sap-nhap", "accessed": "2026-12-07" },
+    { "name": "The Leader (Quốc hội chốt 34 tỉnh, thành)", "url": "https://theleader.vn/quoc-hoi-chot-con-34-tinh-thanh-pho-d40656.html", "accessed": "2026-12-07" }
+  ],
+  "lez": {
+    "rule": "Điều 4 khoản 10: vùng phát thải thấp ở Hà Nội theo nghị quyết của HĐND Hà Nội.",
+    "sources": [
+      { "name": "VnExpress", "url": "https://vnexpress.net/ha-noi-cam-xe-may-xang-trong-vanh-dai-1-theo-khung-gio-tu-1-7-2026-4986524.html" },
+      { "name": "Tuổi Trẻ", "url": "https://tuoitre.vn/ha-noi-se-cam-xe-may-xang-khong-dat-chuan-vao-vanh-dai-1-tu-nam-2028-2026061516230952.htm" }
+    ]
+  }
+}

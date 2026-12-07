@@ -1,0 +1,53 @@
+<div class="container tool-page">
+  <div class="tool-page__head">
+    {{> partials/breadcrumb}}
+    <h1 class="t-h2">Xe tôi có phải kiểm định khí thải không?</h1>
+  </div>
+
+  <div class="tk-grid">
+    <form id="khi-thai" class="tk-form" novalidate>
+      <div class="field">
+        <label class="field__label" for="noi">Xe chạy chủ yếu ở</label>
+        <select class="select" id="noi" name="noi">{{#places}}<option value="{{value}}"{{#selected}} selected{{/selected}}>{{label}}</option>{{/places}}</select>
+      </div>
+      <fieldset class="tk-set"><legend class="field__label">Loại xe</legend>
+        <div class="chips" data-group="kind">{{#kinds}}<button class="chip" type="button" data-v="{{value}}" aria-pressed="{{#on}}true{{/on}}{{^on}}false{{/on}}">{{label}}</button>{{/kinds}}</div></fieldset>
+      <div class="field">
+        <label class="field__label" for="nam">Năm sản xuất</label>
+        <select class="select" id="nam" name="nam">{{#years}}<option value="{{value}}"{{#selected}} selected{{/selected}}>{{value}}</option>{{/years}}</select>
+        <p class="field__hint">Xem trên giấy đăng ký xe hoặc tem trên khung xe.</p>
+      </div>
+    </form>
+
+    <div class="tk-col" id="ket-qua">
+      <section class="tk-card" aria-labelledby="kt-title">
+        <div class="tk-verdict"><span class="tk-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6l1 2h3v16H5V5h3z"/><path d="M9 12l2 2 4-4"/></svg></span>
+          <div><h2 id="kt-title" data-r="title" aria-live="polite">{{result.title}}</h2><p data-r="lead">{{result.lead}}</p></div></div>
+        <ol class="tk-tl" data-r="steps">{{#result.steps}}<li><time datetime="{{date}}">{{dateText}}</time><span>{{text}}{{#note}} <span class="tk-tone tk-tone--{{tone}}">{{text}}</span>{{/note}}</span></li>{{/result.steps}}</ol>
+        <ul class="tk-facts">
+          <li>Kiểm định lần đầu: tỉnh, thành bố trí nguồn lực để <b>miễn phí</b> (Điều 5).</li>
+          <li data-r="lez"{{^result.lez}} hidden{{/result.lez}}>Hà Nội còn có vùng phát thải thấp theo nghị quyết của HĐND Hà Nội: <a href="{{lezSources.0.url}}" rel="noopener" target="_blank">{{lezSources.0.name}} ↗</a> <a href="{{lezSources.1.url}}" rel="noopener" target="_blank">{{lezSources.1.name}} ↗</a></li>
+          <li>Chu kỳ kiểm định và giá dịch vụ: văn bản chưa quy định (Bộ Xây dựng quy định giá tối đa).</li>
+        </ul>
+        <details class="tk-note">
+          <summary>Theo {{rules.decision}} · Nguồn</summary>
+          <p>{{rules.decision}} ký {{rules.signed}}, hiệu lực {{rules.effective}}. Mức khí thải theo <b>năm sản xuất</b> của xe, không theo đời xe.</p>
+          <ul>{{#rules.starts}}<li>{{.}}</li>{{/rules.starts}}<li>{{rules.graceRule}}</li><li>{{rules.minRule}}</li><li>{{rules.freeFirst}}</li><li>{{rules.lezRule}}</li></ul>
+          <p>Nguồn: {{#sources}}<a href="{{url}}" rel="noopener" target="_blank">{{name}}</a> (tra {{date}}) · {{/sources}}Danh sách 6 thành phố trực thuộc trung ương: {{#citySources}}<a href="{{url}}" rel="noopener" target="_blank">{{name}}</a> · {{/citySources}}</p>
+        </details>
+      </section>
+
+      <section class="tk-card" aria-labelledby="kt-levels">
+        <div class="tk-card__h"><h2 id="kt-levels">Mức khí thải theo năm sản xuất</h2></div>
+        {{#levelTable}}<div class="table-wrap"><table class="table">
+          <caption class="visually-hidden">{{label}}</caption>
+          <thead><tr><th scope="col">{{label}}</th><th scope="col" class="is-num">Mức</th></tr></thead>
+          <tbody>{{#rows}}<tr><th scope="row">{{years}}</th><td class="is-num">{{level}}</td></tr>{{/rows}}</tbody>
+        </table></div>{{/levelTable}}
+      </section>
+    </div>
+  </div>
+</div>
+
+<script type="application/json" id="kt-data">{{{clientJson}}}</script>
+<script type="module" src="/js/khi-thai.js"></script>

@@ -37,6 +37,7 @@
           <tbody>{{#versions}}<tr><th scope="row">{{name}}</th><td class="is-num is-strong">{{price}}</td></tr>{{/versions}}</tbody>
         </table></div>
         {{^stopped}}{{#priceNote}}<p class="t-small muted">{{priceNote}}</p>{{/priceNote}}{{/stopped}}
+        {{#rollon}}<div class="xe-rollon"><span>Giá lăn bánh {{rollon.version}} ở Hà Nội, TP.HCM <b>{{rollon.kv1}}</b> · tỉnh khác <b>{{rollon.kv2}}</b></span><a href="{{rollon.href}}">Xem từng phiên bản →</a></div>{{/rollon}}
       </section>
 
       <section class="xe-section" aria-labelledby="thong-so">
