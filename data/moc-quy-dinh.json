@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "note": "Mốc quy định ảnh hưởng chi phí và việc đi xe máy, hiện ở trang chủ. Sửa tay: mỗi mốc phải có nguồn và ngày người duyệt (reviewed). Trạng thái Đã áp dụng / Sắp tới tính tự động theo ngày.",
   "items": [
     {
@@ -97,6 +97,10 @@
         {
           "name": "Đại biểu Nhân dân",
           "url": "https://daibieunhandan.vn/ha-noi-va-tp-ho-chi-minh-se-kiem-dinh-khi-thai-xe-mo-to-xe-gan-may-tu-ngay-1-7-2027-10417046.html"
+        },
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/tphcm-se-ho-tro-kinh-phi-cho-nguoi-dan-lan-dau-kiem-dinh-khi-thai-xe-may-1002612030929439.htm"
         }
       ],
       "auto": true,

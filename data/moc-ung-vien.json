@@ -1,6 +1,26 @@
 {
   "note": "Do scripts/cap-nhat-moc.js ghi. pending: mốc mới thấy ở 1 báo, chờ báo thứ hai. seen: bài đã đọc. blocked: link không được dùng nữa (thêm tay khi một mốc tự đăng bị sai).",
   "pending": [],
-  "seen": [],
+  "seen": [
+    "https://tuoitre.vn/ha-noi-tinh-han-che-dang-ky-moi-o-to-xe-may-lieu-co-hieu-qua-100261207144242079.htm",
+    "https://tuoitre.vn/ha-noi-lay-y-kien-ve-han-che-dang-ky-moi-o-to-xe-may-moi-nam-100261207074452667.htm",
+    "https://tuoitre.vn/di-xe-may-mac-cung-luc-4-loi-nam-thanh-nien-bi-phat-11-trieu-dong-100261204024533331.htm",
+    "https://tuoitre.vn/tin-tuc-gia-xe-mitsubishi-destinator-lan-banh-giam-toi-115-trieu-xpander-giam-112-trieu-100261203144916054.htm",
+    "https://tuoitre.vn/tphcm-se-ho-tro-kinh-phi-cho-nguoi-dan-lan-dau-kiem-dinh-khi-thai-xe-may-1002612030929439.htm",
+    "https://tuoitre.vn/tin-tuc-gia-xe-nhieu-xe-kia-ho-tro-toi-100-le-phi-truoc-ba-them-tuy-chon-mau-sac-100261202104945078.htm",
+    "https://tuoitre.vn/lam-gi-de-xe-may-doi-cu-van-dat-chuan-kiem-dinh-khi-thai-100261202144259739.htm",
+    "https://tuoitre.vn/kiem-dinh-khi-thai-xe-may-nien-han-xe-ung-voi-muc-nao-thi-dat-100261201151110217.htm",
+    "https://dantri.com.vn/o-to-xe-may/mua-xe-ford-nhan-qua-giang-sinh-va-uu-dai-len-den-100-le-phi-truoc-ba-20261205124010586.htm",
+    "https://dantri.com.vn/o-to-xe-may/thang-12-kia-uu-dai-100-le-phi-truoc-ba-don-giang-sinh-va-nam-moi-20261202090246422.htm",
+    "https://www.sggp.org.vn/phan-luong-giao-thong-nhieu-tuyen-duong-khu-vuc-trung-tam-tphcm-post884941.html",
+    "https://www.sggp.org.vn/khoi-to-6-bi-can-trong-vu-an-xay-ra-tai-cong-ty-xang-dau-thanh-binh-post884828.html",
+    "https://www.sggp.org.vn/khoi-to-bat-tam-giam-16-doi-tuong-gay-roi-trat-tu-cong-cong-post883608.html",
+    "https://www.vietnamplus.vn/tieu-chuan-euro-7-chinh-thuc-co-hieu-luc-tai-eu-post1151795.vnp",
+    "https://www.vietnamplus.vn/thi-truong-oto-giam-toc-trong-thang-10-cac-hang-tang-uu-dai-cuoi-nam-post1147700.vnp",
+    "https://www.vietnamplus.vn/chien-luoc-xe-dien-gop-phan-bao-dam-an-ninh-nang-luong-cho-han-quoc-post1147450.vnp",
+    "https://www.vietnamplus.vn/bo-xay-dung-quy-dinh-gia-toi-da-dich-vu-kiem-dinh-xe-co-gioi-post1144538.vnp",
+    "https://www.vietnamplus.vn/hyundai-motor-kia-tang-toc-lo-trinh-thuong-mai-hoa-xe-tai-tu-hanh-post1143113.vnp",
+    "https://www.vietnamplus.vn/xe-may-xang-tiep-tuc-hut-khach-tai-thi-truong-viet-nam-post1141689.vnp"
+  ],
   "blocked": []
 }
