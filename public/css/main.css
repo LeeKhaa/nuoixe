@@ -334,6 +334,13 @@ body.has-result-bar .chat-launcher { bottom: calc(76px + var(--space-3)); }
 .ss-form { display: grid; grid-template-columns: minmax(0, 1.4fr) auto minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, 0.8fr); gap: var(--space-4); align-items: start; margin-bottom: var(--space-6); }
 .ss-form__swap { margin-top: 28px; min-width: var(--control-h); padding: 0; }
 .ss-result { display: flex; flex-direction: column; gap: var(--space-4); }
+/* Bảng so sánh dài, nằm trên nền trang (không dùng khung tối của .result) để chữ đúng màu ở cả nền sáng và tối */
+.result.ss-result { background: var(--bg); color: var(--ink); border: 1px solid var(--line); }
+.ss-result .table { color: var(--ink); }
+.ss-result .table thead th { color: var(--ink); border-bottom-color: var(--line-strong); }
+.ss-result .table td, .ss-result .table tbody th { border-bottom-color: var(--line); }
+.ss-result .result__note { color: var(--muted); border-top-color: var(--line); }
+.ss-result .result__note a, .ss-result .result__note b { color: var(--ink); }
 .ss-result__summary { margin: 0; font-size: 18px; line-height: 28px; font-weight: 600; color: var(--ink); }
 .ss-table { font-size: 16px; }
 .ss-table thead th { font-size: 15px; color: var(--ink); }
