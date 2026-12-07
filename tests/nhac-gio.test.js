@@ -7,6 +7,7 @@ test('nhắc giờ: giờ hẹn khớp cron trong .github/workflows', () => {
   for (const j of JOBS) {
     const yml = fs.readFileSync(new URL(`../.github/workflows/${j.file}`, import.meta.url), 'utf8');
     const [h, m] = j.at.split(':').map(Number);
+    if (j.only) { assert.doesNotMatch(yml, /schedule:/, j.file); assert.match(yml, /workflow_dispatch:/); continue; }
     assert.match(yml, new RegExp(`cron: '${m} ${h} \\* \\* ${j.days ? j.days.join(',') : '\\*'}'`), j.file);
     assert.match(yml, /workflow_dispatch:/);
   }

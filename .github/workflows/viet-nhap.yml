@@ -1,10 +1,9 @@
 # AI viết nháp 1 bài blog → mở Pull Request để người duyệt. Bài chỉ lên web khi bạn bấm Merge.
-# Chạy tự động sáng thứ Hai (chủ đề tiếp theo trong content/chu-de.csv), hoặc tự bấm: tab Actions → "Viết nháp bài blog" → Run workflow.
+# Chạy tự động sáng thứ Hai 9:50 giờ VN (chủ đề tiếp theo trong content/chu-de.csv), hoặc tự bấm: tab Actions → "Viết nháp bài blog" → Run workflow.
+# Lịch do Cloudflare bấm chạy (worker/nhac-gio.js), không dùng schedule của GitHub: GitHub hay chạy trễ vài tiếng → dễ ra 2 bài nháp.
 # Cần GitHub Secrets: GEMINI_API_KEY và/hoặc GROQ_API_KEY (Settings → Secrets and variables → Actions).
 name: Viết nháp bài blog
 on:
-  schedule:
-    - cron: '17 1 * * 1' # 8:17 sáng thứ Hai, giờ Việt Nam
   workflow_dispatch:
     inputs:
       tu_khoa:
