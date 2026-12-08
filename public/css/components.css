@@ -224,6 +224,7 @@ img, svg { display: block; max-width: 100%; }
 .site-nav__link { display: inline-flex; align-items: center; min-height: 40px; padding: 0 var(--space-3); border-radius: var(--radius-md); color: var(--ink); font-weight: 500; font-size: 15px; text-decoration: none; }
 .site-nav__link:hover { background: var(--surface); color: var(--ink); }
 .site-nav__link[aria-current="page"] { color: var(--primary); font-weight: 600; box-shadow: inset 0 -2px 0 var(--primary); border-radius: 0; }
+@media (min-width: 900px) { .site-nav__link--tool { display: none; } }
 .site-header__menu { display: none; width: var(--touch-min); height: var(--touch-min); place-items: center; margin-left: auto; border: 0; background: none; color: var(--ink); border-radius: var(--radius-md); cursor: pointer; }
 @media (max-width: 899px) {
   .site-header__inner { height: 56px; }

@@ -5,12 +5,13 @@ import * as xe from '../models/xe.model.js';
 // 2026-12-05 → 05/12/2026
 export const formatDate = (iso) => iso.split('-').reverse().join('/');
 
-// Mục menu: chỉ trang đã có.
+// Mục menu: chỉ trang đã có. tool: đã có ô ở khu Công cụ trang chủ → trên máy tính
+// menu mọi trang giống trang chủ (ẩn các mục này); menu thả xuống của máy tính bảng vẫn có.
 export const NAV = [
-  { label: 'Xe máy', href: '/xe' },
-  { label: 'Chi phí nuôi xe', href: '/chi-phi-nuoi-xe' },
-  { label: 'Trả góp', href: '/tra-gop-xe-may' },
-  { label: 'So sánh', href: '/so-sanh-xe' },
+  { label: 'Xe máy', href: '/xe', tool: true },
+  { label: 'Chi phí nuôi xe', href: '/chi-phi-nuoi-xe', tool: true },
+  { label: 'Trả góp', href: '/tra-gop-xe-may', tool: true },
+  { label: 'So sánh', href: '/so-sanh-xe', tool: true },
   { label: 'Mức phạt', href: '/muc-phat-xe-may' },
   { label: 'Blog', href: '/blog' },
 ];

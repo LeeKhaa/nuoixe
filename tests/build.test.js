@@ -171,7 +171,7 @@ test('trang trả góp: bảng nhập các gói (mỗi gói 1 cột), bảng so 
 
 test('menu và trang chủ dẫn tới trang trả góp', () => {
   assert.match(read('/index.html'), /href="\/tra-gop-xe-may"/);
-  assert.match(read('/chi-phi-nuoi-xe/index.html'), /class="site-nav__link"[^>]*href="\/tra-gop-xe-may"|href="\/tra-gop-xe-may"[^>]*class="site-nav__link/);
+  assert.match(read('/chi-phi-nuoi-xe/index.html'), /class="site-nav__link[^"]*" href="\/tra-gop-xe-may"/);
 });
 
 // ---------- GĐ4: trang xe, danh sách, trang chủ ----------
@@ -212,7 +212,7 @@ test('danh sách /xe: đủ xe, link tới từng trang; trang chủ và menu d�
   const html = read('/xe/index.html');
   for (const m of xe.withPage()) assert.match(html, new RegExp(`href="/xe/${m.slug}"`), m.slug);
   assert.match(read('/index.html'), /href="\/xe"/);
-  assert.match(read('/tra-gop-xe-may/index.html'), /class="site-nav__link" href="\/xe"/);
+  assert.match(read('/tra-gop-xe-may/index.html'), /class="site-nav__link site-nav__link--tool" href="\/xe"/);
   assert.ok(!html.includes('Tiền xăng/tháng'), 'bỏ cột tiền xăng');
   assert.match(html, /Giá niêm yết hãng \(tr\)/);
   for (const b of new Set(xe.withPage().map((m) => m.brand))) assert.match(html, new RegExp(`data-brand="${b}">${b} · <span data-n>\\d+</span>`), b);
@@ -400,7 +400,12 @@ test('trang giá xăng, xe điện, phí sang tên: kết quả dựng sẵn, c�
   assert.match(home, /class="site-nav__link" href="\/muc-phat-xe-may"[^>]*>Mức phạt</);
   const homeNav = [...home.matchAll(/class="site-nav__link" href="([^"]+)"/g)].map((m) => m[1]);
   assert.deepEqual(homeNav, ['/muc-phat-xe-may', '/blog']);
-  assert.match(read('/blog/index.html'), /class="site-nav__link" href="\/chi-phi-nuoi-xe"/);
+  // Máy tính: menu mọi trang giống trang chủ (mục công cụ có class --tool, CSS ẩn từ 900px; menu máy tính bảng vẫn có)
+  const blog = read('/blog/index.html');
+  assert.match(blog, /class="site-nav__link site-nav__link--tool" href="\/chi-phi-nuoi-xe"/);
+  const blogDesk = [...blog.matchAll(/class="site-nav__link" href="([^"]+)"/g)].map((m) => m[1]);
+  assert.deepEqual(blogDesk, ['/muc-phat-xe-may', '/blog']);
+  assert.match(read('/css/components.css'), /@media \(min-width: 900px\) \{ \.site-nav__link--tool \{ display: none; \} \}/);
 });
 
 test('giá lăn bánh riêng từng xe: 1 trang cho mỗi xe đang bán, số khớp model, có nguồn và link', async () => {
