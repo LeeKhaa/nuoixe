@@ -1,0 +1,28 @@
+<div class="container tool-page" data-gx-store="{{k.store}}">
+  <div class="tool-page__head gx-head">
+    {{> partials/breadcrumb}}
+    <h1 class="t-h2">{{h1}}</h1>
+    {{> partials/gx-kinds}}
+  </div>
+  <nav class="chips gx-chaps" id="gx-modes" aria-label="Chế độ ôn">{{#modes}}<button class="chip" type="button" data-v="{{v}}" aria-pressed="{{#on}}true{{/on}}{{^on}}false{{/on}}">{{label}} <span data-r="n"></span></button>{{/modes}}</nav>
+  <div class="gx-layout">
+    <div>
+      <div class="gx-list" id="gx-one" aria-live="polite"></div>
+      <div class="gx-empty alert alert--info" id="gx-empty" hidden><p data-r="text"></p></div>
+      <div class="gx-nav" id="gx-nav" hidden><span class="gx-hint" data-r="pos"></span><button class="btn btn--primary" type="button" data-r="next" disabled>Câu tiếp →</button></div>
+      <noscript><p class="alert alert--warning">Cần bật JavaScript để ôn tập. Bạn vẫn có thể <a href="{{k.base}}">học theo chương</a>.</p></noscript>
+    </div>
+    <aside class="gx-aside" aria-labelledby="gx-aside-h">
+      <div class="gx-start">
+        <h2 id="gx-aside-h">Lượt ôn này</h2>
+        <p class="gx-score gx-score--sm" data-r="score">0 đúng · 0 sai</p>
+        <p class="gx-small">Phím 1–4 chọn ý, Enter sang câu tiếp. Kết quả lưu trên máy của bạn: câu sai làm đúng lại sẽ rời danh sách câu sai.</p>
+        <a class="btn btn--secondary btn--block" href="{{k.base}}/meo-nho">Mẹo nhớ nhanh</a>
+        <a class="btn btn--secondary btn--block" href="{{k.base}}/thi-thu">Thi thử đề ngẫu nhiên</a>
+      </div>
+    </aside>
+  </div>
+  {{> partials/gx-src}}
+</div>
+<script type="application/json" id="gx-data">{{{clientJson}}}</script>
+<script type="module" src="/js/gplx-on-tap.js"></script>

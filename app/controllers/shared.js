@@ -27,6 +27,7 @@ export const MENU = [
   more: [
     { label: 'Thi bằng lái xe máy', href: '/thi-bang-lai-xe-may' },
     { label: 'Thi bằng lái ô tô', href: '/thi-bang-lai-o-to' },
+    { label: 'Lệ phí thi bằng lái', href: '/le-phi-thi-bang-lai' },
     { label: 'Mức phạt xe máy', href: '/muc-phat-xe-may' },
   ] },
 ];

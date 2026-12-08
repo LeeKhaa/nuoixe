@@ -25,6 +25,7 @@ export const PAGES = {
   'muc-phat-xe-may': ['Tra cứu', 'Mức phạt lỗi xe máy', 'Vượt đèn đỏ, nồng độ cồn, mũ bảo hiểm, trừ điểm bằng lái'],
   'thi-bang-lai-xe-may': ['Thi bằng lái xe máy A1, A', 'Thi thử 250 câu có đáp án', 'Đề ngẫu nhiên như thi thật, học theo chương, có hình'],
   'thi-bang-lai-o-to': ['Thi bằng lái ô tô hạng B', 'Thi thử 600 câu có đáp án', 'Đề ngẫu nhiên như thi thật, học theo chương, có hình'],
+  'le-phi-thi-bang-lai': ['Lệ phí thi bằng lái', 'Phí sát hạch và cấp bằng xe máy, ô tô', 'Mức thu thống nhất cả nước từ 01/01/2026'],
   blog: ['Blog', 'Chuyện tiền nong khi nuôi xe', 'Bài ngắn, có số: tiền xăng, trả góp, chọn xe'],
 };
 export const carPages = () => Object.fromEntries(xe.withPage().map((m) => [`xe-${m.slug}`, [`${m.typeLabel} ${m.brand}`, m.fullName, 'Giá từng phiên bản, ăn xăng, chi phí nuôi mỗi tháng']]));

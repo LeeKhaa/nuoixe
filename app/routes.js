@@ -29,9 +29,13 @@ export const routes = [
   ...gplx.KINDS.flatMap((g) => [
     { path: g.BASE, handler: g.hub },
     { path: `${g.BASE}/thi-thu`, handler: g.thiThu },
+    { path: `${g.BASE}/on-tap`, handler: () => g.onTap('sai') },
+    { path: `${g.BASE}/luyen-sa-hinh`, handler: () => g.onTap('sa-hinh') },
+    { path: `${g.BASE}/meo-nho`, handler: g.meoNho },
     ...g.CHAPTERS.map((c) => ({ path: c.href, handler: () => g.chapter(c.slug) })),
     ...g.questionIds().map((id) => ({ path: `${g.BASE}/cau-${id}`, handler: () => g.cau(id) })),
   ]),
+  { path: '/le-phi-thi-bang-lai', handler: gplx.lePhi },
   { path: '/xe', handler: xeCtrl.list },
   // Mỗi xe đủ dữ liệu một trang /xe/[ma]
   ...xe.withPage().map((m) => ({ path: `/xe/${m.slug}`, handler: () => xeCtrl.detail(m.slug) })),

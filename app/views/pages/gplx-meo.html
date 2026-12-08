@@ -1,0 +1,27 @@
+<div class="container tool-page" data-gx-store="{{k.store}}">
+  <div class="tool-page__head gx-head">
+    {{> partials/breadcrumb}}
+    <h1 class="t-h2">Mẹo nhớ thi bằng lái {{k.short}}</h1>
+    {{> partials/gx-kinds}}
+  </div>
+  <p class="gx-lead gx-lead--meo">Mỗi mẹo gom các câu cùng một quy định trong bộ đề hạng {{k.short}}. Bấm số câu để xem câu hỏi gốc và đáp án.</p>
+  <div class="gx-layout">
+    <div class="gx-meo">{{#tips}}
+      <article class="gx-meo__item" id="{{id}}">
+        <h2>{{title}}</h2>
+        <p>{{text}}</p>
+        <p class="gx-meo__refs"><span>Áp dụng cho câu</span>{{#refs}}<a href="{{href}}">{{id}}</a>{{/refs}}</p>
+      </article>{{/tips}}
+    </div>
+    <aside class="gx-aside" aria-labelledby="gx-aside-h">
+      <div class="gx-start">
+        <h2 id="gx-aside-h">Học xong mẹo, làm thử</h2>
+        <p class="gx-small">Mẹo chỉ giúp nhớ nhanh. Vẫn nên học hết các câu theo chương.</p>
+        <a class="btn btn--primary btn--block" href="{{k.base}}/thi-thu">Thi thử đề ngẫu nhiên</a>
+        <a class="btn btn--secondary btn--block" href="{{k.base}}/on-tap">Ôn câu làm sai</a>
+        <a class="btn btn--secondary btn--block" href="{{k.base}}">Học theo chương</a>
+      </div>
+    </aside>
+  </div>
+  {{> partials/gx-src}}
+</div>

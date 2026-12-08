@@ -4,6 +4,8 @@
 import { site } from '../config.js';
 import DA from '../../data/thi-bang-lai.json' with { type: 'json' };
 import DB from '../../data/thi-bang-lai-b.json' with { type: 'json' };
+import MEO from '../../data/gplx-meo.json' with { type: 'json' };
+import FEE from '../../data/le-phi-thi-bang-lai.json' with { type: 'json' };
 import { ruleFor } from '../models/gplx.model.js';
 import { vnToday } from '../models/moc.model.js';
 import { meta, formatDate } from './shared.js';
@@ -90,9 +92,20 @@ function makeKind(K) {
           description: `Thi thử lý thuyết bằng lái ${K.name} như thi thật: đề ${r.now.count} câu, ${r.now.minutes} phút, có câu điểm liệt. Học ${total} câu theo chương, có đáp án và hình minh họa.`,
           path: BASE, current: HOME, crumbs: crumbs(),
         }),
-        k: k(), r, chapters: CHAPTERS, total, src: src(),
+        k: k(), r, chapters: CHAPTERS, total, src: src(), extra: moreLinks(),
       },
     };
+  }
+
+  // Ôn tập và tra cứu thêm (trang tổng quan)
+  function moreLinks() {
+    const sa = CHAPTERS.find((c) => c.id === 'sa-hinh');
+    return [
+      { href: `${BASE}/on-tap`, label: 'Ôn câu làm sai', sub: 'Và câu chưa học', wrong: true },
+      { href: `${BASE}/luyen-sa-hinh`, label: 'Luyện sa hình', sub: `${sa.count} câu, xáo ngẫu nhiên` },
+      { href: `${BASE}/meo-nho`, label: 'Mẹo nhớ', sub: `${tips().length} mẹo khớp đáp án` },
+      { href: '/le-phi-thi-bang-lai', label: 'Lệ phí thi', sub: 'Phí sát hạch, cấp bằng' },
+    ];
   }
 
   function thiThu() {
@@ -150,7 +163,82 @@ function makeKind(K) {
     };
   }
 
-  return { key: K.key, BASE, CHAPTERS, questionIds, hub, thiThu, chapter, cau };
+  // Mẹo nhớ: chỉ mẹo có câu trong bộ đề của loại bằng này; mỗi mẹo dẫn tới câu gốc
+  function tips() {
+    return MEO.tips.map((t) => ({ ...t, refs: t.checks.filter((c) => byId[c.id]).map((c) => ({ id: c.id, href: `${BASE}/cau-${c.id}` })) }))
+      .filter((t) => t.refs.length);
+  }
+
+  function meoNho() {
+    const list = tips();
+    return {
+      view: 'pages/gplx-meo',
+      data: {
+        ...meta({
+          title: `${list.length} mẹo nhớ thi bằng lái ${K.short} khớp đáp án`,
+          description: `Mẹo nhớ nhanh khi thi lý thuyết bằng lái ${K.name}: khoảng cách, tốc độ, độ tuổi, xe ưu tiên... Mỗi mẹo dẫn tới câu hỏi gốc để đối chiếu đáp án.`,
+          path: `${BASE}/meo-nho`, current: HOME, crumbs: crumbs({ name: 'Mẹo nhớ', path: `${BASE}/meo-nho` }),
+        }),
+        k: k(), tips: list, src: src(),
+      },
+    };
+  }
+
+  // Ôn tập từng câu: câu làm sai, câu chưa làm, sa hình, điểm liệt (lấy tiến độ trên máy người dùng)
+  const MODES = [
+    { v: 'sai', label: 'Câu làm sai' }, { v: 'chua-lam', label: 'Câu chưa làm' },
+    { v: 'sa-hinh', label: 'Sa hình' }, { v: 'liet', label: 'Điểm liệt' },
+  ];
+  function onTap(mode = 'sai') {
+    const sa = CHAPTERS.find((c) => c.id === 'sa-hinh');
+    const isSa = mode === 'sa-hinh';
+    const path = isSa ? `${BASE}/luyen-sa-hinh` : `${BASE}/on-tap`;
+    const name = isSa ? 'Luyện sa hình' : 'Ôn tập';
+    return {
+      view: 'pages/gplx-on-tap',
+      data: {
+        ...meta({
+          title: isSa ? `Luyện ${sa.count} câu sa hình thi bằng lái ${K.short}` : `Ôn câu làm sai, câu chưa học thi bằng lái ${K.short}`,
+          description: isSa
+            ? `Luyện ${sa.count} câu sa hình (tình huống giao thông có hình) trong bộ đề thi bằng lái ${K.name}: làm từng câu, biết đúng sai ngay, thứ tự ngẫu nhiên.`
+            : `Ôn lại câu đã làm sai và câu chưa học trong ${total} câu thi bằng lái ${K.name}. Tiến độ lưu trên máy của bạn, không cần đăng ký.`,
+          path, current: HOME, crumbs: crumbs({ name, path }),
+        }),
+        k: k(), h1: isSa ? `Luyện sa hình: ${sa.count} câu` : 'Ôn câu sai và câu chưa học',
+        modes: MODES.map((m) => ({ ...m, on: m.v === mode })), src: src(),
+        clientJson: json({ mode, base: BASE, questions: D.questions.map(({ id, group, q, opts, ans, liet, img }) => ({ id, group, q, opts, ans, liet, img })), groups: groupShort }),
+      },
+    };
+  }
+
+  return { key: K.key, BASE, CHAPTERS, questionIds, hub, thiThu, chapter, cau, meoNho, onTap };
 }
 
 export const KINDS = KIND_CFG.map(makeKind);
+
+// Lệ phí thi bằng lái: phí sát hạch + lệ phí cấp bằng (Thông tư 154/2025/TT-BTC)
+const vnd = (n) => `${n.toLocaleString('vi-VN')} đ`;
+export function lePhi() {
+  const row = (x) => ({ ...x, money: vnd(x.vnd) });
+  const sum = (items) => items.filter((x) => !x.dropped).reduce((a, x) => a + x.vnd, 0);
+  const motoTotal = sum(FEE.moto.items) + FEE.license.vnd;
+  const otoTotal = sum(FEE.oto.items) + FEE.license.vnd;
+  const s = FEE.source;
+  const tt108 = DB.sources.tt108;
+  return {
+    view: 'pages/le-phi-thi',
+    data: {
+      ...meta({
+        title: `Lệ phí thi bằng lái xe máy, ô tô ${site.year}`,
+        description: `Thi bằng lái xe máy A1, A hết ${vnd(motoTotal)}, ô tô hạng B hết ${vnd(otoTotal)} gồm phí sát hạch và lệ phí cấp bằng, theo ${s.name}.`,
+        path: '/le-phi-thi-bang-lai', current: HOME,
+        crumbs: [{ name: 'Thi bằng lái', path: HOME }, { name: 'Lệ phí thi', path: '/le-phi-thi-bang-lai' }],
+      }),
+      moto: { ...FEE.moto, items: FEE.moto.items.map(row) }, oto: { ...FEE.oto, items: FEE.oto.items.map(row) },
+      license: row(FEE.license), motoTotal: vnd(motoTotal), otoTotal: vnd(otoTotal), noRefund: FEE.noRefund,
+      fs: { ...s, signedDate: formatDate(s.signed), effectiveDate: formatDate(s.effective) },
+      tt108: { ...tt108, date: formatDate(tt108.effective) }, updated: formatDate(FEE.updated),
+      kinds: KIND_CFG.map((K) => ({ label: `Thi thử ${K.tab.toLowerCase()} ${K.tabSub.replace('Hạng ', 'hạng ')}`, href: `${K.base}/thi-thu` })),
+    },
+  };
+}

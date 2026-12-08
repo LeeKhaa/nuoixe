@@ -31,6 +31,11 @@
     <div class="gx-ch">{{#chapters}}<a href="{{href}}" class="gx-ch__item" data-ids="{{ids}}"><b>{{label}}</b><small><span>{{count}} câu</span><span data-r="done"></span></small><span class="gx-bar"><i data-r="bar"></i></span></a>{{/chapters}}</div>
   </section>
 
+  <section class="gx-sec" aria-labelledby="gx-more-h">
+    <h2 id="gx-more-h">Ôn tập và tra cứu</h2>
+    <div class="gx-ch gx-ch--more">{{#extra}}<a href="{{href}}" class="gx-ch__item"><b>{{label}}</b><small><span{{#wrong}} data-r="wrong"{{/wrong}}>{{sub}}</span></small></a>{{/extra}}</div>
+  </section>
+
   {{> partials/gx-src}}
 </div>
 <script type="module" src="/js/gplx-hub.js"></script>

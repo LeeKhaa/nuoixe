@@ -15,10 +15,13 @@ if (last) {
   el.textContent = `Lần trước: ${last.correct}/${last.total} · ${last.passed ? 'Đạt' : 'Không đạt'} · hạng ${last.hang} · ${ago(last.at)}`;
   el.hidden = false;
 }
-for (const a of document.querySelectorAll('.gx-ch__item')) {
+for (const a of document.querySelectorAll('.gx-ch__item[data-ids]')) {
   const ids = a.dataset.ids.split(',');
   const done = ids.filter((id) => id in d.hoc).length;
   if (!done) continue;
   a.querySelector('[data-r="done"]').textContent = `đã làm ${done}`;
   a.querySelector('[data-r="bar"]').style.width = `${Math.round((done / ids.length) * 100)}%`;
 }
+const wrong = Object.values(d.hoc).filter((v) => v === 0).length;
+const wEl = document.querySelector('[data-r="wrong"]');
+if (wEl && wrong) wEl.textContent = `${wrong} câu đang sai`;

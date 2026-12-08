@@ -1,0 +1,27 @@
+{
+  "note": "Phí sát hạch lái xe và lệ phí cấp giấy phép lái xe theo Thông tư 154/2025/TT-BTC. Không tự đoán số: đổi khi có thông tư mới.",
+  "updated": "2026-12-08",
+  "source": {
+    "name": "Thông tư 154/2025/TT-BTC",
+    "by": "Bộ Tài chính",
+    "signed": "2025-12-31",
+    "effective": "2026-01-01",
+    "replaces": "Thông tư 37/2023/TT-BTC",
+    "url": "https://vanban.chinhphu.vn/?docid=216544&pageid=27160"
+  },
+  "moto": {
+    "label": "Xe máy (hạng A1, A, B1)",
+    "items": [{ "name": "Sát hạch lý thuyết", "vnd": 60000 }, { "name": "Sát hạch thực hành", "vnd": 70000 }]
+  },
+  "oto": {
+    "label": "Ô tô (hạng B và các hạng ô tô khác)",
+    "items": [
+      { "name": "Sát hạch lý thuyết", "vnd": 100000 },
+      { "name": "Sát hạch trên phần mềm mô phỏng tình huống giao thông", "vnd": 100000, "dropped": true },
+      { "name": "Sát hạch thực hành trong hình (sa hình)", "vnd": 350000 },
+      { "name": "Sát hạch thực hành trên đường giao thông", "vnd": 80000 }
+    ]
+  },
+  "license": { "name": "Lệ phí cấp, đổi, cấp lại giấy phép lái xe (quốc gia, quốc tế)", "vnd": 115000 },
+  "noRefund": "Đã được thông báo lịch thi mà không đến thi thì không được hoàn lại phí đã nộp."
+}

@@ -1,0 +1,56 @@
+<div class="container tool-page">
+  <div class="tool-page__head">
+    {{> partials/breadcrumb}}
+    <h1 class="t-h2">Lệ phí thi bằng lái xe máy, ô tô {{site.year}}</h1>
+    <p class="gx-lead">Gồm phí sát hạch nộp khi thi và lệ phí cấp bằng khi đạt. Mức thu áp dụng thống nhất cả nước từ {{fs.effectiveDate}}.</p>
+  </div>
+
+  <div class="lp-sum">
+    <div class="lp-sum__item"><small>Xe máy A1, A · thi đạt 1 lần</small><b>{{motoTotal}}</b><span>Lý thuyết + thực hành + cấp bằng</span></div>
+    <div class="lp-sum__item"><small>Ô tô hạng B · thi đạt 1 lần</small><b>{{otoTotal}}</b><span>Lý thuyết + sa hình + đường trường + cấp bằng</span></div>
+  </div>
+
+  <div class="gx-layout">
+    <div class="lp-tables">
+      <section class="tk-card" aria-labelledby="lp-moto">
+        <div class="tk-card__h"><h2 id="lp-moto">{{moto.label}}</h2></div>
+        <div class="table-wrap"><table class="table">
+          <thead><tr><th scope="col">Khoản</th><th scope="col" class="is-num">Mức thu</th></tr></thead>
+          <tbody>{{#moto.items}}<tr><th scope="row">{{name}}</th><td class="is-num">{{money}}/lần</td></tr>{{/moto.items}}
+          <tr><th scope="row">{{license.name}}</th><td class="is-num">{{license.money}}/lần</td></tr>
+          <tr class="lp-total"><th scope="row">Thi đạt ngay lần đầu</th><td class="is-num">{{motoTotal}}</td></tr></tbody>
+        </table></div>
+      </section>
+      <section class="tk-card" aria-labelledby="lp-oto">
+        <div class="tk-card__h"><h2 id="lp-oto">{{oto.label}}</h2></div>
+        <div class="table-wrap"><table class="table">
+          <thead><tr><th scope="col">Khoản</th><th scope="col" class="is-num">Mức thu</th></tr></thead>
+          <tbody>{{#oto.items}}<tr{{#dropped}} class="lp-off"{{/dropped}}><th scope="row">{{name}}{{#dropped}}<small>Hạng B không còn thi phần này từ {{tt108.date}}</small>{{/dropped}}</th><td class="is-num">{{money}}/lần</td></tr>{{/oto.items}}
+          <tr><th scope="row">{{license.name}}</th><td class="is-num">{{license.money}}/lần</td></tr>
+          <tr class="lp-total"><th scope="row">Hạng B thi đạt ngay lần đầu</th><td class="is-num">{{otoTotal}}</td></tr></tbody>
+        </table></div>
+      </section>
+      <ul class="tk-facts">
+        <li>Phí sát hạch tính theo lần thi (đồng/lần).</li>
+        <li>{{noRefund}}</li>
+        <li>Chưa gồm học phí ở cơ sở đào tạo lái xe và tiền khám sức khỏe.</li>
+      </ul>
+    </div>
+    <aside class="gx-aside" aria-labelledby="gx-aside-h">
+      <div class="gx-start">
+        <h2 id="gx-aside-h">Ôn thi cho chắc</h2>
+        <p class="gx-small">Thi trượt là mất thêm phí. Thi thử đến khi đạt đều rồi hãy đi thi.</p>
+        {{#kinds}}<a class="btn btn--secondary btn--block" href="{{href}}">{{label}}</a>{{/kinds}}
+      </div>
+    </aside>
+  </div>
+
+  <details class="tk-note gx-src">
+    <summary>Nguồn</summary>
+    <ul>
+      <li><a href="{{fs.url}}" rel="noopener" target="_blank">{{fs.name}}</a> của {{fs.by}}, ký {{fs.signedDate}}, hiệu lực {{fs.effectiveDate}}, thay {{fs.replaces}}: biểu mức thu phí sát hạch lái xe và lệ phí cấp giấy phép lái xe.</li>
+      <li><a href="{{tt108.url}}" rel="noopener" target="_blank">{{tt108.name}}</a>: bỏ phần thi mô phỏng tình huống giao thông từ {{tt108.date}}.</li>
+      <li>Cập nhật {{updated}}.</li>
+    </ul>
+  </details>
+</div>
