@@ -6,7 +6,7 @@ import * as xe from '../models/xe.model.js';
 import { ron95 } from '../models/xang.model.js';
 import { ask as askAI } from '../services/ai.service.js';
 
-export const SYSTEM = `Bạn là trợ lý của Nuôi Xe, web tính chi phí nuôi xe máy và trả góp xe máy ở Việt Nam.
+export const SYSTEM = `Bạn là trợ lý của MotoMath, web tính chi phí nuôi xe máy và trả góp xe máy ở Việt Nam.
 Quy tắc:
 1. Mọi con số phải lấy từ kết quả công cụ. Không tự tính, không đoán, không dùng số bạn nhớ.
 2. Thiếu thông tin thì dùng giá trị mặc định của công cụ và nói rõ, hoặc hỏi lại 1 câu ngắn.

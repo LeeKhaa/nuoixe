@@ -1,4 +1,4 @@
-# Kế hoạch dự án: Nuôi Xe (tên tạm)
+# Kế hoạch dự án: MotoMath (tên tạm)
 
 > Web công cụ tính chi phí xe máy cho người Việt, có trợ lý AI và blog do AI viết nháp.
 > Phiên bản kế hoạch: 2.0 — 05/12/2026 (bỏ Claude API, cấu trúc MVC, chia giai đoạn code). Tài liệu viết theo góc nhìn BA, nguyên tắc xuyên suốt: **0 đồng chi phí vận hành**.
@@ -73,7 +73,7 @@ Nguyên tắc: **AI là lớp phụ**. AI lỗi hoặc hết hạn mức miễn 
 
 | ID | Tính năng AI | Mô tả | Bản đầu? |
 |---|---|---|---|
-| A1 | **Trợ lý "Hỏi Nuôi Xe"** | Chat ở góc mọi trang. Hiểu câu hỏi → gọi model tính / tra dữ liệu xe → trả lời ngắn kèm số và link tới công cụ. Gộp luôn "nhập bằng lời" và "giải thích kết quả". | ✅ GĐ7 |
+| A1 | **Trợ lý "Hỏi MotoMath"** | Chat ở góc mọi trang. Hiểu câu hỏi → gọi model tính / tra dữ liệu xe → trả lời ngắn kèm số và link tới công cụ. Gộp luôn "nhập bằng lời" và "giải thích kết quả". | ✅ GĐ7 |
 | A6 | **AI viết nháp blog** | Chạy lệnh (hoặc tự chạy mỗi tuần) → AI viết nháp Markdown có số từ dữ liệu site → bạn duyệt rồi mới đăng. | ✅ GĐ8 |
 | A4 | Kiểm tra gói trả góp | Dán báo giá → AI trích số → chỉ ra lãi thật, phí ẩn | Để sau |
 | A5 | Tư vấn chọn xe | Hỏi 5 câu → gợi ý 3 mẫu | Để sau |
@@ -140,7 +140,7 @@ Tổng chi phí sở hữu = giá lăn bánh (giá xe + lệ phí trước bạ 
 Giá bán lại lấy từ mẫu tin rao xe cũ thu thập tay (ghi số mẫu, ngày). Lệ phí trước bạ / phí biển số: bảng theo tỉnh, ghi văn bản pháp luật làm nguồn, kiểm tra lại trước khi đăng.
 URL dạng `/so-sanh/winner-x-vs-exciter-155` cho các cặp phổ biến (mỗi cặp là một trang SEO).
 
-### A1 — Trợ lý "Hỏi Nuôi Xe"
+### A1 — Trợ lý "Hỏi MotoMath"
 
 **Luồng xử lý:**
 ```
@@ -415,7 +415,7 @@ So sánh 3 năm (F4) + trang `/so-sanh/a-vs-b`; thêm mẫu xe; các tính năng
 | ID | Câu hỏi | Đề xuất của BA |
 |---|---|---|
 | **D1** | Tên miền: miễn phí (`nuoixe.pages.dev`) hay mua .vn? | Đây là khoản **duy nhất** phá nguyên tắc 0đ. Đề xuất: chạy `pages.dev` trong GĐ0–GĐ4 để thử; nếu từ khóa đủ người tìm thì mua .vn **trước GĐ5** (trước khi gắn Search Console và có backlink), vì chuyển tên miền sau khi đã có thứ hạng sẽ mất một phần thứ hạng. |
-| D2 | Tên web: Nuôi Xe? | Nuôi Xe (khớp từ khóa trụ cột, dùng được cho cả ô tô sau này) |
+| D2 | Tên web: MotoMath? | MotoMath (khớp từ khóa trụ cột, dùng được cho cả ô tô sau này) |
 | D3 | Repo public hay private? | Private (giữ dữ liệu tự thu thập); hạn mức phút Actions vẫn đủ |
 | D4 | AI chính / dự phòng | Gemini Flash / Groq (đều miễn phí); kiểm tra hạn mức trước GĐ7 |
 | D5 | Ai duyệt bài blog, bao lâu một lần? | Bạn, 2 bài/tuần, mỗi bài ~20 phút |

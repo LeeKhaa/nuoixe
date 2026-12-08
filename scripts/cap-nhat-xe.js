@@ -7,7 +7,7 @@
 // Giá một phiên bản đổi quá 30% hoặc trang đổi cấu trúc → không ghi mẫu đó, báo lỗi (Action mở Issue).
 import fs from 'node:fs';
 
-const UA = 'Mozilla/5.0 (compatible; NuoiXeBot/1.0; +https://nuoixe.dieuphoixe.workers.dev/gioi-thieu)';
+const UA = 'Mozilla/5.0 (compatible; MotoMathBot/1.0; +https://nuoixe.dieuphoixe.workers.dev/gioi-thieu)';
 const FILE = new URL('../data/xe.json', import.meta.url);
 export const HONDA = 'https://www.honda.com.vn/xe-may/san-pham';
 export const YAMAHA = 'https://yamaha-motor.com.vn/xe/';

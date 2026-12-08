@@ -13,7 +13,7 @@ import { write } from '../app/services/ai.service.js';
 
 const FILE = new URL('../data/moc-quy-dinh.json', import.meta.url);
 const CAND = new URL('../data/moc-ung-vien.json', import.meta.url);
-const UA = 'Mozilla/5.0 (compatible; NuoiXeBot/1.0; +https://nuoixe.dieuphoixe.workers.dev/gioi-thieu)';
+const UA = 'Mozilla/5.0 (compatible; MotoMathBot/1.0; +https://nuoixe.dieuphoixe.workers.dev/gioi-thieu)';
 
 export const FEEDS = [
   'https://vnexpress.net/rss/oto-xe-may.rss',

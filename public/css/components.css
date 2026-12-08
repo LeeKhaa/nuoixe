@@ -1,4 +1,4 @@
-/* Nuôi Xe — components.css (chép từ Nuôi Xe Design System, components/bundle.css).
+/* MotoMath — components.css (chép từ MotoMath Design System, components/bundle.css).
    Dùng SAU tokens.css. Mọi màu, khoảng cách, bo góc đều là biến từ design/tokens.json.
    Viết theo MÁY TÍNH TRƯỚC: giá trị gốc cho ≥ 900 px, thu nhỏ bằng @media (max-width: 899px / 599px).
    Font Be Vietnam Pro nạp bằng <link> trong layouts/main.html. */
@@ -214,7 +214,7 @@ img, svg { display: block; max-width: 100%; }
 .site-header { position: sticky; top: 0; z-index: var(--z-header); background: var(--bg); border-bottom: 1px solid var(--line); }
 .site-header__inner { display: flex; align-items: center; gap: var(--space-6); height: var(--header-h); }
 .brand { display: inline-flex; align-items: center; gap: var(--space-2); color: var(--ink); font-size: 19px; font-weight: 700; text-decoration: none; }
-.site-header .brand { font-size: 21px; text-transform: uppercase; letter-spacing: 0.02em; }
+.site-header .brand { font-size: 21px; letter-spacing: 0.01em; }
 /* Ngày hôm nay (giờ Việt Nam), cạnh logo; nuoixe.js điền */
 .site-date { margin-left: calc(var(--space-6) * -1 + var(--space-4)); padding-left: var(--space-4); border-left: 1px solid var(--line); font-size: 13px; line-height: 20px; color: var(--muted); white-space: nowrap; }
 @media (max-width: 599px) { .site-date { display: none; } }

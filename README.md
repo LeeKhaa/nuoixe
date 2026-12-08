@@ -1,4 +1,4 @@
-# Nuôi Xe
+# MotoMath
 
 Công cụ tính chi phí nuôi xe máy, trả góp và so sánh xe. Kế hoạch đầy đủ: [PLAN.md](PLAN.md).
 
@@ -38,7 +38,7 @@ tests/             Kiểm tra tự động (node:test)
 
 ## Giao diện
 
-Theo **Nuôi Xe Design System** (bản máy tính trước). Dùng class có sẵn trong `components.css` (`.btn--primary`, `.field`, `.result`, `.table`…), CSS trang chỉ dùng `var(--token)`, không viết mã màu. Đổi màu/chữ: sửa `design/tokens.json` (và cập nhật design system cho khớp).
+Theo **MotoMath Design System** (bản máy tính trước). Dùng class có sẵn trong `components.css` (`.btn--primary`, `.field`, `.result`, `.table`…), CSS trang chỉ dùng `var(--token)`, không viết mã màu. Đổi màu/chữ: sửa `design/tokens.json` (và cập nhật design system cho khớp).
 
 ## Dữ liệu xe (`data/xe.json`)
 

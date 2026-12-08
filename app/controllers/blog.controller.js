@@ -52,7 +52,7 @@ export function list() {
     data: {
       ...meta({
         title: 'Blog: tiền nuôi xe, trả góp, chọn xe',
-        description: 'Bài ngắn, có số, có nguồn về chi phí nuôi xe máy, trả góp và chọn xe. Số trong bài tính bằng công cụ của Nuôi Xe.',
+        description: 'Bài ngắn, có số, có nguồn về chi phí nuôi xe máy, trả góp và chọn xe. Số trong bài tính bằng công cụ của MotoMath.',
         path: '/blog', current: '/blog',
         crumbs: [{ name: 'Blog', path: '/blog' }],
       }),

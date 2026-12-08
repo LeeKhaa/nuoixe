@@ -35,7 +35,7 @@ test('build ra trang chủ, 404 và file tĩnh', () => {
 test('trang chủ có tiêu đề, mô tả, canonical, ngôn ngữ vi', () => {
   const html = read('/index.html');
   assert.match(html, /<html lang="vi"[ >]/);
-  assert.match(html, /<title>Nuôi Xe – .+<\/title>/);
+  assert.match(html, /<title>MotoMath – .+<\/title>/);
   assert.match(html, /<meta name="description" content=".{50,}">/);
   assert.ok(html.includes(`<link rel="canonical" href="${site.url}/">`));
   assert.equal((html.match(/<h1[ >]/g) || []).length, 1, 'đúng 1 thẻ h1');

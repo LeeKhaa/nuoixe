@@ -3,7 +3,7 @@
   <h1 class="visually-hidden">Chính sách bảo mật</h1>
   <div class="prose">
     <p class="muted">Có hiệu lực từ {{effective}}.</p>
-    <p class="t-body-lg">Tóm tắt: Nuôi Xe không có tài khoản, không có form thu thông tin, không đặt cookie theo dõi. Số bạn nhập vào công cụ nằm trên máy của bạn. Chỉ khi bạn tự gõ câu hỏi cho trợ lý, câu hỏi đó mới được gửi đi (xem mục <a href="#tro-ly">Trợ lý hỏi đáp</a>).</p>
+    <p class="t-body-lg">Tóm tắt: MotoMath không có tài khoản, không có form thu thông tin, không đặt cookie theo dõi. Số bạn nhập vào công cụ nằm trên máy của bạn. Chỉ khi bạn tự gõ câu hỏi cho trợ lý, câu hỏi đó mới được gửi đi (xem mục <a href="#tro-ly">Trợ lý hỏi đáp</a>).</p>
 
     <h2>Số bạn nhập vào công cụ</h2>
     <p>Quãng đường, giá xăng, giá xe, lãi suất… được tính ngay trên trình duyệt của bạn, không gửi về máy chủ nào.</p>
@@ -14,7 +14,7 @@
     </ul>
 
     <h2>Dữ liệu kỹ thuật khi bạn truy cập</h2>
-    <p>Web chạy trên Cloudflare. Như mọi máy chủ web, Cloudflare nhận địa chỉ IP, loại trình duyệt và trang được mở để phục vụ trang và chống tấn công, theo <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener" target="_blank">chính sách bảo mật của Cloudflare</a>. Nuôi Xe không dùng dữ liệu này để nhận diện bạn.</p>
+    <p>Web chạy trên Cloudflare. Như mọi máy chủ web, Cloudflare nhận địa chỉ IP, loại trình duyệt và trang được mở để phục vụ trang và chống tấn công, theo <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener" target="_blank">chính sách bảo mật của Cloudflare</a>. MotoMath không dùng dữ liệu này để nhận diện bạn.</p>
     {{#analytics}}<p>Chúng tôi dùng Cloudflare Web Analytics để đếm lượt xem trang. Công cụ này không dùng cookie và không theo dõi bạn qua các trang web khác.</p>{{/analytics}}
     {{^analytics}}<p>Hiện web chưa gắn công cụ thống kê nào. Nếu gắn, chúng tôi chỉ dùng loại không cookie (Cloudflare Web Analytics) và sẽ cập nhật trang này.</p>{{/analytics}}
     <p>Font chữ được lưu ngay trên web này, không tải từ Google hay bên thứ ba.</p>
@@ -23,7 +23,7 @@
     <p>Trợ lý chỉ hoạt động khi bạn mở khung chat và gửi câu hỏi. Khi đó:</p>
     <ul>
       <li><b>Gửi đi những gì:</b> câu hỏi bạn gõ và tối đa 4 tin gần nhất trong cùng cuộc trò chuyện. Không gửi tên, email hay số bạn đã nhập ở các công cụ khác.</li>
-      <li><b>Gửi tới ai:</b> máy chủ Nuôi Xe trên Cloudflare chuyển câu hỏi tới dịch vụ AI để soạn câu trả lời: Google Gemini, hoặc Groq khi Gemini bận. Chúng tôi dùng gói miễn phí của các dịch vụ này; theo điều khoản của họ, nội dung gửi qua gói miễn phí <b>có thể được họ xem và dùng để cải thiện sản phẩm</b>. Vì vậy đừng gõ họ tên, số điện thoại, số CCCD hay thông tin riêng tư vào khung chat.</li>
+      <li><b>Gửi tới ai:</b> máy chủ MotoMath trên Cloudflare chuyển câu hỏi tới dịch vụ AI để soạn câu trả lời: Google Gemini, hoặc Groq khi Gemini bận. Chúng tôi dùng gói miễn phí của các dịch vụ này; theo điều khoản của họ, nội dung gửi qua gói miễn phí <b>có thể được họ xem và dùng để cải thiện sản phẩm</b>. Vì vậy đừng gõ họ tên, số điện thoại, số CCCD hay thông tin riêng tư vào khung chat.</li>
       <li><b>Chúng tôi lưu gì:</b> để trả lời nhanh, câu trả lời cho câu hỏi giống nhau được lưu tạm tối đa 1 ngày. Để giới hạn số lượt mỗi ngày, chúng tôi đếm lượt theo một mã băm của địa chỉ IP kèm ngày (không lưu IP gốc, mã đổi mỗi ngày), xóa sau 1 ngày. Chúng tôi không lưu IP cùng nội dung câu hỏi.</li>
       <li><b>Khi bạn bấm 👍 hoặc 👎:</b> chúng tôi đếm số lượt. Riêng 👎, câu hỏi và câu trả lời đó được lưu 90 ngày (không kèm IP) để sửa lỗi trợ lý.</li>
       <li>Có thể có bước kiểm tra chống bot của Cloudflare (Turnstile) khi gửi câu hỏi.</li>

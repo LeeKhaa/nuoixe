@@ -23,7 +23,7 @@ date: 2026-12-06
 draft: true
 keyword: "vision hay lead"
 title: "${title}"
-description: "So sánh Vision hay Lead theo giá đề xuất, tiền xăng mỗi tháng và tiền trả góp. Số tính tự động bằng công cụ Nuôi Xe, có bảng cho từng quãng đường."
+description: "So sánh Vision hay Lead theo giá đề xuất, tiền xăng mỗi tháng và tiền trả góp. Số tính tự động bằng công cụ MotoMath, có bảng cho từng quãng đường."
 category: chon-xe
 tool: /chi-phi-nuoi-xe
 cars: [vision, lead-125]
