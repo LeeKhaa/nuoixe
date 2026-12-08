@@ -2,7 +2,7 @@
   "name": "nuoixe",
   "private": true,
   "type": "module",
-  "description": "MotoMath – công cụ tính chi phí nuôi xe, trả góp xe máy",
+  "description": "Cẩm Nang Xe Việt – công cụ tính chi phí nuôi xe, trả góp xe máy",
   "engines": {
     "node": ">=20"
   },

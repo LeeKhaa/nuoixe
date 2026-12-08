@@ -54,7 +54,7 @@ export function prompt(topic, nums, existing) {
   const keyDoc = Object.entries(CAR_KEYS).map(([k, d]) => `  .${k}: ${d}`).join('\n');
   const general = Object.entries(GENERAL_KEYS).map(([k, d]) => `- {{${k}}} = ${nums[k]} (${d})`).join('\n');
   const otherCars = xe.withPage().filter((m) => !cars.includes(m.slug)).map((m) => `${m.slug} (${m.fullName})`).join(', ');
-  return `Viết một bài blog cho MotoMath.
+  return `Viết một bài blog cho Cẩm Nang Xe Việt.
 
 Từ khóa chính: "${topic.tu_khoa}"
 Chủ đề gợi ý: ${topic.chu_de}
@@ -90,7 +90,7 @@ faq:
 (thân bài ${LIMITS.words[0]}–${LIMITS.words[1]} chữ)`;
 }
 
-export const SYSTEM = `Bạn là biên tập viên của MotoMath, web tính chi phí nuôi xe máy và trả góp ở Việt Nam. Viết tiếng Việt tự nhiên, rõ ràng, như người hiểu xe nói với người mua xe bình thường.
+export const SYSTEM = `Bạn là biên tập viên của Cẩm Nang Xe Việt, web tính chi phí nuôi xe máy và trả góp ở Việt Nam. Viết tiếng Việt tự nhiên, rõ ràng, như người hiểu xe nói với người mua xe bình thường.
 Quy tắc bắt buộc:
 1. KHÔNG tự viết bất kỳ con số tiền, giá, lít, km/lít, phần trăm nào. Mọi số liệu phải là ô {{khóa}} có trong danh sách. Chỉ được viết thẳng các giả định đầu vào của ô số: 15, 30, 50 km/ngày, 26 ngày/tháng, trả trước 30%, 12, 24 tháng, 1,5%/tháng, và số nhỏ từ 0 đến 12.
 2. Không viết số bằng chữ ("vài triệu", "cả trăm nghìn"). Không gọi xe nào trên site là "phân khối lớn". Không bịa thông tin kỹ thuật, khuyến mãi, chính sách cửa hàng hay số liệu không có trong danh sách. Không biết thì không viết.
@@ -140,7 +140,7 @@ async function main() {
 // Nội dung Pull Request: hướng dẫn duyệt + bản đọc thử đã điền số
 export function prBody(md, slug, topic, provider, nums) {
   const [, front, body] = md.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
-  const filled = fill(body, nums).replace(/\]\(\//g, '](https://nuoixe.dieuphoixe.workers.dev/');
+  const filled = fill(body, nums).replace(/\]\(\//g, '](https://camnangxeviet.com/');
   const get = (k) => fill((front.match(new RegExp(`^${k}:\\s*"?(.*?)"?\\s*$`, 'm')) || [])[1] || '', nums);
   return `## Bài nháp chờ duyệt: ${get('title')}
 

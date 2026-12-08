@@ -1,8 +1,10 @@
 // Thông tin chung của site. Đổi tên miền / tên web chỉ cần sửa ở đây.
 export const site = {
-  name: 'MotoMath',
+  name: 'Cẩm Nang Xe Việt',
   tagline: 'Tính chi phí nuôi xe, trả góp và so sánh xe máy',
-  url: 'https://nuoixe.dieuphoixe.workers.dev',
+  url: 'https://camnangxeviet.com',
+  // Địa chỉ cũ / phụ: mở ở đây thì tự chuyển về url (trang tĩnh không qua Worker nên chuyển bằng JS, kèm canonical)
+  oldHosts: ['nuoixe.dieuphoixe.workers.dev', 'www.camnangxeviet.com'],
   lang: 'vi',
   year: new Date().getFullYear(),
   // Email nhận góp ý / báo số sai. null = chưa có (trang Liên hệ ghi "đang cập nhật").

@@ -28,7 +28,7 @@ Site tự làm phần còn lại:
 
 ## 3. Nhờ AI viết bài
 
-Site có sẵn một file hướng dẫn cho AI: **https://nuoixe.dieuphoixe.workers.dev/huong-dan-ai.md**. Cũng tải được bằng nút **Tải file hướng dẫn cho AI** ở trang /bang-so-lieu.
+Site có sẵn một file hướng dẫn cho AI: **https://camnangxeviet.com/huong-dan-ai.md**. Cũng tải được bằng nút **Tải file hướng dẫn cho AI** ở trang /bang-so-lieu.
 
 Trong file có:
 - khuôn bài và văn phong;

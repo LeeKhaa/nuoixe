@@ -15,7 +15,7 @@ import { execFileSync } from 'node:child_process';
 const SITE = 'https://www.petrolimex.com.vn';
 const LIST = `${SITE}/ndi/thong-cao-bao-chi.html`;
 const FILE = new URL('../data/xang.json', import.meta.url);
-const UA = 'Mozilla/5.0 (compatible; MotoMathBot/1.0; +https://nuoixe.dieuphoixe.workers.dev/gioi-thieu)';
+const UA = 'Mozilla/5.0 (compatible; CamNangXeVietBot/1.0; +https://camnangxeviet.com/gioi-thieu)';
 export const LIMITS = { min: 15000, max: 40000, maxChange: 0.15, maxGap: 3000 };
 
 // Thử lại 4 lần (chờ 5, 15, 30 giây): trang Petrolimex đôi khi không phản hồi

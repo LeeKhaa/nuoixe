@@ -53,7 +53,7 @@ export function list() {
     data: {
       ...meta({
         title: 'Blog: tiền nuôi xe, trả góp, chọn xe',
-        description: 'Bài ngắn, có số, có nguồn về chi phí nuôi xe máy, trả góp và chọn xe. Số trong bài tính bằng công cụ của MotoMath.',
+        description: 'Bài ngắn, có số, có nguồn về chi phí nuôi xe máy, trả góp và chọn xe. Số trong bài tính bằng công cụ của Cẩm Nang Xe Việt.',
         path: '/blog', current: '/blog',
         crumbs: [{ name: 'Blog', path: '/blog' }],
       }),
@@ -160,7 +160,7 @@ export function soLieu() {
   return {
     view: 'pages/bang-so-lieu',
     data: {
-      ...meta({ title: 'Bảng ô số liệu cho bài viết', description: 'Danh sách ô số liệu dùng khi viết bài blog MotoMath.', path: '/bang-so-lieu' }),
+      ...meta({ title: 'Bảng ô số liệu cho bài viết', description: 'Danh sách ô số liệu dùng khi viết bài blog Cẩm Nang Xe Việt.', path: '/bang-so-lieu' }),
       noindex: true,
       count: Object.keys(n).length,
       groups,
@@ -194,9 +194,9 @@ export function aiBrief() {
   const posts = blog.all();
   const sample = fs.readFileSync(new URL('../../content/blog/cach-tinh-tien-xang-di-lam.md', import.meta.url), 'utf8').replace(/^---[\s\S]*?---\n/, '');
   const row = (cells) => `| ${cells.join(' | ')} |`;
-  return `# Hướng dẫn viết bài cho blog MotoMath
+  return `# Hướng dẫn viết bài cho blog Cẩm Nang Xe Việt
 
-Bạn viết bài blog tiếng Việt cho MotoMath (${site.url}), trang công cụ tính chi phí nuôi xe máy, trả góp, chọn xe cho người Việt. Người đọc là người đi làm, sinh viên đang cân nhắc mua xe hoặc muốn biết mỗi tháng tốn bao nhiêu.
+Bạn viết bài blog tiếng Việt cho Cẩm Nang Xe Việt (${site.url}), trang công cụ tính chi phí nuôi xe máy, trả góp, chọn xe cho người Việt. Người đọc là người đi làm, sinh viên đang cân nhắc mua xe hoặc muốn biết mỗi tháng tốn bao nhiêu.
 
 ## 1. Khuôn bài trả về
 

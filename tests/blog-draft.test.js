@@ -64,7 +64,7 @@ test('nội dung Pull Request: bản đọc thử đã điền số, link tuyệ
   const body = prBody(draft(), 'vision-hay-lead', { tu_khoa: 'vision hay lead', chuyen_muc: 'chon-xe' }, 'gemini', nums);
   assert.ok(!/\{\{[\w.-]+\}\}/.test(body), 'còn ô số chưa điền');
   assert.ok(body.includes(nums['vision.xang30']));
-  assert.ok(body.includes('](https://nuoixe.dieuphoixe.workers.dev/chi-phi-nuoi-xe'));
+  assert.ok(body.includes('](https://camnangxeviet.com/chi-phi-nuoi-xe'));
   assert.ok(body.includes('Merge pull request'));
 });
 

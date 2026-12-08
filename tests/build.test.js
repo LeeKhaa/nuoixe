@@ -35,7 +35,7 @@ test('build ra trang chủ, 404 và file tĩnh', () => {
 test('trang chủ có tiêu đề, mô tả, canonical, ngôn ngữ vi', () => {
   const html = read('/index.html');
   assert.match(html, /<html lang="vi"[ >]/);
-  assert.match(html, /<title>MotoMath – .+<\/title>/);
+  assert.match(html, /<title>Cẩm Nang Xe Việt – .+<\/title>/);
   assert.match(html, /<meta name="description" content=".{50,}">/);
   assert.ok(html.includes(`<link rel="canonical" href="${site.url}/">`));
   assert.equal((html.match(/<h1[ >]/g) || []).length, 1, 'đúng 1 thẻ h1');
@@ -507,4 +507,13 @@ test('trang ẩn /bang-so-lieu: đủ mọi ô số liệu, noindex, không vào
   for (const k of Object.keys(n)) assert.ok(html.includes(`data-copy="${k}"`), k);
   assert.ok(html.includes('<meta name="robots" content="noindex">'));
   assert.doesNotMatch(fs.readFileSync(new URL('../dist/sitemap.xml', import.meta.url), 'utf8'), /bang-so-lieu/);
+});
+
+test('tên miền chính camnangxeviet.com: canonical, sitemap; địa chỉ cũ tự chuyển về', () => {
+  const html = read('/index.html');
+  assert.match(html, /<link rel="canonical" href="https:\/\/camnangxeviet\.com\/?">/);
+  assert.match(html, /\["nuoixe\.dieuphoixe\.workers\.dev","www\.camnangxeviet\.com"\]\.includes\(location\.hostname\)\)location\.replace\("https:\/\/camnangxeviet\.com"/);
+  assert.match(read('/sitemap.xml'), /<loc>https:\/\/camnangxeviet\.com\//);
+  assert.match(read('/robots.txt'), /Sitemap: https:\/\/camnangxeviet\.com\/sitemap\.xml/);
+  assert.doesNotMatch(html, /MotoMath/);
 });

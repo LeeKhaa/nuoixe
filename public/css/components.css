@@ -1,4 +1,4 @@
-/* MotoMath — components.css (chép từ MotoMath Design System, components/bundle.css).
+/* Cẩm Nang Xe Việt — components.css (chép từ Cẩm Nang Xe Việt Design System, components/bundle.css).
    Dùng SAU tokens.css. Mọi màu, khoảng cách, bo góc đều là biến từ design/tokens.json.
    Viết theo MÁY TÍNH TRƯỚC: giá trị gốc cho ≥ 900 px, thu nhỏ bằng @media (max-width: 899px / 599px).
    Font Be Vietnam Pro nạp bằng <link> trong layouts/main.html. */

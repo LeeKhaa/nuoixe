@@ -1,5 +1,5 @@
 /* @ds-bundle: {"format":4,"namespace":"NuoiXe","components":[]} */
-/* MotoMath — tiện ích dùng chung cho trang tĩnh (không cần React).
+/* Cẩm Nang Xe Việt — tiện ích dùng chung cho trang tĩnh (không cần React).
    window.NuoiXe.formatVND(3663808)      → "3.663.808 đ"
    window.NuoiXe.formatMillion(57090000) → "57,09 tr"
    window.NuoiXe.formatNumber(2.23, 2)   → "2,23"

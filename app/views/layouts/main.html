@@ -2,6 +2,7 @@
 <html lang="{{site.lang}}" data-theme="light">
 <head>
   <meta charset="utf-8">
+  <script>if({{{oldHostsJson}}}.includes(location.hostname))location.replace("{{site.url}}"+location.pathname+location.search+location.hash)</script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{pageTitle}}</title>
   <meta name="description" content="{{description}}">
