@@ -33,9 +33,10 @@ export function config() {
           options: { minlength: tMin, maxlength: tMax } },
         { name: 'date', label: 'Ngày đăng', type: 'date', hidden: true,
           options: { time: true, format: "yyyy-MM-dd'T'HH:mm" } },
-        { name: 'body', label: 'Nội dung', type: 'rich-text', required: true,
-          description: `Đoạn đầu (trước mục đầu tiên) dùng làm mô tả trên Google, viết ít nhất ${dMin} ký tự. Chia mục bằng Heading 2. Số liệu dùng ô \`{{khóa}}\`, tra ở trang /bang-so-lieu.`,
-          options: { media: false, preserve: [{ start: '{{', end: '}}' }] } },
+        // Ô chữ thường (không phải khung soạn thảo): dán bài Markdown AI viết vào là giữ đúng ##, bảng, **đậm**
+        { name: 'body', label: 'Nội dung', type: 'code', required: true,
+          description: `Dán nguyên bài AI viết (dạng Markdown). Đoạn đầu dùng làm mô tả trên Google, ít nhất ${dMin} ký tự.`,
+          options: { format: 'markdown' } },
       ],
     }],
     settings: {

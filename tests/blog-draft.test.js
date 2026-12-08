@@ -114,3 +114,9 @@ test('bài đăng: kiểm tra tiêu đề, mô tả, link, xe trước khi build
   has({ html: '<h2>A</h2><a href="www.abc.com">x</a>' }, 'không hợp lệ');
   has({ cars: ['xe-bay'] }, 'không có trong danh sách xe');
 });
+
+test('checkPost: chặn bài còn chữ [CẦN KIỂM TRA]', async () => {
+  const { checkPost } = await import('../app/models/blog.check.js');
+  const post = { title: 'Giá xăng tăng thì tốn thêm bao nhiêu', description: 'x'.repeat(100), html: '<h2>A</h2><p>Giá 20.000 đ [CẦN KIỂM TRA]</p>' };
+  assert.ok(checkPost(post, { paths: new Set(['/']) }).some((e) => e.includes('CẦN KIỂM TRA')));
+});

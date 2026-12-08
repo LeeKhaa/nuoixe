@@ -103,6 +103,7 @@ export function checkPost(post, { paths, carSlugs = new Set(xe.all().map((c) => 
   else if (desc.length < dMin || desc.length > dMax) e.push(`Mô tả dài ${desc.length} ký tự, cần từ ${dMin} đến ${dMax} ký tự.`);
   if (/<h1[ >]/.test(post.html)) e.push('Trong bài không dùng tiêu đề cấp 1 (#). Dùng ## cho mục lớn, ### cho mục nhỏ.');
   if (!/<h2[ >]/.test(post.html)) e.push('Bài cần ít nhất 1 mục lớn (dòng bắt đầu bằng ##).');
+  if (/CẦN KIỂM TRA/i.test(`${title} ${post.html}`)) e.push('Bài còn chữ [CẦN KIỂM TRA]: kiểm tra số đó (hoặc thay bằng ô số ở /bang-so-lieu) rồi xoá chữ này.');
   for (const c of post.cars || []) if (!carSlugs.has(c)) e.push(`Xe liên quan "${c}" không có trong danh sách xe.`);
   for (const [, h] of String(post.html).matchAll(/<a href="([^"]+)"/g)) {
     if (/^https:\/\//.test(h)) continue;

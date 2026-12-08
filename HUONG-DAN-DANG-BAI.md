@@ -10,35 +10,40 @@ Viết bài bằng **Pages CMS**: một trang soạn bài miễn phí, đăng nh
 
 Lần sau chỉ cần mở app.pagescms.org, kho `nuoixe` nằm trong mục gần đây.
 
-## 2. Viết bài mới
+## 2. Đăng bài mới
 
-1. Vào **Bài viết** → **Viết bài mới**.
-2. Điền **Tiêu đề** (20–70 ký tự) và **Nội dung**.
-3. Bấm **Save**. Khoảng 1–2 phút sau bài có trên site.
+1. Nhờ AI viết bài (dùng mẫu lệnh ở mục 3).
+2. Vào **Bài viết** → **Viết bài mới**.
+3. Dán tiêu đề vào ô **Tiêu đề** (20–70 ký tự).
+4. Dán nguyên phần bài vào ô **Nội dung**. Giữ nguyên các dấu `##`, `**`, `|`: đó là định dạng của bài.
+5. Bấm **Save**. Khoảng 1–2 phút sau bài có trên site.
 
-Những thứ còn lại site tự làm:
+Site tự làm phần còn lại:
 
-- **Đường dẫn bài** lấy từ tiêu đề, tự bỏ dấu. Ví dụ "Giá xăng tăng thì tốn thêm bao nhiêu" → `/blog/gia-xang-tang-thi-ton-them-bao-nhieu`. Đăng rồi thì đừng đổi tiêu đề nhiều, đường dẫn giữ theo lúc tạo.
+- **Đường dẫn bài** lấy từ tiêu đề, tự bỏ dấu. Ví dụ "Giá xăng tăng thì tốn thêm bao nhiêu" → `/blog/gia-xang-tang-thi-ton-them-bao-nhieu`.
 - **Mô tả trên Google** lấy từ đoạn mở đầu bài.
 - **Chuyên mục** (Chi phí, Trả góp, Chọn xe) tự đoán theo chữ trong bài.
 - **Ngày đăng** tự điền lúc tạo bài.
+- AI hay thêm dòng `# Tiêu đề` ở đầu hoặc bọc cả bài trong khung ```` ```markdown ````: site tự bỏ, không cần xoá tay.
 
-## 3. Cách viết nội dung
+## 3. Mẫu lệnh cho AI
 
-- **Đoạn mở đầu** (trước mục đầu tiên): 1–3 câu, ít nhất 80 ký tự, trả lời thẳng câu hỏi của bài. Đoạn này hiện trên Google.
-- Chia bài thành các mục bằng **Heading 2**. Bài phải có ít nhất một mục. Không dùng Heading 1.
-- **Số liệu không gõ tay.** Dùng ô số trong ngoặc nhọn kép, ví dụ `{{vision.xang30}}`. Site tự thay bằng số mới nhất (giá xăng, giá xe…), giá đổi thì bài tự đổi theo.
-- Danh sách mọi ô số: trang **/bang-so-lieu** trên site (trang ẩn). Chọn xe hoặc gõ tìm, bấm **Chép** rồi dán vào bài.
-- Link trong site viết dạng `/xe/vision`, `/tra-gop-xe-may`. Link ra ngoài bắt đầu bằng `https://`.
-- **Bảng:** bấm nút **Source** (góc ô Nội dung) để sửa bảng dạng chữ:
+Chép đoạn dưới, sửa dòng chủ đề rồi gửi cho AI:
 
 ```
-| Mẫu xe | Tiền xăng/tháng |
-|---|---:|
-| {{vision.ten}} | {{vision.xang30}} |
+Viết một bài blog tiếng Việt cho trang MotoMath (chi phí nuôi xe máy, trả góp, chọn xe).
+Chủ đề: <ghi chủ đề ở đây>
+
+Yêu cầu định dạng (Markdown):
+- Dòng đầu: tiêu đề 20–70 ký tự.
+- Sau đó 1 đoạn mở đầu 80–160 ký tự, trả lời thẳng câu hỏi của bài.
+- Chia mục bằng "## ". Không dùng "# " trong thân bài.
+- Bảng dùng Markdown, cột số căn phải (|---:|).
+- Link trong site viết dạng /xe/vision, /chi-phi-nuoi-xe, /tra-gop-xe-may. Link ngoài bắt đầu bằng https://.
+- Không bịa số liệu. Số nào không chắc thì ghi [CẦN KIỂM TRA].
 ```
 
-`---:` là căn phải, dùng cho cột số.
+**Trước khi đăng, kiểm tra lại số AI đưa ra.** AI hay đoán sai giá xe, giá xăng, mức ăn xăng. Cách chắc ăn nhất là thay số đó bằng ô số tra ở trang **/bang-so-lieu** (bấm **Chép** rồi dán), ví dụ `{{vision.xang30}}`. Site sẽ tự điền số mới nhất, giá đổi thì bài tự đổi theo. Nhớ xoá hết chữ [CẦN KIỂM TRA] trước khi Save.
 
 ## 4. Sửa bài đã đăng
 
@@ -58,6 +63,7 @@ Cách xem lỗi:
 |---|---|
 | `Tiêu đề dài 82 ký tự, cần từ 20 đến 70 ký tự…` | Rút ngắn tiêu đề. |
 | `Đoạn mở đầu bài mới có 40 ký tự, cần ít nhất 80…` | Viết thêm 1–2 câu trước mục đầu tiên. |
+| `Bài còn chữ [CẦN KIỂM TRA]…` | Kiểm tra số đó rồi xoá chữ [CẦN KIỂM TRA]. |
 | `không có ô số "{{visoin.xang30}}"` | Gõ sai tên ô. Chép lại từ /bang-so-lieu. |
 | `Bài cần ít nhất 1 mục lớn (dòng bắt đầu bằng ##)` | Thêm ít nhất một Heading 2. |
 | `Trong bài không dùng tiêu đề cấp 1 (#)…` | Đổi Heading 1 thành Heading 2. |

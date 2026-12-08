@@ -18,6 +18,15 @@ export const TOOLS = {
 export const slugify = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'd')
   .toLowerCase().replace(/<[^>]+>/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
+// Bài AI viết rồi dán vào: bỏ khung ```markdown bọc cả bài và dòng "# Tiêu đề" ở đầu (tiêu đề đã có ô riêng)
+export function cleanPasted(md) {
+  let t = md.replace(/\r\n/g, '\n').trim();
+  const fence = t.match(/^```(?:markdown|md)?\n([\s\S]*)\n```$/);
+  if (fence) t = fence[1].trim();
+  t = t.replace(/^# [^\n]*\n+/, '');
+  return `${t}\n`;
+}
+
 // Mô tả tự động: các đoạn văn đầu bài (bỏ tiêu đề, bảng, danh sách), bỏ ký hiệu Markdown, cắt ≤ 160 ký tự
 export function autoDescription(md) {
   const plain = (t) => t.replace(/!\[[^\]]*\]\([^)]*\)/g, '').replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
@@ -83,7 +92,7 @@ function parse() {
     const m = raw.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
     if (!m) throw new Error(`${f}: thiếu phần đầu --- ... ---`);
     const front = parseYaml(fill(m[1], nums, f)) || {};
-    const body = fill(m[2], nums, f);
+    const body = fill(cleanPasted(m[2]), nums, f);
     // Form Pages CMS chỉ có tiêu đề + nội dung: mô tả và chuyên mục tự lấy từ bài khi không điền
     if (!front.description) { front.description = autoDescription(body); front.descriptionAuto = true; }
     if (!front.category) front.category = guessCategory(`${front.title || ''} ${body}`);

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { parse } from 'yaml';
 import { text, config } from '../scripts/pages-cms.js';
-import { autoDescription, guessCategory, all } from '../app/models/blog.model.js';
+import { autoDescription, guessCategory, cleanPasted, all } from '../app/models/blog.model.js';
 
 test('.pages.yml khớp scripts/pages-cms.js (chạy npm run cms nếu lệch)', () => {
   assert.equal(fs.readFileSync(new URL('../.pages.yml', import.meta.url), 'utf8'), text());
@@ -27,4 +27,10 @@ test('bài chỉ có tiêu đề + nội dung: mô tả lấy từ đoạn đầ
   assert.equal(guessCategory('Nên mua Vision hay Lead? So sánh 2 xe'), 'chon-xe');
   assert.equal(guessCategory('Tiền xăng đi làm mỗi tháng'), 'chi-phi');
   for (const p of all()) assert.ok(p.description.length >= 80, p.slug);
+});
+
+test('bài dán từ AI: bỏ khung ```markdown và dòng # tiêu đề ở đầu', () => {
+  assert.equal(cleanPasted('```markdown\n# Tiêu đề\n\nMở bài.\n\n## A\n```'), 'Mở bài.\n\n## A\n');
+  assert.equal(cleanPasted('Mở bài.\r\n\r\n## A'), 'Mở bài.\n\n## A\n');
+  assert.equal(parse(text()).content[0].fields.find((f) => f.name === 'body').type, 'code');
 });
