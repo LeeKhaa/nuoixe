@@ -84,7 +84,7 @@ function makeKind(K) {
       data: {
         ...meta({
           title: `Thi bằng lái ${K.name} 2026: thi thử ${total} câu, học theo chương`,
-          description: `Thi thử lý thuyết bằng lái ${K.name} như thi thật: đề ${r.now.count} câu, ${r.now.minutes} phút, có câu điểm liệt. Học ${total} câu theo chương, câu hỏi và đáp án lấy nguyên văn bộ 600 câu của Cục Cảnh sát giao thông.`,
+          description: `Thi thử lý thuyết bằng lái ${K.name} như thi thật: đề ${r.now.count} câu, ${r.now.minutes} phút, có câu điểm liệt. Học ${total} câu theo chương, có đáp án và hình minh họa.`,
           path: BASE, current: HOME, crumbs: crumbs(),
         }),
         k: k(), r, chapters: CHAPTERS, total, src: src(),
@@ -99,7 +99,7 @@ function makeKind(K) {
       data: {
         ...meta({
           title: `Thi thử bằng lái ${K.name} online như thi thật`,
-          description: `Đề ngẫu nhiên ${r.now.count} câu đúng cấu trúc đề thi thật (${r.structureText}), đồng hồ ${r.now.minutes} phút, chấm đạt hay không đạt theo Thông tư 12/2025/TT-BCA.`,
+          description: `Đề ngẫu nhiên ${r.now.count} câu đúng cấu trúc đề thi thật (${r.structureText}), đồng hồ ${r.now.minutes} phút, chấm đạt hay không đạt như thi thật.`,
           path: `${BASE}/thi-thu`, current: HOME, crumbs: crumbs({ name: 'Thi thử', path: `${BASE}/thi-thu` }),
         }),
         k: k(), r, src: src(),
@@ -115,7 +115,7 @@ function makeKind(K) {
       data: {
         ...meta({
           title: `${c.label}: ${c.count} câu thi bằng lái ${K.name} có đáp án`,
-          description: `${c.count} câu ${c.label.toLowerCase()} trong đề thi bằng lái ${K.name}. Bấm chọn để biết đúng sai ngay. Câu hỏi, hình, đáp án lấy nguyên văn bộ 600 câu của Cục Cảnh sát giao thông.`,
+          description: `${c.count} câu ${c.label.toLowerCase()} trong đề thi bằng lái ${K.name}. Bấm chọn để biết đúng sai ngay.`,
           path: c.href, current: HOME, crumbs: crumbs({ name: c.short, path: c.href }),
         }),
         k: k(), c, chapters: CHAPTERS.map((x) => ({ ...x, on: x.slug === slug })),
