@@ -54,17 +54,23 @@ export async function trangThai(env) {
 export async function nhacGio(now, env) {
   if (!env.GH_TOKEN) { console.log('nhac-gio: chưa có GH_TOKEN, bỏ qua'); if (now.getUTCMinutes() < 5) await remember(env, now, []); return []; }
   const out = [];
+  const kv = env.CHAT_KV;
   for (const j of dueJobs(now)) {
+    // Việc này hôm nay đã xong (đã thấy chạy hoặc đã bấm chạy) thì không hỏi GitHub nữa
+    const doneKey = `nhac-gio:xong:${j.file}@${j.since}`;
+    if (kv && await kv.get(doneKey)) continue;
+    const markDone = async () => { try { await kv?.put(doneKey, '1', { expirationTtl: 2 * 86400 }); } catch {} };
     // Có lần chạy nào tạo sau giờ hẹn trừ 10 phút (GitHub đôi khi chạy sớm vài phút)?
     const since = new Date(Date.parse(j.since) - 600e3).toISOString().replace(/\.\d+Z$/, 'Z');
     const r = await gh(env, `/actions/workflows/${j.file}/runs?per_page=1&created=${encodeURIComponent(`>=${since}`)}`);
     if (!r.ok) { out.push({ file: j.file, at: j.at, result: `lỗi đọc ${r.status}` }); continue; }
-    if ((await r.json()).total_count > 0) { out.push({ file: j.file, at: j.at, result: 'đã chạy' }); continue; }
+    if ((await r.json()).total_count > 0) { out.push({ file: j.file, at: j.at, result: 'đã chạy' }); await markDone(); continue; }
     const d = await gh(env, `/actions/workflows/${j.file}/dispatches`, { method: 'POST', body: JSON.stringify({ ref: 'main' }) });
     out.push({ file: j.file, at: j.at, result: d.status === 204 ? 'đã bấm chạy' : `lỗi bấm chạy ${d.status}` });
+    if (d.status === 204) await markDone();
   }
   for (const o of out) console.log(`nhac-gio: ${o.file} (${o.at} UTC): ${o.result}`);
   // Ghi KV khi có bấm chạy/lỗi, hoặc mỗi giờ 1 lần (KV miễn phí giới hạn số lần ghi mỗi ngày)
-  if (now.getUTCMinutes() < 5 || out.some((o) => o.result !== 'đã chạy')) await remember(env, now, out);
+  if (now.getUTCMinutes() < 5 || out.length) await remember(env, now, out);
   return out;
 }

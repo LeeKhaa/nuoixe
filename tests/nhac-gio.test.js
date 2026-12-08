@@ -55,3 +55,22 @@ test('nhắc giờ: ghi lần chạy gần nhất vào KV, /api/nhac-gio chỉ b
   assert.equal(body.lanChayGanNhat.coToken, false);
   assert.ok(!JSON.stringify(body).includes('bi-mat'));
 });
+
+test('nhắc giờ: việc đã xong trong ngày thì lần sau không hỏi GitHub nữa', async () => {
+  const store = new Map();
+  const CHAT_KV = { put: async (k, v) => store.set(k, v), get: async (k) => store.get(k) ?? null };
+  const calls = [];
+  const real = globalThis.fetch;
+  globalThis.fetch = async (url, init = {}) => {
+    calls.push(url);
+    if (url.includes('/runs?')) return new Response(JSON.stringify({ total_count: 0 }), { status: 200 });
+    return new Response(null, { status: 204 });
+  };
+  try {
+    const env = { GH_TOKEN: 'x', CHAT_KV };
+    assert.deepEqual((await nhacGio(new Date('2026-12-08T00:30:00Z'), env)).map((o) => o.result), ['đã bấm chạy']);
+    calls.length = 0;
+    assert.deepEqual(await nhacGio(new Date('2026-12-08T00:35:00Z'), env), []);
+    assert.equal(calls.length, 0);
+  } finally { globalThis.fetch = real; }
+});
