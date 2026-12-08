@@ -11,14 +11,12 @@
 
     {{#fuel}}
     <section class="hm-fuel" aria-labelledby="gia-xang">
-      <div class="hm-panel__h"><h2 id="gia-xang">{{{icons.fuel}}}Giá xăng kỳ này</h2></div>
-      <div class="hm-fuel__b">
-        <p class="hm-fuel__price"><strong>{{price}}</strong><span>đ/lít</span>{{#dir}}<span class="hm-delta hm-delta--{{dir}}"><span aria-hidden="true">{{arrow}}</span><span class="visually-hidden">{{word}}</span> {{diff}} đ</span>{{/dir}}</p>
-        <p class="hm-fuel__sub">{{product}} · {{region}}{{#prevPrice}} · so với kỳ trước ({{prevPrice}}){{/prevPrice}}{{#same}} · không đổi so với kỳ trước{{/same}} · <a href="/gia-xang">Lịch sử giá →</a></p>
-      </div>
-      <dl class="hm-kv">
-        <div><dt>Áp dụng từ</dt><dd>{{time}} · {{date}}</dd><dd class="hm-kv__note">{{weekday}}</dd></div>
-        {{#next}}<div><dt>Kỳ điều chỉnh tới</dt><dd id="hm-next" data-iso="{{iso}}">{{weekday}} {{date}}</dd><dd class="hm-kv__note">giá xăng đổi vào thứ Năm hằng tuần</dd></div>{{/next}}
+      <div class="hm-panel__h"><h2 id="gia-xang">{{{icons.fuel}}}Giá xăng hôm nay</h2><a class="hm-link" href="/gia-xang">Lịch sử giá →</a></div>
+      <dl class="hm-fuel__g">
+        <div><dt>{{product}} · {{region}}</dt><dd class="hm-fuel__price"><strong>{{price}}</strong><span>đ/lít</span></dd>
+          {{#dir}}<dd><span class="hm-delta hm-delta--{{dir}}"><span aria-hidden="true">{{arrow}}</span><span class="visually-hidden">{{word}}</span> {{diff}} đ</span></dd>{{/dir}}
+          <dd class="hm-fuel__sub">{{#prevPrice}}Kỳ trước {{prevPrice}}{{/prevPrice}}{{#same}}Không đổi so với kỳ trước{{/same}}</dd></div>
+        <div><dt>Áp dụng từ</dt><dd class="hm-fuel__date">{{date}}</dd><dd class="hm-fuel__sub">{{time}} · {{weekday}}</dd></div>
       </dl>
     </section>
     {{/fuel}}
