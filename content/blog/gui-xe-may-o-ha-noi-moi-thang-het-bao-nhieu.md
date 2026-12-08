@@ -1,8 +1,8 @@
 ---
 title: "Gửi xe máy ở Hà Nội mỗi tháng hết bao nhiêu? Bảng giá mới"
 description: "Gửi xe máy ở Hà Nội mỗi tháng hết bao nhiêu: vé tháng trong Vành đai I {{sl.gui-xe-thang-hn}}, khu lõi {{sl.gui-xe-thang-hn-loi}}. Khi nào gửi tháng lợi hơn gửi lượt."
-date: 2026-12-08T20:44
-draft: true
+date: 2026-12-08T20:47
+reviewed: 2026-12-08
 keyword: "gửi xe máy ở Hà Nội mỗi tháng hết bao nhiêu"
 category: chi-phi
 tool: /chi-phi-nuoi-xe
