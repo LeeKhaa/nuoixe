@@ -162,6 +162,21 @@ export function numbers() {
     set(`sl.${it.key}`, show(it));
     set(`sl.${it.key}.ngay`, it.checked.split('-').reverse().join('/'));
   }
+  // Gửi xe Hà Nội: tính từ số research (vé tháng, lượt cả ngày và đêm)
+  const slv = Object.fromEntries(researched().map((it) => [it.key, it.value]));
+  const thang = slv['gui-xe-thang-hn'], thangLoi = slv['gui-xe-thang-hn-loi'], luot = slv['gui-xe-luot-hn'];
+  if (thang && thangLoi && luot) {
+    const vi = xe.bySlug('vision'), wa = xe.bySlug('wave-alpha-110');
+    set('gx.luot26', formatVND(26 * luot));
+    set('gx.hoa-von', formatSo(Math.ceil(thang / luot)));
+    set('gx.hoa-von-loi', formatSo(Math.ceil(thangLoi / luot)));
+    set('gx.tiet-kiem-thang', formatVND(26 * luot - thang));
+    set('gx.nam', formatVND(12 * thang));
+    set('gx.nam-loi', formatVND(12 * thangLoi));
+    set('gx.vision-nuoi30-gui', formatVND(fuel(30, vi.fuel.l100).total + bhThang + thang));
+    set('gx.vision-nuoi30-gui-loi', formatVND(fuel(30, vi.fuel.l100).total + bhThang + thangLoi));
+    set('gx.wave-xang15-chenh', formatVND(thang - fuel(15, wa.fuel.l100).total));
+  }
   return n;
 }
 
