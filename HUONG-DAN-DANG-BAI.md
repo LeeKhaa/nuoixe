@@ -26,22 +26,23 @@ Site tự làm phần còn lại:
 - **Ngày đăng** tự điền lúc tạo bài.
 - AI hay thêm dòng `# Tiêu đề` ở đầu hoặc bọc cả bài trong khung ```` ```markdown ````: site tự bỏ, không cần xoá tay.
 
-## 3. Mẫu lệnh cho AI
+## 3. Nhờ AI viết bài
 
-Chép đoạn dưới, sửa dòng chủ đề rồi gửi cho AI:
+Site có sẵn một file hướng dẫn cho AI: **https://nuoixe.dieuphoixe.workers.dev/huong-dan-ai.md**. Cũng tải được bằng nút **Tải file hướng dẫn cho AI** ở trang /bang-so-lieu.
 
-```
-Viết một bài blog tiếng Việt cho trang MotoMath (chi phí nuôi xe máy, trả góp, chọn xe).
-Chủ đề: <ghi chủ đề ở đây>
+Trong file có:
+- khuôn bài và văn phong;
+- danh sách xe kèm mã xe;
+- mọi ô số và ý nghĩa của từng ô;
+- các bài đã đăng, để AI không viết trùng;
+- các link trong site;
+- một bài mẫu.
 
-Yêu cầu định dạng (Markdown):
-- Dòng đầu: tiêu đề 20–70 ký tự.
-- Sau đó 1 đoạn mở đầu 80–160 ký tự, trả lời thẳng câu hỏi của bài.
-- Chia mục bằng "## ". Không dùng "# " trong thân bài.
-- Bảng dùng Markdown, cột số căn phải (|---:|).
-- Link trong site viết dạng /xe/vision, /chi-phi-nuoi-xe, /tra-gop-xe-may. Link ngoài bắt đầu bằng https://.
-- Không bịa số liệu. Số nào không chắc thì ghi [CẦN KIỂM TRA].
-```
+File tự cập nhật mỗi lần site build, nên luôn đúng giá và danh sách mới nhất.
+
+Cách làm:
+1. Tải file đó, mở ChatGPT, Gemini hoặc Claude, đính kèm file và gõ: `Viết bài theo file hướng dẫn. Chủ đề: <chủ đề>`
+2. AI trả về **TIÊU ĐỀ** và **NỘI DUNG**. Dán tiêu đề vào ô Tiêu đề, dán phần nội dung vào ô Nội dung. Lỡ dán cả dòng "TIÊU ĐỀ:" hay "NỘI DUNG:" vào ô Nội dung cũng không sao, site tự bỏ.
 
 **Trước khi đăng, kiểm tra lại số AI đưa ra.** AI hay đoán sai giá xe, giá xăng, mức ăn xăng. Cách chắc ăn nhất là thay số đó bằng ô số tra ở trang **/bang-so-lieu** (bấm **Chép** rồi dán), ví dụ `{{vision.xang30}}`. Site sẽ tự điền số mới nhất, giá đổi thì bài tự đổi theo. Nhớ xoá hết chữ [CẦN KIỂM TRA] trước khi Save.
 

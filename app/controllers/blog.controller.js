@@ -1,4 +1,5 @@
 // Blog: /blog (danh sách), /blog/[bai] (bài viết), /rss.xml. Nội dung từ content/blog qua blog.model.
+import fs from 'node:fs';
 import * as blog from '../models/blog.model.js';
 import * as xe from '../models/xe.model.js';
 import { site } from '../config.js';
@@ -168,4 +169,108 @@ export function soLieu() {
       example: '{{vision.xang30}}',
     },
   };
+}
+
+// File hướng dẫn cho AI viết bài: /huong-dan-ai.md, tạo lại mỗi lần build nên danh sách xe, ô số, bài đã có luôn mới.
+// Người viết tải file này lên ChatGPT/Gemini…, AI trả bài đúng khuôn, dán vào Pages CMS.
+export const AI_LINKS = {
+  '/chi-phi-nuoi-xe': 'tính chi phí nuôi xe mỗi tháng (xăng, nhớt, gửi xe), so tối đa 4 xe',
+  '/tra-gop-xe-may': 'tính trả góp, so tối đa 3 gói, ra lãi suất thật',
+  '/so-sanh-xe': 'so sánh 2 xe: giá, ăn xăng, tổng chi phí sau 3 năm',
+  '/gia-lan-banh': 'giá lăn bánh (giá xe + trước bạ + biển số + bảo hiểm)',
+  '/tim-xe': 'tìm xe theo ngân sách',
+  '/xe': 'bảng giá và mức ăn xăng các xe',
+  '/gia-xang': 'giá xăng hiện tại và các kỳ điều chỉnh',
+  '/xe-dien-hay-xe-xang': 'so xe điện và xe xăng',
+  '/phi-sang-ten-xe': 'phí sang tên xe máy',
+  '/muc-phat-xe-may': 'mức phạt vi phạm giao thông xe máy',
+  '/kiem-dinh-khi-thai': 'kiểm định khí thải xe máy',
+  '/thi-bang-lai-xe-may': 'ôn thi bằng lái xe máy',
+};
+
+export function aiBrief() {
+  const n = numbers();
+  const { data } = soLieu();
+  const posts = blog.all();
+  const sample = fs.readFileSync(new URL('../../content/blog/cach-tinh-tien-xang-di-lam.md', import.meta.url), 'utf8').replace(/^---[\s\S]*?---\n/, '');
+  const row = (cells) => `| ${cells.join(' | ')} |`;
+  return `# Hướng dẫn viết bài cho blog MotoMath
+
+Bạn viết bài blog tiếng Việt cho MotoMath (${site.url}), trang công cụ tính chi phí nuôi xe máy, trả góp, chọn xe cho người Việt. Người đọc là người đi làm, sinh viên đang cân nhắc mua xe hoặc muốn biết mỗi tháng tốn bao nhiêu.
+
+## 1. Khuôn bài trả về
+
+Trả về đúng 2 phần, không thêm lời chào hay giải thích:
+
+TIÊU ĐỀ: <tiêu đề 20–70 ký tự, là câu hỏi hoặc vấn đề người đọc tìm trên Google>
+
+NỘI DUNG:
+<đoạn mở đầu 80–160 ký tự, trả lời thẳng câu hỏi của bài>
+
+## <mục 1>
+...
+
+Quy tắc Markdown:
+- Chia mục bằng "## ", mục con "### ". Không dùng "# " trong nội dung.
+- Bảng dùng Markdown, cột số căn phải: |---|---:|
+- In đậm (**...**) chỉ cho con số hoặc kết luận quan trọng.
+- Link trong site viết dạng /xe/vision (xem mục 5). Link ra ngoài bắt đầu bằng https://.
+- Không bọc bài trong khung \`\`\`.
+
+## 2. Văn phong
+
+- Câu ngắn, rõ, như người hiểu xe nói chuyện với bạn. Không sáo rỗng, không mở bài vòng vo.
+- Mỗi mục phải có số cụ thể hoặc cách tính cụ thể.
+- Bài dài 500–1.000 chữ. Có 1 bảng nếu so nhiều xe hoặc nhiều mức.
+- Cuối bài có thể thêm mục "## Tóm lại" 2–3 câu, và gợi ý dùng công cụ phù hợp ở mục 5.
+- Không ghi chú nguồn trong câu (kiểu "theo báo X…"). Không viết "bài viết này", "trong bài viết hôm nay".
+
+## 3. Số liệu: KHÔNG bịa, dùng ô số
+
+Site tự thay ô số {{khóa}} bằng số mới nhất lúc đăng. Mọi giá xe, mức ăn xăng, giá xăng, tiền xăng, trả góp **phải viết bằng ô số**, không gõ số. Cột "Hiện tại" chỉ để bạn hiểu độ lớn khi viết câu.
+
+Nếu cần một con số không có ô và bạn không chắc chắn, ghi [CẦN KIỂM TRA] ngay sau số đó. Bài còn chữ này sẽ không đăng được cho tới khi người viết kiểm tra.
+
+Số tự tính trong câu (ví dụ "đi 30 km/ngày", "26 ngày", "12 tháng") gõ thẳng được.
+
+### 3a. Ô theo từng xe: {{<mã xe>.<ô>}}
+
+Ví dụ {{vision.xang30}} = tiền xăng mỗi tháng của Honda Vision khi đi 30 km/ngày.
+
+${row(['Ô', 'Ý nghĩa'])}
+${row(['---', '---'])}
+${data.carKeys.map((c) => row([c.k, c.note])).join('\n')}
+
+Mã xe có sẵn:
+
+${row(['Mã xe', 'Tên xe', 'Giá thấp nhất hiện tại', 'Ăn xăng hiện tại (L/100 km)'])}
+${row(['---', '---', '---:', '---:'])}
+${data.cars.map((c) => row([c.slug, c.name, n[`${c.slug}.gia`], n[`${c.slug}.l100`]])).join('\n')}
+
+Chỉ dùng các xe trong bảng trên. Xe không có trong bảng thì không nêu giá, mức ăn xăng.
+
+### 3b. Ô chung
+
+${row(['Ô', 'Ý nghĩa', 'Hiện tại'])}
+${row(['---', '---', '---:'])}
+${data.groups.flatMap((g) => g.rows).filter((r) => r.note).map((r) => row([`{{${r.key}}}`, r.note.replace(/\|/g, '/'), r.value])).join('\n')}
+
+## 4. Bài đã có (không viết trùng chủ đề)
+
+${posts.map((p) => `- ${p.title} (/blog/${p.slug})`).join('\n')}
+
+Có thể link tới các bài này khi liên quan.
+
+## 5. Link trong site
+
+${Object.entries(AI_LINKS).map(([h, d]) => `- ${h}: ${d}`).join('\n')}
+- /xe/<mã xe>: trang thông tin từng xe, ví dụ /xe/vision
+
+## 6. Bài mẫu (đúng văn phong và cách dùng ô số)
+
+TIÊU ĐỀ: Cách tính tiền xăng đi làm mỗi tháng
+
+NỘI DUNG:
+${sample.trim()}
+`;
 }

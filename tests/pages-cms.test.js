@@ -31,6 +31,19 @@ test('bài chỉ có tiêu đề + nội dung: mô tả lấy từ đoạn đầ
 
 test('bài dán từ AI: bỏ khung ```markdown và dòng # tiêu đề ở đầu', () => {
   assert.equal(cleanPasted('```markdown\n# Tiêu đề\n\nMở bài.\n\n## A\n```'), 'Mở bài.\n\n## A\n');
+  assert.equal(cleanPasted('TIÊU ĐỀ: Giá xăng tăng\n\nNỘI DUNG:\nMở bài.\n\n## A'), 'Mở bài.\n\n## A\n');
   assert.equal(cleanPasted('Mở bài.\r\n\r\n## A'), 'Mở bài.\n\n## A\n');
   assert.equal(parse(text()).content[0].fields.find((f) => f.name === 'body').type, 'code');
+});
+
+test('/huong-dan-ai.md: có khuôn bài, mọi xe, bài đã có; link trong file đều có trang', async () => {
+  const { AI_LINKS, aiBrief } = await import('../app/controllers/blog.controller.js');
+  const { routes } = await import('../app/routes.js');
+  const paths = new Set(routes.map((r) => r.path));
+  for (const h of Object.keys(AI_LINKS)) assert.ok(paths.has(h), h);
+  const md = aiBrief();
+  assert.match(md, /TIÊU ĐỀ:/);
+  assert.match(md, /\[CẦN KIỂM TRA\]/);
+  for (const p of all()) assert.ok(md.includes(`/blog/${p.slug}`), p.slug);
+  assert.match(fs.readFileSync(new URL('../public/_headers', import.meta.url), 'utf8'), /\/huong-dan-ai\.md\n\s+Content-Type: text\/plain; charset=utf-8\n\s+X-Robots-Tag: noindex/);
 });

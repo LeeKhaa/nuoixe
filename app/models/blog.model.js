@@ -23,6 +23,7 @@ export function cleanPasted(md) {
   let t = md.replace(/\r\n/g, '\n').trim();
   const fence = t.match(/^```(?:markdown|md)?\n([\s\S]*)\n```$/);
   if (fence) t = fence[1].trim();
+  t = t.replace(/^TIÊU ĐỀ:[^\n]*\n+/i, '').replace(/^NỘI DUNG:\s*\n+/i, ''); // khuôn trả bài trong /huong-dan-ai.md
   t = t.replace(/^# [^\n]*\n+/, '');
   return `${t}\n`;
 }
