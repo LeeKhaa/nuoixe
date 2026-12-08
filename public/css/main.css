@@ -234,13 +234,13 @@ body > main { flex: 1 0 auto; }
 /* Bài viết: 3 cột (cây bài, nội dung, mục lục) */
 .bl-progress { position: sticky; top: var(--header-h); z-index: var(--z-header); height: 2px; background: var(--line); }
 .bl-progress i { display: block; height: 2px; width: 0; background: var(--primary); }
-.bl-post { display: grid; grid-template-columns: 264px minmax(0, 800px) 280px; justify-content: space-between; gap: var(--space-7); padding-block: var(--space-5) var(--space-8); align-items: start; }
+.bl-post { display: grid; grid-template-columns: 264px minmax(0, 920px) 280px; justify-content: space-between; gap: var(--space-7); padding-block: var(--space-5) var(--space-8); align-items: start; }
 .bl-coll > summary { list-style: none; cursor: default; }
 .bl-coll > summary::-webkit-details-marker { display: none; }
 .bl-tree a { font-weight: 400; line-height: 20px; }
 .bl-tree__g { display: flex; gap: var(--space-2); align-items: center; margin: 0; padding: 10px 10px 4px; font-size: 12px; font-weight: 700; color: var(--muted); }
 .bl-tree__g svg { width: 16px; height: 16px; }
-.bl-art { max-width: 800px; width: 100%; min-width: 0; display: flex; flex-direction: column; gap: var(--space-5); }
+.bl-art { max-width: 920px; width: 100%; min-width: 0; display: flex; flex-direction: column; gap: var(--space-5); }
 .bl-art > .breadcrumb { margin: 0; }
 .bl-art__head { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-3); padding-bottom: var(--space-5); border-bottom: 1px solid var(--line); }
 .bl-art__title { margin: 0; font-size: 36px; line-height: 44px; }
