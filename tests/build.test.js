@@ -392,5 +392,10 @@ test('trang giá xăng, xe điện, phí sang tên: kết quả dựng sẵn, c�
   assert.match(st, /Thông tư 155\/2025\/TT-BTC/);
   const home = read('/index.html');
   for (const h of ['/gia-xang', '/xe-dien-hay-xe-xang', '/phi-sang-ten-xe']) assert.match(home, new RegExp(`href="${h}"`));
-  for (const m of ['dien.model.js', 'sangten.model.js']) assert.ok(fs.existsSync(new URL(`../dist/js/models/${m}`, import.meta.url)));
+  for (const m of ['dien.model.js', 'sangten.model.js', 'mucphat.model.js']) assert.ok(fs.existsSync(new URL(`../dist/js/models/${m}`, import.meta.url)));
+  const mp = read('/muc-phat-xe-may/index.html');
+  assert.equal((mp.match(/<tr data-i>/g) || []).length, 36);
+  assert.match(mp, /Vượt đèn đỏ[\s\S]*?4–6 triệu[\s\S]*?−4 điểm/);
+  assert.match(mp, /congbao\.chinhphu\.vn\/van-ban\/nghi-dinh-so-168-2024/);
+  assert.match(home, /class="site-nav__link" href="\/muc-phat-xe-may"[^>]*>Mức phạt</);
 });

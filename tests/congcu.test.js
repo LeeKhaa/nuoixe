@@ -99,3 +99,25 @@ test('lịch sử giá xăng: thêm kỳ hiện tại nếu file lịch sử ch�
   assert.deepEqual(h.map((i) => i.effective), ['2026-12-10T15:00', '2026-12-03T15:00']);
   assert.equal(fuelHistory({ example: true }, [{ effective: 'x', price: 1 }]).length, 1);
 });
+
+import { money as mpMoney, match as mpMatch } from '../app/models/mucphat.model.js';
+import phatData from '../data/phat-xe-may.json' with { type: 'json' };
+
+test('mức phạt: số tiền viết gọn, tìm không dấu, lọc theo nhóm', () => {
+  assert.equal(mpMoney({ min: 400000, max: 600000 }), '400.000–600.000 đ');
+  assert.equal(mpMoney({ min: 800000, max: 1000000 }), '800.000 đ–1 triệu');
+  assert.equal(mpMoney({ min: 6000000, max: 8000000 }), '6–8 triệu');
+  assert.equal(mpMoney({ warning: true }), 'Cảnh cáo');
+  const red = phatData.items.find((i) => i.name.startsWith('Vượt đèn đỏ'));
+  assert.ok(mpMatch(red, '', 'den do') && mpMatch(red, 'tin-hieu', 'Đèn ĐỎ') && !mpMatch(red, 'con', ''));
+});
+
+test('mức phạt: lỗi nào cũng có nhóm hợp lệ, căn cứ điều khoản, khung tiền đúng chiều', () => {
+  const ids = new Set(phatData.groups.map((g) => g.id));
+  for (const i of phatData.items) {
+    assert.ok(ids.has(i.group), i.name);
+    assert.match(i.ref, /Điều (7|14|18)\b/, i.name);
+    if (!i.warning) assert.ok(i.min > 0 && i.max > i.min, i.name);
+  }
+  for (const d of [phatData.decree, phatData.amend]) assert.match(d.url, /^https:\/\/congbao\.chinhphu\.vn\//);
+});

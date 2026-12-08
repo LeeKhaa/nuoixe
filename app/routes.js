@@ -22,6 +22,7 @@ export const routes = [
   { path: '/gia-xang', handler: () => thongtin.giaXang() },
   { path: '/xe-dien-hay-xe-xang', handler: thongtin.xeDien },
   { path: '/phi-sang-ten-xe', handler: thongtin.sangTen },
+  { path: '/muc-phat-xe-may', handler: thongtin.mucPhat },
   { path: '/xe', handler: xeCtrl.list },
   // Mỗi xe đủ dữ liệu một trang /xe/[ma]
   ...xe.withPage().map((m) => ({ path: `/xe/${m.slug}`, handler: () => xeCtrl.detail(m.slug) })),
@@ -38,4 +39,4 @@ export const routes = [
 export const notFound = page.notFound;
 
 // Model dùng chung cho trình duyệt: build chép sang dist/js/models/
-export const browserModels = ['so.js', 'chiphi.model.js', 'chiphi.fields.js', 'chiphi.table.js', 'tragop.model.js', 'tragop.fields.js', 'sosanh.model.js', 'lanbanh.model.js', 'timxe.model.js', 'khithai.model.js', 'dien.model.js', 'sangten.model.js'];
+export const browserModels = ['so.js', 'chiphi.model.js', 'chiphi.fields.js', 'chiphi.table.js', 'tragop.model.js', 'tragop.fields.js', 'sosanh.model.js', 'lanbanh.model.js', 'timxe.model.js', 'khithai.model.js', 'dien.model.js', 'sangten.model.js', 'mucphat.model.js'];

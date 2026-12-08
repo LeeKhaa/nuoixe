@@ -1,0 +1,62 @@
+{
+  "updated": "2026-12-08",
+  "decree": {
+    "name": "Nghị định 168/2024/NĐ-CP",
+    "effective": "2025-01-01",
+    "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm",
+    "note": "Số tiền, trừ điểm, tước bằng lấy đúng theo văn bản đăng Công báo số 75+76 ngày 16/01/2025."
+  },
+  "amend": {
+    "name": "Nghị định 238/2026/NĐ-CP",
+    "effective": "2026-08-15",
+    "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-238-2026-nd-cp-469913/66580.htm",
+    "note": "Sửa câu chữ vài lỗi xe máy (biển số, người 16–18 tuổi, chuyển làn), không đổi số tiền phạt xe máy."
+  },
+  "groups": [
+    { "id": "toc-do", "label": "Tốc độ" },
+    { "id": "con", "label": "Rượu bia" },
+    { "id": "tin-hieu", "label": "Đèn, biển báo" },
+    { "id": "cho-nguoi", "label": "Mũ, chở người" },
+    { "id": "giay-to", "label": "Giấy tờ, bằng lái" },
+    { "id": "xe", "label": "Xe, biển số" },
+    { "id": "khac", "label": "Dừng đỗ, khác" }
+  ],
+  "items": [
+    { "group": "toc-do", "name": "Chạy quá tốc độ từ 5 đến dưới 10 km/h", "min": 400000, "max": 600000, "ref": "điểm b khoản 2 Điều 7" },
+    { "group": "toc-do", "name": "Chạy quá tốc độ từ 10 đến 20 km/h", "min": 800000, "max": 1000000, "ref": "điểm a khoản 4 Điều 7" },
+    { "group": "toc-do", "name": "Chạy quá tốc độ trên 20 km/h", "min": 6000000, "max": 8000000, "points": 4, "ref": "điểm a khoản 8, điểm b khoản 13 Điều 7" },
+    { "group": "toc-do", "name": "Lạng lách, đánh võng; chống chân chống quệt xuống đường", "min": 8000000, "max": 10000000, "ban": "10–12 tháng", "ref": "điểm a khoản 9, điểm b khoản 12 Điều 7" },
+    { "group": "toc-do", "name": "Rú ga (nẹt pô), bấm còi liên tục trong khu đông dân cư", "min": 8000000, "max": 10000000, "ban": "10–12 tháng", "ref": "điểm k khoản 9, điểm b khoản 12 Điều 7" },
+    { "group": "con", "name": "Có nồng độ cồn, chưa quá 0,25 mg/lít khí thở", "min": 2000000, "max": 3000000, "points": 4, "ref": "điểm a khoản 6, điểm b khoản 13 Điều 7" },
+    { "group": "con", "name": "Nồng độ cồn trên 0,25 đến 0,4 mg/lít khí thở", "min": 6000000, "max": 8000000, "points": 10, "ref": "điểm b khoản 8, điểm d khoản 13 Điều 7" },
+    { "group": "con", "name": "Nồng độ cồn trên 0,4 mg/lít khí thở", "min": 8000000, "max": 10000000, "ban": "22–24 tháng", "ref": "điểm d khoản 9, điểm c khoản 12 Điều 7" },
+    { "group": "con", "name": "Không chịu thổi nồng độ cồn khi được yêu cầu", "min": 8000000, "max": 10000000, "ban": "22–24 tháng", "ref": "điểm đ khoản 9, điểm c khoản 12 Điều 7" },
+    { "group": "tin-hieu", "name": "Vượt đèn đỏ (không chấp hành đèn tín hiệu)", "min": 4000000, "max": 6000000, "points": 4, "ref": "điểm c khoản 7, điểm b khoản 13 Điều 7" },
+    { "group": "tin-hieu", "name": "Không chấp hành biển báo, vạch kẻ đường", "min": 200000, "max": 400000, "ref": "điểm a khoản 1 Điều 7" },
+    { "group": "tin-hieu", "name": "Đi ngược chiều đường một chiều", "min": 4000000, "max": 6000000, "points": 2, "ref": "điểm a khoản 7, điểm a khoản 13 Điều 7" },
+    { "group": "tin-hieu", "name": "Đi vào đường có biển cấm loại xe đang chạy", "min": 2000000, "max": 3000000, "points": 2, "ref": "điểm b khoản 6, điểm a khoản 13 Điều 7" },
+    { "group": "tin-hieu", "name": "Cầm điện thoại, dùng tai nghe, che ô khi đang lái", "min": 800000, "max": 1000000, "points": 4, "ref": "điểm đ khoản 4, điểm b khoản 13 Điều 7" },
+    { "group": "tin-hieu", "name": "Chuyển làn không xi nhan hoặc không đúng nơi cho phép", "min": 200000, "max": 400000, "ref": "điểm e khoản 1 Điều 7" },
+    { "group": "tin-hieu", "name": "Không bật đèn từ 18 giờ đến 6 giờ sáng hoặc khi trời mưa, sương mù", "min": 200000, "max": 400000, "ref": "điểm g khoản 1 Điều 7" },
+    { "group": "tin-hieu", "name": "Quay đầu xe ở nơi không được quay đầu", "min": 400000, "max": 600000, "ref": "điểm k khoản 2 Điều 7" },
+    { "group": "cho-nguoi", "name": "Không đội mũ bảo hiểm hoặc không cài quai", "min": 400000, "max": 600000, "ref": "điểm h khoản 2 Điều 7" },
+    { "group": "cho-nguoi", "name": "Chở người không đội mũ bảo hiểm", "min": 400000, "max": 600000, "ref": "điểm i khoản 2 Điều 7" },
+    { "group": "cho-nguoi", "name": "Chở 2 người (trừ trẻ em dưới 12 tuổi, người bệnh đi cấp cứu…)", "min": 400000, "max": 600000, "ref": "điểm g khoản 2 Điều 7" },
+    { "group": "cho-nguoi", "name": "Chở 3 người trở lên", "min": 600000, "max": 800000, "points": 2, "ref": "điểm b khoản 3, điểm a khoản 13 Điều 7" },
+    { "group": "giay-to", "name": "Không có bằng lái (xe đến 125 cc hoặc điện đến 11 kW)", "min": 2000000, "max": 4000000, "ref": "điểm a khoản 5 Điều 18" },
+    { "group": "giay-to", "name": "Không có bằng lái (xe trên 125 cc hoặc điện trên 11 kW)", "min": 6000000, "max": 8000000, "ref": "điểm b khoản 7 Điều 18" },
+    { "group": "giay-to", "name": "Không có bảo hiểm bắt buộc trách nhiệm dân sự còn hạn", "min": 200000, "max": 300000, "ref": "điểm b khoản 2 Điều 18" },
+    { "group": "giay-to", "name": "Không có giấy đăng ký xe", "min": 2000000, "max": 3000000, "points": 2, "ref": "điểm a khoản 2, điểm a khoản 8 Điều 14" },
+    { "group": "giay-to", "name": "Người từ 16 đến dưới 18 tuổi lái xe mô tô", "min": 400000, "max": 600000, "ref": "điểm a khoản 4 Điều 18 (sửa bởi Điều 6 NĐ 238/2026)" },
+    { "group": "giay-to", "name": "Người từ 14 đến dưới 16 tuổi lái xe máy", "warning": true, "ref": "khoản 1 Điều 18" },
+    { "group": "xe", "name": "Không có gương chiếu hậu bên trái, còi, đèn phanh, đèn soi biển số (hoặc hỏng)", "min": 400000, "max": 600000, "ref": "điểm a khoản 1 Điều 14" },
+    { "group": "xe", "name": "Không có đèn xi nhan hoặc hỏng", "min": 400000, "max": 600000, "ref": "điểm b khoản 1 Điều 14" },
+    { "group": "xe", "name": "Không có đèn chiếu sáng gần, xa hoặc hỏng", "min": 400000, "max": 600000, "ref": "điểm c khoản 1 Điều 14" },
+    { "group": "xe", "name": "Không có ống giảm thanh (pô) hoặc pô không đạt chuẩn khí thải, tiếng ồn", "min": 2000000, "max": 3000000, "ref": "điểm d khoản 2 Điều 14" },
+    { "group": "xe", "name": "Không gắn biển số hoặc biển số không do cơ quan có thẩm quyền cấp", "min": 4000000, "max": 6000000, "points": 6, "extra": "Tịch thu biển số", "ref": "điểm a khoản 3, điểm a khoản 5, điểm b khoản 8 Điều 14" },
+    { "group": "xe", "name": "Biển số che, bẻ cong, dán, gắn sai vị trí", "min": 4000000, "max": 6000000, "points": 6, "ref": "điểm b khoản 3 (sửa bởi Điều 4 NĐ 238/2026), điểm b khoản 8 Điều 14" },
+    { "group": "khac", "name": "Dừng, đỗ xe ở lòng đường gây cản trở; đỗ ở lòng đường, vỉa hè trái phép", "min": 400000, "max": 600000, "ref": "điểm d khoản 2 Điều 7" },
+    { "group": "khac", "name": "Đỗ xe ở nơi có biển cấm đỗ", "min": 400000, "max": 600000, "ref": "điểm e khoản 2 Điều 7" },
+    { "group": "khac", "name": "Gây tai nạn rồi bỏ đi, không trình báo", "min": 8000000, "max": 10000000, "points": 6, "ref": "điểm c khoản 9, điểm c khoản 13 Điều 7" }
+  ]
+}

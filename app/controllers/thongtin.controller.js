@@ -5,11 +5,13 @@ import * as xe from '../models/xe.model.js';
 import { lineChart } from '../models/bieudo.js';
 import { chargeCost, monthKwh, DAYS } from '../models/dien.model.js';
 import { transfer } from '../models/sangten.model.js';
+import { money } from '../models/mucphat.model.js';
 import { vnToday } from '../models/moc.model.js';
 import hist from '../../data/lich-su-xang.json' with { type: 'json' };
 import dien from '../../data/dien.json' with { type: 'json' };
 import xeDienData from '../../data/xe-dien.json' with { type: 'json' };
 import sangTenRules from '../../data/phi-sang-ten.json' with { type: 'json' };
+import phat from '../../data/phat-xe-may.json' with { type: 'json' };
 import { formatVND, formatSo } from '../models/so.js';
 import { meta, formatDate } from './shared.js';
 
@@ -155,6 +157,29 @@ export function sangTen() {
       rules: { truocBa: R.truocBa2.rule, remain: R.remain.rule, dangKy: R.dangKy.rule, levels: R.remain.levels.map((l) => ({ label: l.label, pct: `${formatSo(l.rate * 100)}%` })), keep: formatVND(R.dangKy.keep.fee), change: formatVND(R.dangKy.change.fee) },
       sources: [R.truocBa2.source, R.remain.source, R.dangKy.source].map(src),
       clientJson: json({ rules: R, cars: Object.fromEntries(cars.map((c) => [c.slug, { name: c.name, price: c.price }])) }),
+    },
+  };
+}
+
+// ---------- Mức phạt xe máy ----------
+export function mucPhat() {
+  const groups = Object.fromEntries(phat.groups.map((g) => [g.id, g.label]));
+  const doc = (d) => ({ ...d, date: formatDate(d.effective) });
+  return {
+    view: 'pages/muc-phat',
+    data: {
+      ...meta({
+        title: 'Mức phạt lỗi xe máy 2026: vượt đèn đỏ, nồng độ cồn, mũ bảo hiểm',
+        description: `${phat.items.length} lỗi xe máy thường gặp: mức phạt tiền, trừ điểm bằng lái, tước bằng theo Nghị định 168/2024/NĐ-CP (đã gồm sửa đổi của Nghị định 238/2026). Mỗi lỗi ghi rõ điều khoản.`,
+        path: '/muc-phat-xe-may',
+        current: '/muc-phat-xe-may',
+        crumbs: [{ name: 'Mức phạt xe máy', path: '/muc-phat-xe-may' }],
+      }),
+      groups: phat.groups,
+      count: phat.items.length,
+      items: phat.items.map((i) => ({ ...i, money: money(i), groupLabel: groups[i.group] })),
+      decree: doc(phat.decree), amend: doc(phat.amend), updated: formatDate(phat.updated),
+      clientJson: json({ items: phat.items }),
     },
   };
 }

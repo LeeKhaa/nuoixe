@@ -770,3 +770,30 @@ body.has-result-bar .chat-launcher { bottom: calc(76px + var(--space-3)); }
 }
 .tk-form [hidden] { display: none; }
 .gx-chart--d { max-height: 240px; }
+
+/* ---------- Mức phạt xe máy ---------- */
+.mp-lead { margin: var(--space-2) 0 0; color: var(--muted); max-width: 820px; }
+.mp-filter { display: flex; flex-direction: column; gap: var(--space-3); padding: 14px 18px; }
+.mp-q { width: 100%; min-height: 44px; border: 1px solid var(--line); border-radius: var(--radius-md); padding: 0 12px; background: var(--bg); color: var(--ink); font: inherit; }
+.mp-table th, .mp-table td { white-space: normal; }
+.mp-table tbody th { font-weight: 600; min-width: 260px; }
+.mp-pts, .mp-extra .badge { white-space: nowrap; }
+.mp-money { white-space: nowrap; font-weight: 700; }
+.mp-ref { color: var(--muted); font-size: 13px; line-height: 18px; min-width: 170px; max-width: 220px; }
+.mp-none { color: var(--muted); }
+.mp-extra .badge + .badge { margin-left: 6px; }
+.mp-table tr[hidden] { display: none; }
+.mp-empty { margin: 0; padding: 16px 18px; color: var(--muted); }
+.mp-empty[hidden] { display: none; }
+@media (max-width: 599px) {
+  .mp-table thead { display: none; }
+  .mp-table, .mp-table tbody { display: block; }
+  .mp-table tbody tr { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; padding: 14px 16px; border-bottom: 1px solid var(--line); }
+  .mp-table tbody tr[hidden] { display: none; }
+  .mp-table tbody th, .mp-table tbody td { display: block; padding: 0 !important; border: 0 !important; text-align: left; }
+  .mp-table tbody th { flex: 1 1 100%; font-size: 15px; line-height: 21px; }
+  .mp-money { font-size: 17px; }
+  .mp-table .mp-none { display: none; }
+  .mp-ref { flex: 1 1 100%; min-width: 0; max-width: none; }
+  .mp-table tbody th { min-width: 0; }
+}

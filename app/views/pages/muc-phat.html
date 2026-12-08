@@ -1,0 +1,41 @@
+<div class="container tool-page">
+  <div class="tool-page__head">
+    {{> partials/breadcrumb}}
+    <h1 class="t-h2">Mức phạt lỗi xe máy 2026</h1>
+    <p class="mp-lead">Theo {{decree.name}}, đã gồm sửa đổi của {{amend.name}} (từ {{amend.date}}, không đổi số tiền phạt xe máy). Mỗi lỗi ghi rõ điều khoản để bạn đối chiếu.</p>
+  </div>
+
+  <div class="tk-col">
+    <form class="tk-card mp-filter" id="muc-phat" role="search" onsubmit="return false">
+      <label class="visually-hidden" for="mp-q">Tìm lỗi</label>
+      <input class="field__input mp-q" id="mp-q" type="search" placeholder="Tìm lỗi: đèn đỏ, nồng độ cồn, mũ bảo hiểm…" autocomplete="off">
+      <div class="chips" data-group="g" aria-label="Nhóm lỗi"><button class="chip" type="button" data-v="" aria-pressed="true">Tất cả</button>{{#groups}}<button class="chip" type="button" data-v="{{id}}" aria-pressed="false">{{label}}</button>{{/groups}}</div>
+    </form>
+
+    <section class="tk-card" aria-labelledby="mp-title">
+      <div class="tk-card__h"><h2 id="mp-title"><span data-r="count" aria-live="polite">{{count}}</span> lỗi xe máy thường gặp</h2><span class="t-small muted">xe mô tô, xe gắn máy</span></div>
+      <div class="table-wrap"><table class="table mp-table">
+        <thead><tr><th scope="col">Lỗi</th><th scope="col" class="is-num">Phạt tiền</th><th scope="col" class="is-num">Trừ điểm bằng</th><th scope="col">Phạt thêm</th><th scope="col">Căn cứ (NĐ 168)</th></tr></thead>
+        <tbody>{{#items}}<tr data-i>
+          <th scope="row">{{name}}</th>
+          <td class="is-num mp-money">{{money}}</td>
+          <td class="is-num mp-pts">{{#points}}<span class="badge badge--warning">−{{points}} điểm</span>{{/points}}{{^points}}<span class="mp-none">–</span>{{/points}}</td>
+          <td class="mp-extra">{{#ban}}<span class="badge badge--danger">Tước bằng {{ban}}</span>{{/ban}}{{#extra}}<span class="badge badge--neutral">{{extra}}</span>{{/extra}}{{^ban}}{{^extra}}<span class="mp-none">–</span>{{/extra}}{{/ban}}</td>
+          <td class="mp-ref">{{ref}}</td>
+        </tr>{{/items}}</tbody>
+      </table></div>
+      <p class="mp-empty" data-r="empty" hidden>Không thấy lỗi nào khớp. Thử từ khác, ví dụ "tốc độ", "cồn", "biển số".</p>
+      <details class="tk-note">
+        <summary>Nguồn · Lưu ý</summary>
+        <ul>
+          <li><a href="{{decree.url}}" rel="noopener" target="_blank">{{decree.name}}</a> (hiệu lực {{decree.date}}): {{decree.note}}</li>
+          <li><a href="{{amend.url}}" rel="noopener" target="_blank">{{amend.name}}</a> (hiệu lực {{amend.date}}): {{amend.note}}</li>
+          <li>Trang chỉ gồm lỗi thường gặp khi đi xe máy cá nhân, không gồm lỗi riêng của xe kinh doanh vận tải. Mức phạt cụ thể trong khung do người có thẩm quyền quyết định. Cập nhật {{updated}}.</li>
+        </ul>
+      </details>
+    </section>
+    <p class="tk-links"><a href="/kiem-dinh-khi-thai">Xe máy có phải kiểm định khí thải không →</a><a href="/gia-lan-banh">Giá lăn bánh xe mới →</a></p>
+  </div>
+</div>
+<script type="application/json" id="mp-data">{{{clientJson}}}</script>
+<script type="module" src="/js/muc-phat.js"></script>

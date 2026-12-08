@@ -11,6 +11,7 @@ export const NAV = [
   { label: 'Chi phí nuôi xe', href: '/chi-phi-nuoi-xe' },
   { label: 'Trả góp', href: '/tra-gop-xe-may' },
   { label: 'So sánh', href: '/so-sanh-xe' },
+  { label: 'Mức phạt', href: '/muc-phat-xe-may' },
   { label: 'Blog', href: '/blog' },
 ];
 
