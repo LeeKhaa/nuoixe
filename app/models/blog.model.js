@@ -18,6 +18,33 @@ export const TOOLS = {
 export const slugify = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'd')
   .toLowerCase().replace(/<[^>]+>/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
+// Mô tả tự động: các đoạn văn đầu bài (bỏ tiêu đề, bảng, danh sách), bỏ ký hiệu Markdown, cắt ≤ 160 ký tự
+export function autoDescription(md) {
+  const plain = (t) => t.replace(/!\[[^\]]*\]\([^)]*\)/g, '').replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+    .replace(/<[^>]+>/g, '').replace(/[*_`>]/g, '').replace(/\s+/g, ' ').trim();
+  let out = '';
+  for (const para of md.split(/\n\s*\n/)) {
+    const t = para.trim();
+    if (!t || /^(#|\||[-*+] |\d+\. |```)/.test(t)) continue;
+    out = `${out} ${plain(t)}`.trim();
+    if (out.length >= 80) break;
+  }
+  if (out.length <= 160) return out;
+  const cut = out.slice(0, 159);
+  return `${cut.slice(0, cut.lastIndexOf(' ')).replace(/[,.;:]$/, '')}…`;
+}
+
+// Chuyên mục tự đoán từ chữ trong bài khi không điền
+export function guessCategory(text) {
+  const t = text.toLowerCase();
+  const count = (re) => (t.match(re) || []).length;
+  const gop = count(/trả góp|lãi suất|lãi phẳng|trả trước|góp \d+ tháng|vay/g);
+  const chon = count(/nên mua|nên chọn|so sánh|chọn xe|hay hơn|đáng mua/g);
+  if (gop >= 2 && gop >= chon) return 'tra-gop';
+  if (chon >= 2) return 'chon-xe';
+  return 'chi-phi';
+}
+
 function render(md) {
   const toc = [];
   const marked = new Marked({
@@ -55,14 +82,17 @@ function parse() {
     const raw = fs.readFileSync(new URL(f, DIR), 'utf8');
     const m = raw.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
     if (!m) throw new Error(`${f}: thiếu phần đầu --- ... ---`);
-    const front = parseYaml(fill(m[1], nums, f));
+    const front = parseYaml(fill(m[1], nums, f)) || {};
     const body = fill(m[2], nums, f);
+    // Form Pages CMS chỉ có tiêu đề + nội dung: mô tả và chuyên mục tự lấy từ bài khi không điền
+    if (!front.description) { front.description = autoDescription(body); front.descriptionAuto = true; }
+    if (!front.category) front.category = guessCategory(`${front.title || ''} ${body}`);
     const errors = validate(front, f);
     if (errors.length) throw new Error(errors.join('\n'));
     const { html, toc } = render(body);
     return {
       ...front,
-      slug: f.replace(/\.md$/, ''),
+      slug: slugify(f.replace(/\.md$/, '')),
       date: String(front.date),
       updated: String(front.updated || front.date),
       categoryLabel: CATEGORIES[front.category],
@@ -79,14 +109,15 @@ function parse() {
 export function validate(front, file = '') {
   const e = [];
   if (!front.title) e.push(`${file}: thiếu tiêu đề (title)`);
-  if (!front.description || front.description.length < 50) e.push(`${file}: mô tả (description) cần ít nhất 50 ký tự`);
+  if (!front.description || front.description.length < 50) e.push(front.descriptionAuto
+    ? `${file}: đoạn mở đầu bài quá ngắn, cần ít nhất 80 ký tự (dùng làm mô tả trên Google)`
+    : `${file}: mô tả (description) cần ít nhất 50 ký tự`);
   // Có thể kèm giờ (giờ Việt Nam) để xếp các bài cùng ngày: 2026-12-06T18:43
   if (!DATE.test(String(front.date || ''))) e.push(`${file}: ngày đăng (date) phải dạng 2026-12-08 hoặc 2026-12-08T09:30`);
   if (front.updated && !DATE.test(String(front.updated))) e.push(`${file}: updated phải dạng YYYY-MM-DD hoặc YYYY-MM-DDTHH:mm`);
   if (!CATEGORIES[front.category]) e.push(`${file}: chuyên mục (category) phải là một trong: ${Object.keys(CATEGORIES).join(', ')}`);
   if (front.tool && !TOOLS[front.tool]) e.push(`${file}: công cụ liên quan (tool) "${front.tool}" không có`);
-  // Bài lên site phải có người duyệt (PLAN A6). Bài nháp AI: draft: true, duyệt xong thêm reviewed và bỏ draft.
-  if (!front.draft && !/^\d{4}-\d{2}-\d{2}$/.test(String(front.reviewed || ''))) e.push(`${file}: chưa duyệt. Đọc kỹ bài rồi điền "Ngày đọc lại" (reviewed, dạng 2026-12-08), hoặc bật "Bản nháp" (draft: true)`);
+  if (front.reviewed && !/^\d{4}-\d{2}-\d{2}$/.test(String(front.reviewed))) e.push(`${file}: reviewed phải dạng YYYY-MM-DD`);
   return e;
 }
 

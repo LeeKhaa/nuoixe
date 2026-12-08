@@ -13,33 +13,24 @@ Lần sau chỉ cần mở app.pagescms.org, kho `nuoixe` nằm trong mục gầ
 ## 2. Viết bài mới
 
 1. Vào **Bài viết** → **Viết bài mới**.
-2. Điền form. Ô có dấu * là bắt buộc.
+2. Điền **Tiêu đề** (20–70 ký tự) và **Nội dung**.
+3. Bấm **Save**. Khoảng 1–2 phút sau bài có trên site.
 
-| Ô | Điền gì |
-|---|---|
-| Tên file | Đường dẫn bài, không dấu, nối bằng gạch ngang. Ví dụ `gia-xang-tang-thi-ton-them-bao-nhieu`. Bài sẽ ở `/blog/gia-xang-tang-thi-ton-them-bao-nhieu`. Đặt rồi thì đừng đổi. |
-| Tiêu đề | 20–70 ký tự. |
-| Mô tả ngắn | 80–170 ký tự. Dòng hiện dưới tiêu đề trên Google. |
-| Bản nháp | Bài mới mặc định **bật**: chưa lên site. |
-| Ngày đăng | Tự điền giờ hiện tại. |
-| Ngày đọc lại | Để trống khi còn nháp. |
-| Ngày sửa | Chỉ điền khi sửa bài đã đăng. |
-| Chuyên mục | Chi phí, Trả góp hoặc Chọn xe. |
-| Công cụ liên quan | Ô công cụ cuối bài. Có thể bỏ trống. |
-| Xe nhắc trong bài | Chọn các xe bài có nói tới. |
-| Tóm tắt nhanh | 1–2 câu trả lời thẳng câu hỏi của bài. |
-| Hỏi đáp | Bấm thêm từng cặp câu hỏi, câu trả lời. |
-| Nội dung | Thân bài. Xem mục 3. |
+Những thứ còn lại site tự làm:
 
-3. Bấm **Save**. Vì đang là nháp nên site chưa đổi gì.
+- **Đường dẫn bài** lấy từ tiêu đề, tự bỏ dấu. Ví dụ "Giá xăng tăng thì tốn thêm bao nhiêu" → `/blog/gia-xang-tang-thi-ton-them-bao-nhieu`. Đăng rồi thì đừng đổi tiêu đề nhiều, đường dẫn giữ theo lúc tạo.
+- **Mô tả trên Google** lấy từ đoạn mở đầu bài.
+- **Chuyên mục** (Chi phí, Trả góp, Chọn xe) tự đoán theo chữ trong bài.
+- **Ngày đăng** tự điền lúc tạo bài.
 
 ## 3. Cách viết nội dung
 
-- Mỗi phần mở đầu bằng **Heading 2**. Bài phải có ít nhất một Heading 2. Không dùng Heading 1 (tiêu đề bài đã là Heading 1).
-- **Số liệu không gõ tay.** Dùng ô số trong ngoặc nhọn kép, ví dụ `{{vision.xang30}}`. Khi build, site tự thay bằng số mới nhất (giá xăng, giá xe…). Giá đổi thì bài tự đổi theo.
-- Danh sách mọi ô số: mở trang **/bang-so-lieu** trên site (trang ẩn, không có trên Google). Chọn xe hoặc gõ tìm, bấm **Chép** rồi dán vào bài.
-- Link sang trang khác trong site viết dạng `/xe/vision`, `/tra-gop-xe-may`. Link ra ngoài phải bắt đầu bằng `https://`.
-- **Bảng:** nên bấm nút **Source** (góc ô Nội dung) để sửa bảng dạng chữ, giống các bài cũ:
+- **Đoạn mở đầu** (trước mục đầu tiên): 1–3 câu, ít nhất 80 ký tự, trả lời thẳng câu hỏi của bài. Đoạn này hiện trên Google.
+- Chia bài thành các mục bằng **Heading 2**. Bài phải có ít nhất một mục. Không dùng Heading 1.
+- **Số liệu không gõ tay.** Dùng ô số trong ngoặc nhọn kép, ví dụ `{{vision.xang30}}`. Site tự thay bằng số mới nhất (giá xăng, giá xe…), giá đổi thì bài tự đổi theo.
+- Danh sách mọi ô số: trang **/bang-so-lieu** trên site (trang ẩn). Chọn xe hoặc gõ tìm, bấm **Chép** rồi dán vào bài.
+- Link trong site viết dạng `/xe/vision`, `/tra-gop-xe-may`. Link ra ngoài bắt đầu bằng `https://`.
+- **Bảng:** bấm nút **Source** (góc ô Nội dung) để sửa bảng dạng chữ:
 
 ```
 | Mẫu xe | Tiền xăng/tháng |
@@ -49,14 +40,9 @@ Lần sau chỉ cần mở app.pagescms.org, kho `nuoixe` nằm trong mục gầ
 
 `---:` là căn phải, dùng cho cột số.
 
-## 4. Đăng bài
+## 4. Sửa bài đã đăng
 
-1. Đọc lại toàn bộ bài, kiểm tra từng con số trên trang /bang-so-lieu.
-2. Điền **Ngày đọc lại** là hôm nay.
-3. **Tắt** Bản nháp.
-4. Bấm **Save**. Khoảng 1–2 phút sau bài có trên site, trong /blog và sitemap.
-
-Sửa bài đã đăng cũng vậy: sửa, điền Ngày sửa, Save.
+Mở bài trong **Bài viết**, sửa, bấm **Save**.
 
 ## 5. Khi bài bị lỗi
 
@@ -71,12 +57,11 @@ Cách xem lỗi:
 | Lỗi | Sửa |
 |---|---|
 | `Tiêu đề dài 82 ký tự, cần từ 20 đến 70 ký tự…` | Rút ngắn tiêu đề. |
+| `Đoạn mở đầu bài mới có 40 ký tự, cần ít nhất 80…` | Viết thêm 1–2 câu trước mục đầu tiên. |
 | `không có ô số "{{visoin.xang30}}"` | Gõ sai tên ô. Chép lại từ /bang-so-lieu. |
-| `chưa duyệt. Đọc kỹ bài rồi điền "Ngày đọc lại"…` | Điền Ngày đọc lại, hoặc bật lại Bản nháp. |
-| `Bài cần ít nhất 1 mục lớn (dòng bắt đầu bằng ##)` | Thêm ít nhất một Heading 2 (trong Source là dòng `## …`). |
+| `Bài cần ít nhất 1 mục lớn (dòng bắt đầu bằng ##)` | Thêm ít nhất một Heading 2. |
 | `Trong bài không dùng tiêu đề cấp 1 (#)…` | Đổi Heading 1 thành Heading 2. |
 | `Link "/xe/vison" trỏ tới trang không có trên web` | Sửa link cho đúng. |
-| `Xe liên quan "…" không có trong danh sách xe` | Bỏ chọn xe đó trong Xe nhắc trong bài. |
 
 4. Quay lại Pages CMS, sửa, Save lại. Dấu tích xanh là đã lên.
 

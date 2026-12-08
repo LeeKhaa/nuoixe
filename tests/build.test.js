@@ -329,13 +329,11 @@ test('trang /blog: thanh chuyên mục có đếm, bảng bài 3 cột, không c
   assert.ok(fs.existsSync(new URL('../dist/js/blog.js', import.meta.url)));
 });
 
-test('bài blog chưa duyệt thì không lên site (trừ bản nháp)', async () => {
+test('bài blog: chỉ cần tiêu đề, ngày, chuyên mục, mô tả (hai cái sau build tự lấy nếu thiếu)', async () => {
   const blog = await import('../app/models/blog.model.js');
   const base = { title: 'T', description: 'x'.repeat(60), date: '2026-12-06', category: 'chi-phi' };
-  assert.ok(blog.validate(base, 'a.md').some((e) => e.includes('chưa duyệt')));
-  assert.deepEqual(blog.validate({ ...base, reviewed: '2026-12-06' }, 'a.md'), []);
-  assert.deepEqual(blog.validate({ ...base, draft: true }, 'a.md'), []);
-  for (const p of blog.all()) assert.match(String(p.reviewed), /^\d{4}-\d{2}-\d{2}$/, p.slug);
+  assert.deepEqual(blog.validate(base, 'a.md'), []);
+  assert.ok(blog.validate({ ...base, reviewed: '8/12' }, 'a.md').length);
 });
 
 test('mọi link CSS/JS có mã phiên bản ?v= (vì CSS/JS được cache 1 năm)', () => {

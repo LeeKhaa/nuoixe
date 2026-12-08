@@ -99,7 +99,8 @@ export function checkPost(post, { paths, carSlugs = new Set(xe.all().map((c) => 
   const [tMin, tMax] = POST_LIMITS.title, [dMin, dMax] = POST_LIMITS.description;
   const title = String(post.title || ''), desc = String(post.description || '');
   if (title.length < tMin || title.length > tMax) e.push(`Tiêu đề dài ${title.length} ký tự, cần từ ${tMin} đến ${tMax} ký tự để Google hiện đủ.`);
-  if (desc.length < dMin || desc.length > dMax) e.push(`Mô tả dài ${desc.length} ký tự, cần từ ${dMin} đến ${dMax} ký tự.`);
+  if (post.descriptionAuto) { if (desc.length < dMin) e.push(`Đoạn mở đầu bài mới có ${desc.length} ký tự, cần ít nhất ${dMin} ký tự (dùng làm mô tả trên Google). Viết thêm 1–2 câu trước tiêu đề mục đầu tiên.`); }
+  else if (desc.length < dMin || desc.length > dMax) e.push(`Mô tả dài ${desc.length} ký tự, cần từ ${dMin} đến ${dMax} ký tự.`);
   if (/<h1[ >]/.test(post.html)) e.push('Trong bài không dùng tiêu đề cấp 1 (#). Dùng ## cho mục lớn, ### cho mục nhỏ.');
   if (!/<h2[ >]/.test(post.html)) e.push('Bài cần ít nhất 1 mục lớn (dòng bắt đầu bằng ##).');
   for (const c of post.cars || []) if (!carSlugs.has(c)) e.push(`Xe liên quan "${c}" không có trong danh sách xe.`);
