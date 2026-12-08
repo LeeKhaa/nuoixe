@@ -1,6 +1,10 @@
 <article class="gx-card" id="c{{id}}" data-id="{{id}}" data-ans="{{ans}}">
   <p class="gx-q"><small><a href="{{href}}">Câu {{id}}</a>{{#liet}} <span class="badge badge--danger">Điểm liệt</span>{{/liet}}</small>{{q}}</p>
-  {{#img}}<img class="gx-img" src="{{src}}" width="{{w}}" height="{{h}}" loading="lazy" decoding="async" alt="Hình minh họa câu {{id}}">{{/img}}
-  <ol class="gx-opts">{{#opts}}<li><button class="gx-opt{{#right}} is-right{{/right}}" type="button" data-v="{{n}}"><kbd>{{n}}</kbd><span>{{text}}</span></button></li>{{/opts}}</ol>
-  <details class="gx-ans"><summary>Xem đáp án</summary><p>Đáp án đúng: <b>{{ans}}. {{ansText}}</b></p></details>
+  <div class="gx-body{{#img}} has-img{{/img}}">
+    {{#img}}<img class="gx-img" src="{{src}}" width="{{w}}" height="{{h}}" loading="lazy" decoding="async" alt="Hình minh họa câu {{id}}">{{/img}}
+    <div class="gx-col">
+      <ol class="gx-opts">{{#opts}}<li><button class="gx-opt{{#right}} is-right{{/right}}" type="button" data-v="{{n}}"><kbd>{{n}}</kbd><span>{{text}}</span></button></li>{{/opts}}</ol>
+      <details class="gx-ans"><summary>Xem đáp án</summary><p>Đáp án đúng: <b>{{ans}}. {{ansText}}</b></p></details>
+    </div>
+  </div>
 </article>

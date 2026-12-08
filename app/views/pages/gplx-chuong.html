@@ -5,8 +5,19 @@
     <p class="gx-lead">{{c.count}} câu dùng cho thi bằng lái A1, A. Bấm chọn một ý để biết đúng sai ngay; tiến độ lưu trên máy của bạn. <span data-r="done"></span></p>
   </div>
   <nav class="chips gx-chaps" aria-label="Chương">{{#chapters}}<a class="chip" href="{{href}}"{{#on}} aria-current="page" aria-pressed="true"{{/on}}>{{short}} ({{count}})</a>{{/chapters}}</nav>
-  <div class="gx-list" id="gx-list">{{#cards}}{{> partials/gx-card}}{{/cards}}</div>
-  <p class="tk-links"><a href="/thi-bang-lai-xe-may/thi-thu">Thi thử đề ngẫu nhiên →</a><a href="/thi-bang-lai-xe-may">Về trang thi bằng lái →</a></p>
+  <div class="gx-layout">
+    <div class="gx-list" id="gx-list">{{#cards}}{{> partials/gx-card}}{{/cards}}</div>
+    <aside class="gx-aside" aria-labelledby="gx-aside-h">
+      <div class="gx-start">
+        <h2 id="gx-aside-h">{{c.short}}: {{c.count}} câu</h2>
+        <p class="gx-small" data-r="side-done">Bấm số để tới câu đó.</p>
+        <nav class="gx-grid gx-jump" aria-label="Tới câu">{{#cards}}<a href="#c{{id}}" data-id="{{id}}" title="Câu {{id}}">{{id}}</a>{{/cards}}</nav>
+        <p class="gx-legend gx-legend--row"><span><i class="gx-dot is-ok"></i>Đúng</span><span><i class="gx-dot is-bad"></i>Sai</span><span><i class="gx-dot"></i>Chưa làm</span></p>
+        <a class="btn btn--primary btn--block" href="/thi-bang-lai-xe-may/thi-thu">Thi thử đề ngẫu nhiên</a>
+        <a class="btn btn--secondary btn--block" href="/thi-bang-lai-xe-may">Về trang thi bằng lái</a>
+      </div>
+    </aside>
+  </div>
   {{> partials/gx-src}}
 </div>
 <script type="module" src="/js/gplx-hoc.js"></script>

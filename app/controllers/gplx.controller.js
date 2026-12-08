@@ -117,7 +117,7 @@ export function cau(id) {
         path: c.href, current: BASE,
         crumbs: [{ name: 'Thi bằng lái', path: BASE }, { name: `Câu ${id}`, path: c.href }],
       }),
-      c, chapter: CHAPTERS.find((x) => x.id === q.group),
+      c, chapter: (() => { const ch = CHAPTERS.find((x) => x.id === q.group); return { ...ch, pos: ch.ids.indexOf(id) + 1, cur: id }; })(),
       prev: k > 0 ? card(byId[all[k - 1]]) : null,
       next: k < all.length - 1 ? card(byId[all[k + 1]]) : null,
       src: src(),
