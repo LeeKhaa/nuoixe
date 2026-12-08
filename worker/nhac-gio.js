@@ -27,8 +27,20 @@ const gh = (env, path, init = {}) => fetch(`https://api.github.com/repos/${REPO}
   headers: { authorization: `Bearer ${env.GH_TOKEN}`, accept: 'application/vnd.github+json', 'user-agent': 'nuoixe-nhac-gio', 'x-github-api-version': '2022-11-28', ...(init.body ? { 'content-type': 'application/json' } : {}) },
 });
 
+// Ghi lại lần chạy gần nhất vào KV để xem từ xa qua /api/nhac-gio (không ghi token)
+const LAST = 'nhac-gio:last';
+async function remember(env, now, out) {
+  try { await env.CHAT_KV?.put(LAST, JSON.stringify({ at: now.toISOString(), coToken: !!env.GH_TOKEN, ketQua: out })); } catch {}
+}
+
+// GET /api/nhac-gio: lần chạy gần nhất + có token hay không (chỉ có/không, không lộ giá trị)
+export async function trangThai(env) {
+  const last = env.CHAT_KV ? await env.CHAT_KV.get(LAST, 'json') : null;
+  return Response.json({ coToken: !!env.GH_TOKEN, lanChayGanNhat: last }, { headers: { 'cache-control': 'no-store' } });
+}
+
 export async function nhacGio(now, env) {
-  if (!env.GH_TOKEN) { console.log('nhac-gio: chưa có GH_TOKEN, bỏ qua'); return []; }
+  if (!env.GH_TOKEN) { console.log('nhac-gio: chưa có GH_TOKEN, bỏ qua'); await remember(env, now, []); return []; }
   const out = [];
   for (const j of dueJobs(now)) {
     // Có lần chạy nào tạo sau giờ hẹn trừ 10 phút (GitHub đôi khi chạy sớm vài phút)?
@@ -40,5 +52,6 @@ export async function nhacGio(now, env) {
     out.push({ file: j.file, at: j.at, result: d.status === 204 ? 'đã bấm chạy' : `lỗi bấm chạy ${d.status}` });
   }
   for (const o of out) console.log(`nhac-gio: ${o.file} (${o.at} UTC): ${o.result}`);
+  await remember(env, now, out);
   return out;
 }

@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { dueJobs, nhacGio, JOBS } from '../worker/nhac-gio.js';
+import { dueJobs, nhacGio, trangThai, JOBS } from '../worker/nhac-gio.js';
 
 test('nhắc giờ: giờ hẹn khớp cron trong .github/workflows', () => {
   for (const j of JOBS) {
@@ -37,4 +37,15 @@ test('nhắc giờ: đã chạy thì thôi, chưa chạy thì bấm chạy; khô
     assert.deepEqual(await nhacGio(new Date('2026-12-07T02:50:00Z'), {}), []);
     assert.equal(calls.length, 0);
   } finally { globalThis.fetch = real; }
+});
+
+test('nhắc giờ: ghi lần chạy gần nhất vào KV, /api/nhac-gio chỉ báo có/không token', async () => {
+  const store = new Map();
+  const CHAT_KV = { put: async (k, v) => store.set(k, v), get: async (k) => JSON.parse(store.get(k) ?? 'null') };
+  await nhacGio(new Date('2026-12-07T05:50:00Z'), { CHAT_KV });
+  const body = await (await trangThai({ CHAT_KV, GH_TOKEN: 'bi-mat' })).json();
+  assert.equal(body.coToken, true);
+  assert.equal(body.lanChayGanNhat.at, '2026-12-07T05:50:00.000Z');
+  assert.equal(body.lanChayGanNhat.coToken, false);
+  assert.ok(!JSON.stringify(body).includes('bi-mat'));
 });
