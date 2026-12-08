@@ -1,0 +1,26 @@
+// Trang tổng quan thi bằng lái: chọn hạng, lần thi gần nhất, tiến độ từng chương.
+import { load, ago } from './gplx-store.js';
+
+const d = load();
+let hang = 'A1';
+const go = document.getElementById('gx-go');
+const chips = document.querySelector('.gx-start [data-group="hang"]');
+chips.addEventListener('click', (e) => {
+  const c = e.target.closest('.chip'); if (!c) return;
+  hang = c.dataset.v;
+  for (const x of chips.querySelectorAll('.chip')) x.setAttribute('aria-pressed', String(x === c));
+  go.href = `/thi-bang-lai-xe-may/thi-thu?hang=${hang}`;
+});
+const last = d.thi[0];
+if (last) {
+  const el = document.getElementById('gx-last');
+  el.textContent = `Lần trước: ${last.correct}/${last.total} · ${last.passed ? 'Đạt' : 'Không đạt'} · hạng ${last.hang} · ${ago(last.at)}`;
+  el.hidden = false;
+}
+for (const a of document.querySelectorAll('.gx-ch__item')) {
+  const ids = a.dataset.ids.split(',');
+  const done = ids.filter((id) => id in d.hoc).length;
+  if (!done) continue;
+  a.querySelector('[data-r="done"]').textContent = `đã làm ${done}`;
+  a.querySelector('[data-r="bar"]').style.width = `${Math.round((done / ids.length) * 100)}%`;
+}

@@ -1,0 +1,34 @@
+<div class="container tool-page">
+  <div class="tool-page__head">
+    {{> partials/breadcrumb}}
+    <h1 class="t-h2">Thi bằng lái xe máy A1, A</h1>
+  </div>
+
+  <div class="gx-hero">
+    <div>
+      <div class="gx-rule">
+        <div><small>Đang áp dụng{{#r.now.untilDate}} đến {{r.now.untilDate}}{{/r.now.untilDate}}</small><b>Đề {{r.now.count}} câu · {{r.now.minutes}} phút</b>
+          <ul><li>A1: đúng từ {{r.now.passA1}}/{{r.now.count}} câu; A: đúng từ {{r.now.passA}}/{{r.now.count}} câu</li><li>Có 1 câu điểm liệt, sai là không đạt</li><li>Đề bốc ngẫu nhiên từ {{total}} câu dành cho A1, A</li></ul></div>
+        {{#r.next}}<div><small>Từ {{fromDate}} (Thông tư 108/2026/TT-BCA)</small><b>Đề {{count}} câu · {{minutes}} phút</b>
+          <ul><li>Đúng từ {{pass.A1}}/{{count}} câu</li><li>Cấu trúc đề và bộ câu hỏi mới: chưa công bố</li></ul></div>{{/r.next}}
+      </div>
+      {{#r.pending}}<div class="alert alert--warning gx-pending"><p>Từ {{fromDate}} đề thi thật là {{count}} câu, {{minutes}} phút, nhưng Cục Cảnh sát giao thông chưa công bố cấu trúc đề và bộ câu hỏi mới. Thi thử ở đây vẫn theo cấu trúc đề {{r.now.count}} câu.</p></div>{{/r.pending}}
+      <p class="gx-note">Câu hỏi, đáp án và hình lấy nguyên văn bộ 600 câu của Cục Cảnh sát giao thông (áp dụng từ {{src.bank.date}}).</p>
+    </div>
+    <aside class="gx-start" aria-labelledby="gx-start-h">
+      <h2 id="gx-start-h">Thi thử như thi thật</h2>
+      <div class="chips" data-group="hang"><button class="chip" type="button" data-v="A1" aria-pressed="true">Hạng A1</button><button class="chip" type="button" data-v="A" aria-pressed="false">Hạng A</button></div>
+      <p class="gx-small">Đề ngẫu nhiên đúng cấu trúc đề thật: {{r.structureText}}.</p>
+      <a class="btn btn--primary btn--block" id="gx-go" href="/thi-bang-lai-xe-may/thi-thu?hang=A1">Bắt đầu thi thử</a>
+      <p class="gx-small" id="gx-last" hidden></p>
+    </aside>
+  </div>
+
+  <section class="gx-sec" aria-labelledby="gx-ch-h">
+    <h2 id="gx-ch-h">Học theo chương</h2>
+    <div class="gx-ch">{{#chapters}}<a href="{{href}}" class="gx-ch__item" data-ids="{{ids}}"><b>{{label}}</b><small><span>{{count}} câu</span><span data-r="done"></span></small><span class="gx-bar"><i data-r="bar"></i></span></a>{{/chapters}}</div>
+  </section>
+
+  {{> partials/gx-src}}
+</div>
+<script type="module" src="/js/gplx-hub.js"></script>

@@ -1,0 +1,15 @@
+<div class="container tool-page gx-one">
+  <div class="tool-page__head">
+    {{> partials/breadcrumb}}
+    <h1 class="t-h2">Câu {{c.id}} bộ câu hỏi thi bằng lái xe máy</h1>
+  </div>
+  {{#c}}<article class="gx-card is-done" id="c{{id}}">
+    <p class="gx-q"><small>{{group}}{{#liet}} <span class="badge badge--danger">Điểm liệt</span>{{/liet}}</small>{{q}}</p>
+    {{#img}}<img class="gx-img" src="{{src}}" width="{{w}}" height="{{h}}" alt="Hình minh họa câu {{id}}">{{/img}}
+    <ol class="gx-opts">{{#opts}}<li><div class="gx-opt{{#right}} is-right{{/right}}"><kbd>{{n}}</kbd><span>{{text}}{{#right}} <b class="gx-tag">✓ Đáp án đúng</b>{{/right}}</span></div></li>{{/opts}}</ol>
+    <p class="gx-answer">Đáp án đúng: <b>{{ans}}. {{ansText}}</b></p>
+  </article>{{/c}}
+  <nav class="gx-pn" aria-label="Câu khác">{{#prev}}<a class="btn btn--secondary" href="{{href}}">← Câu {{id}}</a>{{/prev}}{{^prev}}<span></span>{{/prev}}<a class="btn btn--primary" href="/thi-bang-lai-xe-may/thi-thu">Thi thử</a>{{#next}}<a class="btn btn--secondary" href="{{href}}">Câu {{id}} →</a>{{/next}}{{^next}}<span></span>{{/next}}</nav>
+  <p class="tk-links">{{#chapter}}<a href="{{href}}">Học cả chương {{short}} ({{count}} câu) →</a>{{/chapter}}<a href="/thi-bang-lai-xe-may">Về trang thi bằng lái →</a></p>
+  {{> partials/gx-src}}
+</div>

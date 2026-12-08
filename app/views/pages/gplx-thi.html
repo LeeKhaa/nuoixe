@@ -1,0 +1,45 @@
+<div class="container tool-page gx-page">
+  <div class="tool-page__head">
+    {{> partials/breadcrumb}}
+    <h1 class="t-h2" id="gx-h1" tabindex="-1">Thi thử bằng lái xe máy</h1>
+  </div>
+
+  <section class="gx-intro" id="gx-intro">
+    <div class="gx-rule gx-rule--one"><div>
+      <small>Theo quy định đang áp dụng{{#r.now.untilDate}} đến {{r.now.untilDate}}{{/r.now.untilDate}}</small>
+      <b>Đề {{r.now.count}} câu · {{r.now.minutes}} phút · 1 câu điểm liệt</b>
+      <ul><li>Hạng A1 đạt khi đúng từ {{r.now.passA1}}/{{r.now.count}} câu; hạng A từ {{r.now.passA}}/{{r.now.count}} câu. Sai câu điểm liệt là không đạt.</li>
+      <li>Đề ngẫu nhiên đúng cấu trúc đề thật: {{r.structureText}}.</li>
+      <li>Giống thi thật: chưa biết đúng sai cho tới khi nộp bài. Hết giờ máy tự nộp.</li></ul>
+    </div></div>
+    {{#r.pending}}<div class="alert alert--warning gx-pending"><p>Từ {{fromDate}} đề thi thật là {{count}} câu, {{minutes}} phút nhưng chưa có cấu trúc đề và bộ câu hỏi mới. Thi thử vẫn theo đề {{r.now.count}} câu.</p></div>{{/r.pending}}
+    <div class="gx-go">
+      <div class="chips" data-group="hang" aria-label="Hạng bằng"><button class="chip" type="button" data-v="A1" aria-pressed="true">Hạng A1</button><button class="chip" type="button" data-v="A" aria-pressed="false">Hạng A</button></div>
+      <button class="btn btn--primary btn--lg" type="button" id="gx-start">Bắt đầu thi</button>
+    </div>
+    <noscript><p class="alert alert--warning">Cần bật JavaScript để thi thử. Bạn vẫn có thể <a href="/thi-bang-lai-xe-may">học theo chương</a>.</p></noscript>
+  </section>
+
+  <section class="gx-exam" id="gx-exam" hidden aria-label="Bài thi">
+    <div class="gx-top"><b data-r="title">Thi thử hạng A1</b><span class="gx-muted" data-r="sub"></span><span class="gx-time" data-r="time" role="timer" aria-label="Thời gian còn lại"></span></div>
+    <div class="gx-side">
+      <div class="gx-grid" data-r="grid" aria-label="Chọn câu"></div>
+      <p class="gx-legend"><span data-r="count"></span><span>Phím 1–4: chọn ý · ← →: chuyển câu</span></p>
+      <button class="btn btn--secondary btn--block" type="button" data-r="submit">Nộp bài</button>
+    </div>
+    <div class="gx-main" data-r="main" aria-live="polite"></div>
+    <div class="gx-nav"><button class="btn btn--secondary" type="button" data-r="prev">← Câu trước</button><span class="gx-hint">Chưa chấm cho tới khi nộp bài</span><button class="btn btn--primary" type="button" data-r="next">Câu sau →</button></div>
+  </section>
+
+  <section class="gx-hero" id="gx-result" hidden>
+    <div>
+      <div class="alert" data-r="verdict"><p></p></div>
+      <section class="tk-card" aria-labelledby="gx-wrong-h"><div class="tk-card__h"><h2 id="gx-wrong-h" data-r="wrong-h"></h2></div><div class="gx-review" data-r="review"></div></section>
+    </div>
+    <aside class="gx-start"><h2>Điểm</h2><div class="gx-score" data-r="score"></div><p class="gx-small" data-r="spent"></p>
+      <button class="btn btn--primary btn--block" type="button" data-r="again">Thi đề khác</button><a class="btn btn--secondary btn--block" href="/thi-bang-lai-xe-may">Học theo chương</a></aside>
+  </section>
+  {{> partials/gx-src}}
+</div>
+<script type="application/json" id="gx-data">{{{clientJson}}}</script>
+<script type="module" src="/js/gplx-thi.js"></script>

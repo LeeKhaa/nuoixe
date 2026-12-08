@@ -1,0 +1,15 @@
+// Tiến độ học và lịch sử thi thử, lưu trên máy người dùng (localStorage). Không gửi đi đâu.
+const KEY = 'motomath:gplx';
+export function load() {
+  try { const d = JSON.parse(localStorage.getItem(KEY)) || {}; return { hoc: d.hoc || {}, thi: d.thi || [] }; } catch { return { hoc: {}, thi: [] }; }
+}
+export function save(d) { try { localStorage.setItem(KEY, JSON.stringify(d)); } catch { /* chế độ riêng tư: bỏ qua */ } }
+// Ghi kết quả 1 câu: 1 = đúng, 0 = sai (lần gần nhất)
+export function mark(id, ok) { const d = load(); d.hoc[id] = ok ? 1 : 0; save(d); return d; }
+export function addExam(r) { const d = load(); d.thi.unshift(r); d.thi = d.thi.slice(0, 20); save(d); }
+export function ago(t) {
+  const m = Math.round((Date.now() - t) / 60000);
+  if (m < 60) return m <= 1 ? 'vừa xong' : `${m} phút trước`;
+  const h = Math.round(m / 60); if (h < 24) return `${h} giờ trước`;
+  return `${Math.round(h / 24)} ngày trước`;
+}

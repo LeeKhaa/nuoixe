@@ -399,12 +399,12 @@ test('trang giá xăng, xe điện, phí sang tên: kết quả dựng sẵn, c�
   assert.match(mp, /congbao\.chinhphu\.vn\/van-ban\/nghi-dinh-so-168-2024/);
   assert.match(home, /class="site-nav__link" href="\/muc-phat-xe-may"[^>]*>Mức phạt</);
   const homeNav = [...home.matchAll(/class="site-nav__link" href="([^"]+)"/g)].map((m) => m[1]);
-  assert.deepEqual(homeNav, ['/muc-phat-xe-may', '/blog']);
+  assert.deepEqual(homeNav, ['/thi-bang-lai-xe-may', '/muc-phat-xe-may', '/blog']);
   // Máy tính: menu mọi trang giống trang chủ (mục công cụ có class --tool, CSS ẩn từ 900px; menu máy tính bảng vẫn có)
   const blog = read('/blog/index.html');
   assert.match(blog, /class="site-nav__link site-nav__link--tool" href="\/chi-phi-nuoi-xe"/);
   const blogDesk = [...blog.matchAll(/class="site-nav__link" href="([^"]+)"/g)].map((m) => m[1]);
-  assert.deepEqual(blogDesk, ['/muc-phat-xe-may', '/blog']);
+  assert.deepEqual(blogDesk, ['/thi-bang-lai-xe-may', '/muc-phat-xe-may', '/blog']);
   assert.match(read('/css/components.css'), /@media \(min-width: 900px\) \{ \.site-nav__link--tool \{ display: none; \} \}/);
 });
 
@@ -427,4 +427,25 @@ test('giá lăn bánh riêng từng xe: 1 trang cho mỗi xe đang bán, số kh
   assert.ok(!html.includes('href="/gia-lan-banh/vision"'), 'không tự link tới chính mình');
   assert.ok(read('/xe/vision/index.html').includes('href="/gia-lan-banh/vision"'));
   assert.ok(read('/sitemap.xml').includes('/gia-lan-banh/vision<'));
+});
+
+test('thi bằng lái: tổng quan, thi thử, 6 chương, 250 trang câu; đáp án đúng theo dữ liệu, có nguồn', () => {
+  const D = JSON.parse(fs.readFileSync(new URL('../data/thi-bang-lai.json', import.meta.url), 'utf8'));
+  assert.equal(D.questions.length, 250);
+  for (const q of D.questions) assert.ok(fs.existsSync(new URL(`../dist/thi-bang-lai-xe-may/cau-${q.id}/index.html`, import.meta.url)), `cau-${q.id}`);
+  for (const s of ['quy-dinh-chung', 'bien-bao', 'sa-hinh', 'ky-thuat-lai-xe', 'van-hoa-giao-thong', 'cau-diem-liet']) assert.ok(fs.existsSync(new URL(`../dist/thi-bang-lai-xe-may/${s}/index.html`, import.meta.url)), s);
+  const hub = read('/thi-bang-lai-xe-may/index.html');
+  assert.match(hub, /Đề 25 câu · 19 phút/);
+  assert.match(hub, /A1: đúng từ 21\/25 câu; A: đúng từ 23\/25 câu/);
+  assert.ok(hub.includes(D.sources.bank.url));
+  assert.match(read('/thi-bang-lai-xe-may/cau-diem-liet/index.html'), /20 câu dùng cho thi bằng lái/);
+  const c = read('/thi-bang-lai-xe-may/cau-1/index.html');
+  assert.match(c, /class="gx-opt is-right"><kbd>2<\/kbd><span>Phần đường xe chạy\./);
+  assert.match(c, /href="\/thi-bang-lai-xe-may\/cau-2"/);
+  const img = D.questions.find((q) => q.img);
+  assert.ok(fs.existsSync(new URL(`../dist/img/thi-bang-lai/c${img.id}.webp`, import.meta.url)));
+  const thi = read('/thi-bang-lai-xe-may/thi-thu/index.html');
+  assert.match(thi, /id="gx-data"/);
+  assert.ok(fs.existsSync(new URL('../dist/js/models/gplx.model.js', import.meta.url)));
+  for (const f of ['gplx-thi.js', 'gplx-hoc.js', 'gplx-hub.js', 'gplx-store.js']) assert.ok(fs.existsSync(new URL(`../dist/js/${f}`, import.meta.url)), f);
 });

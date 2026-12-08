@@ -1,0 +1,12 @@
+<div class="container tool-page">
+  <div class="tool-page__head">
+    {{> partials/breadcrumb}}
+    <h1 class="t-h2">{{c.label}}</h1>
+    <p class="gx-lead">{{c.count}} câu dùng cho thi bằng lái A1, A. Bấm chọn một ý để biết đúng sai ngay; tiến độ lưu trên máy của bạn. <span data-r="done"></span></p>
+  </div>
+  <nav class="chips gx-chaps" aria-label="Chương">{{#chapters}}<a class="chip" href="{{href}}"{{#on}} aria-current="page" aria-pressed="true"{{/on}}>{{short}} ({{count}})</a>{{/chapters}}</nav>
+  <div class="gx-list" id="gx-list">{{#cards}}{{> partials/gx-card}}{{/cards}}</div>
+  <p class="tk-links"><a href="/thi-bang-lai-xe-may/thi-thu">Thi thử đề ngẫu nhiên →</a><a href="/thi-bang-lai-xe-may">Về trang thi bằng lái →</a></p>
+  {{> partials/gx-src}}
+</div>
+<script type="module" src="/js/gplx-hoc.js"></script>
