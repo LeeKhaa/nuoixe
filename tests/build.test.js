@@ -224,7 +224,7 @@ test('sitemap.xml có mọi trang (trừ 404), robots.txt trỏ tới sitemap', 
   const { routes } = await import('../app/routes.js');
   const xml = read('/sitemap.xml');
   for (const r of routes) assert.ok(xml.includes(`<loc>${site.url}${r.path}</loc>`), r.path);
-  assert.ok(!xml.includes('404'));
+  assert.ok(!/<loc>[^<]*\/404(\.html)?<\/loc>/.test(xml)); // trang 404 (không phải /cau-404)
   assert.equal((xml.match(/<url>/g) || []).length, routes.length);
   assert.ok(read('/robots.txt').includes(`Sitemap: ${site.url}/sitemap.xml`));
 });
@@ -436,9 +436,10 @@ test('thi bằng lái: tổng quan, thi thử, 6 chương, 250 trang câu; đáp
   for (const s of ['quy-dinh-chung', 'bien-bao', 'sa-hinh', 'ky-thuat-lai-xe', 'van-hoa-giao-thong', 'cau-diem-liet']) assert.ok(fs.existsSync(new URL(`../dist/thi-bang-lai-xe-may/${s}/index.html`, import.meta.url)), s);
   const hub = read('/thi-bang-lai-xe-may/index.html');
   assert.match(hub, /Đề 25 câu · 19 phút/);
-  assert.match(hub, /A1: đúng từ 21\/25 câu; A: đúng từ 23\/25 câu/);
+  assert.match(hub, /Hạng A1: đúng từ 21\/25 câu\. Hạng A: đúng từ 23\/25 câu\./);
+  assert.match(hub, /class="gx-kinds__item" href="\/thi-bang-lai-xe-may" aria-current="page"/);
   assert.ok(hub.includes(D.sources.bank.url));
-  assert.match(read('/thi-bang-lai-xe-may/cau-diem-liet/index.html'), /20 câu dùng cho thi bằng lái/);
+  assert.match(read('/thi-bang-lai-xe-may/cau-diem-liet/index.html'), /20 câu dùng cho thi bằng lái hạng A1, A/);
   const c = read('/thi-bang-lai-xe-may/cau-1/index.html');
   assert.match(c, /class="gx-opt is-right"><kbd>2<\/kbd><span>Phần đường xe chạy\./);
   assert.match(c, /href="\/thi-bang-lai-xe-may\/cau-2"/);
@@ -448,4 +449,33 @@ test('thi bằng lái: tổng quan, thi thử, 6 chương, 250 trang câu; đáp
   assert.match(thi, /id="gx-data"/);
   assert.ok(fs.existsSync(new URL('../dist/js/models/gplx.model.js', import.meta.url)));
   for (const f of ['gplx-thi.js', 'gplx-hoc.js', 'gplx-hub.js', 'gplx-store.js']) assert.ok(fs.existsSync(new URL(`../dist/js/${f}`, import.meta.url)), f);
+});
+
+test('thi bằng lái ô tô hạng B: 600 trang câu, 7 chương, quy tắc 30 câu/20 phút/đạt 27, nút chuyển xe máy – ô tô', () => {
+  const D = JSON.parse(fs.readFileSync(new URL('../data/thi-bang-lai-b.json', import.meta.url), 'utf8'));
+  assert.equal(D.questions.length, 600);
+  for (const q of D.questions) assert.ok(fs.existsSync(new URL(`../dist/thi-bang-lai-o-to/cau-${q.id}/index.html`, import.meta.url)), `cau-${q.id}`);
+  for (const q of D.questions.filter((x) => x.img)) assert.ok(fs.existsSync(new URL(`../dist/img/thi-bang-lai/c${q.id}.webp`, import.meta.url)), `hình ${q.id}`);
+  for (const s of ['quy-dinh-chung', 'bien-bao', 'sa-hinh', 'ky-thuat-lai-xe', 'cau-tao-sua-chua', 'van-hoa-giao-thong', 'cau-diem-liet']) assert.ok(fs.existsSync(new URL(`../dist/thi-bang-lai-o-to/${s}/index.html`, import.meta.url)), s);
+  const hub = read('/thi-bang-lai-o-to/index.html');
+  assert.match(hub, /Thi bằng lái ô tô hạng B<\/h1>/);
+  assert.match(hub, /Đề 30 câu · 20 phút/);
+  assert.match(hub, /Hạng B: đúng từ 27\/30 câu\./);
+  assert.match(hub, /600 câu dành cho hạng B \(60 câu điểm liệt\)/);
+  assert.match(hub, /mô phỏng 10 tình huống/);
+  assert.match(hub, /data-gx-store="motomath:gplx-b"/);
+  assert.match(hub, /href="\/thi-bang-lai-o-to\/thi-thu\?hang=B"/);
+  assert.match(hub, /class="gx-kinds__item" href="\/thi-bang-lai-o-to" aria-current="page"/);
+  assert.ok(!hub.includes('data-group="hang"'), 'chỉ 1 hạng: không cần nút chọn hạng');
+  // Menu: vẫn sáng mục "Thi bằng lái"
+  assert.match(hub, /href="\/thi-bang-lai-xe-may"[^>]*aria-current="page"/);
+  assert.match(read('/thi-bang-lai-o-to/cau-diem-liet/index.html'), /60 câu dùng cho thi bằng lái hạng B/);
+  const c = read('/thi-bang-lai-o-to/cau-264/index.html');
+  assert.match(c, /href="\/thi-bang-lai-o-to\/cau-265"/);
+  assert.match(c, /href="\/thi-bang-lai-o-to\/thi-thu"/);
+  const thi = read('/thi-bang-lai-o-to/thi-thu/index.html');
+  const data = JSON.parse(thi.match(/id="gx-data">(.*?)<\/script>/s)[1]);
+  assert.deepEqual(data.hangs, ['B']);
+  assert.equal(data.base, '/thi-bang-lai-o-to');
+  assert.equal(data.questions.length, 600);
 });

@@ -1,7 +1,7 @@
 <div class="container tool-page gx-one">
   <div class="tool-page__head">
     {{> partials/breadcrumb}}
-    <h1 class="t-h2">Câu {{c.id}} bộ câu hỏi thi bằng lái xe máy</h1>
+    <h1 class="t-h2">Câu {{c.id}} bộ câu hỏi thi bằng lái {{k.name}}</h1>
   </div>
   <div class="gx-layout"><div class="gx-list">
   {{#c}}<article class="gx-card is-done" id="c{{id}}">
@@ -14,12 +14,12 @@
       </div>
     </div>
   </article>{{/c}}
-  <nav class="gx-pn" aria-label="Câu khác">{{#prev}}<a class="btn btn--secondary" href="{{href}}">← Câu {{id}}</a>{{/prev}}{{^prev}}<span></span>{{/prev}}<a class="btn btn--primary" href="/thi-bang-lai-xe-may/thi-thu">Thi thử</a>{{#next}}<a class="btn btn--secondary" href="{{href}}">Câu {{id}} →</a>{{/next}}{{^next}}<span></span>{{/next}}</nav>
+  <nav class="gx-pn" aria-label="Câu khác">{{#prev}}<a class="btn btn--secondary" href="{{href}}">← Câu {{id}}</a>{{/prev}}{{^prev}}<span></span>{{/prev}}<a class="btn btn--primary" href="{{k.base}}/thi-thu">Thi thử</a>{{#next}}<a class="btn btn--secondary" href="{{href}}">Câu {{id}} →</a>{{/next}}{{^next}}<span></span>{{/next}}</nav>
   </div>
   <aside class="gx-aside">{{#chapter}}<div class="gx-start">
     <h2>Chương {{short}}</h2>
-    <p class="gx-small">{{count}} câu trong đề thi A1, A. Câu này là câu {{pos}}/{{count}} của chương.</p>
-    <a class="btn btn--primary btn--block" href="/thi-bang-lai-xe-may/thi-thu">Thi thử đề ngẫu nhiên</a>
+    <p class="gx-small">{{count}} câu trong đề thi hạng {{k.short}}. Câu này là câu {{pos}}/{{count}} của chương.</p>
+    <a class="btn btn--primary btn--block" href="{{k.base}}/thi-thu">Thi thử đề ngẫu nhiên</a>
     <a class="btn btn--secondary btn--block" href="{{href}}#c{{cur}}">Học cả chương {{short}}</a>
   </div>{{/chapter}}</aside></div>
   {{> partials/gx-src}}

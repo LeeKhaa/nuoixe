@@ -1,8 +1,8 @@
-<div class="container tool-page">
+<div class="container tool-page" data-gx-store="{{k.store}}">
   <div class="tool-page__head">
     {{> partials/breadcrumb}}
     <h1 class="t-h2">{{c.label}}</h1>
-    <p class="gx-lead">{{c.count}} câu dùng cho thi bằng lái A1, A. Bấm chọn một ý để biết đúng sai ngay; tiến độ lưu trên máy của bạn. <span data-r="done"></span></p>
+    <p class="gx-lead">{{c.count}} câu dùng cho thi bằng lái hạng {{k.short}}. Bấm chọn một ý để biết đúng sai ngay; tiến độ lưu trên máy của bạn. <span data-r="done"></span></p>
   </div>
   <nav class="chips gx-chaps" aria-label="Chương">{{#chapters}}<a class="chip" href="{{href}}"{{#on}} aria-current="page" aria-pressed="true"{{/on}}>{{short}} ({{count}})</a>{{/chapters}}</nav>
   <div class="gx-layout">
@@ -13,8 +13,8 @@
         <p class="gx-small" data-r="side-done">Bấm số để tới câu đó.</p>
         <nav class="gx-grid gx-jump" aria-label="Tới câu">{{#cards}}<a href="#c{{id}}" data-id="{{id}}" title="Câu {{id}}">{{id}}</a>{{/cards}}</nav>
         <p class="gx-legend gx-legend--row"><span><i class="gx-dot is-ok"></i>Đúng</span><span><i class="gx-dot is-bad"></i>Sai</span><span><i class="gx-dot"></i>Chưa làm</span></p>
-        <a class="btn btn--primary btn--block" href="/thi-bang-lai-xe-may/thi-thu">Thi thử đề ngẫu nhiên</a>
-        <a class="btn btn--secondary btn--block" href="/thi-bang-lai-xe-may">Về trang thi bằng lái</a>
+        <a class="btn btn--primary btn--block" href="{{k.base}}/thi-thu">Thi thử đề ngẫu nhiên</a>
+        <a class="btn btn--secondary btn--block" href="{{k.base}}">Về trang thi bằng lái {{k.short}}</a>
       </div>
     </aside>
   </div>

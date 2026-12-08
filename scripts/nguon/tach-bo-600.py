@@ -1,8 +1,10 @@
-# Tách bộ 600 câu hỏi sát hạch (PDF của Cục CSGT) → data/thi-bang-lai.json + hình webp.
+# Tách bộ 600 câu hỏi sát hạch (PDF của Cục CSGT) → data/thi-bang-lai.json (A1, A),
+# data/thi-bang-lai-b.json (ô tô hạng B, đủ 600 câu) + hình webp.
 # Chạy tay 1 lần khi có bộ câu hỏi mới (cần: pip install pymupdf pillow):
 #   python3 scripts/nguon/tach-bo-600.py <600-cau.pdf> <cong-van-2262.pdf>
 # Đáp án đúng trong bản gốc là phần GẠCH CHÂN: đọc các vạch tô đậm mảnh nằm ngay dưới dòng chữ.
-# Danh sách 250 câu A1, A và 20 câu điểm liệt lấy từ Phụ lục 1 Công văn 2262/CSGT-P5.
+# Danh sách 250 câu A1, A và 20 câu điểm liệt lấy từ Phụ lục 1 Công văn 2262/CSGT-P5;
+# 60 câu điểm liệt dùng cho hạng B lấy từ Phụ lục 3; chương theo mục I.1 của công văn.
 import sys, re, json, io, unicodedata
 import pymupdf
 from PIL import Image
@@ -73,25 +75,25 @@ def parse_cv(path):
         body = p[head + 1:] if 0 <= head < 200 else p.split('\n', 1)[1]
         return [int(x) for x in re.findall(r'\b\d{1,3}\b', body)]
     groups = [nums(p) for p in parts]
-    return groups
+    liet60 = [int(x) for x in re.findall(r'\b\d{1,3}\b', t.split('PHỤ LỤC 3')[1].split('2025)', 1)[1])]
+    chap = [tuple(map(int, m)) for m in re.findall(r'Chương [IVX]+:.*?từ (?:câu )?(?:số )?(\d+) đến câu (?:số )?(\d+)', re.sub(r'\s+', ' ', t))]
+    return groups, liet60, chap
 
 
 bank, cv = sys.argv[1], sys.argv[2]
 doc, Q = parse_bank(bank)
-g = parse_cv(cv)
+g, liet60, chap = parse_cv(cv)
 keys = ['quy-dinh', 'van-hoa', 'ky-thuat', 'bien-bao', 'sa-hinh']
 counts = [100, 10, 15, 90, 35]
 for k, c, ids in zip(keys, counts, g[:5]):
     assert len(ids) == c, (k, len(ids), ids[:5])
 liet = g[5]
 assert len(liet) == 20 and all(x in g[0] for x in liet)
-out = []
-for k, ids in zip(keys, g[:5]):
-    for i in ids:
-        q = Q[i]
-        item = {'id': i, 'group': k, 'q': q['q'], 'opts': q['opts'], 'ans': q['ans']}
-        if i in liet: item['liet'] = True
-        if q['imgs']:
+
+
+def add_img(i, item):
+    q = Q[i]
+    if q['imgs']:
             pg = q['imgs'][0][0]
             box = pymupdf.Rect(q['imgs'][0][1])
             for p2, bb in q['imgs'][1:]:
@@ -104,9 +106,29 @@ for k, ids in zip(keys, g[:5]):
             im = Image.open(io.BytesIO(pix.tobytes('png'))).convert('RGB')
             im.save(f'{ROOT}/public/img/thi-bang-lai/c{i}.webp', 'WEBP', quality=72, method=6)
             item['img'] = {'w': im.width, 'h': im.height}
-        out.append(item)
-out.sort(key=lambda x: x['id'])
-data = json.load(open(f'{ROOT}/data/thi-bang-lai.json'))  # giữ nguồn, nhóm, quy tắc đề; chỉ thay câu hỏi
-data['questions'] = out
-json.dump(data, open(f'{ROOT}/data/thi-bang-lai.json', 'w'), ensure_ascii=False, indent=1)
-print(len(out), 'câu,', sum(1 for x in out if 'img' in x), 'hình')
+
+
+def write(name, out):
+    out.sort(key=lambda x: x['id'])
+    data = json.load(open(f'{ROOT}/data/{name}'))  # giữ nguồn, nhóm, quy tắc đề; chỉ thay câu hỏi
+    data['questions'] = out
+    json.dump(data, open(f'{ROOT}/data/{name}', 'w'), ensure_ascii=False, indent=1)
+    print(name, len(out), 'câu,', sum(1 for x in out if 'img' in x), 'hình')
+
+
+def item(i, k, liet_ids):
+    q = Q[i]
+    it = {'id': i, 'group': k, 'q': q['q'], 'opts': q['opts'], 'ans': q['ans']}
+    if i in liet_ids: it['liet'] = True
+    add_img(i, it)
+    return it
+
+
+# Hạng A1, A: 250 câu theo 5 nhóm của Phụ lục 1
+write('thi-bang-lai.json', [item(i, k, liet) for k, ids in zip(keys, g[:5]) for i in ids])
+
+# Hạng B: đủ 600 câu, nhóm theo 6 chương, 60 câu điểm liệt (Phụ lục 3)
+assert chap == [(1, 180), (181, 205), (206, 263), (264, 300), (301, 485), (486, 600)], chap
+assert len(liet60) == 60 and set(liet) <= set(liet60), liet60
+bkeys = ['quy-dinh', 'van-hoa', 'ky-thuat', 'cau-tao', 'bien-bao', 'sa-hinh']
+write('thi-bang-lai-b.json', [item(i, k, liet60) for k, (a, b) in zip(bkeys, chap) for i in range(a, b + 1)])

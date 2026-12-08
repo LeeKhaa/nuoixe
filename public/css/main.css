@@ -830,7 +830,16 @@ body.has-result-bar .chat-launcher { bottom: calc(76px + var(--space-3)); }
   .lbx-hu { display: inline; }
 }
 
-/* ---------- Thi bằng lái A1, A (/thi-bang-lai-xe-may) ---------- */
+/* ---------- Thi bằng lái: xe máy A1, A (/thi-bang-lai-xe-may), ô tô B (/thi-bang-lai-o-to) ---------- */
+.gx-kinds { display: inline-flex; align-self: flex-start; width: fit-content; margin-top: var(--space-3); border: 1px solid var(--line-strong); border-radius: var(--radius-md); overflow: hidden; background: var(--raised); }
+.gx-kinds__item { display: flex; flex-direction: column; min-width: 168px; padding: 8px 18px; color: var(--ink); text-decoration: none; }
+.gx-kinds__item + .gx-kinds__item { border-left: 1px solid var(--line-strong); }
+.gx-kinds__item b { font-size: 15px; line-height: 22px; }
+.gx-kinds__item small { font-size: 13px; line-height: 18px; color: var(--muted); }
+.gx-kinds__item:hover { background: var(--surface); }
+.gx-kinds__item[aria-current="page"] { background: var(--ink); color: var(--bg); }
+.gx-kinds__item[aria-current="page"] small { color: inherit; opacity: .8; }
+body.gx-focus .gx-kinds { display: none; }
 .gx-hero:not([hidden]) { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: var(--space-6); align-items: start; }
 .gx-rule { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--line); border-radius: var(--radius-md); overflow: hidden; }
 .gx-rule--one { grid-template-columns: 1fr; }
@@ -931,6 +940,8 @@ body.gx-focus .chat-launcher, body.gx-focus .tabbar { display: none; }
   .gx-ch { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 599px) {
+  .gx-kinds { display: grid; grid-template-columns: 1fr 1fr; width: 100%; }
+  .gx-kinds__item { min-width: 0; padding: 8px 12px; }
   .gx-rule { grid-template-columns: 1fr; }
   .gx-rule > div + div { border-left: 0; border-top: 1px solid var(--line); }
   .gx-ch { grid-template-columns: 1fr; }

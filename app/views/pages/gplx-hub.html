@@ -1,25 +1,28 @@
-<div class="container tool-page">
-  <div class="tool-page__head">
+<div class="container tool-page" data-gx-store="{{k.store}}">
+  <div class="tool-page__head gx-head">
     {{> partials/breadcrumb}}
-    <h1 class="t-h2">Thi bằng lái xe máy A1, A</h1>
+    <h1 class="t-h2">Thi bằng lái {{k.name}}</h1>
+    {{> partials/gx-kinds}}
   </div>
 
   <div class="gx-hero">
     <div>
       <div class="gx-rule">
         <div><small>Đang áp dụng{{#r.now.untilDate}} đến {{r.now.untilDate}}{{/r.now.untilDate}}</small><b>Đề {{r.now.count}} câu · {{r.now.minutes}} phút</b>
-          <ul><li>A1: đúng từ {{r.now.passA1}}/{{r.now.count}} câu; A: đúng từ {{r.now.passA}}/{{r.now.count}} câu</li><li>Có 1 câu điểm liệt, sai là không đạt</li><li>Đề bốc ngẫu nhiên từ {{total}} câu dành cho A1, A</li></ul></div>
-        {{#r.next}}<div><small>Từ {{fromDate}} (Thông tư 108/2026/TT-BCA)</small><b>Đề {{count}} câu · {{minutes}} phút</b>
-          <ul><li>Đúng từ {{pass.A1}}/{{count}} câu</li><li>Cấu trúc đề và bộ câu hỏi mới: chưa công bố</li></ul></div>{{/r.next}}
+          <ul><li>{{#r.now.passList}}Hạng {{h}}: đúng từ {{n}}/{{r.now.count}} câu. {{/r.now.passList}}</li><li>Có 1 câu điểm liệt, sai là không đạt</li><li>Đề bốc ngẫu nhiên từ {{total}} câu dành cho hạng {{k.short}} ({{k.lietCount}} câu điểm liệt)</li></ul></div>
+        {{#r.next}}<div><small>Từ {{fromDate}} (Thông tư 108/2026/TT-BCA)</small>{{#known}}<b>Đề {{count}} câu · {{minutes}} phút</b>
+          <ul><li>Đúng từ {{passN}}/{{count}} câu</li><li>Cấu trúc đề và bộ câu hỏi mới: chưa công bố</li></ul>{{/known}}{{^known}}<b>Theo quy định mới</b>
+          <ul><li>Số câu, thời gian, điểm đạt: MotoMath chưa đọc được phụ lục của thông tư, sẽ cập nhật khi có văn bản</li><li>Trước ngày này vẫn thi theo đề {{r.now.count}} câu</li></ul>{{/known}}</div>{{/r.next}}
       </div>
-      {{#r.pending}}<div class="alert alert--warning gx-pending"><p>Từ {{fromDate}} đề thi thật là {{count}} câu, {{minutes}} phút, nhưng Cục Cảnh sát giao thông chưa công bố cấu trúc đề và bộ câu hỏi mới. Thi thử ở đây vẫn theo cấu trúc đề {{r.now.count}} câu.</p></div>{{/r.pending}}
+      {{#r.pending}}<div class="alert alert--warning gx-pending"><p>Từ {{fromDate}} đề thi thật theo Thông tư 108/2026/TT-BCA{{#known}} là {{count}} câu, {{minutes}} phút{{/known}}, nhưng MotoMath chưa có cấu trúc đề và bộ câu hỏi mới. Thi thử ở đây vẫn theo cấu trúc đề {{r.now.count}} câu.</p></div>{{/r.pending}}
+      {{#k.car}}<div class="alert alert--info gx-pending"><p>Ngoài lý thuyết, hạng B còn thi <b>mô phỏng 10 tình huống giao thông</b> trên máy tính (thang 50 điểm, đạt từ 35), rồi sa hình và đường trường. Phần mô phỏng cần video chính thức nên MotoMath chưa làm.</p></div>{{/k.car}}
       <p class="gx-note">Câu hỏi, đáp án và hình lấy nguyên văn bộ 600 câu của Cục Cảnh sát giao thông (áp dụng từ {{src.bank.date}}).</p>
     </div>
     <aside class="gx-start" aria-labelledby="gx-start-h">
       <h2 id="gx-start-h">Thi thử như thi thật</h2>
-      <div class="chips" data-group="hang"><button class="chip" type="button" data-v="A1" aria-pressed="true">Hạng A1</button><button class="chip" type="button" data-v="A" aria-pressed="false">Hạng A</button></div>
+      {{#k.multi}}<div class="chips" data-group="hang">{{#k.hangs}}<button class="chip" type="button" data-v="{{h}}" aria-pressed="{{#on}}true{{/on}}{{^on}}false{{/on}}">Hạng {{h}}</button>{{/k.hangs}}</div>{{/k.multi}}
       <p class="gx-small">Đề ngẫu nhiên đúng cấu trúc đề thật: {{r.structureText}}.</p>
-      <a class="btn btn--primary btn--block" id="gx-go" href="/thi-bang-lai-xe-may/thi-thu?hang=A1">Bắt đầu thi thử</a>
+      <a class="btn btn--primary btn--block" id="gx-go" data-base="{{k.base}}" href="{{k.base}}/thi-thu?hang={{k.first}}">Bắt đầu thi thử</a>
       <p class="gx-small" id="gx-last" hidden></p>
     </aside>
   </div>

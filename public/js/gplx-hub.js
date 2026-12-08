@@ -2,14 +2,12 @@
 import { load, ago } from './gplx-store.js';
 
 const d = load();
-let hang = 'A1';
 const go = document.getElementById('gx-go');
 const chips = document.querySelector('.gx-start [data-group="hang"]');
-chips.addEventListener('click', (e) => {
+chips?.addEventListener('click', (e) => {
   const c = e.target.closest('.chip'); if (!c) return;
-  hang = c.dataset.v;
   for (const x of chips.querySelectorAll('.chip')) x.setAttribute('aria-pressed', String(x === c));
-  go.href = `/thi-bang-lai-xe-may/thi-thu?hang=${hang}`;
+  go.href = `${go.dataset.base}/thi-thu?hang=${c.dataset.v}`;
 });
 const last = d.thi[0];
 if (last) {

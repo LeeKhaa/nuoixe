@@ -1,4 +1,4 @@
-// Thi thử bằng lái A1, A: bốc đề đúng cấu trúc, đếm giờ, chấm khi nộp bài (giống phần mềm thi thật).
+// Thi thử bằng lái (xe máy A1, A hoặc ô tô B): bốc đề đúng cấu trúc, đếm giờ, chấm khi nộp bài (giống phần mềm thi thật).
 import { ruleFor, makeExam, grade, verdict } from './models/gplx.model.js';
 import { addExam, mark } from './gplx-store.js';
 
@@ -11,7 +11,8 @@ const intro = $('gx-intro'), exam = $('gx-exam'), result = $('gx-result'), h1 = 
 const r = (root, k) => root.querySelector(`[data-r="${k}"]`);
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 
-let hang = new URLSearchParams(location.search).get('hang') === 'A' ? 'A' : 'A1';
+const asked = new URLSearchParams(location.search).get('hang');
+let hang = D.hangs.includes(asked) ? asked : D.hangs[0];
 let ids = [], answers = {}, cur = 0, endAt = 0, startAt = 0, timer = 0;
 
 const chips = intro.querySelector('[data-group="hang"]');
@@ -104,7 +105,7 @@ function submit(auto = false) {
     const q = byId[id];
     const art = el('article', 'gx-card is-done');
     const p = el('p', 'gx-q'); const s = el('small');
-    const a = el('a', null, `Câu ${id}`); a.href = `/thi-bang-lai-xe-may/cau-${id}`; s.append(a, ` · ${D.groups[q.group]}`);
+    const a = el('a', null, `Câu ${id}`); a.href = `${D.base}/cau-${id}`; s.append(a, ` · ${D.groups[q.group]}`);
     if (q.liet) s.append(' ', el('span', 'badge badge--danger', 'Điểm liệt'));
     p.append(s, q.q); art.append(p);
     if (q.img) art.append(img(q));

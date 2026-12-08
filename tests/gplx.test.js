@@ -58,3 +58,47 @@ test('chấm điểm: đủ điểm nhưng sai câu điểm liệt là không đ
   assert.equal(grade(ids, miss3, byId, rule, 'A1').passed, true); // 22/25 ≥ 21
   assert.equal(grade(ids, miss3, byId, rule, 'A').passed, false); // 22/25 < 23
 });
+
+// ---------- Ô tô hạng B ----------
+const DB = JSON.parse(fs.readFileSync(new URL('../data/thi-bang-lai-b.json', import.meta.url), 'utf8'));
+const byIdB = Object.fromEntries(DB.questions.map((q) => [q.id, q]));
+
+test('hạng B: đủ 600 câu theo 6 chương của Công văn 2262, 60 câu điểm liệt (Phụ lục 3), trùng đáp án với bộ A1, A', () => {
+  const n = (g) => DB.questions.filter((q) => q.group === g).length;
+  assert.deepEqual(['quy-dinh', 'van-hoa', 'ky-thuat', 'cau-tao', 'bien-bao', 'sa-hinh'].map(n), [180, 25, 58, 37, 185, 115]);
+  assert.deepEqual(DB.questions.map((q) => q.id), Array.from({ length: 600 }, (_, i) => i + 1));
+  assert.deepEqual(DB.questions.filter((q) => q.liet).map((q) => q.id), [19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 30, 32, 34, 35, 47, 48, 52, 53, 55, 58, 63, 64, 65, 66, 67, 68, 70, 71, 72, 73, 74, 85, 86, 87, 88, 89, 90, 91, 92, 93, 97, 98, 102, 117, 163, 165, 167, 197, 198, 206, 215, 226, 234, 245, 246, 252, 253, 254, 255, 260]);
+  for (const q of DB.questions) assert.ok(q.ans >= 1 && q.ans <= q.opts.length && q.opts.length <= 4, `câu ${q.id}`);
+  for (const q of D.questions) assert.deepEqual([byIdB[q.id].q, byIdB[q.id].opts, byIdB[q.id].ans], [q.q, q.opts, q.ans], `câu ${q.id}`);
+  assert.ok(DB.questions.filter((q) => ['bien-bao', 'sa-hinh'].includes(q.group)).every((q) => q.img));
+});
+
+test('hạng B: đến 28/02/2027 đề 30 câu, 20 phút, đạt 27; từ 01/03/2027 chưa có số liệu → vẫn thi đề 30 câu, báo chờ', () => {
+  const a = ruleFor(DB.rules, '2026-12-08');
+  assert.equal(a.rule.count, 30); assert.equal(a.rule.minutes, 20); assert.deepEqual(a.rule.pass, { B: 27 }); assert.equal(a.pending, null);
+  const b = ruleFor(DB.rules, '2027-03-01');
+  assert.equal(b.rule.count, 30); assert.equal(b.pending.id, 'tt108'); assert.equal(b.pending.count, null);
+});
+
+test('hạng B bốc đề: 30 câu, 1 điểm liệt, 8/1/1/1/9/9 theo nhóm (không tính câu liệt)', () => {
+  const { rule } = ruleFor(DB.rules, '2026-12-08');
+  for (let s = 1; s <= 50; s++) {
+    const ids = makeExam(DB.questions, rule, rng(s));
+    assert.equal(new Set(ids).size, 30);
+    const qs = ids.map((id) => byIdB[id]);
+    assert.equal(qs.filter((q) => q.liet).length, 1);
+    const cnt = (g) => qs.filter((q) => !q.liet && q.group === g).length;
+    assert.deepEqual(['quy-dinh', 'van-hoa', 'ky-thuat', 'cau-tao', 'bien-bao', 'sa-hinh'].map(cnt), [8, 1, 1, 1, 9, 9]);
+  }
+  const ids = makeExam(DB.questions, rule, rng(7));
+  const all = Object.fromEntries(ids.map((id) => [id, byIdB[id].ans]));
+  assert.equal(grade(ids, all, byIdB, rule, 'B').passed, true);
+  const lietId = ids.find((id) => byIdB[id].liet);
+  const notLiet = ids.filter((id) => id !== lietId);
+  // Sai 3 câu thường: đúng 27 → đạt; sai 4 → trượt; sai riêng câu liệt → trượt
+  const wrong = (list) => ({ ...all, ...Object.fromEntries(list.map((id) => [id, byIdB[id].ans === 1 ? 2 : 1])) });
+  assert.equal(grade(ids, wrong(notLiet.slice(0, 3)), byIdB, rule, 'B').passed, true);
+  assert.equal(grade(ids, wrong(notLiet.slice(0, 4)), byIdB, rule, 'B').passed, false);
+  assert.equal(grade(ids, wrong([lietId]), byIdB, rule, 'B').lietWrong, true);
+  assert.equal(grade(ids, wrong([lietId]), byIdB, rule, 'B').passed, false);
+});

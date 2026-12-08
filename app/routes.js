@@ -26,10 +26,12 @@ export const routes = [
   { path: '/phi-sang-ten-xe', handler: thongtin.sangTen },
   { path: '/muc-phat-xe-may', handler: thongtin.mucPhat },
   // Thi bằng lái A1, A: tổng quan, thi thử, 6 chương học, 250 trang từng câu
-  { path: gplx.BASE, handler: gplx.hub },
-  { path: `${gplx.BASE}/thi-thu`, handler: gplx.thiThu },
-  ...gplx.CHAPTERS.map((c) => ({ path: c.href, handler: () => gplx.chapter(c.slug) })),
-  ...gplx.questionIds().map((id) => ({ path: `${gplx.BASE}/cau-${id}`, handler: () => gplx.cau(id) })),
+  ...gplx.KINDS.flatMap((g) => [
+    { path: g.BASE, handler: g.hub },
+    { path: `${g.BASE}/thi-thu`, handler: g.thiThu },
+    ...g.CHAPTERS.map((c) => ({ path: c.href, handler: () => g.chapter(c.slug) })),
+    ...g.questionIds().map((id) => ({ path: `${g.BASE}/cau-${id}`, handler: () => g.cau(id) })),
+  ]),
   { path: '/xe', handler: xeCtrl.list },
   // Mỗi xe đủ dữ liệu một trang /xe/[ma]
   ...xe.withPage().map((m) => ({ path: `/xe/${m.slug}`, handler: () => xeCtrl.detail(m.slug) })),

@@ -1,5 +1,6 @@
 // Tiến độ học và lịch sử thi thử, lưu trên máy người dùng (localStorage). Không gửi đi đâu.
-const KEY = 'motomath:gplx';
+// Mỗi loại bằng lưu riêng (xe máy A1, A: motomath:gplx; ô tô B: motomath:gplx-b), trang ghi khóa ở data-gx-store
+const KEY = document.querySelector('[data-gx-store]')?.dataset.gxStore || 'motomath:gplx';
 export function load() {
   try { const d = JSON.parse(localStorage.getItem(KEY)) || {}; return { hoc: d.hoc || {}, thi: d.thi || [] }; } catch { return { hoc: {}, thi: [] }; }
 }
