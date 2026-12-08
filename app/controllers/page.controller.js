@@ -25,6 +25,16 @@ function fuelBlock(today) {
     next: next && { iso: next, date: formatDate(next), weekday: weekday(next) },
     source: x.source?.url,
   };
+  // Giá từng vùng kèm chênh so với kỳ trước của chính vùng đó
+  const region = (label, now, before) => {
+    const r = { label, price: formatSo(now) };
+    if (!Number.isFinite(now)) return null;
+    if (!Number.isFinite(before)) return r;
+    const d = now - before;
+    if (d === 0) return { ...r, same: true, prevPrice: formatVND(before) };
+    return { ...r, dir: d < 0 ? 'down' : 'up', arrow: d < 0 ? '▼' : '▲', word: d < 0 ? 'giảm' : 'tăng', diff: formatSo(Math.abs(d)), prevPrice: formatVND(before) };
+  };
+  block.regions = [region('Vùng 1', x.price, ch?.previous.price), region('Vùng 2', x.priceRegion2, ch?.previous.priceRegion2)].filter(Boolean);
   if (ch && ch.diff !== 0) {
     Object.assign(block, {
       dir: ch.diff < 0 ? 'down' : 'up', arrow: ch.diff < 0 ? '▼' : '▲', diff: formatSo(Math.abs(ch.diff)), prevPrice: formatVND(ch.previous.price), word: ch.diff < 0 ? 'giảm' : 'tăng',
