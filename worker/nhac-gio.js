@@ -1,5 +1,5 @@
 // Nhắc giờ dự phòng cho GitHub Actions: lịch "schedule" của GitHub hay trễ, có hôm bỏ hẳn.
-// Cloudflare chạy hàm này mỗi giờ (phút 50, lịch ghi trong wrangler.jsonc). Việc nào đã quá giờ hẹn ~1 tiếng
+// Cloudflare chạy hàm này mỗi 5 phút (lịch ghi trong wrangler.jsonc). Việc nào đã quá giờ hẹn ~1 tiếng
 // mà GitHub chưa chạy lần nào (kể cả đang chạy) thì bấm chạy (workflow_dispatch). Đã chạy rồi thì thôi → không chạy 2 lần.
 // Cần secret GH_TOKEN (Cloudflare → Worker nuoixe → Settings → Variables and Secrets):
 // token GitHub loại fine-grained, chỉ repo nuoixe, quyền Actions: Read and write. Không có token thì bỏ qua.
@@ -15,11 +15,23 @@ export const JOBS = [
   { file: 'cap-nhat-moc.yml', at: '02:13' },
 ];
 
-// Việc đến hạn kiểm tra ở lần chạy này: giờ hẹn thuộc giờ liền trước (vd lần 01:50 xét việc hẹn 00:00–00:59).
+// Cloudflare gọi mỗi 5 phút. Việc đến hạn: đã quá giờ hẹn từ GRACE (5 phút) đến WINDOW (6 tiếng).
+// Trong khoảng đó, lần nào thấy GitHub chưa chạy thì bấm chạy; đã có lần chạy (của GitHub hoặc do mình bấm) thì thôi.
+export const GRACE = 5 * 60e3;
+export const WINDOW = 6 * 3600e3;
 export function dueJobs(now, jobs = JOBS) {
-  const prev = new Date(now.getTime() - 3600e3);
-  return jobs.filter((j) => Number(j.at.slice(0, 2)) === prev.getUTCHours() && (!j.days || j.days.includes(prev.getUTCDay())))
-    .map((j) => ({ ...j, since: `${prev.toISOString().slice(0, 10)}T${j.at}:00Z` }));
+  const out = [];
+  for (const back of [1, 0]) { // hôm qua (việc hẹn gần nửa đêm) rồi hôm nay
+    const day = new Date(now.getTime() - back * 86400e3).toISOString().slice(0, 10);
+    for (const j of jobs) {
+      const t = Date.parse(`${day}T${j.at}:00Z`);
+      const late = now.getTime() - t;
+      if (late < GRACE || late >= WINDOW) continue;
+      if (j.days && !j.days.includes(new Date(t).getUTCDay())) continue;
+      out.push({ ...j, since: `${day}T${j.at}:00Z` });
+    }
+  }
+  return out;
 }
 
 const gh = (env, path, init = {}) => fetch(`https://api.github.com/repos/${REPO}${path}`, {
@@ -40,7 +52,7 @@ export async function trangThai(env) {
 }
 
 export async function nhacGio(now, env) {
-  if (!env.GH_TOKEN) { console.log('nhac-gio: chưa có GH_TOKEN, bỏ qua'); await remember(env, now, []); return []; }
+  if (!env.GH_TOKEN) { console.log('nhac-gio: chưa có GH_TOKEN, bỏ qua'); if (now.getUTCMinutes() < 5) await remember(env, now, []); return []; }
   const out = [];
   for (const j of dueJobs(now)) {
     // Có lần chạy nào tạo sau giờ hẹn trừ 10 phút (GitHub đôi khi chạy sớm vài phút)?
@@ -52,6 +64,7 @@ export async function nhacGio(now, env) {
     out.push({ file: j.file, at: j.at, result: d.status === 204 ? 'đã bấm chạy' : `lỗi bấm chạy ${d.status}` });
   }
   for (const o of out) console.log(`nhac-gio: ${o.file} (${o.at} UTC): ${o.result}`);
-  await remember(env, now, out);
+  // Ghi KV khi có bấm chạy/lỗi, hoặc mỗi giờ 1 lần (KV miễn phí giới hạn số lần ghi mỗi ngày)
+  if (now.getUTCMinutes() < 5 || out.some((o) => o.result !== 'đã chạy')) await remember(env, now, out);
   return out;
 }
