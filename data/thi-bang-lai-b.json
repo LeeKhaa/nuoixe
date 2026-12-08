@@ -18,13 +18,13 @@
    "name": "Thông tư 12/2025/TT-BCA",
    "effective": "2025-03-01",
    "url": "https://vbpl.vn/TW/Lists/vbpq/Attachments/175618/PL%20TT%2012-TT-BCA.%202025.docx",
-   "note": "Phụ lục IV: thi lý thuyết hạng B 30 câu, 20 phút, đạt từ 27/30; mỗi đề có 1 câu điểm liệt, sai là không đạt. Ngoài lý thuyết còn thi mô phỏng 10 tình huống giao thông trên máy tính (thang 50, đạt từ 35). Áp dụng đến hết 28/02/2027 (khoản 6 Điều 41 Thông tư 108/2026/TT-BCA)."
+   "note": "Phụ lục IV mục A: thi lý thuyết hạng B 30 câu, 20 phút, đạt từ 27/30; mỗi đề có 1 câu điểm liệt, sai là không đạt. Mục A và C (thực hành) áp dụng đến hết 28/02/2027; mục B (mô phỏng tình huống giao thông) và khoản 4 Điều 4 hết hiệu lực từ 01/07/2026 (khoản 6 Điều 41 Thông tư 108/2026/TT-BCA)."
   },
   "tt108": {
    "name": "Thông tư 108/2026/TT-BCA",
    "effective": "2026-07-01",
    "url": "https://luatnguyen.vn/van-ban-phap-luat/thong-tu-108-2026-tt-bca-cua-bo-cong-an-quy-dinh-ve-sat-hach-cap-giay-phep-lai-xe-cap-su-dung-giay-phep-lai-xe-quoc-te-4384.html",
-   "note": "Từ 01/03/2027 nội dung sát hạch hạng B theo Phụ lục III (khoản 4 Điều 4, khoản 2 Điều 41). MotoMath chưa đọc được toàn văn phụ lục này nên chưa ghi số câu, thời gian mới."
+   "note": "Ký ngày 29/06/2026. Phụ lục III: từ 01/03/2027 (khoản 2 Điều 41) đề lý thuyết hạng B gồm 50 câu, 33 phút, mỗi câu 1 điểm, đạt từ 45/50; phụ lục không quy định câu điểm liệt. Thực hành trong hình hạng B gồm 11 bài liên hoàn. Đối chiếu bản PDF đầy đủ của thông tư."
   }
  },
  "groups": [
@@ -103,9 +103,11 @@
   {
    "id": "tt108",
    "from": "2027-03-01",
-   "count": null,
-   "minutes": null,
-   "pass": null,
+   "count": 50,
+   "minutes": 33,
+   "pass": {
+    "B": 45
+   },
    "structure": null
   }
  ],

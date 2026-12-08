@@ -11,11 +11,11 @@
         <div><small>Đang áp dụng{{#r.now.untilDate}} đến {{r.now.untilDate}}{{/r.now.untilDate}}</small><b>Đề {{r.now.count}} câu · {{r.now.minutes}} phút</b>
           <ul><li>{{#r.now.passList}}Hạng {{h}}: đúng từ {{n}}/{{r.now.count}} câu. {{/r.now.passList}}</li><li>Có 1 câu điểm liệt, sai là không đạt</li><li>Đề bốc ngẫu nhiên từ {{total}} câu dành cho hạng {{k.short}} ({{k.lietCount}} câu điểm liệt)</li></ul></div>
         {{#r.next}}<div><small>Từ {{fromDate}} (Thông tư 108/2026/TT-BCA)</small>{{#known}}<b>Đề {{count}} câu · {{minutes}} phút</b>
-          <ul><li>Đúng từ {{passN}}/{{count}} câu</li><li>Cấu trúc đề và bộ câu hỏi mới: chưa công bố</li></ul>{{/known}}{{^known}}<b>Theo quy định mới</b>
+          <ul><li>Đúng từ {{passN}}/{{count}} câu, không quy định câu điểm liệt</li><li>Cấu trúc đề và bộ câu hỏi mới: chưa công bố</li></ul>{{/known}}{{^known}}<b>Theo quy định mới</b>
           <ul><li>Số câu, thời gian, điểm đạt: MotoMath chưa đọc được phụ lục của thông tư, sẽ cập nhật khi có văn bản</li><li>Trước ngày này vẫn thi theo đề {{r.now.count}} câu</li></ul>{{/known}}</div>{{/r.next}}
       </div>
       {{#r.pending}}<div class="alert alert--warning gx-pending"><p>Từ {{fromDate}} đề thi thật theo Thông tư 108/2026/TT-BCA{{#known}} là {{count}} câu, {{minutes}} phút{{/known}}, nhưng MotoMath chưa có cấu trúc đề và bộ câu hỏi mới. Thi thử ở đây vẫn theo cấu trúc đề {{r.now.count}} câu.</p></div>{{/r.pending}}
-      {{#k.car}}<div class="alert alert--info gx-pending"><p>Ngoài lý thuyết, hạng B còn thi <b>mô phỏng 10 tình huống giao thông</b> trên máy tính (thang 50 điểm, đạt từ 35), rồi sa hình và đường trường. Phần mô phỏng cần video chính thức nên MotoMath chưa làm.</p></div>{{/k.car}}
+      {{#k.car}}<div class="alert alert--info gx-pending"><p>Từ 01/07/2026 <b>không còn thi mô phỏng tình huống giao thông</b> trên máy tính (Thông tư 108/2026/TT-BCA bỏ phần này của Thông tư 12/2025). Hạng B thi lý thuyết, rồi sa hình 11 bài liên hoàn và lái xe trên đường.</p></div>{{/k.car}}
       <p class="gx-note">Câu hỏi, đáp án và hình lấy nguyên văn bộ 600 câu của Cục Cảnh sát giao thông (áp dụng từ {{src.bank.date}}).</p>
     </div>
     <aside class="gx-start" aria-labelledby="gx-start-h">

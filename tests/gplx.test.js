@@ -73,11 +73,12 @@ test('hạng B: đủ 600 câu theo 6 chương của Công văn 2262, 60 câu đ
   assert.ok(DB.questions.filter((q) => ['bien-bao', 'sa-hinh'].includes(q.group)).every((q) => q.img));
 });
 
-test('hạng B: đến 28/02/2027 đề 30 câu, 20 phút, đạt 27; từ 01/03/2027 chưa có số liệu → vẫn thi đề 30 câu, báo chờ', () => {
+test('hạng B: đến 28/02/2027 đề 30 câu, 20 phút, đạt 27; từ 01/03/2027 đề 50 câu/33 phút/đạt 45 chưa có cấu trúc → vẫn thi đề 30 câu, báo chờ', () => {
   const a = ruleFor(DB.rules, '2026-12-08');
   assert.equal(a.rule.count, 30); assert.equal(a.rule.minutes, 20); assert.deepEqual(a.rule.pass, { B: 27 }); assert.equal(a.pending, null);
   const b = ruleFor(DB.rules, '2027-03-01');
-  assert.equal(b.rule.count, 30); assert.equal(b.pending.id, 'tt108'); assert.equal(b.pending.count, null);
+  assert.equal(b.rule.count, 30); assert.equal(b.pending.id, 'tt108');
+  assert.deepEqual([b.pending.count, b.pending.minutes, b.pending.pass.B], [50, 33, 45]);
 });
 
 test('hạng B bốc đề: 30 câu, 1 điểm liệt, 8/1/1/1/9/9 theo nhóm (không tính câu liệt)', () => {

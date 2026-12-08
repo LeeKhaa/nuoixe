@@ -462,7 +462,9 @@ test('thi bằng lái ô tô hạng B: 600 trang câu, 7 chương, quy tắc 30 
   assert.match(hub, /Đề 30 câu · 20 phút/);
   assert.match(hub, /Hạng B: đúng từ 27\/30 câu\./);
   assert.match(hub, /600 câu dành cho hạng B \(60 câu điểm liệt\)/);
-  assert.match(hub, /mô phỏng 10 tình huống/);
+  assert.match(hub, /không còn thi mô phỏng/);
+  assert.match(hub, /Đề 50 câu · 33 phút/);
+  assert.match(hub, /Đúng từ 45\/50 câu/);
   assert.match(hub, /data-gx-store="motomath:gplx-b"/);
   assert.match(hub, /href="\/thi-bang-lai-o-to\/thi-thu\?hang=B"/);
   assert.match(hub, /class="gx-kinds__item" href="\/thi-bang-lai-o-to" aria-current="page"/);
