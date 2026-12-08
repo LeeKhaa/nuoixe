@@ -65,6 +65,38 @@ export function giaLanBanh() {
   };
 }
 
+// ---------- Giá lăn bánh riêng từng xe (/gia-lan-banh/<xe>) ----------
+export function giaLanBanhXe(slug) {
+  const m = xe.bySlug(slug);
+  const vs = versionsOf(m);
+  const v0 = vs[0];
+  const r1 = rollOn(v0.price, 'kv1', fees);
+  const r2 = rollOn(v0.price, 'kv2', fees);
+  const others = onSale().filter((c) => c.type === m.type && c.slug !== m.slug);
+  const kv1 = fees.bienSo.areas.kv1.label, kv2 = fees.bienSo.areas.kv2.label;
+  return {
+    view: 'pages/gia-lan-banh-xe',
+    data: {
+      ...meta({
+        title: `Giá lăn bánh ${m.fullName} 2026: từng phiên bản, Hà Nội, TP.HCM, tỉnh`,
+        description: `${m.fullName} lăn bánh từ ${formatVND(r1.total)} ở ${kv1} và từ ${formatVND(r2.total)} ở tỉnh khác (bản ${v0.name}, giá đề xuất ${formatVND(v0.price)}). Bảng giá lăn bánh ${vs.length} phiên bản: trước bạ 2%, biển số, bảo hiểm.`,
+        path: `/gia-lan-banh/${m.slug}`,
+        current: '/gia-lan-banh',
+        crumbs: [{ name: 'Giá lăn bánh', path: '/gia-lan-banh' }, { name: m.fullName, path: `/gia-lan-banh/${m.slug}` }],
+      }),
+      name: m.fullName, slug: m.slug, kv1, kv2,
+      v0: { name: v0.name, price: formatVND(v0.price) },
+      total1: formatVND(r1.total), total2: formatVND(r2.total),
+      updated: formatDate(xe.updated()),
+      rows: lbView(m, 0, 'kv1').rows,
+      versions: vs.map((x) => ({ name: x.name, price: formatVND(x.price), kv1: formatSo(rollOn(x.price, 'kv1', fees).total), kv2: formatSo(rollOn(x.price, 'kv2', fees).total) })),
+      typeLabel: (xe.TYPES[m.type] || 'xe').toLowerCase(),
+      others: others.map((c) => ({ name: c.fullName, href: `/gia-lan-banh/${c.slug}` })),
+      feeRules: feeRules(),
+    },
+  };
+}
+
 // ---------- Tìm xe ----------
 export const TX_DEFAULT = { budget: '25-40', km: 30, type: 'tay-ga', area: 'kv1' };
 const TYPES = [{ value: '', label: 'Tất cả' }, ...Object.entries(xe.TYPES).map(([value, label]) => ({ value, label }))];

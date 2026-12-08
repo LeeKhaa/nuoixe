@@ -17,6 +17,7 @@ export const routes = [
   { path: '/tra-gop-xe-may', handler: tragop.traGop },
   { path: '/so-sanh-xe', handler: sosanh.soSanh },
   { path: '/gia-lan-banh', handler: congcu.giaLanBanh },
+  ...xe.withPage().filter((m) => m.status === 'dang-ban').map((m) => ({ path: `/gia-lan-banh/${m.slug}`, handler: () => congcu.giaLanBanhXe(m.slug) })),
   { path: '/tim-xe', handler: congcu.timXe },
   { path: '/kiem-dinh-khi-thai', handler: () => congcu.khiThai() },
   { path: '/gia-xang', handler: () => thongtin.giaXang() },

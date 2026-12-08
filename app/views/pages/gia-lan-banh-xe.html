@@ -1,0 +1,38 @@
+<div class="container tool-page">
+  <div class="tool-page__head">
+    {{> partials/breadcrumb}}
+    <h1 class="t-h2">Giá lăn bánh {{name}} 2026</h1>
+  </div>
+
+  <div class="alert alert--info lbx-ans"><p><b>Trả lời ngắn:</b> {{name}} lăn bánh từ <b>{{total1}}</b> ở {{kv1}} và từ <b>{{total2}}</b> ở tỉnh khác (bản {{v0.name}}, giá đề xuất {{v0.price}}). Chưa gồm chênh giá đại lý.</p></div>
+
+  <div class="lbx-grid">
+    <section class="tk-card" aria-labelledby="lbx-all">
+      <div class="tk-card__h"><h2 id="lbx-all">Giá lăn bánh từng phiên bản</h2><span class="lbx-upd">cập nhật {{updated}}</span></div>
+      <div class="table-wrap"><table class="table lbx-table">
+        <caption class="visually-hidden">Giá lăn bánh {{name}} từng phiên bản theo nơi đăng ký</caption>
+        <thead><tr><th scope="col">Phiên bản</th><th scope="col" class="is-num lbx-price">Giá đề xuất</th><th scope="col" class="is-num"><span class="lbx-long">{{kv1}}</span><span class="lbx-short">HN, HCM<span class="lbx-hu"> (đ)</span></span></th><th scope="col" class="is-num">Tỉnh khác<span class="lbx-hu"> (đ)</span></th></tr></thead>
+        <tbody>{{#versions}}<tr><th scope="row">{{name}}<small class="lbx-sub">Đề xuất {{price}}</small></th><td class="is-num lbx-price">{{price}}</td><td class="is-num"><b>{{kv1}}<span class="lbx-u">&nbsp;đ</span></b></td><td class="is-num"><b>{{kv2}}<span class="lbx-u">&nbsp;đ</span></b></td></tr>{{/versions}}</tbody>
+      </table></div>
+      <details class="tk-note">
+        <summary>Chưa gồm chênh giá đại lý · Nguồn và cách tính</summary>
+        <p><b>Giá lăn bánh ước tính</b> = giá đề xuất của hãng + thuế phí nhà nước khi đăng ký lần đầu. Giá ở cửa hàng thường cao hơn giá đề xuất, nhất là xe hot.</p>
+        <ul>{{#feeRules}}<li>{{label}}: {{rule}} Nguồn: <a href="{{url}}" rel="noopener" target="_blank">{{src}}</a>, tra {{date}}.</li>{{/feeRules}}</ul>
+      </details>
+    </section>
+
+    <div class="tk-col">
+      <section class="tk-card" aria-labelledby="lbx-how">
+        <div class="tk-card__h"><h2 id="lbx-how">Cách tính: bản {{v0.name}}, Hà Nội</h2></div>
+        <div class="tk-big"><small>Giá lăn bánh ước tính</small><strong>{{total1}}</strong></div>
+        <dl class="tk-rows">{{#rows}}<div><dt>{{label}}</dt><dd>{{value}}</dd></div>{{/rows}}</dl>
+      </section>
+      <p class="tk-links"><a href="/gia-lan-banh?xe={{slug}}">Đổi phiên bản, nơi đăng ký →</a><a href="/tra-gop-xe-may">Tính trả góp {{name}} →</a><a href="/xe/{{slug}}">Thông số, ăn xăng →</a></p>
+    </div>
+  </div>
+
+  {{#others.length}}<section class="lbx-more" aria-labelledby="lbx-more">
+    <h2 id="lbx-more" class="t-h3">Giá lăn bánh xe {{typeLabel}} khác</h2>
+    <p class="lbx-chips">{{#others}}<a class="chip" href="{{href}}">{{name}}</a>{{/others}}</p>
+  </section>{{/others.length}}
+</div>

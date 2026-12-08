@@ -375,7 +375,7 @@ test('3 trang công cụ có kết quả dựng sẵn, nguồn; trang chủ và 
   assert.match(kt, /ketoananpha\.vn\/quyet-dinh-13-2026-qd-ttg/);
   const home = read('/index.html');
   for (const h of ['/gia-lan-banh', '/tim-xe', '/kiem-dinh-khi-thai']) assert.match(home, new RegExp(`href="${h}"`));
-  assert.match(read('/xe/vision/index.html'), /href="\/gia-lan-banh\?xe=vision"/);
+  assert.match(read('/xe/vision/index.html'), /href="\/gia-lan-banh\/vision"/);
   for (const m of ['timxe.model.js', 'khithai.model.js']) assert.ok(fs.existsSync(new URL(`../dist/js/models/${m}`, import.meta.url)));
 });
 
@@ -401,4 +401,25 @@ test('trang giá xăng, xe điện, phí sang tên: kết quả dựng sẵn, c�
   const homeNav = [...home.matchAll(/class="site-nav__link" href="([^"]+)"/g)].map((m) => m[1]);
   assert.deepEqual(homeNav, ['/muc-phat-xe-may', '/blog']);
   assert.match(read('/blog/index.html'), /class="site-nav__link" href="\/chi-phi-nuoi-xe"/);
+});
+
+test('giá lăn bánh riêng từng xe: 1 trang cho mỗi xe đang bán, số khớp model, có nguồn và link', async () => {
+  const { rollOn } = await import('../app/models/lanbanh.model.js');
+  const fees = JSON.parse(fs.readFileSync(new URL('../data/phi-lan-banh.json', import.meta.url), 'utf8'));
+  const sale = xe.withPage().filter((m) => m.status === 'dang-ban');
+  assert.ok(sale.length >= 30);
+  for (const m of sale) assert.ok(fs.existsSync(new URL(`../dist/gia-lan-banh/${m.slug}/index.html`, import.meta.url)), m.slug);
+  const m = xe.bySlug('vision');
+  const v0 = m.versions[0];
+  const html = read('/gia-lan-banh/vision/index.html');
+  assert.match(html, /<h1[^>]*>Giá lăn bánh Honda Vision 2026<\/h1>/);
+  assert.ok(html.includes(formatVND(rollOn(v0.price, 'kv1', fees).total)));
+  assert.ok(html.includes(formatVND(rollOn(v0.price, 'kv2', fees).total)));
+  assert.ok(html.includes(`<b>${formatSo(rollOn(m.versions.at(-1).price, 'kv1', fees).total)}<span class="lbx-u">`));
+  assert.match(html, /rel="canonical" href="[^"]*\/gia-lan-banh\/vision"/);
+  assert.ok(html.includes(fees.truocBa.source.url.replace(/&/g, '&amp;')));
+  for (const href of ['/gia-lan-banh?xe=vision', '/tra-gop-xe-may', '/xe/vision', '/gia-lan-banh/lead-125']) assert.ok(html.includes(`href="${href}"`), href);
+  assert.ok(!html.includes('href="/gia-lan-banh/vision"'), 'không tự link tới chính mình');
+  assert.ok(read('/xe/vision/index.html').includes('href="/gia-lan-banh/vision"'));
+  assert.ok(read('/sitemap.xml').includes('/gia-lan-banh/vision<'));
 });
