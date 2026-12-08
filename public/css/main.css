@@ -986,3 +986,13 @@ body.gx-focus .chat-launcher, body.gx-focus .tabbar { display: none; }
   .gx-hint { display: none; }
 }
 .gx-pn + .tk-links { margin-top: var(--space-4); }
+
+/* Trang ẩn Bảng ô số liệu (cho người viết bài) */
+.sl-page { padding-block: var(--space-6) var(--space-8); display: flex; flex-direction: column; gap: var(--space-5); }
+.sl-page__h { margin: 0; font-size: 30px; line-height: 36px; }
+.sl-page__lead { margin: 0; color: var(--muted); max-width: 760px; }
+.sl-page__q, .sl-page__car { max-width: 420px; }
+.sl-sec { display: flex; flex-direction: column; gap: var(--space-3); }
+.sl-sec h2 { margin: 0; font-size: 20px; }
+.sl-t code { font-size: 15px; white-space: nowrap; }
+.sl-t td:nth-child(2) { color: var(--muted); }

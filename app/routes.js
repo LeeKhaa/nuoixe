@@ -38,6 +38,8 @@ export const routes = [
   { path: '/blog', handler: blogCtrl.list },
   ...blog.all().map((p) => ({ path: `/blog/${p.slug}`, handler: () => blogCtrl.post(p.slug) })),
   ...blog.drafts().map((p) => ({ path: `/blog/${p.slug}`, handler: () => blogCtrl.post(p.slug), draft: true })),
+  // Trang ẩn cho người viết bài: tra ô số liệu {{khóa}} (noindex, không vào sitemap)
+  { path: '/bang-so-lieu', handler: blogCtrl.soLieu, draft: true },
   { path: '/gioi-thieu', handler: legal.gioiThieu },
   { path: '/lien-he', handler: legal.lienHe },
   { path: '/chinh-sach-bao-mat', handler: legal.baoMat },

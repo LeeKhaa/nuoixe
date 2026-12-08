@@ -1,0 +1,202 @@
+# Tạo tự động bằng: npm run cms (sửa scripts/pages-cms.js, đừng sửa tay file này)
+content:
+  - name: blog
+    label: Bài viết
+    icon: News01
+    type: collection
+    path: content/blog
+    filename:
+      template: "{primary}.md"
+      field: create
+    create:
+      label: Viết bài mới
+    view:
+      fields:
+        - title
+        - date
+        - category
+        - draft
+      primary: title
+      search:
+        - title
+        - description
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Tiêu đề
+        type: string
+        required: true
+        description: 20–70 ký tự. Hiện trên Google và đầu bài.
+        options:
+          minlength: 20
+          maxlength: 70
+      - name: description
+        label: Mô tả ngắn
+        type: text
+        required: true
+        description: 80–170 ký tự. Dòng mô tả dưới tiêu đề trên Google.
+        options:
+          minlength: 80
+          maxlength: 170
+      - name: draft
+        label: Bản nháp
+        type: boolean
+        default: true
+        description: "Bật: bài **chưa lên site**. Tắt khi đã đọc lại xong và điền Ngày đọc lại."
+      - name: date
+        label: Ngày đăng
+        type: date
+        required: true
+        options:
+          time: true
+          format: yyyy-MM-dd'T'HH:mm
+      - name: reviewed
+        label: Ngày đọc lại
+        type: date
+        default: ""
+        description: Ngày bạn đọc kỹ và kiểm tra số trong bài. **Bắt buộc** khi tắt Bản nháp.
+        options:
+          format: yyyy-MM-dd
+      - name: updated
+        label: Ngày sửa
+        type: date
+        default: ""
+        description: Chỉ điền khi sửa nội dung bài đã đăng.
+        options:
+          time: true
+          format: yyyy-MM-dd'T'HH:mm
+      - name: category
+        label: Chuyên mục
+        type: select
+        required: true
+        options:
+          values:
+            - value: chi-phi
+              label: Chi phí
+            - value: tra-gop
+              label: Trả góp
+            - value: chon-xe
+              label: Chọn xe
+      - name: tool
+        label: Công cụ liên quan
+        type: select
+        description: Ô công cụ hiện cuối bài.
+        options:
+          values:
+            - value: /chi-phi-nuoi-xe
+              label: Tính chi phí nuôi xe
+            - value: /tra-gop-xe-may
+              label: Tính trả góp xe máy
+            - value: /xe
+              label: Giá và mức ăn xăng các xe
+      - name: cars
+        label: Xe nhắc trong bài
+        type: select
+        description: Hiện ô "Xe trong bài" cuối bài.
+        options:
+          multiple: true
+          values:
+            - value: wave-alpha-110
+              label: Honda Wave Alpha 110
+            - value: vision
+              label: Honda Vision
+            - value: lead-125
+              label: Honda Lead 125
+            - value: air-blade-125
+              label: Honda Air Blade 125
+            - value: air-blade-160
+              label: Honda Air Blade 160
+            - value: vario-160
+              label: Honda Vario 160
+            - value: sh-mode-125
+              label: Honda SH Mode 125
+            - value: winner-r
+              label: Honda Winner R
+            - value: winner-x
+              label: Honda Winner X
+            - value: winner-150
+              label: Honda Winner 150
+            - value: exciter-155-vva
+              label: Yamaha Exciter 155 VVA
+            - value: nvx-155-vva
+              label: Yamaha NVX 155 VVA
+            - value: janus-125
+              label: Yamaha Janus 125
+            - value: vario-125
+              label: Honda Vario 125
+            - value: sh160i
+              label: Honda SH160i
+            - value: super-cub-c125
+              label: Honda Super Cub C125
+            - value: ct125
+              label: Honda CT125
+            - value: future-125-fi
+              label: Honda Future 125 FI
+            - value: wave-alpha-phien-ban-co-dien
+              label: Honda Wave Alpha phiên bản cổ điển
+            - value: blade
+              label: Honda Blade
+            - value: wave-rsx
+              label: Honda Wave RSX
+            - value: cbr150r
+              label: Honda CBR150R
+            - value: gear-125-hybrid
+              label: Yamaha GEAR 125 Hybrid
+            - value: nmax
+              label: Yamaha NMAX
+            - value: lexi
+              label: Yamaha Lexi
+            - value: grande
+              label: Yamaha Grande
+            - value: freego
+              label: Yamaha Freego
+            - value: latte
+              label: Yamaha Latte
+            - value: jupiter-finn
+              label: Yamaha Jupiter Finn
+            - value: sirius
+              label: Yamaha Sirius
+            - value: sirius-fi
+              label: Yamaha Sirius FI
+            - value: yzf-r15
+              label: Yamaha YZF-R15
+      - name: summary
+        label: Tóm tắt nhanh
+        type: text
+        description: Ô trả lời nhanh đầu bài, 1–2 câu. Dùng được ô số như `{{xang.gia}}`.
+      - name: faq
+        label: Hỏi đáp
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{index}. {q}"
+        fields:
+          - name: q
+            label: Câu hỏi
+            type: string
+            required: true
+          - name: a
+            label: Trả lời
+            type: text
+            required: true
+      - name: body
+        label: Nội dung
+        type: rich-text
+        description: Mỗi phần mở đầu bằng tiêu đề lớn (Heading 2). Số liệu dùng ô số `{{khóa}}`, tra ở trang /bang-so-lieu.
+        options:
+          media: false
+          preserve:
+            - start: "{{"
+              end: "}}"
+settings:
+  content:
+    merge: true
+  commit:
+    templates:
+      create: "Blog: thêm {filename}"
+      update: "Blog: sửa {filename}"
+      delete: "Blog: xoá {filename}"
+      rename: "Blog: đổi tên {oldFilename} thành {newFilename}"

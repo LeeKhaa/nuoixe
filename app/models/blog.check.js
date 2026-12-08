@@ -90,3 +90,24 @@ export function checkDraft(raw, { keyword = '', existing = [], nums = numbers() 
   }
   return e;
 }
+
+// Kiểm tra bài đã đăng (người viết qua trang soạn bài): chạy mỗi lần build, sai thì build dừng, bài không lên web.
+// Nhẹ hơn checkDraft: cho phép gõ số tay và link ra ngoài (https://), nhưng link nội bộ phải trỏ tới trang có thật.
+export const POST_LIMITS = { title: [20, 70], description: [80, 170] };
+export function checkPost(post, { paths, carSlugs = new Set(xe.all().map((c) => c.slug)) }) {
+  const e = [];
+  const [tMin, tMax] = POST_LIMITS.title, [dMin, dMax] = POST_LIMITS.description;
+  const title = String(post.title || ''), desc = String(post.description || '');
+  if (title.length < tMin || title.length > tMax) e.push(`Tiêu đề dài ${title.length} ký tự, cần từ ${tMin} đến ${tMax} ký tự để Google hiện đủ.`);
+  if (desc.length < dMin || desc.length > dMax) e.push(`Mô tả dài ${desc.length} ký tự, cần từ ${dMin} đến ${dMax} ký tự.`);
+  if (/<h1[ >]/.test(post.html)) e.push('Trong bài không dùng tiêu đề cấp 1 (#). Dùng ## cho mục lớn, ### cho mục nhỏ.');
+  if (!/<h2[ >]/.test(post.html)) e.push('Bài cần ít nhất 1 mục lớn (dòng bắt đầu bằng ##).');
+  for (const c of post.cars || []) if (!carSlugs.has(c)) e.push(`Xe liên quan "${c}" không có trong danh sách xe.`);
+  for (const [, h] of String(post.html).matchAll(/<a href="([^"]+)"/g)) {
+    if (/^https:\/\//.test(h)) continue;
+    if (!h.startsWith('/')) { e.push(`Link "${h}" không hợp lệ: link trong web bắt đầu bằng /, link ra ngoài bắt đầu bằng https://`); continue; }
+    const p = h.split(/[?#]/)[0].replace(/\/$/, '') || '/';
+    if (!paths.has(p)) e.push(`Link "${h}" trỏ tới trang không có trên web.`);
+  }
+  return e;
+}

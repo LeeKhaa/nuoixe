@@ -26,7 +26,7 @@ test('mỗi route có đường dẫn riêng, bắt đầu bằng /', () => {
 });
 
 test('build ra trang chủ, 404 và file tĩnh', () => {
-  assert.deepEqual(pages, routes.map((r) => r.path));
+  assert.deepEqual(pages, routes.filter((r) => !r.draft).map((r) => r.path));
   for (const f of ['/index.html', '/404.html', '/css/tokens.css', '/css/components.css', '/css/main.css', '/js/nuoixe.js', '/favicon.svg', '/_headers', '/robots.txt']) {
     assert.ok(fs.existsSync(new URL(`../dist${f}`, import.meta.url)), `thiếu ${f}`);
   }
@@ -226,15 +226,15 @@ test('danh sách /xe: đủ xe, link tới từng trang; trang chủ và menu d�
 test('sitemap.xml có mọi trang (trừ 404), robots.txt trỏ tới sitemap', async () => {
   const { routes } = await import('../app/routes.js');
   const xml = read('/sitemap.xml');
-  for (const r of routes) assert.ok(xml.includes(`<loc>${site.url}${r.path}</loc>`), r.path);
+  for (const r of routes.filter((x) => !x.draft)) assert.ok(xml.includes(`<loc>${site.url}${r.path}</loc>`), r.path);
   assert.ok(!/<loc>[^<]*\/404(\.html)?<\/loc>/.test(xml)); // trang 404 (không phải /cau-404)
-  assert.equal((xml.match(/<url>/g) || []).length, routes.length);
+  assert.equal((xml.match(/<url>/g) || []).length, routes.filter((x) => !x.draft).length);
   assert.ok(read('/robots.txt').includes(`Sitemap: ${site.url}/sitemap.xml`));
 });
 
 test('mọi trang: 1 thẻ h1, title, description, canonical khớp đường dẫn, lang vi', async () => {
   const { routes } = await import('../app/routes.js');
-  for (const r of routes) {
+  for (const r of routes.filter((x) => !x.draft)) {
     const html = read(r.path === '/' ? '/index.html' : `${r.path}/index.html`);
     assert.equal((html.match(/<h1[ >]/g) || []).length, 1, r.path);
     assert.match(html, /<title>[^<]{10,}<\/title>/, r.path);
@@ -246,7 +246,7 @@ test('mọi trang: 1 thẻ h1, title, description, canonical khớp đường d�
 
 test('trang có đường dẫn (breadcrumb) có BreadcrumbList khớp; JSON-LD hợp lệ', async () => {
   const { routes } = await import('../app/routes.js');
-  for (const r of routes.filter((x) => x.path !== '/')) {
+  for (const r of routes.filter((x) => x.path !== "/" && !x.draft)) {
     const html = read(`${r.path}/index.html`);
     assert.match(html, /class="breadcrumb"/, r.path);
     const ld = [...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].flatMap((x) => JSON.parse(x[1]));
@@ -500,4 +500,13 @@ test('trang chủ: khung Tính nhanh tiền xăng tính sẵn bằng model chi p
   assert.ok(html.includes('class="visually-hidden">Nuôi xe máy mỗi tháng hết bao nhiêu?'));
   assert.doesNotMatch(html, /class="hm-tool" href="\/chi-phi-nuoi-xe"/);
   assert.doesNotMatch(html, /Miễn phí, không cần đăng ký<\/span>/);
+});
+
+test('trang ẩn /bang-so-lieu: đủ mọi ô số liệu, noindex, không vào sitemap', async () => {
+  const html = read('/bang-so-lieu/index.html');
+  const { numbers } = await import('../app/models/blog.numbers.js');
+  const n = numbers();
+  for (const k of Object.keys(n)) assert.ok(html.includes(`data-copy="${k}"`), k);
+  assert.ok(html.includes('<meta name="robots" content="noindex">'));
+  assert.doesNotMatch(fs.readFileSync(new URL('../dist/sitemap.xml', import.meta.url), 'utf8'), /bang-so-lieu/);
 });

@@ -12,6 +12,8 @@ import { render } from '../app/core/render.js';
 import { tokensCss } from './tokens.js';
 import { sitemap, robots } from '../app/controllers/seo.controller.js';
 import { rss } from '../app/controllers/blog.controller.js';
+import * as blog from '../app/models/blog.model.js';
+import { checkPost } from '../app/models/blog.check.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
@@ -31,6 +33,11 @@ export async function build() {
   write(path.join(DIST, 'css', 'tokens.css'), tokensCss());
   // Model thuần dùng lại trên trình duyệt: một công thức, không chép tay
   for (const f of browserModels) fs.cpSync(path.join(ROOT, 'app/models', f), path.join(DIST, 'js/models', f));
+
+  // Bài blog sai (tiêu đề, mô tả, link, xe) thì dừng build: web giữ bản cũ, bài lỗi không lên
+  const paths = new Set(routes.map((r) => r.path));
+  const bad = blog.all().flatMap((p) => checkPost(p, { paths }).map((m) => `- Bài "${p.slug}": ${m}`));
+  if (bad.length) throw new Error(`Bài blog chưa đạt, chưa đăng được:\n${bad.join('\n')}`);
 
   const pages = [];
   for (const route of routes) {

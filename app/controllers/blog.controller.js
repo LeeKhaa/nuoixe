@@ -7,6 +7,7 @@ import { meta, formatDate } from './shared.js';
 // "2026-12-06T18:43" → "2026-12-06T18:43:00+07:00"; chỉ có ngày thì giữ nguyên
 const isoVN = (d) => (d.includes('T') ? `${d}:00+07:00` : d);
 import { formatVND } from '../models/so.js';
+import { numbers, CAR_KEYS, GENERAL_KEYS, researched } from '../models/blog.numbers.js';
 
 const svg = (d) => `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 export const ICONS = {
@@ -133,4 +134,38 @@ ${items}
 </channel>
 </rss>
 `;
+}
+
+// Bảng tra ô số liệu cho người viết bài (trang ẩn: noindex, không vào sitemap).
+// Mỗi ô {{khóa}} trong bài được thay bằng số mới nhất lúc build, nên giá đổi thì bài tự đổi theo.
+const GROUPS = [
+  ['Giá xăng, phí nhà nước', /^(xang|phi)\./],
+  ['Tiền xăng mẫu', /^(xang25|ab30|ab)\./],
+  ['Trả góp mẫu (Air Blade 160)', /^(vay|lai|phang|giam|giam24|chenh|0|0sach|tt\d*|ky\d*|ab160)\./],
+  ['Số có nguồn', /^sl\./],
+  ['Khác', /./],
+];
+export function soLieu() {
+  const n = numbers();
+  const notes = Object.fromEntries(researched().flatMap((it) => [[`sl.${it.key}`, it.note], [`sl.${it.key}.ngay`, `ngày tra số ${it.key}`]]));
+  const cars = xe.withPage();
+  const carSet = new Set(cars.map((m) => m.slug));
+  const general = Object.keys(n).filter((k) => !carSet.has(k.split('.')[0]));
+  const used = new Set();
+  const groups = GROUPS.map(([name, re]) => {
+    const rows = general.filter((k) => !used.has(k) && re.test(k)).map((k) => { used.add(k); return { key: k, tag: `{{${k}}}`, note: GENERAL_KEYS[k] || notes[k] || '', value: n[k] }; });
+    return { name, rows };
+  }).filter((g) => g.rows.length);
+  return {
+    view: 'pages/bang-so-lieu',
+    data: {
+      ...meta({ title: 'Bảng ô số liệu cho bài viết', description: 'Danh sách ô số liệu dùng khi viết bài blog MotoMath.', path: '/bang-so-lieu' }),
+      noindex: true,
+      count: Object.keys(n).length,
+      groups,
+      carKeys: Object.entries(CAR_KEYS).map(([k, note]) => ({ k, note })),
+      cars: cars.map((m, i) => ({ slug: m.slug, name: m.fullName, first: i === 0, rows: Object.keys(CAR_KEYS).map((k) => ({ key: `${m.slug}.${k}`, tag: `{{${m.slug}.${k}}}`, note: CAR_KEYS[k], value: n[`${m.slug}.${k}`] })) })),
+      example: '{{vision.xang30}}',
+    },
+  };
 }

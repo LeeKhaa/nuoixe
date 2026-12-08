@@ -1,0 +1,25 @@
+<div class="container sl-page">
+  <h1 class="sl-page__h">Bảng ô số liệu cho bài viết</h1>
+  <p class="sl-page__lead">Gõ ô vào bài, ví dụ <code>{{example}}</code>, web tự điền số mới nhất mỗi lần đăng. Bấm "Chép" để lấy ô. Có {{count}} ô.</p>
+  <label class="field sl-page__q"><span class="field__label">Tìm ô</span>
+    <span class="field__control"><input class="field__input" id="sl-q" type="search" placeholder="Ví dụ: xăng, trả góp, vision" autocomplete="off"></span></label>
+
+  <section class="sl-sec" aria-labelledby="sl-xe">
+    <h2 id="sl-xe">Theo mẫu xe</h2>
+    <div class="field sl-page__car"><label class="field__label" for="sl-car">Chọn xe</label>
+      <select class="select" id="sl-car">{{#cars}}<option value="{{slug}}"{{#first}} selected{{/first}}>{{name}}</option>{{/cars}}</select></div>
+    {{#cars}}<div class="table-wrap" data-car="{{slug}}"{{^first}} hidden{{/first}}><table class="table sl-t">
+      <thead><tr><th scope="col">Ô</th><th scope="col">Ý nghĩa</th><th scope="col" class="is-num">Số hiện tại</th><th scope="col"><span class="visually-hidden">Chép</span></th></tr></thead>
+      <tbody>{{#rows}}<tr data-q="{{key}} {{note}}"><td><code>{{tag}}</code></td><td>{{note}}</td><td class="is-num">{{value}}</td><td><button type="button" class="btn btn--secondary btn--sm" data-copy="{{key}}">Chép</button></td></tr>{{/rows}}</tbody>
+    </table></div>{{/cars}}
+  </section>
+
+  {{#groups}}<section class="sl-sec">
+    <h2>{{name}}</h2>
+    <div class="table-wrap"><table class="table sl-t">
+      <thead><tr><th scope="col">Ô</th><th scope="col">Ý nghĩa</th><th scope="col" class="is-num">Số hiện tại</th><th scope="col"><span class="visually-hidden">Chép</span></th></tr></thead>
+      <tbody>{{#rows}}<tr data-q="{{key}} {{note}}"><td><code>{{tag}}</code></td><td>{{note}}</td><td class="is-num">{{value}}</td><td><button type="button" class="btn btn--secondary btn--sm" data-copy="{{key}}">Chép</button></td></tr>{{/rows}}</tbody>
+    </table></div>
+  </section>{{/groups}}
+</div>
+<script type="module" src="/js/bang-so-lieu.js"></script>

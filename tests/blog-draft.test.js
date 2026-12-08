@@ -96,3 +96,21 @@ test('kiem-bai: kiểm file theo dòng keyword, liệt kê khóa', async () => {
   assert.match(keys, /\{\{xang\.gia\}\}/);
   assert.match(keys, /Số research/);
 });
+
+test('bài đăng: kiểm tra tiêu đề, mô tả, link, xe trước khi build (báo lỗi tiếng Việt)', async () => {
+  const { checkPost } = await import('../app/models/blog.check.js');
+  const blog = await import('../app/models/blog.model.js');
+  const { routes } = await import('../app/routes.js');
+  const paths = new Set(routes.map((r) => r.path));
+  for (const p of blog.all()) assert.deepEqual(checkPost(p, { paths }), [], p.slug);
+  const ok = { title: 'Tiêu đề bài viết đủ dài để đạt', description: 'x'.repeat(120), html: '<h2 id="a">A</h2><p><a href="/chi-phi-nuoi-xe?xe=vision">a</a> <a href="https://www.petrolimex.com.vn/">b</a></p>', cars: ['vision'] };
+  assert.deepEqual(checkPost(ok, { paths }), []);
+  const has = (post, s) => assert.ok(checkPost({ ...ok, ...post }, { paths }).some((m) => m.includes(s)), s);
+  has({ title: 'Ngắn' }, 'Tiêu đề dài');
+  has({ description: 'ngắn' }, 'Mô tả dài');
+  has({ html: '<h1>A</h1><h2>B</h2>' }, 'cấp 1');
+  has({ html: '<p>không mục</p>' }, 'ít nhất 1 mục');
+  has({ html: '<h2>A</h2><a href="/khong-co">x</a>' }, 'không có trên web');
+  has({ html: '<h2>A</h2><a href="www.abc.com">x</a>' }, 'không hợp lệ');
+  has({ cars: ['xe-bay'] }, 'không có trong danh sách xe');
+});
