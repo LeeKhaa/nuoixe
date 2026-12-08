@@ -93,9 +93,9 @@ function cellFor(row, i) {
       if (n.hasAttribute('aria-describedby')) n.setAttribute('aria-describedby', `${id}-err`);
       if (row === 'name') n.placeholder = planLabel(i);
     }
-    if (part === 'unit') { n.id = `${id}U`; n.name = `${id}U`; n.dataset.i = i; n.value = v[row + 'Unit']; n.setAttribute('aria-label', `Đơn vị của ô ${rowLabels.get(row)} – ${planLabel(i)}`); }
+    if (part === 'unit') { n.id = `${id}U`; n.name = `${id}U`; n.dataset.i = i; n.value = v[row + 'Unit']; n.setAttribute('aria-label', `Đơn vị của ô ${rowLabels.get(row)}, ${planLabel(i)}`); }
     if (part === 'err') { n.id = `${id}-err`; n.textContent = ''; }
-    if (part === 'label') { n.htmlFor = id; n.textContent = `${rowLabels.get(row)} – ${planLabel(i)}`; }
+    if (part === 'label') { n.htmlFor = id; n.textContent = `${rowLabels.get(row)}, ${planLabel(i)}`; }
     if (part === 'wrap') { n.dataset.field = id; n.classList.remove('field--error'); }
   }
   return td;
@@ -224,7 +224,7 @@ function fillOutput(t) {
 
 function fillSchedule(i, p, fee) {
   const box = $(`[data-schedule="${i}"]`);
-  $('summary', box).textContent = `${labelOf(i)}${p ? ` – ${p.schedule.length} kỳ` : ''}`;
+  $('summary', box).textContent = `${labelOf(i)}${p ? ` · ${p.schedule.length} kỳ` : ''}`;
   box.hidden = !p;
   if (!p) return;
   $('tbody', box).replaceChildren(...p.schedule.map((r) => mk('tr', {},

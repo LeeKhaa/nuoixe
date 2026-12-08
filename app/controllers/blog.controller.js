@@ -23,7 +23,6 @@ export const ICONS = {
   swap: svg('<path d="M7 7h13l-4-4M17 17H4l4 4"/>'),
   arrow: svg('<path d="M5 12h14M13 6l6 6-6 6"/>'),
 };
-const BADGE = { 'chi-phi': 'badge--primary', 'tra-gop': 'badge--success', 'chon-xe': 'badge--neutral' };
 const TOOL_LINKS = [
   { href: '/chi-phi-nuoi-xe', name: 'Chi phí nuôi xe', icon: ICONS['chi-phi'] },
   { href: '/tra-gop-xe-may', name: 'Tính trả góp', icon: ICONS.calc },
@@ -34,7 +33,7 @@ export const fold = (s) => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g
 
 const row = (p) => ({
   slug: p.slug, href: `/blog/${p.slug}`, title: p.title, description: p.description,
-  category: p.category, categoryLabel: p.categoryLabel, badge: BADGE[p.category],
+  category: p.category, categoryLabel: p.categoryLabel,
   date: formatDate(p.updated.slice(0, 10)), updated: p.updated, find: fold(`${p.title} ${p.description} ${p.categoryLabel}`),
 });
 
@@ -101,7 +100,7 @@ export function post(slug) {
       ogType: 'article',
       noindex: !!p.draft,
       icons: ICONS,
-      post: { ...p, badge: BADGE[p.category], updatedText: formatDate(p.updated.slice(0, 10)) },
+      post: { ...p, updatedText: formatDate(p.updated.slice(0, 10)) },
       tree: tree(p.slug),
       ...neighbours(p.slug),
       cars: p.cars.map((s) => xe.bySlug(s)).filter(xe.hasPage).map((m) => ({

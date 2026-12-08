@@ -56,7 +56,7 @@
 
   <section class="section tg-schedule" aria-labelledby="lich-tra">
     <h2 class="t-h2" id="lich-tra">Lịch trả nợ từng tháng</h2>
-    <div data-r="schedules">{{#result.schedules}}<details class="accordion__item" data-schedule="{{i}}"><summary>{{label}} – {{months}} kỳ</summary><div class="table-wrap"><table class="table"><thead><tr><th scope="col">Tháng</th><th scope="col" class="is-num">Trả kỳ này</th><th scope="col" class="is-num">Tiền gốc</th><th scope="col" class="is-num">Tiền lãi</th><th scope="col" class="is-num">Phí thu hộ</th><th scope="col" class="is-num">Còn nợ</th></tr></thead><tbody></tbody></table></div></details>{{/result.schedules}}</div>
+    <div data-r="schedules">{{#result.schedules}}<details class="accordion__item" data-schedule="{{i}}"><summary>{{label}} · {{months}} kỳ</summary><div class="table-wrap"><table class="table"><thead><tr><th scope="col">Tháng</th><th scope="col" class="is-num">Trả kỳ này</th><th scope="col" class="is-num">Tiền gốc</th><th scope="col" class="is-num">Tiền lãi</th><th scope="col" class="is-num">Phí thu hộ</th><th scope="col" class="is-num">Còn nợ</th></tr></thead><tbody></tbody></table></div></details>{{/result.schedules}}</div>
     <noscript><p class="muted">Bật JavaScript để xem lịch trả nợ.</p></noscript>
   </section>
 

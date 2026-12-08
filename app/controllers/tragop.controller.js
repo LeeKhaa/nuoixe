@@ -36,7 +36,7 @@ function priceOptions(selected) {
   const list = priceList();
   return [...new Set(list.map((p) => p.brand))].map((brand) => ({
     brand,
-    items: list.filter((p) => p.brand === brand).map((p) => ({ ...p, text: `${p.label} – ${formatVND(p.price)}`, selected: p.key === selected })),
+    items: list.filter((p) => p.brand === brand).map((p) => ({ ...p, text: `${p.label} · ${formatVND(p.price)}`, selected: p.key === selected })),
   }));
 }
 
@@ -58,7 +58,7 @@ export const INPUT_ROWS = [
 
 function cellHtml(row, i, v) {
   const s = suffix(i);
-  const label = (id) => `<label class="field__label visually-hidden" for="${id}" data-part="label">${esc(row.label)} – ${planLabel(i)}</label>`;
+  const label = (id) => `<label class="field__label visually-hidden" for="${id}" data-part="label">${esc(row.label)}, ${planLabel(i)}</label>`;
   if (row.f === 'name') {
     const id = `ten${s}`;
     return `${label(id)}<div class="field__control"><input class="field__input" id="${id}" name="${id}" data-f="name" data-part="input" autocomplete="off" maxlength="40" value="${esc(v.name)}" placeholder="${planLabel(i)}"></div><p class="field__error" id="${id}-err" data-part="err" role="alert"></p>`;
@@ -70,7 +70,7 @@ function cellHtml(row, i, v) {
   const f = FIELDS.find((x) => x.id === row.f);
   const id = idOf(f, i);
   const unit = f.units
-    ? `<select class="field__unit-select" id="${id}U" name="${id}U" data-f="${f.id}" data-part="unit" aria-label="Đơn vị của ô ${esc(f.label)} – ${planLabel(i)}">${f.units.map((u) => `<option value="${u.value}"${u.value === v[f.id + 'Unit'] ? ' selected' : ''}>${u.label}</option>`).join('')}</select>`
+    ? `<select class="field__unit-select" id="${id}U" name="${id}U" data-f="${f.id}" data-part="unit" aria-label="Đơn vị của ô ${esc(f.label)}, ${planLabel(i)}">${f.units.map((u) => `<option value="${u.value}"${u.value === v[f.id + 'Unit'] ? ' selected' : ''}>${u.label}</option>`).join('')}</select>`
     : `<span class="field__unit">${f.unit}</span>`;
   return `<div class="field" data-field="${id}" data-part="wrap">${label(id)}<div class="field__control"><input class="field__input" id="${id}" name="${id}" data-f="${f.id}" data-part="input" inputmode="${f.decimal ? 'decimal' : 'numeric'}" autocomplete="off" value="${esc(toInput(v[f.id]))}" aria-describedby="${id}-err">${unit}</div><p class="field__error" id="${id}-err" data-part="err" role="alert"></p></div>`;
 }

@@ -26,7 +26,7 @@
       <tbody id="bl-rows">
         {{#posts}}<tr data-muc="{{category}}" data-find="{{find}}" data-date="{{updated}}">
           <td><a class="bl-title" href="{{href}}">{{{icons.doc}}}<span><b data-hl>{{title}}</b><span data-hl>{{description}}</span></span></a></td>
-          <td class="bl-grid__cat"><span class="badge {{badge}}">{{categoryLabel}}</span></td>
+          <td class="bl-grid__cat">{{categoryLabel}}</td>
           <td class="bl-grid__date"><time datetime="{{updated}}">{{date}}</time></td>
         </tr>{{/posts}}
         <tr id="bl-empty" hidden><td colspan="3" class="bl-empty">Không có bài nào khớp. <a href="/blog" data-clear>Xóa bộ lọc</a></td></tr>

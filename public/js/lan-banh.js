@@ -13,7 +13,7 @@ let area = chips.find((c) => c.getAttribute('aria-pressed') === 'true')?.dataset
 
 function fillVersions(keep) {
   const car = DATA.cars[selXe.value];
-  selBan.innerHTML = car.versions.map((v, i) => `<option value="${i}">${esc(v.name)} – ${formatVND(v.price)}</option>`).join('');
+  selBan.innerHTML = car.versions.map((v, i) => `<option value="${i}">${esc(v.name)} · ${formatVND(v.price)}</option>`).join('');
   if (keep !== undefined && car.versions[keep]) selBan.value = String(keep);
 }
 

@@ -14,9 +14,9 @@
     {{> partials/breadcrumb}}
     {{#post.draft}}<div class="alert alert--warning" role="note"><p><b>Bản nháp chờ duyệt.</b> Trang này chỉ có ở link xem trước, chưa lên web thật.</p></div>{{/post.draft}}
     <header class="bl-art__head">
-      <span class="badge {{post.badge}}">{{post.categoryLabel}}</span>
       <h1 class="bl-art__title">{{post.title}}</h1>
       <p class="bl-meta">
+        <span>{{post.categoryLabel}}</span>
         <span>{{{icons.tra-gop}}}Cập nhật <time datetime="{{post.updated}}">{{post.updatedText}}</time></span>
       </p>
     </header>

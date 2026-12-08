@@ -39,7 +39,7 @@ function feesBlock() {
   return {
     kv1: kv1.label, kv2: kv2.label, updated: formatDate(fees.updated),
     rate: `${fees.truocBa.rate * 100}% giá xe`,
-    plate1: `${formatVND(kv1.tiers[0].fee)} – ${formatVND(kv1.tiers.at(-1).fee)}`, plate2: formatVND(kv2.tiers[0].fee),
+    plate1: `từ ${formatVND(kv1.tiers[0].fee)} đến ${formatVND(kv1.tiers.at(-1).fee)}`, plate2: formatVND(kv2.tiers[0].fee),
     insurance: formatVND(fees.baoHiem.fee), tierText,
     // Mỗi bậc biển số một dòng: Hà Nội, TP.HCM theo giá xe; tỉnh khác một mức
     plates: kv1.tiers.map((t, i) => ({

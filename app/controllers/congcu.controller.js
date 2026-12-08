@@ -56,7 +56,7 @@ export function giaLanBanh() {
         crumbs: [{ name: 'Giá lăn bánh', path: '/gia-lan-banh' }],
       }),
       cars: grouped(onSale(), d.xe),
-      versions: versionsOf(m).map((v, i) => ({ i, label: `${v.name} – ${formatVND(v.price)}`, selected: !i })),
+      versions: versionsOf(m).map((v, i) => ({ i, label: `${v.name} · ${formatVND(v.price)}`, selected: !i })),
       areas: AREAS.map((a) => ({ ...a, on: a.value === d.area })),
       result: { ...lbView(m, 0, d.area), href: `/xe/${m.slug}` },
       feeRules: feeRules(),

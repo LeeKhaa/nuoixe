@@ -18,10 +18,10 @@
 
   <div class="table-wrap">
     <table class="table">
-      <caption>Giá niêm yết trên trang chủ hãng ({{officialHosts}}), thấp nhất – cao nhất theo phiên bản, tr = triệu đồng; chưa gồm lệ phí trước bạ, biển số và chênh lệch của đại lý. Cập nhật ngày {{dataDate}}.{{#otherHosts}} Xe không còn trên trang hãng lấy giá từ: {{otherHosts}}.{{/otherHosts}}</caption>
+      <caption>Giá niêm yết trên trang chủ hãng ({{officialHosts}}), từ thấp nhất đến cao nhất theo phiên bản, tr = triệu đồng; chưa gồm lệ phí trước bạ, biển số và chênh lệch của đại lý. Cập nhật ngày {{dataDate}}.{{#otherHosts}} Xe không còn trên trang hãng lấy giá từ: {{otherHosts}}.{{/otherHosts}}</caption>
       <thead><tr><th scope="col">Mẫu xe</th><th scope="col">Loại</th><th scope="col" class="is-num">Giá niêm yết hãng (tr)</th><th scope="col" class="is-num">Ăn xăng (L/100 km)</th><th scope="col" class="is-num">Bình xăng (lít)</th><th scope="col"><span class="visually-hidden">Thao tác</span></th></tr></thead>
       <tbody id="xe-rows">
-        {{#cars}}<tr data-type="{{type}}" data-brand="{{brand}}" data-l100="{{l100Raw}}" data-price="{{priceMin}}" data-name="{{name}}"><th scope="row"><a href="/xe/{{slug}}">{{name}}</a>{{#stopped}} <span class="badge badge--neutral">Ngừng bán</span>{{/stopped}}</th><td><span class="badge badge--neutral">{{typeLabel}}</span></td><td class="is-num">{{price}}{{#versions}}<span class="xe-list__sub">{{versions}} phiên bản</span>{{/versions}}</td><td class="is-num">{{l100}}</td><td class="is-num">{{tank}}</td><td class="xe-list__act"><a class="btn btn--secondary btn--sm" href="/chi-phi-nuoi-xe?xe={{slug}}" aria-label="Tính chi phí nuôi {{name}}">Tính chi phí</a></td></tr>{{/cars}}
+        {{#cars}}<tr data-type="{{type}}" data-brand="{{brand}}" data-l100="{{l100Raw}}" data-price="{{priceMin}}" data-name="{{name}}"><th scope="row"><a href="/xe/{{slug}}">{{name}}</a>{{#stopped}} <span class="badge badge--neutral">Ngừng bán</span>{{/stopped}}</th><td>{{typeLabel}}</td><td class="is-num">{{price}}{{#versions}}<span class="xe-list__sub">{{versions}} phiên bản</span>{{/versions}}</td><td class="is-num">{{l100}}</td><td class="is-num">{{tank}}</td><td class="xe-list__act"><a class="btn btn--secondary btn--sm" href="/chi-phi-nuoi-xe?xe={{slug}}" aria-label="Tính chi phí nuôi {{name}}">Tính chi phí</a></td></tr>{{/cars}}
       </tbody>
     </table>
     <p class="t-small muted xe-list__empty" id="xe-empty" hidden>Không có xe nào khớp bộ lọc.</p>

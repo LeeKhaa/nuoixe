@@ -21,7 +21,7 @@ function options(selected) {
     brand,
     cars: cars.filter((m) => m.brand === brand).map((m) => ({
       slug: m.slug,
-      label: m.name + (m.status === 'ngung-ban' ? ' (ngừng bán)' : '') + (m.fuel.method === 'udc' ? ' – đo cách mới' : ''),
+      label: m.name + (m.status === 'ngung-ban' ? ' (ngừng bán)' : '') + (m.fuel.method === 'udc' ? ' (đo cách mới)' : ''),
       selected: m.slug === selected,
     })),
   }));
