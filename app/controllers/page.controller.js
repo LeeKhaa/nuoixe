@@ -52,7 +52,7 @@ function feesBlock() {
 
 export function home(today = moc.vnToday()) {
   const cars = xe.withPage().filter((m) => m.status === 'dang-ban');
-  return {
+  const page = {
     view: 'pages/home',
     data: {
       ...meta({ path: '/', ld: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: `${site.url}/`, inLanguage: 'vi' }], description: 'Nuôi xe máy mỗi tháng hết bao nhiêu? Tính tiền xăng, gửi xe, bảo dưỡng theo mẫu xe của bạn. Tính trả góp và lãi suất thật. Miễn phí, không cần đăng ký.' }),
@@ -73,6 +73,10 @@ export function home(today = moc.vnToday()) {
       ],
     },
   };
+  // Trang chủ: menu trên bỏ mục đã có ô ở khu Công cụ (chỉ giữ mục riêng như Mức phạt, Blog)
+  const toolHrefs = new Set(page.data.tools.map((t) => t.href));
+  page.data.nav = page.data.nav.filter((n) => !toolHrefs.has(n.href));
+  return page;
 }
 
 export function notFound() {

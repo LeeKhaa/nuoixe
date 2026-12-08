@@ -398,4 +398,7 @@ test('trang giá xăng, xe điện, phí sang tên: kết quả dựng sẵn, c�
   assert.match(mp, /Vượt đèn đỏ[\s\S]*?4–6 triệu[\s\S]*?−4 điểm/);
   assert.match(mp, /congbao\.chinhphu\.vn\/van-ban\/nghi-dinh-so-168-2024/);
   assert.match(home, /class="site-nav__link" href="\/muc-phat-xe-may"[^>]*>Mức phạt</);
+  const homeNav = [...home.matchAll(/class="site-nav__link" href="([^"]+)"/g)].map((m) => m[1]);
+  assert.deepEqual(homeNav, ['/muc-phat-xe-may', '/blog']);
+  assert.match(read('/blog/index.html'), /class="site-nav__link" href="\/chi-phi-nuoi-xe"/);
 });
