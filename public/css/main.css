@@ -229,8 +229,7 @@ body > main { flex: 1 0 auto; }
 .bl-grid tr[hidden] { display: none; }
 .bl-grid__cat { width: 150px; }
 .bl-grid__date { width: 140px; white-space: nowrap; color: var(--muted); font-size: 15px; font-variant-numeric: tabular-nums; }
-.bl-title { display: flex; gap: 12px; align-items: flex-start; text-decoration: none; color: var(--ink); }
-.bl-title svg { color: var(--muted); margin-top: 2px; flex: none; }
+.bl-title { display: block; text-decoration: none; color: var(--ink); }
 .bl-title b { display: block; font-size: 15px; line-height: 22px; }
 .bl-title:hover b { color: var(--primary); text-decoration: underline; }
 .bl-title span span { display: block; font-size: 15px; color: var(--muted); line-height: 20px; margin-top: 2px; }

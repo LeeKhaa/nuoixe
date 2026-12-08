@@ -25,7 +25,7 @@
       <thead><tr><th scope="col">Bài viết</th><th scope="col" class="bl-grid__cat">Chuyên mục</th><th scope="col" class="bl-grid__date">Cập nhật</th></tr></thead>
       <tbody id="bl-rows">
         {{#posts}}<tr data-muc="{{category}}" data-find="{{find}}" data-date="{{updated}}">
-          <td><a class="bl-title" href="{{href}}">{{{icons.doc}}}<span><b data-hl>{{title}}</b><span data-hl>{{description}}</span></span></a></td>
+          <td><a class="bl-title" href="{{href}}"><span><b data-hl>{{title}}</b><span data-hl>{{description}}</span></span></a></td>
           <td class="bl-grid__cat">{{categoryLabel}}</td>
           <td class="bl-grid__date"><time datetime="{{updated}}">{{date}}</time></td>
         </tr>{{/posts}}
