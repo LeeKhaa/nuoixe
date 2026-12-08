@@ -9,6 +9,12 @@
   // Cho Cloudflare chạy /api ở nơi gần máy chủ AI hơn (Gemini không nhận yêu cầu từ một số vùng, vd. Hồng Kông)
   "placement": { "mode": "smart" },
   "compatibility_date": "2026-12-01",
+  // Tên miền chính (mua ở Cloudflare). Giữ cả địa chỉ workers.dev cũ: trang ở đó tự chuyển về tên miền chính.
+  "routes": [
+    { "pattern": "camnangxeviet.com", "custom_domain": true },
+    { "pattern": "www.camnangxeviet.com", "custom_domain": true }
+  ],
+  "workers_dev": true,
   // Nhắc giờ GitHub (worker/nhac-gio.js): mỗi 5 phút. Cần secret GH_TOKEN.
   // Gói miễn phí chỉ cho 5 lịch cron trên cả tài khoản: hết chỗ thì bản dựng báo lỗi "limit of 5 cron triggers".
   "triggers": { "crons": ["*/5 * * * *"] },
