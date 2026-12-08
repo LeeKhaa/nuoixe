@@ -411,9 +411,9 @@ test('trang giá xăng, xe điện, phí sang tên: kết quả dựng sẵn, c�
   }
   const blogDesk = [...blog.matchAll(/class="site-nav__link" href="([^"]+)"/g)].map((m) => m[1]);
   assert.deepEqual(blogDesk, ['/thi-bang-lai-xe-may', '/muc-phat-xe-may', '/blog']);
-  // Điện thoại: tab dưới có Thi bằng; nút ☰ vẫn hiện (đứng cạnh nút trợ lý)
-  assert.match(home, /class="tabbar__link" href="\/thi-bang-lai-xe-may"/);
-  assert.doesNotMatch(read('/css/main.css'), /has-tabbar \.site-header__menu \{ display: none/);
+  // Điện thoại: không còn thanh tab dưới đáy, mọi trang nằm trong nút ☰; nút trợ lý tròn ở góc dưới
+  assert.doesNotMatch(home, /tabbar/);
+  assert.doesNotMatch(read('/css/main.css'), /tabbar|site-header__menu \{ display: none/);
 });
 
 test('giá lăn bánh riêng từng xe: 1 trang cho mỗi xe đang bán, số khớp model, có nguồn và link', async () => {

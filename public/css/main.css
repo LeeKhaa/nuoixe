@@ -585,27 +585,10 @@ body.has-result-bar .chat-launcher { bottom: calc(76px + var(--space-3)); }
 }
 
 
-/* ---------- Điện thoại: thanh tab dưới, nút trợ lý trên thanh đầu, bảng không tràn ---------- */
-.tabbar { display: none; }
+/* ---------- Điện thoại: mọi trang nằm trong nút ☰, nút trợ lý tròn ở góc dưới phải, bảng không tràn ---------- */
 @media (max-width: 599px) {
-  .tabbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: var(--z-header); display: grid; grid-template-columns: repeat(5, minmax(0, 1fr));
-    padding: 4px 4px calc(4px + env(safe-area-inset-bottom)); background: var(--bg); border-top: 1px solid var(--line); }
-  .tabbar__link { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-height: 52px;
-    font-size: 13px; line-height: 14px; font-weight: 600; color: var(--muted); text-decoration: none; border-radius: var(--radius-md); }
-  .tabbar__link[aria-current="page"] { color: var(--primary); }
-  .tabbar__link:active { background: var(--surface); }
-  body.has-tabbar { padding-bottom: calc(61px + env(safe-area-inset-bottom)); }
-  /* Nút ☰ đứng cạnh nút trợ lý (góc phải) */
-  body.has-tabbar .site-header__menu { margin-right: 44px; }
   .site-header .brand { font-size: 19px; white-space: nowrap; }
-  body.has-tabbar .result-bar { bottom: calc(61px + env(safe-area-inset-bottom)); padding-bottom: var(--space-3); }
-  body.has-tabbar.has-result-bar { padding-bottom: calc(137px + env(safe-area-inset-bottom)); }
 
-  /* Nút trợ lý thành biểu tượng ở góc phải thanh đầu, không che nội dung */
-  .chat-launcher, body.has-result-bar .chat-launcher { top: 6px; bottom: auto; right: var(--space-3); width: var(--touch-min); height: var(--touch-min);
-    padding: 0; justify-content: center; background: none; color: var(--ink); box-shadow: none; border-radius: var(--radius-md); z-index: calc(var(--z-header) + 1); }
-  .chat-launcher:hover, .chat-launcher:active { background: var(--surface); color: var(--ink); }
-  .chat-launcher svg { width: 24px; height: 24px; }
 
   /* Trang chi tiết xe: bảng cho xuống dòng, số không bị cắt */
   .xe-page:not(.xe-page--list) .table th, .xe-page:not(.xe-page--list) .table td { white-space: normal; }
@@ -958,7 +941,7 @@ button.gx-opt:hover { border-color: var(--line-strong); background: var(--surfac
 #gx-result .alert p { margin: 0; }
 #gx-h1:focus { outline: none; }
 /* Đang thi: ẩn trợ lý và thanh tab để không che nút */
-body.gx-focus .chat-launcher, body.gx-focus .tabbar { display: none; }
+body.gx-focus .chat-launcher { display: none; }
 @media (max-width: 899px) {
   .gx-hero:not([hidden]) { grid-template-columns: minmax(0, 1fr); }
   .gx-layout { grid-template-columns: minmax(0, 1fr); }
@@ -1038,3 +1021,5 @@ body.gx-focus .chat-launcher, body.gx-focus .tabbar { display: none; }
 .gx-lead--meo { margin: 0 0 var(--space-5); }
 .lp-tables .table th[scope="row"] { white-space: normal; }
 .lp-tables .table td { white-space: nowrap; }
+/* Ôn tập trên điện thoại: nút "Câu tiếp" nằm ngay dưới câu hỏi, không nổi đè nội dung */
+@media (max-width: 599px) { #gx-nav { position: static; box-shadow: none; background: none; padding: var(--space-4) 0 0; } }

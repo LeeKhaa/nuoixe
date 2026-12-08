@@ -40,14 +40,13 @@
   <link rel="stylesheet" href="/css/main.css">
   <script src="/js/nuoixe.js" defer></script>
 </head>
-<body{{#tabs.length}} class="has-tabbar"{{/tabs.length}}>
+<body>
   <a class="skip-link" href="#noi-dung">Bỏ qua, tới nội dung</a>
   {{> partials/header}}
   <main id="noi-dung">
 {{{body}}}
   </main>
   {{> partials/footer}}
-  {{#tabs.length}}{{> partials/tabbar}}{{/tabs.length}}
   {{#site.chatEnabled}}{{^noindex}}{{> partials/chat}}{{/noindex}}{{/site.chatEnabled}}
   {{#site.analyticsToken}}<!-- Cloudflare Web Analytics: không cookie, không theo dõi cá nhân -->
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{site.analyticsToken}}"}'></script>{{/site.analyticsToken}}
