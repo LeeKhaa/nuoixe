@@ -1,13 +1,30 @@
-<section class="hm-hero">
-  <div class="container hm-hero__in">
-    <div class="hm-hero__text">
-      <span class="badge badge--primary">Miễn phí, không cần đăng ký</span>
-      <h1 class="hm-hero__title">Nuôi xe máy <span class="hm-hero__opt">mỗi tháng </span>hết bao nhiêu?</h1>
-      <p class="hm-hero__lead">Tính tiền xăng, gửi xe, bảo dưỡng và tiền trả góp của chiếc xe bạn đang đi hoặc sắp mua.</p>
-      <nav class="hm-quick" aria-label="Công cụ">
-        {{#tools}}<a href="{{href}}"><span class="hm-ic">{{{icon}}}</span>{{short}}</a>{{/tools}}
-      </nav>
-    </div>
+<section class="hm-top" aria-labelledby="hm-h">
+  <div class="container hm-top__in">
+    <h1 id="hm-h" class="visually-hidden">Nuôi xe máy mỗi tháng hết bao nhiêu? Tính tiền xăng theo mẫu xe</h1>
+
+    {{#quick}}
+    <section class="hm-panel hm-quick" aria-labelledby="tinh-nhanh">
+      <div class="hm-panel__h"><h2 id="tinh-nhanh">{{{icons.calc}}}Tính nhanh tiền xăng</h2><a class="hm-link" href="/chi-phi-nuoi-xe" data-qk-link>Tính đầy đủ →</a></div>
+      <div class="hm-quick__b" data-qk data-price="{{price}}" data-days="{{days}}">
+        <form class="hm-quick__f" action="/chi-phi-nuoi-xe">
+          <div class="field"><label class="field__label" for="qk-xe">Xe của bạn</label>
+            <select class="select" id="qk-xe" name="xe">{{#brands}}<optgroup label="{{brand}}">{{#cars}}<option value="{{slug}}" data-l100="{{l100}}"{{#selected}} selected{{/selected}}>{{name}}</option>{{/cars}}</optgroup>{{/brands}}</select></div>
+          <div class="field"><label class="field__label" for="qk-km">Quãng đường mỗi ngày</label>
+            <div class="field__control"><input class="field__input" id="qk-km" name="km" type="text" inputmode="decimal" value="{{km}}" autocomplete="off"><span class="field__unit">km/ngày</span></div></div>
+        </form>
+        <dl class="hm-quick__r" aria-live="polite">
+          <dt>Tiền xăng mỗi tháng</dt>
+          <dd class="hm-quick__v"><strong data-qk-r="monthly">{{monthly}}</strong><span>đ</span></dd>
+          <dd class="hm-quick__m">
+            <div><small>Mỗi năm</small><b data-qk-r="yearly">{{yearly}}</b></div>
+            <div><small>Đổ xăng</small><b data-qk-r="litres">{{litres}}</b></div>
+            <div><small>Mỗi km</small><b data-qk-r="perKm">{{perKm}}</b></div>
+          </dd>
+          <dd class="hm-quick__n">Chưa gồm gửi xe, thay nhớt, bảo hiểm. Đi {{days}} ngày mỗi tháng.</dd>
+        </dl>
+      </div>
+    </section>
+    {{/quick}}
 
     {{#fuel}}
     <section class="hm-fuel" aria-labelledby="gia-xang">
@@ -24,7 +41,7 @@
 
 <div class="container hm-body">
   <section class="hm-tools-sec" aria-labelledby="cong-cu">
-    <h2 class="hm-h2" id="cong-cu">Công cụ</h2>
+    <h2 class="hm-h2" id="cong-cu">Công cụ khác</h2>
     <div class="hm-tools">
       {{#tools}}<a class="hm-tool" href="{{href}}"><span class="hm-ic">{{{icon}}}</span><span class="hm-tool__x"><b>{{name}}</b><span class="hm-tool__desc">{{desc}}</span></span>{{{icons.arrow}}}</a>{{/tools}}
     </div>

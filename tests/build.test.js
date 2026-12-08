@@ -483,3 +483,20 @@ test('thi bằng lái ô tô hạng B: 600 trang câu, 7 chương, quy tắc 30 
   assert.equal(data.base, '/thi-bang-lai-o-to');
   assert.equal(data.questions.length, 600);
 });
+
+test('trang chủ: khung Tính nhanh tiền xăng tính sẵn bằng model chi phí, không trùng ô Chi phí nuôi xe ở Công cụ khác', async () => {
+  const html = read('/index.html');
+  const { quickBlock } = await import('../app/controllers/page.controller.js');
+  const { fuelMonthly } = await import('../app/models/chiphi.model.js');
+  const xe = await import('../app/models/xe.model.js');
+  const cars = xe.withPage().filter((m) => m.status === 'dang-ban');
+  const q = quickBlock(cars, 18580);
+  const ab = cars.find((m) => m.slug === 'air-blade-160');
+  const r = fuelMonthly({ kmPerDay: 30, daysPerMonth: 26, l100: ab.fuel.l100, fuelPrice: 18580 });
+  assert.equal(q.monthly, formatSo(Math.round(r.cost)));
+  assert.equal(q.brands.flatMap((b) => b.cars).length, cars.length, 'đủ xe đang bán');
+  assert.ok(html.includes('id="tinh-nhanh"') && html.includes('data-qk-r="monthly"'));
+  assert.ok(html.includes('class="visually-hidden">Nuôi xe máy mỗi tháng hết bao nhiêu?'));
+  assert.doesNotMatch(html, /class="hm-tool" href="\/chi-phi-nuoi-xe"/);
+  assert.doesNotMatch(html, /Miễn phí, không cần đăng ký<\/span>/);
+});

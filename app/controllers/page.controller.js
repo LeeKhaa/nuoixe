@@ -1,6 +1,7 @@
 // Controller: nhận yêu cầu → (gọi model) → chọn view + dữ liệu cho view.
 // Không tự tính toán; công thức nằm trong app/models.
 import { ron95, change, nextAdjustment } from '../models/xang.model.js';
+import { fuelMonthly } from '../models/chiphi.model.js';
 import * as moc from '../models/moc.model.js';
 import fees from '../../data/phi-lan-banh.json' with { type: 'json' };
 import * as xe from '../models/xe.model.js';
@@ -50,6 +51,24 @@ function feesBlock() {
   };
 }
 
+// Khung Tính nhanh tiền xăng: danh sách xe theo hãng + số tính sẵn cho xe, quãng đường mặc định
+// (trang tĩnh vẫn có số khi chưa chạy JS; home.js tính lại bằng cùng model khi người dùng đổi).
+const QUICK_CAR = 'air-blade-160', QUICK_KM = 30, QUICK_DAYS = 26;
+export function quickBlock(cars, fuelPrice = ron95().price) {
+  const pick = cars.find((m) => m.slug === QUICK_CAR) || cars[0];
+  const r = fuelMonthly({ kmPerDay: QUICK_KM, daysPerMonth: QUICK_DAYS, l100: pick.fuel.l100, fuelPrice });
+  return {
+    km: QUICK_KM, days: QUICK_DAYS, price: fuelPrice,
+    brands: [...new Set(cars.map((m) => m.brand))].sort().map((brand) => ({
+      brand,
+      cars: cars.filter((m) => m.brand === brand).sort((a, b) => a.name.localeCompare(b.name, 'vi'))
+        .map((m) => ({ slug: m.slug, name: m.name, l100: m.fuel.l100, selected: m === pick })),
+    })),
+    monthly: formatSo(Math.round(r.cost)), yearly: formatVND(r.cost * 12),
+    litres: `${formatSo(r.litres, 1)} lít`, perKm: formatVND((pick.fuel.l100 / 100) * fuelPrice),
+  };
+}
+
 export function home(today = moc.vnToday()) {
   const cars = xe.withPage().filter((m) => m.status === 'dang-ban');
   const page = {
@@ -58,10 +77,10 @@ export function home(today = moc.vnToday()) {
       ...meta({ path: '/', ld: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: `${site.url}/`, inLanguage: 'vi' }], description: 'Nuôi xe máy mỗi tháng hết bao nhiêu? Tính tiền xăng, gửi xe, bảo dưỡng theo mẫu xe của bạn. Tính trả góp và lãi suất thật. Miễn phí, không cần đăng ký.' }),
       icons: ICONS,
       fuel: fuelBlock(today),
+      quick: quickBlock(cars),
       fees: feesBlock(),
       milestones: moc.list(today).map((m) => ({ ...m, dateText: formatDate(m.date) })),
       tools: [
-        { name: 'Chi phí nuôi xe', short: 'Chi phí nuôi xe', desc: 'Xăng, nhớt, bảo dưỡng, gửi xe mỗi tháng', href: '/chi-phi-nuoi-xe', icon: ICONS['chi-phi'] },
         { name: 'Trả góp xe máy', short: 'Trả góp', desc: 'Tiền trả mỗi tháng, tổng lãi, lãi thật', href: '/tra-gop-xe-may', icon: ICONS.calc },
         { name: 'So sánh 2 xe', short: 'So sánh xe', desc: 'Giá lăn bánh, thông số, tiền xăng', href: '/so-sanh-xe', icon: ICONS.compare },
         { name: 'Giá lăn bánh', short: 'Giá lăn bánh', desc: 'Giá xe + trước bạ + biển số + bảo hiểm', href: '/gia-lan-banh', icon: ICONS.doc },
@@ -73,8 +92,8 @@ export function home(today = moc.vnToday()) {
       ],
     },
   };
-  // Trang chủ: menu trên bỏ mục đã có ô ở khu Công cụ (chỉ giữ mục riêng như Mức phạt, Blog)
-  const toolHrefs = new Set(page.data.tools.map((t) => t.href));
+  // Trang chủ: menu trên bỏ mục đã có ô ở khu Tính nhanh, Công cụ khác (chỉ giữ mục riêng như Mức phạt, Blog)
+  const toolHrefs = new Set(['/chi-phi-nuoi-xe', ...page.data.tools.map((t) => t.href)]);
   page.data.nav = page.data.nav.filter((n) => !toolHrefs.has(n.href));
   return page;
 }
