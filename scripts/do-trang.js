@@ -2,6 +2,7 @@
 //   node scripts/do-trang.js links <url> [mẫu-link]   in các link trong trang (lọc theo mẫu)
 //   node scripts/do-trang.js text <url> [từ-khóa]      in chữ của trang (quanh từ khóa nếu có; * = các đoạn văn dài)
 //   node scripts/do-trang.js raw <url> <regex>         in mã HTML quanh chỗ khớp (dữ liệu nằm trong script)
+//   node scripts/do-trang.js file <url> [từ-khóa]      tải file .docx/.pdf (văn bản luật), in chữ từ từ khóa (tối đa 40.000 ký tự)
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36';
 
 async function get(url) {
@@ -23,6 +24,27 @@ export function toText(html) {
 }
 
 const [mode, url, arg] = process.argv.slice(2);
+if (mode === 'file') {
+  const { execFileSync } = await import('node:child_process');
+  const fs = await import('node:fs');
+  const r = await fetch(url, { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(60000) });
+  const buf = Buffer.from(await r.arrayBuffer());
+  console.log(`=== ${url} → HTTP ${r.status} · ${buf.length} byte`);
+  const f = '/tmp/do-trang-file';
+  fs.writeFileSync(f, buf);
+  let text = '';
+  if (buf.subarray(0, 2).toString() === 'PK') {
+    const xml = execFileSync('unzip', ['-p', f, 'word/document.xml'], { maxBuffer: 1e8 }).toString();
+    text = xml.replace(/<\/w:p>/g, '\n').replace(/<w:tab\/>/g, ' ').replace(/<[^>]+>/g, '')
+      .replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"');
+  } else if (buf.subarray(0, 4).toString() === '%PDF') {
+    text = execFileSync('pdftotext', ['-layout', f, '-'], { maxBuffer: 1e8 }).toString();
+  } else { console.log('(không phải .docx hay .pdf)'); process.exit(0); }
+  text = text.split('\n').map((l) => l.replace(/\s+/g, ' ').trim()).filter(Boolean).join('\n');
+  const i = arg ? text.search(new RegExp(arg, 'i')) : 0;
+  console.log(i < 0 ? `(không thấy "${arg}")` : text.slice(i, i + 40000));
+  process.exit(0);
+}
 const r = await get(url);
 console.log(`=== ${url} → HTTP ${r.status} ${r.url !== url ? `(chuyển tới ${r.url})` : ''} ${r.error || ''} · ${r.body.length} byte`);
 if (mode === 'raw') {

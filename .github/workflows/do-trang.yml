@@ -17,6 +17,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version-file: .nvmrc
+      - name: Cài pdftotext (đọc file PDF)
+        if: contains(inputs.lenh, 'file ')
+        run: which pdftotext || (sudo apt-get update -q && sudo apt-get install -y -q poppler-utils)
       - name: Dò
         env:
           LENH: ${{ inputs.lenh }}
