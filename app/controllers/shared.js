@@ -1,5 +1,6 @@
 // Phần dùng chung cho mọi controller: thẻ meta, menu, ngày cập nhật dữ liệu.
 import { site } from '../config.js';
+import fs from 'node:fs';
 import * as xe from '../models/xe.model.js';
 
 // 2026-12-05 → 05/12/2026
@@ -46,6 +47,16 @@ export const TABS = [
   { label: 'Thi bằng', href: '/thi-bang-lai-xe-may', icon: ic('<rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6 16c.6-1.4 1.7-2 3-2s2.4.6 3 2M14 10h4M14 13h3"/>') },
 ];
 
+// Ảnh chia sẻ link (og:image) của từng trang, tạo bằng npm run og vào public/img/og/.
+// Trang xe và giá lăn bánh của xe dùng ảnh xe; trang con (câu hỏi, bài blog) dùng ảnh mục cha; chưa có ảnh → ảnh trang chủ.
+const OG_DIR = new URL('../../public/img/og/', import.meta.url);
+const ogHas = (name) => fs.existsSync(new URL(`${name}.jpg`, OG_DIR));
+export function ogImage(path) {
+  const [a, b] = path.split('/').filter(Boolean);
+  const name = [(a === 'xe' || a === 'gia-lan-banh') && b && `xe-${b}`, a].find((n) => n && ogHas(n)) || 'trang-chu';
+  return `${site.url}/img/og/${name}.jpg`;
+}
+
 // Google cắt tiêu đề quá ~65 ký tự: chỉ thêm " – tên site" khi còn chỗ (tên site Google đã hiện riêng nhờ dữ liệu WebSite)
 export const TITLE_MAX = 65;
 export function pageTitle(title) {
@@ -72,6 +83,7 @@ export function meta({ title, description, path, current, crumbs = [], ld = [] }
     pageTitle: pageTitle(title),
     description: description || site.tagline,
     canonical: site.url + path,
+    ogImage: ogImage(path),
     path,
     nav: NAV.map((n) => ({ ...n, current: n.href === current })),
     menu: MENU.map((g) => ({ ...g, links: g.links.map((l) => ({ ...l, current: l.href === current })) })),

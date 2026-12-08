@@ -538,3 +538,15 @@ test('SEO: tiêu đề ≤ 75 ký tự, mô tả không trùng giữa các trang
     seen.set(d, f);
   }
 });
+
+test('ảnh chia sẻ link: mọi trang có og:image trỏ tới ảnh có thật; trang xe dùng ảnh xe, trang con dùng ảnh mục cha', () => {
+  const og = (p) => read(p).match(/<meta property="og:image" content="https:\/\/camnangxeviet\.com(\/img\/og\/[^"]+)">/)[1];
+  assert.equal(og('/index.html'), '/img/og/trang-chu.jpg');
+  assert.equal(og('/xe/vision/index.html'), '/img/og/xe-vision.jpg');
+  assert.equal(og('/gia-lan-banh/vision/index.html'), '/img/og/xe-vision.jpg');
+  assert.equal(og('/gia-lan-banh/index.html'), '/img/og/gia-lan-banh.jpg');
+  assert.equal(og('/thi-bang-lai-o-to/cau-1/index.html'), '/img/og/thi-bang-lai-o-to.jpg');
+  assert.equal(og('/blog/cach-tinh-tien-xang-di-lam/index.html'), '/img/og/blog.jpg');
+  assert.equal(og('/gioi-thieu/index.html'), '/img/og/trang-chu.jpg');
+  assert.match(read('/index.html'), /<meta name="twitter:card" content="summary_large_image">/);
+});
