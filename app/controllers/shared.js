@@ -27,6 +27,14 @@ export const TABS = [
   { label: 'Blog', href: '/blog', icon: ic('<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/>') },
 ];
 
+// Google cắt tiêu đề quá ~65 ký tự: chỉ thêm " – tên site" khi còn chỗ (tên site Google đã hiện riêng nhờ dữ liệu WebSite)
+export const TITLE_MAX = 65;
+export function pageTitle(title) {
+  if (!title) return `${site.name} – ${site.tagline}`;
+  const full = `${title} – ${site.name}`;
+  return full.length <= TITLE_MAX ? full : title;
+}
+
 // crumbs: [{ name, path }] từ cấp trên xuống trang hiện tại (không gồm Trang chủ).
 // ld: dữ liệu có cấu trúc riêng của trang (Product, FAQPage…). BreadcrumbList tự thêm từ crumbs.
 export function meta({ title, description, path, current, crumbs = [], ld = [] }) {
@@ -42,7 +50,7 @@ export function meta({ title, description, path, current, crumbs = [], ld = [] }
     breadcrumb: crumbs.length ? trail.map((c, i) => ({ ...c, current: i === trail.length - 1 })) : null,
     jsonLd: all.length ? JSON.stringify(all.length === 1 ? all[0] : all).replace(/</g, '\\u003c') : null,
     site,
-    pageTitle: title ? `${title} – ${site.name}` : `${site.name} – ${site.tagline}`,
+    pageTitle: pageTitle(title),
     description: description || site.tagline,
     canonical: site.url + path,
     path,

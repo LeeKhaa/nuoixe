@@ -8,6 +8,8 @@ import { vnToday } from '../models/moc.model.js';
 import { meta, formatDate } from './shared.js';
 
 const json = (o) => JSON.stringify(o).replace(/</g, '\\u003c');
+// Mô tả trang ≤ 160 ký tự (Google cắt phần dư), cắt ở ranh giới từ
+const clip = (t, n = 160) => (t.length <= n ? t : `${t.slice(0, n - 1).replace(/\s+\S*$/, '')}…`);
 const HOME = '/thi-bang-lai-xe-may'; // mục "Thi bằng lái" trên thanh menu
 
 // Mỗi loại bằng: dữ liệu, đường dẫn, cách gọi, khóa lưu tiến độ trên máy
@@ -114,7 +116,7 @@ function makeKind(K) {
       view: 'pages/gplx-chuong',
       data: {
         ...meta({
-          title: `${c.label}: ${c.count} câu thi bằng lái ${K.name} có đáp án`,
+          title: `${c.short}: ${c.count} câu thi bằng lái ${K.name} có đáp án`,
           description: `${c.count} câu ${c.label.toLowerCase()} trong đề thi bằng lái ${K.name}. Bấm chọn để biết đúng sai ngay.`,
           path: c.href, current: HOME, crumbs: crumbs({ name: c.short, path: c.href }),
         }),
@@ -129,14 +131,14 @@ function makeKind(K) {
     const all = questionIds();
     const i = all.indexOf(id);
     const c = card(q, { reveal: true });
-    const short = q.q.length > 70 ? `${q.q.slice(0, 68).replace(/\s+\S*$/, '')}…` : q.q;
+    const head = `Câu ${id} thi bằng ${K.short}: `; // tiêu đề ≤ 65 ký tự để Google không cắt
     const ch = CHAPTERS.find((x) => x.id === q.group);
     return {
       view: 'pages/gplx-cau',
       data: {
         ...meta({
-          title: `Câu ${id}: ${short} – đáp án thi bằng lái ${K.short}`,
-          description: `${q.q} Đáp án đúng: ${q.ans}. ${q.opts[q.ans - 1]} (câu ${id} bộ 600 câu hỏi sát hạch lái xe, dùng cho hạng ${K.short}).`.slice(0, 300),
+          title: head + clip(q.q, 65 - head.length),
+          description: clip(`Câu ${id} thi bằng lái ${K.short}: ${q.q} Đáp án đúng: ${q.ans}. ${q.opts[q.ans - 1]}`),
           path: c.href, current: HOME, crumbs: crumbs({ name: `Câu ${id}`, path: c.href }),
         }),
         k: k(), c, chapter: { ...ch, pos: ch.ids.indexOf(id) + 1, cur: id },

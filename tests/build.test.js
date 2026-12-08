@@ -517,3 +517,17 @@ test('tên miền chính camnangxeviet.com: canonical, sitemap; địa chỉ cũ
   assert.match(read('/robots.txt'), /Sitemap: https:\/\/camnangxeviet\.com\/sitemap\.xml/);
   assert.doesNotMatch(html, /MotoMath/);
 });
+
+test('SEO: tiêu đề ≤ 75 ký tự, mô tả không trùng giữa các trang', () => {
+  const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(`${d}/${e.name}`) : [`${d}/${e.name}`]));
+  const un = (s) => s.replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/&#39;/g, "'");
+  const seen = new Map();
+  for (const f of walk(new URL('../dist', import.meta.url).pathname).filter((f) => f.endsWith('index.html'))) {
+    const h = fs.readFileSync(f, 'utf8');
+    if (/name="robots" content="noindex/.test(h)) continue;
+    const t = un(h.match(/<title>([^<]*)/)[1]), d = un(h.match(/name="description" content="([^"]*)/)[1]);
+    assert.ok(t.length <= 75, `${f}: tiêu đề ${t.length} ký tự`);
+    assert.ok(!seen.has(d), `${f} trùng mô tả với ${seen.get(d)}`);
+    seen.set(d, f);
+  }
+});

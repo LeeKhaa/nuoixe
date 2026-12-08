@@ -78,7 +78,7 @@ export function giaLanBanhXe(slug) {
     view: 'pages/gia-lan-banh-xe',
     data: {
       ...meta({
-        title: `Giá lăn bánh ${m.fullName} 2026: từng phiên bản, Hà Nội, TP.HCM, tỉnh`,
+        title: `Giá lăn bánh ${m.fullName} 2026 ở Hà Nội, TP.HCM, tỉnh`,
         description: `${m.fullName} lăn bánh từ ${formatVND(r1.total)} ở ${kv1} và từ ${formatVND(r2.total)} ở tỉnh khác (bản ${v0.name}, giá đề xuất ${formatVND(v0.price)}). Bảng giá lăn bánh ${vs.length} phiên bản: trước bạ 2%, biển số, bảo hiểm.`,
         path: `/gia-lan-banh/${m.slug}`,
         current: '/gia-lan-banh',
