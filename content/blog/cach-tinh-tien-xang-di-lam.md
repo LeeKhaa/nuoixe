@@ -39,7 +39,7 @@ Hãng công bố mức ăn xăng {{ab160.l100}} L/100 km. Đi 30 km/ngày, 26 ng
 | {{exciter-155-vva.ten}} | {{exciter-155-vva.l100}} | {{exciter-155-vva.xang30}} |
 | {{vario-160.ten}} | {{vario-160.l100}} | {{vario-160.xang30}} |
 
-26 ngày/tháng, xăng {{xang.gia}}/lít ({{xang.ghi-chu}}, hãy thay bằng giá gần bạn nếu khác). Mức ăn xăng là số hãng công bố, tra ngày {{ngay-du-lieu}}.
+26 ngày/tháng, xăng {{xang.gia}}/lít ({{xang.ghi-chu}}, hãy thay bằng giá gần bạn nếu khác). Mức ăn xăng là số hãng công bố.
 
 ## Lưu ý
 

@@ -45,4 +45,4 @@ Chênh nhau **{{chenh.phang-giam}}** tiền lãi chỉ vì cách tính. Lãi ph�
 - Hỏi đủ các khoản phí: bảo hiểm khoản vay, phí hồ sơ, phí thu hộ mỗi tháng, phí trả trước hạn.
 - Nhập cả 2 gói vào công cụ trả góp để thấy lãi suất thật mỗi năm, rồi mới so.
 
-Số trong bài tính theo công thức, dùng giá hãng đề xuất tra ngày {{ngay-du-lieu}}. Hợp đồng thật có thể khác.
+Số trong bài tính theo công thức, dùng giá hãng đề xuất. Hợp đồng thật có thể khác.

@@ -9,9 +9,9 @@
       <h2 class="t-h3 cp-sec__title" id="tg-1"><span class="cp-num" aria-hidden="true">1</span>Xe và giá <span class="cp-sub">dùng chung cho mọi gói</span></h2>
       <div class="tg-row1">
         <div class="field">
-          <label class="field__label" for="xe">Giá tham khảo theo mẫu xe</label>
+          <label class="field__label" for="xe">Giá theo mẫu xe</label>
           <select class="select" id="xe" name="xe">{{#priceOptions}}<optgroup label="{{brand}}">{{#items}}<option value="{{key}}"{{#selected}} selected{{/selected}}>{{text}}</option>{{/items}}</optgroup>{{/priceOptions}}<option value="tu-nhap">Tự nhập giá</option></select>
-          <p class="field__hint">Giá niêm yết của hãng, tra {{sourceDate}}. Giá ở cửa hàng thường khác.</p>
+          <p class="field__hint">Giá niêm yết của hãng. Giá ở cửa hàng thường khác.</p>
         </div>
         {{#priceField}}{{> partials/field}}{{/priceField}}
       </div>
@@ -38,7 +38,7 @@
         <table class="table cp-table tg-out" id="tg-out">
           <thead><tr><th scope="col">Khoản</th>{{#result.table.head}}<th scope="col" class="is-num cp-col{{#best}} is-best{{/best}}"><span class="cp-name">{{label}}</span><span class="cp-tag">{{tag}}</span></th>{{/result.table.head}}{{#result.filler}}<th scope="col" class="tg-filler"></th>{{/result.filler}}</tr></thead>
           <tbody>{{#result.table.rows}}<tr data-row="{{key}}" class="cp-row--{{key}}{{#total}} cp-total{{/total}}{{#big}} tg-big{{/big}}{{#strong}} tg-strong{{/strong}}"><th scope="row">{{label}}</th>{{#cells}}<td class="is-num{{#best}} is-best{{/best}}"><span class="cp-v">{{text}}</span>{{#low}}<span class="tg-low">trả tháng thấp nhất</span>{{/low}}{{#share}}<span class="cp-bar"><span style="width: {{share}}"></span></span>{{/share}}</td>{{/cells}}{{#result.filler}}<td class="tg-filler"></td>{{/result.filler}}</tr>{{/result.table.rows}}</tbody>
-          <caption>Số tham khảo, hợp đồng thật có thể khác. Lãi suất thật: mức lãi giảm dần tương đương, sau khi trừ các khoản trả lúc ký khỏi số tiền vay. Số mặc định chỉ là ví dụ minh họa, không phải gói của cửa hàng nào.</caption>
+          <caption>Hợp đồng thật có thể khác. Lãi suất thật: mức lãi giảm dần tương đương, sau khi trừ các khoản trả lúc ký khỏi số tiền vay. Số mặc định chỉ là ví dụ minh họa, không phải gói của cửa hàng nào.</caption>
         </table>
       </div>
       <p class="tg-verdict" data-r="verdict"{{^result.verdict}} hidden{{/result.verdict}}>{{result.verdict}}</p>

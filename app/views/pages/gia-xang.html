@@ -6,7 +6,7 @@
 
   <div class="tk-col">
     <section class="tk-card" aria-labelledby="gx-now">
-      <div class="tk-card__h"><h2 id="gx-now">Xăng E10 RON 95-III · vùng 1</h2>{{#source}}<a class="badge badge--neutral" href="{{url}}" rel="noopener" target="_blank">Petrolimex ↗</a>{{/source}}</div>
+      <div class="tk-card__h"><h2 id="gx-now">Xăng E10 RON 95-III · vùng 1</h2></div>
       <div class="tk-big"><small>Áp dụng từ {{time}} {{date}}</small><strong>{{price}}/lít</strong></div>
       <dl class="tk-rows">
         {{#change}}<div><dt>So với kỳ trước ({{date}})</dt><dd class="{{#down}}gx-down{{/down}}{{^down}}{{^same}}gx-up{{/same}}{{/down}}">{{#same}}không đổi{{/same}}{{^same}}{{#down}}▼ giảm{{/down}}{{^down}}▲ tăng{{/down}} {{diff}}{{/same}}</dd></div>{{/change}}
@@ -32,7 +32,7 @@
         <thead><tr><th scope="col">Kỳ áp dụng</th><th scope="col" class="is-num">Vùng 1</th><th scope="col" class="is-num">Vùng 2</th><th scope="col" class="is-num">So kỳ trước</th></tr></thead>
         <tbody>{{#rows}}<tr><th scope="row"><a href="{{url}}" rel="noopener" target="_blank"><time datetime="{{iso}}">{{time}} {{date}}</time></a></th><td class="is-num">{{v1}}</td><td class="is-num">{{v2}}</td><td class="is-num{{#down}} gx-down{{/down}}{{#up}} gx-up{{/up}}">{{delta}}</td></tr>{{/rows}}</tbody>
       </table></div>
-      <p class="tk-note">Số đọc từ thông cáo của Petrolimex (bấm ngày để mở thông cáo gốc). Web lưu từ kỳ {{since}}, mỗi kỳ mới tự thêm vào. Giá xăng điều chỉnh vào thứ Năm hằng tuần, áp dụng từ 15:00.</p>
+      <p class="tk-note">Lịch sử giá lưu từ kỳ {{since}}, mỗi kỳ mới tự thêm vào. Giá xăng điều chỉnh vào thứ Năm hằng tuần, áp dụng từ 15:00.</p>
     </section>
     <p class="tk-links"><a href="/chi-phi-nuoi-xe">Tính tiền xăng mỗi tháng cho xe của bạn →</a><a href="/xe-dien-hay-xe-xang">So với xe máy điện →</a></p>
   </div>

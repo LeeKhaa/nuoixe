@@ -3,11 +3,11 @@ import data from '../../data/xang.json' with { type: 'json' };
 
 export const ron95 = () => data.ron95;
 
-// Ghi chú ngắn đặt sau giá: "số ví dụ" hoặc "giá Petrolimex vùng 1 từ 03/12/2026"
+// Ghi chú ngắn đặt sau giá: "số ví dụ" hoặc "giá vùng 1 từ 03/12/2026"
 export function fuelNote(x = data.ron95) {
   if (x.example || !x.effective) return 'số ví dụ';
   const [d] = String(x.effective).split('T');
-  return `giá ${x.source?.name || 'Petrolimex'} vùng 1 từ ${d.split('-').reverse().join('/')}`;
+  return `giá vùng 1 từ ${d.split('-').reverse().join('/')}`;
 }
 
 // Kỳ trước (nếu có) và mức chênh: âm là giảm

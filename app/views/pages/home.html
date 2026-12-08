@@ -3,7 +3,7 @@
     <div class="hm-hero__text">
       <span class="badge badge--primary">Miễn phí, không cần đăng ký</span>
       <h1 class="hm-hero__title">Nuôi xe máy <span class="hm-hero__opt">mỗi tháng </span>hết bao nhiêu?</h1>
-      <p class="hm-hero__lead">Tính tiền xăng, gửi xe, bảo dưỡng và tiền trả góp của chiếc xe bạn đang đi hoặc sắp mua. Số xe lấy từ trang chính thức của hãng.</p>
+      <p class="hm-hero__lead">Tính tiền xăng, gửi xe, bảo dưỡng và tiền trả góp của chiếc xe bạn đang đi hoặc sắp mua.</p>
       <nav class="hm-quick" aria-label="Công cụ">
         {{#tools}}<a href="{{href}}"><span class="hm-ic">{{{icon}}}</span>{{short}}</a>{{/tools}}
       </nav>
@@ -11,7 +11,7 @@
 
     {{#fuel}}
     <section class="hm-fuel" aria-labelledby="gia-xang">
-      <div class="hm-panel__h"><h2 id="gia-xang">{{{icons.fuel}}}Giá xăng kỳ này</h2>{{#source}}<a class="hm-src" href="{{source}}" rel="noopener" target="_blank">Nguồn: Petrolimex ↗</a>{{/source}}</div>
+      <div class="hm-panel__h"><h2 id="gia-xang">{{{icons.fuel}}}Giá xăng kỳ này</h2></div>
       <div class="hm-fuel__b">
         <p class="hm-fuel__price"><strong>{{price}}</strong><span>đ/lít</span>{{#dir}}<span class="hm-delta hm-delta--{{dir}}"><span aria-hidden="true">{{arrow}}</span><span class="visually-hidden">{{word}}</span> {{diff}} đ</span>{{/dir}}</p>
         <p class="hm-fuel__sub">{{product}} · {{region}}{{#prevPrice}} · so với kỳ trước ({{prevPrice}}){{/prevPrice}}{{#same}} · không đổi so với kỳ trước{{/same}} · <a href="/gia-xang">Lịch sử giá →</a></p>
@@ -41,11 +41,11 @@
         <thead><tr><th scope="col">Khoản</th><th scope="col" class="is-num">{{kv1}}</th><th scope="col" class="is-num">{{kv2}}</th></tr></thead>
         <tbody>
           <tr><th scope="row"><b>Lệ phí trước bạ</b><small>2% giá xe, áp dụng cả nước từ 01/07/2025</small></th><td class="is-num">{{rate}}</td><td class="is-num">{{rate}}</td></tr>
-          {{#plates}}<tr><th scope="row"><b>Biển số, xe {{label}}</b><small>Thông tư 155/2025/TT-BTC, từ 01/01/2026</small></th><td class="is-num">{{fee1}}</td><td class="is-num">{{fee2}}</td></tr>{{/plates}}
+          {{#plates}}<tr><th scope="row"><b>Biển số, xe {{label}}</b><small>từ 01/01/2026</small></th><td class="is-num">{{fee1}}</td><td class="is-num">{{fee2}}</td></tr>{{/plates}}
           <tr><th scope="row"><b>Bảo hiểm TNDS bắt buộc</b><small>xe trên 50 cc, 1 năm, gồm VAT</small></th><td class="is-num">{{insurance}}</td><td class="is-num">{{insurance}}</td></tr>
         </tbody>
       </table></div>
-      <div class="hm-panel__f"><span>Chưa gồm chênh giá đại lý. Nguồn: {{#sources}}<a href="{{url}}" rel="noopener" target="_blank">{{name}}</a> {{/sources}}</span><a class="hm-link" href="/gia-lan-banh">Giá lăn bánh từng xe →</a></div>
+      <div class="hm-panel__f"><span>Chưa gồm chênh giá đại lý.</span><a class="hm-link" href="/gia-lan-banh">Giá lăn bánh từng xe →</a></div>
     </section>
     {{/fees}}
 
@@ -54,7 +54,7 @@
       <div class="hm-scroll" tabindex="0" role="region" aria-label="Danh sách mốc quy định"><ol class="hm-tl">
         {{#milestones}}<li data-date="{{date}}">
           <div class="hm-tl__d"><time datetime="{{date}}">{{dateText}}</time><span class="badge {{#done}}badge--success{{/done}}{{^done}}badge--warning{{/done}}" data-status>{{#done}}Đã áp dụng{{/done}}{{^done}}Sắp tới{{/done}}</span></div>
-          <div><b>{{title}}</b><p title="{{desc}}">{{desc}}</p><span class="hm-tl__src">{{#sources}}<a href="{{url}}" rel="noopener" target="_blank">{{name}} ↗</a>{{/sources}}</span></div>
+          <div><b>{{title}}</b><p title="{{desc}}">{{desc}}</p></div>
         </li>{{/milestones}}
       </ol></div>
     </section>

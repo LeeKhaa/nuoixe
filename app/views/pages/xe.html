@@ -4,7 +4,7 @@
     <div class="xe-page__title">
       <div>
         <h1 class="t-h1">{{xe.fullName}}</h1>
-        <p class="muted xe-page__sub">{{subtitle}} · số liệu tra ngày {{dataDate}} {{#verifiedBadge}}<span class="badge badge--warning">Đã tra, chờ đối chiếu</span>{{/verifiedBadge}}</p>
+        <p class="muted xe-page__sub">{{subtitle}}</p>
       </div>
     </div>
   </div>
@@ -32,7 +32,7 @@
       <section class="xe-section" aria-labelledby="gia">
         <h2 class="t-h2" id="gia">Phiên bản và giá niêm yết</h2>
         <div class="table-wrap"><table class="table">
-          <caption>{{#priceFrom}}Giá niêm yết trên <a href="{{url}}" rel="noopener" target="_blank">trang {{name}}</a>, tra ngày {{date}}, tự cập nhật hằng tuần.{{/priceFrom}}{{^priceFrom}}Giá {{xe.brand}} đề xuất.{{/priceFrom}} Chưa gồm lệ phí trước bạ, biển số. Giá ở cửa hàng có thể khác.</caption>
+          <caption>Giá {{xe.brand}} đề xuất. Chưa gồm lệ phí trước bạ, biển số. Giá ở cửa hàng có thể khác.</caption>
           <thead><tr><th scope="col">Phiên bản</th><th scope="col" class="is-num">Giá</th></tr></thead>
           <tbody>{{#versions}}<tr><th scope="row">{{name}}</th><td class="is-num is-strong">{{price}}</td></tr>{{/versions}}</tbody>
         </table></div>
@@ -43,7 +43,7 @@
       <section class="xe-section" aria-labelledby="thong-so">
         <h2 class="t-h2" id="thong-so">Thông số kỹ thuật</h2>
         <div class="table-wrap"><table class="table">
-          <caption>Theo {{specSource.name}} (<a href="{{specSource.url}}" rel="noopener" target="_blank">trang sản phẩm</a>), tra {{specSource.date}}. Mục hãng không công bố thì không ghi.{{#specNote}} {{specNote}}.{{/specNote}}</caption>
+          {{#specNote}}<caption>{{specNote}}.</caption>{{/specNote}}
           <tbody>{{#facts}}<tr><th scope="row">{{label}}</th><td class="is-num">{{value}}</td></tr>{{/facts}}</tbody>
         </table></div>
         {{^stopped}}<p><a href="{{links.compare}}">So sánh thông số với xe khác →</a></p>{{/stopped}}
@@ -78,5 +78,5 @@
     </aside>
   </div>
 
-  <p class="t-small muted xe-page__sources">Nguồn: {{#sources}}<a href="{{url}}" rel="noopener" target="_blank">{{host}}</a> (tra {{date}}){{^last}} · {{/last}}{{/sources}}. Thấy số sai? <a href="/lien-he">Báo cho chúng tôi</a>.</p>
+  <details class="tk-note xe-page__sources"><summary>Nguồn số liệu</summary><p>{{#sources}}<a href="{{url}}" rel="noopener" target="_blank">{{host}}</a> (tra {{date}}){{^last}} · {{/last}}{{/sources}}. Thấy số sai? <a href="/lien-he">Báo cho chúng tôi</a>.</p></details>
 </div>

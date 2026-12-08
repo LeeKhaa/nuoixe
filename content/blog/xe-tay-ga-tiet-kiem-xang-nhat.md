@@ -18,7 +18,7 @@ Nếu bạn đang tìm kiếm mẫu **xe tay ga tiết kiệm xăng nhất** đ�
 
 ## Bảng so sánh mức tiêu hao nhiên liệu giữa các dòng xe ga
 
-Mức tiêu hao xăng công bố là cơ sở tiêu chuẩn để người mua so sánh mức độ ăn xăng giữa các dòng xe trên cùng một điều kiện thử nghiệm. Dưới đây là bảng đối chiếu thông số và tiền xăng tạm tính với đơn giá xăng tham khảo là {{xang.gia}}/lít:
+Mức tiêu hao xăng công bố là cơ sở tiêu chuẩn để người mua so sánh mức độ ăn xăng giữa các dòng xe trên cùng một điều kiện thử nghiệm. Dưới đây là bảng đối chiếu thông số và tiền xăng tạm tính với giá xăng {{xang.gia}}/lít:
 
 | Mẫu xe | Giá đề xuất từ | Mức ăn xăng (lít/100 km) | Quãng đường mỗi lít | Tiền đầy bình | Xăng tháng (30 km/ngày) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -71,4 +71,4 @@ Các số liệu tiêu thụ nhiên liệu trên đây đều là thông số k�
 - Áp suất lốp xe không đủ chuẩn hoặc xe chở quá tải trọng.
 - Giá xăng thị trường luôn biến động theo từng kỳ điều hành của cơ quan quản lý.
 
-Vì vậy, các con số tính toán chi phí xăng xe là cơ sở tham khảo đáng tin cậy để so sánh giữa các dòng xe, giúp bạn dễ dàng chọn được chiếc xe cân bằng tốt nhất giữa nhu cầu sử dụng và túi tiền hàng tháng.
+Vì vậy, các con số tính toán chi phí xăng xe là cơ sở đáng tin cậy để so sánh giữa các dòng xe, giúp bạn dễ dàng chọn được chiếc xe cân bằng tốt nhất giữa nhu cầu sử dụng và túi tiền hàng tháng.

@@ -20,7 +20,7 @@ faq:
 ---
 Trả góp xe máy 12 tháng hay 24 tháng phụ thuộc vào việc bạn trả nổi bao nhiêu mỗi tháng. Nguyên tắc chung: **trả được thì chọn 12 tháng**. Kỳ hạn 24 tháng làm tiền góp mỗi tháng nhẹ gần một nửa, nhưng tổng lãi tăng khoảng **{{ky.lai-24-gap-12}}**.
 
-Ví dụ trong bài: {{ab160.ten}} giá hãng đề xuất {{ab160.gia}} (tra ngày {{ngay-du-lieu}}), trả trước 30% ({{vay.tra-truoc}}), vay {{vay.so-vay}}, lãi giảm dần 1,5%/tháng. Đây là gói minh họa, không phải gói của cửa hàng hay công ty tài chính nào.
+Ví dụ trong bài: {{ab160.ten}} giá hãng đề xuất {{ab160.gia}}, trả trước 30% ({{vay.tra-truoc}}), vay {{vay.so-vay}}, lãi giảm dần 1,5%/tháng. Đây là gói minh họa, không phải gói của cửa hàng hay công ty tài chính nào.
 
 ## 12, 24 và 36 tháng chênh nhau bao nhiêu?
 
@@ -90,6 +90,6 @@ Nhưng cách này chỉ lợi khi hợp đồng **cho trả trước hạn** và
 
 ## Tự tính với xe của bạn
 
-Số trong bài tính theo công thức lãi giảm dần, dùng giá hãng đề xuất tra ngày {{ngay-du-lieu}}. Giá cửa hàng, lãi suất và phí của gói vay thật có thể khác, hãy coi đây là số tham khảo.
+Số trong bài tính theo công thức lãi giảm dần, dùng giá hãng đề xuất. Giá cửa hàng, lãi suất và phí của gói vay thật có thể khác.
 
 Nhập giá xe, mức trả trước và lần lượt 12, 24 tháng vào [công cụ tính trả góp xe máy](/tra-gop-xe-may) để thấy tiền góp, tổng lãi và lãi suất thật của từng kỳ hạn. Muốn biết thêm tiền xăng mỗi tháng theo quãng đường bạn đi, dùng [công cụ tính chi phí nuôi xe](/chi-phi-nuoi-xe).

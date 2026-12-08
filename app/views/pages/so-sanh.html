@@ -49,10 +49,11 @@
       <p data-r="warn-text">{{result.warn}}</p>
     </div>
     <div class="result__note ss-notes">
-      <p><b>Nguồn thông số:</b> {{#result.sources}}<span data-r="src">{{name}}: <a href="{{url}}" rel="noopener" target="_blank">{{label}}</a>, tra {{date}}{{#note}} ({{note}}){{/note}}.</span> {{/result.sources}}Thông số theo phiên bản trên trang hãng; phiên bản khác có thể khác (nhất là phanh ABS).</p>
+      <p>Thông số theo phiên bản trên trang hãng; phiên bản khác có thể khác (nhất là phanh ABS).</p>
       <p><b>Giá lăn bánh ước tính</b> = giá đề xuất thấp nhất + thuế phí nhà nước khi đăng ký lần đầu. <b>Chưa gồm chênh lệch giá đại lý</b> (thường cao hơn giá đề xuất, nhất là xe hot).</p>
-      <ul>{{#feeRules}}<li>{{label}}: {{rule}} Nguồn: <a href="{{url}}" rel="noopener" target="_blank">{{src}}</a>, tra {{date}}.</li>{{/feeRules}}</ul>
+      <ul>{{#feeRules}}<li>{{label}}: {{rule}}</li>{{/feeRules}}</ul>
       <p><b>Tiền xăng:</b> 26 ngày/tháng, mức ăn xăng hãng công bố, giá xăng {{fuelPrice}}/lít ({{fuelNote}}). Chưa gồm nhớt, bảo dưỡng.</p>
+      <details class="tk-note"><summary>Nguồn</summary><p>{{#result.sources}}<span data-r="src">{{name}}: <a href="{{url}}" rel="noopener" target="_blank">{{label}}</a>, tra {{date}}{{#note}} ({{note}}){{/note}}.</span> {{/result.sources}}</p><ul>{{#feeRules}}<li>{{label}}: <a href="{{url}}" rel="noopener" target="_blank">{{src}}</a>, tra {{date}}.</li>{{/feeRules}}</ul></details>
     </div>
     <div class="btn-row">
       <a class="btn btn--primary" href="{{result.costLink}}" data-r="cost-link">Tính thêm gửi xe, nhớt, bảo dưỡng →</a>

@@ -46,7 +46,7 @@
         <table class="table cp-table" id="cp-table">
           <thead><tr><th scope="col">Khoản</th>{{#table.head}}<th scope="col" class="is-num cp-col{{#best}} is-best{{/best}}">{{name}}<span class="cp-tag">{{tag}}</span></th>{{/table.head}}</tr></thead>
           <tbody>{{#table.rows}}<tr class="cp-row--{{key}}{{#total}} cp-total{{/total}}{{#muted}} cp-muted{{/muted}}"><th scope="row">{{label}}</th>{{#cells}}<td class="is-num{{#best}} is-best{{/best}}"><span class="cp-v">{{text}}</span>{{#share}}<span class="cp-bar"><span style="width: {{share}}"></span></span>{{/share}}</td>{{/cells}}</tr>{{/table.rows}}</tbody>
-          <caption>Xăng = km/tháng × L/100 km ÷ 100 × giá xăng. Mức ăn xăng: số hãng công bố, tra {{sourceDate}}; thực tế thường khác.{{#fuelExample}} Giá xăng mặc định là số ví dụ, hãy sửa theo giá gần bạn.{{/fuelExample}}{{^fuelExample}} Giá xăng mặc định: {{fuelNote}}.{{/fuelExample}} Không tính tiền mua xe, lăn bánh.</caption>
+          <caption>Xăng = km/tháng × L/100 km ÷ 100 × giá xăng. Mức ăn xăng: số hãng công bố; thực tế thường khác.{{#fuelExample}} Giá xăng mặc định là số ví dụ, hãy sửa theo giá gần bạn.{{/fuelExample}}{{^fuelExample}} Giá xăng mặc định: {{fuelNote}}.{{/fuelExample}} Không tính tiền mua xe, lăn bánh.</caption>
         </table>
       </div>
       <div class="alert alert--warning" data-r="warn" hidden>

@@ -66,7 +66,7 @@ Lấy Hà Nội làm ví dụ, theo quyết định của UBND thành phố có 
 - Gửi theo tháng ở các phố hạn chế thuộc khu vực đô thị lõi: **{{sl.gui-xe-thang-hn-loi}}**.
 - Gửi theo lượt cả ngày và đêm: {{sl.gui-xe-luot-hn}}.
 
-Mức này không áp dụng cho bãi tư nhân, tầng hầm chung cư hay trung tâm thương mại; những nơi đó tự niêm yết giá. Số liệu tra ngày {{sl.gui-xe-thang-hn.ngay}}. Ở tỉnh, thành khác, hãy hỏi giá tháng tại bãi bạn định gửi.
+Mức này không áp dụng cho bãi tư nhân, tầng hầm chung cư hay trung tâm thương mại; những nơi đó tự niêm yết giá. Ở tỉnh, thành khác, hãy hỏi giá tháng tại bãi bạn định gửi.
 
 ## Bảo hiểm bắt buộc: nhỏ nhưng không được thiếu
 

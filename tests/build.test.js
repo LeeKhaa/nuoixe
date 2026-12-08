@@ -41,7 +41,7 @@ test('trang chủ có tiêu đề, mô tả, canonical, ngôn ngữ vi', () => {
   assert.equal((html.match(/<h1[ >]/g) || []).length, 1, 'đúng 1 thẻ h1');
 });
 
-test('trang chủ: giá xăng kỳ này, thuế phí khi mua xe, mốc quy định có nguồn', async () => {
+test('trang chủ: giá xăng kỳ này, thuế phí khi mua xe, mốc quy định (dữ liệu có nguồn, trang không ghi chú nguồn)', async () => {
   const html = read('/index.html');
   const moc = await import('../app/models/moc.model.js');
   const fees = JSON.parse(fs.readFileSync(new URL('../data/phi-lan-banh.json', import.meta.url), 'utf8'));
@@ -53,9 +53,10 @@ test('trang chủ: giá xăng kỳ này, thuế phí khi mua xe, mốc quy đị
   assert.deepEqual(moc.validate(), []);
   for (const m of moc.list('2026-12-06')) {
     assert.ok(html.includes(m.title), m.title);
-    for (const src of m.sources) assert.ok(html.includes(`href="${src.url}"`), src.url);
+    assert.ok(m.sources.length > 0, `${m.title}: dữ liệu vẫn có nguồn`);
   }
   assert.doesNotMatch(html, /Ăn xăng ít nhất|Bài mới|car-row/);
+  assert.doesNotMatch(html, /Nguồn: |lấy từ trang chính thức/);
 });
 
 test('mốc quy định: thiếu nguồn hoặc chưa duyệt thì báo lỗi; trạng thái theo ngày', async () => {
@@ -161,7 +162,7 @@ test('trang trả góp: bảng nhập các gói (mỗi gói 1 cột), bảng so 
   assert.match(html, /Gói A rẻ nhất cả kỳ\./);
   assert.match(html, /quảng cáo 0% nhưng lãi suất thật/);
   assert.match(html, /Bảo hiểm khoản vay 1\.998\.150/);
-  assert.match(html, /Số tham khảo, hợp đồng thật có thể khác/);
+  assert.match(html, /Hợp đồng thật có thể khác/);
   assert.match(html, /data-schedule="1"/);
   const json = JSON.parse(html.match(/<script type="application\/json" id="tragop-data">(.*?)<\/script>/s)[1]);
   assert.equal(json.prices['air-blade-160.0'], 57090000);

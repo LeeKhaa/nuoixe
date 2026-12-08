@@ -184,7 +184,7 @@ export const CAR_KEYS = {
 };
 export const GENERAL_KEYS = {
   'phi.bao-hiem': 'bảo hiểm TNDS bắt buộc xe máy trên 50 cc, 1 năm, gồm VAT (Nghị định 67/2023)', 'phi.bao-hiem-thang': 'bảo hiểm đó chia 12 tháng',
-  'xang.gia': 'giá xăng RON 95 site đang dùng (đồng/lít)', 'xang.ghi-chu': 'ghi chú nguồn giá xăng, vd. "giá Petrolimex vùng 1 từ 03/12/2026"; viết trong ngoặc sau {{xang.gia}}', 'ngay-du-lieu': 'ngày tra dữ liệu xe',
+  'xang.gia': 'giá xăng RON 95 site đang dùng (đồng/lít)', 'xang.ghi-chu': 'ghi chú giá xăng, vd. "giá vùng 1 từ 03/12/2026"; viết trong ngoặc sau {{xang.gia}}', 'ngay-du-lieu': 'ngày tra dữ liệu xe',
   'vay.so-vay': 'số vay ví dụ (Air Blade 160, trả trước 30%)', 'phang.tong-lai': 'tổng lãi phẳng 1,5%/tháng 12 tháng của khoản vay ví dụ',
   'giam.tong-lai': 'tổng lãi giảm dần 1,5%/tháng 12 tháng của khoản vay ví dụ', 'phang.lai-that-nam': 'lãi suất thật/năm của lãi phẳng 1,5%/tháng',
   'giam.lai-that-nam': 'lãi suất thật/năm của lãi giảm dần 1,5%/tháng', '0.lai-that-nam': 'lãi suất thật/năm của gói 0% có bảo hiểm 5% + phí thu hộ 15.000 đ/tháng',
