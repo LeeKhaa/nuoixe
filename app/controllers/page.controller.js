@@ -102,9 +102,6 @@ export function home(today = moc.vnToday()) {
       ],
     },
   };
-  // Trang chủ: menu trên bỏ mục đã có ô ở khu Tính nhanh, Công cụ khác (chỉ giữ mục riêng như Mức phạt, Blog)
-  const toolHrefs = new Set(['/chi-phi-nuoi-xe', ...page.data.tools.map((t) => t.href)]);
-  page.data.nav = page.data.nav.filter((n) => !toolHrefs.has(n.href));
   return page;
 }
 

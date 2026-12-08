@@ -1,6 +1,7 @@
 // Thi bằng lái: xe máy A1, A và ô tô hạng B. Mỗi loại có trang tổng quan, thi thử,
 // học theo chương, trang từng câu. Câu hỏi lấy nguyên văn bộ 600 câu của Cục CSGT
 // (xem scripts/nguon/tach-bo-600.py).
+import { site } from '../config.js';
 import DA from '../../data/thi-bang-lai.json' with { type: 'json' };
 import DB from '../../data/thi-bang-lai-b.json' with { type: 'json' };
 import { ruleFor } from '../models/gplx.model.js';
@@ -85,7 +86,7 @@ function makeKind(K) {
       view: 'pages/gplx-hub',
       data: {
         ...meta({
-          title: `Thi bằng lái ${K.name} 2026: thi thử ${total} câu, học theo chương`,
+          title: `Thi bằng lái ${K.name} ${site.year}: thi thử ${total} câu, học theo chương`,
           description: `Thi thử lý thuyết bằng lái ${K.name} như thi thật: đề ${r.now.count} câu, ${r.now.minutes} phút, có câu điểm liệt. Học ${total} câu theo chương, có đáp án và hình minh họa.`,
           path: BASE, current: HOME, crumbs: crumbs(),
         }),

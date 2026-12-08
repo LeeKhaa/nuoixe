@@ -3,10 +3,8 @@
   <h1 class="visually-hidden">Liên hệ</h1>
   <div class="prose">
     <p class="t-body-lg">Thấy số liệu sai, công cụ tính chưa đúng, hay muốn có thêm mẫu xe? Hãy cho chúng tôi biết.</p>
-    {{#issuesUrl}}<p><a class="btn btn--primary" href="{{issuesUrl}}/new" rel="noopener" target="_blank">Báo lỗi hoặc góp ý trên GitHub →</a></p>
-    <p class="muted">Cần tài khoản GitHub (miễn phí). Nội dung bạn gửi ở đó ai cũng xem được, nên đừng ghi thông tin cá nhân.</p>{{/issuesUrl}}
-    {{#contactEmail}}<p>Email: <a href="mailto:{{contactEmail}}">{{contactEmail}}</a></p>{{/contactEmail}}
-    {{^contactEmail}}<p class="muted">Địa chỉ email liên hệ đang được cập nhật.</p>{{/contactEmail}}
+    {{#contactEmail}}<p><a class="btn btn--primary" href="mailto:{{contactEmail}}">Gửi email: {{contactEmail}}</a></p>{{/contactEmail}}
+    {{#issuesUrl}}<p>Hoặc báo công khai trên <a href="{{issuesUrl}}/new" rel="noopener" target="_blank">GitHub</a> (cần tài khoản GitHub miễn phí; nội dung ở đó ai cũng xem được, đừng ghi thông tin cá nhân).</p>{{/issuesUrl}}
     <h2>Khi báo số liệu sai</h2>
     <p>Để sửa nhanh, bạn gửi kèm:</p>
     <ul>

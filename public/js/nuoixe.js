@@ -140,6 +140,17 @@
   setInterval(show, 60000); // qua nửa đêm thì tự đổi ngày
 })();
 
+/* Máy tính: mục "Công cụ" thả xuống (bấm để mở, bấm ra ngoài hoặc Esc để đóng) */
+(function () {
+  var btn = document.querySelector('.site-nav__dd-btn');
+  if (!btn) return;
+  var dd = btn.parentNode;
+  function set(open) { btn.setAttribute('aria-expanded', open ? 'true' : 'false'); }
+  btn.addEventListener('click', function () { set(btn.getAttribute('aria-expanded') !== 'true'); });
+  document.addEventListener('click', function (e) { if (!dd.contains(e.target)) set(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && btn.getAttribute('aria-expanded') === 'true') { set(false); btn.focus(); } });
+})();
+
 /* Menu trên điện thoại: nút ☰ mở/đóng danh sách trang */
 (function () {
   var btn = document.querySelector('.site-header__menu');

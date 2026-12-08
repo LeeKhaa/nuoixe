@@ -18,3 +18,7 @@
 /huong-dan-ai.md
   Content-Type: text/plain; charset=utf-8
   X-Robots-Tag: noindex
+
+# Ảnh (hình câu hỏi thi bằng lái…) ít đổi: trình duyệt giữ 30 ngày
+/img/*
+  Cache-Control: public, max-age=2592000

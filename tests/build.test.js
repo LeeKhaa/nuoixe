@@ -174,7 +174,7 @@ test('trang trả góp: bảng nhập các gói (mỗi gói 1 cột), bảng so 
 
 test('menu và trang chủ dẫn tới trang trả góp', () => {
   assert.match(read('/index.html'), /href="\/tra-gop-xe-may"/);
-  assert.match(read('/chi-phi-nuoi-xe/index.html'), /class="site-nav__link[^"]*" href="\/tra-gop-xe-may"/);
+  assert.match(read('/chi-phi-nuoi-xe/index.html'), /class="site-nav__item" href="\/tra-gop-xe-may"/);
 });
 
 // ---------- GĐ4: trang xe, danh sách, trang chủ ----------
@@ -215,7 +215,7 @@ test('danh sách /xe: đủ xe, link tới từng trang; trang chủ và menu d�
   const html = read('/xe/index.html');
   for (const m of xe.withPage()) assert.match(html, new RegExp(`href="/xe/${m.slug}"`), m.slug);
   assert.match(read('/index.html'), /href="\/xe"/);
-  assert.match(read('/tra-gop-xe-may/index.html'), /class="site-nav__link site-nav__link--tool" href="\/xe"/);
+  assert.match(read('/tra-gop-xe-may/index.html'), /class="site-nav__item" href="\/xe"/);
   assert.ok(!html.includes('Tiền xăng/tháng'), 'bỏ cột tiền xăng');
   assert.match(html, /Giá niêm yết hãng \(tr\)/);
   for (const b of new Set(xe.withPage().map((m) => m.brand))) assert.match(html, new RegExp(`data-brand="${b}">${b} · <span data-n>\\d+</span>`), b);
@@ -380,7 +380,7 @@ test('3 trang công cụ có kết quả dựng sẵn, nguồn; trang chủ và 
   for (const m of ['timxe.model.js', 'khithai.model.js']) assert.ok(fs.existsSync(new URL(`../dist/js/models/${m}`, import.meta.url)));
 });
 
-test('trang giá xăng, xe điện, phí sang tên: kết quả dựng sẵn, có nguồn; trang chủ dẫn tới', () => {
+test('trang giá xăng, xe điện, phí sang tên: kết quả dựng sẵn, có nguồn; trang chủ dẫn tới', async () => {
   const gx = read('/gia-xang/index.html');
   assert.match(gx, /class="gx-chart gx-chart--d"/);
   assert.match(gx, /petrolimex\.com\.vn\/ndi\/thong-cao-bao-chi/);
@@ -401,12 +401,19 @@ test('trang giá xăng, xe điện, phí sang tên: kết quả dựng sẵn, c�
   assert.match(home, /class="site-nav__link" href="\/muc-phat-xe-may"[^>]*>Mức phạt</);
   const homeNav = [...home.matchAll(/class="site-nav__link" href="([^"]+)"/g)].map((m) => m[1]);
   assert.deepEqual(homeNav, ['/thi-bang-lai-xe-may', '/muc-phat-xe-may', '/blog']);
-  // Máy tính: menu mọi trang giống trang chủ (mục công cụ có class --tool, CSS ẩn từ 900px; menu máy tính bảng vẫn có)
+  // Mọi trang: mục "Công cụ" (thả xuống) có đủ công cụ, giống nhau ở trang chủ và trang khác; chân trang có đủ trang
   const blog = read('/blog/index.html');
-  assert.match(blog, /class="site-nav__link site-nav__link--tool" href="\/chi-phi-nuoi-xe"/);
+  const { MENU } = await import('../app/controllers/shared.js');
+  for (const page of [home, blog]) {
+    assert.match(page, /class="site-nav__link site-nav__dd-btn[^"]*" type="button" aria-expanded="false" aria-controls="nav-tools">Công cụ/);
+    for (const l of MENU.flatMap((g) => [...g.links, ...(g.more || [])])) assert.ok(page.includes(`<li><a href="${l.href}">`), `chân trang thiếu ${l.href}`);
+    for (const l of MENU.flatMap((g) => g.links)) assert.ok(page.includes(`class="site-nav__item" href="${l.href}"`), `menu thiếu ${l.href}`);
+  }
   const blogDesk = [...blog.matchAll(/class="site-nav__link" href="([^"]+)"/g)].map((m) => m[1]);
   assert.deepEqual(blogDesk, ['/thi-bang-lai-xe-may', '/muc-phat-xe-may', '/blog']);
-  assert.match(read('/css/components.css'), /@media \(min-width: 900px\) \{ \.site-nav__link--tool \{ display: none; \} \}/);
+  // Điện thoại: tab dưới có Thi bằng; nút ☰ vẫn hiện (đứng cạnh nút trợ lý)
+  assert.match(home, /class="tabbar__link" href="\/thi-bang-lai-xe-may"/);
+  assert.doesNotMatch(read('/css/main.css'), /has-tabbar \.site-header__menu \{ display: none/);
 });
 
 test('giá lăn bánh riêng từng xe: 1 trang cho mỗi xe đang bán, số khớp model, có nguồn và link', async () => {

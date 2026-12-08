@@ -1,5 +1,6 @@
 // 3 công cụ nhỏ: Giá lăn bánh, Tìm xe hợp với bạn, Kiểm định khí thải.
 // Kết quả dựng sẵn bằng model (trang có số ngay cả khi chưa chạy JavaScript); JS trên trang tính lại khi đổi lựa chọn.
+import { site } from '../config.js';
 import { ron95, fuelNote } from '../models/xang.model.js';
 import * as xe from '../models/xe.model.js';
 import { rollOn, plateTier } from '../models/lanbanh.model.js';
@@ -78,7 +79,7 @@ export function giaLanBanhXe(slug) {
     view: 'pages/gia-lan-banh-xe',
     data: {
       ...meta({
-        title: `Giá lăn bánh ${m.fullName} 2026 ở Hà Nội, TP.HCM, tỉnh`,
+        title: `Giá lăn bánh ${m.fullName} ${site.year} ở Hà Nội, TP.HCM, tỉnh`,
         description: `${m.fullName} lăn bánh từ ${formatVND(r1.total)} ở ${kv1} và từ ${formatVND(r2.total)} ở tỉnh khác (bản ${v0.name}, giá đề xuất ${formatVND(v0.price)}). Bảng giá lăn bánh ${vs.length} phiên bản: trước bạ 2%, biển số, bảo hiểm.`,
         path: `/gia-lan-banh/${m.slug}`,
         current: '/gia-lan-banh',

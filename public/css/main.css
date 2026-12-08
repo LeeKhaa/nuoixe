@@ -213,6 +213,7 @@
 .prose h2 { font-size: 22px; line-height: 30px; margin-top: var(--space-5); }
 .prose ul { padding-left: var(--space-5); display: flex; flex-direction: column; gap: var(--space-2); }
 .prose a { color: var(--primary); font-weight: 500; }
+.prose a.btn--primary, .prose a.btn--primary:hover { color: var(--on-primary); } /* chữ trên nút cam không bị đổi thành cam */
 
 /* Chân trang luôn nằm dưới đáy khi trang ít nội dung */
 body { min-height: 100vh; display: flex; flex-direction: column; }
@@ -594,7 +595,9 @@ body.has-result-bar .chat-launcher { bottom: calc(76px + var(--space-3)); }
   .tabbar__link[aria-current="page"] { color: var(--primary); }
   .tabbar__link:active { background: var(--surface); }
   body.has-tabbar { padding-bottom: calc(61px + env(safe-area-inset-bottom)); }
-  body.has-tabbar .site-header__menu { display: none; }
+  /* Nút ☰ đứng cạnh nút trợ lý (góc phải) */
+  body.has-tabbar .site-header__menu { margin-right: 44px; }
+  .site-header .brand { font-size: 19px; white-space: nowrap; }
   body.has-tabbar .result-bar { bottom: calc(61px + env(safe-area-inset-bottom)); padding-bottom: var(--space-3); }
   body.has-tabbar.has-result-bar { padding-bottom: calc(137px + env(safe-area-inset-bottom)); }
 

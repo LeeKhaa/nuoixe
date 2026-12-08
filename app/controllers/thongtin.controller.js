@@ -1,5 +1,6 @@
 // 3 trang: Giá xăng và lịch sử, Xe điện hay xe xăng, Phí sang tên xe cũ.
 // Kết quả dựng sẵn bằng model; JS trên trang tính lại khi đổi lựa chọn.
+import { site } from '../config.js';
 import { ron95, nextAdjustment } from '../models/xang.model.js';
 import * as xe from '../models/xe.model.js';
 import { lineChart } from '../models/bieudo.js';
@@ -169,7 +170,7 @@ export function mucPhat() {
     view: 'pages/muc-phat',
     data: {
       ...meta({
-        title: 'Mức phạt lỗi xe máy 2026: vượt đèn đỏ, nồng độ cồn, mũ bảo hiểm',
+        title: `Mức phạt lỗi xe máy ${site.year}: vượt đèn đỏ, nồng độ cồn, mũ bảo hiểm`,
         description: `${phat.items.length} lỗi xe máy thường gặp: mức phạt tiền, trừ điểm bằng lái, tước bằng theo Nghị định 168/2024/NĐ-CP (đã gồm sửa đổi của Nghị định 238/2026). Mỗi lỗi ghi rõ điều khoản.`,
         path: '/muc-phat-xe-may',
         current: '/muc-phat-xe-may',

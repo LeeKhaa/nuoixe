@@ -8,7 +8,7 @@ export const site = {
   lang: 'vi',
   year: new Date().getFullYear(),
   // Email nhận góp ý / báo số sai. null = chưa có (trang Liên hệ ghi "đang cập nhật").
-  contactEmail: null,
+  contactEmail: 'lienhe@camnangxeviet.com',
   // Nơi báo số sai công khai (cần tài khoản GitHub)
   issuesUrl: 'https://github.com/LeeKhaa/nuoixe/issues',
   // Mã Cloudflare Web Analytics (dashboard → Analytics & Logs → Web Analytics). null = chưa gắn.

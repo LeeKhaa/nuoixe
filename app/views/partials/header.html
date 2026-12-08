@@ -4,7 +4,13 @@
     <time class="site-date" id="site-date" hidden></time>
     {{#nav.length}}
     <nav class="site-nav" id="site-nav" aria-label="Chính">
-      {{#nav}}<a class="site-nav__link{{#tool}} site-nav__link--tool{{/tool}}" href="{{href}}"{{#current}} aria-current="page"{{/current}}>{{label}}</a>{{/nav}}
+      <div class="site-nav__dd">
+        <button class="site-nav__link site-nav__dd-btn{{#menuCurrent}} is-current{{/menuCurrent}}" type="button" aria-expanded="false" aria-controls="nav-tools">Công cụ<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="site-nav__panel" id="nav-tools">
+          {{#menu}}<div class="site-nav__col"><p class="site-nav__h">{{title}}</p>{{#links}}<a class="site-nav__item" href="{{href}}"{{#current}} aria-current="page"{{/current}}>{{label}}</a>{{/links}}</div>{{/menu}}
+        </div>
+      </div>
+      {{#nav}}<a class="site-nav__link" href="{{href}}"{{#current}} aria-current="page"{{/current}}>{{label}}</a>{{/nav}}
     </nav>
     <button class="site-header__menu" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Mở menu">
       <svg class="i-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
