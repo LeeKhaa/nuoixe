@@ -1,6 +1,6 @@
 ---
-date: 2026-12-09
-draft: true
+date: 2026-12-09T16:41
+reviewed: 2026-12-09
 keyword: "winner x hay exciter 155"
 title: "Winner X hay Exciter 155: Xe côn tay nào tốn ít tiền hơn?"
 description: "So sánh winner x hay exciter 155 chi tiết về giá bán, mức tiêu hao nhiên liệu và chi phí trả góp giúp bạn chọn chiếc xe phù hợp ngân sách."
