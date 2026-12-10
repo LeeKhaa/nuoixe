@@ -1,6 +1,6 @@
 ---
-date: 2026-12-10
-draft: true
+date: 2026-12-10T14:43
+reviewed: 2026-12-10
 keyword: "mua xe máy cho sinh viên"
 title: "Kinh nghiệm mua xe máy cho sinh viên tiết kiệm nhất"
 description: "Hướng dẫn mua xe máy cho sinh viên từ việc chọn xe số hay xe ga, tính tiền xăng hàng tháng đến bài toán ngân sách nuôi xe thực tế khi đi học."
