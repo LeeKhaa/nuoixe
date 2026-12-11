@@ -10,7 +10,7 @@ import { fileURLToPath } from 'node:url';
 import { routes, notFound, browserModels } from '../app/routes.js';
 import { render } from '../app/core/render.js';
 import { tokensCss } from './tokens.js';
-import { sitemap, robots } from '../app/controllers/seo.controller.js';
+import { sitemap, robots, adsTxt } from '../app/controllers/seo.controller.js';
 import { rss, aiBrief } from '../app/controllers/blog.controller.js';
 import * as blog from '../app/models/blog.model.js';
 import { checkPost } from '../app/models/blog.check.js';
@@ -49,6 +49,7 @@ export async function build() {
   write(path.join(DIST, '404.html'), render(view, data));
   write(path.join(DIST, 'sitemap.xml'), sitemap(pages));
   write(path.join(DIST, 'robots.txt'), robots());
+  if (adsTxt()) write(path.join(DIST, 'ads.txt'), adsTxt());
   write(path.join(DIST, 'rss.xml'), rss());
   write(path.join(DIST, 'huong-dan-ai.md'), aiBrief());
   versionAssets();

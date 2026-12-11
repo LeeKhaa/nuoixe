@@ -3,7 +3,8 @@
   <h1 class="visually-hidden">Chính sách bảo mật</h1>
   <div class="prose">
     <p class="muted">Có hiệu lực từ {{effective}}.</p>
-    <p class="t-body-lg">Tóm tắt: Cẩm Nang Xe Việt không có tài khoản, không có form thu thông tin, không đặt cookie theo dõi. Số bạn nhập vào công cụ nằm trên máy của bạn. Chỉ khi bạn tự gõ câu hỏi cho trợ lý, câu hỏi đó mới được gửi đi (xem mục <a href="#tro-ly">Trợ lý hỏi đáp</a>).</p>
+    {{^ads}}<p class="t-body-lg">Tóm tắt: Cẩm Nang Xe Việt không có tài khoản, không có form thu thông tin, không đặt cookie theo dõi. Số bạn nhập vào công cụ nằm trên máy của bạn. Chỉ khi bạn tự gõ câu hỏi cho trợ lý, câu hỏi đó mới được gửi đi (xem mục <a href="#tro-ly">Trợ lý hỏi đáp</a>).</p>{{/ads}}
+    {{#ads}}<p class="t-body-lg">Tóm tắt: Cẩm Nang Xe Việt không có tài khoản và không có form thu thông tin. Số bạn nhập vào công cụ nằm trên máy của bạn. Web hiển thị quảng cáo của Google AdSense; Google và đối tác của Google dùng cookie để hiển thị và đo lường quảng cáo (xem mục <a href="#quang-cao">Quảng cáo và cookie</a>). Chỉ khi bạn tự gõ câu hỏi cho trợ lý, câu hỏi đó mới được gửi đi (xem mục <a href="#tro-ly">Trợ lý hỏi đáp</a>).</p>{{/ads}}
 
     <h2>Số bạn nhập vào công cụ</h2>
     <p>Quãng đường, giá xăng, giá xe, lãi suất… được tính ngay trên trình duyệt của bạn, không gửi về máy chủ nào.</p>
@@ -18,7 +19,20 @@
     {{#analytics}}<p>Chúng tôi dùng Cloudflare Web Analytics để đếm lượt xem trang. Công cụ này không dùng cookie và không theo dõi bạn qua các trang web khác.</p>{{/analytics}}
     {{^analytics}}<p>Hiện web chưa gắn công cụ thống kê nào. Nếu gắn, chúng tôi chỉ dùng loại không cookie (Cloudflare Web Analytics) và sẽ cập nhật trang này.</p>{{/analytics}}
     <p>Font chữ được lưu ngay trên web này, không tải từ Google hay bên thứ ba.</p>
+    <h2>Trẻ em</h2>
+    <p>Cẩm Nang Xe Việt dành cho người đọc nói chung và không cố ý thu thập thông tin của trẻ em dưới 16 tuổi.</p>
 
+    {{#ads}}<h2 id="quang-cao">Quảng cáo và cookie</h2>
+    <p>Để duy trì web miễn phí, Cẩm Nang Xe Việt hiển thị quảng cáo của <b>Google AdSense</b>. Quảng cáo luôn tách biệt với nội dung và không ảnh hưởng tới số liệu hay cách tính trong công cụ.</p>
+    <ul>
+      <li>Google, với tư cách nhà cung cấp bên thứ ba, sử dụng <b>cookie</b> (và công nghệ tương tự như mã nhận dạng quảng cáo) để phân phát quảng cáo dựa trên các lần bạn truy cập web này và các web khác trên Internet.</li>
+      <li>Cookie quảng cáo của Google cho phép Google và các đối tác của Google hiển thị quảng cáo cho bạn dựa trên lượt truy cập của bạn tại web này và/hoặc các web khác. Các nhà cung cấp và mạng quảng cáo bên thứ ba khác cũng có thể dùng cookie để phân phát quảng cáo.</li>
+      <li>Bạn có thể tắt quảng cáo được cá nhân hóa trong <a href="https://adssettings.google.com" rel="noopener" target="_blank">Cài đặt quảng cáo của Google</a>, hoặc tắt cookie của nhà cung cấp bên thứ ba dùng cho quảng cáo cá nhân hóa tại <a href="https://www.aboutads.info/choices/" rel="noopener" target="_blank">aboutads.info</a>.</li>
+      <li>Tìm hiểu cách Google dùng dữ liệu khi bạn dùng web và ứng dụng của đối tác: <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">policies.google.com/technologies/partner-sites</a>. Xem thêm <a href="https://policies.google.com/technologies/ads" rel="noopener" target="_blank">cách Google dùng cookie trong quảng cáo</a>.</li>
+      <li>Bạn có thể chặn hoặc xóa cookie trong phần cài đặt của trình duyệt. Web và mọi công cụ tính vẫn dùng được bình thường; bạn vẫn thấy quảng cáo nhưng không được cá nhân hóa.</li>
+      <li>Ở những khu vực luật yêu cầu (ví dụ Liên minh châu Âu, Vương quốc Anh, Thụy Sĩ), web sẽ hỏi bạn đồng ý trước khi dùng cookie quảng cáo.</li>
+    </ul>
+    {{/ads}}
     <h2 id="tro-ly">Trợ lý hỏi đáp</h2>
     <p>Trợ lý chỉ hoạt động khi bạn mở khung chat và gửi câu hỏi. Khi đó:</p>
     <ul>

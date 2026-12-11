@@ -13,3 +13,10 @@ export function sitemap(paths) {
 export function robots() {
   return `User-agent: *\nAllow: /\n\nSitemap: ${site.url}/sitemap.xml\n`;
 }
+
+// ads.txt cho Google AdSense: chỉ tạo khi đã có mã nhà xuất bản (ca-pub-… → pub-…)
+export function adsTxt() {
+  if (!site.adsenseClient) return null;
+  const pub = site.adsenseClient.replace(/^ca-/, '');
+  return `google.com, ${pub}, DIRECT, f08c47fec0942fa0\n`;
+}

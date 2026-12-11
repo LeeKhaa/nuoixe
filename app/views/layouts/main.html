@@ -9,6 +9,8 @@
   {{#noindex}}<meta name="robots" content="noindex">{{/noindex}}
   {{^noindex}}<link rel="canonical" href="{{canonical}}">{{/noindex}}
   {{#site.googleVerification}}<meta name="google-site-verification" content="{{site.googleVerification}}">{{/site.googleVerification}}
+  {{#site.adsenseClient}}<meta name="google-adsense-account" content="{{site.adsenseClient}}">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{site.adsenseClient}}" crossorigin="anonymous"></script>{{/site.adsenseClient}}
   <meta property="og:type" content="{{#ogType}}{{ogType}}{{/ogType}}{{^ogType}}website{{/ogType}}">
   <link rel="alternate" type="application/rss+xml" title="{{site.name}} – Blog" href="/rss.xml">
   <meta property="og:site_name" content="{{site.name}}">
