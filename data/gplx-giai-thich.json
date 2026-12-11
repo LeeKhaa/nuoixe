@@ -862,6 +862,21 @@
   "226": {
    "g": "Trên đường trơn: giữ vững lái, đi theo vệt bánh xe trước, số thấp đi chậm, gài cầu nếu có, giữ đều ga, không đánh lái nhiều, không đánh ngoặt, không phanh gấp. Ý 1 thiếu bước gài cầu và các lưu ý về đánh lái, phanh. Đây là câu điểm liệt."
   },
+  "227": {
+   "g": "Đèn có chữ BRAKE và dấu chấm than trong vòng tròn báo phanh đỗ (phanh tay) đang được kéo. Nếu đã nhả phanh tay mà đèn vẫn sáng thì có thể thiếu dầu phanh, cần dừng xe kiểm tra."
+  },
+  "228": {
+   "g": "Ký hiệu bình dầu có giọt dầu nhỏ xuống báo áp suất dầu bôi trơn động cơ thấp. Gặp đèn này phải dừng xe, tắt máy và kiểm tra dầu ngay, chạy tiếp có thể làm hỏng động cơ."
+  },
+  "229": {
+   "g": "Hình chiếc xe nhìn từ trên xuống có cửa mở ra hai bên báo có cửa xe chưa đóng hoặc đóng chưa chặt. Phải đóng lại cửa trước khi cho xe chạy."
+  },
+  "230": {
+   "g": "Hình người ngồi có dây đai chéo qua người báo người lái hoặc người ngồi ghế trước chưa thắt dây an toàn."
+  },
+  "231": {
+   "g": "Hình cây bơm xăng báo nhiên liệu sắp hết. Cần đổ xăng sớm, chạy cạn bình dễ làm hỏng bơm nhiên liệu."
+  },
   "232": {
    "g": "Xăng sinh học (như E5, E10) và khí sinh học giảm thiểu ô nhiễm môi trường hơn xăng, dầu diesel thông thường. Ý 1 là nhiên liệu truyền thống gây ô nhiễm nhiều hơn."
   },
@@ -1036,6 +1051,21 @@
   "285": {
    "g": "Đèn phanh vừa báo cho xe phía sau biết xe đang giảm tốc để chủ động tránh, vừa giúp định vị xe vào ban đêm với xe phía sau. Cả hai ý đều đúng."
   },
+  "286": {
+   "g": "Hình nhiệt kế nằm trên các đường gợn sóng báo nhiệt độ nước làm mát động cơ vượt ngưỡng. Nên dừng xe ở chỗ an toàn, tắt máy chờ nguội, không mở nắp két nước khi đang nóng."
+  },
+  "287": {
+   "g": "Hình khối động cơ màu vàng là đèn \"Check Engine\": báo cần kiểm tra động cơ (hệ thống điều khiển động cơ có lỗi). Nên đưa xe đi kiểm tra sớm."
+  },
+  "288": {
+   "g": "Hình mặt cắt chiếc lốp có dấu chấm than ở giữa báo áp suất lốp không đủ. Cần kiểm tra và bơm lốp đúng áp suất."
+  },
+  "289": {
+   "g": "Đèn có chữ ABS trong vòng tròn báo hệ thống chống bó cứng phanh bị lỗi. Phanh thường vẫn dùng được nhưng khi phanh gấp bánh xe có thể bị bó cứng, cần đưa xe đi kiểm tra."
+  },
+  "290": {
+   "g": "Xe số tự động dùng chìa khóa thông minh (nút Start/Stop) phải đạp hết hành trình bàn đạp phanh rồi mới bấm nút khởi động. Đây là cơ chế an toàn để xe không chồm đi khi nổ máy."
+  },
   "291": {
    "g": "Ắc quy tích trữ điện năng và cung cấp điện cho các phụ tải như máy khởi động, đèn, còi khi động cơ chưa chạy hoặc máy phát chưa đủ điện. Các ý còn lại là công dụng của hệ thống hỗ trợ phanh khẩn cấp, cân bằng điện tử và hỗ trợ khởi hành ngang dốc."
   },
@@ -1047,6 +1077,28 @@
   },
   "294": {
    "g": "Túi khí giảm va đập của các bộ phận cơ thể quan trọng (đầu, ngực) vào vật trong xe, và hấp thụ một phần lực va đập. Giữ người trên ghế là việc của dây đai (ý 1), nên chọn ý 2 và ý 3. Túi khí chỉ phát huy tác dụng khi có thắt dây đai."
+  },
+  "295": {
+   "g": "Hình vô lăng kèm dấu chấm than báo hệ thống lái (thường là trợ lực lái) gặp sự cố. Vô lăng có thể nặng hẳn, cần giảm tốc và đưa xe đi kiểm tra."
+  },
+  "296": {
+   "g": "Thiết bị trong hình là con đội (kích) dùng để nâng xe lên, ví dụ khi thay lốp. Dụng cụ vặn ốc bánh xe là cờ lê tháo bánh, không phải thiết bị này."
+  },
+  "297": {
+   "g": "Dụng cụ hình búa nhỏ màu đỏ có đầu nhọn là búa thoát hiểm, dùng để phá cửa kính xe trong trường hợp khẩn cấp như xe rơi xuống nước hay bị cháy, kẹt cửa."
+  },
+  "298": {
+   "g": "Thiết bị trong hình là bình chữa cháy, dùng để dập lửa khi xảy ra hỏa hoạn trên xe."
+  },
+  "299": {
+   "g": "Nút có hình tam giác đỏ là đèn cảnh báo nguy hiểm (đèn khẩn cấp): bấm vào thì tất cả đèn xi-nhan cùng nháy, báo cho xe khác biết xe mình đang gặp tình huống nguy hiểm."
+  },
+  "300": {
+   "g": "Biểu tượng chữ ECO sáng trên đồng hồ báo chế độ lái tiết kiệm nhiên liệu đang bật."
+  },
+  "301": {
+   "g": "Biển 1 (hình ô tô con bị gạch) là biển cấm ô tô: cấm mọi xe cơ giới, trừ mô tô hai bánh, xe gắn máy và xe ưu tiên. Biển 2 chỉ cấm ô tô khách và ô tô tải, biển 3 cấm ô tô kéo rơ moóc.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
   },
   "303": {
    "g": "Biển 1 cấm xe mô tô, biển 2 cấm ô tô tải, biển 3 cấm máy kéo. Biển cấm ô tô tải cũng có hiệu lực cấm máy kéo, nên cả biển 2 và biển 3 đều cấm máy kéo. Biển cấm mô tô không áp dụng cho máy kéo.",
@@ -1068,6 +1120,26 @@
    "g": "Biển 1 cấm xe mô tô nên mô tô không được vào. Biển 2 cấm ô tô, biển 3 cấm ô tô tải, không cấm mô tô, nên mô tô được đi vào khi gặp biển 2 và biển 3.",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
   },
+  "308": {
+   "g": "Biển 1 là hết cấm vượt, biển 3 chỉ cấm ô tô tải vượt, nên ô tô con được vượt khi gặp hai biển này. Biển 2 (hai xe con) là cấm vượt, áp dụng cho mọi xe cơ giới.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "309": {
+   "g": "Biển 2 (hai ô tô con cạnh nhau, một xe màu đỏ) là \"Cấm vượt\": mọi xe cơ giới không được vượt. Biển 1 là hết cấm vượt, biển 3 chỉ cấm xe tải vượt.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "310": {
+   "g": "Biển 2 cấm mọi xe cơ giới vượt, nên cấm luôn ô tô tải. Biển 3 (xe tải màu đỏ cạnh xe con) cấm riêng ô tô tải vượt. Biển 1 là hết cấm vượt.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "311": {
+   "g": "Cả hai biển đều cấm xe tải vượt: biển 1 cấm mọi xe cơ giới vượt, biển 2 cấm riêng ô tô tải vượt.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "312": {
+   "g": "Biển 2 chỉ cấm ô tô tải vượt nên ô tô con vẫn được vượt. Biển 1 cấm vượt áp dụng cho mọi xe cơ giới, kể cả xe con.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
   "313": {
    "g": "Biển 2 có mũi tên quay đầu bị gạch chéo là biển cấm quay đầu xe. Biển 1 là cấm rẽ trái; biển cấm rẽ trái không cấm quay đầu.",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
@@ -1080,12 +1152,28 @@
    "g": "Biển 1 cấm rẽ trái. Biển 2 chỉ cấm quay đầu nên xe vẫn được rẽ trái. Mẹo: biển cấm quay đầu không cấm rẽ trái, và biển cấm rẽ trái không cấm quay đầu.",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
   },
+  "316": {
+   "g": "Cả hai biển đều cấm ô tô rẽ trái: biển 1 cấm mọi xe rẽ trái, biển 2 (có hình ô tô) cấm ô tô rẽ trái và quay đầu.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
   "317": {
    "g": "Biển 1 cấm rẽ phải, biển 2 cấm rẽ phải và quay đầu, đều áp dụng cho mọi phương tiện. Biển 3 có hình ô tô nên chỉ cấm ô tô, các xe khác vẫn được rẽ phải. Chọn biển 1 và biển 2.",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
   },
   "318": {
    "g": "Biển 1 cấm rẽ trái, biển 2 cấm rẽ trái và quay đầu, đều áp dụng cho mọi phương tiện. Biển 3 có hình ô tô nên chỉ cấm ô tô. Chọn biển 1 và biển 2.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "319": {
+   "g": "Biển 1 có mũi tên quay đầu kèm hình ô tô, chỉ cấm ô tô quay đầu, các xe khác vẫn được. Biển 2 cấm ô tô rẽ trái và quay đầu, biển 3 cấm ô tô rẽ phải và quay đầu, đều cấm thêm hướng khác.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "320": {
+   "g": "Biển 2 có mũi tên rẽ trái, mũi tên quay đầu và hình ô tô: cấm ô tô rẽ trái và quay đầu. Biển 1 chỉ cấm ô tô quay đầu, biển 3 cấm ô tô rẽ phải và quay đầu.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "321": {
+   "g": "Biển 2 có chữ TAXI trên hình xe là cấm xe taxi, các xe khác vẫn được đi. Biển 1 là cấm ô tô nói chung.",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
   },
   "322": {
@@ -1108,6 +1196,14 @@
    "g": "Biển 1 \"Đường cấm\" cấm mọi phương tiện (trừ xe ưu tiên). Biển 2 \"Cấm đi ngược chiều\" cấm xe đi vào theo chiều đặt biển. Biển 3 chỉ cấm đỗ xe, vẫn được đi vào. Chọn biển 1 và biển 2.",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
   },
+  "327": {
+   "g": "Biển 1 cấm đỗ xe mọi ngày, biển 3 (hai vạch trắng) cấm đỗ vào ngày chẵn, nên ngày chẵn không được đỗ khi gặp hai biển này. Mẹo: một vạch là ngày lẻ, hai vạch là ngày chẵn.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "328": {
+   "g": "Biển 1 cấm đỗ xe mọi ngày, biển 2 (một vạch trắng) cấm đỗ vào ngày lẻ. Biển 3 (hai vạch) chỉ cấm ngày chẵn.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
   "329": {
    "g": "Biển 2 (STOP) bắt buộc mọi xe dừng lại, kể cả xe ưu tiên, rồi mới được đi tiếp. Biển \"Đường cấm\" và \"Cấm đi ngược chiều\" thì xe ưu tiên đang làm nhiệm vụ vẫn được đi.",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
@@ -1116,8 +1212,60 @@
    "g": "Biển 1 (tròn viền đỏ, nền trắng, không có hình) là \"Đường cấm\": cấm mọi xe cơ giới và thô sơ, trừ xe ưu tiên. Biển 2 là biển dừng lại (STOP).",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
   },
+  "331": {
+   "g": "Biển 3 (hình xe chở thùng hàng màu cam) là \"Cấm xe chở hàng nguy hiểm\". Biển 1 cấm ô tô tải, biển 2 cấm ô tô tải có khối lượng chuyên chở vượt trị số ghi trên biển.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "332": {
+   "g": "Biển 3 (xích lô đạp bị gạch) cấm xe xích lô. Biển 1 và biển 2 cấm các loại xe ba bánh có động cơ, không cấm xích lô đạp, nên xích lô được đi vào.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "333": {
+   "g": "Biển 1 và biển 2 cấm các loại xe ba bánh có động cơ như xe lam, xích lô máy. Biển 3 chỉ cấm xích lô đạp, nên xe lam, xích lô máy được đi vào.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "334": {
+   "g": "Biển có hình xe ngựa kéo bị gạch là cấm súc vật vận tải: cấm súc vật chở hàng hóa hoặc hành khách đi qua, dù kéo xe hay chở trên lưng.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
   "335": {
    "g": "Biển có chữ \"ĐÊM\", số 70 và biển phụ 22:00 - 5:00 là tốc độ tối đa cho phép về ban đêm: từ 22 giờ đến 5 giờ không được chạy quá 70 km/h. Viền đỏ là biển cấm, nên đây là tốc độ tối đa chứ không phải tối thiểu.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "336": {
+   "g": "Biển hạn chế chiều cao, tải trọng là giới hạn vật lý của cầu, hầm, đường. Xe ưu tiên có chiều cao hoặc tải trọng vượt trị số trên biển cũng không được đi qua, vì có thể gây sập cầu, va hầm.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "337": {
+   "g": "Biển 1 (số 3,5 m kẹp giữa hai mũi tam giác trên dưới) là hạn chế chiều cao của xe và hàng. Biển 2 là tải trọng trục, biển 3 là tải trọng toàn bộ xe.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "338": {
+   "g": "Biển 2 (7 t, có hình trục xe bên dưới) là hạn chế tải trọng trên trục xe: chỉ xe có tải trọng mỗi trục từ 7 tấn trở xuống được đi qua.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "339": {
+   "g": "Biển 3 (10 t, không có hình trục) là hạn chế tải trọng toàn bộ: cấm xe có tải trọng toàn bộ (xe cộng hàng) trên 10 tấn đi qua. Có hình trục xe bên dưới mới là tải trọng trục.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "340": {
+   "g": "Biển 1 cấm xe kéo rơ moóc (gồm cả máy kéo kéo rơ moóc), biển 2 cấm máy kéo. Vì vậy cả hai biển đều cấm máy kéo kéo theo rơ moóc.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "341": {
+   "g": "Biển 1 chỉ cấm xe kéo rơ moóc. Ô tô tải không kéo moóc vẫn được đi vào.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "342": {
+   "g": "Biển 1 cấm xe kéo rơ moóc, biển 2 cấm máy kéo, nên không áp dụng cho ô tô tải không kéo moóc. Biển 3 cấm ô tô, áp dụng cho cả ô tô tải.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "343": {
+   "g": "Biển 2 cấm máy kéo. Biển 3 cấm ô tô tải, và theo quy chuẩn biển này cũng cấm máy kéo, xe máy chuyên dùng. Biển 1 chỉ cấm xe kéo rơ moóc. Chọn biển 2 và biển 3.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "344": {
+   "g": "Biển cấm ô tô và mô tô kèm biển phụ mũi tên trái phải cấm các xe này rẽ trái và rẽ phải. Mô tô ba bánh chở hàng thuộc nhóm mô tô nên không được rẽ.",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
   },
   "345": {
@@ -1148,20 +1296,59 @@
    "g": "Biển \"Đường cấm\" kèm biển phụ hình phương tiện nghĩa là cấm chính loại xe vẽ trên biển phụ đi vào. Không hiểu ngược thành \"cấm tất cả trừ loại xe ở biển phụ\".",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
   },
+  "352": {
+   "g": "Biển phụ \"800m\" có hai mũi tên dọc cho biết chiều dài đoạn đường phải giữ cự ly tối thiểu 8 m giữa hai xe. Biển phụ không có mũi tên (biển 2) là khoảng cách từ nơi đặt biển đến đoạn có hiệu lực.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "353": {
+   "g": "Biển 2 có biển phụ \"200m\" không kèm mũi tên: khoảng cách thực tế từ nơi đặt biển đến nơi bắt đầu phải giữ cự ly tối thiểu. Biển phụ có hai mũi tên dọc là chiều dài đoạn đường có hiệu lực.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
   "354": {
    "g": "Biển nền xanh có dấu X đỏ là cấm dừng và đỗ xe. Biển phụ mũi tên chỉ sang phải cho biết lệnh cấm có hiệu lực theo hướng bên phải. Biển một vạch chéo đỏ mới là chỉ cấm đỗ.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "355": {
+   "g": "Biển nền xanh có dấu X đỏ là cấm dừng và đỗ xe. Biển phụ mũi tên chỉ sang phải nên theo hướng bên phải không được dừng và đỗ xe.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "356": {
+   "g": "Biển có hình xe tải kéo moóc và \"14 m\" là hạn chế chiều dài xe ô tô, máy kéo kéo moóc hoặc sơ mi rơ moóc. Xe có chiều dài toàn bộ (cả xe, moóc và hàng) lớn hơn 14 m không được đi vào.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "357": {
+   "g": "Hàng nhô ra trước và sau thùng xe, mỗi phía quá 10% chiều dài thân xe, là vượt giới hạn xếp hàng cho phép. Dù tổng chiều dài nhỏ hơn trị số trên biển, xe vẫn không được đi vào vì đang chở hàng sai quy định."
+  },
+  "358": {
+   "g": "Biển có hình xe khách bị gạch là cấm ô tô khách. Xe buýt có biển cấm riêng.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "359": {
+   "g": "Biển có số 3,2 m kẹp giữa hai mũi tam giác hai bên trái phải là hạn chế chiều ngang của xe và hàng. Nếu hai mũi tam giác nằm trên dưới thì là hạn chế chiều cao.",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
   },
   "360": {
    "g": "Biển 1 có chữ \"ĐÊM\" và khung giờ 22:00 - 5:00 là tốc độ tối đa cho phép về ban đêm. Biển 2 là tốc độ tối đa thông thường (50 km/h), áp dụng cả ngày.",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
   },
+  "361": {
+   "g": "Biển 1 (nền xanh, hình nhà cửa) báo bắt đầu khu đông dân cư: từ đây phải theo quy định đi đường trong khu dân cư (tốc độ, còi...). Biển 2 có vạch đỏ chéo là hết khu đông dân cư.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
   "362": {
    "g": "Biển 2 (tròn viền đỏ, số 50) là tốc độ tối đa: không vượt quá trị số ghi trên biển. Biển 1 (tròn nền xanh, số 60) là tốc độ tối thiểu: không được chạy chậm hơn. Mẹo: viền đỏ là cấm, nên là giới hạn trên.",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
   },
+  "363": {
+   "g": "Biển 2 (nền xanh lá, hình đường cao tốc bị gạch đỏ) là kết thúc đường cao tốc. Biển 1 là hết đường ưu tiên, biển 3 là hết đường dành cho ô tô.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
   "364": {
    "g": "Biển tròn viền đỏ có số 50 là biển hạn chế tốc độ tối đa: xe cơ giới không được chạy quá 50 km/h. Biển tốc độ tối thiểu có nền xanh.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "365": {
+   "g": "Biển 2 (nền xanh lá, có tốc độ tối đa 120 và tối thiểu 60, mũi tên chỉ làn) chỉ dẫn bắt đầu đường cao tốc phân làn có tốc độ khác nhau. Biển 1 là tam giác cảnh báo, không phải biển chỉ dẫn.",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
   },
   "366": {
@@ -1212,6 +1399,14 @@
    "g": "Biển hình chữ X màu trắng viền đỏ đặt ở nơi đường sắt giao vuông góc với đường bộ không có rào chắn. Biển chữ X đơn dùng cho một đường sắt, biển có thêm chữ V bên dưới dùng khi có từ hai đường sắt trở lên.",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
   },
+  "378": {
+   "g": "Biển 1 và biển 2 (hình chữ X) đặt tại nơi đường sắt giao vuông góc với đường bộ: chữ X đơn cho một đường sắt, có thêm chữ V bên dưới khi có từ hai đường sắt trở lên. Biển 3 là cột vạch đỏ báo khoảng cách đến chỗ giao.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "379": {
+   "g": "Các biển chữ nhật có vạch đỏ chéo (1, 2, 3 vạch) đặt trước vị trí đường sắt giao không vuông góc với đường bộ, không có người gác, không có rào chắn. Số vạch giảm dần khi càng đến gần chỗ giao.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
   "380": {
    "g": "Biển 3 (hình thoi vàng có vạch đen chéo) là \"Hết đoạn đường ưu tiên\". Biển 1 là giao nhau với đường không ưu tiên, biển 2 là giao nhau với đường ưu tiên.",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
@@ -1224,12 +1419,28 @@
    "g": "Biển 1 (tam giác, vạch dọc đậm cắt vạch ngang mảnh) là \"Giao nhau với đường không ưu tiên\": mình đang đi trên đường ưu tiên. Biển 2 là giao nhau với đường ưu tiên, biển 3 là đường ưu tiên.",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
   },
+  "383": {
+   "g": "Biển 2 (tam giác ngược) là \"Giao nhau với đường ưu tiên\": phải nhường đường. Biển 1 là giao nhau với đường không ưu tiên, biển 3 là đường ưu tiên.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "384": {
+   "g": "Biển 1 (đường thu hẹp cả hai bên) và biển 2 (thu hẹp một bên) đều là biển \"Đường bị thu hẹp\". Biển 3 có hình khác, không phải biển đường bị hẹp.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "385": {
+   "g": "Biển 2 và biển 3 báo đường bị hẹp về một phía (trái hoặc phải): phải giảm tốc, chú ý xe ngược chiều, xe đi ở phía bị hẹp phải nhường đường. Biển 1 là kết thúc đường đôi.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
   "386": {
    "g": "Biển 3 (tam giác ngược, đỉnh hướng xuống) là \"Giao nhau với đường ưu tiên\": phải nhường đường cho xe trên đường ưu tiên. Biển 1 là giao nhau cùng cấp, biển 2 là giao nhau với đường không ưu tiên.",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
   },
   "387": {
    "g": "Biển 1 (tam giác có dấu cộng, hai nét dày bằng nhau) là \"Đường giao nhau\" của các tuyến cùng cấp. Biển 2 là giao nhau với đường không ưu tiên, biển 3 là giao nhau với đường ưu tiên.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "388": {
+   "g": "Biển 2 (tam giác, đường chính đậm cắt đường nhánh mảnh) là \"Giao nhau với đường không ưu tiên\". Biển 1 là giao nhau cùng cấp, biển 3 là giao nhau với đường ưu tiên.",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
   },
   "389": {
@@ -1244,6 +1455,10 @@
    "g": "Biển 3 (vuông nền xanh, mũi tên trắng hướng lên lớn hơn) là \"Được ưu tiên qua đường hẹp\": xe ngược chiều phải nhường mình. Biển 2 viền đỏ là phải nhường xe ngược chiều.",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
   },
+  "392": {
+   "g": "Biển 2 (hai mũi tên tách ra hai bên dải phân cách) báo sắp vào \"Đường đôi\". Biển 1 là được ưu tiên qua đường hẹp, biển 3 là kết thúc đường đôi.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
   "393": {
    "g": "Biển 3 (tam giác, hai mũi tên tách ra hai bên dải phân cách) báo sắp vào \"Đường đôi\". Biển 1 là đường hai chiều, biển 2 là giao nhau với đường hai chiều.",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
@@ -1256,6 +1471,10 @@
    "g": "Biển 1 (hai mũi tên nằm ngang, ngược chiều) là \"Giao nhau với đường hai chiều\". Biển 2 là đường đôi, biển 3 là đường giao nhau cùng cấp. Mẹo: mũi tên dọc là đường hai chiều, mũi tên ngang là giao nhau với đường hai chiều.",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
   },
+  "396": {
+   "g": "Biển 2 (tam giác, hai mũi tên dọc ngược chiều) là \"Đường hai chiều\". Biển 1 là đường giao nhau, biển 3 là kết thúc đường đôi.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
   "397": {
    "g": "Biển 2 (hai mũi tên nằm ngang, ngược chiều) là \"Giao nhau với đường hai chiều\". Biển 1 (mũi tên dọc) là đường hai chiều, biển 3 là đường giao nhau.",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
@@ -1264,12 +1483,52 @@
    "g": "Biển 2 và biển 3 là \"Chú ý chướng ngại vật\": biển 2 chỉ vòng tránh cả hai bên, biển 3 chỉ vòng tránh một bên. Biển 1 là kết thúc đường đôi.",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
   },
+  "399": {
+   "g": "Biển 2 (nền xanh, nhánh rẽ tới khối sọc đỏ trắng, ghi 2 km) chỉ dẫn vị trí và khoảng cách đến làn cứu nạn (làn thoát xe khẩn cấp). Biển 1 nền vàng là sơ đồ đường vòng tránh.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
   "400": {
    "g": "Biển 2 (hình miệng hầm có vòm tròn) là \"Đường hầm\". Biển 1 (vòm nhọn) là cửa chui, biển 3 là cầu vồng.",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
   },
   "401": {
    "g": "Biển 2 (hai đường cong thắt lại ở giữa, như lòng cầu bị bóp hẹp) là \"Cầu hẹp\". Hai biển còn lại cũng là biển cảnh báo về cầu nhưng không phải cầu hẹp.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "402": {
+   "g": "Biển 3 (hình nhịp cầu bị nâng lên) là \"Cầu quay - cầu cất\". Biển 1 là cầu tạm, biển 2 là cầu hẹp.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "403": {
+   "g": "Biển 1 (xe lao từ mép kè xuống nước, nhìn từ phía sau) là \"Kè, vực sâu phía trước\". Biển 2 và 3 là kè, vực sâu bên đường phía phải và phía trái.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "404": {
+   "g": "Biển 3 là \"Kè, vực sâu bên đường phía bên trái\", biển 2 là phía bên phải, biển 1 là kè, vực sâu phía trước. Cần nhìn phía có mép kè và nước trên biển.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "405": {
+   "g": "Biển 2 là \"Kè, vực sâu bên đường phía bên phải\". Biển 3 là phía bên trái, biển 1 là phía trước.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "406": {
+   "g": "Biển 2 (xe để lại vệt bánh ngoằn ngoèo) là \"Đường trơn\". Biển 1 là chỗ ngoặt có nguy cơ lật xe, biển 3 là bến phà.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "407": {
+   "g": "Biển 2 (xe nghiêng vì bánh rơi xuống mép đường thấp hơn) là \"Lề đường nguy hiểm\". Biển 1 là kè, vực sâu, biển 3 là chỗ ngoặt có nguy cơ lật xe.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "408": {
+   "g": "Biển 1 (người cầm xẻng làm việc) báo sắp đến đoạn đường đang thi công. Biển 2 là đá lở, biển 3 là đá văng.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "409": {
+   "g": "Biển 2 (hai xe va nhau, có dấu chấm than) cảnh báo đoạn đường hay xảy ra tai nạn. Biển 1 là đoạn đường hay ùn tắc, biển 3 là chỗ ngoặt có nguy cơ lật xe.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "410": {
+   "g": "Biển 2 (ba xe nối đuôi nhau) báo đoạn đường hay xảy ra ùn tắc giao thông. Biển 1 là đường hầm, biển 3 là đoạn đường hay xảy ra tai nạn.",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
   },
   "411": {
@@ -1284,20 +1543,68 @@
    "g": "Biển 2 (hai em nhỏ) báo gần đến đoạn đường thường có trẻ em đi ngang qua, như gần trường học. Biển 1 là người đi bộ cắt ngang, biển 3 là người đi xe đạp cắt ngang.",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
   },
+  "414": {
+   "g": "Biển 1 (ống gió thổi ngang) cảnh báo đoạn đường có gió ngang mạnh, phải điều chỉnh tốc độ phù hợp để không bị lật xe. Biển 2 là chỗ ngoặt có nguy cơ lật xe.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
   "415": {
    "g": "Biển 1 là \"Dốc xuống nguy hiểm\", biển 2 là \"Dốc lên nguy hiểm\". Con số phần trăm trên biển cho biết độ dốc.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "416": {
+   "g": "Biển 2 là \"Dốc lên nguy hiểm\", biển 1 là \"Dốc xuống nguy hiểm\". Con số phần trăm cho biết độ dốc.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "417": {
+   "g": "Biển có hình xe nghiêng đổ kèm mũi tên vòng là chỗ ngoặt nguy hiểm có nguy cơ lật xe. Biển này cảnh báo nguy cơ lật xe về bên phải khi đường cong vòng sang trái, phải giảm tốc trước khi vào cua.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "418": {
+   "g": "Biển có hình ô tô trên thuyền và sóng nước báo trước sắp đến bến phà.",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
   },
   "419": {
    "g": "Biển có hai gồ nhô lên là \"Đường có ổ gà, lồi lõm\". Biển báo gồ giảm tốc có hình khác, nên đừng nhầm.",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
   },
+  "420": {
+   "g": "Biển có một gồ nhô lên là \"Đường có gồ giảm tốc\" phía trước. Biển có hai gồ lồi lõm mới là đường có ổ gà, lồi lõm.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "421": {
+   "g": "Biển có dấu chấm than trên mặt đường gợn sóng cảnh báo đoạn nền đường yếu, đang theo dõi lún, chạy nhanh có thể gây nguy hiểm.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
   "422": {
    "g": "Hai biển có hình đất đá rơi từ sườn dốc là \"Đá lở\": cảnh báo đoạn đường có đất đá từ ta luy sụt lở bất ngờ. Đá văng do mặt đường rời rạc và nền đường yếu có biển khác.",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
   },
+  "423": {
+   "g": "Biển có hình bánh xe làm đá sỏi văng lên là \"Đá văng\": báo mặt đường rời rạc, xe đi qua làm đá sỏi bắn lên gây nguy hiểm. Biển đất đá rơi từ ta luy là \"Đá lở\".",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "424": {
+   "g": "Biển có hình con bò cảnh báo đoạn đường có gia súc: phải đi chậm, quan sát và dừng lại nếu gặp gia súc trên đường. Bấm còi to có thể làm gia súc hoảng chạy loạn.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "425": {
+   "g": "Biển có hình tia sét là cảnh báo đường dây điện cắt ngang phía trên tuyến đường, xe chở hàng cao cần chú ý. Biển không báo khu vực có sét đánh.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "426": {
+   "g": "Biển 2 ghi cả loại xe được đi trên từng làn và tốc độ tối đa của làn đó, nên xe phải đi đúng làn quy định và tuân thủ tốc độ. Biển 1 chỉ ghi tốc độ từng làn, không quy định loại xe.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
   "427": {
    "g": "Cả hai biển đều ghi tốc độ tối đa riêng cho từng làn. Biển 1 ghi theo làn, biển 2 ghi kèm loại xe được đi trên từng làn. Xe phải tuân thủ tốc độ của làn mình đang đi.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "428": {
+   "g": "Biển 1 (vuông nền xanh, hình ô tô) là \"Đường dành cho xe ô tô\". Biển 2 có vạch đỏ chéo là hết đoạn đường dành cho ô tô.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "429": {
+   "g": "Biển 2 (hình ô tô có vạch đỏ chéo) là \"Hết đoạn đường dành cho xe ô tô\". Biển 1 là bắt đầu đường dành cho ô tô.",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
   },
   "430": {
@@ -1324,6 +1631,10 @@
    "g": "Biển 1 (số 50 có các vạch đen chéo) là \"Hết tốc độ tối đa cho phép\". Biển 2 (chỉ có các vạch chéo) là hết mọi lệnh cấm. Biển 3 (số 60 nền xanh có vạch đỏ chéo) là hết tốc độ tối thiểu.",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
   },
+  "436": {
+   "g": "Biển tốc độ tối đa hết hiệu lực khi gặp biển 1 (hết tốc độ tối đa) hoặc biển 2 (hết mọi lệnh cấm). Biển 3 là hết tốc độ tối thiểu, không liên quan.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
   "437": {
    "g": "Biển 3 (tròn nền xanh, số 60 bị gạch đỏ) là \"Hết tốc độ tối thiểu\". Biển 1 là hết tốc độ tối đa, biển 2 là hết mọi lệnh cấm.",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
@@ -1344,12 +1655,40 @@
    "g": "Biển 1 bắt buộc rẽ trái, biển 2 bắt buộc rẽ trái hoặc rẽ phải, cả hai đều không có hướng đi thẳng. Biển 3 cho đi thẳng hoặc rẽ phải. Chọn biển 1 và biển 2.",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
   },
+  "443": {
+   "g": "Cả hai biển chỉ dẫn nền xanh có mũi tên vòng ngược lại đều báo nơi được phép quay đầu xe.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "444": {
+   "g": "Biển 3 (nền xanh đậm, ghi AH112) chỉ dẫn tên đường trên tuyến đường đối ngoại (mạng đường bộ châu Á). Biển 1 và 2 là biển khu vực cấm đỗ xe.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
   "445": {
    "g": "Biển 1 có chữ ZONE, biển cấm đỗ xe, khung giờ 6:00 - 18:00 và các vạch chéo: chỉ dẫn hết khu vực cấm đỗ xe theo giờ. Biển 2 là hết khu vực cấm đỗ (không ghi giờ), biển 3 là hết khu vực đỗ xe.",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
   },
+  "446": {
+   "g": "Biển 3 có chữ ZONE và biển tốc độ 50 là biển hạn chế tốc độ tối đa trong khu vực: trong cả khu vực không được chạy quá 50 km/h.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "447": {
+   "g": "Biển 2 (một làn có hình xe buýt và mũi tên ngược chiều) báo đường phía trước có làn dành cho ô tô khách. Biển 3 báo rẽ ra đường có làn ô tô khách.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "448": {
+   "g": "Biển 3 (mũi tên ngang kèm hình xe buýt) báo rẽ ra đường có làn dành cho ô tô khách. Biển 2 là đường phía trước có làn ô tô khách.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "449": {
+   "g": "Biển 1 và biển 2 (đường nhánh kết thúc bằng vạch đỏ, bên phải hoặc bên trái) đặt trên đường chính trước nơi giao nhau để báo nhánh rẽ là đường cụt. Biển 3 là đường cụt ở ngay phía trước.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
   "452": {
    "g": "Biển 2 (hình người ngồi xe lăn) là nơi đỗ xe dành cho người khuyết tật. Biển 1 là đường dành cho xe thô sơ, biển 3 là đường dành cho người đi bộ.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "453": {
+   "g": "Biển chữ P có hình xe đỗ một nửa trên hè là nơi đỗ xe một phần trên hè phố: phải đỗ từ 1/2 thân xe trở lên trên hè.",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
   },
   "454": {
@@ -1358,6 +1697,10 @@
   },
   "455": {
    "g": "Biển tròn nền xanh có các mũi tên chạy vòng là hiệu lệnh \"Nơi giao nhau chạy theo vòng xuyến\": muốn chuyển hướng bắt buộc phải chạy vòng qua đảo an toàn theo chiều mũi tên.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "456": {
+   "g": "Biển 2 (ghi \"Địa phận Hà Nam\" và lý trình km) chỉ dẫn địa giới hành chính giữa các tỉnh, thành phố, huyện. Biển 1 chỉ hướng đi, biển 3 chỉ dẫn địa danh.",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
   },
   "457": {
@@ -1380,6 +1723,53 @@
    "g": "Trên đoạn có biển làn đường dành riêng cho từng loại xe, khi đến gần nơi đường giao nhau xe được chuyển sang làn khác để đi theo hành trình mong muốn, miễn là đảm bảo an toàn và theo vạch kẻ đường cho phép.",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
   },
+  "462": {
+   "g": "Biển vuông xanh có ô tô nhìn từ phía trước là \"Đường dành cho xe ô tô\": mọi loại ô tô, kể cả xe tải và xe khách, được đi vào.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "463": {
+   "g": "Biển vuông xanh có xe con nhìn ngang là đường dành riêng cho ô tô con, nên xe tải và xe khách không được đi vào. Khác với biển ô tô nhìn từ phía trước (câu 462) cho mọi ô tô.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "464": {
+   "g": "Biển 2 (nền xanh lá, tên cao tốc và chữ \"Kết thúc\") báo kết thúc đường cao tốc. Biển 1 là hết đường ưu tiên, biển 3 là hết đường dành cho ô tô.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "465": {
+   "g": "Biển xanh lá ghi \"Nhập làn\" và \"250 m\" chỉ dẫn vị trí nhập làn xe cách 250 m phía trước.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "466": {
+   "g": "Cả hai biển đều chỉ dẫn nhập làn xe: biển 1 đặt ngay tại vị trí nhập làn, biển 2 có thêm khoảng cách 250 m đến vị trí nhập làn.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "467": {
+   "g": "Biển này báo bắt đầu đường cao tốc, đồng thời ghi tên, ký hiệu cao tốc (CT.01) và tốc độ tối đa (100), tối thiểu (60). Vì vậy chọn ý 1 và ý 3.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "468": {
+   "g": "Các biểu tượng trên biển trạm dừng nghỉ lần lượt là: cây xăng (xăng dầu), dao nĩa (ăn uống), chữ i (thông tin), cờ lê (sửa chữa xe)."
+  },
+  "469": {
+   "g": "Biển xanh lá ghi \"Trạm KTTT\" và \"750 m\" chỉ dẫn khoảng cách đến trạm kiểm tra tải trọng xe là 750 m.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "470": {
+   "g": "Biển 1 có các vạch chéo dốc xuống về bên trái: xe đi theo hướng bên trái để tránh chướng ngại vật. Biển 3 dốc về bên phải thì đi bên phải, biển 2 hình mũi tên chữ V thì đi được cả hai bên.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "471": {
+   "g": "Biển 3 có các vạch chéo dốc xuống về bên phải: đi theo hướng bên phải để tránh chướng ngại vật. Biển 1 là đi bên trái, biển 2 đi được cả hai bên.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "472": {
+   "g": "Biển 2 có các vạch hình chữ V chồng lên nhau: đi được cả hai hướng trái hoặc phải để tránh chướng ngại vật. Biển 1 và 3 chỉ cho một hướng.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "473": {
+   "g": "Biển 1 và biển 3 (nền vàng, mũi tên đen lớn) chỉ dẫn hướng rẽ, nhắc người lái đổi hướng khi sắp vào đường cong nguy hiểm. Biển 2 (cột chữ V) là biển tránh chướng ngại vật hai bên.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
   "475": {
    "g": "Biển nền vàng có mũi tên đen lớn là biển chỉ dẫn hướng rẽ: nhắc người lái chuẩn bị đổi hướng khi sắp vào đường cong nguy hiểm có bán kính nhỏ.",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
@@ -1388,8 +1778,40 @@
    "g": "Vạch 3 có mũi tên đi thẳng và nhánh rẽ phải nên cho phép đi thẳng và rẽ phải. Vạch 1 chỉ rẽ phải, vạch 2 cho đi thẳng và rẽ trái.",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
   },
+  "477": {
+   "g": "Vạch trắng (nét đứt ở vạch 1, nét liền ở vạch 2) phân chia các làn xe cùng chiều. Vạch 3 màu vàng kép là vạch tim đường phân chia hai chiều. Mẹo: vàng chia hai chiều, trắng chia làn cùng chiều.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
   "478": {
    "g": "Vạch 2 (vạch vàng đơn nét liền) là vạch tim đường phân chia hai chiều xe chạy: xe không được lấn làn, không được đè lên vạch. Vạch nét đứt (vạch 1) thì được phép cắt qua khi cần.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "479": {
+   "g": "Vạch màu vàng là vạch phân chia hai chiều xe chạy: vạch 1 (vàng nét đứt) và vạch 3 (vàng nét liền). Vạch 2 màu trắng là vạch chia làn cùng chiều.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "480": {
+   "g": "Các vạch trong hình đều màu vàng (nét đứt, nét liền, vạch kép), nên có tác dụng phân chia hai chiều xe chạy ngược nhau.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "481": {
+   "g": "Các vạch trong hình màu trắng (nét đứt và nét liền), nên có tác dụng phân chia các làn xe chạy cùng chiều.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "482": {
+   "g": "Vạch nét đứt thì được đè và cắt qua khi cần: vạch 1 (vàng đứt) và vạch 3 (trắng đứt). Vạch 2 là nét liền, không được đè lên.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "483": {
+   "g": "Các cặp vạch hình mũi tên \">>\" kẻ cách đều trên mặt đường dùng để giúp người lái xác định khoảng cách an toàn với xe phía trước.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "484": {
+   "g": "Vạch hình thoi kẻ trên làn đường báo hiệu sắp đến chỗ có vạch cho người đi bộ qua đường, cần giảm tốc chuẩn bị nhường đường.",
+   "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
+  },
+  "485": {
+   "g": "Vạch zic zắc màu vàng sát lề đường đánh dấu vị trí dừng của xe vận tải hành khách công cộng (xe buýt). Xe khác không được dừng, đỗ ở đó.",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
   },
   "486": {
