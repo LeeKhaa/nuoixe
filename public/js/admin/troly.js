@@ -9,7 +9,7 @@ export async function chatPage(main) {
   try { t = await api('tro-ly'); } catch (e) { main.innerHTML = errorBox(e); return; }
   const head = `<header class="ad-head">
     <div><h1>Trợ lý</h1><p>Trợ lý hỏi đáp trên web: lượt dùng, đánh giá của người đọc và các câu trả lời bị chê để sửa.</p></div>
-    <div class="ad-head__actions"><button class="btn btn--secondary btn--sm" type="button" data-reload>Làm mới</button></div>
+    <div class="ad-head__actions"><a class="btn btn--primary btn--sm ad-new" href="#/bai/moi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Viết bài mới</a><button class="btn btn--secondary btn--sm" type="button" data-reload>Làm mới</button></div>
   </header>`;
   const ai = `<section class="ad-card">
       <div class="ad-card__head"><h2>Cấu hình AI</h2></div>

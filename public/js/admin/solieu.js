@@ -26,7 +26,7 @@ export async function dataPage(main, params = new URLSearchParams()) {
   main.innerHTML = `
   <header class="ad-head">
     <div><h1>Số liệu</h1><p>Số dùng để tính trên toàn web. Việc tự động cập nhật theo lịch; thấy sai thì sửa tay ở đây, mỗi lần sửa ghi kèm nguồn và hoàn tác được.</p></div>
-    <div class="ad-head__actions"><button class="btn btn--secondary btn--sm" type="button" data-reload>Làm mới</button></div>
+    <div class="ad-head__actions"><a class="btn btn--primary btn--sm ad-new" href="#/bai/moi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Viết bài mới</a><button class="btn btn--secondary btn--sm" type="button" data-reload>Làm mới</button></div>
   </header>
   ${d.warnings.length ? `<div class="ad-warns">${d.warnings.map((w) => `<div class="alert alert--${w.level}" role="${w.level === 'danger' ? 'alert' : 'status'}"><p>${esc(w.text)}${w.url ? ` <a href="${esc(w.url)}" target="_blank" rel="noopener">Xem lần chạy ↗</a>` : ''}</p></div>`).join('')}</div>`
     : '<div class="alert alert--success ad-warns"><p>Số liệu đều mới, các việc cập nhật chạy bình thường.</p></div>'}

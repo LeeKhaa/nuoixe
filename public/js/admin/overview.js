@@ -28,7 +28,7 @@ export async function overview(main) {
   main.innerHTML = `
   <header class="ad-head">
     <div><h1>Tổng quan</h1><p>Việc tự động, bản dựng web và bài viết. Số liệu lấy trực tiếp từ GitHub.</p></div>
-    <div class="ad-head__actions"><button class="btn btn--secondary btn--sm" type="button" data-reload>Làm mới</button></div>
+    <div class="ad-head__actions"><a class="btn btn--primary btn--sm ad-new" href="#/bai/moi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Viết bài mới</a><button class="btn btn--secondary btn--sm" type="button" data-reload>Làm mới</button></div>
   </header>
   <div class="stats ad-stats">
     <a class="stat" href="#/bai"><span class="stat__label">Bài đã đăng</span><span class="stat__value">${published.length}</span><span class="stat__note">trên /blog</span></a>
