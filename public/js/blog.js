@@ -1,4 +1,4 @@
-// Blog: lọc theo chuyên mục, tìm không dấu, sắp xếp (trang danh sách);
+// Blog: tìm không dấu (trang danh sách, trang chuyên mục);
 // mục lục tự tô mục đang đọc, thanh tiến độ đọc, thanh bên gập trên màn nhỏ (trang bài viết).
 const fold = (s) => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase();
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -30,66 +30,50 @@ function highlight(text, q) {
 function listPage() {
   const rowsBox = document.getElementById('bl-rows');
   if (!rowsBox) return;
+  // Link cũ /blog?muc=… → trang chuyên mục
+  const old = new URLSearchParams(location.search).get('muc');
+  if (old && /^[a-z-]+$/.test(old)) { location.replace(`/blog/chuyen-muc/${old}`); return; }
   const q = document.getElementById('bl-q');
-  const sort = document.getElementById('bl-sort');
-  const cats = [...document.querySelectorAll('#bl-cats a')];
-  const rows = [...rowsBox.querySelectorAll('tr[data-muc]')];
+  const blocks = ['bn-top', 'bn-topics'].map((id) => document.getElementById(id)).filter(Boolean);
+  const rows = [...rowsBox.querySelectorAll('[data-muc]')];
   const empty = document.getElementById('bl-empty');
   const count = document.getElementById('bl-count');
-  const shown = document.getElementById('bl-shown');
+  const head = document.getElementById('bn-list-h');
+  const title = head.textContent;
+  const total = count.innerHTML;
   const orig = new Map(rows.map((r) => [r, [...r.querySelectorAll('[data-hl]')].map((el) => el.textContent)]));
-  const labels = Object.fromEntries(cats.map((a) => [a.dataset.muc, a.querySelector('span').textContent]));
+  q.value = new URLSearchParams(location.search).get('q') || '';
 
-  const params = new URLSearchParams(location.search);
-  let muc = labels[params.get('muc')] ? params.get('muc') : '';
-  q.value = params.get('q') || '';
-  sort.value = params.get('sx') === 'az' ? 'az' : '';
-
-  function apply(push) {
+  // Chưa tìm: các bài đầu nằm ở khối nổi bật, danh sách là các bài còn lại.
+  // Đang tìm: ẩn khối nổi bật và khối chủ đề, danh sách hiện mọi bài khớp.
+  function apply() {
     const term = fold(q.value.trim());
     let n = 0;
     for (const r of rows) {
-      const ok = (!muc || r.dataset.muc === muc) && (!term || r.dataset.find.includes(term));
-      r.hidden = !ok;
+      const ok = !term || r.dataset.find.includes(term);
       if (ok) n++;
+      r.hidden = !ok || (!term && r.hasAttribute('data-top'));
       r.querySelectorAll('[data-hl]').forEach((el, i) => { el.innerHTML = highlight(orig.get(r)[i], term); });
     }
-    const sorted = [...rows].sort(sort.value === 'az'
-      ? (a, b) => a.querySelector('b').textContent.localeCompare(b.querySelector('b').textContent, 'vi')
-      : (a, b) => b.dataset.date.localeCompare(a.dataset.date) || rows.indexOf(a) - rows.indexOf(b));
-    sorted.forEach((r) => rowsBox.insertBefore(r, empty));
+    blocks.forEach((b) => { b.hidden = !!term; });
     empty.hidden = n > 0;
-    cats.forEach((a) => (a.dataset.muc === muc ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')));
-    const filtered = muc || term;
-    const parts = [muc ? `trong ${labels[muc]}` : '', term ? `khớp “${esc(q.value.trim())}”` : ''].filter(Boolean).join(', ');
-    count.innerHTML = `<strong>${n} bài${filtered ? '' : ' viết'}</strong>${parts ? ` <span class="muted">${parts}</span>` : ''}${filtered ? ' · <a href="/blog" data-clear>Xóa bộ lọc</a>' : ''}`;
-    shown.textContent = `Hiển thị ${n} / ${rows.length} bài`;
-    const p = new URLSearchParams();
-    if (muc) p.set('muc', muc);
-    if (q.value.trim()) p.set('q', q.value.trim());
-    if (sort.value) p.set('sx', sort.value);
-    const url = `/blog${p.toString() ? `?${p}` : ''}`;
-    if (url !== location.pathname + location.search) history[push ? 'pushState' : 'replaceState'](null, '', url);
+    head.textContent = term ? 'Kết quả tìm' : title;
+    count.innerHTML = term ? `<strong>${n} bài</strong> <span class="muted">khớp “${esc(q.value.trim())}”</span> · <a href="${location.pathname}" data-clear>Xóa</a>` : total;
+    const url = location.pathname + (q.value.trim() ? `?q=${encodeURIComponent(q.value.trim())}` : '');
+    if (url !== location.pathname + location.search) history.replaceState(null, '', url);
   }
 
-  cats.forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); muc = a.dataset.muc; apply(true); }));
-  q.addEventListener('input', () => apply(false));
-  sort.addEventListener('change', () => apply(false));
+  q.addEventListener('input', apply);
   document.addEventListener('click', (e) => {
     if (!e.target.closest('[data-clear]')) return;
-    e.preventDefault(); muc = ''; q.value = ''; apply(true); q.focus();
+    e.preventDefault(); q.value = ''; apply(); q.focus();
   });
   document.addEventListener('keydown', (e) => {
     const t = e.target;
     if (e.key === '/' && !/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName) && !t.isContentEditable) { e.preventDefault(); q.focus(); }
-    if (e.key === 'Escape' && t === q && q.value) { q.value = ''; apply(false); }
+    if (e.key === 'Escape' && t === q && q.value) { q.value = ''; apply(); }
   });
-  window.addEventListener('popstate', () => {
-    const p = new URLSearchParams(location.search);
-    muc = labels[p.get('muc')] ? p.get('muc') : ''; q.value = p.get('q') || ''; sort.value = p.get('sx') === 'az' ? 'az' : '';
-    apply(false);
-  });
-  apply(false);
+  apply();
 }
 
 function postPage() {
@@ -121,6 +105,12 @@ function postPage() {
   window.addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
   window.addEventListener('resize', onScroll);
   onScroll();
+
+  // Nút "Sao chép link"
+  document.querySelectorAll('[data-copy]').forEach((b) => b.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(b.dataset.copy); b.textContent = 'Đã sao chép'; } catch { b.textContent = 'Không sao chép được'; }
+    setTimeout(() => { b.textContent = 'Sao chép link'; }, 2000);
+  }));
 }
 
 listPage();

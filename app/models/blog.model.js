@@ -129,7 +129,8 @@ let cache, parsed;
 export const all = () => (cache ||= parse().filter((p) => !p.draft));
 // Thẻ bài cho danh sách: tiêu đề, chuyên mục, ngày, mô tả
 export const card = (p) => ({
-  href: `/blog/${p.slug}`, title: p.title, categoryLabel: p.categoryLabel,
+  href: `/blog/${p.slug}`, title: p.title, categoryLabel: p.categoryLabel, category: p.category,
+  thumb: p.hero?.src || null, catHref: `/blog/chuyen-muc/${p.category}`,
   dateText: p.date.slice(0, 10).split('-').reverse().join('/'), date: p.date.slice(0, 10), description: p.description,
 });
 // Bài liên quan: cùng công cụ trước, rồi cùng chuyên mục; mới nhất trước

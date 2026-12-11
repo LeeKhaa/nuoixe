@@ -30,59 +30,84 @@ const TOOL_LINKS = [
   { href: '/chi-phi-nuoi-xe', name: 'Chi phí nuôi xe', icon: ICONS['chi-phi'] },
   { href: '/tra-gop-xe-may', name: 'Tính trả góp', icon: ICONS.calc },
   { href: '/so-sanh-xe', name: 'So sánh xe', icon: ICONS['chon-xe'] },
+  { href: '/gia-lan-banh', name: 'Giá lăn bánh', icon: ICONS.doc },
+  { href: '/gia-xang', name: 'Giá xăng hôm nay', icon: ICONS.fuel },
 ];
 // Bỏ dấu để tìm "lai phang" ra "Lãi phẳng"
 export const fold = (s) => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase();
 
 const row = (p) => ({
   slug: p.slug, href: `/blog/${p.slug}`, title: p.title, description: p.description,
-  category: p.category, categoryLabel: p.categoryLabel,
+  category: p.category, categoryLabel: p.categoryLabel, thumb: p.hero?.src || null, catHref: catPath(p.category),
   date: formatDate(p.updated.slice(0, 10)), updated: p.updated, find: fold(`${p.title} ${p.description} ${p.categoryLabel}`),
 });
 
-export function categories(posts) {
+export const catPath = (key) => (key ? `/blog/chuyen-muc/${key}` : '/blog');
+export function categories(posts, current = '') {
   return [
     { key: '', label: 'Tất cả bài', count: posts.length, icon: ICONS.all },
     ...Object.entries(blog.CATEGORIES).map(([key, label]) => ({ key, label, count: posts.filter((p) => p.category === key).length, icon: ICONS[key] })),
-  ];
+  ].map((c) => ({ ...c, href: catPath(c.key), current: c.key === current }));
 }
+// Chuyên mục có bài (trang chuyên mục chỉ build cho các chuyên mục này)
+export const usedCategories = () => Object.keys(blog.CATEGORIES).filter((k) => blog.all().some((p) => p.category === k));
 
-export function list() {
+const CAT_DESC = {
+  'chi-phi': 'Tiền xăng, gửi xe, bảo hiểm, bảo dưỡng: nuôi xe máy mỗi tháng hết bao nhiêu, có số và cách tự tính.',
+  'tra-gop': 'Trả góp xe máy: lãi thật, trả trước bao nhiêu, kỳ hạn 12 hay 24 tháng, tính bằng công cụ có sẵn.',
+  'chon-xe': 'So sánh và chọn xe máy theo giá, mức ăn xăng, chiều cao yên và tổng chi phí.',
+  'kien-thuc': 'Kiến thức xe máy: cách đo mức ăn xăng, bảo dưỡng, nhiên liệu.',
+  'luat-xe': 'Giấy tờ và luật xe máy: sang tên, đăng ký, mức phạt, bằng lái.',
+};
+
+// /blog (key rỗng) và /blog/chuyen-muc/<key>
+export function list(key = '') {
   const all = blog.all();
+  const label = blog.CATEGORIES[key];
+  const rows = all.filter((p) => !key || p.category === key).map(row).sort((a, b) => b.updated.localeCompare(a.updated));
+  // Khối nổi bật: bài mới nhất + tối đa 3 bài kế, chừa lại ít nhất 2 bài cho danh sách bên dưới
+  const nTop = Math.min(4, Math.max(0, rows.length - 2));
+  rows.slice(0, nTop).forEach((r) => { r.top = true; });
+  // Xem theo chủ đề (trang /blog): mỗi chuyên mục 3 bài mới nhất
+  const topics = key ? [] : usedCategories().map((k) => {
+    const ps = all.filter((p) => p.category === k).sort((a, b) => b.updated.localeCompare(a.updated));
+    return { key: k, label: blog.CATEGORIES[k], href: catPath(k), icon: ICONS[k], count: ps.length, posts: ps.slice(0, 3).map(row) };
+  });
   return {
     view: 'pages/blog-list',
     data: {
-      ...meta({
+      ...meta(key ? {
+        title: `${label}: bài viết về xe máy`,
+        description: CAT_DESC[key],
+        path: catPath(key), current: '/blog',
+        crumbs: [{ name: 'Blog', path: '/blog' }, { name: label, path: catPath(key) }],
+      } : {
         title: 'Blog: tiền nuôi xe, trả góp, chọn xe',
         description: 'Bài ngắn, có số, có nguồn về chi phí nuôi xe máy, trả góp và chọn xe. Số trong bài tính bằng công cụ của Cẩm Nang Xe Việt.',
         path: '/blog', current: '/blog',
         crumbs: [{ name: 'Blog', path: '/blog' }],
       }),
       icons: ICONS,
-      cats: categories(all),
+      heading: label || 'Blog',
+      catKey: key,
+      cats: categories(all, key).filter((c) => !c.key || c.count),
       tools: TOOL_LINKS,
-      // Bảng xếp theo ngày cập nhật (cột ngày hiện ngày cập nhật; nút "Mới nhất" trong blog.js cũng xếp theo đó)
-      posts: all.map(row).sort((a, b) => b.updated.localeCompare(a.updated)),
-      total: all.length,
+      posts: rows,
+      lead: nTop ? rows[0] : null,
+      subs: rows.slice(1, nTop),
+      topics,
+      listTitle: key ? `Tất cả bài ${label.toLowerCase()}` : 'Mới cập nhật',
+      total: rows.length,
     },
   };
 }
 
-// Cây bài theo chuyên mục cho thanh trái trang bài viết
-function tree(current) {
-  const all = blog.all();
-  return Object.entries(blog.CATEGORIES).map(([key, label]) => ({
-    key, label, icon: ICONS[key],
-    posts: all.filter((p) => p.category === key).map((p) => ({ href: `/blog/${p.slug}`, title: p.title, current: p.slug === current })),
-  })).filter((g) => g.posts.length);
-}
-
-function neighbours(slug) {
-  const all = blog.all();
-  const i = all.findIndex((p) => p.slug === slug);
-  const link = (p) => (p ? { href: `/blog/${p.slug}`, title: p.title } : null);
-  return i < 0 ? { prev: null, next: null } : { prev: link(all[i - 1]), next: link(all[i + 1]) };
-}
+const DAYS = ['Chủ nhật', 'Thứ hai', 'Thứ ba', 'Thứ tư', 'Thứ năm', 'Thứ sáu', 'Thứ bảy'];
+// "2026-12-09T16:41" → "Thứ tư, 09/12/2026, 16:41"
+export const dayText = (d) => {
+  const day = DAYS[new Date(`${d.slice(0, 10)}T12:00:00Z`).getUTCDay()];
+  return `${day}, ${formatDate(d.slice(0, 10))}${d.includes('T') ? `, ${d.slice(11, 16)}` : ''}`;
+};
 
 export function post(slug) {
   const p = blog.bySlug(slug);
@@ -100,16 +125,17 @@ export function post(slug) {
     data: {
       ...meta({
         title: p.title, description: p.description, path: `/blog/${p.slug}`, current: '/blog',
-        crumbs: [{ name: 'Blog', path: '/blog' }, { name: p.title, path: `/blog/${p.slug}` }], ld,
+        crumbs: [{ name: 'Blog', path: '/blog' }, { name: p.categoryLabel, path: catPath(p.category) }, { name: p.title, path: `/blog/${p.slug}` }], ld,
       }),
       ogType: 'article',
       ...(p.cover ? { ogImage: site.url + p.cover, ogImageAlt: p.title } : {}),
       heroHtml: p.hero ? figure(p.hero, { hero: true }) : '',
       noindex: !!p.draft,
       icons: ICONS,
-      post: { ...p, updatedText: formatDate(p.updated.slice(0, 10)) },
-      tree: tree(p.slug),
-      ...neighbours(p.slug),
+      post: { ...p, updatedText: formatDate(p.updated.slice(0, 10)), dayText: dayText(p.updated) },
+      cat: { key: p.category, label: p.categoryLabel, href: catPath(p.category) },
+      sapo: p.summary || p.description,
+      latest: blog.all().filter((x) => x.slug !== p.slug).slice(0, 5).map(blog.card),
       related: blog.related({ tool: p.tool?.href, category: p.category, exclude: p.slug }, 3),
       cars: p.cars.map((s) => xe.bySlug(s)).filter(xe.hasPage).map((m) => ({
         name: m.fullName, href: `/xe/${m.slug}`,

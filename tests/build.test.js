@@ -303,31 +303,42 @@ test('bài có khóa số lạ thì build báo lỗi', async () => {
   assert.equal(fill('A {{ a.b }}', { 'a.b': '1' }), 'A 1');
 });
 
-test('trang /blog: thanh chuyên mục có đếm, bảng bài 3 cột, không còn thời gian đọc', async () => {
+test('trang /blog kiểu báo: tab chuyên mục, khối nổi bật, xem theo chủ đề, trang chuyên mục', async () => {
   const blog = await import('../app/models/blog.model.js');
   const posts = blog.all();
   const html = read('/blog/index.html');
   assert.match(html, /id="bl-q"/);
-  assert.match(html, new RegExp(`data-muc=""[^>]*>[\\s\\S]*?Tất cả bài</span><span class="bl-n">${posts.length}<`));
+  assert.match(html, new RegExp(`href="/blog" aria-current="page"><span>Tất cả bài</span><span class="bl-n">${posts.length}<`));
+  assert.match(html, /id="bn-top"/);
+  assert.match(html, /Xem theo chủ đề/);
   for (const [key, label] of Object.entries(blog.CATEGORIES)) {
     const n = posts.filter((p) => p.category === key).length;
-    assert.ok(html.includes(`href="/blog?muc=${key}" data-muc="${key}"`), key);
-    assert.match(html, new RegExp(`${label}</span><span class="bl-n">${n}<`), label);
+    if (!n) { assert.ok(!html.includes(`/blog/chuyen-muc/${key}"`), `${key} không có bài thì không hiện`); continue; }
+    assert.match(html, new RegExp(`href="/blog/chuyen-muc/${key}"><span>${label}</span><span class="bl-n">${n}<`), label);
+    const cat = read(`/blog/chuyen-muc/${key}/index.html`);
+    assert.match(cat, new RegExp(`<h1 class="bn-h1">${label}</h1>`));
+    assert.match(cat, new RegExp(`href="/blog/chuyen-muc/${key}" aria-current="page"`));
+    assert.equal((cat.match(/<article class="bn-item"/g) || []).length, n, `${key}: danh sách đủ bài`);
+    // Danh sách bên dưới luôn còn bài hiện (không bị khối nổi bật lấy hết)
+    const shown = (cat.match(/<article class="bn-item" [^>]*>/g) || []).filter((t) => !t.includes('data-top')).length;
+    assert.ok(n < 2 || shown >= 2, `${key}: còn ${shown} bài trong danh sách`);
   }
-  assert.equal((html.match(/<tr data-muc=/g) || []).length, posts.length);
-  assert.doesNotMatch(html, /phút đọc|blog-featured/);
+  assert.equal((html.match(/<article class="bn-item"/g) || []).length, posts.length);
+  assert.doesNotMatch(html, /phút đọc|\?muc=/);
   assert.match(html, /src="\/js\/blog\.js/);
   // Bài mới cập nhật nhất nằm đầu danh sách
-  const dates = [...html.matchAll(/<tr data-muc="[^"]*" data-find="[^"]*" data-date="([^"]+)"/g)].map((m) => m[1]);
+  const dates = [...html.matchAll(/<article class="bn-item" data-muc="[^"]*" data-find="[^"]*" data-date="([^"]+)"/g)].map((m) => m[1]);
   assert.deepEqual(dates, [...dates].sort().reverse());
   const post = read('/blog/tra-gop-0-phan-tram-co-that-khong/index.html');
   assert.doesNotMatch(post, /AI soạn nháp|Số liệu tính bằng công cụ/);
-  assert.match(post, /class="bl-tree/);
-  assert.match(post, /aria-current="page">Trả góp 0% có thật là 0% không\? Cách tính lãi thật</);
+  assert.match(post, /class="bn-kicker"[\s\S]*href="\/blog\/chuyen-muc\/tra-gop">Trả góp</);
+  assert.match(post, /<h1 class="bl-art__title">Trả góp 0% có thật là 0% không\? Cách tính lãi thật</);
+  assert.match(post, /class="bn-art__sapo"/);
   assert.match(post, /class="bl-toc"[\s\S]*href="#hoi-dap"/);
-  assert.match(post, /Tính trả góp xe máy/);
+  assert.match(post, /class="bn-cta" href="\/tra-gop-xe-may"/);
   assert.match(post, /href="\/xe\/air-blade-160"/);
-  assert.match(post, /rel="(prev|next)"/);
+  assert.match(post, /Xem thêm/);
+  assert.match(post, /data-copy="https:/);
   assert.doesNotMatch(post, /phút đọc/);
   assert.ok(fs.existsSync(new URL('../dist/js/blog.js', import.meta.url)));
 });

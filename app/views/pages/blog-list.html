@@ -1,38 +1,72 @@
-<div class="container bl-head">
+<div class="container bn-head">
   {{> partials/breadcrumb}}
-  <h1 class="visually-hidden">Blog</h1>
+  <div class="bn-head__row">
+    <h1 class="bn-h1">{{heading}}</h1>
+    <nav class="bn-tabs" id="bl-cats" aria-label="Chuyên mục">
+      {{#cats}}<a href="{{href}}"{{#current}} aria-current="page"{{/current}}><span>{{label}}</span><span class="bl-n">{{count}}</span></a>{{/cats}}
+    </nav>
+    <label class="bl-search">{{{icons.search}}}<span class="visually-hidden">Tìm bài viết</span><input id="bl-q" type="search" placeholder="Tìm bài viết…" autocomplete="off"><kbd aria-hidden="true">/</kbd></label>
+  </div>
 </div>
 
-<div class="container bl-ws">
-  <aside class="bl-nav" aria-label="Chuyên mục và công cụ">
-    <p class="bl-nav__h">Chuyên mục</p>
-    <nav class="bl-nav__l" id="bl-cats">
-      {{#cats}}<a href="/blog{{#key}}?muc={{key}}{{/key}}" data-muc="{{key}}"{{^key}} aria-current="page"{{/key}}>{{{icon}}}<span>{{label}}</span><span class="bl-n">{{count}}</span></a>{{/cats}}
-    </nav>
-    <p class="bl-nav__h bl-nav__sep">Công cụ liên quan</p>
-    <nav class="bl-nav__l">
-      {{#tools}}<a href="{{href}}">{{{icon}}}<span>{{name}}</span></a>{{/tools}}
-    </nav>
-  </aside>
+<div class="container">
+  {{#lead}}<section class="bn-top" id="bn-top" aria-label="Bài nổi bật">
+    <article class="bn-lead">
+      <a class="bn-thumb" href="{{href}}" tabindex="-1">{{> partials/post-thumb}}</a>
+      <div>
+        <h2 class="bn-lead__t"><a href="{{href}}">{{title}}</a></h2>
+        <p class="bn-sapo">{{description}}</p>
+        <p class="bn-meta"><a href="{{catHref}}">{{categoryLabel}}</a><time datetime="{{updated}}">{{date}}</time></p>
+      </div>
+    </article>
+    {{#subs.length}}<div class="bn-subs">
+      {{#subs}}<article class="bn-sub">
+        <a class="bn-thumb" href="{{href}}" tabindex="-1">{{> partials/post-thumb}}</a>
+        <div><h3><a href="{{href}}">{{title}}</a></h3><p class="bn-meta"><a href="{{catHref}}">{{categoryLabel}}</a><time datetime="{{updated}}">{{date}}</time></p></div>
+      </article>{{/subs}}
+    </div>{{/subs.length}}
+  </section>{{/lead}}
 
-  <section class="bl-panel" aria-label="Danh sách bài viết">
-    <div class="bl-panel__tb">
-      <p class="t-small" id="bl-count" aria-live="polite"><strong>{{total}} bài viết</strong></p>
-      <label class="bl-search">{{{icons.search}}}<span class="visually-hidden">Tìm bài viết</span><input id="bl-q" type="search" placeholder="Tìm bài viết…" autocomplete="off"><kbd aria-hidden="true">/</kbd></label>
-      <label class="t-small muted">Sắp xếp <select id="bl-sort" class="bl-select"><option value="">Mới cập nhật</option><option value="az">Tên A–Z</option></select></label>
+  {{#topics.length}}<section class="bn-topics" id="bn-topics" aria-labelledby="bn-topics-h">
+    <h2 class="bn-box__h" id="bn-topics-h">Xem theo chủ đề</h2>
+    <div class="bn-topics__grid">
+      {{#topics}}<div class="bn-topic">
+        <a class="bn-topic__h" href="{{href}}">{{{icon}}}<b>{{label}}</b><span>{{count}} bài</span></a>
+        <ul>{{#posts}}<li><a href="{{href}}">{{title}}</a></li>{{/posts}}</ul>
+        <a class="bn-topic__all" href="{{href}}">Xem tất cả →</a>
+      </div>{{/topics}}
     </div>
-    <table class="bl-grid">
-      <thead><tr><th scope="col">Bài viết</th><th scope="col" class="bl-grid__cat">Chuyên mục</th><th scope="col" class="bl-grid__date">Cập nhật</th></tr></thead>
-      <tbody id="bl-rows">
-        {{#posts}}<tr data-muc="{{category}}" data-find="{{find}}" data-date="{{updated}}">
-          <td><a class="bl-title" href="{{href}}"><span><b data-hl>{{title}}</b><span data-hl>{{description}}</span></span></a></td>
-          <td class="bl-grid__cat">{{categoryLabel}}</td>
-          <td class="bl-grid__date"><time datetime="{{updated}}">{{date}}</time></td>
-        </tr>{{/posts}}
-        <tr id="bl-empty" hidden><td colspan="3" class="bl-empty">Không có bài nào khớp. <a href="/blog" data-clear>Xóa bộ lọc</a></td></tr>
-      </tbody>
-    </table>
-    <div class="bl-panel__ft"><span id="bl-shown">Hiển thị {{total}} / {{total}} bài</span></div>
-  </section>
+  </section>{{/topics.length}}
+
+  <div class="bn-body">
+    <section class="bn-list" aria-labelledby="bn-list-h">
+      <div class="bn-list__h">
+        <h2 id="bn-list-h">{{listTitle}}</h2>
+        <p class="t-small" id="bl-count" aria-live="polite"><strong>{{total}} bài viết</strong></p>
+      </div>
+      <div id="bl-rows">
+        {{#posts}}<article class="bn-item" data-muc="{{category}}" data-find="{{find}}" data-date="{{updated}}"{{#top}} data-top{{/top}}>
+          <a class="bn-thumb" href="{{href}}" tabindex="-1">{{> partials/post-thumb}}</a>
+          <div>
+            <h3><a href="{{href}}" data-hl>{{title}}</a></h3>
+            <p class="bn-sapo" data-hl>{{description}}</p>
+            <p class="bn-meta"><a href="{{catHref}}">{{categoryLabel}}</a><time datetime="{{updated}}">{{date}}</time></p>
+          </div>
+        </article>{{/posts}}
+        <p id="bl-empty" class="bl-empty" hidden>Không có bài nào khớp. <a href="/blog" data-clear>Xóa bộ lọc</a></p>
+      </div>
+    </section>
+
+    <aside class="bn-side" aria-label="Công cụ và chuyên mục">
+      <div class="bn-box">
+        <h2 class="bn-box__h">Công cụ tính</h2>
+        <nav class="bl-card">{{#tools}}<a href="{{href}}">{{{icon}}}<span><b>{{name}}</b></span>{{{icons.arrow}}}</a>{{/tools}}</nav>
+      </div>
+      <div class="bn-box">
+        <h2 class="bn-box__h">Chuyên mục</h2>
+        <ul class="bn-cats">{{#cats}}{{#key}}<li><a href="{{href}}"{{#current}} aria-current="page"{{/current}}>{{label}}</a><span>{{count}} bài</span></li>{{/key}}{{/cats}}</ul>
+      </div>
+    </aside>
+  </div>
 </div>
 <script type="module" src="/js/blog.js"></script>

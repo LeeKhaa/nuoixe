@@ -40,7 +40,8 @@ export const routes = [
   { path: '/xe', handler: xeCtrl.list },
   // Mỗi xe đủ dữ liệu một trang /xe/[ma]
   ...xe.withPage().map((m) => ({ path: `/xe/${m.slug}`, handler: () => xeCtrl.detail(m.slug) })),
-  { path: '/blog', handler: blogCtrl.list },
+  { path: '/blog', handler: () => blogCtrl.list() },
+  ...blogCtrl.usedCategories().map((k) => ({ path: blogCtrl.catPath(k), handler: () => blogCtrl.list(k) })),
   ...blog.all().map((p) => ({ path: `/blog/${p.slug}`, handler: () => blogCtrl.post(p.slug) })),
   ...blog.drafts().map((p) => ({ path: `/blog/${p.slug}`, handler: () => blogCtrl.post(p.slug), draft: true })),
   // Trang ẩn cho người viết bài: tra ô số liệu {{khóa}} (noindex, không vào sitemap)
