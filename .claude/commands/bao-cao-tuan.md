@@ -10,7 +10,9 @@ Quy tắc viết, số liệu, ảnh và tự kiểm: theo `.claude/commands/vie
 
 # Bước 0. Chuẩn bị
 
-`git fetch origin main && git checkout -B main origin/main`, `npm ci`. Đọc `seo/bao-cao-tuan.md` (lịch sử các tuần trước, dòng mới nhất ở trên cùng) để biết tuần trước đã làm mới trang nào.
+`git fetch origin main && git checkout -B main origin/main`, `npm ci`. Đọc `seo/bao-cao-tuan.md` (lịch sử các tuần trước, dòng mới nhất ở trên cùng) để biết tuần trước đã làm mới trang nào, và `seo/seo-log.md` (nhật ký hằng ngày của `/dang-bai`: bài đã đăng, bảng title/meta đã sửa, việc dở, việc cần quyết định).
+
+**Luật của quy trình SEO hằng ngày cũng áp dụng ở đây** (xem mục "Luật không được vi phạm" trong `dang-bai.md`): không bịa số/trích dẫn/trải nghiệm, không xóa bài, không đổi slug/URL, **không sửa code/giao diện web** (chỉ sửa file bài viết, `content/cum/*.md`, `content/chu-de.csv`, `data/so-lieu-blog.json` và nhật ký), không nhồi từ khóa; gặp lỗi thì dừng phần đó, báo rõ, phần khác vẫn làm.
 
 # Bước 1. Lấy dữ liệu Search Console
 
@@ -30,32 +32,38 @@ Dùng skill `seo-aeo-geo-ultimate:seo-performance` để đọc số đúng các
 3. **Cơ hội làm mới (vị trí 5–20)**: dùng dữ liệu 28 ngày theo query+page. Ứng viên là trang có query ở vị trí TB 5–20 và tổng hiển thị ≥ 10 (tuần đầu site mới: ≥ 3). Xếp theo hiển thị. Bỏ query thương hiệu (chứa "camnangxe", "cẩm nang xe", "camnangxeviet"): chúng không cần làm mới.
 4. **CTR thấp**: trang vị trí ≤ 10, hiển thị ≥ 50, CTR < 2%: ứng viên sửa `title`/`description`.
 5. **Ăn thịt từ khóa**: một query mà 2+ trang của site cùng có hiển thị: ghi vào báo cáo, không tự gộp trang.
-6. **Query chưa có trang riêng**: query có hiển thị mà chưa có bài khớp ý định: ghi vào `content/chu-de.csv` (cột `trang_thai` để `goi-y`) để lệnh `/dang-bai` dùng làm ứng viên. Không tự viết bài mới ở đây.
+6. **Top 10 trang** của tuần T (theo nhấp, rồi hiển thị) kèm thay đổi so với T−1, và **top 10 query mới** (có hiển thị trong T mà không có trong T−1).
+7. **Đo lại title/meta đã sửa**: với mỗi dòng trong bảng "Title/meta đã sửa" của `seo/seo-log.md` đã sửa từ **≥ 14 ngày** mà chưa đo: so CTR, vị trí, hiển thị 14 ngày sau khi sửa với số lúc sửa; ghi kết quả vào cột "Đo lại". CTR giảm rõ (và hiển thị đủ ≥ 100) thì đề xuất quay lại title cũ trong báo cáo.
+8. **Lỗi lập chỉ mục**: nếu lấy được (Windsor.ai hiện không có báo cáo Lập chỉ mục trang; chủ site có thể gửi file xuất từ GSC), ghi số trang bị loại và lý do chính; không lấy được thì ghi "chưa có dữ liệu lập chỉ mục".
+9. **Query chưa có trang riêng**: query có hiển thị mà chưa có bài khớp ý định: ghi vào `content/chu-de.csv` (cột `trang_thai` để `goi-y`) để lệnh `/dang-bai` dùng làm ứng viên. Không tự viết bài mới ở đây.
 
-# Bước 3. Làm mới tối đa 2 trang
+# Bước 3. Làm mới tối đa 2 trang + cập nhật 2 bài cũ
 
-Chọn tối đa **2** trang từ mục 2.3 (ưu tiên hiển thị cao nhất), bỏ trang đã làm mới trong 21 ngày qua (xem `seo/bao-cao-tuan.md`). Không có ứng viên đạt ngưỡng thì **không sửa gì**, chỉ báo cáo; không sửa cho có.
+**a. Cập nhật 2 bài cũ có số liệu lỗi thời**: chọn 2 bài blog có số/quy định đã cũ (giá xe, giá xăng, mức phạt, lãi suất đổi; văn bản luật bị thay thế; `updated` lâu nhất) hoặc còn dưới 1.000 chữ (ghi trong nhật ký). Cập nhật số qua ô `{{khóa}}`/`data/so-lieu-blog.json` có nguồn và ngày, bổ sung nội dung thật (không độn), ghi `updated: <hôm nay>`. Bài trùng với trang làm mới ở mục b thì tính chung.
+
+**b. Làm mới theo Search Console**: chọn tối đa **2** trang từ mục 2.3 (ưu tiên hiển thị cao nhất), bỏ trang đã làm mới trong 21 ngày qua (xem `seo/bao-cao-tuan.md`). Không có ứng viên đạt ngưỡng thì **không sửa gì**, chỉ báo cáo; không sửa cho có.
 
 - **Bài blog** (`content/blog/<slug>.md`): dựa trên các query thật trang đó đang có hiển thị:
   - thêm/viết lại đoạn trả lời thẳng cho query đó (đoạn mở đầu, một mục `##`, hoặc một câu FAQ), đưa cụm từ của query vào `title`/`description`/H2 nếu tự nhiên;
   - cập nhật số đã cũ (dùng ô `{{khóa}}`, xem `node scripts/kiem-bai.js --khoa`), thêm link nội bộ từ 1–2 bài liên quan tới trang này;
   - ghi `updated: <hôm nay YYYY-MM-DD>` ở phần đầu bài. Không đổi `slug`, không đổi `date`.
   - Kiểm bằng `seo-aeo-geo-ultimate:seo-content` (rà biên tập) và `seo-aeo-geo-ultimate:seo-aeo` (trả lời thẳng query chưa).
-- **Trang công cụ/thông tin** (vd `/gia-xang`, `/thi-bang-lai-xe-may/...`): chỉ sửa tiêu đề, mô tả, đoạn giới thiệu, FAQ trong template/model của trang đó nếu tìm được chỗ an toàn; thay đổi lớn hơn (bố cục, logic) thì ghi vào báo cáo, không làm.
+- **Trang công cụ/thông tin** (vd `/gia-xang`, `/thi-bang-lai-xe-may/...`): nằm trong code (template/model), **không tự sửa**; ghi đề xuất cụ thể (title/description/đoạn mới) vào báo cáo và mục "Việc cần quyết định" của `seo/seo-log.md` để chủ site quyết.
 - Không đổi URL, không xóa nội dung đang có thứ hạng, không nhồi từ khóa.
 
 Đăng: nhánh `lammoi/<yyyy-mm-dd>` từ main, commit "Làm mới: <trang>", chạy `node scripts/kiem-bai.js`, `npm test`, `npm run build`, mở PR vào main bằng `gh api repos/LeeKhaa/nuoixe/pulls` (thân PR: query, vị trí, hiển thị, đã sửa gì), rồi tự merge: `gh api -X PUT repos/LeeKhaa/nuoixe/pulls/<số>/merge -f merge_method=squash`. Kiểm test lỗi thì sửa; sửa không được thì để PR mở và nói trong báo cáo.
 
 # Bước 4. Ghi lịch sử
 
-Thêm 1 khối lên **đầu** danh sách trong `seo/bao-cao-tuan.md` (dưới tiêu đề), theo mẫu đã có: ngày chạy, cửa sổ T, tổng (nhấp/hiển thị/CTR/vị trí), top query với vị trí, trang đã làm mới + PR. Commit chung PR làm mới; tuần không sửa trang thì commit thẳng một PR riêng "Báo cáo SEO tuần <ngày>" và tự merge như trên.
+Thêm 1 khối lên **đầu** danh sách trong `seo/bao-cao-tuan.md` (dưới tiêu đề), theo mẫu đã có: ngày chạy, cửa sổ T, tổng (nhấp/hiển thị/CTR/vị trí), top 10 trang, top 10 query mới, top query với vị trí, kết quả đo lại title/meta, lỗi lập chỉ mục, trang đã làm mới và bài đã cập nhật + PR. Thêm 1 dòng tóm tắt vào khối hôm nay trong `seo/seo-log.md` ("Báo cáo tuần: …") và cập nhật cột "Đo lại" ở bảng title/meta. Commit chung PR làm mới; tuần không sửa trang thì commit thẳng một PR riêng "Báo cáo SEO tuần <ngày>" và tự merge như trên.
 
 # Báo cáo cuối (tin nhắn cuối, tiếng Việt, ngắn)
 
 1. Một dòng kết luận (vd "Tuần này: 120 hiển thị (+80), 3 nhấp, vị trí TB 14,2").
 2. Bảng nhỏ: tổng T vs T−1.
 3. Từ khóa đang lên (tối đa 5 dòng: query, vị trí cũ → mới, hiển thị).
-4. Trang đã làm mới: link `https://camnangxeviet.com/...`, query nhắm tới, PR. Hoặc "Chưa có trang đạt ngưỡng làm mới" kèm lý do.
-5. Tối đa 3 việc đề xuất cho tuần tới (gợi ý chủ đề cho `/dang-bai`, trang CTR thấp, ăn thịt từ khóa).
+4. Trang đã làm mới và 2 bài cũ đã cập nhật: link `https://camnangxeviet.com/...`, query nhắm tới, PR. Hoặc "Chưa có trang đạt ngưỡng làm mới" kèm lý do.
+5. Top 10 trang và top 10 query mới (gọn, có thể gộp 1 bảng); kết quả đo lại title/meta; lỗi lập chỉ mục (hoặc "chưa có dữ liệu").
+6. Tối đa 3 việc đề xuất cho tuần tới (gợi ý chủ đề cho `/dang-bai`, trang CTR thấp, ăn thịt từ khóa).
 
 Không hứa thứ hạng hay lượng truy cập. Số nào ít (< 100 hiển thị) thì nói rõ là chưa đủ để kết luận.

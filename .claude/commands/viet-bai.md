@@ -49,12 +49,12 @@ Báo ngắn cho người dùng: từ khóa chính, ý định tìm kiếm, dàn 
 # Bước 3. Chuẩn SEO của bài
 
 **Phần đầu (frontmatter)**
-- `title`: 30–65 ký tự (nên dưới 60), chứa nguyên từ khóa chính, đặt từ khóa ở đầu nếu tự nhiên. Có lợi ích hoặc con số cụ thể khi được ("bao nhiêu", "nên chọn", "cách tính").
-- `description`: 110–160 ký tự **sau khi điền số**, chứa từ khóa, nói rõ người đọc nhận được gì.
+- `title`: 30–60 ký tự, chứa nguyên từ khóa chính, đặt từ khóa ở đầu nếu tự nhiên. Có lợi ích hoặc con số cụ thể khi được ("bao nhiêu", "nên chọn", "cách tính").
+- `description`: 140–155 ký tự **sau khi điền số**, chứa từ khóa, nói rõ người đọc nhận được gì.
 - `summary`: 1–2 câu trả lời thẳng câu hỏi chính, có ô số (đây là khung "Trả lời ngắn", Google hay lấy làm đoạn trích).
 - `faq`: 3–5 câu người dùng thật sự hỏi (lấy từ bước 1), mỗi câu trả lời 1–3 câu, không lặp lại thân bài.
 
-**Thân bài** (700–1800 chữ, viết đủ ý thì dừng, không độn chữ)
+**Thân bài** (1.000–2.000 chữ, viết đủ ý thì dừng, không độn chữ)
 - Đoạn mở đầu 2–3 câu: chứa nguyên từ khóa chính và **trả lời ngay**. Không chào hỏi, không "Trong bài viết này…".
 - Ít nhất 3 mục `##`, có thể thêm `###`. Tiêu đề mục là câu người đọc hay hỏi hoặc chứa từ khóa phụ. Không dùng `#`.
 - Ít nhất 1 bảng so sánh bằng ô số khi có từ 2 xe hoặc 2 phương án trở lên.

@@ -4,6 +4,7 @@ import { parse as parseYaml } from 'yaml';
 import { numbers, fill } from './blog.numbers.js';
 import { validate, slugify, TOOLS } from './blog.model.js';
 import * as xe from './xe.model.js';
+import * as cum from './cum.model.js';
 
 const INTERNAL = [...Object.keys(TOOLS), '/blog', '/gioi-thieu', '/thi-bang-lai-o-to', '/tim-xe'];
 // Ảnh minh hoạ: bài mới phải có ít nhất 1 ảnh (ảnh đầu bài), mỗi ảnh có nguồn Wikimedia Commons và mô tả (alt)
@@ -31,7 +32,7 @@ const fold = (s) => String(s || '').normalize('NFC').toLowerCase();
 const words = (s) => slugify(String(s || '')).split('-').filter(Boolean);
 const toNum = (t) => Number(t.replace(/\.(?=\d{3}\b)/g, '').replace(',', '.'));
 
-export const LIMITS = { title: [30, 65], description: [110, 160], words: [700, 1800], placeholders: 3, faq: 2, h2: 3 };
+export const LIMITS = { title: [30, 60], description: [140, 155], words: [1000, 2000], blogLinks: 2, placeholders: 3, faq: 2, h2: 3 };
 
 export function checkDraft(raw, { keyword = '', existing = [], nums = numbers(), images = true } = {}) {
   const e = [];
@@ -90,13 +91,16 @@ export function checkDraft(raw, { keyword = '', existing = [], nums = numbers(),
   const badLinks = links.filter((h) => {
     if (!h.startsWith('/')) return true;
     const p = h.split(/[?#]/)[0];
-    if (INTERNAL.includes(p)) return false;
+    if (INTERNAL.includes(p) || cum.all().some((h) => h.path === p)) return false;
     if (p.startsWith('/xe/')) return !slugs.has(p.slice(4));
     if (p.startsWith('/blog/')) return !existing.some((x) => x.slug === p.slice(6));
     return true;
   });
   if (badLinks.length) e.push(`link không hợp lệ (chỉ dùng link nội bộ có thật): ${badLinks.join(', ')}`);
   if (!links.some((h) => TOOLS[h.split(/[?#]/)[0]])) e.push(`cần ít nhất 1 link tới một công cụ trong thân bài (${Object.keys(TOOLS).join(', ')})`);
+  // Link nội bộ tới bài/trang khác (không tính công cụ): bài blog, trang trụ cột, trang xe
+  const pages = new Set(links.map((h) => h.split(/[?#]/)[0]).filter((p) => !TOOLS[p] && !badLinks.includes(p) && (p.startsWith('/blog/') || p.startsWith('/xe/') || cum.all().some((h) => h.path === p))));
+  if (pages.size < LIMITS.blogLinks) e.push(`cần ít nhất ${LIMITS.blogLinks} link nội bộ tới bài blog, trang trụ cột (${cum.all().map((h) => h.path).join(', ')}) hoặc trang xe /xe/... (đang có ${pages.size})`);
   if (images) e.push(...checkImages(front, bodyRaw));
   for (const c of front.cars || []) if (!slugs.has(c)) e.push(`cars có xe không tồn tại: ${c}`);
 
