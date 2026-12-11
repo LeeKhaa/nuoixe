@@ -5,6 +5,7 @@
         <a class="brand" href="/">{{> partials/logo}}<span>{{site.name}}</span></a>
         <p style="margin: 12px 0 0; max-width: 340px">{{site.tagline}}. Miễn phí, không cần đăng ký.</p>
       </div>
+      {{#hubs.length}}<nav aria-label="Cẩm nang"><h2>Cẩm nang</h2><ul>{{#hubs}}<li><a href="{{href}}">{{label}}</a></li>{{/hubs}}</ul></nav>{{/hubs.length}}
       {{#menu}}<nav aria-label="{{title}}"><h2>{{title}}</h2><ul>{{#links}}<li><a href="{{href}}">{{label}}</a></li>{{/links}}{{#more}}<li><a href="{{href}}">{{label}}</a></li>{{/more}}</ul></nav>{{/menu}}
       <nav aria-label="Về {{site.name}}"><h2>Về {{site.name}}</h2><ul><li><a href="/gioi-thieu">Giới thiệu</a></li><li><a href="/lien-he">Liên hệ</a></li><li><a href="/blog">Blog</a></li><li><a href="/rss.xml">RSS</a></li>{{#site.facebookUrl}}<li><a href="{{site.facebookUrl}}" rel="noopener me" target="_blank">Facebook</a></li>{{/site.facebookUrl}}<li><a href="/chinh-sach-bao-mat">Chính sách bảo mật</a></li><li><a href="/dieu-khoan">Điều khoản sử dụng</a></li></ul></nav>
     </div>

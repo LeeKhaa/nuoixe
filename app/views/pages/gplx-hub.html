@@ -36,6 +36,12 @@
     <div class="gx-ch gx-ch--more">{{#extra}}<a href="{{href}}" class="gx-ch__item"><b>{{label}}</b><small><span{{#wrong}} data-r="wrong"{{/wrong}}>{{sub}}</span></small></a>{{/extra}}</div>
   </section>
 
+  {{#hubPosts.length}}<section class="gx-sec rp" aria-labelledby="gx-posts-h">
+    <div class="rp__h"><h2 id="gx-posts-h">Bài viết về bằng lái</h2></div>
+    <div class="rp__list">{{#hubPosts}}{{> partials/post-card}}{{/hubPosts}}</div>
+  </section>{{/hubPosts.length}}
+  {{#luatHub}}<p class="gx-sec rp--hub">Giấy tờ, mức phạt khi không có bằng, sang tên, khí thải: <a href="{{href}}">{{title}} →</a></p>{{/luatHub}}
+
   {{> partials/gx-src}}
 </div>
 <script type="module" src="/js/gplx-hub.js"></script>

@@ -3,6 +3,7 @@ import { site } from '../config.js';
 import fs from 'node:fs';
 import * as xe from '../models/xe.model.js';
 import * as blog from '../models/blog.model.js';
+import * as cum from '../models/cum.model.js';
 
 // 2026-12-05 → 05/12/2026
 export const formatDate = (iso) => iso.split('-').reverse().join('/');
@@ -71,7 +72,11 @@ export function organizationLd() {
 
 // crumbs: [{ name, path }] từ cấp trên xuống trang hiện tại (không gồm Trang chủ).
 // ld: dữ liệu có cấu trúc riêng của trang (Product, FAQPage…). BreadcrumbList tự thêm từ crumbs.
+// Trang công cụ thuộc một cụm chủ đề (tools của content/cum/*.md): đường dẫn tự thêm cấp cụm,
+// vd. Trang chủ › Chọn xe máy › Xe máy › Honda Vision.
 export function meta({ title, description, path, current, crumbs = [], ld = [], canonical }) {
+  const hub = crumbs.length ? cum.ofTool(crumbs[0].path) : null;
+  if (hub) crumbs = [{ name: hub.short, path: hub.path }, ...crumbs];
   const trail = [{ name: 'Trang chủ', path: '/' }, ...crumbs];
   const all = [...ld];
   if (crumbs.length) {
@@ -94,6 +99,9 @@ export function meta({ title, description, path, current, crumbs = [], ld = [], 
     menuCurrent: MENU.some((g) => g.links.some((l) => l.href === current)),
     // Trang công cụ có bài blog dẫn tới: hiện "Bài viết liên quan" cuối trang
     toolPosts: blog.TOOLS[path] ? blog.related({ tool: path }, 4) : [],
+    // Cụm chủ đề của trang công cụ: cuối trang có link về trang trụ cột
+    toolHub: cum.ofTool(path) && { title: cum.ofTool(path).h1, href: cum.ofTool(path).path },
+    hubs: cum.all().map((h) => ({ label: h.short, href: h.path })),
     dataUpdated: formatDate(xe.updated()),
   };
 }

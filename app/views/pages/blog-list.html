@@ -2,7 +2,7 @@
   {{> partials/breadcrumb}}
   <div class="bn-head__row">
     <h1 class="bn-h1 visually-hidden">{{heading}}</h1>
-    <nav class="bn-tabs" id="bl-cats" aria-label="Chuyên mục">
+    <nav class="bn-tabs" id="bl-cats" aria-label="Chủ đề">
       {{#cats}}<a href="{{href}}"{{#current}} aria-current="page"{{/current}}><span>{{label}}</span><span class="bl-n">{{count}}</span></a>{{/cats}}
     </nav>
     <label class="bl-search">{{{icons.search}}}<span class="visually-hidden">Tìm bài viết</span><input id="bl-q" type="search" placeholder="Tìm bài viết…" autocomplete="off"><kbd aria-hidden="true">/</kbd></label>
@@ -57,13 +57,13 @@
       </div>
     </section>
 
-    <aside class="bn-side" aria-label="Công cụ và chuyên mục">
+    <aside class="bn-side" aria-label="Công cụ và chủ đề">
       <div class="bn-box">
         <h2 class="bn-box__h">Công cụ tính</h2>
         <nav class="bl-card">{{#tools}}<a href="{{href}}">{{{icon}}}<span><b>{{name}}</b></span>{{{icons.arrow}}}</a>{{/tools}}</nav>
       </div>
       <div class="bn-box">
-        <h2 class="bn-box__h">Chuyên mục</h2>
+        <h2 class="bn-box__h">Cẩm nang theo chủ đề</h2>
         <ul class="bn-cats">{{#cats}}{{#key}}<li><a href="{{href}}"{{#current}} aria-current="page"{{/current}}>{{label}}</a><span>{{count}} bài</span></li>{{/key}}{{/cats}}</ul>
       </div>
     </aside>

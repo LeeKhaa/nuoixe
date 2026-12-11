@@ -22,7 +22,7 @@ Chủ site yêu cầu mỗi bài được nghiên cứu và kiểm bằng bộ s
 | 3. Kiểm câu trả lời | `seo-aeo-geo-ultimate:seo-aeo` | đoạn mở đầu, `summary`, các mục `##` và FAQ có trả lời thẳng, đủ, trích được, có căn cứ không |
 | 3. Kiểm nguồn, thực thể | `seo-aeo-geo-ultimate:seo-geo` | tên xe, văn bản luật, số liệu nhất quán và truy được nguồn (ghi rõ nguồn, ngày tra) |
 | 4. Ảnh | `seo-aeo-geo-ultimate:seo-images` | alt, chú thích, cỡ ảnh, ảnh chia sẻ link |
-| 5. Trước khi merge | `seo-aeo-geo-ultimate:seo-schema` | JSON-LD trong `dist/blog/<slug>/index.html` (BlogPosting, FAQPage, BreadcrumbList) khớp nội dung hiển thị |
+| 5. Trước khi merge | `seo-aeo-geo-ultimate:seo-schema` | JSON-LD trong `dist/blog/<slug>/index.html` (BlogPosting, FAQPage, BreadcrumbList Trang chủ › cụm › bài) khớp nội dung hiển thị |
 
 Nguyên tắc khi kết hợp:
 - **Quy tắc của repo thắng gợi ý của skill**: mọi số vẫn phải là ô `{{khóa}}`, không link ra ngoài, `kiem-bai.js` và `npm test` phải đạt. Gợi ý nào trái quy tắc thì bỏ.
@@ -47,11 +47,21 @@ Nguyên tắc khi kết hợp:
    - Tránh từ khóa chỉ hỏi một con số thay đổi liên tục mà site không có dữ liệu (vd giá xe ở từng đại lý hôm nay).
 5. Chuyên mục (`category`): `chi-phi`, `tra-gop`, `chon-xe`, `kien-thuc` (bảo dưỡng, cách dùng xe, xăng…), `luat-xe` (mức phạt, bằng lái, đăng ký, khí thải…). `tool`: một trong các khóa của `TOOLS` trong `app/models/blog.model.js`.
 6. Chạy `seo-aeo-geo-ultimate:seo-research` với từ khóa ứng viên, dữ liệu ở mục 1–3 và danh sách bài/trang công cụ đã có. Nếu skill cho thấy ý định trùng một trang đã có (kể cả trang công cụ như `/kiem-dinh-khi-thai`), chọn góc khác hoặc từ khóa khác. Lấy cụm từ khóa phụ và câu hỏi từ kết quả để dùng cho mục `##` và FAQ.
-7. Thêm 1 dòng vào cuối `content/chu-de.csv` cho từ khóa đã chọn (cột `trang_thai` để `da-viet`), commit chung với bài.
+7. **Xếp bài vào cụm chủ đề** (xem `content/cum/*.md` và `app/models/cum.model.js`): chuyên mục quyết định trang trụ cột (chon-xe → `/chon-xe-may`, tra-gop → `/mua-xe-tra-gop`, chi-phi/kien-thuc → `/nuoi-xe-may`, luat-xe → `/luat-xe-may`); bài thi bằng lái ghi `cum: thi-bang-lai`. Ưu tiên từ khóa lấp chỗ trống của cụm còn mỏng (cụm ít bài, câu hỏi trong mục `hoi` của trang trụ cột chưa có bài riêng). Bài phải link về trang trụ cột của cụm ít nhất 1 lần.
+8. Thêm 1 dòng vào cuối `content/chu-de.csv` cho từ khóa đã chọn (cột `trang_thai` để `da-viet`), commit chung với bài.
 
 # Bước 2–3. Viết và kiểm
 
 Làm đúng Bước 1–5 của `viet-bai.md` (ý định tìm kiếm, quy tắc số, chuẩn SEO, tạo file `draft: true`, tự kiểm `node scripts/kiem-bai.js` và `npm test`). Trước khi viết, lập brief bằng `seo-aeo-geo-ultimate:seo-content`. Viết xong, chạy `seo-aeo-geo-ultimate:seo-aeo` rồi `seo-aeo-geo-ultimate:seo-geo` trên bản nháp (đưa bản đã điền số: `BLOG_DRAFTS=1 npm run build` rồi đọc `dist/blog/<slug>/index.html`), sửa các chỗ trả lời chưa thẳng, thiếu câu hỏi quan trọng, hay số/tên thiếu nguồn, rồi chạy lại `kiem-bai.js`. Bài phải có giá trị thật cho người đọc (không độn chữ, không viết lại bài khác): trang mỏng làm hỏng mục tiêu Google AdSense.
+
+# Bước 3b. Cập nhật trang trụ cột (khi cần)
+
+Sau khi bài đạt, mở `content/cum/<cụm>.md` của bài:
+- Trang trụ cột tự liệt kê bài mới, không cần sửa gì để có link.
+- Nếu bài trả lời một câu hỏi lớn của cụm mà mục `hoi` chưa có (hoặc đang trỏ tạm về trang công cụ), thêm/sửa 1 mục `hoi` trỏ `link` về bài (câu trả lời 1–2 câu, số dùng ô `{{khóa}}`). Giữ tối đa 6 mục `hoi`.
+- Nếu bài nói kỹ một ý mà phần nội dung trang trụ cột mới nhắc qua, thêm 1 link trong câu liên quan. Không chép nội dung bài sang trang trụ cột.
+- Chuyên mục `kien-thuc` khi có từ 4 bài trở lên thì ghi vào báo cáo để tách thành cụm riêng (không tự tạo cụm mới trong lần đăng bài).
+Chạy `npm test` (test "trang trụ cột cụm chủ đề" kiểm link, schema, breadcrumb).
 
 # Bước 4. Ảnh minh hoạ (bắt buộc)
 
