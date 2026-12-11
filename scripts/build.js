@@ -5,6 +5,7 @@
 //   4. Gắn ?v=<mã> vào mọi link CSS/JS (đổi code là trình duyệt tải bản mới, nên CSS/JS được cache lâu)
 import fs from 'node:fs';
 import crypto from 'node:crypto';
+import { execSync } from 'node:child_process';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { routes, notFound, browserModels } from '../app/routes.js';
@@ -43,7 +44,7 @@ export async function build() {
   for (const route of routes) {
     const { view, data } = await route.handler();
     write(outFile(route.path), render(view, data));
-    if (!route.draft && !route.nositemap) pages.push(route.path); // bài nháp, trang trùng (canonical nơi khác) không vào sitemap
+    if (!route.draft && !route.nositemap) pages.push(route.lastmod ? { path: route.path, lastmod: route.lastmod } : route.path); // bài nháp, trang trùng (canonical nơi khác) không vào sitemap
   }
   const { view, data } = await notFound();
   write(path.join(DIST, '404.html'), render(view, data));
@@ -52,8 +53,16 @@ export async function build() {
   if (adsTxt()) write(path.join(DIST, 'ads.txt'), adsTxt());
   write(path.join(DIST, 'rss.xml'), rss());
   write(path.join(DIST, 'huong-dan-ai.md'), aiBrief());
+  // Mã commit của bản đang chạy: Action IndexNow đọc file này để biết Cloudflare đã deploy xong chưa
+  write(path.join(DIST, 'ban-dung.txt'), `${commitSha()}\n`);
   versionAssets();
-  return pages;
+  return pages.map((p) => p.path || p);
+}
+
+// Cloudflare Workers Builds đặt WORKERS_CI_COMMIT_SHA; chạy máy khác thì hỏi git
+function commitSha() {
+  if (process.env.WORKERS_CI_COMMIT_SHA) return process.env.WORKERS_CI_COMMIT_SHA;
+  try { return execSync('git rev-parse HEAD', { cwd: ROOT, stdio: ['ignore', 'pipe', 'ignore'] }).toString().trim(); } catch { return 'unknown'; }
 }
 
 const walk = (dir) => fs.readdirSync(dir, { withFileTypes: true }).flatMap((d) => (d.isDirectory() ? walk(path.join(dir, d.name)) : [path.join(dir, d.name)]));
