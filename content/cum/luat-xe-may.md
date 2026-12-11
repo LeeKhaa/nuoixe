@@ -60,4 +60,4 @@ Lộ trình theo {{khithai.quyet-dinh}}:
 
 [[khi-thai]]
 
-Mức khí thải phải đạt phụ thuộc năm sản xuất của xe. Nhập nơi đăng ký và năm sản xuất ở [kiểm định khí thải xe máy](/kiem-dinh-khi-thai) để biết xe của bạn phải kiểm định từ khi nào, đạt mức nào.
+Mức khí thải phải đạt phụ thuộc năm sản xuất của xe. Nhập nơi đăng ký và năm sản xuất ở [kiểm định khí thải xe máy](/kiem-dinh-khi-thai) để biết xe của bạn phải kiểm định từ khi nào, đạt mức nào. Chi phí, chu kỳ và nơi kiểm định xem ở bài [kiểm định khí thải xe máy bao nhiêu tiền](/blog/kiem-dinh-khi-thai-xe-may-bao-nhieu-tien).
