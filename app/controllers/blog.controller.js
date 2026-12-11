@@ -1,6 +1,7 @@
 // Blog: /blog (danh sách), /blog/[bai] (bài viết), /rss.xml. Nội dung từ content/blog qua blog.model.
 import fs from 'node:fs';
 import * as blog from '../models/blog.model.js';
+import { figure } from '../models/blog.model.js';
 import * as xe from '../models/xe.model.js';
 import { site } from '../config.js';
 import { meta, formatDate } from './shared.js';
@@ -88,6 +89,7 @@ export function post(slug) {
   const ld = [{
     '@context': 'https://schema.org', '@type': 'BlogPosting', headline: p.title, description: p.description,
     datePublished: isoVN(p.date), dateModified: isoVN(p.updated), inLanguage: 'vi', mainEntityOfPage: url,
+    ...(p.cover || p.hero ? { image: [p.cover, p.hero?.src].filter(Boolean).map((x) => site.url + x) } : {}),
     author: { '@type': 'Organization', name: site.name, url: `${site.url}/` },
     publisher: { '@type': 'Organization', name: site.name, url: `${site.url}/` },
   }];
@@ -100,6 +102,8 @@ export function post(slug) {
         crumbs: [{ name: 'Blog', path: '/blog' }, { name: p.title, path: `/blog/${p.slug}` }], ld,
       }),
       ogType: 'article',
+      ...(p.cover ? { ogImage: site.url + p.cover, ogImageAlt: p.title } : {}),
+      heroHtml: p.hero ? figure(p.hero, { hero: true }) : '',
       noindex: !!p.draft,
       icons: ICONS,
       post: { ...p, updatedText: formatDate(p.updated.slice(0, 10)) },

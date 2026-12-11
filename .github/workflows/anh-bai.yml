@@ -1,0 +1,43 @@
+# Tải ảnh minh hoạ cho bài blog từ Wikimedia Commons (danh sách anh: trong phần đầu bài), cắt cỡ, tạo ảnh chia sẻ link,
+# rồi commit vào chính nhánh đó. Tự chạy khi đẩy bài lên nhánh nhap/…; hoặc bấm tay: Actions → "Ảnh bài viết" → Run workflow.
+name: Ảnh bài viết
+on:
+  push:
+    branches: ['nhap/**']
+    paths: ['content/blog/**']
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: 'Slug bài (để trống = mọi bài có ảnh chưa tải)'
+        required: false
+permissions:
+  contents: write
+concurrency:
+  group: anh-bai-${{ github.ref }}
+jobs:
+  anh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Cài Playwright (chỉ trong workflow này)
+        run: npm i --no-save playwright && npx playwright install --with-deps chromium
+      - name: Tải và cắt ảnh
+        env:
+          SLUG: ${{ inputs.slug }}
+        run: node scripts/anh-bai.js $SLUG
+      - name: Kiểm tra build
+        run: npm test && BLOG_DRAFTS=1 npm run build
+      - name: Commit ảnh
+        run: |
+          git add public/img/blog
+          if git diff --cached --quiet; then echo "Không có ảnh mới"; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Ảnh bài viết: $(git diff --cached --name-only | sed -n 's#public/img/blog/\([^/]*\)/.*#\1#p' | sort -u | tr '\n' ' ')"
+          git push origin HEAD:${GITHUB_REF_NAME}

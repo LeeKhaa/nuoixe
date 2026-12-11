@@ -2,19 +2,38 @@
 // Trả danh sách lỗi (rỗng = đạt). Lỗi viết rõ để gửi lại cho AI sửa.
 import { parse as parseYaml } from 'yaml';
 import { numbers, fill } from './blog.numbers.js';
-import { validate, slugify } from './blog.model.js';
+import { validate, slugify, TOOLS } from './blog.model.js';
 import * as xe from './xe.model.js';
 
-const INTERNAL = ['/chi-phi-nuoi-xe', '/tra-gop-xe-may', '/xe', '/blog', '/gioi-thieu'];
+const INTERNAL = [...Object.keys(TOOLS), '/blog', '/gioi-thieu', '/thi-bang-lai-o-to', '/tim-xe'];
+// Ảnh minh hoạ: bài mới phải có ít nhất 1 ảnh (ảnh đầu bài), mỗi ảnh có nguồn Wikimedia Commons và mô tả (alt)
+export const IMG = { min: 1, max: 4, alt: [15, 125] };
+export function checkImages(front, body) {
+  const e = [];
+  const anh = Array.isArray(front.anh) ? front.anh : [];
+  if (anh.length < IMG.min) e.push(`cần ít nhất ${IMG.min} ảnh minh hoạ trong phần đầu (anh:), ảnh 1 là ảnh đầu bài`);
+  if (anh.length > IMG.max) e.push(`tối đa ${IMG.max} ảnh`);
+  anh.forEach((a, i) => {
+    if (!/^File:.+\.(jpe?g|png|webp)$/i.test(String(a?.commons || ''))) e.push(`ảnh ${i + 1}: commons phải là tên tệp Wikimedia Commons dạng "File:Ten_anh.jpg"`);
+    const alt = String(a?.alt || '');
+    if (alt.length < IMG.alt[0] || alt.length > IMG.alt[1]) e.push(`ảnh ${i + 1}: alt dài ${alt.length} ký tự, cần ${IMG.alt[0]}–${IMG.alt[1]} (tả đúng nội dung ảnh, tiếng Việt)`);
+  });
+  for (const [, n] of body.matchAll(/^!\[[^\]]*\]\(anh-(\d+)\)/gm)) if (!anh[Number(n) - 1]) e.push(`![…](anh-${n}) không có ảnh ${n} trong phần đầu`);
+  if (/!\[[^\]]*\]\((?!anh-\d+\))/.test(body)) e.push('chỉ chèn ảnh bằng dòng riêng ![mô tả](anh-N), không dùng link ảnh ngoài');
+  return e;
+}
 // Số được viết thẳng: giả định đầu vào của các ô số (km/ngày, ngày/tháng, %, kỳ hạn), số nhỏ, năm
-const ALLOWED = new Set([15, 25, 26, 30, 50, 24, 36, 100, 1.5, 2026]);
+const ALLOWED = new Set([15, 25, 26, 30, 50, 24, 36, 100, 1.5]);
+const isYear = (v) => Number.isInteger(v) && v >= 1990 && v <= 2035;
+// Số hiệu văn bản và điều khoản (Nghị định 168/2024/NĐ-CP, Điều 7, khoản 4) không phải số liệu
+const LEGAL_REF = /(nghị định|thông tư|quyết định|nghị quyết|luật số)\s+(số\s+)?\d+(\/\d{4})?(\/[a-zđA-ZĐ-]+)?|(điều|khoản|chương)\s+\d{1,3}(?![\d.,])/gi;
 const fold = (s) => String(s || '').normalize('NFC').toLowerCase();
 const words = (s) => slugify(String(s || '')).split('-').filter(Boolean);
 const toNum = (t) => Number(t.replace(/\.(?=\d{3}\b)/g, '').replace(',', '.'));
 
 export const LIMITS = { title: [30, 65], description: [110, 160], words: [700, 1800], placeholders: 3, faq: 2, h2: 3 };
 
-export function checkDraft(raw, { keyword = '', existing = [], nums = numbers() } = {}) {
+export function checkDraft(raw, { keyword = '', existing = [], nums = numbers(), images = true } = {}) {
   const e = [];
   const m = String(raw).match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
   if (!m) return ['Thiếu phần đầu YAML nằm giữa hai dòng ---'];
@@ -53,10 +72,10 @@ export function checkDraft(raw, { keyword = '', existing = [], nums = numbers() 
   const bodyKeys = keys.filter((k) => bodyRaw.includes(k));
   if (bodyKeys.length < LIMITS.placeholders) e.push(`cần ít nhất ${LIMITS.placeholders} số lấy từ ô {{khóa}} trong thân bài (đang có ${bodyKeys.length})`);
   const carNums = new Set(xe.all().flatMap((c) => (c.name.match(/\d+/g) || []).map(Number)));
-  const plain = raw.replace(/\{\{[^}]*\}\}/g, ' ').replace(/^(date|reviewed|updated):.*$/gm, '').replace(/\]\([^)]*\)/g, ']').replace(/^(tool|cars):.*$/gm, '');
+  const plain = raw.replace(LEGAL_REF, ' ').replace(/^\s*-?\s*commons:.*$/gm, '').replace(/\{\{[^}]*\}\}/g, ' ').replace(/^(date|reviewed|updated):.*$/gm, '').replace(/\]\([^)]*\)/g, ']').replace(/^(tool|cars):.*$/gm, '');
   const bad = [...new Set((plain.match(/\d[\d.,]*\d|\d/g) || []).filter((t) => {
     const v = toNum(t);
-    return !(Number.isInteger(v) && v <= 12) && !ALLOWED.has(v) && !carNums.has(v);
+    return !(Number.isInteger(v) && v <= 12) && !ALLOWED.has(v) && !carNums.has(v) && !isYear(v);
   }))];
   if (bad.length) e.push(`có số tự viết không qua ô {{khóa}}: ${bad.slice(0, 8).join(', ')}. Thay bằng khóa phù hợp hoặc bỏ đi.`);
   // Số viết bằng chữ ("vài triệu đồng", "cả trăm nghìn") cũng là số tự viết
@@ -67,7 +86,7 @@ export function checkDraft(raw, { keyword = '', existing = [], nums = numbers() 
 
   // Link: chỉ link nội bộ có thật
   const slugs = new Set(xe.withPage().map((c) => c.slug));
-  const links = [...body.matchAll(/\]\(([^)\s]+)\)/g)].map((x) => x[1]);
+  const links = [...body.matchAll(/(?<!!\[[^\]]*)\]\(([^)\s]+)\)/g)].map((x) => x[1]).filter((h) => !/^anh-\d+$/.test(h));
   const badLinks = links.filter((h) => {
     if (!h.startsWith('/')) return true;
     const p = h.split(/[?#]/)[0];
@@ -77,7 +96,8 @@ export function checkDraft(raw, { keyword = '', existing = [], nums = numbers() 
     return true;
   });
   if (badLinks.length) e.push(`link không hợp lệ (chỉ dùng link nội bộ có thật): ${badLinks.join(', ')}`);
-  if (!links.some((h) => ['/chi-phi-nuoi-xe', '/tra-gop-xe-may'].includes(h.split('?')[0]))) e.push('cần ít nhất 1 link tới công cụ /chi-phi-nuoi-xe hoặc /tra-gop-xe-may trong thân bài');
+  if (!links.some((h) => TOOLS[h.split(/[?#]/)[0]])) e.push(`cần ít nhất 1 link tới một công cụ trong thân bài (${Object.keys(TOOLS).join(', ')})`);
+  if (images) e.push(...checkImages(front, bodyRaw));
   for (const c of front.cars || []) if (!slugs.has(c)) e.push(`cars có xe không tồn tại: ${c}`);
 
   // Trùng bài cũ
@@ -103,6 +123,7 @@ export function checkPost(post, { paths, carSlugs = new Set(xe.all().map((c) => 
   else if (desc.length < dMin || desc.length > dMax) e.push(`Mô tả dài ${desc.length} ký tự, cần từ ${dMin} đến ${dMax} ký tự.`);
   if (/<h1[ >]/.test(post.html)) e.push('Trong bài không dùng tiêu đề cấp 1 (#). Dùng ## cho mục lớn, ### cho mục nhỏ.');
   if (!/<h2[ >]/.test(post.html)) e.push('Bài cần ít nhất 1 mục lớn (dòng bắt đầu bằng ##).');
+  if (post.imagesMissing) e.push('Bài có ảnh (anh:) nhưng chưa tải ảnh: chạy workflow "Ảnh bài viết" cho bài này rồi build lại.');
   if (/CẦN KIỂM TRA/i.test(`${title} ${post.html}`)) e.push('Bài còn chữ [CẦN KIỂM TRA]: kiểm tra số đó (hoặc thay bằng ô số ở /bang-so-lieu) rồi xoá chữ này.');
   for (const c of post.cars || []) if (!carSlugs.has(c)) e.push(`Xe liên quan "${c}" không có trong danh sách xe.`);
   for (const [, h] of String(post.html).matchAll(/<a href="([^"]+)"/g)) {

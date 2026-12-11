@@ -1,0 +1,29 @@
+# Gom từ khóa hot về xe máy (gợi ý tìm kiếm Google + Google Trends VN) vào data/tu-khoa-goi-y.json, mỗi ngày 1 lần.
+# Claude đọc file này khi chọn chủ đề cho bài blog tự động.
+name: Từ khóa hot
+on:
+  schedule:
+    - cron: '7 22 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: tu-khoa
+jobs:
+  gom:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - run: node scripts/tu-khoa-hot.js
+      - name: Commit
+        run: |
+          git add data/tu-khoa-goi-y.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Từ khóa hot: cập nhật $(date -u +%F)"
+          git pull --rebase origin main
+          git push origin HEAD:main

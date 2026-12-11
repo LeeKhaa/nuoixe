@@ -113,7 +113,7 @@ export async function compose(topic, { nums = numbers(), existing = index(), wri
       const lines = fm[1].split('\n').filter((l) => !/^(date|draft|reviewed|updated|keyword):/.test(l));
       text = `---\ndate: ${today()}\ndraft: true\nkeyword: "${topic.tu_khoa.replace(/"/g, '')}"\n${lines.join('\n')}\n---\n${fm[2].trim()}`;
     }
-    errors = checkDraft(text + '\n', { keyword: topic.tu_khoa, existing, nums });
+    errors = checkDraft(text + '\n', { keyword: topic.tu_khoa, existing, nums, images: false }); // AI API không chọn ảnh: người duyệt thêm anh: trước khi merge
     log(`  Lần ${i} (${provider}): ${errors.length ? `${errors.length} lỗi\n    - ${errors.join('\n    - ')}` : 'đạt'}`);
     if (!errors.length) return { md: text + '\n', provider };
     messages.push({ role: 'assistant', content: out.text }, { role: 'user', content: `Bài chưa đạt, sửa các lỗi sau rồi trả lại TOÀN BỘ file:\n- ${errors.join('\n- ')}` });

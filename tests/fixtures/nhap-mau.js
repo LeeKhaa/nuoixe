@@ -14,6 +14,8 @@ ${Array(4).fill(para).join('\n\n')} Tính với xe của bạn ở [công cụ c
 
 ## Trả góp
 
+![Honda Vision màu đỏ năm 2021](anh-1)
+
 Trả trước 30%, 12 tháng, lãi giảm dần 1,5%/tháng: {{vision.gop12}} mỗi tháng. Xem [trang Lead](/xe/lead-125).${extra}
 
 ${Array(4).fill(para).join('\n\n')}
@@ -27,6 +29,9 @@ description: "So sánh Vision hay Lead theo giá đề xuất, tiền xăng mỗ
 category: chon-xe
 tool: /chi-phi-nuoi-xe
 cars: [vision, lead-125]
+anh:
+  - commons: "File:Honda Vision 2021 red.jpg"
+    alt: "Honda Vision màu đỏ đỗ bên lề đường phố"
 summary: "Vision rẻ hơn: từ {{vision.gia}}, tiền xăng khoảng {{vision.xang30}} mỗi tháng khi đi 30 km/ngày."
 faq:
   - q: "Vision hay Lead tốn xăng hơn?"
