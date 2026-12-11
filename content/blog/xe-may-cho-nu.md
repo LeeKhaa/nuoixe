@@ -8,9 +8,9 @@ category: chon-xe
 tool: /so-sanh-xe
 cars: [vision, gear-125-hybrid, janus-125, latte, lead-125, sh-mode-125, wave-alpha-110]
 anh:
-  - tim: "woman riding scooter Vietnam"
-    alt: "Mô tả tạm, sửa lại sau khi xem ảnh"
-  - tim: "Honda Vision scooter"
+  - commons: "File:Woman on motor-scooter in Vietnam.jpg"
+    alt: "Cô gái đi xe tay ga cổ màu vàng trên đường phố Việt Nam"
+  - commons: "File:Honda Vision 110-002.JPG"
     alt: "Mô tả tạm, sửa lại sau khi xem ảnh"
 summary: "Xe máy cho nữ nên chọn xe tay ga nhẹ, yên thấp: {{gear-125-hybrid.ten}} có yên thấp nhất nhóm ({{gear-125-hybrid.yen}}), {{vision.ten}} nhẹ ({{vision.kg}}) và ít tốn xăng ({{vision.xang30}}/tháng khi đi 30 km/ngày), {{janus-125.ten}} rẻ nhất (từ {{janus-125.gia}})."
 faq:
