@@ -37,19 +37,23 @@ Làm đúng Bước 1–5 của `viet-bai.md` (ý định tìm kiếm, quy tắc
 
 Mỗi bài cần **1–3 ảnh thật từ Wikimedia Commons** (giấy phép CC0, CC BY, CC BY-SA hoặc public domain). Không dùng ảnh từ báo, trang hãng, Google Images hay mạng xã hội.
 
-1. Tìm ảnh: tìm web `site:commons.wikimedia.org <chủ đề>` (vd "Honda Vision", "motorbike Hanoi traffic", "Petrolimex", "motorcycle maintenance"), hoặc mở `https://commons.wikimedia.org/w/index.php?search=<từ>&title=Special:MediaSearch&type=image`.
-2. Mở trang tệp `File:…` để kiểm: giấy phép đúng loại trên, ảnh rộng ít nhất 1200px (tối thiểu 800px), nội dung đúng chủ đề, không phải ảnh chân dung người lạ chụp cận mặt.
-3. **Mô tả trung thực:** ảnh không đúng đời xe hay đúng mẫu thì `alt` tả đúng cái có trong ảnh (vd "Xe tay ga Honda đỗ trên vỉa hè Hà Nội"), không gán tên mẫu xe khác.
-4. Ghi vào phần đầu bài (ảnh 1 là ảnh đầu bài, cũng dùng làm nền ảnh chia sẻ link):
+Mạng của phiên Claude không vào được Wikimedia Commons, nên việc tìm và tải ảnh do workflow **"Ảnh bài viết"** làm (chạy khi đẩy nhánh `nhap/*`). Bạn ghi yêu cầu ảnh, workflow tải về, rồi bạn **xem tận mắt** từng ảnh và sửa mô tả cho đúng.
+
+1. Ghi vào phần đầu bài (ảnh 1 là ảnh đầu bài, cũng là nền ảnh chia sẻ link):
    ```yaml
    anh:
-     - commons: "File:Ten_tep_chinh_xac.jpg"
-       alt: "Mô tả ngắn, tiếng Việt, đúng nội dung ảnh, có từ khóa nếu tự nhiên"
-       chu_thich: "Chú thích hiện dưới ảnh (tuỳ chọn)"
-       cat: center   # top | center | bottom: giữ phần nào khi cắt khung 3:2
+     - tim: "honda vision scooter"        # từ tìm trên Commons, tiếng Anh thường ra nhiều ảnh hơn
+       alt: "Mô tả tạm, sửa lại sau khi xem ảnh"
+       chu_thich: "Chú thích dưới ảnh (tuỳ chọn)"
+       cat: center                         # top | center | bottom: giữ phần nào khi cắt khung 3:2 (tuỳ chọn)
+     - commons: "File:Ten_tep_chinh_xac.jpg"   # hoặc ghi thẳng tên tệp nếu đã biết
+       alt: "…"
    ```
-5. Ảnh 2, 3 chèn vào thân bài đúng chỗ liên quan bằng một dòng riêng: `![mô tả](anh-2)`. Không dùng link ảnh ngoài.
-6. Tên tệp phải chép chính xác từ trang Commons (gồm phần mở rộng, dấu gạch dưới hay dấu cách đều được).
+   Workflow chỉ lấy ảnh giấy phép CC0, CC BY, CC BY-SA hoặc public domain, ảnh ngang, rộng ít nhất 800px. `chon: 2` lấy ảnh đạt thứ 2 của cùng từ tìm.
+2. Ảnh 2, 3 chèn vào thân bài đúng chỗ liên quan bằng một dòng riêng: `![mô tả](anh-2)`. Không dùng link ảnh ngoài.
+3. Sau khi workflow chạy xong (Bước 5.2) và `git pull`: **đọc từng ảnh** `public/img/blog/<slug>/N.jpg` và `cover.jpg`, xem `anh.json` (tên tệp đã chọn, `moTa` là mô tả gốc trên Commons, `ungVien` là các ảnh đạt khác).
+   - Ảnh không hợp chủ đề, mờ, có người chụp cận mặt, có chữ quảng cáo lớn: đổi `tim:` / `chon:` hoặc ghi `commons:` một tệp trong `ungVien`, đẩy lại, chờ lại.
+   - Ảnh ổn: **thay `tim:` bằng `commons: "<tệp trong anh.json>"`** để cố định ảnh (workflow thấy trùng nên không tải lại), và **viết lại `alt` đúng cái thấy trong ảnh** (15–125 ký tự, tiếng Việt, có từ khóa nếu tự nhiên). Không gán tên mẫu xe khi ảnh không chắc là mẫu đó; khi đó tả chung (vd "Dòng xe máy trên phố Hà Nội giờ cao điểm").
 
 # Bước 5. Đăng (tự merge)
 
@@ -57,7 +61,7 @@ Mỗi bài cần **1–3 ảnh thật từ Wikimedia Commons** (giấy phép CC0
 2. Workflow **"Ảnh bài viết"** tự chạy trên nhánh: tải ảnh từ Commons, cắt 1200×800, tạo `cover.jpg` 1200×630, ghi `public/img/blog/<slug>/anh.json`, commit vào nhánh. Chờ nó xong (kiểm mỗi 30 giây, tối đa 10 phút):
    `gh api "repos/LeeKhaa/nuoixe/actions/workflows/anh-bai.yml/runs?branch=nhap/<slug>&per_page=1" --jq '.workflow_runs[0] | .status + " " + (.conclusion // "")'`
    - Thất bại: xem log (`gh api repos/LeeKhaa/nuoixe/actions/runs/<id>/jobs`, rồi `.../actions/jobs/<job_id>/logs`). Thường do sai tên tệp hoặc giấy phép không tự do: chọn ảnh khác, sửa `anh:`, đẩy lại, chờ lại.
-3. `git pull` nhánh, kiểm có `public/img/blog/<slug>/anh.json`, chạy `npm test` và `BLOG_DRAFTS=1 npm run build`. Mở `dist/blog/<slug>/index.html` xem có `<figure` và `og:image` trỏ `cover.jpg`. Xem `cover.jpg` (đọc ảnh) để chắc tiêu đề không bị che, ảnh đúng chủ đề.
+3. `git pull` nhánh, làm mục 3 của Bước 4 (xem ảnh, cố định tệp, sửa alt), commit "Ảnh: sửa mô tả" và đẩy lên. Kiểm có `public/img/blog/<slug>/anh.json`, chạy `npm test` và `BLOG_DRAFTS=1 npm run build`. Mở `dist/blog/<slug>/index.html` xem có `<figure` và `og:image` trỏ `cover.jpg`. Xem `cover.jpg` (đọc ảnh) để chắc tiêu đề không bị che, ảnh đúng chủ đề.
 4. Merge: `gh api -X PUT repos/LeeKhaa/nuoixe/pulls/<số PR>/merge -f merge_method=squash`. Workflow "Duyệt bài nháp" tự ghi `reviewed`, đổi giờ đăng, bỏ `draft: true`, đẩy lên main; Cloudflare tự deploy.
 5. Chờ "Duyệt bài nháp" chạy xong (`.../actions/workflows/duyet-bai.yml/runs?per_page=1`) và kiểm `git show origin/main:content/blog/<slug>.md` không còn `draft: true`. Nếu workflow không chạy được: làm tay theo mục "Khi người dùng nói duyệt" trong `viet-bai.md`.
 

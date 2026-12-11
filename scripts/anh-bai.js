@@ -2,6 +2,7 @@
 //   node scripts/anh-bai.js [slug ...]     không ghi slug: mọi bài có anh: mà ảnh chưa tải hoặc đã đổi
 // Phần đầu bài:  anh:
 //                  - commons: "File:Ten_anh.jpg"   (tệp trên commons.wikimedia.org, giấy phép tự do)
+//                    hoặc tim: "honda vision scooter"  (tìm trên Commons, tự lấy ảnh đầu tiên đạt giấy phép và cỡ; chon: 2 = lấy ảnh đạt thứ 2)
 //                    alt: "mô tả đúng nội dung ảnh"
 //                    cat: top | center | bottom     (tuỳ chọn: giữ phần nào khi cắt 3:2)
 // Ra public/img/blog/<slug>/: 1.jpg, 2.jpg… (1200×800), cover.jpg (1200×630, ảnh chia sẻ link có tiêu đề bài),
@@ -26,7 +27,10 @@ export const W = 1200, H = 800, OG_H = 630;
 export const FREE = /^(cc0|cc[ -]by(-sa)?[ -][\d.]+|cc[ -]by(-sa)?$|public domain|pd\b|pd-|attribution$|attribution-sharealike)/i;
 
 const strip = (h) => String(h || '').replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/\s+/g, ' ').trim();
-export const specHash = (anh) => crypto.createHash('sha1').update(JSON.stringify(anh.map((a) => [a.commons, a.cat || '']))).digest('hex').slice(0, 12);
+export const specHash = (anh) => crypto.createHash('sha1').update(JSON.stringify(anh.map((a) => [a.commons || `tim:${a.tim}:${a.chon || 1}`, a.cat || '']))).digest('hex').slice(0, 12);
+// Ảnh i đã tải khớp mô tả: cùng tệp Commons (hoặc cùng câu tìm), cùng cách cắt
+const same = (a, m) => !!m && (a.cat || '') === (m.cat || '') && (a.commons ? norm(a.commons) === norm(m.commons) : a.tim === m.query && (a.chon || 1) === (m.chon || 1));
+const norm = (f) => String(f || '').replace(/_/g, ' ').trim();
 
 export function readPost(slug, nums = numbers()) {
   const raw = fs.readFileSync(new URL(`${slug}.md`, BLOG), 'utf8');
@@ -40,7 +44,7 @@ export function needsWork(slug, front) {
   const f = new URL(`${slug}/anh.json`, OUT);
   if (!fs.existsSync(f)) return true;
   const man = JSON.parse(fs.readFileSync(f, 'utf8'));
-  return man.hash !== specHash(anh);
+  return anh.length !== man.items?.length || anh.some((a, i) => !same(a, man.items[i]));
 }
 
 export function credit(info) {
@@ -59,6 +63,27 @@ async function commonsInfo(file) {
   const info = page?.imageinfo?.[0];
   if (!info) throw new Error(`${file}: không có trên Wikimedia Commons (kiểm tra lại tên tệp)`);
   return info;
+}
+
+const IIPROP = { prop: 'imageinfo', iiprop: 'url|size|mime|extmetadata', iiurlwidth: '1600' };
+async function api(params) {
+  const u = new URL('https://commons.wikimedia.org/w/api.php');
+  Object.entries({ action: 'query', format: 'json', formatversion: '2', ...params }).forEach(([k, v]) => u.searchParams.set(k, v));
+  const r = await fetch(u, { headers: { 'user-agent': UA } });
+  if (!r.ok) throw new Error(`Commons trả ${r.status}`);
+  return r.json();
+}
+// Ảnh dùng được: giấy phép tự do, ảnh chụp (jpg/png), ngang, đủ rộng
+export const usable = (info, minW = 1200) => FREE.test(credit(info).license) && /image\/(jpeg|png)/.test(info.mime || '')
+  && (info.width || 0) >= minW && info.width / (info.height || 1) >= 1.2 && info.width / (info.height || 1) <= 2.2;
+async function commonsSearch(q, pick = 1) {
+  const j = await api({ generator: 'search', gsrsearch: `${q} filetype:bitmap`, gsrnamespace: '6', gsrlimit: '40', ...IIPROP });
+  const pages = (j.query?.pages || []).sort((a, b) => a.index - b.index).filter((p) => p.imageinfo?.[0]);
+  for (const minW of [1200, 800]) {
+    const ok = pages.filter((p) => usable(p.imageinfo[0], minW));
+    if (ok.length >= pick) return { title: ok[pick - 1].title, info: ok[pick - 1].imageinfo[0], others: ok.slice(0, 8).map((p) => p.title) };
+  }
+  throw new Error(`tìm "${q}" trên Commons không ra ảnh đạt (giấy phép tự do, ngang, rộng ≥ 800px). Đổi từ tìm (tiếng Anh thường ra nhiều hơn).`);
 }
 
 async function download(url) {
@@ -101,7 +126,10 @@ export async function processPost(slug, front, page) {
   const items = [];
   let first = null;
   for (const [i, a] of anh.entries()) {
-    const info = await commonsInfo(a.commons);
+    let info, title = a.commons, others;
+    if (a.commons) info = await commonsInfo(a.commons);
+    else if (a.tim) ({ info, title, others } = await commonsSearch(a.tim, Number(a.chon) || 1));
+    else throw new Error(`ảnh ${i + 1}: cần commons: hoặc tim:`);
     const c = credit(info);
     if (!FREE.test(c.license)) throw new Error(`${a.commons}: giấy phép "${c.license}" không cho dùng lại tự do. Chọn ảnh CC0, CC BY hoặc CC BY-SA.`);
     if ((info.width || 0) < 800) throw new Error(`${a.commons}: ảnh gốc chỉ rộng ${info.width}px, cần ít nhất 800px`);
@@ -113,8 +141,9 @@ export async function processPost(slug, front, page) {
     await show(page, photoHtml(src, pos, W, H));
     const file = `${i + 1}.jpg`;
     await page.screenshot({ path: new URL(file, dir).pathname, type: 'jpeg', quality: 80 });
-    items.push({ file, width: W, height: H, commons: a.commons, credit: c.text, artist: c.artist, license: c.license, source: info.descriptionurl });
-    console.log(`  ${file} ← ${a.commons} (${c.license}, ${c.artist})`);
+    const desc = strip(info.extmetadata?.ImageDescription?.value).slice(0, 300);
+    items.push({ file, width: W, height: H, commons: title, ...(a.tim ? { query: a.tim, chon: Number(a.chon) || 1, ungVien: others } : {}), ...(a.cat ? { cat: a.cat } : {}), moTa: desc, credit: c.text, artist: c.artist, license: c.license, source: info.descriptionurl });
+    console.log(`  ${file} ← ${title} (${c.license}, ${c.artist})${desc ? ` · ${desc.slice(0, 120)}` : ''}`);
   }
   await page.setViewportSize({ width: W, height: OG_H });
   await show(page, coverHtml(first.src, first.pos, CATEGORIES[front.category] || 'Blog', String(front.title || '')));

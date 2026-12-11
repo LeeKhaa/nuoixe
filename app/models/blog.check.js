@@ -14,7 +14,7 @@ export function checkImages(front, body) {
   if (anh.length < IMG.min) e.push(`cần ít nhất ${IMG.min} ảnh minh hoạ trong phần đầu (anh:), ảnh 1 là ảnh đầu bài`);
   if (anh.length > IMG.max) e.push(`tối đa ${IMG.max} ảnh`);
   anh.forEach((a, i) => {
-    if (!/^File:.+\.(jpe?g|png|webp)$/i.test(String(a?.commons || ''))) e.push(`ảnh ${i + 1}: commons phải là tên tệp Wikimedia Commons dạng "File:Ten_anh.jpg"`);
+    if (a?.commons ? !/^File:.+\.(jpe?g|png)$/i.test(String(a.commons)) : !String(a?.tim || '').trim()) e.push(`ảnh ${i + 1}: cần commons: "File:Ten_anh.jpg" (tệp Wikimedia Commons) hoặc tim: "từ tìm ảnh trên Commons"`);
     const alt = String(a?.alt || '');
     if (alt.length < IMG.alt[0] || alt.length > IMG.alt[1]) e.push(`ảnh ${i + 1}: alt dài ${alt.length} ký tự, cần ${IMG.alt[0]}–${IMG.alt[1]} (tả đúng nội dung ảnh, tiếng Việt)`);
   });
@@ -72,7 +72,7 @@ export function checkDraft(raw, { keyword = '', existing = [], nums = numbers(),
   const bodyKeys = keys.filter((k) => bodyRaw.includes(k));
   if (bodyKeys.length < LIMITS.placeholders) e.push(`cần ít nhất ${LIMITS.placeholders} số lấy từ ô {{khóa}} trong thân bài (đang có ${bodyKeys.length})`);
   const carNums = new Set(xe.all().flatMap((c) => (c.name.match(/\d+/g) || []).map(Number)));
-  const plain = raw.replace(LEGAL_REF, ' ').replace(/^\s*-?\s*commons:.*$/gm, '').replace(/\{\{[^}]*\}\}/g, ' ').replace(/^(date|reviewed|updated):.*$/gm, '').replace(/\]\([^)]*\)/g, ']').replace(/^(tool|cars):.*$/gm, '');
+  const plain = raw.replace(LEGAL_REF, ' ').replace(/^\s*-?\s*(commons|tim|chon|cat):.*$/gm, '').replace(/\{\{[^}]*\}\}/g, ' ').replace(/^(date|reviewed|updated):.*$/gm, '').replace(/\]\([^)]*\)/g, ']').replace(/^(tool|cars):.*$/gm, '');
   const bad = [...new Set((plain.match(/\d[\d.,]*\d|\d/g) || []).filter((t) => {
     const v = toNum(t);
     return !(Number.isInteger(v) && v <= 12) && !ALLOWED.has(v) && !carNums.has(v) && !isYear(v);
