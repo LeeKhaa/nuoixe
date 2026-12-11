@@ -81,6 +81,144 @@
           "quote": "Đối với chủ xe là cá nhân, mức phạt tiền sẽ từ 800.000 VNĐ đến 1.000.000 VNĐ."
         }
       ]
+    },
+    {
+      "key": "kdkt-lan-dau-xe-moi",
+      "value": 60,
+      "unit": "tháng",
+      "note": "Chu kỳ kiểm định khí thải đầu tiên của xe mô tô, xe gắn máy có thời gian sản xuất đến 05 năm, tính từ ngày xuất xưởng (Phụ lục V mục 8.1 Thông tư 30/2026/TT-BXD, hiệu lực 01/07/2026)",
+      "checked": "2026-12-11",
+      "sources": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/30-bxd.pdf",
+          "quote": "60 tháng tính từ ngày xuất xưởng"
+        }
+      ]
+    },
+    {
+      "key": "kdkt-chu-ky-den-12-nam",
+      "value": 24,
+      "unit": "tháng",
+      "note": "Chu kỳ kiểm định khí thải xe mô tô, xe gắn máy có thời gian sản xuất đến 12 năm (trừ mục 8.1): chu kỳ đầu và định kỳ (Phụ lục V mục 8.2 Thông tư 30/2026/TT-BXD)",
+      "checked": "2026-12-11",
+      "sources": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/30-bxd.pdf",
+          "quote": "8.2 Thời gian sản xuất đến 12 năm (trừ trường hợp quy định tại mục 8.1 của bảng này) 24 24"
+        }
+      ]
+    },
+    {
+      "key": "kdkt-chu-ky-tren-12-nam",
+      "value": 12,
+      "unit": "tháng",
+      "note": "Chu kỳ kiểm định khí thải xe mô tô, xe gắn máy có thời gian sản xuất trên 12 năm (Phụ lục V mục 8.3 Thông tư 30/2026/TT-BXD)",
+      "checked": "2026-12-11",
+      "sources": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/30-bxd.pdf",
+          "quote": "8.3 Thời gian sản xuất trên 12 năm 12 12"
+        }
+      ]
+    },
+    {
+      "key": "kdkt-gia-han",
+      "value": 18,
+      "unit": "tháng",
+      "note": "Thời hạn xe mô tô, xe gắn máy phải hoàn thành kiểm định khí thải kể từ khi địa phương bắt đầu thực hiện (Điều 6 khoản 2 Quyết định 13/2026/QĐ-TTg)",
+      "checked": "2026-12-11",
+      "sources": [
+        {
+          "url": "https://ketoananpha.vn/quyet-dinh-13-2026-qd-ttg",
+          "quote": "Trong thời hạn 18 tháng kể từ thời điểm bắt đầu thực hiện kiểm định khí thải xe mô tô, xe gắn máy"
+        }
+      ]
+    },
+    {
+      "key": "phat-khong-kdkt-tu",
+      "value": 200000,
+      "unit": "đ",
+      "note": "Mức phạt thấp nhất với cá nhân là chủ xe mô tô, xe gắn máy đưa xe không có giấy chứng nhận kiểm định khí thải hoặc đã hết hạn (điểm b khoản 1 Điều 32 Nghị định 168/2024/NĐ-CP)",
+      "checked": "2026-12-11",
+      "sources": [
+        {
+          "url": "https://hethongphapluat.com/nghi-dinh-168-2024-nd-cp-quy-dinh-xu-phat-vi-pham-hanh-chinh-ve-trat-tu-an-toan-giao-thong-trong-linh-vuc-giao-thong-duong-bo-tru-diem-phuc-hoi-diem-giay-phep-lai-xe/dieu-32",
+          "quote": "Phạt tiền từ 200.000 đồng đến 300.000 đồng đối với cá nhân, từ 400.000 đồng đến 600.000 đồng đối với tổ chức là chủ xe mô tô, xe gắn máy"
+        },
+        {
+          "url": "https://thuvienphapluat.vn/chinh-sach-phap-luat-moi/vn/ho-tro-phap-luat/chinh-sach-moi/77633/muc-phat-khong-co-giay-chung-nhan-kiem-dinh-khi-thai-xe-may-theo-nghi-dinh-168",
+          "quote": "phạt tiền từ 200.000 đồng đến 300.000 đồng đối với cá nhân, từ 400.000 đồng đến 600.000 đồng đối với tổ chức"
+        }
+      ]
+    },
+    {
+      "key": "phat-khong-kdkt-den",
+      "value": 300000,
+      "unit": "đ",
+      "note": "Mức phạt cao nhất với cá nhân là chủ xe mô tô, xe gắn máy không có giấy chứng nhận kiểm định khí thải hoặc đã hết hạn (điểm b khoản 1 Điều 32 Nghị định 168/2024/NĐ-CP)",
+      "checked": "2026-12-11",
+      "sources": [
+        {
+          "url": "https://hethongphapluat.com/nghi-dinh-168-2024-nd-cp-quy-dinh-xu-phat-vi-pham-hanh-chinh-ve-trat-tu-an-toan-giao-thong-trong-linh-vuc-giao-thong-duong-bo-tru-diem-phuc-hoi-diem-giay-phep-lai-xe/dieu-32",
+          "quote": "Phạt tiền từ 200.000 đồng đến 300.000 đồng đối với cá nhân"
+        },
+        {
+          "url": "https://thuvienphapluat.vn/chinh-sach-phap-luat-moi/vn/ho-tro-phap-luat/chinh-sach-moi/77633/muc-phat-khong-co-giay-chung-nhan-kiem-dinh-khi-thai-xe-may-theo-nghi-dinh-168",
+          "quote": "phạt tiền từ 200.000 đồng đến 300.000 đồng đối với cá nhân"
+        }
+      ]
+    },
+    {
+      "key": "kdkt-co-so-hn-tu",
+      "value": 500,
+      "unit": "cơ sở",
+      "note": "Số cơ sở kiểm định khí thải xe máy Hà Nội dự kiến phát triển (cận dưới), theo 4 giai đoạn đến năm 2029 (Thanh Niên 26/11/2026)",
+      "checked": "2026-12-11",
+      "sources": [
+        {
+          "url": "https://thanhnien.vn/ha-noi-du-kien-co-500-600-co-so-kiem-dinh-khi-thai-xe-may-185261126105602261.htm",
+          "quote": "trên địa bàn thành phố sẽ phát triển khoảng 500 - 600 cơ sở kiểm định khí thải xe máy theo 4 giai đoạn"
+        }
+      ]
+    },
+    {
+      "key": "kdkt-co-so-hn-den",
+      "value": 600,
+      "unit": "cơ sở",
+      "note": "Số cơ sở kiểm định khí thải xe máy Hà Nội dự kiến phát triển (cận trên) đến năm 2029 (Thanh Niên 26/11/2026)",
+      "checked": "2026-12-11",
+      "sources": [
+        {
+          "url": "https://thanhnien.vn/ha-noi-du-kien-co-500-600-co-so-kiem-dinh-khi-thai-xe-may-185261126105602261.htm",
+          "quote": "khoảng 500 - 600 cơ sở kiểm định khí thải xe máy"
+        }
+      ]
+    },
+    {
+      "key": "kdkt-co-so-hcm-2027",
+      "value": 100,
+      "unit": "cơ sở",
+      "note": "Số cơ sở, địa điểm kiểm định khí thải xe máy TP.HCM phấn đấu có trước 30/6/2027 (VOV 01/12/2026)",
+      "checked": "2026-12-11",
+      "sources": [
+        {
+          "url": "https://vov.vn/xa-hoi/tphcm-du-kien-co-300-diem-kiem-dinh-khi-thai-xe-may-vao-cuoi-nam-2027-post1354668.vov",
+          "quote": "TP.HCM phấn đấu có khoảng 100 cơ sở, địa điểm kiểm định khí thải xe máy trước ngày 30/6/2027"
+        }
+      ]
+    },
+    {
+      "key": "kdkt-co-so-hcm-cuoi-2027",
+      "value": 300,
+      "unit": "cơ sở",
+      "note": "Số cơ sở kiểm định khí thải xe máy TP.HCM dự kiến vào cuối năm 2027 (VOV 01/12/2026)",
+      "checked": "2026-12-11",
+      "sources": [
+        {
+          "url": "https://vov.vn/xa-hoi/tphcm-du-kien-co-300-diem-kiem-dinh-khi-thai-xe-may-vao-cuoi-nam-2027-post1354668.vov",
+          "quote": "TP.HCM dự kiến có 300 điểm kiểm định khí thải xe máy vào cuối năm 2027"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,50 @@
+{
+  "hash": "c99a49482fc2",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "commons": "File:Roundabout at Nguyen Hue - Le Loi intersection, Saigon.jpg",
+      "moTa": "One immediately noticeable difference between Saigon and Hanoi is that the people of Saigon seem to take the traffic laws a bit more seriously than those up north. Granted, it was still chaotic and motorbikes rule the road, but there was just a tad more order present in the way the city operates on ",
+      "credit": "Ảnh: Chelsea Marie Hicks · CC BY 2.0 · Wikimedia Commons",
+      "artist": "Chelsea Marie Hicks",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Roundabout_at_Nguyen_Hue_-_Le_Loi_intersection,_Saigon.jpg"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "commons": "File:Mekanik motor - motorcycle mechanic.jpg",
+      "query": "motorcycle mechanic",
+      "chon": 1,
+      "ungVien": [
+        "File:Mekanik motor - motorcycle mechanic.jpg",
+        "File:Mechanic fixing suspension problems.jpg",
+        "File:Mechanic at work 2.jpg",
+        "File:Local mechanic workshop in Epe Nigeria.jpg",
+        "File:2015-05-01 a mechanic riding motorcycle on street in Tainan.jpg",
+        "File:Mechanic with gadget.jpg",
+        "File:US Army 52574 Spc. Robert J. Algee, a mechanic from Senatobia, Miss., checks for leaks and other deficiencies during a quality assurance and quality check of an MRAP Sept. 30. Algee serves with B Company, 2nd Batt.jpg",
+        "File:Local Mechanic Repairing a Motorcycle Rubber with Traditional Fire.jpg"
+      ],
+      "moTa": "This is an image of a motorcycle mechanic doing his works in the workshop. It is a free photo for anyone can take it, visit my website Cakap Pomen Motor",
+      "credit": "Ảnh: madmalaysia · CC BY-SA 4.0 · Wikimedia Commons",
+      "artist": "madmalaysia",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mekanik_motor_-_motorcycle_mechanic.jpg"
+    }
+  ]
+}
