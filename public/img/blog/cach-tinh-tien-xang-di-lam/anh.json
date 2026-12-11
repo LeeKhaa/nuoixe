@@ -12,7 +12,12 @@
       "credit": "Ảnh: CEphoto, Uwe Aranas · CC BY-SA 3.0 · Wikimedia Commons",
       "artist": "CEphoto, Uwe Aranas",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Hanoi_Vietnam_Waiting-at-the-red-lights-01.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Hanoi_Vietnam_Waiting-at-the-red-lights-01.jpg",
+      "webp": [
+        480,
+        800,
+        1200
+      ]
     }
   ]
 }

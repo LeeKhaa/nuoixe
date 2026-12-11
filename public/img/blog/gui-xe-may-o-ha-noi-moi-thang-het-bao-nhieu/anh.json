@@ -11,7 +11,12 @@
       "credit": "Ảnh: William Whyte · CC BY-SA 2.0 · Wikimedia Commons",
       "artist": "William Whyte",
       "license": "CC BY-SA 2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Motorbikes_at_hanoi_vietnam.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Motorbikes_at_hanoi_vietnam.jpg",
+      "webp": [
+        480,
+        800,
+        1200
+      ]
     }
   ]
 }

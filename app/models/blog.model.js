@@ -42,14 +42,25 @@ export function postImages(slug, anh = [], manifest = imageManifest(slug)) {
       n: i + 1, src: `${imageDir(slug)}/${m.file}`, width: m.width, height: m.height,
       alt: String(a?.alt || m.alt || ''), caption: String(a?.chu_thich || ''),
       credit: m.credit || '', source: m.source || '',
+      webp: Array.isArray(m.webp) ? m.webp : [],
     };
   }).filter(Boolean);
 }
+// srcset của bản WebP (scripts/anh-webp.js): "/img/blog/x/1-480.webp 480w, …"; chưa có bản WebP thì rỗng
+export const webpSrcset = (src, widths = []) => widths.map((w) => `${src.replace(/\.jpe?g$/i, `-${w}.webp`)} ${w}w`).join(', ');
+// Ảnh có bản WebP → <picture> (trình duyệt chọn cỡ theo sizes); không có → <img> jpg như cũ
+export function picture(img, { sizes, attrs = '' }) {
+  const tag = `<img src="${img.src}" alt="${escAttr(img.alt)}" width="${img.width}" height="${img.height}" ${attrs}>`;
+  const set = webpSrcset(img.src, img.webp);
+  return set ? `<picture><source type="image/webp" srcset="${set}" sizes="${sizes}">${tag}</picture>` : tag;
+}
+// Cột bài rộng tối đa 720px (màn ≥ 1100px), dưới đó gần full màn hình trừ lề 2 × 16px
+export const POST_SIZES = '(min-width: 1100px) 720px, calc(100vw - 32px)';
 export function figure(img, { hero = false } = {}) {
   const credit = img.credit ? (img.source ? `<a href="${escAttr(img.source)}" rel="nofollow noopener" target="_blank">${escAttr(img.credit)}</a>` : escAttr(img.credit)) : '';
   const cap = [escAttr(img.caption), credit].filter(Boolean).join(' · ');
   const load = hero ? 'fetchpriority="high"' : 'loading="lazy"';
-  return `<figure class="post__fig${hero ? ' post__fig--hero' : ''}"><img src="${img.src}" alt="${escAttr(img.alt)}" width="${img.width}" height="${img.height}" ${load} decoding="async">${cap ? `<figcaption>${cap}</figcaption>` : ''}</figure>`;
+  return `<figure class="post__fig${hero ? ' post__fig--hero' : ''}">${picture(img, { sizes: POST_SIZES, attrs: `${load} decoding="async"` })}${cap ? `<figcaption>${cap}</figcaption>` : ''}</figure>`;
 }
 // Dòng ![mô tả](anh-N) → khối <figure>; ảnh chưa có tệp thì bỏ dòng đó
 export function placeImages(md, images) {
@@ -130,7 +141,7 @@ export const all = () => (cache ||= parse().filter((p) => !p.draft));
 // Thẻ bài cho danh sách: tiêu đề, chuyên mục, ngày, mô tả
 export const card = (p) => ({
   href: `/blog/${p.slug}`, title: p.title, categoryLabel: p.categoryLabel, category: p.category,
-  thumb: p.hero?.src || null, catHref: `/blog/chuyen-muc/${p.category}`,
+  thumb: p.hero?.src || null, thumbSet: p.hero ? webpSrcset(p.hero.src, p.hero.webp) : '', catHref: `/blog/chuyen-muc/${p.category}`,
   dateText: p.date.slice(0, 10).split('-').reverse().join('/'), date: p.date.slice(0, 10), description: p.description,
 });
 // Bài liên quan: cùng công cụ trước, rồi cùng chuyên mục; mới nhất trước

@@ -112,3 +112,42 @@
   src: url(/fonts/be-vietnam-pro-latin-700-normal.woff2) format("woff2");
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
+/* Phông dự phòng có số đo khớp Be Vietnam Pro (size-adjust theo bề rộng chữ, ascent/descent theo phông gốc 1000/265):
+   trong lúc phông web đang tải, chữ hiện bằng Arial/Roboto cỡ tương đương → khi đổi sang Be Vietnam Pro dòng chữ
+   gần như không nhảy (giảm CLS trên điện thoại). Số tính bằng fontTools so với Liberation Sans (cùng số đo Arial). */
+@font-face {
+  font-family: 'Be Vietnam Pro Fallback';
+  font-weight: 400;
+  src: local('Arial'), local('ArialMT'), local('Liberation Sans'), local('LiberationSans'), local('Roboto'), local('Roboto-Regular');
+  size-adjust: 107.8%;
+  ascent-override: 92.8%;
+  descent-override: 24.6%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: 'Be Vietnam Pro Fallback';
+  font-weight: 500;
+  src: local('Arial'), local('ArialMT'), local('Liberation Sans'), local('LiberationSans'), local('Roboto'), local('Roboto-Regular');
+  size-adjust: 109.0%;
+  ascent-override: 91.7%;
+  descent-override: 24.3%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: 'Be Vietnam Pro Fallback';
+  font-weight: 600;
+  src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold'), local('LiberationSans-Bold'), local('Roboto Bold'), local('Roboto-Bold');
+  size-adjust: 103.8%;
+  ascent-override: 96.3%;
+  descent-override: 25.5%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: 'Be Vietnam Pro Fallback';
+  font-weight: 700;
+  src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold'), local('LiberationSans-Bold'), local('Roboto Bold'), local('Roboto-Bold');
+  size-adjust: 105.0%;
+  ascent-override: 95.2%;
+  descent-override: 25.2%;
+  line-gap-override: 0%;
+}

@@ -16,6 +16,8 @@ a { color: var(--primary); text-underline-offset: 3px; }
 a:hover { color: var(--primary-hover); }
 :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 4px; }
 img, svg { display: block; max-width: 100%; }
+/* Phần chỉ dùng được khi có JavaScript: giữ chỗ sẵn trong bố cục (không bật hidden rồi mở ra sau → bảng bên dưới khỏi nhảy) */
+html:not(.js) .js-only { display: none !important; }
 .num { font-variant-numeric: tabular-nums; }
 .muted { color: var(--muted); }
 .visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

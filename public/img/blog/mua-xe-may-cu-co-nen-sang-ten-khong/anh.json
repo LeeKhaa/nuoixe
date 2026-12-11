@@ -11,7 +11,12 @@
       "credit": "Ảnh: David McKelvey from Brisbane, Australia · CC BY 2.0 · Wikimedia Commons",
       "artist": "David McKelvey from Brisbane, Australia",
       "license": "CC BY 2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Honda_dealer,_Au_Co,_West_Lake_(6923130608).jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Honda_dealer,_Au_Co,_West_Lake_(6923130608).jpg",
+      "webp": [
+        480,
+        800,
+        1200
+      ]
     },
     {
       "file": "2.jpg",
@@ -34,7 +39,12 @@
       "credit": "Ảnh: Nicolas Lannuzel from Singapore, Singapore · CC BY-SA 2.0 · Wikimedia Commons",
       "artist": "Nicolas Lannuzel from Singapore, Singapore",
       "license": "CC BY-SA 2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Hanoi_street_scene-_motorbikes_(22522817795).jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Hanoi_street_scene-_motorbikes_(22522817795).jpg",
+      "webp": [
+        480,
+        800,
+        1200
+      ]
     }
   ]
 }

@@ -11,7 +11,12 @@
       "credit": "Ảnh: Graeme Newcomb · CC BY 2.0 · Wikimedia Commons",
       "artist": "Graeme Newcomb",
       "license": "CC BY 2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Woman_on_motor-scooter_in_Vietnam.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Woman_on_motor-scooter_in_Vietnam.jpg",
+      "webp": [
+        480,
+        800,
+        1200
+      ]
     },
     {
       "file": "2.jpg",
@@ -22,7 +27,12 @@
       "credit": "Ảnh: Millermaster · CC0 · Wikimedia Commons",
       "artist": "Millermaster",
       "license": "CC0",
-      "source": "https://commons.wikimedia.org/wiki/File:Honda_Vision_110-002.JPG"
+      "source": "https://commons.wikimedia.org/wiki/File:Honda_Vision_110-002.JPG",
+      "webp": [
+        480,
+        800,
+        1200
+      ]
     }
   ]
 }

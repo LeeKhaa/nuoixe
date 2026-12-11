@@ -12,7 +12,12 @@
       "credit": "Ảnh: cloud.shepherd · CC BY 2.0 · Wikimedia Commons",
       "artist": "cloud.shepherd",
       "license": "CC BY 2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Motorbikes_in_Hanoi_(22901065530).jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Motorbikes_in_Hanoi_(22901065530).jpg",
+      "webp": [
+        480,
+        800,
+        1200
+      ]
     }
   ]
 }
