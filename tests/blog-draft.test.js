@@ -23,6 +23,14 @@ test('bắt số AI tự viết, khóa lạ, link ngoài, thiếu từ khóa, tr
   has(checkDraft(draft({ extra: ' Hai xe chênh nhau vài triệu đồng.' }), { keyword: 'vision hay lead', existing, nums }), 'bằng chữ');
   has(checkDraft(draft({ extra: ' Lead là dòng xe phân khối lớn.' }), { keyword: 'vision hay lead', existing, nums }), 'phân khối lớn');
   has(checkDraft('không có phần đầu', { nums }), 'YAML');
+  const noImg = draft().replace(/^anh:\n(  .*\n)+/m, '').replace(/^!\[.*\]\(anh-1\)\n/m, '');
+  has(checkDraft(noImg, { keyword: 'vision hay lead', existing, nums }), 'ảnh minh hoạ');
+  has(checkDraft(draft({ extra: '\n\n![ảnh lạ](anh-3)' }), { keyword: 'vision hay lead', existing, nums }), 'anh-3');
+  has(checkDraft(draft({ extra: ' ![x](https://a.com/b.jpg)' }), { keyword: 'vision hay lead', existing, nums }), 'link ảnh ngoài');
+  has(checkDraft(draft().replace('alt: "Honda Vision màu đỏ đỗ bên lề đường phố"', 'alt: "xe"'), { keyword: 'vision hay lead', existing, nums }), 'alt dài');
+  // Số hiệu văn bản, năm không bị coi là số tự viết; số tiền thì có
+  assert.deepEqual(checkDraft(draft({ extra: ' Theo Nghị định 168/2024/NĐ-CP, Điều 7, áp dụng từ năm 2025.' }), { keyword: 'vision hay lead', existing, nums }), []);
+  has(checkDraft(draft({ extra: ' Phạt từ 400.000 đồng.' }), { keyword: 'vision hay lead', existing, nums }), 'số tự viết');
 });
 
 test('viết nháp: AI sai thì được báo lỗi để sửa, code tự gắn nháp + ngày', async () => {

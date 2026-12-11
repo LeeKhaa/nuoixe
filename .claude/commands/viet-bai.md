@@ -92,6 +92,8 @@ faq:
 
 Không ghi `reviewed`. Chỉ người dùng duyệt mới được thêm.
 
+**Ảnh minh hoạ (bắt buộc):** thêm danh sách `anh:` (1–3 ảnh Wikimedia Commons) và chèn ảnh trong bài bằng `![mô tả](anh-N)`, làm đúng mục "Bước 4. Ảnh minh hoạ" trong `.claude/commands/dang-bai.md`. Workflow "Ảnh bài viết" tự tải ảnh khi đẩy nhánh `nhap/<slug>`.
+
 # Bước 5. Tự kiểm và sửa
 
 1. `node scripts/kiem-bai.js content/blog/<slug>.md`: kiểm độ dài, từ khóa, số tự viết, link, trùng bài. Còn lỗi thì sửa tới khi đạt.

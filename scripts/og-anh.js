@@ -31,8 +31,8 @@ export const PAGES = {
 export const carPages = () => Object.fromEntries(xe.withPage().map((m) => [`xe-${m.slug}`, [`${m.typeLabel} ${m.brand}`, m.fullName, 'Giá từng phiên bản, ăn xăng, chi phí nuôi mỗi tháng']]));
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
-const logo = (s) => `<svg width="${s}" height="${s}" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#c2410c"/><path d="M7 22a9 9 0 0 1 18 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M16 22l5-7" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>`;
-const fontFaces = [400, 600, 700].flatMap((w) => ['vietnamese', 'latin', 'latin-ext'].map((s) => `@font-face{font-family:B;font-weight:${w};src:url(${FONTS}be-vietnam-pro-${s}-${w}-normal.woff2)}`)).join('');
+export const logo = (s) => `<svg width="${s}" height="${s}" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#c2410c"/><path d="M7 22a9 9 0 0 1 18 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M16 22l5-7" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>`;
+export const fontFaces = [400, 600, 700].flatMap((w) => ['vietnamese', 'latin', 'latin-ext'].map((s) => `@font-face{font-family:B;font-weight:${w};src:url(${FONTS}be-vietnam-pro-${s}-${w}-normal.woff2)}`)).join('');
 const html = ([kicker, title, sub]) => `<!DOCTYPE html><html><head><meta charset="utf-8"><style>${fontFaces}
 *{margin:0;box-sizing:border-box}body{width:1200px;height:630px;font-family:B;background:#fff;color:#14181f;position:relative;overflow:hidden}
 .bar{position:absolute;left:0;top:0;bottom:0;width:16px;background:#c2410c}.wm{position:absolute;right:-90px;bottom:-110px;opacity:.07}

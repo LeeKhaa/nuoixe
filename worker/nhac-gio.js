@@ -10,7 +10,6 @@ export const REPO = 'LeeKhaa/nuoixe';
 export const JOBS = [
   { file: 'cap-nhat-xang.yml', at: '00:23' },
   { file: 'cap-nhat-xang.yml', at: '09:23' },
-  { file: 'viet-nhap.yml', at: '01:17', days: [1], only: true },
   { file: 'cap-nhat-xe.yml', at: '01:41', days: [1] },
   { file: 'cap-nhat-moc.yml', at: '02:13' },
 ];

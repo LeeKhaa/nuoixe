@@ -7,12 +7,57 @@ import { numbers, fill } from './blog.numbers.js';
 
 const DIR = new URL('../../content/blog/', import.meta.url);
 const DATE = /^\d{4}-\d{2}-\d{2}(T\d{2}:\d{2})?$/;
-export const CATEGORIES = { 'chi-phi': 'Chi phí', 'tra-gop': 'Trả góp', 'chon-xe': 'Chọn xe' };
+export const CATEGORIES = { 'chi-phi': 'Chi phí', 'tra-gop': 'Trả góp', 'chon-xe': 'Chọn xe', 'kien-thuc': 'Kiến thức xe', 'luat-xe': 'Luật và giấy tờ' };
 export const TOOLS = {
   '/chi-phi-nuoi-xe': { title: 'Tính chi phí nuôi xe', desc: 'So tối đa 4 xe, tiền xăng, nhớt, gửi xe mỗi tháng' },
   '/tra-gop-xe-may': { title: 'Tính trả góp xe máy', desc: 'So tối đa 3 gói, ra lãi suất thật' },
   '/xe': { title: 'Giá và mức ăn xăng các xe', desc: 'Giá niêm yết hãng, mức ăn xăng, bình xăng' },
+  '/so-sanh-xe': { title: 'So sánh 2 xe máy', desc: 'Giá lăn bánh, ăn xăng, tổng chi phí sau 3 năm' },
+  '/gia-lan-banh': { title: 'Tính giá lăn bánh', desc: 'Giá xe + trước bạ + biển số + bảo hiểm' },
+  '/gia-xang': { title: 'Giá xăng hôm nay', desc: 'Giá vùng 1, vùng 2 và các kỳ điều chỉnh' },
+  '/xe-dien-hay-xe-xang': { title: 'Xe điện hay xe xăng', desc: 'So tiền sạc với tiền xăng mỗi tháng' },
+  '/phi-sang-ten-xe': { title: 'Phí sang tên xe máy', desc: 'Lệ phí trước bạ và đăng ký khi mua xe cũ' },
+  '/muc-phat-xe-may': { title: 'Mức phạt lỗi xe máy', desc: 'Tra mức phạt và trừ điểm bằng lái' },
+  '/kiem-dinh-khi-thai': { title: 'Kiểm định khí thải xe máy', desc: 'Ngày bắt đầu và hạn theo năm sản xuất' },
+  '/thi-bang-lai-xe-may': { title: 'Thi thử bằng lái xe máy', desc: 'Đề ngẫu nhiên như thi thật, có đáp án' },
+  '/le-phi-thi-bang-lai': { title: 'Lệ phí thi bằng lái', desc: 'Phí sát hạch và cấp bằng xe máy, ô tô' },
 };
+
+// Ảnh trong bài. Phần đầu bài ghi danh sách anh: (ảnh 1 là ảnh đầu bài); workflow "Ảnh bài viết" tải ảnh,
+// cắt cỡ và ghi public/img/blog/<slug>/anh.json (cỡ ảnh, tác giả, giấy phép). Trong bài chèn ảnh N bằng dòng ![mô tả](anh-N).
+const IMG_DIR = new URL('../../public/img/blog/', import.meta.url);
+export const imageDir = (slug) => `/img/blog/${slug}`;
+export function imageManifest(slug) {
+  const f = new URL(`${slug}/anh.json`, IMG_DIR);
+  return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : null;
+}
+const escAttr = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+// Ghép mô tả trong bài với tệp ảnh đã tải. Ảnh chưa tải (bản nháp vừa đẩy) thì bỏ qua.
+export function postImages(slug, anh = [], manifest = imageManifest(slug)) {
+  const files = manifest?.items || [];
+  return (Array.isArray(anh) ? anh : []).map((a, i) => {
+    const m = files[i];
+    if (!m?.file) return null;
+    return {
+      n: i + 1, src: `${imageDir(slug)}/${m.file}`, width: m.width, height: m.height,
+      alt: String(a?.alt || m.alt || ''), caption: String(a?.chu_thich || ''),
+      credit: m.credit || '', source: m.source || '',
+    };
+  }).filter(Boolean);
+}
+export function figure(img, { hero = false } = {}) {
+  const credit = img.credit ? (img.source ? `<a href="${escAttr(img.source)}" rel="nofollow noopener" target="_blank">${escAttr(img.credit)}</a>` : escAttr(img.credit)) : '';
+  const cap = [escAttr(img.caption), credit].filter(Boolean).join(' · ');
+  const load = hero ? 'fetchpriority="high"' : 'loading="lazy"';
+  return `<figure class="post__fig${hero ? ' post__fig--hero' : ''}"><img src="${img.src}" alt="${escAttr(img.alt)}" width="${img.width}" height="${img.height}" ${load} decoding="async">${cap ? `<figcaption>${cap}</figcaption>` : ''}</figure>`;
+}
+// Dòng ![mô tả](anh-N) → khối <figure>; ảnh chưa có tệp thì bỏ dòng đó
+export function placeImages(md, images) {
+  return md.replace(/^!\[([^\]]*)\]\(anh-(\d+)\)[ \t]*$/gm, (_, alt, n) => {
+    const img = images.find((x) => x.n === Number(n));
+    return img ? `\n${figure({ ...img, alt: alt || img.alt })}\n` : '';
+  });
+}
 
 // "Lãi phẳng tính thế nào?" → "lai-phang-tinh-the-nao"
 export const slugify = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'd')
@@ -110,10 +155,17 @@ function parse() {
     if (!front.category) front.category = guessCategory(`${front.title || ''} ${body}`);
     const errors = validate(front, f);
     if (errors.length) throw new Error(errors.join('\n'));
-    const { html, toc } = render(body);
+    const slug = slugify(f.replace(/\.md$/, ''));
+    const manifest = imageManifest(slug);
+    const images = postImages(slug, front.anh, manifest);
+    const { html, toc } = render(placeImages(body, images));
     return {
       ...front,
-      slug: slugify(f.replace(/\.md$/, '')),
+      slug,
+      images,
+      hero: images[0] || null,
+      cover: manifest?.cover ? `${imageDir(slug)}/${manifest.cover}` : null,
+      imagesMissing: Array.isArray(front.anh) && front.anh.length > 0 && !manifest,
       date: String(front.date),
       updated: String(front.updated || front.date),
       categoryLabel: CATEGORIES[front.category],
