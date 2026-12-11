@@ -20,7 +20,7 @@ faq:
     a: "Có nơi bán giá trả góp cao hơn giá mua thẳng. Phần chênh đó cũng là chi phí vay, nên hãy hỏi giá mua thẳng trước rồi mới so."
 anh:
   - commons: "File:Motorbikes in Hanoi (22901065530).jpg"
-    alt: "Xe máy trên đường phố Hà Nội"
+    alt: "Hàng xe máy đỗ dọc bờ Hồ Tây, Hà Nội về đêm"
     cat: center
 ---
 **Trả góp 0%** chỉ có nghĩa là **lãi suất bằng 0**, chưa chắc bạn không mất thêm đồng nào. Nếu gói kèm bảo hiểm khoản vay, phí hồ sơ hay phí thu hộ, bạn vẫn trả nhiều hơn giá xe; quy ra lãi suất thì không còn là 0%. Ví dụ trong bài, gói 0% có phí tương đương lãi suất thật **{{0.lai-that-nam}}/năm**.

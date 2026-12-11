@@ -20,7 +20,7 @@ faq:
     a: "Chỉ so các xe đo cùng một cách. Trên Cẩm Nang Xe Việt, xe đo theo cách mới (UDC) có ghi chú riêng và đánh dấu * trong bảng."
 anh:
   - commons: "File:Honda winner in anthoi phuquoc.jpg"
-    alt: "Xe côn tay Honda Winner"
+    alt: "Xe côn tay Honda Winner X màu đỏ bạc đỗ gần biển ở An Thới, Phú Quốc"
     cat: center
 ---
 **Winner R ăn xăng {{winner-r.l100}} L/100 km** theo số Honda Việt Nam công bố, tức khoảng {{winner-r.kml}} km mỗi lít. Con số này cao hơn {{winner-x.ten}} đời trước ({{winner-x.l100}} L/100 km) khoảng {{winner.chenh-pct}}, nhưng lý do chính là **hai xe được đo theo hai cách khác nhau**, không phải xe mới tốn xăng hơn chừng đó.

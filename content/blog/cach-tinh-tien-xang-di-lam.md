@@ -20,7 +20,7 @@ faq:
     a: "Tiền xăng tỉ lệ thuận với giá xăng: giá xăng tăng bao nhiêu phần trăm thì tiền xăng tăng đúng bấy nhiêu phần trăm, nếu quãng đường và xe không đổi."
 anh:
   - commons: "File:Hanoi Vietnam Waiting-at-the-red-lights-01.jpg"
-    alt: "Đổ xăng xe máy tại cây xăng"
+    alt: "Người đi xe máy đội mũ bảo hiểm dừng chờ đèn xanh trên phố Hà Nội"
     cat: center
 ---
 **Cách tính tiền xăng xe máy** rất đơn giản: lấy số km đi mỗi tháng nhân với mức ăn xăng của xe, chia 100, rồi nhân với giá xăng. Ví dụ đi làm 25 km/ngày, xe ăn 2 L/100 km, xăng {{xang.gia}}/lít thì mỗi tháng hết khoảng **{{xang25.tien}}**.

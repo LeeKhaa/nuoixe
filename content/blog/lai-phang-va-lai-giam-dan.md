@@ -20,7 +20,7 @@ faq:
     a: "Chỉ khi con số lãi phẳng thấp hơn hẳn. Lãi phẳng 1,5%/tháng tương đương khoảng {{phang.lai-that-thang}}/tháng lãi giảm dần, nên muốn so thì phải quy về cùng một kiểu."
 anh:
   - commons: "File:Honda Airblade 125 scooters. Cambodia, Sihanoukville.jpg"
-    alt: "Xe tay ga Honda Air Blade 160"
+    alt: "Xe tay ga Honda Air Blade 125 đời cũ màu đỏ đen"
     cat: center
 ---
 **Lãi phẳng và lãi giảm dần** khác nhau ở chỗ tiền lãi được tính trên số nào: lãi phẳng tính trên **số vay ban đầu** suốt kỳ hạn, còn lãi giảm dần tính trên **số nợ còn lại**. Vì vậy cùng ghi "1,5%/tháng", lãi phẳng có lãi suất thật khoảng {{phang.lai-that-nam}}/năm, gần gấp đôi lãi giảm dần ({{giam.lai-that-nam}}/năm).
