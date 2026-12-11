@@ -2,14 +2,16 @@
 // kiểm tra theo đúng luật lúc build, lưu nháp / đăng / ẩn, lịch sử và khôi phục bản cũ.
 import { api, meta, esc, when, ago, toast, errorBox, setGuard } from './app.js';
 import {
-  fillSafe, unknownKeys, validate, autoDescription, guessCategory, cleanPasted, render, placeImages, postImages, figure, checkPost, slugify, POST_LIMITS,
+  fillSafe, unknownKeys, validate, autoDescription, guessCategory, cleanPasted, render, placeImages, postImages, figure, checkPost, slugify, dropImageRef, POST_LIMITS,
 } from '../models/blog.rules.js';
+import { uploadDialog, RULES as IMG } from './anh.js';
+import { deletePost } from './xoa.js';
 
 const EMPTY = { title: '', category: '', description: '', summary: '', tool: '', cars: [], faq: [], draft: true, date: '', updated: '', reviewed: '', anh: [], body: '' };
 const vnNow = () => new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 16);
 
 // Kiểm tra như lúc build: errors chặn đăng, notes là gợi ý
-export function check(post, slug, m, { publish }) {
+export function check(post, slug, m, { publish, manifest = m.images[slug] || null }) {
   const errors = [], notes = [];
   const all = [post.title, post.description, post.summary, post.body, ...post.faq.flatMap((x) => [x.q, x.a])].join('\n');
   for (const k of unknownKeys(all, m.numbers)) errors.push(`Ô số {{${k}}} không có. Bấm “Chèn số liệu” để chọn ô có sẵn.`);
@@ -23,7 +25,6 @@ export function check(post, slug, m, { publish }) {
   if (!front.category) front.category = guessCategory(`${front.title} ${body}`);
   const vErrors = validate(front, '', { cums: m.cums }).map((x) => x.replace(/^: /, ''));
   errors.push(...vErrors);
-  const manifest = m.images[slug] || null;
   const images = postImages(slug || 'moi', front.anh, manifest);
   const { html, toc } = render(placeImages(body, images));
   const p = { ...front, html, imagesMissing: front.anh?.length > 0 && !manifest };
@@ -41,7 +42,8 @@ export async function editor(main, slug) {
   try {
     [m, data] = await Promise.all([meta(), slug ? api(`post?slug=${encodeURIComponent(slug)}`) : { post: { ...EMPTY }, sha: null }]);
   } catch (e) { main.innerHTML = errorBox(e); return; }
-  const st = { slug, sha: data.sha, post: { ...EMPTY, ...data.post }, saved: '', restoredFrom: null, tab: 'write', busy: false, lastField: null, serverErrors: null };
+  const st = { slug, sha: data.sha, post: { ...EMPTY, ...data.post }, saved: '', restoredFrom: null, tab: 'write', busy: false, lastField: null, serverErrors: null,
+    images: slug ? (data.images ?? null) : null, local: {} };
   const snapshot = () => JSON.stringify([st.post.title, st.post.category, st.post.description, st.post.summary, st.post.tool, st.post.cars, st.post.faq, st.post.body, st.newSlug]);
   st.saved = snapshot();
   const dirty = () => snapshot() !== st.saved;
@@ -93,6 +95,7 @@ export async function editor(main, slug) {
     </div>
     <aside class="ad-ed__side">
       <section class="ad-card ad-check" id="ed-check" aria-live="polite"></section>
+      <section class="ad-card" id="ed-img"></section>
       <section class="ad-card">
         <h2 class="ad-card__t">Thông tin bài</h2>
         <label class="ad-lbl" for="ed-cat">Chuyên mục</label>
@@ -180,7 +183,7 @@ export async function editor(main, slug) {
   function changed() { clearTimeout(timer); timer = setTimeout(update, 150); drawHead(); }
   const effSlug = () => st.slug || st.newSlug || slugify(st.post.title || '').slice(0, 80).replace(/-$/, '');
   function update() {
-    result = check(st.post, effSlug(), m, { publish: true });
+    result = check(st.post, effSlug(), m, { publish: true, manifest: st.images });
     st.serverErrors = null;
     drawCheck();
     if (st.tab === 'preview') drawPreview();
@@ -214,13 +217,14 @@ export async function editor(main, slug) {
     const pub = !isNew() && !st.post.draft;
     const blocked = !!(result?.errors.length);
     $('#ed-actions').innerHTML = `
-      ${isNew() ? '' : '<button class="btn btn--secondary btn--sm" type="button" data-act="history">Lịch sử</button>'}
+      ${isNew() ? '' : '<button class="btn btn--ghost btn--sm ad-del" type="button" data-act="delete">Xoá bài</button><button class="btn btn--secondary btn--sm" type="button" data-act="history">Lịch sử</button>'}
       ${pub ? '<button class="btn btn--secondary btn--sm" type="button" data-act="hide">Ẩn bài</button>' : '<button class="btn btn--secondary btn--sm" type="button" data-act="draft">Lưu nháp</button>'}
       <button class="btn btn--primary btn--sm" type="button" data-act="publish"${blocked ? ' aria-disabled="true" title="Sửa lỗi ở khung Kiểm tra trước"' : ''}>${pub ? 'Cập nhật' : 'Đăng bài'}</button>`;
   }
   $('#ed-actions').addEventListener('click', (e) => {
     const a = e.target.closest('[data-act]')?.dataset.act;
     if (a === 'history') openHistory();
+    else if (a === 'delete') removePost();
     else if (a) save(a);
   });
 
@@ -237,6 +241,7 @@ export async function editor(main, slug) {
       const r = await api('post', { method: 'PUT', body: { slug: st.slug, newSlug: st.newSlug, sha: st.sha, action, post: st.post, restoredFrom: st.restoredFrom } });
       const was = st.slug;
       st.slug = r.slug; st.sha = r.sha; st.post = { ...EMPTY, ...r.post }; st.restoredFrom = null; st.newSlug = undefined;
+      drawImages();
       st.saved = snapshot();
       toast({ draft: 'Đã lưu nháp.', publish: 'Đã lưu. Web cập nhật sau khoảng 1–2 phút.', hide: 'Đã ẩn bài, bài chuyển về nháp.' }[action], 'success');
       if (!was) { history.replaceState(null, '', `#/bai/${r.slug}`); }
@@ -277,7 +282,16 @@ export async function editor(main, slug) {
       ${r.front.faq.length ? `<section class="bl-faq"><h2 class="t-h2">Câu hỏi thường gặp</h2><div class="accordion">${r.front.faq.map((f) => `<details class="accordion__item" open><summary>${esc(f.q)}</summary><div class="accordion__body"><p>${esc(f.a)}</p></div></details>`).join('')}</div></section>` : ''}
     </article>`;
   }
-  function drawPreview() { $('#ed-preview').innerHTML = previewHtml(result, st.post); $('#ed-preview').querySelectorAll('a').forEach((a) => a.setAttribute('tabindex', '-1')); }
+  function drawPreview() {
+    $('#ed-preview').innerHTML = previewHtml(result, st.post);
+    $('#ed-preview').querySelectorAll('a').forEach((a) => a.setAttribute('tabindex', '-1'));
+    localImages($('#ed-preview'));
+  }
+  // Ảnh vừa tải lên chưa có trên web (đợi dựng lại): xem trước bằng bản trong máy
+  const localImages = (root) => root.querySelectorAll('img').forEach((img) => {
+    const f = img.getAttribute('src').split('/').pop();
+    if (st.local[f]) { img.src = st.local[f]; img.closest('picture')?.querySelectorAll('source').forEach((x) => x.remove()); }
+  });
 
   // ----- Thanh định dạng Markdown -----
   const wrap = (before, after = before, ph = 'chữ') => {
@@ -352,6 +366,83 @@ export async function editor(main, slug) {
   });
   main.querySelectorAll('dialog [data-close]').forEach((b) => b.addEventListener('click', () => b.closest('dialog').close()));
 
+  // ----- Ảnh minh hoạ -----
+  function drawImages() {
+    const anh = st.post.anh || [];
+    const items = st.images?.items || [];
+    const ready = anh.length === items.length;
+    const commons = anh.some((a) => a.from === 'commons');
+    const src = (it) => (it && (st.local[it.file] || `/img/blog/${st.slug}/${it.file}`));
+    $('#ed-img').innerHTML = `
+      <div class="ad-card__row"><h2 class="ad-card__t">Ảnh minh hoạ <span class="ad-count">${anh.length}/${IMG.max}</span></h2>
+        ${isNew() ? '' : `<button class="btn btn--ghost btn--sm" type="button" data-img="up"${anh.length >= IMG.max || !ready ? ' disabled' : ''}>+ Tải ảnh lên</button>`}</div>
+      ${isNew() ? '<p class="ad-muted">Lưu nháp trước rồi thêm ảnh.</p>' : ''}
+      ${!isNew() && !ready ? `<div class="alert alert--warning ad-img-warn"><p>Bài ghi ${anh.length} ảnh nhưng mới có tệp cho ${items.length} ảnh (ảnh Wikimedia chưa tải). Bấm “Lấy ảnh Wikimedia”, đợi 2–3 phút rồi tải lại trang.</p></div>` : ''}
+      <ol class="ad-imgs">${anh.map((a, i) => {
+        const it = ready ? items[i] : null;
+        return `<li class="ad-img">
+          ${it ? `<img src="${esc(src(it))}" alt="" loading="lazy" width="96" height="64">` : '<span class="ad-img__none">Chưa có tệp</span>'}
+          <div class="ad-img__t"><b>Ảnh ${i + 1}${i === 0 ? ' · đầu bài' : ''}</b>
+            <span class="badge badge--${a.from === 'tai-len' ? 'primary' : 'neutral'}">${a.from === 'tai-len' ? 'Tải lên' : 'Wikimedia'}</span>
+            <small title="${esc(a.alt)}">${esc(a.alt)}</small>
+            ${it?.credit ? `<small class="ad-img__cr">${esc(it.credit)}</small>` : ''}
+            <span class="ad-img__act">${i > 0 ? `<button type="button" data-img="ins" data-n="${i + 1}" title="Chèn dòng ![…](anh-${i + 1}) vào chỗ con trỏ">Chèn vào bài</button>` : '<span class="ad-muted">Tự hiện trên cùng</span>'}
+              ${ready ? `<button type="button" class="ad-img__rm" data-img="rm" data-n="${i + 1}">Xoá</button>` : ''}</span>
+          </div></li>`;
+      }).join('')}</ol>
+      ${!isNew() && !anh.length ? '<p class="ad-muted">Chưa có ảnh. Ảnh 1 là ảnh đầu bài, hiện cả ở danh sách blog và khi chia sẻ link.</p>' : ''}
+      ${!isNew() && commons ? '<button class="btn btn--secondary btn--sm ad-img-wm" type="button" data-img="wm" title="Chạy việc “Ảnh bài viết” trên GitHub cho bài này">Lấy ảnh Wikimedia</button>' : ''}`;
+  }
+  $('#ed-img').addEventListener('click', async (e) => {
+    const b = e.target.closest('[data-img]');
+    if (!b || b.disabled) return;
+    const k = b.dataset.img, n = Number(b.dataset.n);
+    if (k === 'up') {
+      uploadDialog({ slug: st.slug, sha: () => st.sha, n: st.post.anh.length, onDone: (r, local) => { Object.assign(st.local, local); applyImages(r, null); } });
+    } else if (k === 'ins') {
+      const a = st.post.anh[n - 1];
+      setTab('write'); body.focus();
+      const v = body.value, at = body.selectionStart;
+      const pre = at && v[at - 1] !== '\n' ? '\n\n' : '';
+      body.setRangeText(`${pre}![${a.alt}](anh-${n})\n`, at, body.selectionEnd, 'end');
+      st.post.body = body.value; changed();
+    } else if (k === 'rm') {
+      if (!confirm(`Xoá ảnh ${n} khỏi bài? Tệp ảnh bị xoá, các dòng ![…](anh-${n}) trong bài cũng bỏ đi.${n === 1 ? ' Ảnh 2 (nếu có) thành ảnh đầu bài.' : ''}`)) return;
+      b.setAttribute('aria-busy', 'true');
+      try {
+        const r = await api('image/remove', { method: 'POST', body: { slug: st.slug, sha: st.sha, n } });
+        applyImages(r, n);
+        toast(`Đã xoá ảnh ${n}.`, 'success');
+      } catch (err) { toast(err.message, 'danger'); b.removeAttribute('aria-busy'); }
+    } else if (k === 'wm') {
+      b.setAttribute('aria-busy', 'true');
+      try {
+        await api('run', { method: 'POST', body: { file: 'anh-bai.yml', inputs: { slug: st.slug } } });
+        toast('Đã gửi lệnh tải ảnh Wikimedia. Đợi 2–3 phút rồi tải lại trang.', 'success');
+      } catch (err) { toast(err.message, 'danger'); }
+      b.removeAttribute('aria-busy');
+    }
+  });
+  // Ghi ảnh xong: máy chủ đã đổi phần anh: (và bỏ dòng ảnh đã xoá). Giữ nguyên chữ đang soạn chưa lưu.
+  function applyImages(r, removed) {
+    st.sha = r.sha;
+    st.images = r.images;
+    st.post.anh = r.post.anh;
+    if (removed) {
+      st.post.body = dropImageRef(st.post.body, removed); body.value = st.post.body;
+      const saved = JSON.parse(st.saved); saved[7] = dropImageRef(saved[7], removed); st.saved = JSON.stringify(saved);
+    }
+    drawImages(); update();
+  }
+
+  // ----- Xoá bài -----
+  async function removePost() {
+    if (dirty() && !confirm('Bài có thay đổi chưa lưu, xoá bài sẽ bỏ luôn. Tiếp tục?')) return;
+    if (await deletePost({ slug: st.slug, title: st.post.title || st.slug, sha: st.sha, draft: st.post.draft })) {
+      setGuard(null); location.hash = '#/bai';
+    }
+  }
+
   // ----- Lịch sử, khôi phục -----
   const hist = $('#ed-hist');
   async function openHistory() {
@@ -370,9 +461,9 @@ export async function editor(main, slug) {
     try {
       const v = await api(`post?slug=${encodeURIComponent(st.slug)}&ref=${sha}`);
       const p = { ...EMPTY, ...v.post };
-      $('#hist-view').innerHTML = `<div class="ad-hist__bar"><span>Bản <code>${sha.slice(0, 7)}</code> · ${esc(ago(p.updated || p.date))}</span><button class="btn btn--primary btn--sm" type="button" data-restore>Khôi phục bản này</button></div><div class="ad-preview">${previewHtml(check(p, st.slug, m, { publish: false }), p)}</div>`;
+      $('#hist-view').innerHTML = `<div class="ad-hist__bar"><span>Bản <code>${sha.slice(0, 7)}</code> · ${esc(ago(p.updated || p.date))}</span><button class="btn btn--primary btn--sm" type="button" data-restore>Khôi phục bản này</button></div><div class="ad-preview">${previewHtml(check(p, st.slug, m, { publish: false, manifest: v.images }), p)}</div>`;
       $('#hist-view [data-restore]').addEventListener('click', () => {
-        st.post = { ...st.post, ...p, draft: st.post.draft, date: st.post.date, updated: st.post.updated, reviewed: st.post.reviewed };
+        st.post = { ...st.post, ...p, anh: st.post.anh, draft: st.post.draft, date: st.post.date, updated: st.post.updated, reviewed: st.post.reviewed };
         st.restoredFrom = sha;
         fillForm(); update(); hist.close();
         toast('Đã đưa bản cũ vào trình soạn. Bấm Lưu để ghi lại thành bản mới.', 'info');
@@ -383,5 +474,6 @@ export async function editor(main, slug) {
   fillForm();
   setTab('write');
   update();
+  drawImages();
   if (isNew()) title.focus();
 }

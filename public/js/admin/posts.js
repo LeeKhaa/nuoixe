@@ -1,5 +1,6 @@
 // Màn Bài viết: danh sách bài (đã đăng + nháp), lọc theo chuyên mục, trạng thái, tìm theo tên; cờ việc cần xử lý.
-import { api, meta, esc, when, errorBox } from './app.js';
+import { api, meta, esc, when, ago, errorBox } from './app.js';
+import { deletePost, restorePost } from './xoa.js';
 
 const fold = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/gi, 'd').toLowerCase();
 const STATUS = [['', 'Tất cả'], ['dang', 'Đã đăng'], ['nhap', 'Nháp'], ['xu-ly', 'Cần xử lý']];
@@ -25,7 +26,14 @@ export async function postList(main, params = new URLSearchParams()) {
       <tbody id="ad-rows"></tbody>
     </table></div>
     <p class="ad-empty" id="ad-empty" hidden>Không có bài nào khớp.</p>
-  </section>`;
+  </section>
+  ${p.deleted?.length ? `<section class="ad-card">
+    <div class="ad-card__head"><h2>Bài đã xoá gần đây</h2><span class="ad-muted">Khôi phục lại cả bài và ảnh như trước lúc xoá</span></div>
+    <ul class="ad-feed">${p.deleted.map((d, i) => `<li class="ad-feed__row">
+      <span><b>${esc(d.title)}</b><small>/blog/${esc(d.slug)} · xoá ${esc(ago(d.at))} · ${esc(d.author)}</small></span>
+      <button class="btn btn--secondary btn--sm" type="button" data-restore="${i}">Khôi phục</button>
+    </li>`).join('')}</ul>
+  </section>` : ''}`;
 
   const rows = main.querySelector('#ad-rows');
   const draw = () => {
@@ -36,7 +44,7 @@ export async function postList(main, params = new URLSearchParams()) {
       <td>${x.draft ? '<span class="badge badge--warning">Nháp</span>' : '<span class="badge badge--success">Đã đăng</span>'}</td>
       <td><span class="ad-nowrap">${esc(when(x.updated).slice(0, 10))}</span></td>
       <td><div class="ad-flags">${x.errors.length ? `<span class="badge badge--danger" title="${esc(x.errors.join('\n'))}">Lỗi khi build</span>` : ''}${x.flags.map((f) => `<span class="badge badge--neutral">${esc(f.label)}</span>`).join('')}</div></td>
-      <td class="ad-cell-act">${x.draft ? '' : `<a class="ad-ext" href="/blog/${esc(x.slug)}" target="_blank" rel="noopener" title="Xem trên web" aria-label="Xem trên web">↗</a>`}</td>
+      <td class="ad-cell-act">${x.draft ? '' : `<a class="ad-ext" href="/blog/${esc(x.slug)}" target="_blank" rel="noopener" title="Xem trên web" aria-label="Xem trên web">↗</a>`}<button class="ad-ext ad-ext--del" type="button" data-del="${esc(x.slug)}" title="Xoá bài" aria-label="Xoá bài ${esc(x.title)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg></button></td>
     </tr>`).join('');
     main.querySelector('#ad-empty').hidden = list.length > 0;
     for (const [k] of STATUS) main.querySelector(`[data-n="${k}"]`).textContent = count(k);
@@ -47,6 +55,16 @@ export async function postList(main, params = new URLSearchParams()) {
   main.querySelectorAll('[data-loc]').forEach((b) => b.addEventListener('click', () => { state.loc = b.dataset.loc; draw(); }));
   main.querySelector('#ad-cat').addEventListener('change', (e) => { state.cat = e.target.value; draw(); });
   main.querySelector('#ad-q').addEventListener('input', (e) => { state.q = e.target.value; draw(); });
+  rows.addEventListener('click', async (e) => {
+    const slug = e.target.closest('[data-del]')?.dataset.del;
+    const x = slug && p.posts.find((y) => y.slug === slug);
+    if (x && await deletePost(x)) postList(main, new URLSearchParams(location.hash.split('?')[1] || ''));
+  });
+  main.querySelectorAll('[data-restore]').forEach((b) => b.addEventListener('click', async () => {
+    b.setAttribute('aria-busy', 'true'); b.disabled = true;
+    if (await restorePost(p.deleted[Number(b.dataset.restore)])) postList(main, new URLSearchParams(location.hash.split('?')[1] || ''));
+    else { b.disabled = false; b.removeAttribute('aria-busy'); }
+  }));
   draw();
 }
 

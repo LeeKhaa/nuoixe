@@ -2,6 +2,8 @@
 import { overview } from './overview.js';
 import { postList } from './posts.js';
 import { editor } from './editor.js';
+import { dataPage } from './solieu.js';
+import { chatPage } from './troly.js';
 
 export const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 
@@ -58,6 +60,21 @@ export function errorBox(e) {
   return `<div class="alert alert--danger" role="alert"><p><b>Không tải được.</b> ${esc(e.message)}</p></div>`;
 }
 
+// Hộp thoại tạm: thêm vào trang, đóng là gỡ. Nút [data-close] đóng hộp.
+export function openDialog(html, { wide = false } = {}) {
+  const d = document.createElement('dialog');
+  d.className = `ad-dlg${wide ? ' ad-dlg--mid' : ''}`;
+  d.innerHTML = html;
+  document.body.append(d);
+  d.addEventListener('close', () => d.remove());
+  d.addEventListener('click', (e) => { if (e.target.closest('[data-close]')) d.close(); });
+  d.showModal();
+  return d;
+}
+// Số tiền: "18.730" → 18730; gõ sai thì NaN
+export const parseMoney = (s) => { const t = String(s).replace(/[.\s,đ]/g, ''); return /^\d+$/.test(t) ? Number(t) : NaN; };
+export const money = (n) => (Number.isFinite(Number(n)) ? Number(n).toLocaleString('vi-VN') : '');
+
 // Chặn rời trang khi còn thay đổi chưa lưu
 let guard = null;
 export const setGuard = (fn) => { guard = fn; };
@@ -76,6 +93,8 @@ async function route() {
   main.innerHTML = '<p class="ad-loading">Đang tải…</p>';
   if (a === 'bai' && b) { nav('posts'); await editor(main, b === 'moi' ? null : decodeURIComponent(b)); }
   else if (a === 'bai') { nav('posts'); await postList(main, new URLSearchParams(qs || '')); }
+  else if (a === 'so-lieu') { nav('data'); await dataPage(main, new URLSearchParams(qs || '')); }
+  else if (a === 'tro-ly') { nav('chat'); await chatPage(main); }
   else { nav('overview'); await overview(main); }
   main.focus({ preventScroll: true });
 }

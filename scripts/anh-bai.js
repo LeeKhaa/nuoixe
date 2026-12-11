@@ -5,6 +5,7 @@
 //                    hoặc tim: "honda vision scooter"  (tìm trên Commons, tự lấy ảnh đầu tiên đạt giấy phép và cỡ; chon: 2 = lấy ảnh đạt thứ 2)
 //                    alt: "mô tả đúng nội dung ảnh"
 //                    cat: top | center | bottom     (tuỳ chọn: giữ phần nào khi cắt 3:2)
+//                  - tai_len: tai-xxxx.jpg            ảnh tải lên từ trang quản trị (đã cắt sẵn): giữ nguyên tệp, không tải lại
 // Ra public/img/blog/<slug>/: 1.jpg, 2.jpg… (1200×800) kèm bản WebP 1-480/800/1200.webp, cover.jpg (1200×630, ảnh chia sẻ link có tiêu đề bài),
 // anh.json (cỡ ảnh, tác giả, giấy phép, link nguồn → build ghi chú thích ghi công tác giả dưới ảnh).
 // Cần Playwright: npm i --no-save playwright && npx playwright install --with-deps chromium
@@ -18,7 +19,7 @@ import { site } from '../app/config.js';
 import { numbers, fill } from '../app/models/blog.numbers.js';
 import { CATEGORIES } from '../app/models/blog.model.js';
 import { fontFaces, logo } from './og-anh.js';
-import { makeWebp } from './anh-webp.js';
+import { makeWebp, webpName } from './anh-webp.js';
 
 const BLOG = new URL('../content/blog/', import.meta.url);
 const OUT = new URL('../public/img/blog/', import.meta.url);
@@ -28,9 +29,10 @@ export const W = 1200, H = 800, OG_H = 630;
 export const FREE = /^(cc0|cc[ -]by(-sa)?[ -][\d.]+|cc[ -]by(-sa)?$|public domain|pd\b|pd-|attribution$|attribution-sharealike)/i;
 
 const strip = (h) => String(h || '').replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/\s+/g, ' ').trim();
-export const specHash = (anh) => crypto.createHash('sha1').update(JSON.stringify(anh.map((a) => [a.commons || `tim:${a.tim}:${a.chon || 1}`, a.cat || '']))).digest('hex').slice(0, 12);
+export const specHash = (anh) => crypto.createHash('sha1').update(JSON.stringify(anh.map((a) => [a.tai_len ? `tai:${a.tai_len}` : a.commons || `tim:${a.tim}:${a.chon || 1}`, a.cat || '']))).digest('hex').slice(0, 12);
 // Ảnh i đã tải khớp mô tả: cùng tệp Commons (hoặc cùng câu tìm), cùng cách cắt
-const same = (a, m) => !!m && (a.cat || '') === (m.cat || '') && (a.commons ? norm(a.commons) === norm(m.commons) : a.tim === m.query && (a.chon || 1) === (m.chon || 1));
+// Ảnh tải lên: cùng tệp
+const same = (a, m) => !!m && (a.tai_len ? !!m.tai_len && m.file === a.tai_len : !m.tai_len && (a.cat || '') === (m.cat || '') && (a.commons ? norm(a.commons) === norm(m.commons) : a.tim === m.query && (a.chon || 1) === (m.chon || 1)));
 const norm = (f) => String(f || '').replace(/_/g, ' ').trim();
 
 export function readPost(slug, nums = numbers()) {
@@ -119,18 +121,36 @@ h1{margin-top:18px;font-size:58px;line-height:1.12;font-weight:700;text-shadow:0
 </style></head><body><img src="${src}"><div class="sh"></div><div class="bar"></div><div class="in"><div class="br">${logo(48)}${esc(site.name)}</div>
 <span class="k">${esc(kicker)}</span><h1>${esc(title)}</h1><div class="u">${new URL(site.url).host}</div></div></body></html>`;
 
+// Các ảnh tải lên đang có trong anh.json
+function uploaded(slug) {
+  const f = new URL(`${slug}/anh.json`, OUT);
+  if (!fs.existsSync(f)) return [];
+  return (JSON.parse(fs.readFileSync(f, 'utf8')).items || []).filter((m) => m.tai_len);
+}
+
 export async function processPost(slug, front, page) {
   const anh = front.anh;
   const dir = new URL(`${slug}/`, OUT);
-  fs.rmSync(dir, { recursive: true, force: true });
+  // Giữ ảnh tải lên từ trang quản trị (tệp tai-*.jpg + bản WebP), xoá phần còn lại rồi làm lại
+  const kept = uploaded(slug);
+  const keep = new Set(kept.flatMap((m) => [m.file, ...(m.webp || []).map((w) => webpName(m.file, w))]));
+  if (fs.existsSync(dir)) for (const f of fs.readdirSync(dir)) if (!keep.has(f)) fs.rmSync(new URL(f, dir), { recursive: true, force: true });
   fs.mkdirSync(dir, { recursive: true });
   const items = [];
   let first = null;
   for (const [i, a] of anh.entries()) {
+    if (a.tai_len) {
+      const m = kept.find((x) => x.file === a.tai_len);
+      if (!m || !fs.existsSync(new URL(m.file, dir))) throw new Error(`ảnh ${i + 1}: không thấy tệp tải lên ${a.tai_len}`);
+      if (!first) first = { src: `data:image/jpeg;base64,${fs.readFileSync(new URL(m.file, dir)).toString('base64')}`, pos: 'center' };
+      items.push(m);
+      console.log(`  ${m.file} (ảnh tải lên, giữ nguyên)`);
+      continue;
+    }
     let info, title = a.commons, others;
     if (a.commons) info = await commonsInfo(a.commons);
     else if (a.tim) ({ info, title, others } = await commonsSearch(a.tim, Number(a.chon) || 1));
-    else throw new Error(`ảnh ${i + 1}: cần commons: hoặc tim:`);
+    else throw new Error(`ảnh ${i + 1}: cần commons:, tim: hoặc tai_len:`);
     const c = credit(info);
     if (!FREE.test(c.license)) throw new Error(`${a.commons}: giấy phép "${c.license}" không cho dùng lại tự do. Chọn ảnh CC0, CC BY hoặc CC BY-SA.`);
     if ((info.width || 0) < 800) throw new Error(`${a.commons}: ảnh gốc chỉ rộng ${info.width}px, cần ít nhất 800px`);
@@ -165,7 +185,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   let failed = 0;
   for (const slug of todo) {
     console.log(`Bài ${slug}:`);
-    try { await processPost(slug, readPost(slug, nums), page); } catch (err) { failed++; console.error(`  LỖI: ${err.message}`); fs.rmSync(new URL(`${slug}/`, OUT), { recursive: true, force: true }); }
+    try { await processPost(slug, readPost(slug, nums), page); } catch (err) { failed++; console.error(`  LỖI: ${err.message}`); }
   }
   await b.close();
   process.exit(failed ? 1 : 0);

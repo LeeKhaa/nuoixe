@@ -60,6 +60,13 @@ export function placeImages(md, images) {
   });
 }
 
+// Bỏ ảnh n khỏi bài: xoá dòng ![…](anh-n), ảnh sau nó lùi số (anh-3 → anh-2)
+export function dropImageRef(md, n) {
+  return String(md)
+    .replace(new RegExp(`^!\\[[^\\]]*\\]\\(anh-${n}\\)[ \\t]*\\n?`, 'gm'), '')
+    .replace(/^(!\[[^\]]*\]\(anh-)(\d+)\)/gm, (all, a, k) => (Number(k) > n ? `${a}${Number(k) - 1})` : all));
+}
+
 // "Lãi phẳng tính thế nào?" → "lai-phang-tinh-the-nao"
 export const slugify = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'd')
   .toLowerCase().replace(/<[^>]+>/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');

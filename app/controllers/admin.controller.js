@@ -13,6 +13,27 @@ export const page = () => ({ view: 'admin/index', data: { site, pageTitle: `Qu�
 
 // dist/admin/meta.json: ô số (khóa → số đang dùng), xe, đường dẫn có trên web, ảnh đã tải.
 // Trình soạn và API dùng file này để kiểm tra bài giống hệt lúc build.
+// Mã nguồn, dữ liệu có link cứng tới bài blog (bài đó không xoá được từ trang quản trị cho tới khi bỏ link)
+const CODE_DIRS = ['../../app/', '../../data/', '../../public/js/'];
+export function codeRefs(slugs) {
+  const out = {};
+  const walk = (dir) => {
+    for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+      const f = new URL(e.name + (e.isDirectory() ? '/' : ''), dir);
+      if (e.isDirectory()) { if (e.name !== 'vendor') walk(f); continue; }
+      if (!/\.(js|json|html)$/.test(e.name)) continue;
+      const text = fs.readFileSync(f, 'utf8');
+      for (const [, s] of text.matchAll(/\/blog\/([a-z0-9-]+)/g)) {
+        if (!slugs.includes(s)) continue;
+        const rel = f.pathname.slice(new URL('../../', import.meta.url).pathname.length);
+        (out[s] ||= []).includes(rel) || out[s].push(rel);
+      }
+    }
+  };
+  for (const d of CODE_DIRS) walk(new URL(d, import.meta.url));
+  return out;
+}
+
 export function meta(paths) {
   const sl = soLieu().data;
   const numbers = allNumbers();
@@ -29,6 +50,7 @@ export function meta(paths) {
     tools: Object.fromEntries(Object.entries(blog.TOOLS).map(([k, v]) => [k, v.title])),
     limits: POST_LIMITS,
     paths: [...paths].sort(),
+    codeRefs: codeRefs(slugs),
     images: Object.fromEntries(slugs.map((s) => [s, blog.imageManifest(s)]).filter(([, m]) => m)),
   };
 }

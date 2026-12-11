@@ -2,7 +2,8 @@
 // Đăng nhập: Cloudflare Access (mã gửi qua email) chặn /admin và /api/admin trước khi tới đây;
 // worker kiểm tra lại chữ ký thẻ Access (Cf-Access-Jwt-Assertion), thiếu cấu hình thì từ chối hết (không mở cửa).
 // Ghi bài: qua GitHub (GH_TOKEN), mỗi lần lưu là một commit vào main → Cloudflare tự build lại web.
-// Chỉ ghi được file content/blog/<slug>.md. Không xoá bài: ẩn bài = chuyển về nháp.
+// Chỉ ghi được bài (content/blog/<slug>.md), ảnh bài (public/img/blog/<slug>/) và số liệu (data/xe.json, data/xang.json,
+// data/lich-su-xang.json). Xoá bài = một commit xoá bài + ảnh, khôi phục lại được từ bản trước commit đó.
 //
 // Cấu hình (Cloudflare → Worker nuoixe → Settings → Variables and Secrets):
 //   ACCESS_TEAM  tên miền nhóm Access, vd. ten-nhom.cloudflareaccess.com
@@ -12,12 +13,17 @@
 import { parse as parseYaml, parseDocument, Document } from 'yaml';
 import {
   fillSafe, unknownKeys, splitPost, cleanPasted, autoDescription, guessCategory, validate, slugify, render, placeImages,
-  postImages, checkPost, CATEGORIES, TOOLS,
+  postImages, checkPost, dropImageRef, CATEGORIES, TOOLS,
 } from '../app/models/blog.rules.js';
 import { REPO, JOBS } from './nhac-gio.js';
+import {
+  json, fail, GhError, gh, graphql, toB64, fromB64, meta, vnNow, SLUG, mainHead, commitFiles, readText, listDir, commitInfo,
+} from './admin-core.js';
+import { dataRoute } from './admin-data.js';
+
+export { resetMetaCache, vnNow } from './admin-core.js';
 
 const DIR = 'content/blog';
-const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 // Việc được bấm chạy lại từ trang quản trị (file workflow → input được phép gửi)
 export const RUNNABLE = {
   'cap-nhat-xang.yml': [],
@@ -28,9 +34,6 @@ export const RUNNABLE = {
 };
 // Việc không hiện ở trang quản trị
 const HIDDEN = new Set(['viet-nhap.yml']);
-
-const json = (data, status = 200) => Response.json(data, { status, headers: { 'cache-control': 'no-store' } });
-const fail = (status, error, extra = {}) => json({ error, ...extra }, status);
 
 // ---------- Đăng nhập: thẻ Cloudflare Access ----------
 const dec = new TextDecoder();
@@ -79,56 +82,6 @@ export async function verifyAccess(request, env, now = Date.now()) {
     return { status: 401, error: 'Phiên đăng nhập không hợp lệ hoặc đã hết hạn. Tải lại trang để đăng nhập lại.' };
   }
 }
-
-// ---------- GitHub ----------
-class GhError extends Error {
-  constructor(status, message) { super(message); this.status = status; }
-}
-async function gh(env, path, init = {}) {
-  const r = await fetch(path.startsWith('https://') ? path : `https://api.github.com/repos/${REPO}${path}`, {
-    ...init,
-    headers: {
-      authorization: `Bearer ${env.GH_TOKEN}`, accept: 'application/vnd.github+json', 'user-agent': 'nuoixe-admin',
-      'x-github-api-version': '2022-11-28', ...(init.body ? { 'content-type': 'application/json' } : {}),
-    },
-  });
-  if (r.status === 204) return null;
-  const data = await r.json().catch(() => null);
-  if (!r.ok) {
-    const hint = r.status === 401 || r.status === 403 ? ' Kiểm tra GH_TOKEN còn hạn và có quyền Contents + Actions (read and write).' : '';
-    throw new GhError(r.status, `GitHub báo lỗi ${r.status}: ${data?.message || ''}.${hint}`);
-  }
-  return data;
-}
-const graphql = async (env, query, variables) => {
-  const d = await gh(env, 'https://api.github.com/graphql', { method: 'POST', body: JSON.stringify({ query, variables }) });
-  if (d?.errors?.length) throw new GhError(502, `GitHub báo lỗi: ${d.errors[0].message}`);
-  return d.data;
-};
-// Base64 ↔ UTF-8 (tiếng Việt có dấu)
-const toB64 = (s) => {
-  const bytes = enc.encode(s);
-  let bin = '';
-  for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
-  return btoa(bin);
-};
-const fromB64 = (s) => dec.decode(Uint8Array.from(atob(String(s).replace(/\s/g, '')), (c) => c.charCodeAt(0)));
-
-// ---------- Dữ liệu build (ô số, xe, đường dẫn) ----------
-// dist/admin/meta.json do bản build sinh ra: cùng bản với web đang chạy
-let metaCache = null;
-async function meta(env) {
-  if (metaCache) return metaCache;
-  const r = await env.ASSETS.fetch(new Request('https://assets.local/admin/meta.json'));
-  if (!r.ok) throw new GhError(500, 'Thiếu dữ liệu build (admin/meta.json).');
-  const m = await r.json();
-  metaCache = { ...m, pathSet: new Set(m.paths), carSet: new Set(m.cars.map((c) => c.slug)) };
-  return metaCache;
-}
-export const resetMetaCache = () => { metaCache = null; };
-
-// Giờ Việt Nam, dạng dùng trong bài: 2026-12-11T09:30
-export const vnNow = (now = Date.now()) => new Date(now + 7 * 3600e3).toISOString().slice(0, 16);
 
 // Đọc + kiểm tra một bài như lúc build. Trả { post, errors } (errors rỗng = build được).
 export function analyse(raw, slug, m, { strict } = {}) {
@@ -231,7 +184,7 @@ async function posts(env) {
     };
   });
   list.sort((a, b) => b.updated.localeCompare(a.updated));
-  return json({ posts: list });
+  return json({ posts: list, deleted: await deletedPosts(env, list.map((p) => p.slug)) });
 }
 
 const path = (slug) => `${DIR}/${slug}.md`;
@@ -249,7 +202,7 @@ export function editable(raw) {
     summary: String(front.summary || ''), tool: front.tool || '', cars: front.cars || [],
     faq: (front.faq || []).map((x) => ({ q: String(x?.q || ''), a: String(x?.a || '') })),
     draft: !!front.draft, date: String(front.date || ''), updated: String(front.updated || ''), reviewed: String(front.reviewed || ''),
-    anh: Array.isArray(front.anh) ? front.anh.map((a) => ({ alt: String(a?.alt || ''), chu_thich: String(a?.chu_thich || '') })) : [], body: parts.body.replace(/^\n/, ''),
+    anh: Array.isArray(front.anh) ? front.anh.map((a) => ({ alt: String(a?.alt || ''), chu_thich: String(a?.chu_thich || ''), from: a?.tai_len ? 'tai-len' : 'commons' })) : [], body: parts.body.replace(/^\n/, ''),
   };
 }
 
@@ -343,6 +296,184 @@ async function history(env, slug) {
   return json({ versions: list.map((c) => ({ sha: c.sha, short: c.sha.slice(0, 7), message: c.commit.message.split('\n')[0], author: c.commit.author?.name || '', at: c.commit.author?.date, url: c.html_url })) });
 }
 
+// ---------- Xoá bài, khôi phục bài đã xoá ----------
+const TEXTS_QUERY = `query($owner: String!, $name: String!) { repository(owner: $owner, name: $name) {
+  posts: object(expression: "main:${DIR}") { ... on Tree { entries { name object { ... on Blob { text } } } } }
+  cum: object(expression: "main:content/cum") { ... on Tree { entries { name object { ... on Blob { text } } } } }
+} }`;
+// Tệp nào đang dẫn link tới /blog/<slug> (xoá bài đó thì link hỏng, build báo lỗi)
+export function linkingFiles(slug, files) {
+  const re = new RegExp(`/blog/${slug}(?![a-z0-9-])`);
+  return files.filter((f) => re.test(f.text)).map((f) => f.path);
+}
+const titleOf = (raw, slug) => { try { return String(parseYaml(splitPost(raw).front)?.title || slug); } catch { return slug; } };
+const imgDir = (slug) => `public/img/blog/${slug}`;
+
+async function deletePost(env, body) {
+  const slug = String(body?.slug || '');
+  if (!SLUG.test(slug)) return fail(400, 'Slug không hợp lệ.');
+  const [owner, name] = REPO.split('/');
+  const [m, head] = await Promise.all([meta(env), mainHead(env)]);
+  const [post, texts, imgs] = await Promise.all([readText(env, path(slug), head), graphql(env, TEXTS_QUERY, { owner, name }), listDir(env, imgDir(slug), head)]);
+  if (!post) return fail(404, 'Không thấy bài này (có thể đã bị xoá).');
+  if (body.sha && body.sha !== post.sha) return fail(409, 'Bài vừa được sửa ở nơi khác. Tải lại rồi làm lại.');
+  const files = [
+    ...(texts.repository.posts?.entries || []).filter((e) => e.name !== `${slug}.md`).map((e) => ({ path: `${DIR}/${e.name}`, text: e.object?.text || '' })),
+    ...(texts.repository.cum?.entries || []).map((e) => ({ path: `content/cum/${e.name}`, text: e.object?.text || '' })),
+  ];
+  const refs = [...linkingFiles(slug, files), ...(m.codeRefs?.[slug] || [])];
+  if (refs.length) return fail(409, 'Chưa xoá được: còn trang dẫn link tới bài này. Bỏ link ở các trang dưới đây trước (hoặc ẩn bài thay vì xoá).', { refs });
+  const title = titleOf(post.text, slug);
+  const sha = await commitFiles(env, head, `Xoá bài: ${title}\n\nXoá từ trang quản trị.\nslug: ${slug}`, [
+    { path: path(slug), delete: true }, ...imgs.map((f) => ({ path: f.path, delete: true })),
+  ]);
+  return json({ ok: true, commit: sha.slice(0, 7), files: 1 + imgs.length });
+}
+
+// Bài đã xoá gần đây (từ lịch sử commit), trừ bài đã có lại
+async function deletedPosts(env, existing) {
+  const list = await gh(env, `/commits?sha=main&path=${DIR}&per_page=50`).catch(() => []);
+  const seen = new Set(existing);
+  const out = [];
+  for (const c of list) {
+    const info = commitInfo(c);
+    const slug = info.body.match(/^slug: ([a-z0-9-]+)$/m)?.[1];
+    if (!info.message.startsWith('Xoá bài: ') || !slug || seen.has(slug)) continue;
+    seen.add(slug);
+    out.push({ slug, title: info.message.slice('Xoá bài: '.length), at: info.at, author: info.author, sha: info.sha, url: info.url });
+  }
+  return out;
+}
+
+async function restorePost(env, body) {
+  const sha = String(body?.commit || '');
+  if (!/^[0-9a-f]{40}$/.test(sha)) return fail(400, 'Phiên bản không hợp lệ.');
+  const c = await gh(env, `/commits/${sha}`);
+  const info = commitInfo(c);
+  const slug = info.body.match(/^slug: ([a-z0-9-]+)$/m)?.[1];
+  if (!info.message.startsWith('Xoá bài: ') || !slug) return fail(400, 'Đây không phải lần xoá bài.');
+  const parent = c.parents[0].sha;
+  const [m, head] = await Promise.all([meta(env), mainHead(env)]);
+  const [now, old, imgs] = await Promise.all([readText(env, path(slug), head), readText(env, path(slug), parent), listDir(env, imgDir(slug), parent)]);
+  if (now) return fail(409, `Đã có bài ở /blog/${slug}, không khôi phục đè lên được.`);
+  if (!old) return fail(404, 'Không thấy bản cũ của bài.');
+  // Bài đang đăng mà nay không còn đạt kiểm tra build (vd. ô số, link đã đổi) thì khôi phục thành nháp
+  let md = { path: path(slug), sha: old.sha };
+  let asDraft = [];
+  const { post, errors } = analyse(old.text, slug, m, { strict: true });
+  if (post && !post.draft && errors.length) {
+    md = { path: path(slug), content: toB64(compose(old.text, editable(old.text), 'hide')) };
+    asDraft = errors;
+  }
+  const done = await commitFiles(env, head, `Khôi phục bài: ${titleOf(old.text, slug)}\n\nKhôi phục từ trang quản trị (bản trước lần xoá ${sha.slice(0, 7)}).\nslug: ${slug}`, [
+    md, ...imgs.map((f) => ({ path: f.path, sha: f.sha })),
+  ]);
+  return json({ ok: true, slug, commit: done.slice(0, 7), asDraft });
+}
+
+// ---------- Ảnh bài viết: tải lên từ máy, xoá ảnh ----------
+// Trình duyệt đã cắt ảnh 3:2 rộng ≤ 1200px (JPEG) và làm bản WebP 480/800/1200. Worker chỉ kiểm tra rồi commit.
+export const IMG_RULES = { max: 4, alt: [15, 125], minWidth: 800, maxBytes: 1.5e6, webp: [480, 800, 1200] };
+const bytes = (b64, n) => { const s = String(b64).slice(0, Math.ceil(n / 3) * 4); try { return Uint8Array.from(atob(s), (x) => x.charCodeAt(0)); } catch { return new Uint8Array(); } };
+const b64Size = (b64) => Math.floor(String(b64).length * 3 / 4);
+// Kích thước ảnh JPEG đọc từ khối SOF
+export function jpegSize(b64) {
+  const b = bytes(b64, 65536);
+  if (b[0] !== 0xff || b[1] !== 0xd8) return null;
+  for (let i = 2; i + 9 < b.length;) {
+    if (b[i] !== 0xff) return null;
+    const mk = b[i + 1];
+    const len = (b[i + 2] << 8) | b[i + 3];
+    if (mk >= 0xc0 && mk <= 0xcf && ![0xc4, 0xc8, 0xcc].includes(mk)) return { height: (b[i + 5] << 8) | b[i + 6], width: (b[i + 7] << 8) | b[i + 8] };
+    i += 2 + len;
+  }
+  return null;
+}
+const isWebp = (b64) => { const b = bytes(b64, 12); return dec.decode(b.subarray(0, 4)) === 'RIFF' && dec.decode(b.subarray(8, 12)) === 'WEBP'; };
+const webpName = (file, w) => file.replace(/\.jpe?g$/i, `-${w}.webp`);
+const httpsUrl = (u) => { try { return new URL(u).protocol === 'https:'; } catch { return false; } };
+
+// Đọc bài + anh.json ở cùng một bản, kiểm tra ảnh trong bài khớp tệp ảnh
+async function loadImages(env, slug, sha) {
+  const head = await mainHead(env);
+  const [post, man] = await Promise.all([readText(env, path(slug), head), readText(env, `${imgDir(slug)}/anh.json`, head)]);
+  if (!post) throw new GhError(404, 'Không thấy bài. Bài mới thì bấm “Lưu nháp” trước rồi mới thêm ảnh.');
+  if (sha && sha !== post.sha) throw new GhError(409, 'Bài vừa được sửa ở nơi khác. Tải lại bài rồi làm lại.');
+  const parts = splitPost(post.text);
+  const doc = parseDocument(parts.front);
+  const manifest = man ? JSON.parse(man.text) : { cover: undefined, items: [] };
+  const anh = doc.get('anh');
+  const n = anh?.items?.length || 0;
+  if ((manifest.items || []).length !== n) throw new GhError(409, 'Ảnh ghi trong bài chưa khớp tệp ảnh (ảnh Wikimedia chưa tải xong). Bấm “Lấy ảnh Wikimedia” cho bài này trước, đợi chạy xong rồi làm lại.');
+  return { head, post, parts, doc, manifest, n };
+}
+// sha của tệp trong git (blob), để trình soạn khỏi phải tải lại bài sau khi ghi
+export async function gitSha(text) {
+  const data = enc.encode(text);
+  const all = new Uint8Array([...enc.encode(`blob ${data.length}\0`), ...data]);
+  return [...new Uint8Array(await crypto.subtle.digest('SHA-1', all))].map((x) => x.toString(16).padStart(2, '0')).join('');
+}
+const joinPost = (doc, body) => `---\n${doc.toString({ lineWidth: 0 }).replace(/\n+$/, '')}\n---\n${body}`;
+const manifestText = (m) => `${JSON.stringify(m, null, 2)}\n`;
+
+async function addImage(env, body) {
+  const slug = String(body?.slug || '');
+  if (!SLUG.test(slug)) return fail(400, 'Slug không hợp lệ.');
+  const alt = String(body.alt || '').trim(), cap = String(body.chu_thich || '').trim();
+  const credit = String(body.credit || '').trim().slice(0, 150), source = String(body.source || '').trim(), license = String(body.license || '').trim().slice(0, 60);
+  const errors = [];
+  if (alt.length < IMG_RULES.alt[0] || alt.length > IMG_RULES.alt[1]) errors.push(`Mô tả ảnh (alt) cần ${IMG_RULES.alt[0]}–${IMG_RULES.alt[1]} ký tự, đang có ${alt.length}.`);
+  if (!credit) errors.push('Cần ghi nguồn ảnh (ai chụp / của ai).');
+  if (source && !httpsUrl(source)) errors.push('Link nguồn ảnh phải bắt đầu bằng https://');
+  const jpg = String(body.image?.jpg || '');
+  const size = jpegSize(jpg);
+  if (!size) errors.push('Tệp ảnh không phải JPEG hợp lệ.');
+  else if (size.width < IMG_RULES.minWidth) errors.push(`Ảnh rộng ${size.width}px, cần ít nhất ${IMG_RULES.minWidth}px.`);
+  if (b64Size(jpg) > IMG_RULES.maxBytes) errors.push('Ảnh nặng quá 1,5 MB.');
+  if (errors.length) return fail(422, errors[0], { errors });
+  const { head, post, parts, doc, manifest, n } = await loadImages(env, slug, body.sha);
+  if (n >= IMG_RULES.max) return fail(422, `Mỗi bài tối đa ${IMG_RULES.max} ảnh.`);
+  const file = `tai-${crypto.randomUUID().slice(0, 8)}.jpg`;
+  const webp = IMG_RULES.webp.filter((w) => w <= size.width && body.image.webp?.[w] && isWebp(body.image.webp[w]) && b64Size(body.image.webp[w]) <= IMG_RULES.maxBytes);
+  manifest.items = [...(manifest.items || []), { file, width: size.width, height: size.height, webp, tai_len: true, credit, ...(source ? { source } : {}), ...(license ? { license } : {}) }];
+  const entry = { tai_len: file, alt, ...(cap ? { chu_thich: cap } : {}) };
+  if (n) doc.get('anh').items.push(doc.createNode(entry)); else doc.set('anh', [entry]);
+  const raw = joinPost(doc, parts.body);
+  const dir = imgDir(slug);
+  await commitFiles(env, head, `Thêm ảnh: ${titleOf(raw, slug)}\n\nTải lên từ trang quản trị.`, [
+    { path: path(slug), content: toB64(raw) },
+    { path: `${dir}/anh.json`, content: toB64(manifestText(manifest)) },
+    { path: `${dir}/${file}`, content: jpg },
+    ...webp.map((w) => ({ path: `${dir}/${webpName(file, w)}`, content: body.image.webp[w] })),
+  ]);
+  return json({ ok: true, n: n + 1, sha: await gitSha(raw), post: editable(raw), images: manifest });
+}
+
+async function removeImage(env, body) {
+  const slug = String(body?.slug || '');
+  const k = Number(body?.n);
+  if (!SLUG.test(slug) || !Number.isInteger(k) || k < 1) return fail(400, 'Thiếu bài hoặc số ảnh.');
+  const { head, parts, doc, manifest, n } = await loadImages(env, slug, body.sha);
+  if (k > n) return fail(404, `Bài không có ảnh ${k}.`);
+  const item = manifest.items[k - 1];
+  const dir = imgDir(slug);
+  const del = [item.file, ...(item.webp || []).map((w) => webpName(item.file, w))];
+  doc.get('anh').items.splice(k - 1, 1);
+  if (!doc.get('anh').items.length) doc.delete('anh');
+  manifest.items.splice(k - 1, 1);
+  // Ảnh chia sẻ link (cover.jpg) làm từ ảnh 1: bỏ ảnh 1 thì bỏ luôn, chạy “Lấy ảnh Wikimedia” để làm lại
+  if (k === 1 && manifest.cover) { del.push(manifest.cover); delete manifest.cover; }
+  const raw = joinPost(doc, dropImageRef(parts.body, k));
+  const keep = manifest.items.length;
+  if (!keep) del.push('anh.json', ...(manifest.cover ? [manifest.cover] : []));
+  await commitFiles(env, head, `Xoá ảnh ${k}: ${titleOf(raw, slug)}\n\nXoá từ trang quản trị.`, [
+    { path: path(slug), content: toB64(raw) },
+    ...(keep ? [{ path: `${dir}/anh.json`, content: toB64(manifestText(manifest)) }] : []),
+    ...[...new Set(del)].map((f) => ({ path: `${dir}/${f}`, delete: true })),
+  ]);
+  return json({ ok: true, sha: await gitSha(raw), post: editable(raw), images: keep ? manifest : null });
+}
+
 export async function admin(request, env) {
   const url = new URL(request.url);
   const route = url.pathname.replace(/^\/api\/admin\/?/, '');
@@ -364,11 +495,17 @@ export async function admin(request, env) {
     if (route === 'post' && request.method === 'GET' && slug) {
       const ref = url.searchParams.get('ref') || 'main';
       if (!/^(main|[0-9a-f]{7,40})$/.test(ref)) return fail(400, 'Phiên bản không hợp lệ.');
-      const { raw, sha } = await readPost(env, slug, ref);
-      return json({ slug, sha, post: editable(raw) });
+      const [{ raw, sha }, man] = await Promise.all([readPost(env, slug, ref), readText(env, `${imgDir(slug)}/anh.json`, ref).catch(() => null)]);
+      return json({ slug, sha, post: editable(raw), images: man ? JSON.parse(man.text) : null });
     }
     if (route === 'post' && request.method === 'PUT') return await savePost(env, await request.json());
     if (route === 'history' && request.method === 'GET' && slug) return await history(env, slug);
+    if (route === 'delete' && request.method === 'POST') return await deletePost(env, await request.json());
+    if (route === 'restore' && request.method === 'POST') return await restorePost(env, await request.json());
+    if (route === 'image' && request.method === 'POST') return await addImage(env, await request.json());
+    if (route === 'image/remove' && request.method === 'POST') return await removeImage(env, await request.json());
+    const data = await dataRoute(route, request, env, url);
+    if (data) return data;
     return fail(404, 'Không có');
   } catch (e) {
     if (e instanceof GhError) return fail(e.status === 404 ? 404 : e.status === 409 ? 409 : 502, e.message);
