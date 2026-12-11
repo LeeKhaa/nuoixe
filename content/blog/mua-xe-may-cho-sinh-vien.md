@@ -8,8 +8,8 @@ category: chon-xe
 tool: /chi-phi-nuoi-xe
 cars: []
 anh:
-  - tim: "Honda Wave Alpha"
-    alt: "Xe số Honda Wave Alpha giá rẻ cho sinh viên"
+  - tim: "Honda Wave"
+    alt: "Xe số Honda Wave giá rẻ cho sinh viên"
 summary: "Khi mua xe máy cho sinh viên, ưu tiên hàng đầu là giá xe và mức tiêu thụ nhiên liệu. Những mẫu xe như {{wave-alpha-110.ten}} có giá từ {{wave-alpha-110.gia}} hoặc {{vision.ten}} từ {{vision.gia}} là lựa chọn phổ biến giúp tối ưu chi phí."
 faq:
   - q: "Sinh viên nên chọn mua xe số hay xe tay ga?"
