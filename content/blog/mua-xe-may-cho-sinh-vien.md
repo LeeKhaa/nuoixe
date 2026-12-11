@@ -39,7 +39,7 @@ Tùy vào nhu cầu sử dụng cốp chứa đồ hay ưu tiên độ bền b�
 | [{{janus-125.ten}}](/xe/janus-125) | {{janus-125.gia}} | {{janus-125.l100}} L/100 km | {{janus-125.xang30}} | {{janus-125.nuoi30}} |
 | [{{vision.ten}}](/xe/vision) | {{vision.gia}} | {{vision.l100}} L/100 km | {{vision.xang30}} | {{vision.nuoi30}} |
 
-Dòng xe số như [Honda Wave Alpha 110](/xe/wave-alpha-110) hay [Yamaha Sirius FI](/xe/sirius-fi) có mức giá ban đầu rất vừa vặn với túi tiền sinh viên. Trong khi đó, nếu cần sàn để chân sạch sẽ khi trời mưa và cốp xe rộng để chứa laptop hay tài liệu học tập, các lựa chọn như [Honda Vision](/xe/vision) hoặc [Yamaha Janus 125](/xe/janus-125) lại đem lại sự tiện lợi vượt trội.
+Dòng xe số như [Honda Wave Alpha 110](/xe/wave-alpha-110) hay [Yamaha Sirius FI](/xe/sirius-fi) có mức giá ban đầu rất vừa vặn với túi tiền sinh viên. Trong khi đó, nếu cần sàn để chân sạch sẽ khi trời mưa và cốp xe rộng để chứa laptop hay tài liệu học tập, các lựa chọn như [Honda Vision](/xe/vision) hoặc [Yamaha Janus 125](/xe/janus-125) lại đem lại sự tiện lợi vượt trội. Muốn xem kỹ mẫu ga nào ăn ít xăng nhất, đọc thêm bài [xe tay ga tiết kiệm xăng nhất](/blog/xe-tay-ga-tiet-kiem-xang-nhat); nữ sinh dáng nhỏ có thể xem [7 mẫu xe máy cho nữ nhẹ, yên thấp](/blog/xe-may-cho-nu), hoặc đặt hai mẫu cạnh nhau bằng công cụ [so sánh xe máy](/so-sanh-xe).
 
 ## Ước tính chi phí nuôi xe hàng tháng của sinh viên
 
@@ -53,7 +53,7 @@ Bạn có thể tự tính cụ thể cho quãng đường đi lại của mình
 
 ## Cân nhắc bài toán mua xe trả góp
 
-Trong trường hợp cần xe đi học ngay nhưng gia đình chưa chuẩn bị đủ số tiền mua thẳng, phương án mua trả góp có thể được xem xét. 
+Trong trường hợp cần xe đi học ngay nhưng gia đình chưa chuẩn bị đủ số tiền mua thẳng, phương án mua trả góp có thể được xem xét. Trước khi ký hợp đồng, nên đọc [trả trước bao nhiêu khi mua xe trả góp](/blog/tra-truoc-bao-nhieu-khi-mua-xe-tra-gop) và [nên góp 12 hay 24 tháng](/blog/tra-gop-xe-may-12-thang-hay-24-thang) để biết khoản lãi thật phải trả. 
 
 Thông thường, bạn có thể chọn trả trước 30% giá trị xe và chia đều số tiền còn lại qua kỳ hạn 12 tháng hoặc 24 tháng. Ví dụ, với mẫu [Honda Wave Alpha 110](/xe/wave-alpha-110), mức trả trước 30% là {{wave-alpha-110.tra-truoc}}, số tiền góp mỗi tháng theo kỳ hạn 12 tháng là {{wave-alpha-110.gop12}} (tổng lãi {{wave-alpha-110.gop12-lai}} với mức lãi tham khảo 1,5%/tháng). Bạn có thể dùng công cụ [tính trả góp xe máy](/tra-gop-xe-may) để kiểm tra kỹ bảng đóng tiền trước khi ký hợp đồng.
 

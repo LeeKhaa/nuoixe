@@ -48,6 +48,7 @@ Quy tắc repo thắng gợi ý của skill (số là ô `{{khóa}}`, không lin
 # Bước 1. Đọc nhật ký và danh sách bài
 
 1. Đọc `seo/seo-log.md`: các lần chạy trước, kế hoạch hôm nay (nếu có), việc dở, các lần sửa title/meta.
+   Đọc thêm `seo/ke-hoach.md` (do `/seo-executive` cập nhật mỗi ngày 11:13): mục **"Giao cho /dang-bai"** gồm cụm ưu tiên tuần này, chủ đề ưu tiên, từ khóa cần tránh và bài cũ cần cập nhật. Chọn chủ đề **trong danh sách ưu tiên trước** (vẫn chấm điểm Bước 4 và qua cổng chất lượng như thường); chỉ chọn ngoài danh sách khi có chủ đề thời sự ≥ 20 điểm, và ghi lý do vào nhật ký. Không bao giờ chọn từ khóa trong mục "Tránh".
 2. Liệt kê bài đã có: `for f in content/blog/*.md; do grep -m1 '^keyword:' $f; done` và bài đang chờ (`nhap/*`). Nắm từ khóa chính của từng bài để **không viết trùng** và **không để 2 bài tranh cùng một từ khóa**.
 
 # Bước 2. Phân tích Search Console (chỉ lần sáng)
