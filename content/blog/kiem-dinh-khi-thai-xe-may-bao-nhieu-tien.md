@@ -1,8 +1,8 @@
 ---
 title: "Kiểm định khí thải xe máy bao nhiêu tiền, làm ở đâu?"
 description: "Kiểm định khí thải xe máy bao nhiêu tiền, khi nào phải làm, bao lâu một lần, làm ở đâu, cần mang gì và không kiểm bị phạt {{sl.phat-khong-kdkt-tu}} đến {{sl.phat-khong-kdkt-den}}."
-date: 2026-12-11T16:45
-draft: true
+date: 2026-12-11T16:25
+reviewed: 2026-12-11
 keyword: "kiểm định khí thải xe máy bao nhiêu tiền"
 category: luat-xe
 tool: /kiem-dinh-khi-thai
