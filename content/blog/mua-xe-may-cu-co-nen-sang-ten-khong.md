@@ -8,11 +8,11 @@ category: luat-xe
 tool: /phi-sang-ten-xe
 cars: [vision, wave-alpha-110, air-blade-125, sh-mode-125]
 anh:
-  - tim: "used motorbike shop Vietnam"
-    alt: "Mô tả tạm, sửa lại sau khi xem ảnh"
   - commons: "File:Honda dealer, Au Co, West Lake (6923130608).jpg"
     alt: "Xe số Honda Wave màu đỏ đỗ trước cửa hàng Honda trên phố Âu Cơ, Hà Nội"
     chu_thich: "Xe máy trước một cửa hàng Honda ở Hà Nội"
+  - tim: "Hanoi street motorbikes"
+    alt: "Mô tả tạm, sửa lại sau khi xem ảnh"
 summary: "Nên sang tên, và phải làm trong 30 ngày kể từ ngày ký giấy mua bán. Không sang tên, chủ xe cá nhân bị phạt {{sl.phat-khong-sang-ten-tu}} đến {{sl.phat-khong-sang-ten-den}}, trong khi tổng lệ phí sang tên một chiếc {{vision.ten}} đã dùng 3 đến 6 năm chỉ khoảng {{sangten.vision.5nam-tong}}."
 faq:
   - q: "Mua xe máy cũ không sang tên có bị phạt không?"
@@ -75,7 +75,7 @@ Tỷ lệ chất lượng còn lại theo Thông tư 13/2022/TT-BTC:
 
 Như bảng cho thấy, phí sang tên xe máy cũ chỉ bằng phần rất nhỏ so với giá mua xe. Số trên là tham khảo: giá trong bảng giá của Bộ Tài chính có thể lệch một chút so với giá đề xuất của hãng, và chưa gồm phí công chứng hợp đồng mua bán. Muốn tính đúng xe của bạn, nhập dòng xe và số năm đã dùng ở [công cụ tính phí sang tên xe máy](/phi-sang-ten-xe).
 
-![Xe số Honda Wave màu đỏ trước cửa hàng Honda ở Hà Nội](anh-2)
+![Mô tả tạm](anh-2)
 
 ## Rủi ro khi mua xe máy cũ mà không sang tên
 
