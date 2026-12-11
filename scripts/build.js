@@ -16,6 +16,7 @@ import { rss, aiBrief } from '../app/controllers/blog.controller.js';
 import * as blog from '../app/models/blog.model.js';
 import { checkPost } from '../app/models/blog.check.js';
 import * as adminCtrl from '../app/controllers/admin.controller.js';
+import { summarize } from '../worker/admin.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
@@ -59,10 +60,23 @@ export async function build() {
   // Trang quản trị: giao diện + dữ liệu cho trình soạn bài; marked chạy trên trình duyệt để xem trước bài
   const ad = adminCtrl.page();
   write(path.join(DIST, 'admin', 'index.html'), render(ad.view, ad.data, 'layouts/admin'));
-  write(path.join(DIST, 'admin', 'meta.json'), JSON.stringify(adminCtrl.meta(paths)));
+  write(path.join(DIST, 'admin', 'meta.json'), JSON.stringify(adminMeta(paths)));
   fs.cpSync(path.join(ROOT, 'node_modules/marked/lib/marked.esm.js'), path.join(DIST, 'js/vendor/marked.js'));
   versionAssets();
   return pages.map((p) => p.path || p);
+}
+
+// Dữ liệu trang quản trị + tóm tắt sẵn từng bài (kèm sha tệp trong git): danh sách bài chỉ tính lại bài đã đổi sau bản build
+function adminMeta(paths) {
+  const m = adminCtrl.meta(paths);
+  const dir = path.join(ROOT, 'content/blog');
+  m.posts = {};
+  for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.md') && !x.startsWith('_'))) {
+    const buf = fs.readFileSync(path.join(dir, f));
+    const slug = f.replace(/\.md$/, '');
+    m.posts[slug] = { sha: crypto.createHash('sha1').update(Buffer.concat([Buffer.from(`blob ${buf.length}\0`), buf])).digest('hex'), ...summarize(buf.toString('utf8'), slug, m) };
+  }
+  return m;
 }
 
 // Cloudflare Workers Builds đặt WORKERS_CI_COMMIT_SHA; chạy máy khác thì hỏi git

@@ -1,5 +1,5 @@
 // Màn Tổng quan: việc tự động (lần chạy gần nhất, chạy lại), nhắc giờ, cập nhật gần đây, trạng thái build web.
-import { api, esc, ago, when, toast, errorBox } from './app.js';
+import { api, esc, ago, when, toast, errorBox, me, tokenDays, TOKEN_WARN_DAYS } from './app.js';
 
 export function runBadge(r) {
   if (!r) return '<span class="badge badge--neutral">Chưa chạy</span>';
@@ -17,9 +17,19 @@ function buildState(build) {
   return { k: 'success', t: 'Đã lên web', note: 'Bản mới nhất đang chạy' };
 }
 
+function tokenCell(has, t) {
+  if (!has) return '<span class="badge badge--danger">Chưa có GH_TOKEN</span>';
+  if (t && !t.ok) return `<span class="badge badge--danger">Không dùng được</span> <span class="ad-muted">${esc(t.error || '')}</span>`;
+  const days = tokenDays(t);
+  if (days === null) return '<span class="badge badge--success">Dùng được</span> <span class="ad-muted">Không đặt ngày hết hạn</span>';
+  const k = days < 0 ? 'danger' : days < TOKEN_WARN_DAYS ? 'warning' : 'success';
+  const txt = days < 0 ? 'Đã hết hạn' : days === 0 ? 'Hết hạn hôm nay' : `Còn ${days} ngày`;
+  return `<span class="badge badge--${k}">${txt}</span> <span class="ad-muted">hết hạn ${esc(when(t.expires).slice(0, 10))}</span>`;
+}
+
 export async function overview(main) {
-  let o, p;
-  try { [o, p] = await Promise.all([api('overview'), api('posts')]); } catch (e) { main.innerHTML = errorBox(e); return; }
+  let o, p, who;
+  try { [o, p, who] = await Promise.all([api('overview'), api('posts'), me().catch(() => null)]); } catch (e) { main.innerHTML = errorBox(e); return; }
   const published = p.posts.filter((x) => !x.draft);
   const drafts = p.posts.filter((x) => x.draft);
   const todo = p.posts.filter((x) => x.flags.length || x.errors.length);
@@ -62,7 +72,7 @@ export async function overview(main) {
     <section class="ad-card">
       <div class="ad-card__head"><h2>Nhắc giờ</h2><span class="ad-muted">Cloudflare kiểm tra mỗi 5 phút, GitHub trễ lịch thì tự bấm chạy</span></div>
       <dl class="ad-dl">
-        <dt>Token GitHub</dt><dd>${o.nhacGio.coToken ? '<span class="badge badge--success">Đã có</span>' : '<span class="badge badge--danger">Chưa có GH_TOKEN</span>'}</dd>
+        <dt>Token GitHub</dt><dd>${tokenCell(o.nhacGio.coToken, who?.token)}</dd>
         <dt>Lần kiểm tra ghi lại</dt><dd>${nhac ? `<span title="${esc(when(nhac.at))}">${esc(ago(nhac.at))}</span>` : '<span class="ad-muted">Chưa có</span>'}</dd>
         <dt>Kết quả</dt><dd>${nhac?.ketQua?.length ? nhac.ketQua.map((k) => `${esc(k.file)} (${esc(k.at)} UTC): ${esc(k.result)}`).join('<br>') : '<span class="ad-muted">Không có việc trễ giờ</span>'}</dd>
       </dl>

@@ -4,6 +4,7 @@ import { postList } from './posts.js';
 import { editor } from './editor.js';
 import { dataPage } from './solieu.js';
 import { chatPage } from './troly.js';
+import { seoPage } from './hieuqua.js';
 
 export const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 
@@ -95,10 +96,30 @@ async function route() {
   else if (a === 'bai') { nav('posts'); await postList(main, new URLSearchParams(qs || '')); }
   else if (a === 'so-lieu') { nav('data'); await dataPage(main, new URLSearchParams(qs || '')); }
   else if (a === 'tro-ly') { nav('chat'); await chatPage(main); }
+  else if (a === 'hieu-qua') { nav('seo'); await seoPage(main, new URLSearchParams(qs || '')); }
   else { nav('overview'); await overview(main); }
   main.focus({ preventScroll: true });
 }
 window.addEventListener('hashchange', route);
 
-api('me').then((me) => { document.getElementById('ad-user').textContent = me.email; }).catch(() => {});
+// Người đang đăng nhập + tình trạng token GitHub (gọi một lần mỗi lần mở trang)
+let meP;
+export const me = () => (meP ||= api('me'));
+const DAY = 86400e3;
+export const TOKEN_WARN_DAYS = 14;
+// Còn bao nhiêu ngày: null = token không đặt hạn
+export const tokenDays = (t, now = Date.now()) => (t?.expires ? Math.floor((Date.parse(t.expires) - now) / DAY) : null);
+function tokenBanner(t) {
+  const el = document.getElementById('ad-banner');
+  if (!t) return;
+  const days = tokenDays(t);
+  let msg = '';
+  if (!t.ok && (t.status === 401 || t.status === 403)) msg = '<b>Token GitHub không dùng được</b> (hết hạn hoặc thiếu quyền). Chưa lưu bài, sửa số liệu hay chạy việc được.';
+  else if (days !== null && days < 0) msg = `<b>Token GitHub đã hết hạn</b> ngày ${esc(when(t.expires).slice(0, 10))}. Chưa lưu bài, sửa số liệu hay chạy việc được.`;
+  else if (days !== null && days < TOKEN_WARN_DAYS) msg = `<b>Token GitHub hết hạn ${days === 0 ? 'hôm nay' : `sau ${days} ngày`}</b> (${esc(when(t.expires).slice(0, 10))}). Hết hạn là không lưu bài, sửa số liệu hay chạy việc được nữa.`;
+  if (!msg) return;
+  el.innerHTML = `<p>${msg}</p><p class="ad-banner__how">Cách thay: GitHub → Settings → Developer settings → Fine-grained tokens → tạo token mới (chỉ repo nuoixe; Contents và Actions: Read and write) → Cloudflare → Worker nuoixe → Settings → Variables and Secrets → sửa <code>GH_TOKEN</code>. <a href="https://github.com/settings/personal-access-tokens" target="_blank" rel="noopener">Mở trang token ↗</a></p>`;
+  el.hidden = false;
+}
+me().then((m) => { document.getElementById('ad-user').textContent = m.email; tokenBanner(m.token); }).catch(() => {});
 route();

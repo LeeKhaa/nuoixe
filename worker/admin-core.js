@@ -11,6 +11,17 @@ export const fail = (status, error, extra = {}) => json({ error, ...extra }, sta
 export class GhError extends Error {
   constructor(status, message) { super(message); this.status = status; }
 }
+// Hạn token GitHub: GitHub gửi kèm mỗi lần gọi (header github-authentication-token-expiration), token không đặt hạn thì không có
+let tokenSeen = { expires: undefined };
+export const tokenInfo = () => tokenSeen;
+// "2027-01-31 00:00:00 UTC" | "2027-01-31 07:00:00 +0700" → ISO
+export function parseTokenExpiry(v) {
+  const m = String(v || '').match(/^(\d{4}-\d\d-\d\d)[ T](\d\d:\d\d:\d\d)\s*(UTC|Z|[+-]\d\d:?\d\d)?$/);
+  if (!m) return null;
+  const z = !m[3] || m[3] === 'UTC' || m[3] === 'Z' ? 'Z' : m[3].replace(/^([+-]\d\d)(\d\d)$/, '$1:$2');
+  const t = Date.parse(`${m[1]}T${m[2]}${z}`);
+  return Number.isNaN(t) ? null : new Date(t).toISOString();
+}
 export async function gh(env, path, init = {}) {
   const r = await fetch(path.startsWith('https://') ? path : `https://api.github.com/repos/${REPO}${path}`, {
     ...init,
@@ -19,6 +30,7 @@ export async function gh(env, path, init = {}) {
       'x-github-api-version': '2022-11-28', ...(init.body ? { 'content-type': 'application/json' } : {}),
     },
   });
+  if (r.ok) tokenSeen = { expires: parseTokenExpiry(r.headers.get('github-authentication-token-expiration')) };
   if (r.status === 204) return null;
   const data = await r.json().catch(() => null);
   if (!r.ok) {

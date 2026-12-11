@@ -4,6 +4,7 @@
 // (KV miễn phí 1.000 lần ghi/ngày, trợ lý đã dùng 2 lần ghi mỗi câu hỏi).
 import { json, fail, gh, mainHead, commitFiles, readText, toB64, vnNow, commitInfo } from './admin-core.js';
 import { validate as validateXe } from '../app/models/xe.model.js';
+import { TABLES, TABLE_PATHS, scan, editableFields, editTable } from './data-tables.js';
 
 export const DATA_FILES = { xang: ['data/xang.json', 'data/lich-su-xang.json'], xe: ['data/xe.json'] };
 const JOB = { xang: 'cap-nhat-xang.yml', xe: 'cap-nhat-xe.yml' };
@@ -58,6 +59,7 @@ async function overview(env) {
   const run = (r) => ({ status: r.status, conclusion: r.conclusion, at: r.run_started_at || r.created_at, url: r.html_url, event: r.event });
   return {
     today,
+    tables: Object.entries(TABLES).map(([id, t]) => ({ id, title: t.title })),
     warnings: warnings({ xang: xang.data, xe: xe.data, runs }, today),
     xang: { sha: xang.sha, lichSha: lich.sha, current: xang.data.ron95, history: lich.data.items, runs: runs.xang.map(run), commits: histXang.map(commitInfo) },
     xe: {
@@ -147,14 +149,42 @@ async function undo(env, body) {
   if (!/^[0-9a-f]{40}$/.test(sha)) return fail(400, 'Phiên bản không hợp lệ.');
   const c = await gh(env, `/commits/${sha}`);
   const info = commitInfo(c);
-  if (!/^Sửa giá (xăng|xe):/.test(info.message)) return fail(400, 'Chỉ hoàn tác được lần sửa tay từ trang quản trị.');
-  const kind = info.message.startsWith('Sửa giá xăng') ? 'xang' : 'xe';
+  if (!/^Sửa (giá (xăng|xe)|số liệu):/.test(info.message)) return fail(400, 'Chỉ hoàn tác được lần sửa tay từ trang quản trị.');
+  const paths = info.message.startsWith('Sửa số liệu')
+    ? (c.files || []).map((f) => f.filename).filter((f) => TABLE_PATHS.includes(f))
+    : DATA_FILES[info.message.startsWith('Sửa giá xăng') ? 'xang' : 'xe'];
+  if (!paths.length) return fail(400, 'Không thấy tệp số liệu trong lần sửa này.');
   const head = await mainHead(env);
-  const paths = DATA_FILES[kind];
   const [now, then, before] = await Promise.all([head, sha, c.parents[0].sha].map((ref) => Promise.all(paths.map((p) => gh(env, `/contents/${p}?ref=${ref}`)))));
   if (now.some((f, i) => f.sha !== then[i].sha)) return fail(409, 'Sau lần sửa này đã có cập nhật khác (việc tự động hoặc sửa tay), không hoàn tác được. Sửa lại số bằng tay.');
   const done = await commitFiles(env, head, `Hoàn tác: ${info.message}\n\nHoàn tác từ trang quản trị (commit ${sha.slice(0, 7)}).`, paths.map((p, i) => ({ path: p, sha: before[i].sha })));
   return json({ ok: true, commit: done.slice(0, 7) });
+}
+
+// ---------- Bảng phí, mức phạt, giá điện… (sửa từng số, giữ nguyên cách viết tệp) ----------
+async function table(env, id) {
+  const t = TABLES[id];
+  if (!t) return fail(404, 'Không có bảng này.');
+  const head = await mainHead(env);
+  const [f, hist] = await Promise.all([readText(env, t.path, head), gh(env, `/commits?sha=main&path=${t.path}&per_page=8`)]);
+  const { data } = scan(f.text);
+  return json({
+    id, title: t.title, page: t.page, path: t.path, sha: f.sha, updated: data.updated || '', note: data.note || '',
+    records: editableFields(data), commits: hist.map(commitInfo),
+  });
+}
+async function saveTable(env, body) {
+  const id = String(body?.id || '');
+  const t = TABLES[id];
+  if (!t) return fail(404, 'Không có bảng này.');
+  const head = await mainHead(env);
+  const f = await readText(env, t.path, head);
+  if (body.sha && body.sha !== f.sha) return fail(409, 'Bảng vừa được sửa ở nơi khác. Tải lại rồi sửa lại.');
+  const url = String(body.url || '').trim();
+  const r = editTable(f.text, Array.isArray(body.changes) ? body.changes.slice(0, 200) : [], { url, sourceName: body.sourceName, today: vnDay(), title: t.title });
+  if (r.errors) return fail(422, r.errors[0], { errors: r.errors });
+  const sha = await commitFiles(env, head, `${r.message}\n\nSửa tay từ trang quản trị. Nguồn: ${url}`, [{ path: t.path, content: toB64(r.text) }]);
+  return json({ ok: true, commit: sha.slice(0, 7), changed: r.changed, notes: r.notes });
 }
 
 // ---------- Trợ lý chat ----------
@@ -195,6 +225,8 @@ export async function dataRoute(route, request, env) {
   const m = request.method;
   if (route === 'data' && m === 'GET') return json(await overview(env));
   if (route === 'data' && m === 'POST') return save(env, await request.json());
+  if (route === 'data/bang' && m === 'GET') return table(env, new URL(request.url).searchParams.get('id') || '');
+  if (route === 'data/bang' && m === 'POST') return saveTable(env, await request.json());
   if (route === 'data/undo' && m === 'POST') return undo(env, await request.json());
   if (route === 'tro-ly' && m === 'GET') return json(await troLy(env));
   if (route === 'tro-ly/xong' && m === 'POST') return troLyXong(env, await request.json());

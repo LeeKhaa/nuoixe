@@ -5,7 +5,9 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import { parse as parseYaml } from 'yaml';
-import { admin, resetAccessCache, resetMetaCache, jpegSize, linkingFiles, analyse, gitSha } from '../worker/admin.js';
+import { admin, resetAccessCache, resetMetaCache, jpegSize, linkingFiles, analyse, gitSha, summarize } from '../worker/admin.js';
+import { parseTokenExpiry } from '../worker/admin-core.js';
+import { TABLE_PATHS, scan, editableFields, editTable, checkTable } from '../worker/data-tables.js';
 import { editXang, editXe, warnings, STALE } from '../worker/admin-data.js';
 import { meta as buildMeta } from '../app/controllers/admin.controller.js';
 import { routes } from '../app/routes.js';
@@ -26,11 +28,16 @@ const ROOT = new URL('../', import.meta.url);
 const read = (f) => fs.readFileSync(new URL(f, ROOT));
 
 // ---------- GitHub giả ----------
-let repo, calls, failPatch;
+let repo, calls, failPatch, tokenHeader;
 const realFetch = globalThis.fetch;
+// Bài nháp giả chỉ có trong GitHub giả (test không phụ thuộc bài thật còn hay đã xoá)
+const FIXTURE = 'bai-nhap-thu';
+const FIXTURE_MD = '---\ntitle: Bài nháp thử để kiểm tra trang quản trị\ndescription: Bài nháp chỉ dùng trong test, không có trên web.\ndate: 2026-12-11T17:23\ndraft: true\n---\nNội dung nháp ngắn để thử.\n';
 function seed(paths) {
   const tree = new Map();
-  for (const f of paths) { const c = read(f).toString('base64'); const sha = blobSha(c); repo.blobs.set(sha, c); tree.set(f, sha); }
+  const add = (f, buf) => { const c = buf.toString('base64'); const sha = blobSha(c); repo.blobs.set(sha, c); tree.set(f, sha); };
+  for (const f of paths) add(f, read(f));
+  add(`content/blog/${FIXTURE}.md`, Buffer.from(FIXTURE_MD));
   repo.trees.set('t0', tree); repo.commits.set('c0', { tree: 't0', parents: [], message: 'gốc' }); repo.head = 'c0';
 }
 // sha của blob như git thật (sha1 của "blob <độ dài>\0<nội dung>")
@@ -39,11 +46,11 @@ const treeOf = (ref) => repo.trees.get(repo.commits.get(ref === 'main' ? repo.he
 beforeEach(() => {
   resetAccessCache(); resetMetaCache();
   repo = { n: 1, blobs: new Map(), trees: new Map(), commits: new Map(), head: '' };
-  calls = []; failPatch = false;
+  calls = []; failPatch = false; tokenHeader = '2027-01-31 07:00:00 +0700';
   const blog = fs.readdirSync(new URL('content/blog/', ROOT)).map((f) => `content/blog/${f}`);
   const cum = fs.readdirSync(new URL('content/cum/', ROOT)).map((f) => `content/cum/${f}`);
   const imgs = fs.readdirSync(new URL('public/img/blog/xe-may-cho-nu/', ROOT)).map((f) => `public/img/blog/xe-may-cho-nu/${f}`);
-  seed([...blog, ...cum, ...imgs, 'data/xe.json', 'data/xang.json', 'data/lich-su-xang.json']);
+  seed([...blog, ...cum, ...imgs, 'data/xe.json', 'data/xang.json', 'data/lich-su-xang.json', ...TABLE_PATHS]);
   globalThis.fetch = async (url, init = {}) => {
     url = String(url);
     const method = init.method || 'GET';
@@ -52,12 +59,16 @@ beforeEach(() => {
     if (url.endsWith('/cdn-cgi/access/certs')) return Response.json({ keys: [jwk] });
     if (url === 'https://api.github.com/graphql') {
       const t = treeOf('main');
-      const ent = (dir) => ({ entries: [...t].filter(([f]) => f.startsWith(dir) && !f.slice(dir.length).includes('/')).map(([f, s]) => ({ name: f.slice(dir.length), object: { text: Buffer.from(repo.blobs.get(s), 'base64').toString() } })) });
+      const txt = (s) => Buffer.from(repo.blobs.get(s), 'base64').toString();
+      const ent = (dir) => ({ entries: [...t].filter(([f]) => f.startsWith(dir) && !f.slice(dir.length).includes('/')).map(([f, s]) => ({ name: f.slice(dir.length), oid: s, object: { text: txt(s) } })) });
+      const alias = [...body.query.matchAll(/(f\d+): object\(expression: "main:([^"]+)"\)/g)];
+      if (alias.length) return Response.json({ data: { repository: Object.fromEntries(alias.map(([, a, f]) => [a, t.has(f) ? { text: txt(t.get(f)) } : null])) } });
       return Response.json({ data: { repository: { posts: ent('content/blog/'), cum: ent('content/cum/'), imgs: { entries: [] } } } });
     }
     const u = new URL(url);
     const path = u.pathname.replace('/repos/LeeKhaa/nuoixe', '');
     const ok = (d) => Response.json(d);
+    if (path === '') return Response.json({ full_name: 'LeeKhaa/nuoixe' }, { headers: tokenHeader ? { 'github-authentication-token-expiration': tokenHeader } : {} });
     if (path === '/git/ref/heads/main') return ok({ object: { sha: repo.head } });
     if (path.startsWith('/git/commits/') && method === 'GET') return ok({ tree: { sha: repo.commits.get(path.split('/').pop()).tree } });
     if (path === '/git/blobs' && method === 'POST') { const s = blobSha(body.content); repo.blobs.set(s, body.content); return ok({ sha: s }); }
@@ -75,7 +86,12 @@ beforeEach(() => {
       repo.head = body.sha; return ok({});
     }
     const cm = path.match(/^\/commits\/([0-9a-z]+)$/);
-    if (cm) { const c = repo.commits.get(cm[1]); return ok({ sha: cm[1], commit: { message: c.message, author: { name: 'x', date: '2026-12-11T00:00:00Z' } }, parents: c.parents.map((s) => ({ sha: s })), html_url: '' }); }
+    if (cm) {
+      const c = repo.commits.get(cm[1]);
+      const a = c.parents[0] ? repo.trees.get(repo.commits.get(c.parents[0]).tree) : new Map(), b = repo.trees.get(c.tree);
+      const files = [...new Set([...a.keys(), ...b.keys()])].filter((f) => a.get(f) !== b.get(f)).map((filename) => ({ filename }));
+      return ok({ sha: cm[1], commit: { message: c.message, author: { name: 'x', date: '2026-12-11T00:00:00Z' } }, parents: c.parents.map((s) => ({ sha: s })), files, html_url: '' });
+    }
     if (path === '/commits') {
       const list = []; for (let c = repo.head; c && repo.commits.get(c).parents.length; c = repo.commits.get(c).parents[0]) list.push(c);
       return ok(list.map((s) => ({ sha: s, commit: { message: repo.commits.get(s).message, author: { name: 'x', date: '2026-12-11T00:00:00Z' } }, html_url: '' })));
@@ -147,7 +163,7 @@ test('xoá bài: một commit xoá bài + toàn bộ ảnh; khôi phục lại �
 
 test('commit nhiều tệp: main vừa đổi thì báo 409, không ghi đè', async () => {
   failPatch = true;
-  const r = await call('delete', { method: 'POST', body: { slug: 'chay-xe-nhu-nao-de-tiet-kiem-xang-2026' } });
+  const r = await call('delete', { method: 'POST', body: { slug: FIXTURE } });
   assert.equal(r.status, 409);
   assert.equal(repo.head, 'c0');
 });
@@ -158,7 +174,7 @@ const WEBP = read('public/img/blog/xe-may-cho-nu/1-480.webp').toString('base64')
 test('ảnh: đọc kích thước JPEG; chặn ảnh không phải JPEG, nhỏ, thiếu alt hay nguồn', async () => {
   assert.deepEqual(jpegSize(JPG), { width: 1200, height: 800 });
   assert.equal(jpegSize(WEBP), null);
-  const base = { slug: 'chay-xe-nhu-nao-de-tiet-kiem-xang-2026', alt: 'Người lái xe tay ga đi đều ga trên phố', credit: 'Ảnh: Cẩm Nang Xe Việt', image: { jpg: JPG } };
+  const base = { slug: FIXTURE, alt: 'Người lái xe tay ga đi đều ga trên phố', credit: 'Ảnh: Cẩm Nang Xe Việt', image: { jpg: JPG } };
   for (const bad of [{ alt: 'ngắn' }, { credit: '' }, { source: 'http://x.vn' }, { image: { jpg: WEBP } }]) {
     assert.equal((await call('image', { method: 'POST', body: { ...base, ...bad } })).status, 422, JSON.stringify(Object.keys(bad)));
   }
@@ -200,7 +216,7 @@ test('ảnh: tải lên ghi bài + anh.json + JPEG + WebP trong 1 commit; xoá �
 });
 
 test('ảnh: bài ghi ảnh mà chưa có tệp (Wikimedia chưa tải) thì không cho thêm', async () => {
-  const slug = 'chay-xe-nhu-nao-de-tiet-kiem-xang-2026';
+  const slug = FIXTURE;
   const f = `content/blog/${slug}.md`;
   const c = Buffer.from(fileText(f).replace('draft: true', 'draft: true\nanh:\n  - tim: "xe tay ga"\n    alt: "Xe tay ga đi trên phố đông người"')).toString('base64');
   const s = blobSha(c);
@@ -301,4 +317,137 @@ test('trợ lý: đọc lượt hỏi hôm nay, 👍/👎 14 ngày, chi tiết �
   assert.equal((await call('tro-ly/xong', { method: 'POST', body: { id }, e: env({ CHAT_KV: KV }) })).status, 200);
   assert.equal(kvm.has(`fb:chi-tiet:${id}`), false);
   assert.equal((await call('tro-ly', { e: env({ CHAT_KV: null }) })).data.kv, false);
+});
+
+// ---------- Danh sách bài tính sẵn lúc build ----------
+test('danh sách bài: dùng bản tóm tắt lúc build, chỉ đọc lại bài đã đổi sau bản build', async () => {
+  const t = treeOf('main');
+  const blog = [...t].filter(([f]) => f.startsWith('content/blog/') && f.endsWith('.md'));
+  const built = Object.fromEntries(blog.map(([f, s]) => { const slug = f.slice(13, -3); return [slug, { sha: s, ...summarize(fileText(f), slug, M), title: `TÓM TẮT ${slug}` }]; }));
+  const e = env({ ASSETS: { fetch: async () => Response.json({ ...META, posts: built }) } });
+  const r1 = await call('posts', { e });
+  assert.equal(r1.status, 200);
+  assert.equal(r1.data.posts.length, blog.length);
+  assert.ok(r1.data.posts.every((p) => p.title.startsWith('TÓM TẮT') && !p.fresh), 'không bài nào phải đọc lại');
+  assert.equal(calls.filter((c) => c.url.endsWith('/graphql')).length, 1, 'chỉ một lần gọi danh sách, không tải nội dung');
+  // Sửa một bài sau bản build → chỉ bài đó được đọc lại và kiểm tra
+  const [f0, s0] = blog[0];
+  const c = Buffer.from(Buffer.from(repo.blobs.get(s0), 'base64').toString().replace(/^title: .*$/m, 'title: Tiêu đề mới sau build')).toString('base64');
+  repo.blobs.set(blobSha(c), c); t.set(f0, blobSha(c));
+  resetMetaCache(); calls = [];
+  const r2 = await call('posts', { e });
+  const fresh = r2.data.posts.filter((p) => p.fresh);
+  assert.deepEqual(fresh.map((p) => p.title), ['Tiêu đề mới sau build']);
+  const q = calls.filter((x) => x.url.endsWith('/graphql'));
+  assert.equal(q.length, 2);
+  assert.equal((q[1].body.query.match(/: object\(/g) || []).length, 1, 'chỉ tải nội dung một bài');
+  // Cờ nhắc việc tính từ bản tóm tắt
+  const sample = r2.data.posts.find((p) => !p.fresh);
+  assert.ok(Array.isArray(sample.flags) && Array.isArray(sample.errors));
+});
+
+// ---------- Hạn token GitHub ----------
+test('token GitHub: đọc ngày hết hạn từ header GitHub, báo khi token hỏng', async () => {
+  assert.equal(parseTokenExpiry('2027-01-31 00:00:00 UTC'), '2027-01-31T00:00:00.000Z');
+  assert.equal(parseTokenExpiry('2027-01-31 07:00:00 +0700'), '2027-01-31T00:00:00.000Z');
+  assert.equal(parseTokenExpiry('2027-01-31 07:00:00 -07:00'), '2027-01-31T14:00:00.000Z');
+  assert.equal(parseTokenExpiry(''), null);
+  assert.equal(parseTokenExpiry('rác'), null);
+  let r = await call('me');
+  assert.deepEqual(r.data.token, { ok: true, expires: '2027-01-31T00:00:00.000Z' });
+  tokenHeader = '';
+  r = await call('me');
+  assert.deepEqual(r.data.token, { ok: true, expires: null }, 'token không đặt hạn');
+  const f = globalThis.fetch;
+  globalThis.fetch = async (url, init) => (String(url) === 'https://api.github.com/repos/LeeKhaa/nuoixe' ? Response.json({ message: 'Bad credentials' }, { status: 401 }) : f(url, init));
+  r = await call('me');
+  globalThis.fetch = f;
+  assert.equal(r.data.token.ok, false);
+  assert.equal(r.data.token.status, 401);
+  assert.equal((await call('me', { e: env({ GH_TOKEN: '' }) })).data.token, null);
+});
+
+// ---------- Bảng phí, mức phạt, giá điện ----------
+const T = (f) => read(f).toString();
+test('bảng số liệu: đọc được mọi số kèm vị trí, ghi lại không đổi gì ngoài số được sửa', () => {
+  for (const p of TABLE_PATHS) {
+    const text = T(p);
+    const { data, nodes } = scan(text);
+    assert.deepEqual(data, JSON.parse(text), p);
+    const recs = editableFields(data);
+    assert.ok(recs.length > 0, p);
+    for (const f of recs.flatMap((r) => r.fields)) assert.equal(Number(text.slice(nodes[JSON.stringify(f.path)].start, nodes[JSON.stringify(f.path)].end)), f.value);
+    assert.deepEqual(checkTable(data), [], `bảng đang dùng phải hợp lệ: ${p}`);
+  }
+  assert.ok(!editableFields(JSON.parse(T('data/dien.json'))).some((r) => r.fields.some((f) => f.key === 'defaultKwh')), 'số ví dụ không sửa');
+});
+
+test('bảng số liệu: sửa giữ nguyên cách viết tệp, đổi nguồn và ngày cập nhật', () => {
+  const text = T('data/phat-xe-may.json');
+  const recs = editableFields(JSON.parse(text));
+  const r0 = recs[0];
+  const [fMin] = r0.fields;
+  const r = editTable(text, [{ path: fMin.path, value: fMin.value + 100000 }], { url: 'https://vi-du.vn/nghi-dinh-moi', today: '2026-12-11', title: 'Mức phạt' });
+  assert.ok(!r.errors, JSON.stringify(r.errors));
+  const a = text.split('\n'), b = r.text.split('\n');
+  const changed = a.map((x, i) => (x !== b[i] ? i : -1)).filter((i) => i >= 0);
+  assert.equal(a.length, b.length);
+  assert.equal(changed.length, 2, 'chỉ đổi dòng ngày cập nhật và dòng có số');
+  assert.match(b[changed[0]], /"updated": "2026-12-11"/);
+  assert.equal(JSON.parse(r.text).items[0].min, fMin.value + 100000);
+  assert.match(r.message, /^Sửa số liệu: Mức phạt \(1 số\)/);
+  assert.equal(r.notes.length, 1, 'bảng phạt không có mục nguồn: báo link chỉ ghi trong commit');
+  // Mức phạt từ > mức phạt đến: chặn
+  assert.match(editTable(text, [{ path: fMin.path, value: 99e6 }], { url: 'https://vi-du.vn', today: '2026-12-11', title: 'x' }).errors[0], /mức phạt từ lớn hơn/);
+  // Số lẻ ở ô số nguyên, số âm, tỷ lệ > 1, thiếu link, không đổi gì
+  assert.match(editTable(text, [{ path: fMin.path, value: 1.5 }], { url: 'https://vi-du.vn', today: 'x', title: 'x' }).errors[0], /số nguyên/);
+  assert.match(editTable(text, [{ path: fMin.path, value: -1 }], { url: 'https://vi-du.vn', today: 'x', title: 'x' }).errors[0], /không âm/);
+  assert.match(editTable(text, [{ path: fMin.path, value: 1 }], { url: 'http://vi-du.vn', today: 'x', title: 'x' }).errors[0], /https/);
+  assert.match(editTable(text, [{ path: fMin.path, value: fMin.value }], { url: 'https://vi-du.vn', today: 'x', title: 'x' }).errors[0], /Chưa đổi/);
+  assert.match(editTable(text, [{ path: ['decree', 'name'], value: 1 }], { url: 'https://vi-du.vn', today: 'x', title: 'x' }).errors[0], /không sửa được/);
+  const lp = T('data/phi-lan-banh.json');
+  assert.match(editTable(lp, [{ path: ['truocBa', 'rate'], value: 2 }], { url: 'https://vi-du.vn', today: 'x', title: 'x' }).errors[0], /tỷ lệ/);
+  // Bậc phải tăng dần
+  assert.match(editTable(lp, [{ path: ['bienSo', 'areas', 'kv1', 'tiers', 0, 'upTo'], value: 5e7 }], { url: 'https://vi-du.vn', today: 'x', title: 'x' }).errors[0], /tăng dần/);
+  // Nguồn là bài báo: link mới thay link cũ; link trùng: chỉ cập nhật ngày tra
+  const r2 = editTable(lp, [{ path: ['truocBa', 'rate'], value: 0.025 }], { url: 'https://vi-du.vn/a', sourceName: 'Báo Ví Dụ', today: '2026-12-11', title: 'x' });
+  assert.deepEqual(JSON.parse(r2.text).truocBa.source, { name: 'Báo Ví Dụ', url: 'https://vi-du.vn/a', accessed: '2026-12-11' });
+  const old = JSON.parse(lp).bienSo.source;
+  const r3 = editTable(lp, [{ path: ['baoHiem', 'fee'], value: 70000 }, { path: ['bienSo', 'areas', 'kv2', 'tiers', 0, 'fee'], value: 150000 }], { url: old.url, today: '2026-12-11', title: 'x' });
+  const d3 = JSON.parse(r3.text);
+  assert.deepEqual(d3.bienSo.source, { ...old, accessed: '2026-12-11' });
+  assert.equal(d3.baoHiem.fee, 70000);
+  // Danh sách nguồn (giá điện): link mới được thêm vào cuối, đúng thụt lề
+  const dn = T('data/dien.json');
+  const r4 = editTable(dn, [{ path: ['tiers', 0, 'price'], value: 1950 }], { url: 'https://evn.com.vn/bieu-gia', sourceName: 'EVN', today: '2026-12-11', title: 'x' });
+  const d4 = JSON.parse(r4.text);
+  assert.deepEqual(d4.sources.at(-1), { name: 'EVN', url: 'https://evn.com.vn/bieu-gia', accessed: '2026-12-11' });
+  assert.match(r4.text, /\n    \{ "name": "EVN", "url": "https:\/\/evn\.com\.vn\/bieu-gia", "accessed": "2026-12-11" \}\n  \]/);
+  // Nguồn là văn bản pháp luật: giữ nguyên
+  const lt = T('data/le-phi-thi-bang-lai.json');
+  const r5 = editTable(lt, [{ path: ['moto', 'items', 0, 'vnd'], value: 65000 }], { url: 'https://vi-du.vn', today: '2026-12-11', title: 'x' });
+  assert.deepEqual(JSON.parse(r5.text).source, JSON.parse(lt).source);
+  assert.match(r5.notes[0], /văn bản gốc/);
+});
+
+test('bảng số liệu qua API: đọc, lưu một commit chỉ một tệp, hoàn tác', async () => {
+  const g = await call('data/bang?id=dien');
+  assert.equal(g.status, 200, JSON.stringify(g.data));
+  assert.equal(g.data.path, 'data/dien.json');
+  const f = g.data.records[0].fields.find((x) => x.key === 'price');
+  assert.equal((await call('data/bang', { method: 'POST', body: { id: 'dien', sha: 'cu', url: 'https://evn.com.vn', changes: [{ path: f.path, value: 2000 }] } })).status, 409);
+  assert.equal((await call('data/bang', { method: 'POST', body: { id: 'khong-co', changes: [] } })).status, 404);
+  const bad = await call('data/bang', { method: 'POST', body: { id: 'dien', sha: g.data.sha, url: 'https://evn.com.vn', changes: [{ path: f.path, value: -5 }] } });
+  assert.equal(bad.status, 422);
+  assert.equal(repo.head, 'c0');
+  const before = fileText('data/dien.json');
+  const r = await call('data/bang', { method: 'POST', body: { id: 'dien', sha: g.data.sha, url: 'https://evn.com.vn/gia', sourceName: 'EVN', changes: [{ path: f.path, value: 2000 }] } });
+  assert.equal(r.status, 200, JSON.stringify(r.data));
+  assert.equal(JSON.parse(fileText('data/dien.json')).tiers[0].price, 2000);
+  assert.match(lastCommit().message, /^Sửa số liệu: Giá điện sinh hoạt[^\n]*\(1 số\)\n\n- Bậc 1 · Giá \(đ\): 1\.901 → 2\.000/);
+  assert.match(lastCommit().message, /Nguồn: https:\/\/evn\.com\.vn\/gia$/);
+  const u = await call('data/undo', { method: 'POST', body: { commit: repo.head } });
+  assert.equal(u.status, 200, JSON.stringify(u.data));
+  assert.equal(fileText('data/dien.json'), before);
+  assert.match(lastCommit().message, /^Hoàn tác: Sửa số liệu: Giá điện/);
 });

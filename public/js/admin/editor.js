@@ -6,6 +6,7 @@ import {
 } from '../models/blog.rules.js';
 import { uploadDialog, RULES as IMG } from './anh.js';
 import { deletePost } from './xoa.js';
+import { seoCard } from './hieuqua.js';
 
 const EMPTY = { title: '', category: '', description: '', summary: '', tool: '', cars: [], faq: [], draft: true, date: '', updated: '', reviewed: '', anh: [], body: '' };
 const vnNow = () => new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 16);
@@ -96,6 +97,7 @@ export async function editor(main, slug) {
     <aside class="ad-ed__side">
       <section class="ad-card ad-check" id="ed-check" aria-live="polite"></section>
       <section class="ad-card" id="ed-img"></section>
+      ${slug && !data.post.draft ? '<section class="ad-card ad-seo-card"><h2 class="ad-card__t">Trên Google · 28 ngày</h2><div id="ed-seo"><p class="ad-muted">Đang tải…</p></div></section>' : ''}
       <section class="ad-card">
         <h2 class="ad-card__t">Thông tin bài</h2>
         <label class="ad-lbl" for="ed-cat">Chuyên mục</label>
@@ -134,6 +136,7 @@ export async function editor(main, slug) {
   </dialog>`;
 
   const $ = (s) => main.querySelector(s);
+  if ($('#ed-seo')) seoCard($('#ed-seo'), slug);
   const title = $('#ed-title'), body = $('#ed-body'), desc = $('#ed-desc'), sum = $('#ed-sum'), cat = $('#ed-cat'), tool = $('#ed-tool');
   // Ô chữ ở cột phải tự cao theo nội dung
   const grow = (el) => { el.style.height = 'auto'; el.style.height = `${el.scrollHeight + 2}px`; };

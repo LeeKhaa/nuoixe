@@ -24,6 +24,11 @@ body.ad { margin: 0; background: var(--surface); color: var(--ink); font-family:
 .ad-user:empty { display: none; }
 
 /* ----- Vùng chính ----- */
+.ad-col { min-width: 0; }
+.ad-banner { padding: var(--space-3) var(--space-7); background: var(--danger-soft); color: var(--on-danger-soft); border-bottom: 1px solid var(--line); font-size: 15px; line-height: 22px; }
+.ad-banner p { margin: 0; }
+.ad-banner .ad-banner__how { margin-top: var(--space-1); font-size: 13px; line-height: 20px; }
+.ad-banner a { color: inherit; font-weight: 600; }
 .ad-main { padding: var(--space-6) var(--space-7) var(--space-9); min-width: 0; outline: none; }
 .ad-loading { color: var(--muted); padding: var(--space-6) 0; }
 .ad-head { display: flex; align-items: flex-end; justify-content: space-between; gap: var(--space-5); margin-bottom: var(--space-5); }
@@ -76,8 +81,8 @@ body.ad { margin: 0; background: var(--surface); color: var(--ink); font-family:
 .ad-search { min-height: var(--control-h-sm); flex: 1; min-width: 200px; padding-left: var(--space-3); }
 .ad-search svg { width: 18px; height: 18px; color: var(--muted); flex: none; }
 .ad-search .field__input { height: calc(var(--control-h-sm) - 2px); font-size: 15px; padding-left: var(--space-2); }
-.ad-posts th:first-child, .ad-posts td:first-child { padding-left: var(--space-5); }
-.ad-posts th:last-child, .ad-posts td:last-child { padding-right: var(--space-5); }
+.ad-posts th:first-child, .ad-posts td:first-child, .ad-bg > * > tr > :first-child, .ad-seo--posts > * > tr > :first-child { padding-left: var(--space-5); }
+.ad-posts th:last-child, .ad-posts td:last-child, .ad-bg > * > tr > :last-child, .ad-seo--posts > * > tr > :last-child { padding-right: var(--space-5); }
 .ad-post-title a { font-size: 15px; line-height: 22px; }
 .ad-flags { display: flex; flex-wrap: wrap; gap: var(--space-1); }
 .ad-ext { display: inline-flex; width: 32px; height: 32px; align-items: center; justify-content: center; border-radius: var(--radius-sm); color: var(--muted); text-decoration: none; }
@@ -263,6 +268,50 @@ body.ad { margin: 0; background: var(--surface); color: var(--ink); font-family:
 .ad-form .ad-lbl:first-child { margin-top: 0; }
 .ad-xe td:first-child { min-width: 190px; }
 .ad-input--num { font-variant-numeric: tabular-nums; max-width: 240px; }
+/* Hiệu quả trên Google */
+.ad-delta { display: inline-flex; align-items: center; gap: 2px; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.ad-delta svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.ad-delta--good { color: var(--on-success-soft); }
+.ad-delta--bad { color: var(--on-danger-soft); }
+.ad-setup ol { margin: var(--space-3) 0; padding-left: var(--space-5); display: flex; flex-direction: column; gap: var(--space-2); font-size: 15px; line-height: 22px; }
+.ad-setup h2 { margin: 0 0 var(--space-2); font-size: 18px; }
+.ad-near__tip { margin: 0 0 var(--space-3); }
+.ad-seo__page { font-size: 13px; line-height: 18px; min-width: 180px; }
+.ad-seo td:first-child { min-width: 180px; }
+.ad-seo--posts td:first-child { min-width: 280px; }
+.ad-seo__q > td { background: var(--surface); padding: var(--space-3) var(--space-5); }
+.ad-seo__q .table { background: var(--raised); }
+.ad-head__actions .ad-seg { margin-right: var(--space-2); }
+.ad-dl--tight { grid-template-columns: 88px minmax(0, 1fr); gap: var(--space-2) var(--space-3); font-size: 14px; }
+.ad-h4 { margin: var(--space-4) 0 var(--space-2); font-size: 13px; font-weight: 700; color: var(--muted); }
+.ad-seo__ql { list-style: none; margin: 0 0 var(--space-3); padding: 0; display: flex; flex-direction: column; gap: var(--space-2); font-size: 14px; line-height: 20px; }
+.ad-seo__ql li { display: flex; flex-direction: column; }
+.ad-seo__ql small { color: var(--muted); font-size: 12px; }
+.ad-seo-card a.ad-muted { font-size: 13px; }
+
+/* Bảng phí, mức phạt: xem và sửa số ngay trong bảng */
+#bang { overflow: visible; }
+.ad-select { min-height: var(--control-h-sm); max-width: 340px; font-size: 15px; }
+.ad-bg-meta { margin: 0; padding: var(--space-3) var(--space-5); font-size: 13px; line-height: 20px; border-bottom: 1px solid var(--line); }
+.ad-bg td { vertical-align: top; }
+.ad-bg td:first-child { min-width: 240px; max-width: 420px; }
+.ad-bg-hint { font-size: 13px; line-height: 18px; max-width: 320px; }
+.ad-bgfs { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-5); }
+.ad-bgv { display: flex; flex-direction: column; min-width: 96px; font-variant-numeric: tabular-nums; }
+.ad-bgv small { color: var(--muted); font-size: 12px; line-height: 16px; }
+.ad-bgf { display: flex; flex-direction: column; gap: 2px; font-size: 12px; line-height: 16px; color: var(--muted); }
+.ad-input--sm { width: 132px; min-height: 32px; padding: 4px var(--space-2); font-size: 14px; }
+.ad-input.is-changed { border-color: var(--primary); background: var(--primary-soft); }
+.ad-input.is-big { border-color: var(--warning-soft); box-shadow: 0 0 0 2px var(--warning-soft); }
+.ad-input[aria-invalid] { border-color: var(--danger); background: var(--danger-soft); }
+.ad-bgbar { position: sticky; top: 0; z-index: 3; display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) auto; align-items: end; gap: var(--space-2) var(--space-4); padding: var(--space-3) var(--space-5); background: var(--raised); border-bottom: 1px solid var(--line); box-shadow: var(--shadow-sm); }
+.ad-bgbar__f .ad-lbl { margin-top: 0; }
+.ad-bgbar__act { display: flex; align-items: center; gap: var(--space-2); white-space: nowrap; }
+.ad-bgbar .ad-errs, .ad-bgbar__note { grid-column: 1 / -1; margin: 0; }
+.ad-bgbar .ad-errs:empty { display: none; }
+.ad-bgbar__note { font-size: 12px; line-height: 18px; }
+.ad-bg-hist { padding: var(--space-4) var(--space-5); border-top: 1px solid var(--line); }
+.ad-bg-hist .ad-h3 { margin-top: 0; }
 
 /* Trợ lý */
 .ad-stats--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -299,6 +348,8 @@ body.ad { margin: 0; background: var(--surface); color: var(--ink); font-family:
   .ad-nav { flex-direction: row; }
   .ad-side__foot { margin: 0; padding: 0; border: 0; flex-direction: row; flex-wrap: wrap; gap: var(--space-3); width: 100%; }
   .ad-main { padding: var(--space-5) var(--space-4) var(--space-8); }
+  .ad-banner { padding: var(--space-3) var(--space-4); }
+  .ad-bgbar { grid-template-columns: 1fr; }
   .ad-head { flex-direction: column; align-items: stretch; }
   .ad-head--ed { margin: calc(var(--space-5) * -1) calc(var(--space-4) * -1) var(--space-4); padding: var(--space-3) var(--space-4); }
   .ad-head--ed h1 { max-width: 60vw; }

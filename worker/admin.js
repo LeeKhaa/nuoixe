@@ -10,6 +10,7 @@
 //   ACCESS_AUD   mã Application Audience (AUD) của ứng dụng Access bảo vệ /admin
 //   ADMIN_EMAILS (tùy chọn) các email được vào, cách nhau bằng dấu phẩy
 //   GH_TOKEN     token GitHub fine-grained, chỉ repo nuoixe: Actions read/write, Contents read/write
+//   GSC_*        (tùy chọn) Search Console cho trang Hiệu quả, xem worker/admin-seo.js
 import { parse as parseYaml, parseDocument, Document } from 'yaml';
 import {
   fillSafe, unknownKeys, splitPost, cleanPasted, autoDescription, guessCategory, validate, slugify, render, placeImages,
@@ -17,9 +18,10 @@ import {
 } from '../app/models/blog.rules.js';
 import { REPO, JOBS } from './nhac-gio.js';
 import {
-  json, fail, GhError, gh, graphql, toB64, fromB64, meta, vnNow, SLUG, mainHead, commitFiles, readText, listDir, commitInfo,
+  json, fail, GhError, gh, tokenInfo, graphql, toB64, fromB64, meta, vnNow, SLUG, mainHead, commitFiles, readText, listDir, commitInfo,
 } from './admin-core.js';
 import { dataRoute } from './admin-data.js';
+import { seoRoute } from './admin-seo.js';
 
 export { resetMetaCache, vnNow } from './admin-core.js';
 
@@ -107,14 +109,27 @@ export function analyse(raw, slug, m, { strict } = {}) {
   return { post, errors };
 }
 
-// Cờ nhắc việc cho danh sách bài
+// Tóm tắt một bài cho danh sách. Tính sẵn lúc build (dist/admin/meta.json → posts) cho mọi bài;
+// worker chỉ đọc và tính lại bài nào đã đổi sau bản build (so sha của tệp trong git).
+export function summarize(raw, slug, m) {
+  const { post, errors } = analyse(raw, slug, { ...m, images: { ...m.images, [slug]: m.images?.[slug] || { items: [] } } });
+  if (!post) return { slug, title: slug, errors };
+  return {
+    slug, title: String(post.title || slug), category: post.category, categoryLabel: CATEGORIES[post.category] || '',
+    draft: !!post.draft, date: String(post.date || ''), updated: String(post.updated || post.date || ''), reviewed: String(post.reviewed || ''),
+    words: post.words, descriptionLength: String(post.description || '').length, faq: post.faq.length,
+    anhCount: Array.isArray(post.anh) ? post.anh.length : 0, errors,
+  };
+}
+
+// Cờ nhắc việc cho danh sách bài (từ bản tóm tắt; imagesMissing: bài ghi ảnh mà chưa có anh.json)
 const STALE_DAYS = 180;
-export function flags(post, now = Date.now()) {
+export function flags(s, now = Date.now()) {
   const f = [];
-  if (!(post.anh?.length) || post.imagesMissing) f.push({ key: 'anh', label: post.imagesMissing ? 'Ảnh chưa tải' : 'Chưa có ảnh' });
-  if ((post.description || '').length < 120) f.push({ key: 'mota', label: 'Mô tả ngắn' });
-  if (!post.faq?.length) f.push({ key: 'faq', label: 'Chưa có hỏi đáp' });
-  const seen = Date.parse(String(post.reviewed || post.updated || post.date).slice(0, 10));
+  if (!s.anhCount || s.imagesMissing) f.push({ key: 'anh', label: s.imagesMissing ? 'Ảnh chưa tải' : 'Chưa có ảnh' });
+  if ((s.descriptionLength || 0) < 120) f.push({ key: 'mota', label: 'Mô tả ngắn' });
+  if (!s.faq) f.push({ key: 'faq', label: 'Chưa có hỏi đáp' });
+  const seen = Date.parse(String(s.reviewed || s.updated || s.date).slice(0, 10));
   if (seen && now - seen > STALE_DAYS * 86400e3) f.push({ key: 'cu', label: `Hơn ${STALE_DAYS / 30} tháng chưa xem lại` });
   return f;
 }
@@ -165,25 +180,35 @@ async function run(env, body) {
 }
 
 const POSTS_QUERY = `query($owner: String!, $name: String!) { repository(owner: $owner, name: $name) {
-  posts: object(expression: "main:${DIR}") { ... on Tree { entries { name oid object { ... on Blob { text } } } } }
+  posts: object(expression: "main:${DIR}") { ... on Tree { entries { name oid } } }
   imgs: object(expression: "main:public/img/blog") { ... on Tree { entries { name object { ... on Tree { entries { name } } } } } }
 } }`;
+// Đọc nội dung các bài đã đổi sau bản build (một lần gọi cho tất cả)
+async function postTexts(env, names) {
+  if (!names.length) return {};
+  const [owner, name] = REPO.split('/');
+  const q = `query($owner: String!, $name: String!) { repository(owner: $owner, name: $name) {
+${names.map((n, i) => `  f${i}: object(expression: ${JSON.stringify(`main:${DIR}/${n}`)}) { ... on Blob { text } }`).join('\n')}
+} }`;
+  const d = await graphql(env, q, { owner, name });
+  return Object.fromEntries(names.map((n, i) => [n, d.repository[`f${i}`]?.text || '']));
+}
 async function posts(env) {
   const [owner, name] = REPO.split('/');
   const [d, m] = await Promise.all([graphql(env, POSTS_QUERY, { owner, name }), meta(env)]);
   const withImages = new Set((d.repository.imgs?.entries || []).filter((e) => e.object?.entries?.some((x) => x.name === 'anh.json')).map((e) => e.name));
-  const list = (d.repository.posts?.entries || []).filter((e) => e.name.endsWith('.md') && !e.name.startsWith('_')).map((e) => {
+  const entries = (d.repository.posts?.entries || []).filter((e) => e.name.endsWith('.md') && !e.name.startsWith('_'));
+  const built = m.posts || {};
+  const changed = entries.filter((e) => built[e.name.replace(/\.md$/, '')]?.sha !== e.oid).map((e) => e.name);
+  const texts = await postTexts(env, changed);
+  const list = entries.map((e) => {
     const slug = e.name.replace(/\.md$/, '');
-    const { post, errors } = analyse(e.object?.text || '', slug, { ...m, images: { ...m.images, [slug]: withImages.has(slug) ? (m.images?.[slug] || { items: [] }) : null } });
-    if (!post) return { slug, title: slug, errors, flags: [] };
-    return {
-      slug, title: String(post.title || slug), category: post.category, categoryLabel: CATEGORIES[post.category] || '',
-      draft: !!post.draft, date: String(post.date || ''), updated: String(post.updated || post.date || ''), reviewed: String(post.reviewed || ''),
-      words: post.words, descriptionLength: String(post.description || '').length, faq: post.faq.length,
-      flags: flags(post), errors,
-    };
+    const s = e.name in texts ? summarize(texts[e.name], slug, m) : built[slug];
+    const { sha, ...rest } = s;
+    const item = { ...rest, imagesMissing: rest.anhCount > 0 && !withImages.has(slug), fresh: e.name in texts };
+    return { ...item, flags: rest.category ? flags(item) : [] };
   });
-  list.sort((a, b) => b.updated.localeCompare(a.updated));
+  list.sort((a, b) => String(b.updated || '').localeCompare(String(a.updated || '')));
   return json({ posts: list, deleted: await deletedPosts(env, list.map((p) => p.slug)) });
 }
 
@@ -474,6 +499,16 @@ async function removeImage(env, body) {
   return json({ ok: true, sha: await gitSha(raw), post: editable(raw), images: keep ? manifest : null });
 }
 
+// Token GitHub còn dùng được không, hết hạn khi nào (một lần gọi nhẹ tới repo)
+async function tokenStatus(env) {
+  try {
+    await gh(env, '');
+    return { ok: true, expires: tokenInfo().expires };
+  } catch (e) {
+    return { ok: false, error: e.message, status: e.status || 0 };
+  }
+}
+
 export async function admin(request, env) {
   const url = new URL(request.url);
   const route = url.pathname.replace(/^\/api\/admin\/?/, '');
@@ -484,7 +519,11 @@ export async function admin(request, env) {
     const origin = request.headers.get('origin');
     if (request.headers.get('x-admin') !== '1' || !String(request.headers.get('content-type')).startsWith('application/json') || (origin && origin !== url.origin)) return fail(403, 'Yêu cầu không hợp lệ.');
   }
-  if (route === 'me') return json({ email: auth.email, coToken: !!env.GH_TOKEN, repo: REPO });
+  if (route === 'me') return json({ email: auth.email, coToken: !!env.GH_TOKEN, repo: REPO, token: env.GH_TOKEN ? await tokenStatus(env) : null });
+  // Hiệu quả trên Google: không cần GitHub
+  if (route === 'seo') {
+    try { const r = await seoRoute(route, request, env); if (r) return r; } catch (e) { console.log('seo lỗi', e?.stack || e); return fail(500, 'Lỗi máy chủ.'); }
+  }
   if (!env.GH_TOKEN) return fail(503, 'Chưa có GH_TOKEN: chưa đọc, ghi được GitHub.');
   const slug = url.searchParams.get('slug') || '';
   if (slug && !SLUG.test(slug)) return fail(400, 'Slug không hợp lệ.');
