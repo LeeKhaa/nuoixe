@@ -19,7 +19,7 @@ test('trang công cụ: bài liên quan đều dẫn tới đúng công cụ đ�
     assert.equal(got.length, Math.min(4, n), tool);
     for (const c of got) assert.equal(blog.all().find((p) => `/blog/${p.slug}` === c.href).tool.href, tool);
   }
-  assert.deepEqual(meta({ title: 'x', path: '/so-sanh-xe' }).toolPosts, []);
+  assert.deepEqual(meta({ title: 'x', path: '/tim-xe' }).toolPosts, []);
 });
 
 test('bài blog: bài liên quan không gồm chính nó, cùng công cụ hoặc chuyên mục', () => {
@@ -29,7 +29,9 @@ test('bài blog: bài liên quan không gồm chính nó, cùng công cụ hoặ
     for (const r of data.related) {
       assert.notEqual(r.href, `/blog/${p.slug}`);
       const q = blog.all().find((x) => `/blog/${x.slug}` === r.href);
-      assert.ok(q.tool?.href === p.tool?.href || q.category === p.category, `${p.slug} → ${r.href}`);
+      const shares = (x) => x.slug !== p.slug && (x.tool?.href === p.tool?.href || x.category === p.category);
+      // Có bài cùng công cụ/chuyên mục thì chỉ gợi ý những bài đó; chưa có thì gợi ý bài mới nhất
+      if (blog.all().some(shares)) assert.ok(shares(q), `${p.slug} → ${r.href}`);
     }
   }
 });
