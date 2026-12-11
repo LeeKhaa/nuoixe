@@ -12,6 +12,7 @@ const page = (view, path, title, description, extra = {}) => ({
     effective: formatDate(EFFECTIVE),
     contactEmail: site.contactEmail,
     issuesUrl: site.issuesUrl,
+    facebookUrl: site.facebookUrl,
     analytics: !!site.analyticsToken,
     ads: !!site.adsenseClient,
     owner: site.owner,

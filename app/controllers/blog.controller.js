@@ -4,7 +4,7 @@ import * as blog from '../models/blog.model.js';
 import { figure } from '../models/blog.model.js';
 import * as xe from '../models/xe.model.js';
 import { site } from '../config.js';
-import { meta, formatDate } from './shared.js';
+import { meta, formatDate, organizationLd } from './shared.js';
 
 // "2026-12-06T18:43" → "2026-12-06T18:43:00+07:00"; chỉ có ngày thì giữ nguyên
 const isoVN = (d) => (d.includes('T') ? `${d}:00+07:00` : d);
@@ -116,8 +116,8 @@ export function post(slug) {
     '@context': 'https://schema.org', '@type': 'BlogPosting', headline: p.title, description: p.description,
     datePublished: isoVN(p.date), dateModified: isoVN(p.updated), inLanguage: 'vi', mainEntityOfPage: url,
     ...(p.cover || p.hero ? { image: [p.cover, p.hero?.src].filter(Boolean).map((x) => site.url + x) } : {}),
-    author: { '@type': 'Organization', name: site.name, url: `${site.url}/` },
-    publisher: { '@type': 'Organization', name: site.name, url: `${site.url}/` },
+    author: organizationLd(),
+    publisher: organizationLd(),
   }];
   if (p.faq.length) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: p.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
   return {

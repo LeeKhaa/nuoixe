@@ -564,3 +564,9 @@ test('ảnh chia sẻ link: mọi trang có og:image trỏ tới ảnh có thậ
   assert.equal(og('/gioi-thieu/index.html'), '/img/og/trang-chu.jpg');
   assert.match(read('/index.html'), /<meta name="twitter:card" content="summary_large_image">/);
 });
+
+test('trang chủ có Organization với sameAs trỏ trang Facebook, chân trang có link Facebook', () => {
+  const html = read('/index.html');
+  assert.match(html, /"@type":"Organization"[^<]*"sameAs":\["https:\/\/www\.facebook\.com\/camnangxeviet"\]/);
+  assert.match(html, /<a href="https:\/\/www\.facebook\.com\/camnangxeviet" rel="noopener me"/);
+});
