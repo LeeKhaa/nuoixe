@@ -151,6 +151,9 @@ export function numbers() {
       gop24: formatVND(g24.monthly), 'gop24-lai': formatVND(g24.interest),
       nuoi30: formatVND(fuel(30, m.fuel.l100).total + bhThang),
     };
+    // Thông số hãng công bố (có thì mới có ô)
+    if (m.specs?.weight?.kg) v.kg = `${formatSo(m.specs.weight.kg, 0)} kg`;
+    if (m.specs?.seatHeight) v.yen = `${formatSo(m.specs.seatHeight, 0)} mm`;
     for (const [k, val] of Object.entries(v)) set(`${m.slug}.${k}`, val);
   }
   const wx = xe.bySlug('winner-x'), wr = xe.bySlug('winner-r');
@@ -196,6 +199,7 @@ export const CAR_KEYS = {
   'tra-truoc': 'trả trước 30% giá thấp nhất', gop12: 'trả góp mỗi tháng: trả trước 30%, 12 tháng, lãi giảm dần 1,5%/tháng', 'gop12-lai': 'tổng lãi gói 12 tháng đó',
   gop24: 'trả góp mỗi tháng: trả trước 30%, 24 tháng, lãi giảm dần 1,5%/tháng', 'gop24-lai': 'tổng lãi gói 24 tháng đó',
   nuoi30: 'tiền xăng (30 km/ngày, 26 ngày) + bảo hiểm bắt buộc chia 12, mỗi tháng; chưa gồm gửi xe, nhớt, bảo dưỡng',
+  kg: 'khối lượng bản thân, kèm "kg" (chỉ xe có số hãng công bố)', yen: 'chiều cao yên, kèm "mm" (chỉ xe có số hãng công bố)',
 };
 export const GENERAL_KEYS = {
   'phi.bao-hiem': 'bảo hiểm TNDS bắt buộc xe máy trên 50 cc, 1 năm, gồm VAT (Nghị định 67/2023)', 'phi.bao-hiem-thang': 'bảo hiểm đó chia 12 tháng',
