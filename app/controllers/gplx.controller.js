@@ -182,13 +182,13 @@ function makeKind(K) {
     const all = questionIds();
     const i = all.indexOf(id);
     const c = card(q, { reveal: true });
-    const head = `Câu ${id} thi bằng ${K.short}: `; // tiêu đề ≤ 65 ký tự để Google không cắt
+    const head = `Câu ${id} thi bằng ${K.short}: `; // tiêu đề ≤ 60 ký tự để Google không cắt
     const ch = CHAPTERS.find((x) => x.id === q.group);
     return {
       view: 'pages/gplx-cau',
       data: {
         ...meta({
-          title: head + clip(q.q, 65 - head.length),
+          title: head + clip(q.q, 60 - head.length),
           description: clip(`Câu ${id} thi bằng lái ${K.short}: ${q.q} Đáp án đúng: ${q.ans}. ${q.opts[q.ans - 1]}`),
           path: c.href, current: HOME, crumbs: crumbs({ name: `Câu ${id}`, path: c.href }),
           canonical: dupOf(id) || undefined,

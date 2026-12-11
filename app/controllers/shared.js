@@ -52,7 +52,7 @@ export function ogImage(path) {
 }
 
 // Google cắt tiêu đề quá ~65 ký tự: chỉ thêm " – tên site" khi còn chỗ (tên site Google đã hiện riêng nhờ dữ liệu WebSite)
-export const TITLE_MAX = 65;
+export const TITLE_MAX = 60; // Google cắt title dài hơn ~60 ký tự: quá thì bỏ đuôi tên web
 export function pageTitle(title) {
   if (!title) return `${site.name} – ${site.tagline}`;
   const full = `${title} – ${site.name}`;

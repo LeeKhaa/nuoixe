@@ -67,6 +67,9 @@ export function giaLanBanh() {
 }
 
 // ---------- Giá lăn bánh riêng từng xe (/gia-lan-banh/<xe>) ----------
+// Chọn câu dài nhất còn vừa giới hạn (title ≤ 60, description ≤ 160 ký tự) để Google không cắt
+const fitN = (n) => (list) => list.find((t) => [...t].length <= n) || list[list.length - 1];
+const fit60 = fitN(60), fit160 = fitN(160);
 export function giaLanBanhXe(slug) {
   const m = xe.bySlug(slug);
   const vs = versionsOf(m);
@@ -79,8 +82,9 @@ export function giaLanBanhXe(slug) {
     view: 'pages/gia-lan-banh-xe',
     data: {
       ...meta({
-        title: `Giá lăn bánh ${m.fullName} ${site.year} ở Hà Nội, TP.HCM, tỉnh`,
-        description: `${m.fullName} lăn bánh từ ${formatVND(r1.total)} ở ${kv1} và từ ${formatVND(r2.total)} ở tỉnh khác (bản ${v0.name}, giá đề xuất ${formatVND(v0.price)}). Bảng giá lăn bánh ${vs.length} phiên bản: trước bạ 2%, biển số, bảo hiểm.`,
+        title: fit60([`Giá lăn bánh ${m.fullName} ${site.year} ở Hà Nội, TP.HCM, tỉnh`, `Giá lăn bánh ${m.fullName} ${site.year} ở Hà Nội, TP.HCM`, `Giá lăn bánh ${m.fullName} ${site.year}`]),
+        // ≤ 160 ký tự để Google không cắt: giá đề xuất và tên phiên bản đã có ngay đầu trang
+        description: fit160([`${m.fullName} lăn bánh từ ${formatVND(r1.total)} ở ${kv1}, từ ${formatVND(r2.total)} ở tỉnh khác. Bảng giá ${vs.length} phiên bản gồm trước bạ 2%, biển số, bảo hiểm.`, `${m.fullName} lăn bánh từ ${formatVND(r1.total)} ở ${kv1}, từ ${formatVND(r2.total)} ở tỉnh khác. Gồm trước bạ 2%, biển số, bảo hiểm.`]),
         path: `/gia-lan-banh/${m.slug}`,
         current: '/gia-lan-banh',
         crumbs: [{ name: 'Giá lăn bánh', path: '/gia-lan-banh' }, { name: m.fullName, path: `/gia-lan-banh/${m.slug}` }],
