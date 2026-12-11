@@ -23,6 +23,6 @@ export const site = {
   // trong Chính sách bảo mật, Điều khoản, Giới thiệu. null = chưa dùng.
   adsenseClient: null,
   // Người/đơn vị đứng sau web, hiện ở trang Giới thiệu (Google AdSense và người đọc cần biết ai chịu trách nhiệm). null = ẩn.
-  owner: null,
+  owner: 'CamNangXeViet',
   googleVerification: 'KelbmGX_2E4iDV-EyGPRjW86ryfLUATaFq3SFer7c0Y',
 };
