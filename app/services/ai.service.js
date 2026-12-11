@@ -2,6 +2,8 @@
 // Chỉ file này được gọi AI. Đổi nhà cung cấp chỉ sửa ở đây.
 // Mỗi nhà cung cấp tự chạy vòng "AI chọn công cụ → code tính → AI viết câu trả lời" theo định dạng riêng.
 
+import { withFallback, groqModels, geminiModels, groqTextOrder, geminiOrder } from './ai.models.js';
+
 const MAX_ROUNDS = 2;
 const TIMEOUT = 15000;
 
@@ -76,8 +78,11 @@ export async function groq({ key, model, system, history, question, tools, execu
 // Thử lần lượt các nhà cung cấp có khóa. Không có khóa nào hoặc tất cả lỗi → ném lỗi.
 export async function ask(env, input) {
   const chain = [
-    env.GEMINI_API_KEY && ['gemini', (i) => gemini({ ...i, key: env.GEMINI_API_KEY, model: env.GEMINI_MODEL || 'gemini-flash-lite-latest' })],
-    env.GROQ_API_KEY && ['groq', (i) => groq({ ...i, key: env.GROQ_API_KEY, model: env.GROQ_MODEL || 'openai/gpt-oss-20b' })],
+    // Mô hình đã tắt hoặc quá tải: tự sang mô hình khác còn chạy (tối đa 2 mô hình mỗi nhà để trợ lý không chậm)
+    env.GEMINI_API_KEY && ['gemini', (i) => withFallback([env.GEMINI_MODEL || 'gemini-flash-lite-latest', 'gemini-flash-latest'],
+      () => geminiModels(env.GEMINI_API_KEY, i.fetchFn), geminiOrder, (model) => gemini({ ...i, key: env.GEMINI_API_KEY, model }), 2)],
+    env.GROQ_API_KEY && ['groq', (i) => withFallback([env.GROQ_MODEL || 'openai/gpt-oss-20b', 'openai/gpt-oss-120b'],
+      () => groqModels(env.GROQ_API_KEY, i.fetchFn), groqTextOrder, (model) => groq({ ...i, key: env.GROQ_API_KEY, model }), 2)],
   ].filter(Boolean);
   const errors = [];
   for (const [name, run] of chain) {
@@ -91,24 +96,24 @@ export async function ask(env, input) {
 const WRITE_TIMEOUT = 180000;
 export async function write(env, { system, messages, fetchFn = fetch }) {
   const chain = [
-    env.GEMINI_API_KEY && ['gemini', async () => {
-      const model = env.BLOG_GEMINI_MODEL || 'gemini-flash-latest';
+    env.GEMINI_API_KEY && ['gemini', () => withFallback([env.BLOG_GEMINI_MODEL || 'gemini-flash-latest', 'gemini-flash-lite-latest'],
+      () => geminiModels(env.GEMINI_API_KEY, fetchFn), geminiOrder, async (model) => {
       const data = await post(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, { 'x-goog-api-key': env.GEMINI_API_KEY }, {
         systemInstruction: { parts: [{ text: system }] },
         contents: messages.map((m) => ({ role: m.role === 'assistant' ? 'model' : 'user', parts: [{ text: m.content }] })),
         generationConfig: { temperature: 0.6, maxOutputTokens: 12000 },
       }, fetchFn, WRITE_TIMEOUT);
       return (data.candidates?.[0]?.content?.parts || []).map((p) => (p.thought ? '' : p.text || '')).join('').trim();
-    }],
-    env.GROQ_API_KEY && ['groq', async () => {
-      const model = env.BLOG_GROQ_MODEL || 'openai/gpt-oss-120b';
+    })],
+    env.GROQ_API_KEY && ['groq', () => withFallback([env.BLOG_GROQ_MODEL || 'openai/gpt-oss-120b', 'openai/gpt-oss-20b'],
+      () => groqModels(env.GROQ_API_KEY, fetchFn), groqTextOrder, async (model) => {
       const data = await post('https://api.groq.com/openai/v1/chat/completions', { authorization: `Bearer ${env.GROQ_API_KEY}` }, {
         model, temperature: 0.6, max_completion_tokens: 12000,
         messages: [{ role: 'system', content: system }, ...messages],
         ...(model.startsWith('openai/gpt-oss') ? { reasoning_effort: 'medium' } : {}),
       }, fetchFn, WRITE_TIMEOUT);
       return (data.choices?.[0]?.message?.content || '').trim();
-    }],
+    })],
   ].filter(Boolean);
   const errors = [];
   for (const [name, run] of chain) {

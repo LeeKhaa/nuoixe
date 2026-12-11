@@ -27,5 +27,5 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -am "Duyệt bài: $slug"
-          git push origin main
+          for i in 1 2 3 4; do git pull --rebase -q origin main && git push origin HEAD:main && break; [ "$i" = 4 ] && exit 1; sleep $((i * 15)); done
           git push origin --delete "$HEAD_REF" || true

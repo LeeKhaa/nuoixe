@@ -66,7 +66,8 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add data/xang.json data/lich-su-xang.json
           git commit -m "Cập nhật giá xăng: $SUMMARY"
-          git push origin HEAD:main
+          # Có commit khác vừa lên (bài viết, giá xăng...): lấy về rồi đẩy lại, tối đa 4 lần
+          for i in 1 2 3 4; do git pull --rebase -q origin main && git push origin HEAD:main && break; [ "$i" = 4 ] && exit 1; sleep $((i * 15)); done
       - name: Báo lỗi bằng Issue
         if: ${{ failure() && steps.xang.outputs.error != '' }}
         env:

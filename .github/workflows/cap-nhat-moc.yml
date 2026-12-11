@@ -42,7 +42,8 @@ jobs:
           if git diff --cached --quiet -- data/moc-quy-dinh.json; then MSG="Mốc quy định: cập nhật danh sách tin đã đọc"; else MSG="Mốc quy định: thêm mốc mới từ tin báo"; fi
           git commit -m "$MSG"
           git pull --rebase origin main
-          git push origin HEAD:main
+          # Có commit khác vừa lên (bài viết, giá xăng...): lấy về rồi đẩy lại, tối đa 4 lần
+          for i in 1 2 3 4; do git pull --rebase -q origin main && git push origin HEAD:main && break; [ "$i" = 4 ] && exit 1; sleep $((i * 15)); done
       - name: Báo mốc mới bằng Issue
         if: ${{ !inputs.do_thu && steps.moc.outputs.published != '' }}
         env:

@@ -11,6 +11,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
+import { groqModels, geminiModels, groqVisionOrder, geminiOrder, tryNext } from '../app/services/ai.models.js';
 
 const SITE = 'https://www.petrolimex.com.vn';
 const LIST = `${SITE}/ndi/thong-cao-bao-chi.html`;
@@ -81,18 +82,29 @@ function ocrImage(buf, psm = '6') {
 }
 
 // Gemini đọc ảnh, trả JSON. Chỉ là một trong hai cách đọc: số phải khớp OCR mới được dùng.
+// Mô hình bận (429/5xx) thì chờ rồi thử lại; vẫn bận hoặc đã tắt (404) thì sang mô hình flash khác còn chạy.
+export const GEMINI_VISION = ['gemini-flash-latest', 'gemini-flash-lite-latest'];
 export async function geminiRead(buf, opts = {}) {
-  const { tries = 3, wait = (ms) => new Promise((r) => setTimeout(r, ms)) } = opts;
-  for (let i = 1; ; i++) {
-    try { return await geminiOnce(buf, opts); } catch (e) {
-      if (i >= tries || !/HTTP (429|5\d\d)|timeout|aborted/i.test(e.message)) throw e; // Gemini bận: chờ rồi thử lại
-      await wait(20000 * i);
+  const { tries = 3, wait = (ms) => new Promise((r) => setTimeout(r, ms)), key = process.env.GEMINI_API_KEY, fetchFn = fetch } = opts;
+  if (!key) throw new Error('chưa có GEMINI_API_KEY');
+  const models = opts.models || (process.env.GEMINI_VISION_MODEL ? [process.env.GEMINI_VISION_MODEL]
+    : geminiOrder(GEMINI_VISION, await geminiModels(key, fetchFn)).slice(0, 4));
+  let last;
+  for (const model of models) {
+    for (let i = 1; ; i++) {
+      try { return await geminiOnce(buf, { ...opts, key, fetchFn, model }); } catch (e) {
+        last = e;
+        if (!tryNext(e.message)) throw e; // lỗi khác (khóa sai, JSON hỏng): dừng
+        if (/HTTP (429|5\d\d)|timeout|aborted/i.test(e.message) && i < tries) { await wait(20000 * i); continue; } // bận: chờ rồi thử lại
+        console.log(`Gemini ${model}: ${e.message}, thử mô hình khác`);
+        break;
+      }
     }
   }
+  throw last;
 }
 
-async function geminiOnce(buf, { key = process.env.GEMINI_API_KEY, model = process.env.GEMINI_VISION_MODEL || 'gemini-flash-latest', fetchFn = fetch } = {}) {
-  if (!key) throw new Error('chưa có GEMINI_API_KEY');
+async function geminiOnce(buf, { key, model, fetchFn }) {
   const prompt = 'Ảnh là bảng giá bán lẻ xăng dầu của Petrolimex. Đọc đúng dòng "Xăng E10 RON 95 Mức 3" (còn gọi RON 95-III). KHÔNG lấy dòng "E10 RON 95 Mức 5", không lấy RON 92. Trả JSON {"vung1": số nguyên đồng/lít, "vung2": số nguyên đồng/lít, "ten_dong": "tên dòng đúng như trong ảnh"}. Không đoán; không đọc được thì trả {"vung1": null, "vung2": null}.';
   const r = await fetchFn(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
     method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': key }, signal: AbortSignal.timeout(120000),
@@ -108,17 +120,21 @@ async function geminiOnce(buf, { key = process.env.GEMINI_API_KEY, model = proce
 const PROMPT = 'Ảnh là bảng giá bán lẻ xăng dầu của Petrolimex. Đọc đúng dòng "Xăng E10 RON 95 Mức 3" (còn gọi RON 95-III). KHÔNG lấy dòng "E10 RON 95 Mức 5", không lấy RON 92. Trả JSON {"vung1": số nguyên đồng/lít, "vung2": số nguyên đồng/lít, "ten_dong": "tên dòng đúng như trong ảnh"}. Không đoán; không đọc được thì trả {"vung1": null, "vung2": null}.';
 
 // Gemini bận hoặc lỗi thì đọc ảnh bằng Groq (mô hình xem được ảnh). Vẫn chỉ là cách đọc thứ hai, phải khớp OCR.
-// Groq hay bỏ mô hình cũ (llama-4-scout tắt từ 17/07/2026): thử lần lượt, mô hình nào báo 404/400 thì sang mô hình sau.
+// Groq hay bỏ mô hình cũ (llama-4-scout tắt 17/07/2026, qwen3.6 tắt 14/09/2026): hỏi Groq danh sách mô hình đang bật,
+// thử mô hình ưu tiên còn bật rồi tới mô hình xem ảnh mới có; mô hình nào báo lỗi (tắt, không nhận ảnh, bận) thì sang mô hình sau.
 export const GROQ_VISION = ['qwen/qwen3.8-27b', 'meta-llama/llama-4-maverick-17b-128e-instruct'];
-export async function groqRead(buf, { models = process.env.GROQ_VISION_MODEL ? [process.env.GROQ_VISION_MODEL] : GROQ_VISION, ...o } = {}) {
+export async function groqRead(buf, { models, key = process.env.GROQ_API_KEY, fetchFn = fetch, ...o } = {}) {
+  if (!key) throw new Error('chưa có GROQ_API_KEY');
+  const list = models || (process.env.GROQ_VISION_MODEL ? [process.env.GROQ_VISION_MODEL]
+    : groqVisionOrder(GROQ_VISION, await groqModels(key, fetchFn)).slice(0, 5));
+  if (!list.length) throw new Error('Groq không còn mô hình xem ảnh');
   let last;
-  for (const model of models) {
-    try { return await groqOnce(buf, { ...o, model }); } catch (e) { last = e; if (!/HTTP (400|404)/.test(e.message)) throw e; console.log(`Groq ${model}: ${e.message}, thử mô hình khác`); }
+  for (const model of list) {
+    try { return await groqOnce(buf, { ...o, key, fetchFn, model }); } catch (e) { last = e; if (!tryNext(e.message)) throw e; console.log(`Groq ${model}: ${e.message}, thử mô hình khác`); }
   }
   throw last;
 }
-async function groqOnce(buf, { key = process.env.GROQ_API_KEY, model, fetchFn = fetch } = {}) {
-  if (!key) throw new Error('chưa có GROQ_API_KEY');
+async function groqOnce(buf, { key, model, fetchFn }) {
   const r = await fetchFn('https://api.groq.com/openai/v1/chat/completions', {
     method: 'POST', headers: { 'content-type': 'application/json', authorization: `Bearer ${key}` }, signal: AbortSignal.timeout(90000),
     body: JSON.stringify({ model, temperature: 0, response_format: { type: 'json_object' }, messages: [{ role: 'user', content: [{ type: 'text', text: PROMPT }, { type: 'image_url', image_url: { url: `data:image/jpeg;base64,${buf.toString('base64')}` } }] }] }),
@@ -195,8 +211,9 @@ async function probe() {
   for (const psm of ['4', '6']) {
     try { const o = ocrImage(buf, psm); console.log(`--- OCR psm ${psm} ---\n${o}\n--- đọc được:`, parseOcr(o)); } catch (e) { console.log('OCR lỗi:', e.message); }
   }
-  try { console.log('Gemini:', await geminiRead(buf)); } catch (e) { console.log('Gemini lỗi:', e.message); }
-  for (const model of GROQ_VISION) { try { console.log(`Groq ${model}:`, await groqOnce(buf, { model })); } catch (e) { console.log(`Groq ${model} lỗi:`, e.message); } }
+  const gk = process.env.GEMINI_API_KEY, qk = process.env.GROQ_API_KEY;
+  if (gk) for (const model of geminiOrder(GEMINI_VISION, await geminiModels(gk)).slice(0, 4)) { try { console.log(`Gemini ${model}:`, await geminiOnce(buf, { key: gk, model, fetchFn: fetch })); } catch (e) { console.log(`Gemini ${model} lỗi:`, e.message); } }
+  if (qk) for (const model of groqVisionOrder(GROQ_VISION, await groqModels(qk)).slice(0, 5)) { try { console.log(`Groq ${model}:`, await groqOnce(buf, { key: qk, model, fetchFn: fetch })); } catch (e) { console.log(`Groq ${model} lỗi:`, e.message); } }
 }
 
 // Đọc giá trong ảnh bảng giá của một kỳ bằng 2 cách; không khớp hoặc bất thường thì ném lỗi

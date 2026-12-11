@@ -40,4 +40,5 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m "Ảnh bài viết: $(git diff --cached --name-only | sed -n 's#public/img/blog/\([^/]*\)/.*#\1#p' | sort -u | tr '\n' ' ')"
-          git push origin HEAD:${GITHUB_REF_NAME}
+          # Có commit khác vừa lên (bài viết, giá xăng...): lấy về rồi đẩy lại, tối đa 4 lần
+          for i in 1 2 3 4; do git pull --rebase -q origin ${GITHUB_REF_NAME} && git push origin HEAD:${GITHUB_REF_NAME} && break; [ "$i" = 4 ] && exit 1; sleep $((i * 15)); done
