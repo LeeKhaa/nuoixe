@@ -20,6 +20,7 @@ faq:
     a: "Có nơi bán giá trả góp cao hơn giá mua thẳng. Phần chênh đó cũng là chi phí vay, nên hãy hỏi giá mua thẳng trước rồi mới so."
 anh:
   - tim: "Honda dealer Vietnam"
+    chon: 2
     alt: "Cửa hàng bán xe máy"
     cat: center
 ---

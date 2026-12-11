@@ -19,7 +19,7 @@ faq:
   - q: "Lãi phẳng có lúc nào lợi hơn không?"
     a: "Chỉ khi con số lãi phẳng thấp hơn hẳn. Lãi phẳng 1,5%/tháng tương đương khoảng {{phang.lai-that-thang}}/tháng lãi giảm dần, nên muốn so thì phải quy về cùng một kiểu."
 anh:
-  - tim: "Honda Air Blade"
+  - commons: "File:Honda Airblade 125 scooters. Cambodia, Sihanoukville.jpg"
     alt: "Xe tay ga Honda Air Blade 160"
     cat: center
 ---
