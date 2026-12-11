@@ -869,6 +869,10 @@ body.gx-focus .gx-kinds { display: none; }
 .gx-pending p { margin: 0; }
 .gx-start { border: 1px solid var(--line); border-radius: var(--radius-md); padding: 18px; display: flex; flex-direction: column; gap: var(--space-3); background: var(--bg); }
 .gx-start h2 { margin: 0; font-size: 17px; }
+.gx-explain { border: 1px solid var(--line); border-radius: var(--radius-md); padding: 18px; margin-top: var(--space-3); background: var(--bg); }
+.gx-explain h2 { margin: 0 0 var(--space-2); font-size: 17px; }
+.gx-explain p { margin: var(--space-2) 0 0; font-size: 15px; line-height: 24px; }
+.gx-rel { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: var(--space-2); font-size: 15px; line-height: 22px; }
 .gx-sec { margin-top: var(--space-7); }
 .gx-sec h2 { font-size: 20px; margin: 0 0 var(--space-3); }
 .gx-ch { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-3); }
