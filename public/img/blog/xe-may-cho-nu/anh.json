@@ -1,5 +1,5 @@
 {
-  "hash": "9ea4592cc43d",
+  "hash": "bcc5a36783bc",
   "cover": "cover.jpg",
   "items": [
     {
@@ -7,12 +7,6 @@
       "width": 1200,
       "height": 800,
       "commons": "File:Woman on motor-scooter in Vietnam.jpg",
-      "query": "woman riding scooter Vietnam",
-      "chon": 1,
-      "ungVien": [
-        "File:Woman on motor-scooter in Vietnam.jpg",
-        "File:Female motorcyclist wearing gloves, Phú Quốc, Vietnam.jpg"
-      ],
       "moTa": "Vietnam: A young woman on a scooter.",
       "credit": "Ảnh: Graeme Newcomb · CC BY 2.0 · Wikimedia Commons",
       "artist": "Graeme Newcomb",
@@ -23,18 +17,12 @@
       "file": "2.jpg",
       "width": 1200,
       "height": 800,
-      "commons": "File:Honda Vision scooter.jpg",
-      "query": "Honda Vision scooter",
-      "chon": 1,
-      "ungVien": [
-        "File:Honda Vision scooter.jpg",
-        "File:Honda Vision 110-002.JPG"
-      ],
-      "moTa": "Another one blocks the door.",
-      "credit": "Ảnh: Garry Knight · CC BY 2.0 · Wikimedia Commons",
-      "artist": "Garry Knight",
-      "license": "CC BY 2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Honda_Vision_scooter.jpg"
+      "commons": "File:Honda Vision 110-002.JPG",
+      "moTa": "2011 Honda Vision 110 scooter.",
+      "credit": "Ảnh: Millermaster · CC0 · Wikimedia Commons",
+      "artist": "Millermaster",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Honda_Vision_110-002.JPG"
     }
   ]
 }
