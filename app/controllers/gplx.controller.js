@@ -45,6 +45,10 @@ const KIND_CFG = [
     chapters: [['quy-dinh', 'quy-dinh-chung'], ['bien-bao', 'bien-bao'], ['sa-hinh', 'sa-hinh'], ['ky-thuat', 'ky-thuat-lai-xe'], ['cau-tao', 'cau-tao-sua-chua'], ['van-hoa', 'van-hoa-giao-thong'], ['liet', 'cau-diem-liet']],
   },
 ];
+// 250 câu xe máy nằm nguyên văn trong bộ 600 câu ô tô (cùng số câu). Bản gốc là trang xe máy:
+// trang ô tô của các câu này đặt canonical về trang xe máy và không đưa vào sitemap.
+const SHARED = new Set(DA.questions.map((q) => q.id));
+const altHref = (id, key) => `${KIND_CFG.find((x) => x.key !== key).base}/cau-${id}`;
 const KINDS_NAV = KIND_CFG.map((K) => ({ key: K.key, label: K.tab, sub: K.tabSub, href: K.base, count: K.D.questions.length }));
 
 function makeKind(K) {
@@ -58,6 +62,9 @@ function makeKind(K) {
   const byId = Object.fromEntries(D.questions.map((q) => [q.id, q]));
   const questionIds = () => D.questions.map((q) => q.id);
   const total = D.questions.length;
+  const isMain = BASE === HOME;
+  // Câu này có trang gốc ở loại bằng khác (trùng nội dung) → canonical về đó
+  const dupOf = (id) => (!isMain && SHARED.has(id) ? altHref(id, K.key) : null);
   const RELATED = relatedMap(D.questions);
 
   // Thông tin chung cho view: tên loại bằng, hạng, nút chuyển loại, khóa lưu tiến độ
@@ -179,7 +186,10 @@ function makeKind(K) {
           title: head + clip(q.q, 65 - head.length),
           description: clip(`Câu ${id} thi bằng lái ${K.short}: ${q.q} Đáp án đúng: ${q.ans}. ${q.opts[q.ans - 1]}`),
           path: c.href, current: HOME, crumbs: crumbs({ name: `Câu ${id}`, path: c.href }),
+          canonical: dupOf(id) || undefined,
         }),
+        // Câu dùng chung hai bộ đề: dẫn qua lại giữa trang xe máy và trang ô tô
+        shared: SHARED.has(id) ? { href: altHref(id, K.key), name: isMain ? 'ô tô hạng B (600 câu)' : 'xe máy A1, A (250 câu)' } : null,
         k: k(), c, chapter: { ...ch, pos: ch.ids.indexOf(id) + 1, cur: id },
         gt: explain(q), related: RELATED[id].map((rid) => ({ id: rid, q: clip(byId[rid].q, 110), href: `${BASE}/cau-${rid}` })),
         tips: MEO.tips.filter((t) => t.checks.some((x) => x.id === id)).map((t) => ({ title: t.title, text: t.text })),
@@ -238,7 +248,7 @@ function makeKind(K) {
     };
   }
 
-  return { key: K.key, BASE, CHAPTERS, questionIds, hub, thiThu, chapter, cau, meoNho, onTap };
+  return { key: K.key, BASE, CHAPTERS, questionIds, dupOf, hub, thiThu, chapter, cau, meoNho, onTap };
 }
 
 export const KINDS = KIND_CFG.map(makeKind);

@@ -60,7 +60,7 @@ export function pageTitle(title) {
 
 // crumbs: [{ name, path }] từ cấp trên xuống trang hiện tại (không gồm Trang chủ).
 // ld: dữ liệu có cấu trúc riêng của trang (Product, FAQPage…). BreadcrumbList tự thêm từ crumbs.
-export function meta({ title, description, path, current, crumbs = [], ld = [] }) {
+export function meta({ title, description, path, current, crumbs = [], ld = [], canonical }) {
   const trail = [{ name: 'Trang chủ', path: '/' }, ...crumbs];
   const all = [...ld];
   if (crumbs.length) {
@@ -75,7 +75,7 @@ export function meta({ title, description, path, current, crumbs = [], ld = [] }
     site,
     pageTitle: pageTitle(title),
     description: description || site.tagline,
-    canonical: site.url + path,
+    canonical: site.url + (canonical || path), // canonical khác path: trang trùng nội dung trỏ về bản gốc
     ogImage: ogImage(path),
     path,
     nav: NAV.map((n) => ({ ...n, current: n.href === current })),

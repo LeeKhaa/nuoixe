@@ -33,7 +33,8 @@ export const routes = [
     { path: `${g.BASE}/luyen-sa-hinh`, handler: () => g.onTap('sa-hinh') },
     { path: `${g.BASE}/meo-nho`, handler: g.meoNho },
     ...g.CHAPTERS.map((c) => ({ path: c.href, handler: () => g.chapter(c.slug) })),
-    ...g.questionIds().map((id) => ({ path: `${g.BASE}/cau-${id}`, handler: () => g.cau(id) })),
+    // Câu trùng với bộ xe máy: trang vẫn có nhưng canonical về bản xe máy, không vào sitemap
+    ...g.questionIds().map((id) => ({ path: `${g.BASE}/cau-${id}`, handler: () => g.cau(id), nositemap: !!g.dupOf(id) })),
   ]),
   { path: '/le-phi-thi-bang-lai', handler: gplx.lePhi },
   { path: '/xe', handler: xeCtrl.list },
