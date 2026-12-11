@@ -8,11 +8,11 @@ category: chon-xe
 tool: /chi-phi-nuoi-xe
 cars: [winner-x, exciter-155-vva]
 anh:
-  - tim: "Honda Winner X"
-    chon: 2
-    alt: "Xe côn tay Honda Winner X"
-  - tim: "Yamaha Y16ZR"
-    alt: "Xe côn tay Yamaha Exciter"
+  - commons: "File:Honda winner in anthoi phuquoc.jpg"
+    alt: "Xe côn tay Honda Winner X màu đỏ bạc đỗ gần biển An Thới, Phú Quốc"
+  - commons: "File:Yamaha Y15ZR V2.jpg"
+    alt: "Xe côn tay Yamaha Y15ZR màu xanh, dòng xe anh em của Yamaha Exciter"
+    chu_thich: "Yamaha Y15ZR bản Malaysia, tương ứng Exciter 150 đời trước, không phải Exciter 155 VVA"
 summary: "Xét trên khía cạnh kinh tế, {{winner-x.ten}} tốn ít tiền hơn {{exciter-155-vva.ten}} nhờ giá đề xuất từ {{winner-x.gia}} cùng mức ăn xăng thấp hơn là {{winner-x.l100}} lít/100 km."
 faq:
   - q: "Winner X hay Exciter 155 tốn ít tiền xăng hơn khi đi lại hàng ngày?"
@@ -64,6 +64,8 @@ Nếu chưa chuẩn bị đủ toàn bộ tiền mặt, phương án mua trả g
 Do giá đề xuất của {{winner-x.ten}} thấp hơn, số tiền trả trước ban đầu, tiền trả góp mỗi tháng cũng như tổng lãi vay đều thấp hơn so với đối thủ. Để hiểu rõ hơn về việc tối ưu thời gian vay, bạn có thể tham khảo thêm bài phân tích [trả góp xe máy 12 tháng hay 24 tháng](/blog/tra-gop-xe-may-12-thang-hay-24-thang).
 
 ## Nên chọn xe nào theo nhu cầu sử dụng?
+
+![Xe côn tay Yamaha Y15ZR, dòng xe anh em của Exciter](anh-2)
 
 Cả hai mẫu xe đều là những lựa chọn tiêu biểu trong phân khúc xe côn tay phổ thông:
 

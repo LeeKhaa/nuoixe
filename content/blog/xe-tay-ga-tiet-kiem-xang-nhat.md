@@ -8,10 +8,11 @@ category: chon-xe
 tool: /chi-phi-nuoi-xe
 cars: [vision, lead-125, air-blade-125, vario-160, janus-125]
 anh:
-  - tim: "Honda Vision scooter"
-    alt: "Xe tay ga Honda Vision"
-  - tim: "Honda Lead scooter"
-    alt: "Xe tay ga Honda Lead"
+  - commons: "File:Honda Vision scooter.jpg"
+    alt: "Xe tay ga Honda Vision màu đen đỗ trước cánh cửa đỏ"
+    chu_thich: "Honda Vision bản bán ở Anh, kiểu dáng khác bản bán ở Việt Nam"
+  - commons: "File:2021 Honda Lead 125.jpg"
+    alt: "Xe tay ga Honda Lead 125 đời 2021 màu đen yên nâu"
 summary: "Trong các dòng xe phổ biến hiện nay, {{vision.ten}} là mẫu xe tay ga tiết kiệm xăng nhất với mức công bố {{vision.l100}} lít/100 km, theo sát phía sau là {{janus-125.ten}} với {{janus-125.l100}} lít/100 km."
 faq:
   - q: "Xe tay ga nào tiết kiệm xăng nhất hiện nay trong phân khúc phổ thông?"
@@ -45,6 +46,8 @@ Dù sở hữu khối động cơ dung tích lớn hơn Vision, [{{janus-125.ten
 Trong nhóm xe ga tầm trung phục vụ gia đình hoặc nam giới, [{{air-blade-125.ten}}](/xe/air-blade-125) có mức tiêu thụ {{air-blade-125.l100}} lít/100 km, trong khi [{{lead-125.ten}}](/xe/lead-125) tiêu hao {{lead-125.l100}} lít/100 km. Dung tích bình xăng của Lead lớn hơn với {{lead-125.binh}} lít, tốn {{lead-125.day-binh}} cho mỗi lần đổ đầy, giúp bạn đi được chặng đường dài mà không phải ghé cây xăng nhiều lần.
 
 Với những ai chuộng động cơ mạnh mẽ hơn như [{{vario-160.ten}}](/xe/vario-160), mức tiêu thụ nhiên liệu công bố là {{vario-160.l100}} lít/100 km, vẫn ở mức hợp lý với một xe dung tích lớn hơn chạy trong phố.
+
+![Xe tay ga Honda Lead 125](anh-2)
 
 ## Tiền xăng hàng tháng chênh lệch thế nào theo nhu cầu đi lại?
 

@@ -8,8 +8,8 @@ category: chi-phi
 tool: /chi-phi-nuoi-xe
 cars: [vision, wave-alpha-110, air-blade-160]
 anh:
-  - tim: "Petrolimex"
-    alt: "Đổ xăng xe máy tại cây xăng ở Việt Nam"
+  - commons: "File:Nam Trung Yên Gas Station of Mạc Thái Tông Street 03-01-2016.jpg"
+    alt: "Cây xăng Petrolimex trên phố Mạc Thái Tông, Hà Nội, có xe máy đang vào đổ xăng"
 summary: "Đi 30 km/ngày, 26 ngày/tháng, {{vision.ten}} tốn khoảng {{vision.nuoi30}} mỗi tháng cho xăng và bảo hiểm bắt buộc. Gửi xe tháng trên phố trong Vành đai I Hà Nội thêm {{sl.gui-xe-thang-hn}}, chưa kể nhớt và bảo dưỡng."
 faq:
   - q: "Nuôi xe máy 1 tháng tốn bao nhiêu là bình thường?"
