@@ -605,3 +605,28 @@ test('trang trụ cột cụm chủ đề: nội dung, công cụ, mọi bài c�
   for (const p of blog.all()) assert.ok(p.hub, `${p.slug} có cụm`);
   assert.match(read('/index.html'), /Cẩm nang theo chủ đề/);
 });
+
+// ---------- SEO kỹ thuật (scripts/kiem-seo.js, lệnh /seo-ky-thuat) ----------
+// Chạy trong file này vì cần dist/ vừa build ở trên (các file test chạy song song, không build hai lần).
+import { audit } from '../scripts/kiem-seo.js';
+
+const seo = audit();
+
+test('SEO kỹ thuật: không có lỗi P0/P1 trên bản build (canonical, sitemap, robots, redirect, link, H1, JSON-LD, ảnh, title/description trùng)', () => {
+  const bad = seo.issues.filter((i) => i.level !== 'P2');
+  assert.deepEqual(bad.slice(0, 20).map((i) => `[${i.level}] ${i.code} ${i.url || ''}: ${i.msg}`), []);
+});
+
+test('SEO kỹ thuật: mọi trang trong sitemap đi tới được từ trang chủ, trang chính ≤ 3 click', () => {
+  assert.equal(seo.stats.sitemap > 0, true);
+  for (const p of ['/chi-phi-nuoi-xe', '/tra-gop-xe-may', '/so-sanh-xe', '/gia-lan-banh', '/chon-xe-may', '/nuoi-xe-may', '/mua-xe-tra-gop', '/luat-xe-may', '/thi-bang-lai-xe-may']) {
+    assert.ok(seo.depth.get(p) <= 3, `${p} cách trang chủ ${seo.depth.get(p)} click`);
+  }
+});
+
+test('SEO kỹ thuật: title trang câu hỏi thi và giá lăn bánh ≤ 60 ký tự, mô tả giá lăn bánh ≤ 160', () => {
+  for (const [u, pg] of seo.pages) {
+    if (/\/cau-\d+$|^\/gia-lan-banh\//.test(u)) assert.ok([...pg.title].length <= 60, `${u}: "${pg.title}"`);
+    if (/^\/gia-lan-banh\//.test(u)) assert.ok([...pg.description].length <= 160, `${u}: "${pg.description}"`);
+  }
+});
