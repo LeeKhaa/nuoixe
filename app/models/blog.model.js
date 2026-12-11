@@ -136,7 +136,9 @@ export const card = (p) => ({
 export function related({ tool = null, category = null, exclude = null } = {}, n = 3) {
   const list = all().filter((p) => p.slug !== exclude);
   const score = (p) => (tool && p.tool?.href === tool ? 2 : 0) + (category && p.category === category ? 1 : 0);
-  return list.filter((p) => score(p) > 0).sort((a, b) => score(b) - score(a)).slice(0, n).map(card);
+  const hit = list.filter((p) => score(p) > 0).sort((a, b) => score(b) - score(a));
+  // Bài chưa có bài cùng công cụ hay chuyên mục (chuyên mục mới): gợi ý bài mới nhất để vẫn có link nội bộ
+  return (hit.length || tool === null && category === null || !exclude ? hit : list).slice(0, n).map(card);
 }
 export const drafts = () => (showDrafts() ? parse().filter((p) => p.draft) : []);
 

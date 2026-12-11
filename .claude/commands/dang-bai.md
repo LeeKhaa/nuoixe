@@ -52,6 +52,7 @@ Mạng của phiên Claude không vào được Wikimedia Commons, nên việc t
    Workflow chỉ lấy ảnh giấy phép CC0, CC BY, CC BY-SA hoặc public domain, ảnh ngang, rộng ít nhất 800px. `chon: 2` lấy ảnh đạt thứ 2 của cùng từ tìm.
 2. Ảnh 2, 3 chèn vào thân bài đúng chỗ liên quan bằng một dòng riêng: `![mô tả](anh-2)`. Không dùng link ảnh ngoài.
 3. Sau khi workflow chạy xong (Bước 5.2) và `git pull`: **đọc từng ảnh** `public/img/blog/<slug>/N.jpg` và `cover.jpg`, xem `anh.json` (tên tệp đã chọn, `moTa` là mô tả gốc trên Commons, `ungVien` là các ảnh đạt khác).
+   - Bài nói chuyện ở Việt Nam (luật, giao thông, mua bán) thì ảnh cảnh đường phố phải chụp ở Việt Nam: xem biển số, chữ trên biển hiệu (Commons có nhiều ảnh Thái Lan dễ nhầm). Nên thêm "Vietnam", "Hanoi", "Saigon" vào từ tìm. Ảnh một mẫu xe cụ thể chụp ở nước ngoài thì được, ghi chú thích nói rõ.
    - Ảnh không hợp chủ đề, mờ, có người chụp cận mặt, có chữ quảng cáo lớn: đổi `tim:` / `chon:` hoặc ghi `commons:` một tệp trong `ungVien`, đẩy lại, chờ lại.
    - Ảnh ổn: **thay `tim:` bằng `commons: "<tệp trong anh.json>"`** để cố định ảnh (workflow thấy trùng nên không tải lại), và **viết lại `alt` đúng cái thấy trong ảnh** (15–125 ký tự, tiếng Việt, có từ khóa nếu tự nhiên). Không gán tên mẫu xe khi ảnh không chắc là mẫu đó; khi đó tả chung (vd "Dòng xe máy trên phố Hà Nội giờ cao điểm").
 

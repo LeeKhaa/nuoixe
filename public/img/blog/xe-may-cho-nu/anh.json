@@ -1,0 +1,28 @@
+{
+  "hash": "bcc5a36783bc",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "commons": "File:Woman on motor-scooter in Vietnam.jpg",
+      "moTa": "Vietnam: A young woman on a scooter.",
+      "credit": "Ảnh: Graeme Newcomb · CC BY 2.0 · Wikimedia Commons",
+      "artist": "Graeme Newcomb",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Woman_on_motor-scooter_in_Vietnam.jpg"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "commons": "File:Honda Vision 110-002.JPG",
+      "moTa": "2011 Honda Vision 110 scooter.",
+      "credit": "Ảnh: Millermaster · CC0 · Wikimedia Commons",
+      "artist": "Millermaster",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Honda_Vision_110-002.JPG"
+    }
+  ]
+}
