@@ -14,6 +14,20 @@
       </div>
     </div>
   </article>{{/c}}
+  {{#gt}}<section class="gx-explain" aria-labelledby="giai-thich">
+    <h2 id="giai-thich">Vì sao đáp án {{ans}} đúng?</h2>
+    <p>{{text}}</p>
+    {{#law}}<p class="gx-small">Căn cứ: {{law}}.</p>{{/law}}
+  </section>{{/gt}}
+  {{#tips.length}}<section class="gx-explain">
+    <h2>Mẹo nhớ liên quan</h2>
+    {{#tips}}<p><b>{{title}}:</b> {{text}}</p>{{/tips}}
+    <p class="gx-small"><a href="{{k.base}}/meo-nho">Xem tất cả mẹo nhớ</a></p>
+  </section>{{/tips.length}}
+  {{#related.length}}<section class="gx-explain">
+    <h2>Câu hỏi liên quan</h2>
+    <ul class="gx-rel">{{#related}}<li><a href="{{href}}"><b>Câu {{id}}:</b> {{q}}</a></li>{{/related}}</ul>
+  </section>{{/related.length}}
   <nav class="gx-pn" aria-label="Câu khác">{{#prev}}<a class="btn btn--secondary" href="{{href}}">← Câu {{id}}</a>{{/prev}}{{^prev}}<span></span>{{/prev}}<a class="btn btn--primary" href="{{k.base}}/thi-thu">Thi thử</a>{{#next}}<a class="btn btn--secondary" href="{{href}}">Câu {{id}} →</a>{{/next}}{{^next}}<span></span>{{/next}}</nav>
   </div>
   <aside class="gx-aside">{{#chapter}}<div class="gx-start">

@@ -5,6 +5,7 @@ import { site } from '../config.js';
 import DA from '../../data/thi-bang-lai.json' with { type: 'json' };
 import DB from '../../data/thi-bang-lai-b.json' with { type: 'json' };
 import MEO from '../../data/gplx-meo.json' with { type: 'json' };
+import GT from '../../data/gplx-giai-thich.json' with { type: 'json' };
 import FEE from '../../data/le-phi-thi-bang-lai.json' with { type: 'json' };
 import { ruleFor } from '../models/gplx.model.js';
 import { vnToday } from '../models/moc.model.js';
@@ -14,6 +15,22 @@ const json = (o) => JSON.stringify(o).replace(/</g, '\\u003c');
 // Mô tả trang ≤ 160 ký tự (Google cắt phần dư), cắt ở ranh giới từ
 const clip = (t, n = 160) => (t.length <= n ? t : `${t.slice(0, n - 1).replace(/\s+\S*$/, '')}…`);
 const HOME = '/thi-bang-lai-xe-may'; // mục "Thi bằng lái" trên thanh menu
+
+// Câu liên quan: cùng chương, nhiều từ chung nhất trong câu hỏi và đáp án đúng (bỏ từ quá phổ biến).
+// Tính một lần cho mỗi bộ đề; chỉ dùng để gợi ý đọc tiếp và liên kết nội bộ.
+const STOP = new Set('là của và các có được không phải khi trong nào dưới đây đi như thế nào đúng người xe giao thông đường bộ tham gia điều khiển phương tiện biển này những hay hoặc với cho theo trên để thì một hai ba ý câu hiệu quy tắc'.split(' '));
+const words = (t) => new Set(t.toLowerCase().normalize('NFC').replace(/[^\p{L}\p{N}\s]/gu, ' ').split(/\s+/).filter((w) => w.length > 1 && !STOP.has(w)));
+function relatedMap(questions) {
+  const bag = questions.map((q) => ({ q, w: words(`${q.q} ${q.opts[q.ans - 1]}`) }));
+  const out = {};
+  for (const a of bag) {
+    out[a.q.id] = bag
+      .filter((b) => b.q.id !== a.q.id && b.q.group === a.q.group)
+      .map((b) => ({ id: b.q.id, s: [...a.w].filter((x) => b.w.has(x)).length - Math.abs(a.q.id - b.q.id) / 1000 }))
+      .sort((x, y) => y.s - x.s).slice(0, 4).map((x) => x.id);
+  }
+  return out;
+}
 
 // Mỗi loại bằng: dữ liệu, đường dẫn, cách gọi, khóa lưu tiến độ trên máy
 const KIND_CFG = [
@@ -41,6 +58,7 @@ function makeKind(K) {
   const byId = Object.fromEntries(D.questions.map((q) => [q.id, q]));
   const questionIds = () => D.questions.map((q) => q.id);
   const total = D.questions.length;
+  const RELATED = relatedMap(D.questions);
 
   // Thông tin chung cho view: tên loại bằng, hạng, nút chuyển loại, khóa lưu tiến độ
   const k = () => ({
@@ -140,6 +158,13 @@ function makeKind(K) {
     };
   }
 
+  // Giải thích riêng của câu (data/gplx-giai-thich.json); chưa có thì trang không hiện mục này
+  function explain(q) {
+    const e = GT.items[q.id];
+    if (!e) return null;
+    return { text: e.g, law: e.l || '', ans: q.ans };
+  }
+
   function cau(id) {
     const q = byId[id];
     const all = questionIds();
@@ -156,6 +181,8 @@ function makeKind(K) {
           path: c.href, current: HOME, crumbs: crumbs({ name: `Câu ${id}`, path: c.href }),
         }),
         k: k(), c, chapter: { ...ch, pos: ch.ids.indexOf(id) + 1, cur: id },
+        gt: explain(q), related: RELATED[id].map((rid) => ({ id: rid, q: clip(byId[rid].q, 110), href: `${BASE}/cau-${rid}` })),
+        tips: MEO.tips.filter((t) => t.checks.some((x) => x.id === id)).map((t) => ({ title: t.title, text: t.text })),
         prev: i > 0 ? card(byId[all[i - 1]]) : null,
         next: i < all.length - 1 ? card(byId[all[i + 1]]) : null,
         src: src(),
