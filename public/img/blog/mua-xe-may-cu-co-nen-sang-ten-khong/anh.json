@@ -1,0 +1,40 @@
+{
+  "hash": "699459aa0685",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "commons": "File:Honda dealer, Au Co, West Lake (6923130608).jpg",
+      "moTa": "&lt;a href=\"https://en.wikipedia.org/wiki/Tây_Hồ_District\" rel=\"nofollow\"&gt;Tây Hồ&lt;/a&gt; is an urban district (quận) located on the north side of central &lt;a href=\"https://en.wikipedia.org/wiki/Hanoi\" rel=\"nofollow\"&gt;Hanoi&lt;/a&gt;, the capital city of Vietnam. The name of the district mea",
+      "credit": "Ảnh: David McKelvey from Brisbane, Australia · CC BY 2.0 · Wikimedia Commons",
+      "artist": "David McKelvey from Brisbane, Australia",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Honda_dealer,_Au_Co,_West_Lake_(6923130608).jpg"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "commons": "File:Hanoi street scene- motorbikes (22522817795).jpg",
+      "query": "Hanoi street motorbikes",
+      "chon": 1,
+      "ungVien": [
+        "File:Hanoi street scene- motorbikes (22522817795).jpg",
+        "File:Motorbikes in Hanoi (22901065530).jpg",
+        "File:Hanoi Vietnam Waiting-at-the-red-lights-02.jpg",
+        "File:Hanoi Vietnam Waiting-at-the-red-lights-01.jpg",
+        "File:Hanoi Traffic (174818911).jpeg",
+        "File:Vietnam - traditional soviet motorbikes.jpg",
+        "File:A motorbike of New Year's Day 01-01-2026 E1.jpg",
+        "File:A motorbike of New Year's Day 01-01-2026 E2.jpg"
+      ],
+      "moTa": "Hanoi street scene: motorbikes",
+      "credit": "Ảnh: Nicolas Lannuzel from Singapore, Singapore · CC BY-SA 2.0 · Wikimedia Commons",
+      "artist": "Nicolas Lannuzel from Singapore, Singapore",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hanoi_street_scene-_motorbikes_(22522817795).jpg"
+    }
+  ]
+}

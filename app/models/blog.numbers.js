@@ -6,6 +6,8 @@ import { monthly } from './chiphi.model.js';
 import { plan } from './tragop.model.js';
 import { formatSo, formatVND } from './so.js';
 import phi from '../../data/phi-lan-banh.json' with { type: 'json' };
+import sangTen from '../../data/phi-sang-ten.json' with { type: 'json' };
+import { transfer } from './sangten.model.js';
 import fs from 'node:fs';
 
 // Số research cho blog (data/so-lieu-blog.json): mỗi số có nguồn, đoạn trích nguyên văn và ngày tra.
@@ -180,6 +182,20 @@ export function numbers() {
     set('gx.vision-nuoi30-gui-loi', formatVND(fuel(30, vi.fuel.l100).total + bhThang + thangLoi));
     set('gx.wave-xang15-chenh', formatVND(thang - fuel(15, wa.fuel.l100).total));
   }
+  // Sang tên xe máy cũ (data/phi-sang-ten.json, có nguồn): lệ phí trước bạ lần 2 + lệ phí cấp đổi đăng ký
+  set('sangten.truoc-ba', pct(sangTen.truocBa2.rate, 0));
+  set('sangten.giu-bien', formatVND(sangTen.dangKy.keep.fee));
+  set('sangten.doi-bien', formatVND(sangTen.dangKy.change.fee));
+  sangTen.remain.levels.forEach((lv, i) => set(`sangten.con-lai-${i + 1}`, pct(lv.rate, 0)));
+  for (const slug of SANGTEN_CARS) {
+    const m = xe.bySlug(slug);
+    if (!m) continue;
+    [[0, '1nam'], [2, '5nam'], [4, '10nam']].forEach(([lv, tag]) => {
+      const t = transfer(m.price.min, lv, 'keep', sangTen);
+      set(`sangten.${slug}.${tag}`, formatVND(t.truocBa));
+      set(`sangten.${slug}.${tag}-tong`, formatVND(t.total));
+    });
+  }
   return n;
 }
 
@@ -201,7 +217,13 @@ export const CAR_KEYS = {
   nuoi30: 'tiền xăng (30 km/ngày, 26 ngày) + bảo hiểm bắt buộc chia 12, mỗi tháng; chưa gồm gửi xe, nhớt, bảo dưỡng',
   kg: 'khối lượng bản thân, kèm "kg" (chỉ xe có số hãng công bố)', yen: 'chiều cao yên, kèm "mm" (chỉ xe có số hãng công bố)',
 };
+const SANGTEN_CARS = ['vision', 'wave-alpha-110', 'air-blade-125', 'lead-125', 'sh-mode-125', 'winner-x', 'exciter-155-vva'];
 export const GENERAL_KEYS = {
+  'sangten.truoc-ba': 'lệ phí trước bạ xe máy từ lần 2 (sang tên xe cũ), % giá tính lệ phí',
+  'sangten.giu-bien': 'lệ phí cấp đổi đăng ký khi sang tên, giữ biển cũ (Thông tư 155/2025/TT-BTC)',
+  'sangten.doi-bien': 'lệ phí cấp đổi đăng ký kèm biển số mới khi sang tên (xe mô tô)',
+  'sangten.con-lai-1': 'tỷ lệ chất lượng còn lại xe dùng trong 1 năm (tính lệ phí trước bạ)', 'sangten.con-lai-2': 'tỷ lệ còn lại: trên 1 đến 3 năm',
+  'sangten.con-lai-3': 'tỷ lệ còn lại: trên 3 đến 6 năm', 'sangten.con-lai-4': 'tỷ lệ còn lại: trên 6 đến 10 năm', 'sangten.con-lai-5': 'tỷ lệ còn lại: trên 10 năm',
   'phi.bao-hiem': 'bảo hiểm TNDS bắt buộc xe máy trên 50 cc, 1 năm, gồm VAT (Nghị định 67/2023)', 'phi.bao-hiem-thang': 'bảo hiểm đó chia 12 tháng',
   'xang.gia': 'giá xăng RON 95 site đang dùng (đồng/lít)', 'xang.ghi-chu': 'ghi chú giá xăng, vd. "giá vùng 1 từ 03/12/2026"; viết trong ngoặc sau {{xang.gia}}', 'ngay-du-lieu': 'ngày tra dữ liệu xe',
   'vay.so-vay': 'số vay ví dụ (Air Blade 160, trả trước 30%)', 'phang.tong-lai': 'tổng lãi phẳng 1,5%/tháng 12 tháng của khoản vay ví dụ',
