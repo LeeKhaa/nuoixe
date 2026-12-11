@@ -14,9 +14,11 @@ ${Array(4).fill(para).join('\n\n')} Tính với xe của bạn ở [công cụ c
 
 ## Trả góp
 
+${Array(2).fill(para).join('\n\n')}
+
 ![Honda Vision màu đỏ năm 2021](anh-1)
 
-Trả trước 30%, 12 tháng, lãi giảm dần 1,5%/tháng: {{vision.gop12}} mỗi tháng. Xem [trang Lead](/xe/lead-125).${extra}
+Trả trước 30%, 12 tháng, lãi giảm dần 1,5%/tháng: {{vision.gop12}} mỗi tháng. Xem [trang Lead](/xe/lead-125) và [cách chọn xe máy](/chon-xe-may).${extra}
 
 ${Array(4).fill(para).join('\n\n')}
 `;

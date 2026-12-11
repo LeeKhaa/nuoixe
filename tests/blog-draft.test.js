@@ -22,6 +22,8 @@ test('bắt số AI tự viết, khóa lạ, link ngoài, thiếu từ khóa, tr
   has(checkDraft(draft({ title: 'Lãi phẳng và lãi giảm dần: gói nào rẻ hơn với vision hay lead?' }), { keyword: 'vision hay lead', existing, nums }), 'quá giống');
   has(checkDraft(draft({ extra: ' Hai xe chênh nhau vài triệu đồng.' }), { keyword: 'vision hay lead', existing, nums }), 'bằng chữ');
   has(checkDraft(draft({ extra: ' Lead là dòng xe phân khối lớn.' }), { keyword: 'vision hay lead', existing, nums }), 'phân khối lớn');
+  has(checkDraft(draft().replace(' và [cách chọn xe máy](/chon-xe-may)', ''), { keyword: 'vision hay lead', existing, nums }), 'link nội bộ tới bài blog');
+  has(checkDraft(draft({ extra: '\n\n' + Array(60).fill('Câu thêm cho dài bài.').join(' ').repeat(10) }), { keyword: 'vision hay lead', existing, nums }), 'cần 1000–2000');
   has(checkDraft('không có phần đầu', { nums }), 'YAML');
   const noImg = draft().replace(/^anh:\n(  .*\n)+/m, '').replace(/^!\[.*\]\(anh-1\)\n/m, '');
   has(checkDraft(noImg, { keyword: 'vision hay lead', existing, nums }), 'ảnh minh hoạ');

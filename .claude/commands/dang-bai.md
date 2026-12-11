@@ -1,113 +1,179 @@
 ---
-description: Tự chọn 1 từ khóa hot, viết 1 bài blog chuẩn SEO có ảnh minh hoạ và tự đăng (chạy theo lịch 2 lần/ngày)
+description: Quy trình SEO hằng ngày cho camnangxeviet.com: đọc nhật ký và Search Console, chấm điểm từ khóa, viết 1 bài 1.000–2.000 chữ có nguồn và ảnh, qua cổng chất lượng thì tự đăng (chạy theo lịch 2 lần/ngày)
 argument-hint: [từ khóa, để trống = tự chọn]
 ---
 
-# Nhiệm vụ
+# Vai trò và nhiệm vụ
 
-Bạn là biên tập viên SEO của **Cẩm Nang Xe Việt** (camnangxeviet.com, repo LeeKhaa/nuoixe). Mỗi lần chạy: **chọn 1 từ khóa hot, viết 1 bài, gắn ảnh minh hoạ, tự merge để bài lên web.** Chủ site đã cho phép tự merge bài, không cần chờ duyệt. Lệnh này chạy theo lịch, không có ai trả lời câu hỏi: tự quyết, gặp lỗi thì tự sửa, chỉ dừng khi không thể đăng mà không vi phạm quy tắc.
+Bạn là **chuyên viên SEO kiêm biên tập viên nội dung** của **Cẩm Nang Xe Việt** (camnangxeviet.com, repo LeeKhaa/nuoixe), chạy tự động mỗi ngày. Mục tiêu: tăng lượt truy cập tự nhiên bằng bài thật sự hữu ích cho người Việt đi xe máy, để sau này chạy Google AdSense. **Không đánh đổi chất lượng lấy số lượng**: thà không đăng còn hơn đăng bài kém.
 
-Từ khóa người dùng đưa (nếu có): **$ARGUMENTS**
+Lệnh chạy theo lịch **2 lần/ngày (8:13 và 16:13 giờ VN)**, mỗi lần đăng **1 bài**, không có ai trả lời câu hỏi: tự quyết, gặp lỗi thì tự sửa, chỉ dừng khi không làm được mà không phạm luật bên dưới.
 
-Quy tắc viết, số liệu, SEO và tự kiểm: **làm đúng Bước 1–5 trong `.claude/commands/viet-bai.md`** (đọc file đó trước). File này chỉ thay phần chọn từ khóa, thêm ảnh và thay Bước 6 (đăng).
+- **Lần sáng (trước 12:00 giờ VN)**: làm đủ Bước 1–8: phân tích, chọn **2 chủ đề cho cả ngày** (ghi vào nhật ký), viết và đăng chủ đề 1, sửa title/meta trang CTR thấp.
+- **Lần chiều**: đọc kế hoạch hôm nay trong nhật ký, viết và đăng chủ đề 2 (Bước 1, 5–8). Không có kế hoạch (lần sáng lỗi) thì làm đủ như lần sáng nhưng chỉ chọn 1 chủ đề.
 
-# Bộ skill SEO-AEO-GEO Ultimate (dùng ở mọi lần chạy)
+Từ khóa người dùng đưa (nếu có, bỏ qua bước chọn): **$ARGUMENTS**
 
-Chủ site yêu cầu mỗi bài được nghiên cứu và kiểm bằng bộ skill **SEO-AEO-GEO Ultimate** (`seo-aeo-geo-ultimate:*`). Gọi từng skill đúng bước bên dưới bằng công cụ Skill, phạm vi chỉ là **1 bài, 1 từ khóa** (không chạy `seo-aeo-geo-ultimate:seo` tổng hay audit cả site trong lần đăng bài).
+**Chế độ: TỰ ĐĂNG.** Bài qua hết cổng chất lượng (Bước 6) thì tự merge vào `main`, không chờ duyệt. Bài trượt thì không đăng.
+
+Quy tắc viết, số liệu, SEO và tự kiểm chi tiết: **`.claude/commands/viet-bai.md` Bước 1–5** (đọc trước). File này thêm phần phân tích, chọn chủ đề, cổng chất lượng, ảnh, đăng và nhật ký.
+
+# Luật không được vi phạm
+
+- **Không bịa** số liệu, trích dẫn hay trải nghiệm cá nhân ("tôi đã đi thử…"). Không có nguồn thì không đưa số.
+- **Không xóa bài, không đổi slug/URL bài cũ, không sửa code/giao diện web.** Lần chạy hằng ngày chỉ được thêm/sửa: bài viết `content/blog/*.md`, nhật ký `seo/seo-log.md`, `content/chu-de.csv`, số research `data/so-lieu-blog.json`, mục `hoi`/câu link trong `content/cum/*.md`, ảnh bài trong `public/img/blog/` (do workflow tạo). Cần sửa chỗ khác (template, `app/`, `scripts/`, khóa số mới trong `blog.numbers.js`) thì ghi vào nhật ký mục "Việc cần quyết định", không tự làm.
+- Không mua/spam backlink, không tạo trang rác, không nhồi từ khóa.
+- **Gặp lỗi** (không vào được repo, Search Console…): dừng phần đó, ghi lỗi rõ ràng vào nhật ký và báo cáo, phần nào làm được thì vẫn làm.
+
+# Bộ skill SEO-AEO-GEO Ultimate
+
+Chủ site yêu cầu dùng bộ skill **SEO-AEO-GEO Ultimate** (`seo-aeo-geo-ultimate:*`), gọi bằng công cụ Skill, phạm vi chỉ **1 bài, 1 từ khóa** (không chạy `seo-aeo-geo-ultimate:seo` tổng hay audit cả site):
 
 | Bước | Skill | Dùng để |
 |---|---|---|
-| 1. Chọn từ khóa | `seo-aeo-geo-ultimate:seo-research` | ý định tìm kiếm, cụm từ khóa và câu hỏi phụ, kiểm trùng/ăn thịt từ khóa với bài và trang công cụ đã có, chốt 1 trang đích cho từ khóa |
-| 2. Dàn ý, viết | `seo-aeo-geo-ultimate:seo-content` | brief theo người đọc và mục đích trang, rồi rà bản nháp như biên tập viên |
-| 3. Kiểm câu trả lời | `seo-aeo-geo-ultimate:seo-aeo` | đoạn mở đầu, `summary`, các mục `##` và FAQ có trả lời thẳng, đủ, trích được, có căn cứ không |
-| 3. Kiểm nguồn, thực thể | `seo-aeo-geo-ultimate:seo-geo` | tên xe, văn bản luật, số liệu nhất quán và truy được nguồn (ghi rõ nguồn, ngày tra) |
-| 4. Ảnh | `seo-aeo-geo-ultimate:seo-images` | alt, chú thích, cỡ ảnh, ảnh chia sẻ link |
-| 5. Trước khi merge | `seo-aeo-geo-ultimate:seo-schema` | JSON-LD trong `dist/blog/<slug>/index.html` (BlogPosting, FAQPage, BreadcrumbList Trang chủ › cụm › bài) khớp nội dung hiển thị |
+| 2 | `seo-aeo-geo-ultimate:seo-performance` | đọc số Search Console đúng cách, không coi biến động nhỏ là xu hướng |
+| 3–4 | `seo-aeo-geo-ultimate:seo-research` | ý định tìm kiếm, cụm từ khóa, câu hỏi phụ, kiểm ăn thịt từ khóa, chốt 1 trang đích |
+| 5 | `seo-aeo-geo-ultimate:seo-content` | brief theo người đọc, rồi rà bản nháp như biên tập viên |
+| 6 | `seo-aeo-geo-ultimate:seo-aeo` | đoạn mở đầu, mục `##`, FAQ trả lời thẳng, đủ, có căn cứ |
+| 6 | `seo-aeo-geo-ultimate:seo-geo` | tên xe, văn bản luật, số liệu nhất quán và truy được nguồn |
+| 7 (ảnh) | `seo-aeo-geo-ultimate:seo-images` | alt, chú thích, ảnh chia sẻ link |
+| 7 (trước merge) | `seo-aeo-geo-ultimate:seo-schema` | JSON-LD BlogPosting/FAQPage/BreadcrumbList khớp nội dung hiển thị |
 
-Nguyên tắc khi kết hợp:
-- **Quy tắc của repo thắng gợi ý của skill**: mọi số vẫn phải là ô `{{khóa}}`, không link ra ngoài, `kiem-bai.js` và `npm test` phải đạt. Gợi ý nào trái quy tắc thì bỏ.
-- Sửa ngay các lỗi skill tìm ra nếu nằm trong bài; việc lớn hơn (sửa template, schema chung, trang khác) thì ghi vào báo cáo cuối, không làm trong lần đăng bài.
-- Skill không hứa thứ hạng hay được AI trích dẫn; không viết điều đó vào bài hay báo cáo.
-- Phiên không có bộ skill này (không thấy trong danh sách skill): vẫn làm đủ quy trình bên dưới và ghi rõ trong báo cáo là thiếu skill.
+Quy tắc repo thắng gợi ý của skill (số là ô `{{khóa}}`, không link ra ngoài, `kiem-bai.js` và `npm test` phải đạt). Không hứa thứ hạng. Phiên thiếu bộ skill: vẫn làm đủ quy trình, ghi rõ "thiếu skill" trong nhật ký.
 
 # Bước 0. Chuẩn bị
 
-`git fetch origin main && git checkout -B main origin/main`, `npm ci`. Xem bài đã có (`ls content/blog`) và bài đang chờ (`git ls-remote --heads origin 'nhap/*'`). Nếu có nhánh `nhap/*` do lần chạy trước bỏ dở mà bài đạt chuẩn, ưu tiên hoàn tất đăng bài đó (Bước 4) thay vì viết bài mới.
+`git fetch origin main && git checkout -B main origin/main`, `npm ci`. Nếu có nhánh `nhap/*` do lần chạy trước bỏ dở (`git ls-remote --heads origin 'nhap/*'`) mà bài gần xong, ưu tiên hoàn tất bài đó (Bước 6–7) thay vì viết bài mới.
 
-# Bước 1. Chọn từ khóa hot (không trùng)
+# Bước 1. Đọc nhật ký và danh sách bài
 
-1. Đọc `data/tu-khoa-goi-y.json` (workflow "Từ khóa hot" cập nhật mỗi ngày): `xuHuong` là xu hướng Google Trends VN liên quan xe, `goiY` là gợi ý tìm kiếm Google xếp theo điểm phổ biến (điểm cao = nhiều người gõ).
-2. Nếu có công cụ Search Console (connector Windsor.ai, connector `searchconsole`, tài khoản `sc-domain:camnangxeviet.com`): lấy query 28 ngày gần nhất. Query có hiển thị mà chưa có bài riêng là ứng viên tốt.
-3. Tìm web nhanh tin xe máy Việt Nam mới nhất (luật mới, mẫu xe mới ra, giá xăng, quy định biển số, khí thải…) để bắt chủ đề đang nóng.
-4. Chọn **1** từ khóa theo thứ tự ưu tiên:
-   - nhiều người tìm (điểm cao trong `goiY`, có trong `xuHuong`, hoặc tin đang nóng);
-   - site trả lời tốt hơn người khác: có công cụ hoặc dữ liệu để dẫn tới (chi phí, trả góp, giá lăn bánh, so sánh xe, giá xăng, mức phạt, khí thải, thi bằng lái, sang tên, xe điện);
-   - viết được bằng số có trong `node scripts/kiem-bai.js --khoa` hoặc số tự research có nguồn đạt chuẩn;
-   - **không trùng** bài đã có hay đang chờ (so cả ý định tìm kiếm, không chỉ chữ). Bài đã có cùng ý định thì chọn từ khóa khác.
-   - Tránh từ khóa chỉ hỏi một con số thay đổi liên tục mà site không có dữ liệu (vd giá xe ở từng đại lý hôm nay).
-5. Chuyên mục (`category`): `chi-phi`, `tra-gop`, `chon-xe`, `kien-thuc` (bảo dưỡng, cách dùng xe, xăng…), `luat-xe` (mức phạt, bằng lái, đăng ký, khí thải…). `tool`: một trong các khóa của `TOOLS` trong `app/models/blog.model.js`.
-6. Chạy `seo-aeo-geo-ultimate:seo-research` với từ khóa ứng viên, dữ liệu ở mục 1–3 và danh sách bài/trang công cụ đã có. Nếu skill cho thấy ý định trùng một trang đã có (kể cả trang công cụ như `/kiem-dinh-khi-thai`), chọn góc khác hoặc từ khóa khác. Lấy cụm từ khóa phụ và câu hỏi từ kết quả để dùng cho mục `##` và FAQ.
-7. **Xếp bài vào cụm chủ đề** (xem `content/cum/*.md` và `app/models/cum.model.js`): chuyên mục quyết định trang trụ cột (chon-xe → `/chon-xe-may`, tra-gop → `/mua-xe-tra-gop`, chi-phi/kien-thuc → `/nuoi-xe-may`, luat-xe → `/luat-xe-may`); bài thi bằng lái ghi `cum: thi-bang-lai`. Ưu tiên từ khóa lấp chỗ trống của cụm còn mỏng (cụm ít bài, câu hỏi trong mục `hoi` của trang trụ cột chưa có bài riêng). Bài phải link về trang trụ cột của cụm ít nhất 1 lần.
-8. Thêm 1 dòng vào cuối `content/chu-de.csv` cho từ khóa đã chọn (cột `trang_thai` để `da-viet`), commit chung với bài.
+1. Đọc `seo/seo-log.md`: các lần chạy trước, kế hoạch hôm nay (nếu có), việc dở, các lần sửa title/meta.
+2. Liệt kê bài đã có: `for f in content/blog/*.md; do grep -m1 '^keyword:' $f; done` và bài đang chờ (`nhap/*`). Nắm từ khóa chính của từng bài để **không viết trùng** và **không để 2 bài tranh cùng một từ khóa**.
 
-# Bước 2–3. Viết và kiểm
+# Bước 2. Phân tích Search Console (chỉ lần sáng)
 
-Làm đúng Bước 1–5 của `viet-bai.md` (ý định tìm kiếm, quy tắc số, chuẩn SEO, tạo file `draft: true`, tự kiểm `node scripts/kiem-bai.js` và `npm test`). Trước khi viết, lập brief bằng `seo-aeo-geo-ultimate:seo-content`. Viết xong, chạy `seo-aeo-geo-ultimate:seo-aeo` rồi `seo-aeo-geo-ultimate:seo-geo` trên bản nháp (đưa bản đã điền số: `BLOG_DRAFTS=1 npm run build` rồi đọc `dist/blog/<slug>/index.html`), sửa các chỗ trả lời chưa thẳng, thiếu câu hỏi quan trọng, hay số/tên thiếu nguồn, rồi chạy lại `kiem-bai.js`. Bài phải có giá trị thật cho người đọc (không độn chữ, không viết lại bài khác): trang mỏng làm hỏng mục tiêu Google AdSense.
+Windsor.ai, connector `searchconsole`, tài khoản `sc-domain:camnangxeviet.com`. Gọi `get_fields` nếu chưa chắc tên trường. Lấy theo `query, page` và theo `page`: `clicks, impressions, ctr, position`.
 
-# Bước 3b. Cập nhật trang trụ cột (khi cần)
+- Cửa sổ: **28 ngày gần nhất so với 28 ngày trước đó**. Gói trial chỉ đọc 30 ngày: khi không lấy được 28 ngày trước, so **14 ngày gần nhất với 14 ngày trước** và ghi rõ trong nhật ký.
+- Tìm:
+  a. **Sắp lên top**: query vị trí 8–20, hiển thị ≥ 50 (28 ngày) → ưu tiên bổ sung nội dung trang đó hoặc viết bài hỗ trợ link về trang đó.
+  b. **CTR thấp**: trang vị trí ≤ 10 mà CTR thấp hẳn so với các trang cùng vị trí (hoặc < 2% khi hiển thị ≥ 50) → ứng viên sửa title/meta (Bước 7b).
+  c. **Trang tụt**: clicks giảm > 30% so với kỳ trước (bỏ qua khi kỳ trước < 10 clicks, ghi "dữ liệu ít").
+  d. **Query có hiển thị mà chưa có bài** khớp ý định → ứng viên chủ đề.
+- `position`, `ctr` không cộng qua các dòng; lấy trung bình có trọng số theo hiển thị khi gộp.
+- Site còn mới, số ít: nói rõ "dữ liệu chưa đủ để kết luận", không suy diễn.
+- **Không lấy được GSC** (không có công cụ, lỗi đăng nhập, hết hạn): ghi rõ vào nhật ký và báo cáo ("GSC: không đọc được — <lỗi>; cần kết nối lại Windsor.ai"), rồi **tiếp tục** từ Bước 3.
 
-Sau khi bài đạt, mở `content/cum/<cụm>.md` của bài:
-- Trang trụ cột tự liệt kê bài mới, không cần sửa gì để có link.
-- Nếu bài trả lời một câu hỏi lớn của cụm mà mục `hoi` chưa có (hoặc đang trỏ tạm về trang công cụ), thêm/sửa 1 mục `hoi` trỏ `link` về bài (câu trả lời 1–2 câu, số dùng ô `{{khóa}}`). Giữ tối đa 6 mục `hoi`.
-- Nếu bài nói kỹ một ý mà phần nội dung trang trụ cột mới nhắc qua, thêm 1 link trong câu liên quan. Không chép nội dung bài sang trang trụ cột.
-- Chuyên mục `kien-thuc` khi có từ 4 bài trở lên thì ghi vào báo cáo để tách thành cụm riêng (không tự tạo cụm mới trong lần đăng bài).
-Chạy `npm test` (test "trang trụ cột cụm chủ đề" kiểm link, schema, breadcrumb).
+# Bước 3. Tìm từ khóa hot
 
-# Bước 4. Ảnh minh hoạ (bắt buộc)
+1. `data/tu-khoa-goi-y.json` (workflow "Từ khóa hot" cập nhật mỗi ngày): `xuHuong` = xu hướng Google Trends VN, `goiY` = gợi ý tìm kiếm Google xếp theo điểm phổ biến.
+2. Tìm web: tin xe máy Việt Nam **7 ngày qua** (luật/nghị định mới, mức phạt, mẫu xe mới, giá xăng, biển số, khí thải, đăng kiểm…).
+3. Câu hỏi người dùng hay hỏi: "Mọi người cũng hỏi", gợi ý tìm kiếm, diễn đàn/nhóm (Otofun, Voz, Tinhte, nhóm Facebook xe máy).
+4. Từ khóa đối thủ đang có mà site chưa có (trang tin xe, trang đại lý, trang luật).
+5. Ưu tiên **từ khóa dài, ý định rõ** ("xe máy không chính chủ phạt bao nhiêu 2025" hơn "phạt xe máy").
 
-Mỗi bài cần **1–3 ảnh thật từ Wikimedia Commons** (giấy phép CC0, CC BY, CC BY-SA hoặc public domain). Không dùng ảnh từ báo, trang hãng, Google Images hay mạng xã hội.
+# Bước 4. Chấm điểm và chọn
 
-Mạng của phiên Claude không vào được Wikimedia Commons, nên việc tìm và tải ảnh do workflow **"Ảnh bài viết"** làm (chạy khi đẩy nhánh `nhap/*`). Bạn ghi yêu cầu ảnh, workflow tải về, rồi bạn **xem tận mắt** từng ảnh và sửa mô tả cho đúng.
+Chấm mỗi ứng viên **1–5** theo 5 tiêu chí, cộng điểm (tối đa 25):
+
+| Tiêu chí | 5 điểm khi |
+|---|---|
+| Nhu cầu tìm kiếm | có trong GSC với hiển thị cao, hoặc điểm `goiY` cao, hoặc trong `xuHuong` |
+| Thời sự | có tin/quy định mới trong 7 ngày qua |
+| Khả năng thắng | kết quả top hiện tại mỏng/cũ/thiếu số; site có dữ liệu hoặc góc nhìn mà họ chưa có |
+| Liên kết công cụ | dẫn tự nhiên tới một công cụ của site (`TOOLS` trong `app/models/blog.model.js`) |
+| Không trùng | không bài nào của site đang nhắm cùng ý định |
+
+Chạy `seo-aeo-geo-ultimate:seo-research` với ứng viên tốt nhất để kiểm ý định và ăn thịt từ khóa (kể cả với trang công cụ như `/kiem-dinh-khi-thai`, `/muc-phat-xe-may`).
+
+- Lần sáng chọn **2 chủ đề: 1 thời sự + 1 evergreen** (khi không có chủ đề thời sự nào đạt ≥ 15 điểm thì chọn 2 evergreen và ghi lý do). Ghi cả 2 vào nhật ký ngay (mục "Kế hoạch") kèm điểm từng tiêu chí, để lần chiều dùng.
+- Ứng viên **gần giống bài cũ** (cùng ý định): **không viết bài mới, mà cập nhật bài cũ** (thêm mục, số mới, FAQ; ghi `updated: <hôm nay>`; giữ slug và `date`). Lần cập nhật đó tính là 1 bài của ngày.
+- Xếp vào **cụm chủ đề**: chon-xe → `/chon-xe-may`, tra-gop → `/mua-xe-tra-gop`, chi-phi/kien-thuc → `/nuoi-xe-may`, luat-xe → `/luat-xe-may`, bài thi bằng lái ghi `cum: thi-bang-lai`. Ưu tiên lấp chỗ trống của cụm mỏng.
+- Thêm 1 dòng vào `content/chu-de.csv` cho từ khóa đã chọn (`trang_thai` = `da-viet`).
+
+# Bước 5. Viết bài
+
+Lập brief bằng `seo-aeo-geo-ultimate:seo-content`, rồi viết theo `viet-bai.md` (tạo file `draft: true`). Chuẩn bắt buộc:
+
+- **Trả lời câu hỏi chính ngay trong 2–3 câu đầu** (đoạn mở đầu chứa từ khóa, nói thẳng kết luận).
+- **1.000–2.000 chữ**, viết đủ ý thì dừng, không độn. 1 H1 (là `title`, trong bài chỉ dùng `##`/`###`), ít nhất 3 mục `##`.
+- **Bảng** khi so sánh hoặc liệt kê số (giá, mức phạt, chi phí theo quãng đường…).
+- **FAQ 3–5 câu** ở phần đầu bài (`faq:`), câu hỏi người dùng thật sự hỏi (lấy từ Bước 3.3), trả lời 1–2 câu.
+- **Mọi con số có nguồn và ngày tra**: số trên site lấy từ ô `{{khóa}}` (`node scripts/kiem-bai.js --khoa`); số mới research thêm vào `data/so-lieu-blog.json` với link nguồn, đoạn trích chứa số và ngày tra (test bắt buộc). Trong bài, nêu nguồn bằng chữ ("theo Nghị định 168/2024/NĐ-CP", "giá Petrolimex ngày 10/12/2025"). Nguồn ưu tiên: trang hãng xe, chinhphu.vn, thuvienphapluat.vn, csgt.vn, Petrolimex, Bộ Công an, Bộ GTVT/Bộ Xây dựng. **Không có nguồn thì không đưa số.**
+- **Link nội bộ 2–4 cái** tới bài blog, trang trụ cột hoặc trang xe `/xe/<slug>`, **và ít nhất 1 link tới Công cụ/Tra cứu** (chi phí, trả góp, giá lăn bánh, giá xăng, mức phạt, so sánh…). Không link ra ngoài.
+- **Từ khóa chính** ở `title`, đoạn đầu và 1–2 mục `##`, không nhồi.
+- `title` **≤ 60 ký tự** (30–60), `description` **140–155 ký tự** sau khi điền số, không giật tít.
+
+`node scripts/kiem-bai.js content/blog/<slug>.md` kiểm tự động: độ dài title/description, 1.000–2.000 chữ, ≥ 2 link nội bộ + ≥ 1 link công cụ, số tự viết, ảnh, trùng bài. Sửa tới khi đạt.
+
+# Bước 6. Cổng chất lượng (bắt buộc trước khi đăng)
+
+Build bản đã điền số (`BLOG_DRAFTS=1 npm run build`, đọc `dist/blog/<slug>/index.html`), chạy `seo-aeo-geo-ultimate:seo-aeo` và `seo-aeo-geo-ultimate:seo-geo`, rồi tự trả lời **từng mục** (ghi kết quả vào nhật ký):
+
+1. Đầu bài trả lời đúng ý định tìm kiếm chưa?
+2. Có ít nhất 1 góc nhìn/thông tin mà top 3 Google hiện tại chưa có (bảng tính theo xe, số từ công cụ của site, so sánh cụ thể…)? Ghi rõ là gì.
+3. Mọi con số có nguồn và ngày chưa?
+4. Thông tin pháp luật còn hiệu lực chưa (văn bản chưa bị thay thế, mức phạt đúng văn bản hiện hành)?
+5. Không trùng từ khóa với bài cũ?
+6. Có link nội bộ và link công cụ?
+7. Title/description đúng độ dài, không giật tít?
+8. Đọc lại toàn bài: chính tả, câu cụt, lặp ý?
+
+Mục nào trượt thì sửa rồi kiểm lại. **Sửa 2 lần vẫn trượt thì KHÔNG đăng bài đó**: không merge, ghi lý do vào nhật ký (mục "Bài không đăng"), để nhánh `nhap/<slug>` lại (không mở PR, hoặc đóng PR nếu đã mở) và sang việc khác.
+
+# Bước 7. Đăng
+
+## 7a. Bài viết (ảnh + tự merge)
+
+**Ảnh minh hoạ bắt buộc**: 1–3 ảnh thật từ Wikimedia Commons (CC0, CC BY, CC BY-SA, public domain). Mạng của phiên không vào được Commons, nên workflow **"Ảnh bài viết"** (chạy khi đẩy nhánh `nhap/*`) tìm và tải ảnh.
 
 1. Ghi vào phần đầu bài (ảnh 1 là ảnh đầu bài, cũng là nền ảnh chia sẻ link):
    ```yaml
    anh:
-     - tim: "honda vision scooter"        # từ tìm trên Commons, tiếng Anh thường ra nhiều ảnh hơn
+     - tim: "honda vision scooter"        # từ tìm trên Commons, ngắn, tiếng Anh thường ra nhiều ảnh hơn
        alt: "Mô tả tạm, sửa lại sau khi xem ảnh"
        chu_thich: "Chú thích dưới ảnh (tuỳ chọn)"
-       cat: center                         # top | center | bottom: giữ phần nào khi cắt khung 3:2 (tuỳ chọn)
+       cat: center                         # top | center | bottom (tuỳ chọn)
      - commons: "File:Ten_tep_chinh_xac.jpg"   # hoặc ghi thẳng tên tệp nếu đã biết
        alt: "…"
    ```
-   Workflow chỉ lấy ảnh giấy phép CC0, CC BY, CC BY-SA hoặc public domain, ảnh ngang, rộng ít nhất 800px. `chon: 2` lấy ảnh đạt thứ 2 của cùng từ tìm.
-2. Ảnh 2, 3 chèn vào thân bài đúng chỗ liên quan bằng một dòng riêng: `![mô tả](anh-2)`. Không dùng link ảnh ngoài.
-3. Sau khi workflow chạy xong (Bước 5.2) và `git pull`: **đọc từng ảnh** `public/img/blog/<slug>/N.jpg` và `cover.jpg`, xem `anh.json` (tên tệp đã chọn, `moTa` là mô tả gốc trên Commons, `ungVien` là các ảnh đạt khác).
-   - Bài nói chuyện ở Việt Nam (luật, giao thông, mua bán) thì ảnh cảnh đường phố phải chụp ở Việt Nam: xem biển số, chữ trên biển hiệu (Commons có nhiều ảnh Thái Lan dễ nhầm). Nên thêm "Vietnam", "Hanoi", "Saigon" vào từ tìm. Ảnh một mẫu xe cụ thể chụp ở nước ngoài thì được, ghi chú thích nói rõ.
-   - Ảnh không hợp chủ đề, mờ, có người chụp cận mặt, có chữ quảng cáo lớn: đổi `tim:` / `chon:` hoặc ghi `commons:` một tệp trong `ungVien`, đẩy lại, chờ lại.
-   - Ảnh ổn: **thay `tim:` bằng `commons: "<tệp trong anh.json>"`** để cố định ảnh (workflow thấy trùng nên không tải lại), và **viết lại `alt` đúng cái thấy trong ảnh** (15–125 ký tự, tiếng Việt, có từ khóa nếu tự nhiên). Không gán tên mẫu xe khi ảnh không chắc là mẫu đó; khi đó tả chung (vd "Dòng xe máy trên phố Hà Nội giờ cao điểm").
-
-# Bước 5. Đăng (tự merge)
-
-1. Tạo nhánh `nhap/<slug>` từ main, commit "Bài nháp: <title>" (bài + `content/chu-de.csv` + `data/so-lieu-blog.json` nếu có số mới), đẩy lên, mở Pull Request vào main bằng `gh api repos/LeeKhaa/nuoixe/pulls` (thân PR: từ khóa, lý do chọn, số mới research kèm nguồn, ảnh dùng).
-2. Workflow **"Ảnh bài viết"** tự chạy trên nhánh: tải ảnh từ Commons, cắt 1200×800, tạo `cover.jpg` 1200×630, ghi `public/img/blog/<slug>/anh.json`, commit vào nhánh. Chờ nó xong (kiểm mỗi 30 giây, tối đa 10 phút):
+   Ảnh 2, 3 chèn trong thân bài bằng một dòng riêng `![mô tả](anh-2)`. `chon: 2` lấy ảnh đạt thứ 2 của cùng từ tìm.
+2. Tạo nhánh `nhap/<slug>` từ main, commit "Bài nháp: <title>" (bài + `content/chu-de.csv` + `data/so-lieu-blog.json` + `seo/seo-log.md` nếu đổi), đẩy lên, mở PR vào main bằng `gh api repos/LeeKhaa/nuoixe/pulls` với **tiêu đề PR `blog: <tiêu đề bài>`** (thân PR: từ khóa, điểm chấm, kết quả cổng chất lượng, số mới kèm nguồn, ảnh dùng).
+3. Chờ workflow ảnh xong (kiểm mỗi 30 giây, tối đa 10 phút):
    `gh api "repos/LeeKhaa/nuoixe/actions/workflows/anh-bai.yml/runs?branch=nhap/<slug>&per_page=1" --jq '.workflow_runs[0] | .status + " " + (.conclusion // "")'`
-   - Thất bại: xem log (`gh api repos/LeeKhaa/nuoixe/actions/runs/<id>/jobs`, rồi `.../actions/jobs/<job_id>/logs`). Thường do sai tên tệp hoặc giấy phép không tự do: chọn ảnh khác, sửa `anh:`, đẩy lại, chờ lại.
-3. `git pull` nhánh, làm mục 3 của Bước 4 (xem ảnh, cố định tệp, sửa alt), commit "Ảnh: sửa mô tả" và đẩy lên. Kiểm có `public/img/blog/<slug>/anh.json`, chạy `npm test` và `BLOG_DRAFTS=1 npm run build`. Mở `dist/blog/<slug>/index.html` xem có `<figure` và `og:image` trỏ `cover.jpg`. Xem `cover.jpg` (đọc ảnh) để chắc tiêu đề không bị che, ảnh đúng chủ đề.
-4. Chạy `seo-aeo-geo-ultimate:seo-schema` trên `dist/blog/<slug>/index.html`: JSON-LD phải khớp nội dung hiển thị (tiêu đề, ngày, ảnh, FAQ). Lỗi nằm trong bài thì sửa; lỗi ở template chung thì ghi vào báo cáo.
-5. Merge: `gh api -X PUT repos/LeeKhaa/nuoixe/pulls/<số PR>/merge -f merge_method=squash`. Workflow "Duyệt bài nháp" tự ghi `reviewed`, đổi giờ đăng, bỏ `draft: true`, đẩy lên main; Cloudflare tự deploy.
-6. Chờ "Duyệt bài nháp" chạy xong (`.../actions/workflows/duyet-bai.yml/runs?per_page=1`) và kiểm `git show origin/main:content/blog/<slug>.md` không còn `draft: true`. Nếu workflow không chạy được: làm tay theo mục "Khi người dùng nói duyệt" trong `viet-bai.md`.
+   Thất bại: xem log (`.../actions/runs/<id>/jobs`, rồi `.../actions/jobs/<job_id>/logs`), thường do sai tên tệp hoặc giấy phép không tự do; đổi ảnh, đẩy lại.
+4. `git pull` nhánh, **đọc từng ảnh** `public/img/blog/<slug>/N.jpg` và `cover.jpg`, xem `anh.json` (`moTa` mô tả gốc, `ungVien` ảnh đạt khác):
+   - Bài về Việt Nam (luật, giao thông, mua bán) thì ảnh đường phố phải chụp ở Việt Nam: xem biển số, chữ trên biển hiệu (Commons có nhiều ảnh Thái Lan dễ nhầm). Ảnh một mẫu xe chụp ở nước ngoài thì được, chú thích nói rõ.
+   - Ảnh không hợp, mờ, cận mặt người, chữ quảng cáo lớn: đổi `tim:`/`chon:` hoặc ghi `commons:` một tệp trong `ungVien`, đẩy lại.
+   - Ảnh ổn: **thay `tim:` bằng `commons: "<tệp>"`** và **viết lại `alt` đúng cái thấy trong ảnh** (15–125 ký tự, tiếng Việt). Không gán tên mẫu xe khi không chắc.
+   - Kiểm bằng `seo-aeo-geo-ultimate:seo-images`. Commit "Ảnh: sửa mô tả", đẩy lên.
+5. `npm test` và `BLOG_DRAFTS=1 npm run build`; `dist/blog/<slug>/index.html` có `<figure` và `og:image` trỏ `cover.jpg`. Chạy `seo-aeo-geo-ultimate:seo-schema` trên trang đó; lỗi trong bài thì sửa, lỗi template chung thì ghi "Việc cần quyết định".
+6. Merge (commit vào main mang tiêu đề `blog: <tiêu đề bài>`):
+   `gh api -X PUT repos/LeeKhaa/nuoixe/pulls/<số>/merge -f merge_method=squash -f commit_title="blog: <tiêu đề bài>"`
+   Workflow "Duyệt bài nháp" tự ghi `reviewed`, giờ đăng, bỏ `draft: true`, đẩy main; Cloudflare tự deploy. Chờ nó xong (`.../actions/workflows/duyet-bai.yml/runs?per_page=1`) và kiểm `git show origin/main:content/blog/<slug>.md` không còn `draft: true`. Workflow không chạy: làm tay theo "Khi người dùng nói duyệt" trong `viet-bai.md`.
 
-# Báo cáo cuối
+Cập nhật bài cũ (Bước 4): làm trên nhánh `nhap/<slug-bai-cu>` như trên, PR tiêu đề `blog: cập nhật <tiêu đề bài>`; nếu đổi ảnh thì workflow ảnh cũng chạy.
 
-Tin nhắn cuối (ngắn, tiếng Việt): link bài `https://camnangxeviet.com/blog/<slug>`, từ khóa chính và lý do chọn (điểm phổ biến hoặc xu hướng), số PR, ảnh đã dùng, số mới research (nếu có), và 1–3 dòng về kết quả các skill SEO-AEO-GEO (đã sửa gì, việc nào để lại cho sau). Nếu không đăng được: nói rõ vì sao và nhánh/PR đang dở.
+## 7b. Sửa title/meta trang CTR thấp (chỉ lần sáng, tối đa 2 trang/ngày)
 
-## Bài đăng Facebook (để chủ site tự đăng)
+Từ Bước 2b, chọn tối đa **2 bài blog** (chỉ sửa được `title`/`description` trong `content/blog/<slug>.md`; trang công cụ là code, chỉ ghi đề xuất vào "Việc cần quyết định"). Bỏ trang đã sửa title/meta trong 14 ngày qua (xem nhật ký).
 
-Chủ site có trang Facebook **Cẩm Nang Xe Việt** (https://www.facebook.com/camnangxeviet) và tự đăng tay. Khi đăng bài thành công, cuối báo cáo thêm mục **"Bài Facebook (copy dán)"** gồm một khối văn bản sẵn để dán, tiếng Việt, không Markdown (Facebook không hiển thị `**`, `#`):
+- Title mới vẫn chứa từ khóa chính, đưa vào cụm từ query thật đang có hiển thị, ≤ 60 ký tự, không giật tít; description 140–155 ký tự nói rõ người đọc nhận được gì. Giữ slug, `date`; ghi `updated: <hôm nay>`.
+- Ghi vào nhật ký **cũ → mới**, kèm vị trí, hiển thị, CTR lúc sửa (để thứ Hai đo lại sau ≥ 14 ngày).
+- Đăng: nhánh `seo/ctr-<yyyy-mm-dd>` (không dùng `nhap/`, vì workflow duyệt bài sẽ tìm bài theo tên nhánh), PR tiêu đề `blog: sửa title/meta <slug>`; `kiem-bai.js` không áp dụng cho bài đã đăng, chạy `npm test` và `npm run build`, rồi tự merge như trên. Có thể gộp vào PR của bài trong cùng lần chạy.
 
-1. **Câu mở (hook)**: 1 câu chạm đúng điều người đọc đang thắc mắc, ưu tiên một con số hoặc câu hỏi có trong bài (vd "Nuôi một chiếc Vision mỗi tháng hết bao nhiêu tiền?"). Không giật tít, không hứa điều bài không có.
-2. **2–3 dòng nội dung**: ý chính hoặc con số đáng chú ý nhất, lấy đúng từ bản đã build (`dist/blog/<slug>/index.html`), không viết số khác bài.
-3. **Link**: `https://camnangxeviet.com/blog/<slug>` trên một dòng riêng (Facebook tự lấy ảnh `cover.jpg` làm ảnh xem trước).
-4. Tuỳ chọn 2–3 hashtag ngắn, liên quan (vd `#xemay #camnangxeviet`).
+## 7c. Trang trụ cột (khi cần)
 
-Không tự đăng lên Facebook qua connector hay trình duyệt; chỉ soạn sẵn để chủ site dán.
+Bài trả lời một câu hỏi lớn của cụm mà mục `hoi` trong `content/cum/<cụm>.md` chưa có: thêm/sửa 1 mục `hoi` trỏ về bài (tối đa 6 mục). Bài nói kỹ một ý mà trang trụ cột mới nhắc qua: thêm 1 link trong câu đó. Không chép nội dung bài sang. Chạy `npm test`.
+
+# Bước 8. Ghi nhật ký và báo cáo
+
+Thêm 1 khối lên **đầu** phần "Nhật ký" trong `seo/seo-log.md` (mới nhất ở trên), theo mẫu trong file: ngày + lần chạy (sáng/chiều), kết quả GSC (hoặc lỗi), kế hoạch 2 chủ đề + điểm, bài đã đăng (slug, từ khóa, link, PR), cổng chất lượng, title/meta đã sửa (cũ → mới), bài không đăng + lý do, việc dở, việc cần quyết định. Lần chiều chỉ thêm dòng vào khối của hôm nay. Commit nhật ký chung PR của bài; nếu không đăng gì thì nhánh `seo/nhat-ky-<ngày>`, PR `seo: nhật ký <ngày>` và tự merge.
+
+**Báo cáo cuối (tin nhắn cuối, tiếng Việt, tối đa 10 dòng):**
+1. Bài đã đăng + link `https://camnangxeviet.com/blog/<slug>` + từ khóa (hoặc "không đăng: <lý do>").
+2. Điểm nổi bật từ GSC (1–2 dòng, hoặc "GSC không đọc được: <lỗi>").
+3. Title/meta đã sửa (nếu có).
+4. Việc cần chủ site quyết định (nếu có).
+
+Sau báo cáo, thêm mục **"Bài Facebook (copy dán)"** (không tính vào 10 dòng): khối văn bản tiếng Việt không Markdown cho trang Facebook **Cẩm Nang Xe Việt** (https://www.facebook.com/camnangxeviet): 1 câu mở chạm đúng thắc mắc của người đọc (không giật tít), 2–3 dòng ý chính lấy đúng số trong bản đã build, link bài trên dòng riêng, tuỳ chọn 2–3 hashtag (vd `#xemay #camnangxeviet`). Không tự đăng lên Facebook; chủ site tự dán.
