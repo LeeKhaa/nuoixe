@@ -10,7 +10,7 @@ cars: [vision, wave-alpha-110]
 anh:
   - commons: "File:Roundabout at Nguyen Hue - Le Loi intersection, Saigon.jpg"
     alt: "Mô tả tạm, sửa lại sau khi xem ảnh"
-  - tim: "motorbike repair Vietnam"
+  - tim: "motorcycle mechanic"
     alt: "Mô tả tạm, sửa lại sau khi xem ảnh"
 summary: "Chưa có giá chính thức: đến ngày tra {{sl.kdkt-gia-han.ngay}}, Bộ Xây dựng mới có dự thảo cho cơ sở đăng kiểm tự định giá nhưng không vượt giá tối đa nhà nước quy định, và Quyết định 13/2026/QĐ-TTg yêu cầu địa phương lo nguồn lực để miễn phí lần kiểm định đầu tiên. Hà Nội, TP.HCM bắt đầu từ 01/07/2027."
 faq:
