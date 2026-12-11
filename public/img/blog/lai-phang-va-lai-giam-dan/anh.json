@@ -12,7 +12,12 @@
       "credit": "Ảnh: Dmitry Makeev · CC BY-SA 4.0 · Wikimedia Commons",
       "artist": "Dmitry Makeev",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Honda_Airblade_125_scooters._Cambodia,_Sihanoukville.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Honda_Airblade_125_scooters._Cambodia,_Sihanoukville.jpg",
+      "webp": [
+        480,
+        800,
+        1200
+      ]
     }
   ]
 }

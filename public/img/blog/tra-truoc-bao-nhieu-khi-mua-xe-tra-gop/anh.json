@@ -11,7 +11,12 @@
       "credit": "Ảnh: Levanhungqb1990 · CC BY-SA 4.0 · Wikimedia Commons",
       "artist": "Levanhungqb1990",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Xe-Air-Blade-Tai-Viet-Nam.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Xe-Air-Blade-Tai-Viet-Nam.jpg",
+      "webp": [
+        480,
+        800,
+        1200
+      ]
     }
   ]
 }

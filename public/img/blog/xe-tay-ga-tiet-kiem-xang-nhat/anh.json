@@ -11,7 +11,12 @@
       "credit": "Ảnh: Garry Knight · CC BY 2.0 · Wikimedia Commons",
       "artist": "Garry Knight",
       "license": "CC BY 2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Honda_Vision_scooter.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Honda_Vision_scooter.jpg",
+      "webp": [
+        480,
+        800,
+        1200
+      ]
     },
     {
       "file": "2.jpg",
@@ -22,7 +27,12 @@
       "credit": "Ảnh: Chanokchon · CC BY-SA 4.0 · Wikimedia Commons",
       "artist": "Chanokchon",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:2021_Honda_Lead_125.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:2021_Honda_Lead_125.jpg",
+      "webp": [
+        480,
+        800,
+        1200
+      ]
     }
   ]
 }

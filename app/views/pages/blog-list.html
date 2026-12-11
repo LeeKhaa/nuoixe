@@ -12,7 +12,7 @@
 <div class="container">
   {{#lead}}<section class="bn-top" id="bn-top" aria-label="Bài nổi bật">
     <article class="bn-lead">
-      <a class="bn-thumb" href="{{href}}" tabindex="-1">{{> partials/post-thumb}}</a>
+      <a class="bn-thumb" href="{{href}}" tabindex="-1" aria-hidden="true">{{> partials/post-thumb}}</a>
       <div>
         <h2 class="bn-lead__t"><a href="{{href}}">{{title}}</a></h2>
         <p class="bn-sapo">{{description}}</p>
@@ -21,7 +21,7 @@
     </article>
     {{#subs.length}}<div class="bn-subs">
       {{#subs}}<article class="bn-sub">
-        <a class="bn-thumb" href="{{href}}" tabindex="-1">{{> partials/post-thumb}}</a>
+        <a class="bn-thumb" href="{{href}}" tabindex="-1" aria-hidden="true">{{> partials/post-thumb}}</a>
         <div><h3><a href="{{href}}">{{title}}</a></h3><p class="bn-meta"><a href="{{catHref}}">{{categoryLabel}}</a><time datetime="{{updated}}">{{date}}</time></p></div>
       </article>{{/subs}}
     </div>{{/subs.length}}
@@ -46,7 +46,7 @@
       </div>
       <div id="bl-rows">
         {{#posts}}<article class="bn-item" data-muc="{{category}}" data-find="{{find}}" data-date="{{updated}}"{{#top}} data-top{{/top}}>
-          <a class="bn-thumb" href="{{href}}" tabindex="-1">{{> partials/post-thumb}}</a>
+          <a class="bn-thumb" href="{{href}}" tabindex="-1" aria-hidden="true">{{> partials/post-thumb}}</a>
           <div>
             <h3><a href="{{href}}" data-hl>{{title}}</a></h3>
             <p class="bn-sapo" data-hl>{{description}}</p>

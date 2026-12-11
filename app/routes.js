@@ -45,7 +45,8 @@ export const routes = [
   // Mỗi xe đủ dữ liệu một trang /xe/[ma]
   ...xe.withPage().map((m) => ({ path: `/xe/${m.slug}`, handler: () => xeCtrl.detail(m.slug) })),
   { path: '/blog', handler: () => blogCtrl.list() },
-  ...blog.all().map((p) => ({ path: `/blog/${p.slug}`, handler: () => blogCtrl.post(p.slug) })),
+  // lastmod trong sitemap = ngày sửa bài (updated), để Google/Bing biết bài nào mới đổi
+  ...blog.all().map((p) => ({ path: `/blog/${p.slug}`, handler: () => blogCtrl.post(p.slug), lastmod: p.updated.slice(0, 10) })),
   ...blog.drafts().map((p) => ({ path: `/blog/${p.slug}`, handler: () => blogCtrl.post(p.slug), draft: true })),
   // Trang ẩn cho người viết bài: tra ô số liệu {{khóa}} (noindex, không vào sitemap)
   { path: '/bang-so-lieu', handler: blogCtrl.soLieu, draft: true },

@@ -4,7 +4,7 @@
     <h1 class="visually-hidden">Giá và mức ăn xăng {{count}} mẫu xe máy</h1>
   </div>
 
-  <div class="xe-list__tools" id="xe-tools" hidden>
+  <div class="xe-list__tools js-only" id="xe-tools">
     <div class="chips" role="group" aria-label="Lọc theo loại xe và hãng">
       <button class="chip" type="button" aria-pressed="true" data-all>Tất cả · {{count}}</button>
       {{#types}}<button class="chip" type="button" aria-pressed="false" data-type="{{value}}">{{label}} · <span data-n>{{count}}</span></button>{{/types}}

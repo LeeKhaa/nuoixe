@@ -39,7 +39,7 @@ export const fold = (s) => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g
 
 const row = (p) => ({
   slug: p.slug, href: `/blog/${p.slug}`, title: p.title, description: p.description,
-  category: p.hub.slug, categoryLabel: p.hub.short, thumb: p.hero?.src || null, catHref: p.hub.path,
+  category: p.hub.slug, categoryLabel: p.hub.short, thumb: p.hero?.src || null, thumbSet: p.hero ? blog.webpSrcset(p.hero.src, p.hero.webp) : '', catHref: p.hub.path,
   date: formatDate(p.updated.slice(0, 10)), updated: p.updated, find: fold(`${p.title} ${p.description} ${p.hub.short}`),
 });
 
@@ -81,7 +81,7 @@ export function list() {
       cats: categories(all).filter((c) => !c.key || c.count),
       tools: TOOL_LINKS,
       posts: rows,
-      lead: nTop ? rows[0] : null,
+      lead: nTop ? { ...rows[0], eager: true } : null, // ảnh bài đầu là LCP trên điện thoại: tải ngay, không lazy
       subs: rows.slice(1, nTop),
       topics,
       listTitle: 'Mới cập nhật',

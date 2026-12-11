@@ -40,7 +40,7 @@
 
     {{#related.length}}<section class="bn-more" aria-labelledby="rp-h">
       <h2 id="rp-h">Xem thêm</h2>
-      <div class="bn-more__list">{{#related}}<article class="bn-sub"><a class="bn-thumb" href="{{href}}" tabindex="-1">{{> partials/post-thumb}}</a><div><h3><a href="{{href}}">{{title}}</a></h3><p class="bn-meta"><a href="{{catHref}}">{{categoryLabel}}</a><time datetime="{{date}}">{{dateText}}</time></p></div></article>{{/related}}</div>
+      <div class="bn-more__list">{{#related}}<article class="bn-sub"><a class="bn-thumb" href="{{href}}" tabindex="-1" aria-hidden="true">{{> partials/post-thumb}}</a><div><h3><a href="{{href}}">{{title}}</a></h3><p class="bn-meta"><a href="{{catHref}}">{{categoryLabel}}</a><time datetime="{{date}}">{{dateText}}</time></p></div></article>{{/related}}</div>
     </section>{{/related.length}}
   </article>
 

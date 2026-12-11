@@ -5,7 +5,7 @@
 //                    hoặc tim: "honda vision scooter"  (tìm trên Commons, tự lấy ảnh đầu tiên đạt giấy phép và cỡ; chon: 2 = lấy ảnh đạt thứ 2)
 //                    alt: "mô tả đúng nội dung ảnh"
 //                    cat: top | center | bottom     (tuỳ chọn: giữ phần nào khi cắt 3:2)
-// Ra public/img/blog/<slug>/: 1.jpg, 2.jpg… (1200×800), cover.jpg (1200×630, ảnh chia sẻ link có tiêu đề bài),
+// Ra public/img/blog/<slug>/: 1.jpg, 2.jpg… (1200×800) kèm bản WebP 1-480/800/1200.webp, cover.jpg (1200×630, ảnh chia sẻ link có tiêu đề bài),
 // anh.json (cỡ ảnh, tác giả, giấy phép, link nguồn → build ghi chú thích ghi công tác giả dưới ảnh).
 // Cần Playwright: npm i --no-save playwright && npx playwright install --with-deps chromium
 import fs from 'node:fs';
@@ -18,6 +18,7 @@ import { site } from '../app/config.js';
 import { numbers, fill } from '../app/models/blog.numbers.js';
 import { CATEGORIES } from '../app/models/blog.model.js';
 import { fontFaces, logo } from './og-anh.js';
+import { makeWebp } from './anh-webp.js';
 
 const BLOG = new URL('../content/blog/', import.meta.url);
 const OUT = new URL('../public/img/blog/', import.meta.url);
@@ -141,8 +142,9 @@ export async function processPost(slug, front, page) {
     await show(page, photoHtml(src, pos, W, H));
     const file = `${i + 1}.jpg`;
     await page.screenshot({ path: new URL(file, dir).pathname, type: 'jpeg', quality: 80 });
+    const webp = await makeWebp(page, dir, file); // bản WebP 480/800/1200 cho điện thoại
     const desc = strip(info.extmetadata?.ImageDescription?.value).slice(0, 300);
-    items.push({ file, width: W, height: H, commons: title, ...(a.tim ? { query: a.tim, chon: Number(a.chon) || 1, ungVien: others } : {}), ...(a.cat ? { cat: a.cat } : {}), moTa: desc, credit: c.text, artist: c.artist, license: c.license, source: info.descriptionurl });
+    items.push({ file, width: W, height: H, webp, commons: title, ...(a.tim ? { query: a.tim, chon: Number(a.chon) || 1, ungVien: others } : {}), ...(a.cat ? { cat: a.cat } : {}), moTa: desc, credit: c.text, artist: c.artist, license: c.license, source: info.descriptionurl });
     console.log(`  ${file} ← ${title} (${c.license}, ${c.artist})${desc ? ` · ${desc.slice(0, 120)}` : ''}`);
   }
   await page.setViewportSize({ width: W, height: OG_H });

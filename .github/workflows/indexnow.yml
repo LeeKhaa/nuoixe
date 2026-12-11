@@ -1,0 +1,80 @@
+# Sau mỗi lần web đổi trên main: đợi Cloudflare deploy xong (đọc /ban-dung.txt trên site thật),
+# so HTML bản mới với bản đã báo lần trước, gửi các URL mới/đổi qua IndexNow (Bing, Yandex, Naver, Seznam…).
+# Mốc "đã báo tới commit nào" là tag indexnow-da-gui. Chưa có tag (lần đầu) hoặc bấm tay chọn "tat_ca" = gửi mọi URL sitemap.
+# Đổi trên main do Action khác đẩy (duyệt bài, giá xăng, mốc…) không kích hoạt "push", nên có thêm workflow_run và lịch dự phòng.
+name: Báo IndexNow
+on:
+  push:
+    branches: [main]
+  workflow_run:
+    workflows: ['Duyệt bài nháp', 'Cập nhật giá xăng', 'Cập nhật mốc quy định', 'Cập nhật giá xe', 'Từ khóa hot']
+    types: [completed]
+  schedule:
+    - cron: '41 */2 * * *'
+  workflow_dispatch:
+    inputs:
+      tat_ca:
+        description: 'Gửi lại mọi URL trong sitemap'
+        type: boolean
+        default: false
+permissions:
+  contents: write # đẩy tag indexnow-da-gui
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+jobs:
+  bao:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Có gì mới cần báo?
+        id: moc
+        run: |
+          HEAD=$(git rev-parse HEAD)
+          CU=$(git rev-parse -q --verify refs/tags/indexnow-da-gui^{commit} || true)
+          echo "head=$HEAD" >> "$GITHUB_OUTPUT"
+          if [ "${{ inputs.tat_ca }}" = "true" ] || [ -z "$CU" ]; then echo "che_do=tat-ca" >> "$GITHUB_OUTPUT"; echo "Gửi mọi URL"; exit 0; fi
+          if [ "$CU" = "$HEAD" ]; then echo "che_do=" >> "$GITHUB_OUTPUT"; echo "Đã báo tới $HEAD, không có gì mới"; exit 0; fi
+          echo "che_do=so-sanh" >> "$GITHUB_OUTPUT"; echo "cu=$CU" >> "$GITHUB_OUTPUT"
+          git log --oneline "$CU..$HEAD"
+      - uses: actions/setup-node@v4
+        if: steps.moc.outputs.che_do != ''
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - name: Build bản mới
+        if: steps.moc.outputs.che_do != ''
+        run: npm ci --no-audit --no-fund && npm run build
+      - name: Build bản đã báo lần trước
+        if: steps.moc.outputs.che_do == 'so-sanh'
+        run: |
+          git worktree add -q ../cu "${{ steps.moc.outputs.cu }}"
+          cd ../cu && npm ci --no-audit --no-fund && npm run build
+      - name: Đợi Cloudflare deploy xong
+        if: steps.moc.outputs.che_do != ''
+        env:
+          HEAD: ${{ steps.moc.outputs.head }}
+        run: |
+          for i in $(seq 1 40); do
+            LIVE=$(curl -fsS -H 'cache-control: no-cache' "https://camnangxeviet.com/ban-dung.txt?t=$(date +%s)" | tr -d '[:space:]' || true)
+            # Site chạy commit mới hơn bản đã tải: lấy thêm về để so
+            [ -n "$LIVE" ] && ! git cat-file -e "$LIVE^{commit}" 2>/dev/null && git fetch -q origin main
+            # Bản đang chạy là HEAD hoặc mới hơn HEAD thì đủ
+            if [ -n "$LIVE" ] && git merge-base --is-ancestor "$HEAD" "$LIVE" 2>/dev/null; then echo "Site đang chạy $LIVE"; exit 0; fi
+            echo "Site đang chạy '${LIVE:-?}', đợi $HEAD…"; sleep 30
+          done
+          echo "::error::Sau 20 phút site chưa chạy bản $HEAD (Cloudflare build lỗi?). Lần chạy sau sẽ thử lại."; exit 1
+      - name: Gửi IndexNow
+        if: steps.moc.outputs.che_do != ''
+        run: |
+          if [ "${{ steps.moc.outputs.che_do }}" = "tat-ca" ]; then node scripts/indexnow.js tat-ca --gui
+          else node scripts/indexnow.js so-sanh ../cu/dist --gui; fi
+      - name: Ghi mốc đã báo
+        if: steps.moc.outputs.che_do != ''
+        run: |
+          git tag -f indexnow-da-gui "${{ steps.moc.outputs.head }}"
+          git push -f origin refs/tags/indexnow-da-gui
