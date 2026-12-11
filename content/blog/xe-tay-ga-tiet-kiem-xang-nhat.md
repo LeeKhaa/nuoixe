@@ -79,4 +79,4 @@ Các số liệu tiêu thụ nhiên liệu trên đây đều là thông số k�
 - Áp suất lốp xe không đủ chuẩn hoặc xe chở quá tải trọng.
 - Giá xăng thị trường luôn biến động theo từng kỳ điều hành của cơ quan quản lý.
 
-Vì vậy, các con số tính toán chi phí xăng xe là cơ sở đáng tin cậy để so sánh giữa các dòng xe, giúp bạn dễ dàng chọn được chiếc xe cân bằng tốt nhất giữa nhu cầu sử dụng và túi tiền hàng tháng.
+Vì vậy, các con số tính toán chi phí xăng xe là cơ sở đáng tin cậy để so sánh giữa các dòng xe, giúp bạn dễ dàng chọn được chiếc xe cân bằng tốt nhất giữa nhu cầu sử dụng và túi tiền hàng tháng. Nếu đang chọn xe cho người mới đi làm hoặc đi học, xem thêm [mua xe máy cho sinh viên](/blog/mua-xe-may-cho-sinh-vien) và [xe máy cho nữ](/blog/xe-may-cho-nu); muốn đặt hai mẫu cạnh nhau, dùng công cụ [so sánh xe máy](/so-sanh-xe).

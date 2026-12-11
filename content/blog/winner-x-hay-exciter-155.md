@@ -72,4 +72,6 @@ Cả hai mẫu xe đều là những lựa chọn tiêu biểu trong phân khúc
 - **Chọn {{winner-x.ten}}** nếu ưu tiên hàng đầu của bạn là tiết kiệm chi phí mua xe ban đầu, chi phí trả góp định kỳ và tiền đổ xăng hàng ngày.
 - **Chọn {{exciter-155-vva.ten}}** nếu bạn yêu thích phong cách thiết kế, dung tích bình xăng lớn hơn ({{exciter-155-vva.binh}} lít so với {{winner-x.binh}} lít giúp đi đường dài ít phải dừng đổ xăng hơn) và sẵn sàng chi trả mức giá nhỉnh hơn đôi chút.
 
+Đang phân vân thêm bản Winner R? Bài [vì sao Winner R ăn xăng cao hơn Winner X](/blog/vi-sao-winner-r-an-xang-cao-hon-winner-x) giải thích phần chênh tiền xăng. Bạn cũng có thể đặt các mẫu côn tay cạnh nhau bằng công cụ [so sánh xe máy](/so-sanh-xe).
+
 *Lưu ý: Mức tiêu thụ nhiên liệu nêu trên là số liệu do nhà sản xuất công bố theo điều kiện thử nghiệm tiêu chuẩn. Tiền xăng thực tế sẽ thay đổi theo điều kiện vận hành, thói quen lái xe và giá xăng tại thời điểm sử dụng. Các con số trả góp mang tính chất tham khảo tính toán theo công thức toán học, không mang tính cam kết hay khuyến nghị vay vốn tại bất kỳ đơn vị tài chính cụ thể nào.*
