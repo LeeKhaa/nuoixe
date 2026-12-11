@@ -314,13 +314,13 @@ test('trang /blog: thanh chuyên mục có đếm, bảng bài 3 cột, không c
   assert.equal((html.match(/<tr data-muc=/g) || []).length, posts.length);
   assert.doesNotMatch(html, /phút đọc|blog-featured/);
   assert.match(html, /src="\/js\/blog\.js/);
-  // Bài mới nhất (theo ngày giờ đăng) nằm đầu danh sách
+  // Bài mới cập nhật nhất nằm đầu danh sách
   const dates = [...html.matchAll(/<tr data-muc="[^"]*" data-find="[^"]*" data-date="([^"]+)"/g)].map((m) => m[1]);
   assert.deepEqual(dates, [...dates].sort().reverse());
   const post = read('/blog/tra-gop-0-phan-tram-co-that-khong/index.html');
   assert.doesNotMatch(post, /AI soạn nháp|Số liệu tính bằng công cụ/);
   assert.match(post, /class="bl-tree/);
-  assert.match(post, /aria-current="page">Trả góp 0% có thật là 0% không\?</);
+  assert.match(post, /aria-current="page">Trả góp 0% có thật là 0% không\? Cách tính lãi thật</);
   assert.match(post, /class="bl-toc"[\s\S]*href="#hoi-dap"/);
   assert.match(post, /Tính trả góp xe máy/);
   assert.match(post, /href="\/xe\/air-blade-160"/);
@@ -546,7 +546,7 @@ test('ảnh chia sẻ link: mọi trang có og:image trỏ tới ảnh có thậ
   assert.equal(og('/gia-lan-banh/vision/index.html'), '/img/og/xe-vision.jpg');
   assert.equal(og('/gia-lan-banh/index.html'), '/img/og/gia-lan-banh.jpg');
   assert.equal(og('/thi-bang-lai-o-to/cau-1/index.html'), '/img/og/thi-bang-lai-o-to.jpg');
-  assert.equal(og('/blog/cach-tinh-tien-xang-di-lam/index.html'), '/img/og/blog.jpg');
+  assert.equal(og('/blog/mua-xe-may-cho-sinh-vien/index.html'), '/img/og/blog.jpg');
   assert.equal(og('/gioi-thieu/index.html'), '/img/og/trang-chu.jpg');
   assert.match(read('/index.html'), /<meta name="twitter:card" content="summary_large_image">/);
 });

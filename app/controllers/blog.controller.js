@@ -61,7 +61,8 @@ export function list() {
       icons: ICONS,
       cats: categories(all),
       tools: TOOL_LINKS,
-      posts: all.map(row),
+      // Bảng xếp theo ngày cập nhật (cột ngày hiện ngày cập nhật; nút "Mới nhất" trong blog.js cũng xếp theo đó)
+      posts: all.map(row).sort((a, b) => b.updated.localeCompare(a.updated)),
       total: all.length,
     },
   };
