@@ -2,6 +2,7 @@
 import { site } from '../config.js';
 import fs from 'node:fs';
 import * as xe from '../models/xe.model.js';
+import * as blog from '../models/blog.model.js';
 
 // 2026-12-05 → 05/12/2026
 export const formatDate = (iso) => iso.split('-').reverse().join('/');
@@ -80,6 +81,8 @@ export function meta({ title, description, path, current, crumbs = [], ld = [] }
     nav: NAV.map((n) => ({ ...n, current: n.href === current })),
     menu: MENU.map((g) => ({ ...g, links: g.links.map((l) => ({ ...l, current: l.href === current })) })),
     menuCurrent: MENU.some((g) => g.links.some((l) => l.href === current)),
+    // Trang công cụ có bài blog dẫn tới: hiện "Bài viết liên quan" cuối trang
+    toolPosts: blog.TOOLS[path] ? blog.related({ tool: path }, 4) : [],
     dataUpdated: formatDate(xe.updated()),
   };
 }

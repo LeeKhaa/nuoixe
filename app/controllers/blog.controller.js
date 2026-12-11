@@ -105,6 +105,7 @@ export function post(slug) {
       post: { ...p, updatedText: formatDate(p.updated.slice(0, 10)) },
       tree: tree(p.slug),
       ...neighbours(p.slug),
+      related: blog.related({ tool: p.tool?.href, category: p.category, exclude: p.slug }, 3),
       cars: p.cars.map((s) => xe.bySlug(s)).filter(xe.hasPage).map((m) => ({
         name: m.fullName, href: `/xe/${m.slug}`,
         price: `Từ ${formatVND(m.price.min)} · ${m.official ? 'giá hãng' : 'giá đề xuất'}`,

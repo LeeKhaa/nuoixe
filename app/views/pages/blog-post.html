@@ -30,6 +30,11 @@
     </section>
     {{/post.faq.length}}
 
+    {{#related.length}}<section class="rp rp--post" aria-labelledby="rp-h">
+      <h2 id="rp-h">Bài viết liên quan</h2>
+      <div class="rp__list">{{#related}}{{> partials/post-card}}{{/related}}</div>
+    </section>{{/related.length}}
+
     <nav class="bl-pn" aria-label="Bài trước và bài sau">
       {{#prev}}<a href="{{href}}" rel="prev"><small>← Bài trước</small><strong>{{title}}</strong></a>{{/prev}}{{^prev}}<span></span>{{/prev}}
       {{#next}}<a class="bl-pn__next" href="{{href}}" rel="next"><small>Bài sau →</small><strong>{{title}}</strong></a>{{/next}}

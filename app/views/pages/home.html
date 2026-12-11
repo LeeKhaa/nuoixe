@@ -73,5 +73,10 @@
       </ol></div>
     </section>
   </div>
+
+  {{#posts.length}}<section class="rp rp--home" aria-labelledby="bai-moi">
+    <div class="rp__h"><h2 class="hm-h2" id="bai-moi">Bài viết mới</h2><a href="/blog">Xem tất cả bài viết →</a></div>
+    <div class="rp__list">{{#posts}}{{> partials/post-card}}{{/posts}}</div>
+  </section>{{/posts.length}}
 </div>
 <script type="module" src="/js/home.js"></script>

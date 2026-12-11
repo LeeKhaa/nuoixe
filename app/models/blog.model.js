@@ -82,6 +82,17 @@ export const showDrafts = () => process.env.BLOG_DRAFTS === '1' || String(proces
 
 let cache, parsed;
 export const all = () => (cache ||= parse().filter((p) => !p.draft));
+// Thẻ bài cho danh sách: tiêu đề, chuyên mục, ngày, mô tả
+export const card = (p) => ({
+  href: `/blog/${p.slug}`, title: p.title, categoryLabel: p.categoryLabel,
+  dateText: p.date.slice(0, 10).split('-').reverse().join('/'), date: p.date.slice(0, 10), description: p.description,
+});
+// Bài liên quan: cùng công cụ trước, rồi cùng chuyên mục; mới nhất trước
+export function related({ tool = null, category = null, exclude = null } = {}, n = 3) {
+  const list = all().filter((p) => p.slug !== exclude);
+  const score = (p) => (tool && p.tool?.href === tool ? 2 : 0) + (category && p.category === category ? 1 : 0);
+  return list.filter((p) => score(p) > 0).sort((a, b) => score(b) - score(a)).slice(0, n).map(card);
+}
 export const drafts = () => (showDrafts() ? parse().filter((p) => p.draft) : []);
 
 function parse() {

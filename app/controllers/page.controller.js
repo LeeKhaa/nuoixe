@@ -1,5 +1,6 @@
 // Controller: nhận yêu cầu → (gọi model) → chọn view + dữ liệu cho view.
 // Không tự tính toán; công thức nằm trong app/models.
+import * as blog from '../models/blog.model.js';
 import { ron95, change, nextAdjustment } from '../models/xang.model.js';
 import { fuelMonthly } from '../models/chiphi.model.js';
 import * as moc from '../models/moc.model.js';
@@ -89,6 +90,7 @@ export function home(today = moc.vnToday()) {
       fuel: fuelBlock(today),
       quick: quickBlock(cars),
       fees: feesBlock(),
+      posts: blog.all().slice(0, 6).map(blog.card),
       milestones: moc.list(today).map((m) => ({ ...m, dateText: formatDate(m.date) })),
       tools: [
         { name: 'Trả góp xe máy', short: 'Trả góp', desc: 'Tiền trả mỗi tháng, tổng lãi, lãi thật', href: '/tra-gop-xe-may', icon: ICONS.calc },
