@@ -26,7 +26,7 @@ test('mỗi route có đường dẫn riêng, bắt đầu bằng /', () => {
 });
 
 test('build ra trang chủ, 404 và file tĩnh', () => {
-  assert.deepEqual(pages, routes.filter((r) => !r.draft).map((r) => r.path));
+  assert.deepEqual(pages, routes.filter((r) => !r.draft && !r.nositemap).map((r) => r.path));
   for (const f of ['/index.html', '/404.html', '/css/tokens.css', '/css/components.css', '/css/main.css', '/js/nuoixe.js', '/favicon.svg', '/_headers', '/robots.txt']) {
     assert.ok(fs.existsSync(new URL(`../dist${f}`, import.meta.url)), `thiếu ${f}`);
   }
@@ -226,9 +226,10 @@ test('danh sách /xe: đủ xe, link tới từng trang; trang chủ và menu d�
 test('sitemap.xml có mọi trang (trừ 404), robots.txt trỏ tới sitemap', async () => {
   const { routes } = await import('../app/routes.js');
   const xml = read('/sitemap.xml');
-  for (const r of routes.filter((x) => !x.draft)) assert.ok(xml.includes(`<loc>${site.url}${r.path}</loc>`), r.path);
+  for (const r of routes.filter((x) => !x.draft && !x.nositemap)) assert.ok(xml.includes(`<loc>${site.url}${r.path}</loc>`), r.path);
   assert.ok(!/<loc>[^<]*\/404(\.html)?<\/loc>/.test(xml)); // trang 404 (không phải /cau-404)
-  assert.equal((xml.match(/<url>/g) || []).length, routes.filter((x) => !x.draft).length);
+  assert.equal((xml.match(/<url>/g) || []).length, routes.filter((x) => !x.draft && !x.nositemap).length);
+  for (const r of routes.filter((x) => x.nositemap)) assert.ok(!xml.includes(`<loc>${site.url}${r.path}</loc>`), r.path);
   assert.ok(read('/robots.txt').includes(`Sitemap: ${site.url}/sitemap.xml`));
 });
 
@@ -239,7 +240,9 @@ test('mọi trang: 1 thẻ h1, title, description, canonical khớp đường d�
     assert.equal((html.match(/<h1[ >]/g) || []).length, 1, r.path);
     assert.match(html, /<title>[^<]{10,}<\/title>/, r.path);
     assert.match(html, /<meta name="description" content="[^"]{30,}">/, r.path);
-    assert.ok(html.includes(`<link rel="canonical" href="${site.url}${r.path}">`), r.path);
+    // Trang trùng (nositemap) trỏ canonical về bản gốc bên xe máy
+    const canon = r.nositemap ? r.path.replace('/thi-bang-lai-o-to/', '/thi-bang-lai-xe-may/') : r.path;
+    assert.ok(html.includes(`<link rel="canonical" href="${site.url}${canon}">`), r.path);
     assert.match(html, /<html lang="vi"/, r.path);
   }
 });

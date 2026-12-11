@@ -43,7 +43,7 @@ export async function build() {
   for (const route of routes) {
     const { view, data } = await route.handler();
     write(outFile(route.path), render(view, data));
-    if (!route.draft) pages.push(route.path); // bài nháp không vào sitemap
+    if (!route.draft && !route.nositemap) pages.push(route.path); // bài nháp, trang trùng (canonical nơi khác) không vào sitemap
   }
   const { view, data } = await notFound();
   write(path.join(DIST, '404.html'), render(view, data));

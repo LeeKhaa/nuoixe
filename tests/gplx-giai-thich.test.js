@@ -35,3 +35,21 @@ test('trang câu hỏi hiện giải thích, căn cứ và câu liên quan cùng
   // Câu có mẹo nhớ thì hiện mẹo
   assert.ok(KINDS[1].cau(161).data.tips.length >= 1);
 });
+
+test('câu trùng giữa bộ xe máy và ô tô: trang ô tô canonical về trang xe máy, không vào sitemap', async () => {
+  const { routes } = await import('../app/routes.js');
+  const [A, B] = KINDS;
+  const dup = B.cau(303).data;
+  assert.match(dup.canonical, /\/thi-bang-lai-xe-may\/cau-303$/);
+  assert.equal(dup.shared.href, '/thi-bang-lai-xe-may/cau-303');
+  const main = A.cau(303).data;
+  assert.match(main.canonical, /\/thi-bang-lai-xe-may\/cau-303$/);
+  assert.equal(main.shared.href, '/thi-bang-lai-o-to/cau-303');
+  // Câu chỉ có ở bộ ô tô: canonical về chính nó, không có liên kết chéo
+  const own = B.cau(599).data;
+  assert.match(own.canonical, /\/thi-bang-lai-o-to\/cau-599$/);
+  assert.equal(own.shared, null);
+  const skip = routes.filter((r) => r.nositemap).map((r) => r.path);
+  assert.equal(skip.length, 250);
+  assert.ok(skip.every((p) => p.startsWith('/thi-bang-lai-o-to/cau-')));
+});
