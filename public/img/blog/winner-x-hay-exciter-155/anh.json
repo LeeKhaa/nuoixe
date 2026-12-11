@@ -11,7 +11,12 @@
       "credit": "Ảnh: Phan long hậu · CC BY-SA 4.0 · Wikimedia Commons",
       "artist": "Phan long hậu",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Honda_winner_in_anthoi_phuquoc.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Honda_winner_in_anthoi_phuquoc.jpg",
+      "webp": [
+        480,
+        800,
+        1200
+      ]
     },
     {
       "file": "2.jpg",
@@ -22,7 +27,12 @@
       "credit": "Ảnh: Jolt737 · CC BY-SA 4.0 · Wikimedia Commons",
       "artist": "Jolt737",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Yamaha_Y15ZR_V2.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Yamaha_Y15ZR_V2.jpg",
+      "webp": [
+        480,
+        800,
+        1200
+      ]
     }
   ]
 }
