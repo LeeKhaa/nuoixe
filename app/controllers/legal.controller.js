@@ -3,7 +3,7 @@ import * as xe from '../models/xe.model.js';
 import { site } from '../config.js';
 import { meta, formatDate } from './shared.js';
 
-export const EFFECTIVE = '2026-12-06'; // ngày hiệu lực của chính sách và điều khoản
+export const EFFECTIVE = '2026-12-11'; // ngày hiệu lực của chính sách và điều khoản
 
 const page = (view, path, title, description, extra = {}) => ({
   view,
@@ -13,6 +13,8 @@ const page = (view, path, title, description, extra = {}) => ({
     contactEmail: site.contactEmail,
     issuesUrl: site.issuesUrl,
     analytics: !!site.analyticsToken,
+    ads: !!site.adsenseClient,
+    owner: site.owner,
     ...extra,
   },
 });

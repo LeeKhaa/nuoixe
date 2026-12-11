@@ -18,5 +18,11 @@ export const site = {
   chatEnabled: true,
   // Khóa công khai Cloudflare Turnstile (chống bot). null = chưa dùng.
   turnstileSiteKey: null,
+  // Google AdSense: mã nhà xuất bản dạng 'ca-pub-1234567890123456' (AdSense → Tài khoản → Thông tin tài khoản).
+  // Đặt mã là đủ: build tự gắn mã AdSense (Auto ads) vào mọi trang, tạo /ads.txt và bật mục Quảng cáo/cookie
+  // trong Chính sách bảo mật, Điều khoản, Giới thiệu. null = chưa dùng.
+  adsenseClient: null,
+  // Người/đơn vị đứng sau web, hiện ở trang Giới thiệu (Google AdSense và người đọc cần biết ai chịu trách nhiệm). null = ẩn.
+  owner: null,
   googleVerification: 'KelbmGX_2E4iDV-EyGPRjW86ryfLUATaFq3SFer7c0Y',
 };
