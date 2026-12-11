@@ -1,7 +1,7 @@
 <div class="container bn-head">
   {{> partials/breadcrumb}}
   <div class="bn-head__row">
-    <h1 class="bn-h1">{{heading}}</h1>
+    <h1 class="bn-h1 visually-hidden">{{heading}}</h1>
     <nav class="bn-tabs" id="bl-cats" aria-label="Chuyên mục">
       {{#cats}}<a href="{{href}}"{{#current}} aria-current="page"{{/current}}><span>{{label}}</span><span class="bl-n">{{count}}</span></a>{{/cats}}
     </nav>

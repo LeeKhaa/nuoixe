@@ -316,7 +316,7 @@ test('trang /blog kiểu báo: tab chuyên mục, khối nổi bật, xem theo c
     if (!n) { assert.ok(!html.includes(`/blog/chuyen-muc/${key}"`), `${key} không có bài thì không hiện`); continue; }
     assert.match(html, new RegExp(`href="/blog/chuyen-muc/${key}"><span>${label}</span><span class="bl-n">${n}<`), label);
     const cat = read(`/blog/chuyen-muc/${key}/index.html`);
-    assert.match(cat, new RegExp(`<h1 class="bn-h1">${label}</h1>`));
+    assert.match(cat, new RegExp(`<h1 class="bn-h1 visually-hidden">${label}</h1>`));
     assert.match(cat, new RegExp(`href="/blog/chuyen-muc/${key}" aria-current="page"`));
     assert.equal((cat.match(/<article class="bn-item"/g) || []).length, n, `${key}: danh sách đủ bài`);
     // Danh sách bên dưới luôn còn bài hiện (không bị khối nổi bật lấy hết)

@@ -1135,4 +1135,28 @@ a.bn-thumb { text-decoration: none; }
 .bn-topic__all { margin-top: 8px; font-size: 14px; font-weight: 600; color: var(--primary); text-decoration: none; }
 .bn-cats a[aria-current] { color: var(--primary); }
 .bn-top:not(:has(.bn-subs)) { grid-template-columns: minmax(0, 1fr); }
-@media (min-width: 700px) { .bn-top:not(:has(.bn-subs)) .bn-lead { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+/* Mới cập nhật: 2 bài một hàng; bài nổi bật: ảnh nhỏ lại để chữ không bị trống */
+#bl-rows { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-6); }
+#bl-rows .bl-empty { grid-column: 1 / -1; }
+.bn-item { grid-template-columns: 168px minmax(0, 1fr); gap: var(--space-4); padding-block: var(--space-4); align-items: start; }
+.bn-item h3 { font-size: 17px; line-height: 24px; }
+.bn-item .bn-sapo { font-size: 14px; line-height: 21px; -webkit-line-clamp: 2; }
+.bn-lead, .bn-top:not(:has(.bn-subs)) .bn-lead { grid-template-columns: 340px minmax(0, 1fr); }
+@media (max-width: 899px) { #bl-rows { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 699px) {
+  .bn-item { grid-template-columns: minmax(0, 1fr) 112px; }
+  .bn-lead, .bn-top:not(:has(.bn-subs)) .bn-lead { grid-template-columns: minmax(0, 1fr); }
+}
+/* Bài trong "Mới cập nhật": chữ đầu tiêu đề ngang mép trên ảnh, dòng chuyên mục/ngày ngang mép dưới ảnh */
+.bn-item { grid-template-columns: 192px minmax(0, 1fr); align-items: stretch; }
+.bn-item > div { display: flex; flex-direction: column; min-width: 0; }
+.bn-item h3 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.bn-item .bn-meta { margin-top: auto; line-height: 16px; }
+.bn-item .bn-sapo { margin-bottom: 0; }
+@media (max-width: 699px) { .bn-item { grid-template-columns: minmax(0, 1fr) 112px; } }
+/* Khoảng cách tiêu đề – tóm tắt – dòng ngày bằng nhau (đo theo nét chữ). Không dùng text-box vì cắt mất nét chữ dưới khi gập 2 dòng */
+.bn-item > div { justify-content: space-between; }
+.bn-item h3, .bn-item .bn-sapo, .bn-item .bn-meta { margin: 0; text-box: normal; }
+.bn-item h3 { margin-top: var(--bn-t, -5px); }
+.bn-item .bn-meta { margin-bottom: var(--bn-b, -4px); }
+.bn-item .bn-sapo { margin-block: var(--bn-s, 0px); }
