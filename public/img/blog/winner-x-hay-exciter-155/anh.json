@@ -1,0 +1,28 @@
+{
+  "hash": "0d9e73f42afa",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "commons": "File:Honda winner in anthoi phuquoc.jpg",
+      "moTa": "honda winner",
+      "credit": "Ảnh: Phan long hậu · CC BY-SA 4.0 · Wikimedia Commons",
+      "artist": "Phan long hậu",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Honda_winner_in_anthoi_phuquoc.jpg"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "commons": "File:Yamaha Y15ZR V2.jpg",
+      "moTa": "A parked Yamaha Y15ZR V2. Photo taken in Kuala Berang, Terengganu, Malaysia.",
+      "credit": "Ảnh: Jolt737 · CC BY-SA 4.0 · Wikimedia Commons",
+      "artist": "Jolt737",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Yamaha_Y15ZR_V2.jpg"
+    }
+  ]
+}
