@@ -1822,17 +1822,45 @@
    "g": "Thứ tự đúng: xe tải, xe mô tô, xe khách, xe con. Cách suy ra: xe trên đường ưu tiên đi trước, xe trên đường có biển \"Giao nhau với đường ưu tiên\" (tam giác ngược) đi sau. Trong cùng một nhóm, xe đi thẳng hoặc rẽ phải đi trước, xe rẽ trái đi sau.",
    "l": "Điều 27 Luật TTATGTĐB 2024 (nhường đường tại nơi giao nhau)"
   },
+  "488": {
+   "g": "Xe công an đi làm nhiệm vụ khẩn cấp là xe ưu tiên nên đi trước. Xe con đi trên đường ưu tiên nên đi tiếp theo. Xe tải và xe khách ở các hướng có biển báo nhường đường đi sau, xe tải trước rồi đến xe khách. Mẹo xét lần lượt: xe ưu tiên, xe trên đường ưu tiên, rồi đến hướng đi.",
+   "l": "Điều 27 Luật TTATGTĐB 2024"
+  },
+  "489": {
+   "g": "Xe công an đi làm nhiệm vụ khẩn cấp là xe ưu tiên nên đi đầu. Xe tải đi trên đường ưu tiên (có biển hình thoi màu vàng) nên đi tiếp theo. Xe khách và xe con ở đường không ưu tiên phải nhường, trong đó xe khách đi trước, xe con đi cuối.",
+   "l": "Điều 27 Luật TTATGTĐB 2024"
+  },
   "490": {
    "g": "Thứ tự đúng: xe mô tô, xe con, xe tải. Nơi giao nhau không có biển báo và đèn, các đường ngang cấp nên áp dụng: xe có bên phải trống được đi trước, xe rẽ trái phải nhường xe đi thẳng.",
    "l": "Điều 27 Luật TTATGTĐB 2024 (nhường đường tại nơi giao nhau)"
+  },
+  "491": {
+   "g": "Tại nơi giao nhau có biển chỉ dẫn vòng xuyến, xe chuẩn bị đi vào vòng xuyến phải nhường đường cho xe đang đi trong vòng xuyến. Xe tải đang chạy trong vòng xuyến nên xe con phải nhường.",
+   "l": "Điều 27 Luật TTATGTĐB 2024"
   },
   "492": {
    "g": "Phía xe mô tô có biển STOP (dừng lại) nên mô tô bắt buộc phải dừng và nhường đường. Xe con được đi trước.",
    "l": "QCVN 41:2024/BGTVT về báo hiệu đường bộ"
   },
+  "494": {
+   "g": "Khi nhiều xe ưu tiên cùng đi, thứ tự ưu tiên là: xe chữa cháy đi làm nhiệm vụ, rồi xe quân sự, xe công an đi làm nhiệm vụ khẩn cấp, rồi xe cứu thương đi cấp cứu. Vì vậy xe chữa cháy đi trước, xe cứu thương đi sau, xe con thường đi cuối cùng.",
+   "l": "Điều 27 Luật TTATGTĐB 2024"
+  },
   "495": {
    "g": "Xe cứu thương đi làm nhiệm vụ cấp cứu là xe ưu tiên, được đi trước dù xe mô tô đang ở đường ưu tiên. Quyền của xe ưu tiên cao hơn quyền của đường ưu tiên.",
    "l": "Điều 32 Luật TTATGTĐB 2024 (quyền ưu tiên của một số loại xe)"
+  },
+  "496": {
+   "g": "Xe khách đi từ đường có biển báo nhường đường (hình tam giác ngược) nên phải nhường cho các xe trên đường ưu tiên. Xe con và xe tải đi trước, xe khách đi qua nơi giao nhau sau cùng.",
+   "l": "Điều 27 Luật TTATGTĐB 2024"
+  },
+  "497": {
+   "g": "Ở nơi giao nhau này xe con phải nhường đường: xe con đi từ hướng có biển báo nhường đường và xe tải đến từ phía bên phải của xe con. Xe tải được đi trước, xe con đi sau.",
+   "l": "Điều 27 Luật TTATGTĐB 2024"
+  },
+  "498": {
+   "g": "Cả hai đều là xe ưu tiên đang làm nhiệm vụ, nhưng thứ tự ưu tiên xếp xe chữa cháy đi làm nhiệm vụ đứng đầu, trên cả xe công an đi làm nhiệm vụ khẩn cấp. Vì vậy xe chữa cháy được đi trước.",
+   "l": "Điều 27 Luật TTATGTĐB 2024"
   },
   "499": {
    "g": "Đèn xanh dành cho hướng của xe con và xe khách nên hai xe này được đi. Hướng của xe mô tô đang là đèn đỏ, phải dừng.",
@@ -1841,6 +1869,10 @@
   "500": {
    "g": "Đèn tín hiệu đặt theo từng làn. Xe con và xe tải đi theo hướng có mũi tên xanh của làn mình nên đúng. Xe khách và xe mô tô đi vào hướng đang bị đèn đỏ của làn mình.",
    "l": "Điều 12 Luật TTATGTĐB 2024 (chấp hành báo hiệu)"
+  },
+  "502": {
+   "g": "Đèn tín hiệu đang đỏ nên xe phải dừng, không được đi thẳng, rẽ trái hay quay đầu. Riêng đèn mũi tên xanh rẽ phải bổ sung đang sáng nên xe tải chỉ được rẽ phải theo hướng 1.",
+   "l": "Điều 11 Luật TTATGTĐB 2024"
   },
   "503": {
    "g": "Mỗi làn chỉ được đi theo hướng có mũi tên xanh trên đèn của làn đó. Xe khách, xe tải và xe mô tô đều đi sai hướng cho phép nên vi phạm; xe con đi đúng.",
@@ -1862,13 +1894,61 @@
    "g": "Cả ba xe đều đỗ trên hoặc sát phần đường dành cho người đi bộ qua đường. Luật cấm đỗ xe ở vị trí này vì che khuất và cản trở người đi bộ, nên cả ba xe đều vi phạm.",
    "l": "Điều 23 Luật TTATGTĐB 2024 (dừng xe, đỗ xe)"
   },
+  "511": {
+   "g": "Tại lối ra hướng 1 có biển cấm ô tô nên xe không được đi vào hướng 1. Các hướng còn lại (2, 3, 4, 5) không có biển cấm nên xe được đi theo chiều vòng xuyến.",
+   "l": "QCVN 41:2024/BGTVT"
+  },
+  "512": {
+   "g": "Biển đặt trước nơi giao nhau là biển cấm rẽ trái. Biển này chỉ cấm rẽ trái (hướng 3), không cấm quay đầu, nên xe vẫn được đi thẳng, rẽ phải và quay đầu (hướng 4, 1, 2).",
+   "l": "QCVN 41:2024/BGTVT"
+  },
+  "513": {
+   "g": "Biển đặt bên đường là biển cấm ô tô tải vượt (hình xe tải màu đỏ bên cạnh xe con màu đen). Biển này chỉ cấm xe tải vượt, nên xe con và xe khách vượt xe tải ở đây đều đúng quy tắc.",
+   "l": "QCVN 41:2024/BGTVT"
+  },
+  "514": {
+   "g": "Biển tròn nền xanh là biển hướng đi phải theo, chỉ cho phép đi thẳng và rẽ trái. Vì vậy xe chỉ được đi hướng 2 (đi thẳng) và hướng 3 (rẽ trái), không được rẽ phải theo hướng 1.",
+   "l": "QCVN 41:2024/BGTVT"
+  },
+  "515": {
+   "g": "Đoàn xe nối nhau như hình là vi phạm. Theo quy định, xe đang kéo rơ moóc hoặc sơ mi rơ moóc không được kéo theo xe khác, và mỗi xe chỉ được kéo một xe.",
+   "l": "Điều 34 Luật TTATGTĐB 2024"
+  },
+  "516": {
+   "g": "Phía xe khách có biển tròn viền đỏ báo phải nhường đường cho xe cơ giới đi ngược chiều qua đoạn đường hẹp. Phía xe tải có biển vuông nền xanh báo được quyền ưu tiên qua đường hẹp. Vì vậy xe khách phải nhường xe tải đi trước.",
+   "l": "QCVN 41:2024/BGTVT"
+  },
+  "518": {
+   "g": "Xe đầu kéo đang kéo sơ mi rơ moóc thì không được kéo thêm một xe khác phía sau. Trường hợp trong hình là sai quy định về kéo xe.",
+   "l": "Điều 34 Luật TTATGTĐB 2024"
+  },
+  "519": {
+   "g": "Đường hướng 2 có biển cấm ô tô nên xe con không được đi thẳng. Biển hướng đi phải theo rẽ phải có biển phụ hình xe tải chỉ áp dụng cho xe tải, không bắt buộc xe con. Vì vậy xe con được đi hướng 1, 3 và 4.",
+   "l": "QCVN 41:2024/BGTVT"
+  },
   "520": {
    "g": "Thứ tự đúng: xe mô tô cùng xe đạp đi trước, sau đó xe con (A), cuối cùng xe con (B). Nơi giao nhau không có biển và đèn: xe có bên phải trống đi trước, xe rẽ trái đi sau cùng.",
    "l": "Điều 27 Luật TTATGTĐB 2024 (nhường đường tại nơi giao nhau)"
   },
+  "521": {
+   "g": "Biển hướng đi phải theo rẽ phải có biển phụ hình xe tải nên xe tải bắt buộc phải rẽ phải. Đường hướng 2 còn có biển cấm ô tô tải. Vì vậy xe tải chỉ được đi hướng 1.",
+   "l": "QCVN 41:2024/BGTVT"
+  },
+  "522": {
+   "g": "Biển cấm ô tô tải kèm biển phụ chỉ hướng đặt ở đường phía hướng 1, nên xe tải không được rẽ vào hướng 1. Hướng 2 và 3 không có biển cấm nên xe tải được đi.",
+   "l": "QCVN 41:2024/BGTVT"
+  },
+  "524": {
+   "g": "Đường phía hướng 2 có biển cấm ô tô tải, nên xe tải không được đi thẳng vào đó. Các hướng còn lại không bị cấm, nên xe tải được đi tất cả các hướng trừ hướng 2.",
+   "l": "QCVN 41:2024/BGTVT"
+  },
   "525": {
    "g": "Xe mô tô đi trên đường ưu tiên (biển hình thoi vàng). Phía xe con có biển giao nhau với đường ưu tiên (tam giác ngược), nên xe con phải nhường. Mô tô được đi trước.",
    "l": "Điều 27 Luật TTATGTĐB 2024 (nhường đường tại nơi giao nhau)"
+  },
+  "526": {
+   "g": "Biển tròn nền xanh đặt trước nơi giao nhau là biển hướng đi phải theo, chỉ cho phép đi thẳng. Xe con quay đầu tại nơi giao nhau này là không theo hướng biển cho phép nên vi phạm.",
+   "l": "QCVN 41:2024/BGTVT"
   },
   "528": {
    "g": "Cảnh sát giao thông giơ tay thẳng đứng: tất cả các xe ở mọi hướng phải dừng lại trước ngã tư, chỉ xe đã ở trong ngã tư được đi tiếp.",
@@ -1877,6 +1957,34 @@
   "529": {
    "g": "Cảnh sát giao thông dang ngang hai tay: xe ở phía trước và phía sau CSGT phải dừng, xe ở bên trái và bên phải CSGT được đi. Xe mô tô và xe tải đứng ở hai bên tay CSGT nên được đi; xe con đứng phía trước mặt hoặc sau lưng nên phải dừng.",
    "l": "Điều 11 Luật TTATGTĐB 2024 (hiệu lệnh của người điều khiển giao thông)"
+  },
+  "530": {
+   "g": "Xe tải phía trước đang rẽ trái, nên xe con được phép vượt bên phải xe tải để đi thẳng. Luật cho phép vượt bên phải khi xe phía trước đang có tín hiệu rẽ trái hoặc đang rẽ trái.",
+   "l": "Điều 19 Luật TTATGTĐB 2024"
+  },
+  "532": {
+   "g": "Xe tải quay đầu ở nơi có biển cấm quay đầu nên vi phạm. Xe chữa cháy đang đi làm nhiệm vụ là xe ưu tiên, được phép đi vào đường có biển cấm đi ngược chiều, nên không vi phạm.",
+   "l": "Điều 27 Luật TTATGTĐB 2024"
+  },
+  "533": {
+   "g": "Xe khách và xe tải đi trên đường chính (có biển báo giao nhau với đường không ưu tiên) nên được đi trước xe con từ đường nhánh. Theo đáp án, xe tải đi trước, xe khách đi sau, xe con ở đường không ưu tiên đi cuối cùng.",
+   "l": "Điều 27 Luật TTATGTĐB 2024"
+  },
+  "534": {
+   "g": "Xe khách và xe tải cùng đi trên đường chính và hướng đi không cắt nhau nên có thể đi cùng lúc. Xe con đi từ đường nhánh không ưu tiên nên phải nhường, đi sau cùng.",
+   "l": "Điều 27 Luật TTATGTĐB 2024"
+  },
+  "535": {
+   "g": "Đường phía hướng 4 có biển cấm đi ngược chiều nên xe tải không được đi vào hướng 4. Các hướng còn lại không bị cấm, nên xe tải được đi tất cả các hướng trừ hướng 4.",
+   "l": "QCVN 41:2024/BGTVT"
+  },
+  "536": {
+   "g": "Xe công an đi làm nhiệm vụ khẩn cấp là xe ưu tiên nên đi trước. Xe con đi trên đường ưu tiên nên đi tiếp theo. Xe tải và xe khách ở các hướng có biển báo nhường đường đi sau, xe tải trước rồi đến xe khách.",
+   "l": "Điều 27 Luật TTATGTĐB 2024"
+  },
+  "537": {
+   "g": "Biển đặt trước nơi giao nhau là biển cấm rẽ trái. Biển này chỉ cấm rẽ trái (hướng 2), không cấm quay đầu, nên xe tải vẫn được đi hướng 1, 3 và 4.",
+   "l": "QCVN 41:2024/BGTVT"
   },
   "538": {
    "g": "Các xe đều đi theo hướng mà đèn tín hiệu của làn mình đang cho phép, nên tất cả đều chấp hành đúng quy tắc giao thông.",
@@ -1890,21 +1998,61 @@
    "g": "Xe quân sự và xe công an đi làm nhiệm vụ khẩn cấp là xe ưu tiên, nên đi trước xe con và xe mô tô. Theo đáp án, xe quân sự đi trước xe công an, sau cùng là xe con cùng xe mô tô.",
    "l": "Điều 32 Luật TTATGTĐB 2024 (quyền ưu tiên của một số loại xe)"
   },
+  "541": {
+   "g": "Trên đường dốc hẹp, xe đi xuống dốc phải nhường đường cho xe đang lên dốc. Xe A đang xuống dốc nên xe A phải nhường xe B.",
+   "l": "Điều 22 Luật TTATGTĐB 2024"
+  },
   "543": {
    "g": "Biển trên giá long môn quy định loại xe được đi trên từng làn. Xe con (E) và xe mô tô (C) đi vào làn không dành cho loại xe của mình nên vi phạm.",
    "l": "Điều 18 Luật TTATGTĐB 2024 (sử dụng làn đường)"
+  },
+  "545": {
+   "g": "Hướng 3 có biển cấm đi ngược chiều, hướng 4 có biển cấm rẽ phải, nên xe không được đi hai hướng này. Xe chỉ được đi hướng 1 và 2.",
+   "l": "QCVN 41:2024/BGTVT"
+  },
+  "546": {
+   "g": "Xe B đang chuyển sang làn đường của xe A, nên xe B phải nhường đường. Khi chuyển làn, người lái phải bật tín hiệu, quan sát và chỉ chuyển khi không gây cản trở xe đang đi trên làn đó.",
+   "l": "Điều 18 Luật TTATGTĐB 2024"
+  },
+  "547": {
+   "g": "Dù đèn xanh, xe rẽ trái tại nơi giao nhau vẫn phải nhường đường cho xe đi ngược chiều và các xe khác đang đi tới. Vì vậy phải nhường xe buýt và xe tải đi trước rồi mới rẽ trái.",
+   "l": "Điều 27 Luật TTATGTĐB 2024"
   },
   "548": {
    "g": "Biển trên giá long môn quy định loại xe cho từng làn. Xe con (E) và xe mô tô (D) đi sai làn quy định cho loại xe của mình nên vi phạm; các xe còn lại đi đúng làn.",
    "l": "Điều 18 Luật TTATGTĐB 2024 (sử dụng làn đường)"
   },
+  "549": {
+   "g": "Phía trước có biển báo nhường đường (tam giác ngược viền đỏ). Gặp biển này phải nhường đường cho xe trên đường giao nhau, nên xe tải được đi trước, xe của bạn đi sau.",
+   "l": "Điều 27 Luật TTATGTĐB 2024"
+  },
+  "552": {
+   "g": "Muốn vượt xe phía trước, người lái phải báo hiệu bằng đèn hoặc còi, quan sát thấy đủ điều kiện an toàn (không có chướng ngại, không có xe ngược chiều gần, xe trước không vượt xe khác) rồi mới tăng tốc vượt. Chỉ tăng tốc hoặc chỉ đánh lái mà không báo hiệu là sai.",
+   "l": "Điều 19 Luật TTATGTĐB 2024"
+  },
   "553": {
    "g": "Đèn tín hiệu đặt theo từng làn. Làn của xe con và xe tải đang là đèn đỏ nên hai xe này phải dừng lại; xe khách và xe mô tô ở làn có mũi tên xanh được đi.",
    "l": "Điều 12 Luật TTATGTĐB 2024 (chấp hành báo hiệu)"
   },
+  "554": {
+   "g": "Xe A, C, E và xe buýt G đi đúng làn của mình. Xe con B đi đè lên vạch liền màu vàng giữa đường, xe tải D đi vào làn dành riêng cho xe buýt, nên hai xe này vi phạm.",
+   "l": "Điều 18 Luật TTATGTĐB 2024"
+  },
+  "555": {
+   "g": "Xe đang tới gần nơi giao nhau. Luật không cho phép vượt xe tại nơi đường giao nhau, nên phải đi sau xe tải, không được vượt.",
+   "l": "Điều 19 Luật TTATGTĐB 2024"
+  },
   "556": {
    "g": "Phía trước là nơi đường giao nhau (có biển nhường đường và vạch người đi bộ). Không được vượt xe tại nơi đường giao nhau, nên không được vượt xe mô tô.",
    "l": "Điều 19 Luật TTATGTĐB 2024 (vượt xe)"
+  },
+  "557": {
+   "g": "Biển nền xanh viền đỏ có một gạch chéo là biển cấm đỗ xe, chỉ cấm đỗ, vẫn được dừng xe. Vị trí B và C nằm bên phải chiều đi nên được dừng. Vị trí A nằm bên trái chiều đi của đường hai chiều nên không được dừng.",
+   "l": "Điều 23 Luật TTATGTĐB 2024"
+  },
+  "558": {
+   "g": "Biển nền xanh viền đỏ có hai gạch chéo là biển cấm dừng xe và đỗ xe. Trong phạm vi biển này không được dừng hay đỗ ở cả vị trí A và B.",
+   "l": "QCVN 41:2024/BGTVT"
   },
   "559": {
    "g": "Phía trước có biển hướng đi thẳng phải theo, nhưng cả xe ô tô con và xe mô tô đều bật đèn xin rẽ, tức là định rẽ sang hướng không được phép. Vì vậy cả hai xe vi phạm.",
@@ -1918,9 +2066,17 @@
    "g": "Mỗi xe phải đi theo mũi tên xanh trên đèn của làn mình. Xe tải, xe khách và xe mô tô đều đi sai hướng cho phép nên vi phạm; chỉ xe con đi đúng.",
    "l": "Điều 12 Luật TTATGTĐB 2024 (chấp hành báo hiệu)"
   },
+  "564": {
+   "g": "Xe phía trước bị hỏng chiếm làn đường. Muốn đi qua, người lái phải quan sát phía trước và phía sau, khi đủ điều kiện an toàn thì báo hiệu bằng đèn hoặc còi rồi mới cho xe vượt qua. Đánh lái sang trái ngay mà không quan sát và báo hiệu là nguy hiểm.",
+   "l": "Điều 19 Luật TTATGTĐB 2024"
+  },
   "565": {
    "g": "Xe khách và xe mô tô đi đúng hướng mà đèn của làn mình cho phép. Xe tải và xe con đi sai hướng nên vi phạm.",
    "l": "Điều 12 Luật TTATGTĐB 2024 (chấp hành báo hiệu)"
+  },
+  "566": {
+   "g": "Xe con B đi đè lên vạch liền màu vàng giữa đường, xe tải D đi vào làn dành riêng cho xe buýt, nên hai xe này vi phạm. Các xe A, C, E và xe buýt G đi đúng làn.",
+   "l": "Điều 18 Luật TTATGTĐB 2024"
   },
   "567": {
    "g": "Phía xe của bạn có biển giao nhau với đường ưu tiên (tam giác ngược), nên bạn phải nhường và đi sau cùng. Xe mô tô và xe con đi trên đường ưu tiên được đi trước, theo thứ tự mô tô rồi xe con.",
@@ -1930,13 +2086,101 @@
    "g": "Thứ tự đúng: xe con, xe của bạn, xe mô tô. Nơi giao nhau không có biển ưu tiên: nhường xe đến từ bên phải, xe rẽ trái đi sau xe đi thẳng.",
    "l": "Điều 27 Luật TTATGTĐB 2024 (nhường đường tại nơi giao nhau)"
   },
+  "570": {
+   "g": "Xe đang ở làn có vạch mũi tên đi thẳng và rẽ trái, nên khi đèn xanh chỉ được đi thẳng hoặc rẽ trái. Muốn rẽ phải phải đi trên làn có mũi tên rẽ phải từ trước.",
+   "l": "Điều 18 Luật TTATGTĐB 2024"
+  },
+  "571": {
+   "g": "Đèn đỏ đang sáng, chỉ có mũi tên xanh rẽ phải, nhưng xe đang ở làn đi thẳng và rẽ trái. Vì vậy phải dừng trước vạch dừng, chờ đèn xanh rồi đi thẳng hoặc rẽ trái theo làn. Không được chuyển làn sang phải ngay sát nơi giao nhau để rẽ phải.",
+   "l": "Điều 18 Luật TTATGTĐB 2024"
+  },
+  "572": {
+   "g": "Khi rẽ phải, xe phải giảm tốc độ và nhường đường cho xe đạp đang đi thẳng bên phải cùng xe tải đang đi tới. Rẽ phải sau xe tải và xe đạp là đúng. Tăng tốc để rẽ trước dễ gây va chạm.",
+   "l": "Điều 27 Luật TTATGTĐB 2024"
+  },
+  "573": {
+   "g": "Người đi bộ đang sang đường và xe con màu xanh đang đi trước. Người lái phải giảm tốc độ, nhường người đi bộ qua đường và rẽ phải sau xe con màu xanh.",
+   "l": "Điều 27 Luật TTATGTĐB 2024"
+  },
+  "574": {
+   "g": "Phía trước có biển STOP (dừng lại). Gặp biển này xe phải dừng hẳn và nhường đường cho các xe trên đường giao nhau, gồm cả xe đạp và xe khách, rồi mới được đi.",
+   "l": "Điều 27 Luật TTATGTĐB 2024"
+  },
+  "575": {
+   "g": "Biển phía bên phải xe của bạn báo giao nhau với đường không ưu tiên, nghĩa là bạn đang đi trên đường ưu tiên. Xe tải đi từ đường có biển báo nhường đường (tam giác ngược) nên xe tải phải nhường.",
+   "l": "Điều 27 Luật TTATGTĐB 2024"
+  },
+  "576": {
+   "g": "Xe tải đỗ chiếm phần đường bên phải phía trước xe của bạn. Khi tránh nhau, xe đi về phía có chướng ngại vật phải nhường đường cho xe đi ngược chiều, nên xe của bạn phải nhường.",
+   "l": "Điều 22 Luật TTATGTĐB 2024"
+  },
+  "577": {
+   "g": "Gặp đoàn người đi xe đạp có tổ chức, người lái ô tô không được vượt. Phải giảm tốc độ, giữ khoảng cách an toàn và đi sau đoàn."
+  },
+  "578": {
+   "g": "Có xe đang lùi vào nơi đỗ phía trước. Nếu phía sau không có xe xin vượt thì có thể chuyển sang làn bên trái để đi tiếp. Nếu phía sau có xe xin vượt thì giảm tốc độ, ở lại làn của mình và dừng lại khi cần. Vì vậy cả ý 1 và ý 2 đều đúng."
+  },
+  "579": {
+   "g": "Xe phía trước đang lùi ra khỏi nơi đỗ. Người lái phải giảm tốc độ và dừng lại nhường đường, không bấm còi để đi tiếp hay lấn sang nửa đường bên trái."
+  },
+  "580": {
+   "g": "Xe màu xanh đang vượt và đi ngược chiều trên làn của bạn. Cách xử lý an toàn là phanh giảm tốc độ và đi sát lề đường bên phải để tránh va chạm. Không đi sang lề trái vì xe vượt sẽ quay về làn bên phải.",
+   "l": "Điều 22 Luật TTATGTĐB 2024"
+  },
+  "581": {
+   "g": "Xe tải phía trước đã bật tín hiệu xin chuyển làn. Người lái nên phanh giảm tốc độ, chờ xe tải chuyển làn xong rồi mới đi tiếp, không cố vượt khi xe phía trước đang chuyển làn.",
+   "l": "Điều 19 Luật TTATGTĐB 2024"
+  },
   "583": {
    "g": "Xe của bạn đang bật xi-nhan rẽ trái nên phải nhường các xe đi thẳng, rồi mới được rẽ. Thứ tự đúng: xe đạp, xe mô tô, sau cùng là xe của bạn.",
    "l": "Điều 27 Luật TTATGTĐB 2024 (nhường đường tại nơi giao nhau)"
   },
+  "585": {
+   "g": "Phía trước có biển báo nhường đường (tam giác ngược). Xe của bạn phải nhường cho xe con đang đi trên đường giao nhau rồi mới đi tiếp.",
+   "l": "Điều 27 Luật TTATGTĐB 2024"
+  },
+  "586": {
+   "g": "Biển tròn viền đỏ có mũi tên đỏ và mũi tên đen ngược chiều là biển nhường đường cho xe cơ giới đi ngược chiều qua đoạn đường hẹp. Xe của bạn gặp biển này nên phải nhường xe con đi ngược chiều qua gầm cầu trước.",
+   "l": "QCVN 41:2024/BGTVT"
+  },
+  "587": {
+   "g": "Có biển chỉ dẫn và vạch đi bộ qua đường, người đi bộ đang chuẩn bị qua. Người lái phải giảm tốc độ, nhường người đi bộ sang đường trước rồi mới cho xe đi qua vạch."
+  },
+  "588": {
+   "g": "Biển bên phải báo giao nhau với đường không ưu tiên, nghĩa là xe của bạn đang đi trên đường ưu tiên. Xe con từ đường nhánh phải nhường, nên xe của bạn được đi trước.",
+   "l": "Điều 27 Luật TTATGTĐB 2024"
+  },
+  "590": {
+   "g": "Đoạn đường cong hẹp, tầm nhìn bị che khuất. Người lái phải giảm tốc độ và cho xe đi sát phần đường bên phải, không lấn sang phần đường bên trái.",
+   "l": "Điều 17 Luật TTATGTĐB 2024"
+  },
+  "591": {
+   "g": "Đèn xanh nhưng xe của bạn đang rẽ trái (đèn xi nhan trái sáng). Xe rẽ trái phải nhường xe đi ngược chiều đi thẳng, nên xe tải được đi trước.",
+   "l": "Điều 27 Luật TTATGTĐB 2024"
+  },
   "592": {
    "g": "Khi đèn đỏ ở đường ngang nhấp nháy, xe phải dừng cách đường ray một khoảng an toàn. Xe con dừng cách xa (6 m) là đúng. Xe mô tô dừng quá sát đường ray (3 m), dễ bị tàu va quẹt.",
    "l": "Điều 29 Luật TTATGTĐB 2024 (giao nhau với đường sắt)"
+  },
+  "595": {
+   "g": "Xe ngược chiều bật đèn chiếu xa gây chói. Người lái giữ nguyên đèn chiếu gần, giảm tốc độ và đi sau xe phía trước, không bật đèn pha đáp trả hay tăng tốc vượt xe khi đang bị chói mắt.",
+   "l": "Điều 25 Luật TTATGTĐB 2024"
+  },
+  "596": {
+   "g": "Khi rào chắn đường ngang đang dịch chuyển, đèn đỏ bật và có người gác ra hiệu dừng, người lái phải dừng xe trước rào chắn một khoảng cách an toàn, không được cố vượt qua.",
+   "l": "Điều 29 Luật TTATGTĐB 2024"
+  },
+  "597": {
+   "g": "Xe nhập vào đường cao tốc phải đi hết làn tăng tốc, chỉ nhập vào làn chính ở đoạn được phép và phải nhường đường cho xe đang đi trên cao tốc. Xe đỏ cắt ngang để chen vào trước xe đang chạy trên làn chính là sai.",
+   "l": "Điều 30 Luật TTATGTĐB 2024"
+  },
+  "598": {
+   "g": "Xe con màu xanh đang vượt xe tải. Luật không cho phép vượt khi xe phía trước đang vượt xe khác, nên xe màu đỏ không được vượt lúc này.",
+   "l": "Điều 19 Luật TTATGTĐB 2024"
+  },
+  "599": {
+   "g": "Xe màu vàng vượt bên trái xe màu đỏ, đi qua đoạn vạch kẻ đứt (được phép cắt qua) và quay về làn đúng chiều. Vì vậy cách vượt này đúng quy tắc.",
+   "l": "Điều 19 Luật TTATGTĐB 2024"
   },
   "600": {
    "g": "Xe container rẽ phải phải ôm cua rộng, thân xe và rơ moóc quét vào phía trong khúc cua, và tài xế có điểm mù lớn bên phải. Xe con và xe máy phía sau phải giảm tốc độ, chờ container rẽ xong. Vượt bên phải rất dễ bị cuốn vào gầm; vượt bên trái thì lấn làn ngược chiều."
