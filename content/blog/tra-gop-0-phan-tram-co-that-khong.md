@@ -19,7 +19,7 @@ faq:
   - q: "Giá xe khi mua trả góp 0% có cao hơn mua thẳng không?"
     a: "Có nơi bán giá trả góp cao hơn giá mua thẳng. Phần chênh đó cũng là chi phí vay, nên hãy hỏi giá mua thẳng trước rồi mới so."
 anh:
-  - tim: "motorbike dealership showroom Vietnam"
+  - tim: "Honda dealer Vietnam"
     alt: "Cửa hàng bán xe máy"
     cat: center
 ---

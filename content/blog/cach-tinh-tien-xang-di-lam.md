@@ -19,7 +19,7 @@ faq:
   - q: "Giá xăng tăng thì tiền xăng mỗi tháng tăng bao nhiêu?"
     a: "Tiền xăng tỉ lệ thuận với giá xăng: giá xăng tăng bao nhiêu phần trăm thì tiền xăng tăng đúng bấy nhiêu phần trăm, nếu quãng đường và xe không đổi."
 anh:
-  - tim: "motorcycle refueling gas station Vietnam"
+  - tim: "Vietnam petrol station"
     alt: "Đổ xăng xe máy tại cây xăng"
     cat: center
 ---

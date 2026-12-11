@@ -19,7 +19,7 @@ faq:
   - q: "So mức ăn xăng giữa các xe thế nào cho đúng?"
     a: "Chỉ so các xe đo cùng một cách. Trên Cẩm Nang Xe Việt, xe đo theo cách mới (UDC) có ghi chú riêng và đánh dấu * trong bảng."
 anh:
-  - tim: "Honda Winner 150 motorcycle"
+  - tim: "Honda Winner"
     alt: "Xe côn tay Honda Winner"
     cat: center
 ---
