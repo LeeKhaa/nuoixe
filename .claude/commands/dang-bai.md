@@ -90,3 +90,14 @@ Mạng của phiên Claude không vào được Wikimedia Commons, nên việc t
 # Báo cáo cuối
 
 Tin nhắn cuối (ngắn, tiếng Việt): link bài `https://camnangxeviet.com/blog/<slug>`, từ khóa chính và lý do chọn (điểm phổ biến hoặc xu hướng), số PR, ảnh đã dùng, số mới research (nếu có), và 1–3 dòng về kết quả các skill SEO-AEO-GEO (đã sửa gì, việc nào để lại cho sau). Nếu không đăng được: nói rõ vì sao và nhánh/PR đang dở.
+
+## Bài đăng Facebook (để chủ site tự đăng)
+
+Chủ site có trang Facebook **Cẩm Nang Xe Việt** (https://www.facebook.com/camnangxeviet) và tự đăng tay. Khi đăng bài thành công, cuối báo cáo thêm mục **"Bài Facebook (copy dán)"** gồm một khối văn bản sẵn để dán, tiếng Việt, không Markdown (Facebook không hiển thị `**`, `#`):
+
+1. **Câu mở (hook)**: 1 câu chạm đúng điều người đọc đang thắc mắc, ưu tiên một con số hoặc câu hỏi có trong bài (vd "Nuôi một chiếc Vision mỗi tháng hết bao nhiêu tiền?"). Không giật tít, không hứa điều bài không có.
+2. **2–3 dòng nội dung**: ý chính hoặc con số đáng chú ý nhất, lấy đúng từ bản đã build (`dist/blog/<slug>/index.html`), không viết số khác bài.
+3. **Link**: `https://camnangxeviet.com/blog/<slug>` trên một dòng riêng (Facebook tự lấy ảnh `cover.jpg` làm ảnh xem trước).
+4. Tuỳ chọn 2–3 hashtag ngắn, liên quan (vd `#xemay #camnangxeviet`).
+
+Không tự đăng lên Facebook qua connector hay trình duyệt; chỉ soạn sẵn để chủ site dán.

@@ -58,6 +58,17 @@ export function pageTitle(title) {
   return full.length <= TITLE_MAX ? full : title;
 }
 
+// Dữ liệu có cấu trúc Organization dùng chung (trang chủ, bài blog). sameAs = các trang chính thức của site trên mạng xã hội.
+export const ORG_ID = `${site.url}/#organization`;
+export function organizationLd() {
+  const sameAs = [site.facebookUrl].filter(Boolean);
+  return {
+    '@type': 'Organization', '@id': ORG_ID, name: site.name, url: `${site.url}/`,
+    ...(site.contactEmail ? { email: site.contactEmail } : {}),
+    ...(sameAs.length ? { sameAs } : {}),
+  };
+}
+
 // crumbs: [{ name, path }] từ cấp trên xuống trang hiện tại (không gồm Trang chủ).
 // ld: dữ liệu có cấu trúc riêng của trang (Product, FAQPage…). BreadcrumbList tự thêm từ crumbs.
 export function meta({ title, description, path, current, crumbs = [], ld = [], canonical }) {

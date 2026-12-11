@@ -11,6 +11,8 @@ export const site = {
   contactEmail: 'lienhe@camnangxeviet.com',
   // Nơi báo số sai công khai (cần tài khoản GitHub)
   issuesUrl: 'https://github.com/LeeKhaa/nuoixe/issues',
+  // Trang Facebook chính thức: hiện ở chân trang, Giới thiệu, Liên hệ và trong sameAs của dữ liệu Organization. null = ẩn.
+  facebookUrl: 'https://www.facebook.com/camnangxeviet',
   // Mã Cloudflare Web Analytics (dashboard → Analytics & Logs → Web Analytics). null = chưa gắn.
   analyticsToken: '682c25d533764016ae9f6056eb301ff7',
   // Mã xác minh Google Search Console (thẻ HTML, chỉ phần content). null = chưa gắn.
