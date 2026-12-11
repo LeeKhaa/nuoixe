@@ -8,7 +8,8 @@ import fees from '../../data/phi-lan-banh.json' with { type: 'json' };
 import * as xe from '../models/xe.model.js';
 import { formatSo, formatVND, formatTr } from '../models/so.js';
 import { meta, formatDate, organizationLd, ORG_ID } from './shared.js';
-import { ICONS } from './blog.controller.js';
+import { ICONS, hubIcon } from './blog.controller.js';
+import * as cum from '../models/cum.model.js';
 import { site } from '../config.js';
 
 const WEEKDAYS = ['Chủ nhật', 'Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sáu', 'Thứ Bảy'];
@@ -91,6 +92,8 @@ export function home(today = moc.vnToday()) {
       quick: quickBlock(cars),
       fees: feesBlock(),
       posts: blog.all().slice(0, 6).map(blog.card),
+      // Cẩm nang theo chủ đề: link tới các trang trụ cột
+      cumHubs: cum.all().map((h) => ({ href: h.path, label: h.h1 || h.short, lead: h.lead, icon: hubIcon(h.slug) })),
       milestones: moc.list(today).map((m) => ({ ...m, dateText: formatDate(m.date) })),
       tools: [
         { name: 'Trả góp xe máy', short: 'Trả góp', desc: 'Tiền trả mỗi tháng, tổng lãi, lãi thật', href: '/tra-gop-xe-may', icon: ICONS.calc },

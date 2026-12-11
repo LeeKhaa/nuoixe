@@ -11,9 +11,13 @@ import * as legal from './controllers/legal.controller.js';
 import * as blogCtrl from './controllers/blog.controller.js';
 import * as blog from './models/blog.model.js';
 import * as gplx from './controllers/gplx.controller.js';
+import * as cumCtrl from './controllers/cum.controller.js';
+import * as cum from './models/cum.model.js';
 
 export const routes = [
   { path: '/', handler: page.home },
+  // Trang trụ cột của từng cụm chủ đề (content/cum/*.md): gom công cụ + bài blog cùng chủ đề
+  ...cum.pages().map((h) => ({ path: h.path, handler: () => cumCtrl.hub(h.slug) })),
   { path: '/chi-phi-nuoi-xe', handler: chiphi.chiPhi },
   { path: '/tra-gop-xe-may', handler: tragop.traGop },
   { path: '/so-sanh-xe', handler: sosanh.soSanh },
@@ -41,7 +45,6 @@ export const routes = [
   // Mỗi xe đủ dữ liệu một trang /xe/[ma]
   ...xe.withPage().map((m) => ({ path: `/xe/${m.slug}`, handler: () => xeCtrl.detail(m.slug) })),
   { path: '/blog', handler: () => blogCtrl.list() },
-  ...blogCtrl.usedCategories().map((k) => ({ path: blogCtrl.catPath(k), handler: () => blogCtrl.list(k) })),
   // lastmod trong sitemap = ngày sửa bài (updated), để Google/Bing biết bài nào mới đổi
   ...blog.all().map((p) => ({ path: `/blog/${p.slug}`, handler: () => blogCtrl.post(p.slug), lastmod: p.updated.slice(0, 10) })),
   ...blog.drafts().map((p) => ({ path: `/blog/${p.slug}`, handler: () => blogCtrl.post(p.slug), draft: true })),

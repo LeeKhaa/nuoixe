@@ -51,9 +51,10 @@
   <main id="noi-dung">
 {{{body}}}
     {{#toolPosts.length}}<section class="container rp rp--tool" aria-labelledby="rp-tool-h">
-      <div class="rp__h"><h2 id="rp-tool-h">Bài viết liên quan</h2><a href="/blog">Xem tất cả bài viết →</a></div>
+      <div class="rp__h"><h2 id="rp-tool-h">Bài viết liên quan</h2>{{#toolHub}}<a href="{{href}}">{{title}} →</a>{{/toolHub}}{{^toolHub}}<a href="/blog">Xem tất cả bài viết →</a>{{/toolHub}}</div>
       <div class="rp__list">{{#toolPosts}}{{> partials/post-card}}{{/toolPosts}}</div>
     </section>{{/toolPosts.length}}
+    {{^toolPosts.length}}{{#toolHub}}<p class="container rp rp--tool rp--hub">Thuộc chủ đề <a href="{{href}}">{{title}} →</a></p>{{/toolHub}}{{/toolPosts.length}}
   </main>
   {{> partials/footer}}
   {{#site.chatEnabled}}{{^noindex}}{{> partials/chat}}{{/noindex}}{{/site.chatEnabled}}

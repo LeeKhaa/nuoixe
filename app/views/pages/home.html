@@ -74,6 +74,11 @@
     </section>
   </div>
 
+  {{#cumHubs.length}}<section class="rp" aria-labelledby="cam-nang">
+    <div class="rp__h"><h2 class="hm-h2" id="cam-nang">Cẩm nang theo chủ đề</h2></div>
+    <div class="cm-other cm-other--5">{{#cumHubs}}<a href="{{href}}">{{{icon}}}<b>{{label}}</b><span>{{lead}}</span></a>{{/cumHubs}}</div>
+  </section>{{/cumHubs.length}}
+
   {{#posts.length}}<section class="rp rp--home" aria-labelledby="bai-moi">
     <div class="rp__h"><h2 class="hm-h2" id="bai-moi">Bài viết mới</h2><a href="/blog">Xem tất cả bài viết →</a></div>
     <div class="rp__list">{{#posts}}{{> partials/post-card}}{{/posts}}</div>

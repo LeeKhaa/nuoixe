@@ -10,6 +10,8 @@ import FEE from '../../data/le-phi-thi-bang-lai.json' with { type: 'json' };
 import { ruleFor } from '../models/gplx.model.js';
 import { vnToday } from '../models/moc.model.js';
 import { meta, formatDate } from './shared.js';
+import * as blog from '../models/blog.model.js';
+import * as cum from '../models/cum.model.js';
 
 const json = (o) => JSON.stringify(o).replace(/</g, '\\u003c');
 // Mô tả trang ≤ 160 ký tự (Google cắt phần dư), cắt ở ranh giới từ
@@ -118,6 +120,9 @@ function makeKind(K) {
           path: BASE, current: HOME, crumbs: crumbs(),
         }),
         k: k(), r, chapters: CHAPTERS, total, src: src(), extra: moreLinks(),
+        // Cụm "Thi bằng lái": bài blog có `cum: thi-bang-lai` + link sang cẩm nang luật xe
+        hubPosts: blog.all().filter((p) => p.hub.slug === 'thi-bang-lai').map(blog.card),
+        luatHub: cum.bySlug('luat-xe-may') && { href: cum.bySlug('luat-xe-may').path, title: cum.bySlug('luat-xe-may').h1 },
       },
     };
   }

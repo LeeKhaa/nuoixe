@@ -21,7 +21,8 @@ Chưa có `node_modules` thì chạy `npm ci`. Lấy main mới nhất (`git che
 2. Xác định người tìm muốn gì: một con số, một so sánh, cách tính hay lời khuyên chọn xe. Câu trả lời cho ý định đó phải nằm ngay đoạn đầu.
 3. Nếu tìm web được: xem 5–10 kết quả đầu và mục "Mọi người cũng hỏi" để biết **họ hỏi gì và bài khác còn thiếu gì**. Chỉ dùng để chọn ý và câu hỏi FAQ, **không chép nội dung, không lấy số từ web**.
 4. Đọc `content/blog/` để **không viết trùng**. Nếu chủ đề đã có bài, dừng lại và đề xuất góc khác hoặc cập nhật bài cũ.
-5. Chọn `category` (chi-phi | tra-gop | chon-xe), `tool` (/chi-phi-nuoi-xe | /tra-gop-xe-may | /xe) và `cars` (slug có trong `data/xe.json`).
+5. Chọn `category` (chi-phi | tra-gop | chon-xe | kien-thuc | luat-xe), `tool` (một khóa của `TOOLS` trong `app/models/blog.model.js`) và `cars` (slug có trong `data/xe.json`).
+6. **Cụm chủ đề (trang trụ cột)**: bài tự vào cụm theo chuyên mục: chon-xe → `/chon-xe-may`, tra-gop → `/mua-xe-tra-gop`, chi-phi và kien-thuc → `/nuoi-xe-may`, luat-xe → `/luat-xe-may`. Bài về **thi bằng lái** (đề thi, mẹo thi, hạng bằng, học phí) ghi thêm `cum: thi-bang-lai` để vào cụm `/thi-bang-lai-xe-may`. Trong thân bài, link ít nhất 1 lần về trang trụ cột của cụm (vd "xem [cẩm nang chọn xe máy](/chon-xe-may)") và 1–2 bài cùng cụm có liên quan.
 
 Báo ngắn cho người dùng: từ khóa chính, ý định tìm kiếm, dàn ý H2. Rồi viết luôn, không chờ.
 
@@ -78,6 +79,7 @@ date: <bây giờ, giờ Việt Nam, YYYY-MM-DDTHH:mm>
 draft: true
 keyword: "<từ khóa chính>"
 category: chi-phi
+# cum: thi-bang-lai   # chỉ ghi khi muốn vào cụm khác cụm mặc định của chuyên mục
 tool: /chi-phi-nuoi-xe
 cars: [vision, air-blade-160]
 summary: "…"

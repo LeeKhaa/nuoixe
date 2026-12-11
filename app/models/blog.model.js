@@ -4,6 +4,7 @@ import path from 'node:path';
 import { parse as parseYaml } from 'yaml';
 import { Marked } from 'marked';
 import { numbers, fill } from './blog.numbers.js';
+import * as cum from './cum.model.js';
 
 const DIR = new URL('../../content/blog/', import.meta.url);
 const DATE = /^\d{4}-\d{2}-\d{2}(T\d{2}:\d{2})?$/;
@@ -111,6 +112,7 @@ export function guessCategory(text) {
   return 'chi-phi';
 }
 
+export function renderMarkdown(md) { return render(md); }
 function render(md) {
   const toc = [];
   const marked = new Marked({
@@ -139,9 +141,10 @@ export const showDrafts = () => process.env.BLOG_DRAFTS === '1' || String(proces
 let cache, parsed;
 export const all = () => (cache ||= parse().filter((p) => !p.draft));
 // Thẻ bài cho danh sách: tiêu đề, chuyên mục, ngày, mô tả
+// Nhãn và link chuyên mục trên thẻ bài là cụm chủ đề của bài (trang trụ cột), không còn trang chuyên mục riêng.
 export const card = (p) => ({
-  href: `/blog/${p.slug}`, title: p.title, categoryLabel: p.categoryLabel, category: p.category,
-  thumb: p.hero?.src || null, thumbSet: p.hero ? webpSrcset(p.hero.src, p.hero.webp) : '', catHref: `/blog/chuyen-muc/${p.category}`,
+  href: `/blog/${p.slug}`, title: p.title, categoryLabel: p.hub.short, category: p.category,
+  thumb: p.hero?.src || null, thumbSet: p.hero ? webpSrcset(p.hero.src, p.hero.webp) : '', catHref: p.hub.path,
   dateText: p.date.slice(0, 10).split('-').reverse().join('/'), date: p.date.slice(0, 10), description: p.description,
 });
 // Bài liên quan: cùng công cụ trước, rồi cùng chuyên mục; mới nhất trước
@@ -183,6 +186,7 @@ function parse() {
       date: String(front.date),
       updated: String(front.updated || front.date),
       categoryLabel: CATEGORIES[front.category],
+      hub: cum.ofPost(front),
       tool: front.tool ? { href: front.tool, ...TOOLS[front.tool] } : null,
       faq: front.faq || [],
       cars: front.cars || [],
@@ -203,6 +207,7 @@ export function validate(front, file = '') {
   if (!DATE.test(String(front.date || ''))) e.push(`${file}: ngày đăng (date) phải dạng 2026-12-08 hoặc 2026-12-08T09:30`);
   if (front.updated && !DATE.test(String(front.updated))) e.push(`${file}: updated phải dạng YYYY-MM-DD hoặc YYYY-MM-DDTHH:mm`);
   if (!CATEGORIES[front.category]) e.push(`${file}: chuyên mục (category) phải là một trong: ${Object.keys(CATEGORIES).join(', ')}`);
+  if (front.cum && !cum.validCum(front.cum)) e.push(`${file}: cụm chủ đề (cum) "${front.cum}" không có; chọn một trong: ${cum.all().map((h) => h.slug).join(', ')}`);
   if (front.tool && !TOOLS[front.tool]) e.push(`${file}: công cụ liên quan (tool) "${front.tool}" không có`);
   if (front.reviewed && !/^\d{4}-\d{2}-\d{2}$/.test(String(front.reviewed))) e.push(`${file}: reviewed phải dạng YYYY-MM-DD`);
   return e;

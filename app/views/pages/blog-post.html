@@ -4,7 +4,7 @@
     {{#post.draft}}<div class="alert alert--warning" role="note"><p><b>Bản nháp chờ duyệt.</b> Trang này chỉ có ở link xem trước, chưa lên web thật.</p></div>{{/post.draft}}
     <header class="bn-art__head">
       <div class="bn-kicker">
-        <nav class="breadcrumb" aria-label="Đường dẫn"><ol><li><a href="/blog">Blog</a></li><li><a href="{{cat.href}}">{{cat.label}}</a></li></ol></nav>
+        <nav class="breadcrumb" aria-label="Đường dẫn"><ol><li><a href="/">Trang chủ</a></li><li><a href="{{cat.href}}">{{cat.label}}</a></li></ol></nav>
         <time datetime="{{post.updated}}">{{post.dayText}}</time>
       </div>
       <h1 class="bl-art__title">{{post.title}}</h1>
@@ -21,6 +21,14 @@
       <div class="accordion">{{#post.faq}}<details class="accordion__item"><summary>{{q}}</summary><div class="accordion__body"><p>{{a}}</p></div></details>{{/post.faq}}</div>
     </section>
     {{/post.faq.length}}
+
+    {{#hub}}<aside class="bn-hub" aria-labelledby="bn-hub-h">
+      <small>Bài này thuộc cẩm nang</small>
+      <h2 id="bn-hub-h"><a href="{{href}}">{{title}}</a></h2>
+      <p>{{lead}}</p>
+      {{#posts.length}}<ul>{{#posts}}<li><a href="{{href}}">{{title}}</a></li>{{/posts}}</ul>{{/posts.length}}
+      <a href="{{href}}">Xem toàn bộ cẩm nang →</a>
+    </aside>{{/hub}}
 
     <div class="bn-share">
       <span>Cập nhật {{post.updatedText}} · Cẩm Nang Xe Việt</span>

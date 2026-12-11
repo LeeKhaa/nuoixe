@@ -303,26 +303,24 @@ test('bài có khóa số lạ thì build báo lỗi', async () => {
   assert.equal(fill('A {{ a.b }}', { 'a.b': '1' }), 'A 1');
 });
 
-test('trang /blog kiểu báo: tab chuyên mục, khối nổi bật, xem theo chủ đề, trang chuyên mục', async () => {
+test('trang /blog kiểu báo: tab theo cụm chủ đề, khối nổi bật, xem theo chủ đề', async () => {
   const blog = await import('../app/models/blog.model.js');
+  const cum = await import('../app/models/cum.model.js');
   const posts = blog.all();
   const html = read('/blog/index.html');
   assert.match(html, /id="bl-q"/);
   assert.match(html, new RegExp(`href="/blog" aria-current="page"><span>Tất cả bài</span><span class="bl-n">${posts.length}<`));
   assert.match(html, /id="bn-top"/);
   assert.match(html, /Xem theo chủ đề/);
-  for (const [key, label] of Object.entries(blog.CATEGORIES)) {
-    const n = posts.filter((p) => p.category === key).length;
-    if (!n) { assert.ok(!html.includes(`/blog/chuyen-muc/${key}"`), `${key} không có bài thì không hiện`); continue; }
-    assert.match(html, new RegExp(`href="/blog/chuyen-muc/${key}"><span>${label}</span><span class="bl-n">${n}<`), label);
-    const cat = read(`/blog/chuyen-muc/${key}/index.html`);
-    assert.match(cat, new RegExp(`<h1 class="bn-h1 visually-hidden">${label}</h1>`));
-    assert.match(cat, new RegExp(`href="/blog/chuyen-muc/${key}" aria-current="page"`));
-    assert.equal((cat.match(/<article class="bn-item"/g) || []).length, n, `${key}: danh sách đủ bài`);
-    // Danh sách bên dưới luôn còn bài hiện (không bị khối nổi bật lấy hết)
-    const shown = (cat.match(/<article class="bn-item" [^>]*>/g) || []).filter((t) => !t.includes('data-top')).length;
-    assert.ok(n < 2 || shown >= 2, `${key}: còn ${shown} bài trong danh sách`);
+  // Tab là cụm chủ đề, link tới trang trụ cột; trang chuyên mục cũ không còn (chuyển 301 trong _redirects)
+  for (const h of cum.all()) {
+    const n = posts.filter((p) => p.hub.slug === h.slug).length;
+    if (!n) { assert.ok(!html.includes(`href="${h.path}"><span>`), `${h.slug} không có bài thì không có tab`); continue; }
+    assert.match(html, new RegExp(`href="${h.path}"><span>${h.short}</span><span class="bl-n">${n}<`), h.short);
   }
+  assert.ok(!fs.existsSync(new URL('../dist/blog/chuyen-muc', import.meta.url)));
+  const redirects = fs.readFileSync(new URL('../dist/_redirects', import.meta.url), 'utf8');
+  for (const [cat, hub] of Object.entries(cum.CATEGORY_HUB)) assert.match(redirects, new RegExp(`^/blog/chuyen-muc/${cat} /${hub} 301$`, 'm'));
   assert.equal((html.match(/<article class="bn-item"/g) || []).length, posts.length);
   assert.doesNotMatch(html, /phút đọc|\?muc=/);
   assert.match(html, /src="\/js\/blog\.js/);
@@ -331,7 +329,8 @@ test('trang /blog kiểu báo: tab chuyên mục, khối nổi bật, xem theo c
   assert.deepEqual(dates, [...dates].sort().reverse());
   const post = read('/blog/tra-gop-0-phan-tram-co-that-khong/index.html');
   assert.doesNotMatch(post, /AI soạn nháp|Số liệu tính bằng công cụ/);
-  assert.match(post, /class="bn-kicker"[\s\S]*href="\/blog\/chuyen-muc\/tra-gop">Trả góp</);
+  assert.match(post, /class="bn-kicker"[\s\S]*href="\/mua-xe-tra-gop">Mua xe trả góp</);
+  assert.match(post, /class="bn-hub"[\s\S]*href="\/mua-xe-tra-gop"/);
   assert.match(post, /<h1 class="bl-art__title">Trả góp 0% có thật là 0% không\? Cách tính lãi thật</);
   assert.match(post, /class="bn-art__sapo"/);
   assert.match(post, /class="bl-toc"[\s\S]*href="#hoi-dap"/);
@@ -569,4 +568,40 @@ test('trang chủ có Organization với sameAs trỏ trang Facebook, chân tran
   const html = read('/index.html');
   assert.match(html, /"@type":"Organization"[^<]*"sameAs":\["https:\/\/www\.facebook\.com\/camnangxeviet"\]/);
   assert.match(html, /<a href="https:\/\/www\.facebook\.com\/camnangxeviet" rel="noopener me"/);
+});
+
+test('trang trụ cột cụm chủ đề: nội dung, công cụ, mọi bài của cụm, schema, breadcrumb', async () => {
+  const blog = await import('../app/models/blog.model.js');
+  const cum = await import('../app/models/cum.model.js');
+  const routes = new Set((await import('../app/routes.js')).routes.map((r) => r.path));
+  const sitemapXml = read('/sitemap.xml');
+  for (const h of cum.pages()) {
+    const html = read(`${h.path}/index.html`);
+    assert.doesNotMatch(html, /\{\{|\[\[/, `${h.slug}: còn ô số hoặc bảng chưa điền`);
+    assert.match(html, new RegExp(`<h1[^>]*>${h.h1}</h1>`));
+    assert.ok(sitemapXml.includes(`/${h.slug}</loc>`), `${h.slug} có trong sitemap`);
+    // Trang trụ cột có nội dung thật, không chỉ là danh sách link
+    const text = html.replace(/<script[\s\S]*?<\/script>/g, '').match(/<article class="post__body cm-guide">([\s\S]*?)<\/article>/)[1].replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean);
+    assert.ok(text.length >= 300, `${h.slug}: nội dung ${text.length} chữ`);
+    assert.ok(h.hoi.length >= 3, `${h.slug}: có mục Trả lời nhanh`);
+    for (const t of h.tools) { assert.ok(routes.has(t), `${h.slug}: công cụ ${t}`); assert.match(html, new RegExp(`href="${t}"`)); }
+    for (const q of h.hoi) assert.ok(routes.has(q.link), `${h.slug}: link ${q.link}`);
+    for (const p of blog.all().filter((x) => x.hub.slug === h.slug)) assert.match(html, new RegExp(`href="/blog/${p.slug}"`), `${h.slug} link tới bài ${p.slug}`);
+    const ld = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+    const types = ld.map((x) => x['@type']);
+    for (const t of ['CollectionPage', 'BreadcrumbList', 'FAQPage']) assert.ok(types.includes(t), `${h.slug}: ${t}`);
+    // Bài trong cụm: breadcrumb Trang chủ › cụm › bài
+    for (const p of blog.all().filter((x) => x.hub.slug === h.slug)) {
+      const post = read(`/blog/${p.slug}/index.html`);
+      assert.match(post, new RegExp(`"position":2,"name":"${h.short}","item":"https://camnangxeviet.com${h.path}"`));
+    }
+    // Công cụ trong cụm: breadcrumb có cấp cụm và cuối trang link về trụ cột
+    for (const t of h.tools) {
+      const tool = read(`${t}/index.html`);
+      assert.match(tool, new RegExp(`<li><a href="${h.path}">${h.short}</a></li>`), `${t}: breadcrumb có ${h.short}`);
+    }
+  }
+  // Mỗi bài thuộc đúng một cụm
+  for (const p of blog.all()) assert.ok(p.hub, `${p.slug} có cụm`);
+  assert.match(read('/index.html'), /Cẩm nang theo chủ đề/);
 });

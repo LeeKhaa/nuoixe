@@ -1,0 +1,8 @@
+# Chuyển hướng 301 (Cloudflare Workers static assets đọc file này).
+# Trang chuyên mục blog cũ → trang trụ cột của cụm chủ đề (từ 12/2026)
+/blog/chuyen-muc/chi-phi /nuoi-xe-may 301
+/blog/chuyen-muc/kien-thuc /nuoi-xe-may 301
+/blog/chuyen-muc/tra-gop /mua-xe-tra-gop 301
+/blog/chuyen-muc/chon-xe /chon-xe-may 301
+/blog/chuyen-muc/luat-xe /luat-xe-may 301
+/blog/chuyen-muc /blog 301
