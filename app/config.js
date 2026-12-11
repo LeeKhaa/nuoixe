@@ -26,5 +26,11 @@ export const site = {
   adsenseClient: null,
   // Người/đơn vị đứng sau web, hiện ở trang Giới thiệu (Google AdSense và người đọc cần biết ai chịu trách nhiệm). null = ẩn.
   owner: 'CamNangXeViet',
+  // Khóa IndexNow (báo Bing, Yandex, Naver, Seznam... ngay khi trang mới/đổi). File public/<khóa>.txt chứa đúng khóa này.
+  // Action "Báo IndexNow" (indexnow.yml) tự gửi các trang đổi sau mỗi lần deploy. null = tắt.
+  indexNowKey: 'bf6cf1163bf3c1b59c2eeaefbe0022ca',
+  // Mã xác minh Bing Webmaster Tools (thẻ meta msvalidate.01, chỉ phần content). null = chưa gắn
+  // (không cần nếu xác minh Bing bằng cách nhập site từ Google Search Console).
+  bingVerification: null,
   googleVerification: 'KelbmGX_2E4iDV-EyGPRjW86ryfLUATaFq3SFer7c0Y',
 };

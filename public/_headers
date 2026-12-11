@@ -22,3 +22,8 @@
 # Ảnh (hình câu hỏi thi bằng lái…) ít đổi: trình duyệt giữ 30 ngày
 /img/*
   Cache-Control: public, max-age=2592000
+
+# Mã commit bản đang chạy (Action IndexNow đọc để biết deploy xong chưa): không cache, không lập chỉ mục
+/ban-dung.txt
+  Cache-Control: no-cache
+  X-Robots-Tag: noindex
