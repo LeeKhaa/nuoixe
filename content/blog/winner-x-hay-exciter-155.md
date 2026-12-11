@@ -9,8 +9,9 @@ tool: /chi-phi-nuoi-xe
 cars: [winner-x, exciter-155-vva]
 anh:
   - tim: "Honda Winner X"
+    chon: 2
     alt: "Xe côn tay Honda Winner X"
-  - tim: "Yamaha Exciter"
+  - tim: "Yamaha Y16ZR"
     alt: "Xe côn tay Yamaha Exciter"
 summary: "Xét trên khía cạnh kinh tế, {{winner-x.ten}} tốn ít tiền hơn {{exciter-155-vva.ten}} nhờ giá đề xuất từ {{winner-x.gia}} cùng mức ăn xăng thấp hơn là {{winner-x.l100}} lít/100 km."
 faq:
