@@ -560,7 +560,7 @@ test('ảnh chia sẻ link: mọi trang có og:image trỏ tới ảnh có thậ
   assert.equal(og('/gia-lan-banh/vision/index.html'), '/img/og/xe-vision.jpg');
   assert.equal(og('/gia-lan-banh/index.html'), '/img/og/gia-lan-banh.jpg');
   assert.equal(og('/thi-bang-lai-o-to/cau-1/index.html'), '/img/og/thi-bang-lai-o-to.jpg');
-  assert.equal(og('/blog/mua-xe-may-cho-sinh-vien/index.html'), '/img/og/blog.jpg');
+  assert.match(read('/blog/mua-xe-may-cho-sinh-vien/index.html'), /<meta property="og:image" content="https:\/\/camnangxeviet\.com\/img\/blog\/mua-xe-may-cho-sinh-vien\/cover\.jpg">/);
   assert.equal(og('/gioi-thieu/index.html'), '/img/og/trang-chu.jpg');
   assert.match(read('/index.html'), /<meta name="twitter:card" content="summary_large_image">/);
 });

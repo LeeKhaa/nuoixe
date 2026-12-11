@@ -1,0 +1,28 @@
+{
+  "hash": "b3522751d010",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "commons": "File:Honda Vision scooter.jpg",
+      "moTa": "Another one blocks the door.",
+      "credit": "Ảnh: Garry Knight · CC BY 2.0 · Wikimedia Commons",
+      "artist": "Garry Knight",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Honda_Vision_scooter.jpg"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "commons": "File:2021 Honda Lead 125.jpg",
+      "moTa": "2021 Honda Lead 125 in S.P. Hybrid Advance, Khon Kaen, Thailand.",
+      "credit": "Ảnh: Chanokchon · CC BY-SA 4.0 · Wikimedia Commons",
+      "artist": "Chanokchon",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2021_Honda_Lead_125.jpg"
+    }
+  ]
+}
