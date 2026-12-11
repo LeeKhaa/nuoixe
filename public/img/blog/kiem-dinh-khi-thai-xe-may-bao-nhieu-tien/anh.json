@@ -1,5 +1,5 @@
 {
-  "hash": "17acad59ab7f",
+  "hash": "c99a49482fc2",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,23 +11,12 @@
         800,
         1200
       ],
-      "commons": "File:Ho Chi Minh City, Vietnam, Heavy traffic.jpg",
-      "query": "Ho Chi Minh City motorbike traffic",
-      "chon": 1,
-      "ungVien": [
-        "File:Ho Chi Minh City, Vietnam, Heavy traffic.jpg",
-        "File:Ho Chi Minh City, Vietnam, Street traffic.jpg",
-        "File:Lascar Ho Chi Minh City The Capital of Motorbikes (4607948894).jpg",
-        "File:Lascar Ho Chi Minh City - The capital of motorbikes (4607953274).jpg",
-        "File:Mức độ kẹt xe kinh hoàng tại Thành phố Hồ Chí Minh.jpg",
-        "File:Vietnam (3998449040).jpg",
-        "File:Roundabout at Nguyen Hue - Le Loi intersection, Saigon.jpg"
-      ],
-      "moTa": "Ho Chi Minh City, also known as Saigon, the most populous city in Vietnam with a population of 8+ million.",
-      "credit": "Ảnh: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons",
-      "artist": "Vyacheslav Argenberg",
-      "license": "CC BY 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City,_Vietnam,_Heavy_traffic.jpg"
+      "commons": "File:Roundabout at Nguyen Hue - Le Loi intersection, Saigon.jpg",
+      "moTa": "One immediately noticeable difference between Saigon and Hanoi is that the people of Saigon seem to take the traffic laws a bit more seriously than those up north. Granted, it was still chaotic and motorbikes rule the road, but there was just a tad more order present in the way the city operates on ",
+      "credit": "Ảnh: Chelsea Marie Hicks · CC BY 2.0 · Wikimedia Commons",
+      "artist": "Chelsea Marie Hicks",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Roundabout_at_Nguyen_Hue_-_Le_Loi_intersection,_Saigon.jpg"
     },
     {
       "file": "2.jpg",
@@ -38,24 +27,24 @@
         800,
         1200
       ],
-      "commons": "File:Museum Collections Centre - 25 Dollman Street - warehouse - \"Exhaust Pipes\" (7278581202).jpg",
-      "query": "motorcycle exhaust pipe",
+      "commons": "File:Mekanik motor - motorcycle mechanic.jpg",
+      "query": "motorcycle mechanic",
       "chon": 1,
       "ungVien": [
-        "File:Museum Collections Centre - 25 Dollman Street - warehouse - \"Exhaust Pipes\" (7278581202).jpg",
-        "File:1971 Norton 750cc Production Racer @ National Motor Museum, Birdwood - RV90 - 9 January 2025.jpg",
-        "File:Flickr - ronsaunders47 - SUZUKI GT 750. (The Suzuki GT750 was a Japanese water cooled three cylinder two stroke motorcycle made by Suzuki between 1971 and 1977.).jpg",
-        "File:Flickr - ronsaunders47 - HONDA CBX .1000 CC SIX CYLINDER. 1978-82.jpg",
-        "File:Imme R100 right rear view.jpg",
-        "File:Flickr - ronsaunders47 - HONDA CBX .1000 CC SIX CYLINDER. 1978-82 (1).jpg",
-        "File:2000 Honda VFR800Fi.jpg",
-        "File:1987 Ducati F1 Laguna Seca, front left2 (Greenwich 2019).jpg"
+        "File:Mekanik motor - motorcycle mechanic.jpg",
+        "File:Mechanic fixing suspension problems.jpg",
+        "File:Mechanic at work 2.jpg",
+        "File:Local mechanic workshop in Epe Nigeria.jpg",
+        "File:2015-05-01 a mechanic riding motorcycle on street in Tainan.jpg",
+        "File:Mechanic with gadget.jpg",
+        "File:US Army 52574 Spc. Robert J. Algee, a mechanic from Senatobia, Miss., checks for leaks and other deficiencies during a quality assurance and quality check of an MRAP Sept. 30. Algee serves with B Company, 2nd Batt.jpg",
+        "File:Local Mechanic Repairing a Motorcycle Rubber with Traditional Fire.jpg"
       ],
-      "moTa": "I went to the Open Day at the Museum Collections Centre - 25 Dollman Street on the 13th of May 2012. At the Dollman Street Stores they have objects that are not currently on display in the Birmingham Museum & Art Gallery or Think Tank. Some items used to be in the old Museum of Science & Industry on",
-      "credit": "Ảnh: Elliott Brown from Birmingham, United Kingdom · CC BY-SA 2.0 · Wikimedia Commons",
-      "artist": "Elliott Brown from Birmingham, United Kingdom",
-      "license": "CC BY-SA 2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Museum_Collections_Centre_-_25_Dollman_Street_-_warehouse_-_%22Exhaust_Pipes%22_(7278581202).jpg"
+      "moTa": "This is an image of a motorcycle mechanic doing his works in the workshop. It is a free photo for anyone can take it, visit my website Cakap Pomen Motor",
+      "credit": "Ảnh: madmalaysia · CC BY-SA 4.0 · Wikimedia Commons",
+      "artist": "madmalaysia",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mekanik_motor_-_motorcycle_mechanic.jpg"
     }
   ]
 }
