@@ -11,7 +11,8 @@ anh:
   - commons: "File:Woman on motor-scooter in Vietnam.jpg"
     alt: "Cô gái đi xe tay ga cổ màu vàng trên đường phố Việt Nam"
   - commons: "File:Honda Vision 110-002.JPG"
-    alt: "Mô tả tạm, sửa lại sau khi xem ảnh"
+    alt: "Xe tay ga Honda Vision màu trắng đỗ cạnh bãi cỏ"
+    chu_thich: "Honda Vision bản bán ở châu Âu, kiểu dáng khác bản bán ở Việt Nam"
 summary: "Xe máy cho nữ nên chọn xe tay ga nhẹ, yên thấp: {{gear-125-hybrid.ten}} có yên thấp nhất nhóm ({{gear-125-hybrid.yen}}), {{vision.ten}} nhẹ ({{vision.kg}}) và ít tốn xăng ({{vision.xang30}}/tháng khi đi 30 km/ngày), {{janus-125.ten}} rẻ nhất (từ {{janus-125.gia}})."
 faq:
   - q: "Xe máy nào nhẹ nhất cho nữ?"
@@ -60,7 +61,7 @@ Giá đề xuất chưa gồm lệ phí trước bạ, biển số và bảo hi�
 
 [{{vision.ten}}](/xe/vision) nặng **{{vision.kg}}**, yên {{vision.yen}}, ăn {{vision.l100}} lít/100 km. Bình xăng {{vision.binh}} lít, đổ đầy hết khoảng {{vision.day-binh}}. Vision là mẫu tay ga quen thuộc, dễ tìm phụ tùng và tiệm sửa, bán lại cũng dễ.
 
-![Mô tả tạm](anh-2)
+![Xe tay ga Honda Vision màu trắng](anh-2)
 
 ### Ngân sách thấp nhất cho xe tay ga: Yamaha Janus
 
