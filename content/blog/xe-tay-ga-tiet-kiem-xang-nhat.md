@@ -7,6 +7,11 @@ description: "Tìm xe tay ga tiết kiệm xăng nhất hiện nay? So sánh m�
 category: chon-xe
 tool: /chi-phi-nuoi-xe
 cars: [vision, lead-125, air-blade-125, vario-160, janus-125]
+anh:
+  - tim: "Honda Vision scooter"
+    alt: "Xe tay ga Honda Vision"
+  - tim: "Honda Lead scooter"
+    alt: "Xe tay ga Honda Lead"
 summary: "Trong các dòng xe phổ biến hiện nay, {{vision.ten}} là mẫu xe tay ga tiết kiệm xăng nhất với mức công bố {{vision.l100}} lít/100 km, theo sát phía sau là {{janus-125.ten}} với {{janus-125.l100}} lít/100 km."
 faq:
   - q: "Xe tay ga nào tiết kiệm xăng nhất hiện nay trong phân khúc phổ thông?"

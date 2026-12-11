@@ -7,6 +7,9 @@ keyword: "trả trước bao nhiêu khi mua xe trả góp"
 category: tra-gop
 tool: /tra-gop-xe-may
 cars: [air-blade-160, vision]
+anh:
+  - tim: "Honda Air Blade"
+    alt: "Xe tay ga Honda Air Blade"
 summary: "Trả trước càng nhiều thì lãi càng ít: mỗi {{tt.trieu}} trả trước thêm bớt được {{tt.lai-moi-trieu12}} tiền lãi nếu vay 12 tháng, lãi giảm dần 1,5%/tháng. Mức 30% đến {{tt50.pct}} giá xe là hợp lý nếu sau khi trả vẫn còn tiền dự phòng."
 faq:
   - q: "Mua xe trả góp không trả trước được không?"

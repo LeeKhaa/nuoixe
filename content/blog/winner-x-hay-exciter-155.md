@@ -7,6 +7,11 @@ description: "So sánh winner x hay exciter 155 chi tiết về giá bán, mức
 category: chon-xe
 tool: /chi-phi-nuoi-xe
 cars: [winner-x, exciter-155-vva]
+anh:
+  - tim: "Honda Winner X"
+    alt: "Xe côn tay Honda Winner X"
+  - tim: "Yamaha Exciter"
+    alt: "Xe côn tay Yamaha Exciter"
 summary: "Xét trên khía cạnh kinh tế, {{winner-x.ten}} tốn ít tiền hơn {{exciter-155-vva.ten}} nhờ giá đề xuất từ {{winner-x.gia}} cùng mức ăn xăng thấp hơn là {{winner-x.l100}} lít/100 km."
 faq:
   - q: "Winner X hay Exciter 155 tốn ít tiền xăng hơn khi đi lại hàng ngày?"

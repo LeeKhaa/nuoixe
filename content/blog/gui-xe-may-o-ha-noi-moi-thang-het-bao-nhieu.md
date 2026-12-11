@@ -7,6 +7,9 @@ keyword: "gửi xe máy ở Hà Nội mỗi tháng hết bao nhiêu"
 category: chi-phi
 tool: /chi-phi-nuoi-xe
 cars: [vision, wave-alpha-110]
+anh:
+  - tim: "motorbike parking Hanoi"
+    alt: "Bãi gửi xe máy trên hè phố Hà Nội"
 summary: "Gửi xe máy theo tháng tại điểm trông giữ trên lòng đường, hè phố trong Vành đai I Hà Nội là {{sl.gui-xe-thang-hn}}, riêng các phố cần hạn chế xe ở khu lõi là {{sl.gui-xe-thang-hn-loi}}. Cả năm hết {{gx.nam}} đến {{gx.nam-loi}}."
 faq:
   - q: "Giá gửi xe này áp dụng ở bãi chung cư, tòa văn phòng không?"
