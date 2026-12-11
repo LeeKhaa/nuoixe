@@ -9,9 +9,11 @@ tool: /kiem-dinh-khi-thai
 cars: [vision, wave-alpha-110]
 anh:
   - commons: "File:Roundabout at Nguyen Hue - Le Loi intersection, Saigon.jpg"
-    alt: "Mô tả tạm, sửa lại sau khi xem ảnh"
-  - tim: "motorcycle mechanic"
-    alt: "Mô tả tạm, sửa lại sau khi xem ảnh"
+    alt: "Vòng xoay Nguyễn Huệ – Lê Lợi ở TP.HCM với xe máy, taxi và khách sạn Rex bên phải"
+    chu_thich: "TP.HCM cùng Hà Nội là nơi bắt đầu kiểm định khí thải xe máy từ 01/07/2027"
+  - commons: "File:Mekanik motor - motorcycle mechanic.jpg"
+    alt: "Thợ sửa xe ngồi tháo lắp phần động cơ của một chiếc xe máy số trong xưởng"
+    chu_thich: "Bảo dưỡng định kỳ giúp xe dễ đạt chuẩn khí thải (ảnh minh hoạ)"
 summary: "Chưa có giá chính thức: đến ngày tra {{sl.kdkt-gia-han.ngay}}, Bộ Xây dựng mới có dự thảo cho cơ sở đăng kiểm tự định giá nhưng không vượt giá tối đa nhà nước quy định, và Quyết định 13/2026/QĐ-TTg yêu cầu địa phương lo nguồn lực để miễn phí lần kiểm định đầu tiên. Hà Nội, TP.HCM bắt đầu từ 01/07/2027."
 faq:
   - q: "Kiểm định khí thải xe máy lần đầu có mất tiền không?"
@@ -50,7 +52,7 @@ Ngày bắt đầu không có nghĩa mọi xe phải kiểm ngay hôm đó. Đi�
 
 Muốn biết xe của mình phải kiểm từ ngày nào và phải đạt mức nào, nhập nơi đăng ký và năm sản xuất ở [công cụ tra lịch kiểm định khí thải xe máy](/kiem-dinh-khi-thai).
 
-![Mô tả tạm](anh-1)
+![Vòng xoay Nguyễn Huệ – Lê Lợi ở TP.HCM có xe máy và taxi](anh-1)
 
 ## Bao lâu phải kiểm định khí thải một lần?
 
@@ -120,7 +122,7 @@ Xe gắn máy sản xuất năm 2016 chưa có mức riêng trong bảng của q
 
 Xe càng mới thì mức phải đạt càng cao, nhưng xe mới cũng thường đạt dễ hơn vì động cơ và bộ xử lý khí thải còn tốt. Một chiếc [{{vision.ten}}](/xe/vision) mua năm 2020 phải đạt Mức 3; một chiếc [{{wave-alpha-110.ten}}](/xe/wave-alpha-110) đời 2010 chỉ cần Mức 2. Nhóm cần để ý nhất là xe đã chạy nhiều năm mà ít bảo dưỡng, nhất là ở Hà Nội, TP.HCM với mốc Mức 2 từ 01/01/2028.
 
-![Mô tả tạm](anh-2)
+![Thợ sửa xe tháo lắp động cơ xe máy số trong xưởng](anh-2)
 
 ## Nên chuẩn bị gì từ bây giờ?
 
