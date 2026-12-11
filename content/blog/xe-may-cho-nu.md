@@ -1,8 +1,8 @@
 ---
 title: "Xe máy cho nữ: 7 mẫu nhẹ, yên thấp, ít tốn xăng nhất"
 description: "Chọn xe máy cho nữ theo khối lượng, chiều cao yên, giá và tiền xăng: {{gear-125-hybrid.ten}} yên chỉ {{gear-125-hybrid.yen}}, {{vision.ten}} nặng {{vision.kg}}."
-date: 2026-12-11T11:40
-draft: true
+date: 2026-12-11T11:11
+reviewed: 2026-12-11
 keyword: "xe máy cho nữ"
 category: chon-xe
 tool: /so-sanh-xe
