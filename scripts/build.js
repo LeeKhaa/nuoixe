@@ -15,6 +15,7 @@ import { sitemap, robots, adsTxt } from '../app/controllers/seo.controller.js';
 import { rss, aiBrief } from '../app/controllers/blog.controller.js';
 import * as blog from '../app/models/blog.model.js';
 import { checkPost } from '../app/models/blog.check.js';
+import * as adminCtrl from '../app/controllers/admin.controller.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
@@ -55,6 +56,11 @@ export async function build() {
   write(path.join(DIST, 'huong-dan-ai.md'), aiBrief());
   // Mã commit của bản đang chạy: Action IndexNow đọc file này để biết Cloudflare đã deploy xong chưa
   write(path.join(DIST, 'ban-dung.txt'), `${commitSha()}\n`);
+  // Trang quản trị: giao diện + dữ liệu cho trình soạn bài; marked chạy trên trình duyệt để xem trước bài
+  const ad = adminCtrl.page();
+  write(path.join(DIST, 'admin', 'index.html'), render(ad.view, ad.data, 'layouts/admin'));
+  write(path.join(DIST, 'admin', 'meta.json'), JSON.stringify(adminCtrl.meta(paths)));
+  fs.cpSync(path.join(ROOT, 'node_modules/marked/lib/marked.esm.js'), path.join(DIST, 'js/vendor/marked.js'));
   versionAssets();
   return pages.map((p) => p.path || p);
 }

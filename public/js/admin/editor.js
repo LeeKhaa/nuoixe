@@ -1,0 +1,387 @@
+// Trình soạn bài: tiêu đề, nội dung Markdown (thanh công cụ, chèn ô số), thông tin bài, xem trước đúng giao diện blog,
+// kiểm tra theo đúng luật lúc build, lưu nháp / đăng / ẩn, lịch sử và khôi phục bản cũ.
+import { api, meta, esc, when, ago, toast, errorBox, setGuard } from './app.js';
+import {
+  fillSafe, unknownKeys, validate, autoDescription, guessCategory, cleanPasted, render, placeImages, postImages, figure, checkPost, slugify, POST_LIMITS,
+} from '../models/blog.rules.js';
+
+const EMPTY = { title: '', category: '', description: '', summary: '', tool: '', cars: [], faq: [], draft: true, date: '', updated: '', reviewed: '', anh: [], body: '' };
+const vnNow = () => new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 16);
+
+// Kiểm tra như lúc build: errors chặn đăng, notes là gợi ý
+export function check(post, slug, m, { publish }) {
+  const errors = [], notes = [];
+  const all = [post.title, post.description, post.summary, post.body, ...post.faq.flatMap((x) => [x.q, x.a])].join('\n');
+  for (const k of unknownKeys(all, m.numbers)) errors.push(`Ô số {{${k}}} không có. Bấm “Chèn số liệu” để chọn ô có sẵn.`);
+  const f = (s) => fillSafe(s, m.numbers);
+  const front = {
+    title: f(post.title), category: post.category, description: f(post.description), summary: f(post.summary),
+    tool: post.tool || undefined, cars: post.cars, faq: post.faq.map((x) => ({ q: f(x.q), a: f(x.a) })), date: post.date || vnNow(), anh: post.anh,
+  };
+  const body = f(cleanPasted(post.body));
+  if (!front.description) { front.description = autoDescription(body); front.descriptionAuto = true; }
+  if (!front.category) front.category = guessCategory(`${front.title} ${body}`);
+  const vErrors = validate(front, '', { cums: m.cums }).map((x) => x.replace(/^: /, ''));
+  errors.push(...vErrors);
+  const manifest = m.images[slug] || null;
+  const images = postImages(slug || 'moi', front.anh, manifest);
+  const { html, toc } = render(placeImages(body, images));
+  const p = { ...front, html, imagesMissing: front.anh?.length > 0 && !manifest };
+  if (publish && !vErrors.length) errors.push(...checkPost(p, { paths: new Set(m.paths), carSlugs: new Set(m.cars.map((c) => c.slug)) }));
+  if (!post.faq.length) notes.push('Chưa có hỏi đáp (FAQ): Google và trợ lý AI hay lấy phần này.');
+  if (!post.summary.trim()) notes.push('Chưa có “Trả lời ngắn” ở đầu bài.');
+  if (front.description.length < 120) notes.push(`Mô tả trên Google mới ${front.description.length} ký tự, nên 120–160.`);
+  if (!front.anh?.length) notes.push('Bài chưa có ảnh minh hoạ.');
+  if (/\]\((?!https:\/\/|\/|anh-)/.test(post.body)) notes.push('Có link không bắt đầu bằng / hoặc https://');
+  return { errors, notes, html, toc, front, images };
+}
+
+export async function editor(main, slug) {
+  let m, data;
+  try {
+    [m, data] = await Promise.all([meta(), slug ? api(`post?slug=${encodeURIComponent(slug)}`) : { post: { ...EMPTY }, sha: null }]);
+  } catch (e) { main.innerHTML = errorBox(e); return; }
+  const st = { slug, sha: data.sha, post: { ...EMPTY, ...data.post }, saved: '', restoredFrom: null, tab: 'write', busy: false, lastField: null, serverErrors: null };
+  const snapshot = () => JSON.stringify([st.post.title, st.post.category, st.post.description, st.post.summary, st.post.tool, st.post.cars, st.post.faq, st.post.body, st.newSlug]);
+  st.saved = snapshot();
+  const dirty = () => snapshot() !== st.saved;
+  setGuard(dirty);
+  const isNew = () => !st.slug;
+
+  main.innerHTML = `
+  <header class="ad-head ad-head--ed">
+    <div class="ad-head__l">
+      <a class="ad-back" href="#/bai">← Bài viết</a>
+      <h1 id="ed-h"></h1>
+      <span id="ed-status"></span>
+      <span class="ad-muted ad-saved" id="ed-dirty"></span>
+    </div>
+    <div class="ad-head__actions" id="ed-actions"></div>
+  </header>
+  <div class="ad-ed">
+    <div class="ad-ed__main">
+      <div class="ad-card ad-ed__title">
+        <label class="ad-lbl" for="ed-title">Tiêu đề <span class="ad-count" id="c-title"></span></label>
+        <input class="ad-title-input" id="ed-title" type="text" placeholder="Ví dụ: Chi phí nuôi xe máy 1 tháng hết bao nhiêu?" autocomplete="off">
+        <p class="ad-slug" id="ed-slug"></p>
+      </div>
+      <div class="ad-card ad-ed__body">
+        <div class="ad-ed__tabs">
+          <div class="segmented ad-seg" role="tablist">
+            <button class="segmented__item" type="button" role="tab" data-tab="write">Soạn</button>
+            <button class="segmented__item" type="button" role="tab" data-tab="preview">Xem trước</button>
+          </div>
+          <div class="ad-tools" id="ed-tools" role="toolbar" aria-label="Định dạng">
+            <button type="button" data-md="h2" title="Mục lớn (##)">H2</button>
+            <button type="button" data-md="h3" title="Mục nhỏ (###)">H3</button>
+            <span class="ad-tools__sep"></span>
+            <button type="button" data-md="b" title="Chữ đậm (Ctrl+B)"><b>B</b></button>
+            <button type="button" data-md="i" title="Chữ nghiêng (Ctrl+I)"><i>I</i></button>
+            <button type="button" data-md="link" title="Chèn link">Link</button>
+            <span class="ad-tools__sep"></span>
+            <button type="button" data-md="ul" title="Danh sách chấm">• Danh sách</button>
+            <button type="button" data-md="ol" title="Danh sách số">1. Danh sách</button>
+            <button type="button" data-md="table" title="Chèn bảng">Bảng</button>
+            <button type="button" data-md="quote" title="Trích dẫn">Trích</button>
+            <span class="ad-tools__sep"></span>
+            <button type="button" class="ad-tools__num" data-md="num" title="Chèn ô số liệu {{khóa}}">{{ }} Chèn số liệu</button>
+          </div>
+        </div>
+        <textarea class="ad-body-input" id="ed-body" spellcheck="false" placeholder="Viết nội dung bài bằng Markdown. Dùng ## cho mục lớn, ### cho mục nhỏ. Số liệu nên chèn bằng ô {{khóa}} để tự cập nhật."></textarea>
+        <div class="ad-preview" id="ed-preview" hidden></div>
+      </div>
+    </div>
+    <aside class="ad-ed__side">
+      <section class="ad-card ad-check" id="ed-check" aria-live="polite"></section>
+      <section class="ad-card">
+        <h2 class="ad-card__t">Thông tin bài</h2>
+        <label class="ad-lbl" for="ed-cat">Chuyên mục</label>
+        <select class="select" id="ed-cat"><option value="">Tự đoán từ nội dung</option>${Object.entries(m.categories).map(([k, v]) => `<option value="${k}">${esc(v)}</option>`).join('')}</select>
+        <label class="ad-lbl" for="ed-tool">Công cụ dẫn tới</label>
+        <select class="select" id="ed-tool"><option value="">Không có</option>${Object.entries(m.tools).map(([k, v]) => `<option value="${k}">${esc(v)}</option>`).join('')}</select>
+        <label class="ad-lbl" for="ed-car">Xe nhắc tới</label>
+        <div class="ad-cars" id="ed-cars"></div>
+        <input class="ad-input" id="ed-car" list="ed-car-list" placeholder="Gõ tên xe rồi chọn" autocomplete="off">
+        <datalist id="ed-car-list">${m.cars.map((c) => `<option value="${esc(c.name)}"></option>`).join('')}</datalist>
+      </section>
+      <section class="ad-card">
+        <h2 class="ad-card__t">Mô tả trên Google <span class="ad-count" id="c-desc"></span></h2>
+        <textarea class="ad-input ad-ta" id="ed-desc" rows="3" data-field placeholder="Để trống thì lấy đoạn mở đầu bài."></textarea>
+        <h2 class="ad-card__t">Trả lời ngắn</h2>
+        <textarea class="ad-input ad-ta" id="ed-sum" rows="3" data-field placeholder="1–2 câu trả lời thẳng câu hỏi của bài, hiện ở đầu bài."></textarea>
+      </section>
+      <section class="ad-card">
+        <div class="ad-card__row"><h2 class="ad-card__t">Hỏi đáp (FAQ)</h2><button class="btn btn--ghost btn--sm" type="button" id="ed-faq-add">+ Thêm câu</button></div>
+        <div id="ed-faq"></div>
+      </section>
+    </aside>
+  </div>
+  <dialog class="ad-dlg" id="ed-num" aria-labelledby="ed-num-h">
+    <div class="ad-dlg__head"><h2 id="ed-num-h">Chèn ô số liệu</h2><button class="ad-x" type="button" data-close aria-label="Đóng">×</button></div>
+    <p class="ad-muted">Ô số tự cập nhật khi giá xăng, giá xe, phí thay đổi. Bấm một dòng để chèn vào chỗ con trỏ.</p>
+    <div class="ad-dlg__bar">
+      <label class="field__control ad-search"><input class="field__input" id="num-q" type="search" placeholder="Tìm: giá xăng, trả góp, Vision…" aria-label="Tìm ô số"></label>
+      <select class="select ad-select" id="num-car" aria-label="Xe"><option value="">Số chung</option>${m.cars.map((c) => `<option value="${c.slug}">${esc(c.name)}</option>`).join('')}</select>
+    </div>
+    <div class="ad-dlg__list" id="num-list"></div>
+  </dialog>
+  <dialog class="ad-dlg ad-dlg--wide" id="ed-hist" aria-labelledby="ed-hist-h">
+    <div class="ad-dlg__head"><h2 id="ed-hist-h">Lịch sử bài</h2><button class="ad-x" type="button" data-close aria-label="Đóng">×</button></div>
+    <div class="ad-hist"><ol class="ad-hist__list" id="hist-list"></ol><div class="ad-hist__view" id="hist-view"><p class="ad-muted">Chọn một phiên bản để xem.</p></div></div>
+  </dialog>`;
+
+  const $ = (s) => main.querySelector(s);
+  const title = $('#ed-title'), body = $('#ed-body'), desc = $('#ed-desc'), sum = $('#ed-sum'), cat = $('#ed-cat'), tool = $('#ed-tool');
+  // Ô chữ ở cột phải tự cao theo nội dung
+  const grow = (el) => { el.style.height = 'auto'; el.style.height = `${el.scrollHeight + 2}px`; };
+  const growAll = () => main.querySelectorAll('.ad-ta').forEach(grow);
+  main.addEventListener('input', (e) => { if (e.target.classList?.contains('ad-ta')) grow(e.target); });
+  const fillForm = () => {
+    title.value = st.post.title; body.value = st.post.body; desc.value = st.post.description; sum.value = st.post.summary;
+    cat.value = st.post.category || ''; tool.value = st.post.tool || '';
+    drawCars(); drawFaq(); requestAnimationFrame(growAll);
+  };
+
+  // ----- Xe nhắc tới -----
+  const carName = (s) => m.cars.find((c) => c.slug === s)?.name || s;
+  const drawCars = () => {
+    $('#ed-cars').innerHTML = st.post.cars.map((s) => `<span class="ad-tag">${esc(carName(s))}<button type="button" data-rm="${esc(s)}" aria-label="Bỏ ${esc(carName(s))}">×</button></span>`).join('') || '<span class="ad-muted">Chưa chọn xe</span>';
+  };
+  $('#ed-cars').addEventListener('click', (e) => { const s = e.target.dataset.rm; if (s) { st.post.cars = st.post.cars.filter((x) => x !== s); drawCars(); changed(); } });
+  $('#ed-car').addEventListener('change', (e) => {
+    const c = m.cars.find((x) => x.name === e.target.value || x.slug === e.target.value);
+    if (c && !st.post.cars.includes(c.slug)) { st.post.cars = [...st.post.cars, c.slug]; drawCars(); changed(); }
+    e.target.value = '';
+  });
+
+  // ----- Hỏi đáp -----
+  const drawFaq = () => {
+    $('#ed-faq').innerHTML = st.post.faq.map((f, i) => `<div class="ad-faq">
+      <div class="ad-card__row"><span class="ad-faq__n">Câu ${i + 1}</span><button class="ad-x" type="button" data-faq-rm="${i}" aria-label="Xoá câu ${i + 1}">×</button></div>
+      <input class="ad-input" data-faq="${i}" data-k="q" data-field value="${esc(f.q)}" placeholder="Câu hỏi">
+      <textarea class="ad-input ad-ta" data-faq="${i}" data-k="a" data-field rows="3" placeholder="Trả lời">${esc(f.a)}</textarea>
+    </div>`).join('') || '<p class="ad-muted">Chưa có câu nào. Nên có 2–4 câu hỏi người đọc hay tìm.</p>';
+  };
+  $('#ed-faq').addEventListener('input', (e) => { const i = e.target.dataset.faq; if (i != null) { st.post.faq[i][e.target.dataset.k] = e.target.value; changed(); } });
+  $('#ed-faq').addEventListener('click', (e) => { const i = e.target.dataset.faqRm; if (i != null) { st.post.faq.splice(Number(i), 1); drawFaq(); growAll(); changed(); } });
+  $('#ed-faq-add').addEventListener('click', () => { st.post.faq.push({ q: '', a: '' }); drawFaq(); growAll(); changed(); main.querySelector(`[data-faq="${st.post.faq.length - 1}"]`)?.focus(); });
+
+  // ----- Ô nhập chung -----
+  const bind = (el, k) => el.addEventListener('input', () => { st.post[k] = el.value; changed(); });
+  bind(title, 'title'); bind(body, 'body'); bind(desc, 'description'); bind(sum, 'summary');
+  cat.addEventListener('change', () => { st.post.category = cat.value; changed(); });
+  tool.addEventListener('change', () => { st.post.tool = tool.value; changed(); });
+  // Ô đang gõ cuối cùng: nơi chèn ô số
+  main.addEventListener('focusin', (e) => { if (e.target === body || e.target === title || e.target.hasAttribute?.('data-field')) st.lastField = e.target; });
+
+  // ----- Kiểm tra, đầu trang, nút -----
+  let result;
+  let timer;
+  function changed() { clearTimeout(timer); timer = setTimeout(update, 150); drawHead(); }
+  const effSlug = () => st.slug || st.newSlug || slugify(st.post.title || '').slice(0, 80).replace(/-$/, '');
+  function update() {
+    result = check(st.post, effSlug(), m, { publish: true });
+    st.serverErrors = null;
+    drawCheck();
+    if (st.tab === 'preview') drawPreview();
+    drawHead();
+  }
+  function drawCheck() {
+    const errs = st.serverErrors || result.errors;
+    const ok = !errs.length;
+    $('#ed-check').innerHTML = `
+      <h2 class="ad-card__t">Kiểm tra trước khi đăng</h2>
+      ${ok ? '<p class="ad-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Đạt, đăng được.</p>' : `<p class="ad-bad">${errs.length} lỗi cần sửa trước khi đăng:</p><ul class="ad-errs">${errs.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`}
+      ${result.notes.length ? `<p class="ad-note-h">Gợi ý</p><ul class="ad-notes">${result.notes.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}`;
+  }
+  const counter = (el, n, [a, b], opt = '') => { el.textContent = `${n}/${b}${opt}`; el.classList.toggle('is-bad', n > 0 && (n < a || n > b)); };
+  function drawHead() {
+    // Đếm ký tự sau khi điền ô số (đúng độ dài Google thấy)
+    counter($('#c-title'), fillSafe(st.post.title.trim(), m.numbers).length, POST_LIMITS.title);
+    const dl = fillSafe(st.post.description.trim(), m.numbers).length;
+    if (dl) counter($('#c-desc'), dl, POST_LIMITS.description); else { $('#c-desc').textContent = 'tự lấy'; $('#c-desc').classList.remove('is-bad'); }
+    $('#ed-h').textContent = st.post.title.trim() || (isNew() ? 'Bài mới' : st.slug);
+    $('#ed-status').innerHTML = isNew() ? '<span class="badge badge--neutral">Chưa lưu</span>' : st.post.draft ? '<span class="badge badge--warning">Nháp</span>' : '<span class="badge badge--success">Đã đăng</span>';
+    $('#ed-dirty').textContent = dirty() ? (st.restoredFrom ? `Đang dùng bản cũ ${st.restoredFrom.slice(0, 7)}, chưa lưu` : 'Có thay đổi chưa lưu') : '';
+    const s = effSlug();
+    $('#ed-slug').innerHTML = isNew()
+      ? `Đường dẫn: <code>/blog/${esc(s || '…')}</code> <button class="btn btn--ghost btn--sm" type="button" id="ed-slug-edit">Đổi</button>`
+      : `Đường dẫn: <a href="/blog/${esc(st.slug)}" target="_blank" rel="noopener"><code>/blog/${esc(st.slug)}</code></a>${st.post.draft ? ' <span class="ad-muted">(chưa lên web)</span>' : ''}`;
+    $('#ed-slug-edit')?.addEventListener('click', () => {
+      const v = prompt('Đường dẫn bài (chữ thường không dấu, số, gạch ngang):', s);
+      if (v != null) { st.newSlug = slugify(v); drawHead(); }
+    });
+    const pub = !isNew() && !st.post.draft;
+    const blocked = !!(result?.errors.length);
+    $('#ed-actions').innerHTML = `
+      ${isNew() ? '' : '<button class="btn btn--secondary btn--sm" type="button" data-act="history">Lịch sử</button>'}
+      ${pub ? '<button class="btn btn--secondary btn--sm" type="button" data-act="hide">Ẩn bài</button>' : '<button class="btn btn--secondary btn--sm" type="button" data-act="draft">Lưu nháp</button>'}
+      <button class="btn btn--primary btn--sm" type="button" data-act="publish"${blocked ? ' aria-disabled="true" title="Sửa lỗi ở khung Kiểm tra trước"' : ''}>${pub ? 'Cập nhật' : 'Đăng bài'}</button>`;
+  }
+  $('#ed-actions').addEventListener('click', (e) => {
+    const a = e.target.closest('[data-act]')?.dataset.act;
+    if (a === 'history') openHistory();
+    else if (a) save(a);
+  });
+
+  // ----- Lưu -----
+  async function save(action) {
+    if (st.busy) return;
+    if (action === 'publish' && result.errors.length) { toast('Bài còn lỗi, xem khung Kiểm tra bên phải.', 'danger'); return; }
+    if (action === 'draft' && !st.post.title.trim()) { toast('Cần có tiêu đề trước khi lưu.', 'danger'); title.focus(); return; }
+    if (action === 'hide' && !confirm('Ẩn bài này khỏi web? Bài chuyển về nháp, vẫn sửa và đăng lại được.')) return;
+    if (action === 'publish' && (isNew() || st.post.draft) && !confirm('Đăng bài lên web? Web cập nhật sau khoảng 1–2 phút.')) return;
+    st.busy = true;
+    main.querySelectorAll('[data-act]').forEach((b) => b.setAttribute('aria-busy', 'true'));
+    try {
+      const r = await api('post', { method: 'PUT', body: { slug: st.slug, newSlug: st.newSlug, sha: st.sha, action, post: st.post, restoredFrom: st.restoredFrom } });
+      const was = st.slug;
+      st.slug = r.slug; st.sha = r.sha; st.post = { ...EMPTY, ...r.post }; st.restoredFrom = null; st.newSlug = undefined;
+      st.saved = snapshot();
+      toast({ draft: 'Đã lưu nháp.', publish: 'Đã lưu. Web cập nhật sau khoảng 1–2 phút.', hide: 'Đã ẩn bài, bài chuyển về nháp.' }[action], 'success');
+      if (!was) { history.replaceState(null, '', `#/bai/${r.slug}`); }
+      fillForm(); update();
+    } catch (e) {
+      if (e.data?.errors) { st.serverErrors = e.data.errors; drawCheck(); }
+      toast(e.message, 'danger');
+    } finally {
+      st.busy = false;
+      main.querySelectorAll('[data-act]').forEach((b) => b.removeAttribute('aria-busy'));
+    }
+  }
+  main.addEventListener('keydown', (e) => {
+    if ((e.ctrlKey || e.metaKey) && e.key === 's') { e.preventDefault(); save(!isNew() && !st.post.draft ? 'publish' : 'draft'); }
+  });
+
+  // ----- Tab soạn / xem trước -----
+  const setTab = (t) => {
+    st.tab = t;
+    main.querySelectorAll('[data-tab]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.tab === t)));
+    body.hidden = t !== 'write'; $('#ed-tools').hidden = t !== 'write'; $('#ed-preview').hidden = t !== 'preview';
+    if (t === 'preview') drawPreview();
+  };
+  main.querySelectorAll('[data-tab]').forEach((b) => b.addEventListener('click', () => setTab(b.dataset.tab)));
+  function previewHtml(r, p) {
+    const catLabel = m.categories[r.front.category] || '';
+    const hero = r.images?.[0];
+    const t = m.tools[r.front.tool];
+    return `<article class="bl-art ad-art">
+      <header class="bn-art__head">
+        <div class="bn-kicker"><nav class="breadcrumb" aria-label="Đường dẫn"><ol><li><a>Blog</a></li><li><a>${esc(catLabel)}</a></li></ol></nav><time>${esc(when(p.updated || p.date || vnNow()))}</time></div>
+        <h1 class="bl-art__title">${esc(r.front.title || 'Chưa có tiêu đề')}</h1>
+        <p class="bn-art__sapo">${esc(r.front.summary || r.front.description)}</p>
+      </header>
+      ${hero ? figure(hero, { hero: true }) : ''}
+      <div class="post__body">${r.html}</div>
+      ${t ? `<div class="bn-cta"><span><small>Tự tính với số của bạn</small><b>${esc(t)}</b></span><span class="btn btn--primary">Mở công cụ</span></div>` : ''}
+      ${r.front.faq.length ? `<section class="bl-faq"><h2 class="t-h2">Câu hỏi thường gặp</h2><div class="accordion">${r.front.faq.map((f) => `<details class="accordion__item" open><summary>${esc(f.q)}</summary><div class="accordion__body"><p>${esc(f.a)}</p></div></details>`).join('')}</div></section>` : ''}
+    </article>`;
+  }
+  function drawPreview() { $('#ed-preview').innerHTML = previewHtml(result, st.post); $('#ed-preview').querySelectorAll('a').forEach((a) => a.setAttribute('tabindex', '-1')); }
+
+  // ----- Thanh định dạng Markdown -----
+  const wrap = (before, after = before, ph = 'chữ') => {
+    const { selectionStart: a, selectionEnd: b, value: v } = body;
+    const sel = v.slice(a, b) || ph;
+    body.setRangeText(`${before}${sel}${after}`, a, b, 'select');
+    body.setSelectionRange(a + before.length, a + before.length + sel.length);
+  };
+  const lines = (fn) => {
+    const v = body.value;
+    const a = v.lastIndexOf('\n', body.selectionStart - 1) + 1;
+    let b = v.indexOf('\n', body.selectionEnd); if (b < 0) b = v.length;
+    const out = v.slice(a, b).split('\n').map(fn).join('\n');
+    body.setRangeText(out, a, b, 'end');
+  };
+  const block = (text) => {
+    const a = body.selectionStart, v = body.value;
+    const pre = a && v[a - 1] !== '\n' ? '\n\n' : (a > 1 && v[a - 2] !== '\n' ? '\n' : '');
+    body.setRangeText(`${pre}${text}\n`, a, body.selectionEnd, 'end');
+  };
+  const MD = {
+    h2: () => lines((l) => `## ${l.replace(/^#+\s*/, '')}`),
+    h3: () => lines((l) => `### ${l.replace(/^#+\s*/, '')}`),
+    b: () => wrap('**'), i: () => wrap('*'),
+    link: () => {
+      const url = prompt('Link (trang trong web bắt đầu bằng /, ví dụ /chi-phi-nuoi-xe; trang ngoài bắt đầu bằng https://):', '/');
+      if (url) wrap('[', `](${url.trim()})`, 'chữ hiện ra');
+    },
+    ul: () => lines((l) => `- ${l.replace(/^([-*]|\d+\.)\s+/, '')}`),
+    ol: () => { let n = 0; lines((l) => `${++n}. ${l.replace(/^([-*]|\d+\.)\s+/, '')}`); },
+    quote: () => lines((l) => `> ${l.replace(/^>\s?/, '')}`),
+    table: () => block('| Cột 1 | Cột 2 |\n|---|--:|\n| Nội dung | Số |'),
+    num: () => openNumbers(),
+  };
+  $('#ed-tools').addEventListener('click', (e) => {
+    const k = e.target.closest('[data-md]')?.dataset.md;
+    if (!k) return;
+    if (k !== 'num') body.focus();
+    MD[k]();
+    if (k !== 'num') { st.post.body = body.value; changed(); }
+  });
+  body.addEventListener('keydown', (e) => {
+    if ((e.ctrlKey || e.metaKey) && (e.key === 'b' || e.key === 'i')) { e.preventDefault(); MD[e.key](); st.post.body = body.value; changed(); }
+  });
+
+  // ----- Chèn ô số -----
+  const dlg = $('#ed-num');
+  const general = m.groups.flatMap((g) => g.rows.map((r) => ({ ...r, group: g.name })));
+  const drawNums = () => {
+    const q = $('#num-q').value.trim().toLowerCase();
+    const car = $('#num-car').value;
+    const rows = car ? m.carKeys.map(({ k, note }) => ({ key: `${car}.${k}`, note, group: carName(car) })) : general;
+    const fold = (s) => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd').toLowerCase();
+    const list = rows.filter((r) => r.key in m.numbers && (!q || fold(`${r.key} ${r.note} ${r.group}`).includes(fold(q))));
+    let g = '';
+    $('#num-list').innerHTML = list.map((r) => {
+      const head = r.group !== g ? `<p class="ad-dlg__g">${esc((g = r.group))}</p>` : '';
+      return `${head}<button type="button" class="ad-num" data-key="${esc(r.key)}"><code>{{${esc(r.key)}}}</code><span>${esc(r.note)}</span><b>${esc(m.numbers[r.key])}</b></button>`;
+    }).join('') || '<p class="ad-muted">Không có ô số khớp.</p>';
+  };
+  function openNumbers() { drawNums(); dlg.showModal(); $('#num-q').focus(); }
+  $('#num-q').addEventListener('input', drawNums);
+  $('#num-car').addEventListener('change', drawNums);
+  $('#num-list').addEventListener('click', (e) => {
+    const k = e.target.closest('[data-key]')?.dataset.key;
+    if (!k) return;
+    dlg.close();
+    const el = st.lastField || body;
+    el.focus();
+    el.setRangeText(`{{${k}}}`, el.selectionStart, el.selectionEnd, 'end');
+    el.dispatchEvent(new Event('input', { bubbles: true }));
+  });
+  main.querySelectorAll('dialog [data-close]').forEach((b) => b.addEventListener('click', () => b.closest('dialog').close()));
+
+  // ----- Lịch sử, khôi phục -----
+  const hist = $('#ed-hist');
+  async function openHistory() {
+    hist.showModal();
+    $('#hist-list').innerHTML = '<li class="ad-muted">Đang tải…</li>';
+    try {
+      const { versions } = await api(`history?slug=${encodeURIComponent(st.slug)}`);
+      $('#hist-list').innerHTML = versions.map((v, i) => `<li><button type="button" data-ver="${esc(v.sha)}"><b>${esc(v.message)}</b><small>${esc(v.author)} · ${esc(when(v.at))}${i === 0 ? ' · bản hiện tại' : ''}</small></button></li>`).join('');
+    } catch (e) { $('#hist-list').innerHTML = `<li>${errorBox(e)}</li>`; }
+  }
+  $('#hist-list').addEventListener('click', async (e) => {
+    const sha = e.target.closest('[data-ver]')?.dataset.ver;
+    if (!sha) return;
+    $('#hist-list').querySelectorAll('[data-ver]').forEach((b) => b.setAttribute('aria-current', String(b.dataset.ver === sha)));
+    $('#hist-view').innerHTML = '<p class="ad-muted">Đang tải…</p>';
+    try {
+      const v = await api(`post?slug=${encodeURIComponent(st.slug)}&ref=${sha}`);
+      const p = { ...EMPTY, ...v.post };
+      $('#hist-view').innerHTML = `<div class="ad-hist__bar"><span>Bản <code>${sha.slice(0, 7)}</code> · ${esc(ago(p.updated || p.date))}</span><button class="btn btn--primary btn--sm" type="button" data-restore>Khôi phục bản này</button></div><div class="ad-preview">${previewHtml(check(p, st.slug, m, { publish: false }), p)}</div>`;
+      $('#hist-view [data-restore]').addEventListener('click', () => {
+        st.post = { ...st.post, ...p, draft: st.post.draft, date: st.post.date, updated: st.post.updated, reviewed: st.post.reviewed };
+        st.restoredFrom = sha;
+        fillForm(); update(); hist.close();
+        toast('Đã đưa bản cũ vào trình soạn. Bấm Lưu để ghi lại thành bản mới.', 'info');
+      });
+    } catch (err) { $('#hist-view').innerHTML = errorBox(err); }
+  });
+
+  fillForm();
+  setTab('write');
+  update();
+  if (isNew()) title.focus();
+}

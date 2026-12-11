@@ -1,6 +1,7 @@
 // Cấu hình Cloudflare Workers: web tĩnh trong dist (npm run build) + /api/* chạy worker/index.js (trợ lý).
 // Khóa AI KHÔNG ghi ở đây: đặt trong Cloudflare → Worker nuoixe → Settings → Variables and Secrets
-// (GEMINI_API_KEY, GROQ_API_KEY, tùy chọn TURNSTILE_SECRET, GH_TOKEN cho nhắc giờ GitHub).
+// (GEMINI_API_KEY, GROQ_API_KEY, tùy chọn TURNSTILE_SECRET, GH_TOKEN cho nhắc giờ GitHub và trang quản trị).
+// Trang quản trị /admin: ACCESS_TEAM, ACCESS_AUD (Cloudflare Access), tùy chọn ADMIN_EMAILS. Xem worker/admin.js.
 {
   "name": "nuoixe",
   "main": "worker/index.js",
@@ -18,6 +19,8 @@
   // Nhắc giờ GitHub (worker/nhac-gio.js): mỗi 5 phút. Cần secret GH_TOKEN.
   // Gói miễn phí chỉ cho 5 lịch cron trên cả tài khoản: hết chỗ thì bản dựng báo lỗi "limit of 5 cron triggers".
   "triggers": { "crons": ["*/5 * * * *"] },
+  // Giữ các biến đặt trên Cloudflare (vd. ACCESS_TEAM, ACCESS_AUD, ADMIN_EMAILS của trang quản trị) khi deploy
+  "keep_vars": true,
   "vars": {
     "GEMINI_MODEL": "gemini-flash-lite-latest",
     "GROQ_MODEL": "openai/gpt-oss-20b",

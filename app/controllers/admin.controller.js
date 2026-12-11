@@ -1,0 +1,34 @@
+// Trang quản trị /admin: một trang tĩnh (giao diện chạy bằng JS, gọi /api/admin/*) + dữ liệu build cho trình soạn bài.
+// Trang được Cloudflare Access chặn (chỉ email được cấp mới vào), không vào sitemap, có noindex.
+import fs from 'node:fs';
+import { site } from '../config.js';
+import * as blog from '../models/blog.model.js';
+import * as xe from '../models/xe.model.js';
+import { POST_LIMITS } from '../models/blog.rules.js';
+import { soLieu } from './blog.controller.js';
+import * as cum from '../models/cum.model.js';
+import { numbers as allNumbers } from '../models/blog.numbers.js';
+
+export const page = () => ({ view: 'admin/index', data: { site, pageTitle: `Quản trị · ${site.name}` } });
+
+// dist/admin/meta.json: ô số (khóa → số đang dùng), xe, đường dẫn có trên web, ảnh đã tải.
+// Trình soạn và API dùng file này để kiểm tra bài giống hệt lúc build.
+export function meta(paths) {
+  const sl = soLieu().data;
+  const numbers = allNumbers();
+  const groups = sl.groups.map((g) => ({ name: g.name, rows: g.rows.map((r) => ({ key: r.key, note: r.note })) }));
+  const slugs = fs.readdirSync(new URL('../../content/blog/', import.meta.url)).filter((f) => f.endsWith('.md')).map((f) => f.replace(/\.md$/, ''));
+  return {
+    builtAt: new Date().toISOString(),
+    numbers,
+    groups,
+    carKeys: sl.carKeys,
+    cars: xe.withPage().map((c) => ({ slug: c.slug, name: c.fullName })),
+    categories: blog.CATEGORIES,
+    cums: cum.all().map((h) => h.slug),
+    tools: Object.fromEntries(Object.entries(blog.TOOLS).map(([k, v]) => [k, v.title])),
+    limits: POST_LIMITS,
+    paths: [...paths].sort(),
+    images: Object.fromEntries(slugs.map((s) => [s, blog.imageManifest(s)]).filter(([, m]) => m)),
+  };
+}

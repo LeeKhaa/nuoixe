@@ -14,7 +14,7 @@ export function sitemap(pages) {
 }
 
 export function robots() {
-  return `User-agent: *\nAllow: /\n\nSitemap: ${site.url}/sitemap.xml\n`;
+  return `User-agent: *\nAllow: /\nDisallow: /admin\n\nSitemap: ${site.url}/sitemap.xml\n`;
 }
 
 // ads.txt cho Google AdSense: chỉ tạo khi đã có mã nhà xuất bản (ca-pub-… → pub-…)

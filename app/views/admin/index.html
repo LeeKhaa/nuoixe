@@ -1,0 +1,23 @@
+<div class="ad-shell">
+  <aside class="ad-side" aria-label="Menu quản trị">
+    <a class="ad-brand" href="#/">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 12l4-4M7 15h10"/></svg>
+      <span><b>{{site.name}}</b><small>Quản trị</small></span>
+    </a>
+    <nav class="ad-nav">
+      <a href="#/" data-nav="overview"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13h6V4H4zM14 20h6V11h-6zM4 20h6v-4H4zM14 4v4h6V4z"/></svg>Tổng quan</a>
+      <a href="#/bai" data-nav="posts"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h7M9 8h3"/></svg>Bài viết</a>
+    </nav>
+    <a class="btn btn--primary ad-new" href="#/bai/moi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Viết bài mới</a>
+    <div class="ad-side__foot">
+      <a href="/" target="_blank" rel="noopener">Xem web ↗</a>
+      <span class="ad-user" id="ad-user"></span>
+      <a href="/cdn-cgi/access/logout">Đăng xuất</a>
+    </div>
+  </aside>
+  <main class="ad-main" id="ad-main" tabindex="-1">
+    <p class="ad-loading">Đang tải…</p>
+  </main>
+</div>
+<div class="ad-toast" id="ad-toast" role="status" aria-live="polite"></div>
+<noscript><p class="ad-loading">Trang quản trị cần bật JavaScript.</p></noscript>

@@ -1,0 +1,85 @@
+// Trang quản trị: khung, điều hướng (#/…), gọi API. Màn hình nằm ở overview.js, posts.js, editor.js.
+import { overview } from './overview.js';
+import { postList } from './posts.js';
+import { editor } from './editor.js';
+
+export const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+
+export async function api(path, { method = 'GET', body } = {}) {
+  let r;
+  try {
+    r = await fetch(`/api/admin/${path}`, {
+      method, credentials: 'same-origin',
+      headers: body ? { 'content-type': 'application/json', 'x-admin': '1' } : {},
+      body: body ? JSON.stringify(body) : undefined,
+    });
+  } catch {
+    // Hết phiên Cloudflare Access: yêu cầu bị chuyển sang trang đăng nhập (khác tên miền) nên fetch lỗi
+    throw Object.assign(new Error('Mất kết nối hoặc phiên đăng nhập đã hết. Tải lại trang để đăng nhập lại.'), { status: 0 });
+  }
+  const data = await r.json().catch(() => ({ error: `Máy chủ trả lỗi ${r.status}.` }));
+  if (!r.ok) throw Object.assign(new Error(data.error || `Lỗi ${r.status}`), { status: r.status, data });
+  return data;
+}
+
+let metaP;
+export const meta = () => (metaP ||= fetch('/admin/meta.json').then((r) => r.json()));
+
+// Thời gian: "11/12 09:30" và "5 phút trước"
+export function when(iso) {
+  if (!iso) return '';
+  const d = new Date(/T\d\d:\d\d$/.test(iso) ? `${iso}:00+07:00` : iso);
+  if (Number.isNaN(d.getTime())) return iso;
+  const p = (n) => String(n).padStart(2, '0');
+  const vn = new Date(d.getTime() + 7 * 3600e3);
+  return `${p(vn.getUTCDate())}/${p(vn.getUTCMonth() + 1)}/${vn.getUTCFullYear()} ${p(vn.getUTCHours())}:${p(vn.getUTCMinutes())}`;
+}
+export function ago(iso) {
+  const t = Date.parse(iso);
+  if (!t) return '';
+  const s = Math.round((Date.now() - t) / 1000);
+  if (s < 60) return 'vừa xong';
+  if (s < 3600) return `${Math.floor(s / 60)} phút trước`;
+  if (s < 86400) return `${Math.floor(s / 3600)} giờ trước`;
+  if (s < 30 * 86400) return `${Math.floor(s / 86400)} ngày trước`;
+  return when(iso).slice(0, 10);
+}
+
+let toastTimer;
+export function toast(msg, kind = 'info') {
+  const el = document.getElementById('ad-toast');
+  el.className = `ad-toast is-on ad-toast--${kind}`;
+  el.textContent = msg;
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { el.className = 'ad-toast'; }, kind === 'danger' ? 8000 : 4000);
+}
+
+export function errorBox(e) {
+  return `<div class="alert alert--danger" role="alert"><p><b>Không tải được.</b> ${esc(e.message)}</p></div>`;
+}
+
+// Chặn rời trang khi còn thay đổi chưa lưu
+let guard = null;
+export const setGuard = (fn) => { guard = fn; };
+window.addEventListener('beforeunload', (ev) => { if (guard?.()) { ev.preventDefault(); ev.returnValue = ''; } });
+
+const main = document.getElementById('ad-main');
+let current = location.hash;
+async function route() {
+  if (guard?.() && !confirm('Bài đang sửa chưa lưu. Rời trang và bỏ thay đổi?')) { history.replaceState(null, '', current); return; }
+  guard = null;
+  current = location.hash;
+  const [h, qs] = location.hash.replace(/^#\/?/, '').split('?');
+  const [a, b] = h.split('/');
+  document.querySelectorAll('[data-nav]').forEach((n) => n.removeAttribute('aria-current'));
+  const nav = (k) => document.querySelector(`[data-nav="${k}"]`)?.setAttribute('aria-current', 'page');
+  main.innerHTML = '<p class="ad-loading">Đang tải…</p>';
+  if (a === 'bai' && b) { nav('posts'); await editor(main, b === 'moi' ? null : decodeURIComponent(b)); }
+  else if (a === 'bai') { nav('posts'); await postList(main, new URLSearchParams(qs || '')); }
+  else { nav('overview'); await overview(main); }
+  main.focus({ preventScroll: true });
+}
+window.addEventListener('hashchange', route);
+
+api('me').then((me) => { document.getElementById('ad-user').textContent = me.email; }).catch(() => {});
+route();

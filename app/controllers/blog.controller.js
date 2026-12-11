@@ -195,7 +195,7 @@ export function soLieu() {
 }
 
 // File hướng dẫn cho AI viết bài: /huong-dan-ai.md, tạo lại mỗi lần build nên danh sách xe, ô số, bài đã có luôn mới.
-// Người viết tải file này lên ChatGPT/Gemini…, AI trả bài đúng khuôn, dán vào Pages CMS.
+// Người viết tải file này lên ChatGPT/Gemini…, AI trả bài đúng khuôn, dán vào trang quản trị.
 export const AI_LINKS = {
   '/chi-phi-nuoi-xe': 'tính chi phí nuôi xe mỗi tháng (xăng, nhớt, gửi xe), so tối đa 4 xe',
   '/tra-gop-xe-may': 'tính trả góp, so tối đa 3 gói, ra lãi suất thật',

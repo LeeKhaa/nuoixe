@@ -630,3 +630,21 @@ test('SEO kỹ thuật: title trang câu hỏi thi và giá lăn bánh ≤ 60 k�
     if (/^\/gia-lan-banh\//.test(u)) assert.ok([...pg.description].length <= 160, `${u}: "${pg.description}"`);
   }
 });
+
+// ---------- Trang quản trị /admin ----------
+test('trang quản trị: noindex, không vào sitemap, robots chặn, có dữ liệu cho trình soạn bài', () => {
+  const html = read('/admin/index.html');
+  assert.match(html, /<meta name="robots" content="noindex, nofollow">/);
+  assert.match(html, /src="\/js\/admin\/app\.js\?v=/);
+  assert.match(html, /"marked": "\/js\/vendor\/marked\.js"/);
+  assert.ok(fs.existsSync(new URL('../dist/js/vendor/marked.js', import.meta.url)));
+  assert.doesNotMatch(read('/sitemap.xml'), /\/admin/);
+  assert.match(read('/robots.txt'), /^Disallow: \/admin$/m);
+  const m = JSON.parse(read('/admin/meta.json'));
+  assert.equal(m.numbers['xang.gia'], formatVND(PRICE));
+  assert.ok(m.paths.includes('/chi-phi-nuoi-xe') && m.paths.includes('/blog'));
+  assert.ok(m.cars.some((c) => c.slug === 'vision'));
+  assert.deepEqual(Object.keys(m.categories), ['chi-phi', 'tra-gop', 'chon-xe', 'kien-thuc', 'luat-xe']);
+  // Model luật bài chạy được trên trình duyệt (không dùng node:)
+  assert.doesNotMatch(read('/js/models/blog.rules.js'), /from 'node:/);
+});

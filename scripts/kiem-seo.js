@@ -99,7 +99,8 @@ export function audit(dist = path.join(ROOT, 'dist')) {
   const issues = [];
   const add = (level, code, msg, url, detail) => issues.push({ level, code, msg, url, detail });
 
-  const files = walk(dist).filter((f) => f.endsWith('.html'));
+  // Trang quản trị (/admin) là ứng dụng riêng sau đăng nhập, chặn trong robots.txt: không rà SEO
+  const files = walk(dist).filter((f) => f.endsWith('.html') && !f.startsWith(path.join(dist, 'admin') + path.sep));
   const pages = new Map();
   for (const f of files) {
     const url = fileToUrl(dist, f);

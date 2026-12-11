@@ -3,6 +3,7 @@
 import { parse as parseYaml } from 'yaml';
 import { numbers, fill } from './blog.numbers.js';
 import { validate, slugify, TOOLS } from './blog.model.js';
+import { checkPost as rulesCheckPost } from './blog.rules.js';
 import * as xe from './xe.model.js';
 import * as cum from './cum.model.js';
 
@@ -115,26 +116,6 @@ export function checkDraft(raw, { keyword = '', existing = [], nums = numbers(),
   return e;
 }
 
-// Kiểm tra bài đã đăng (người viết qua trang soạn bài): chạy mỗi lần build, sai thì build dừng, bài không lên web.
-// Nhẹ hơn checkDraft: cho phép gõ số tay và link ra ngoài (https://), nhưng link nội bộ phải trỏ tới trang có thật.
-export const POST_LIMITS = { title: [20, 70], description: [80, 170] };
-export function checkPost(post, { paths, carSlugs = new Set(xe.all().map((c) => c.slug)) }) {
-  const e = [];
-  const [tMin, tMax] = POST_LIMITS.title, [dMin, dMax] = POST_LIMITS.description;
-  const title = String(post.title || ''), desc = String(post.description || '');
-  if (title.length < tMin || title.length > tMax) e.push(`Tiêu đề dài ${title.length} ký tự, cần từ ${tMin} đến ${tMax} ký tự để Google hiện đủ.`);
-  if (post.descriptionAuto) { if (desc.length < dMin) e.push(`Đoạn mở đầu bài mới có ${desc.length} ký tự, cần ít nhất ${dMin} ký tự (dùng làm mô tả trên Google). Viết thêm 1–2 câu trước tiêu đề mục đầu tiên.`); }
-  else if (desc.length < dMin || desc.length > dMax) e.push(`Mô tả dài ${desc.length} ký tự, cần từ ${dMin} đến ${dMax} ký tự.`);
-  if (/<h1[ >]/.test(post.html)) e.push('Trong bài không dùng tiêu đề cấp 1 (#). Dùng ## cho mục lớn, ### cho mục nhỏ.');
-  if (!/<h2[ >]/.test(post.html)) e.push('Bài cần ít nhất 1 mục lớn (dòng bắt đầu bằng ##).');
-  if (post.imagesMissing) e.push('Bài có ảnh (anh:) nhưng chưa tải ảnh: chạy workflow "Ảnh bài viết" cho bài này rồi build lại.');
-  if (/CẦN KIỂM TRA/i.test(`${title} ${post.html}`)) e.push('Bài còn chữ [CẦN KIỂM TRA]: kiểm tra số đó (hoặc thay bằng ô số ở /bang-so-lieu) rồi xoá chữ này.');
-  for (const c of post.cars || []) if (!carSlugs.has(c)) e.push(`Xe liên quan "${c}" không có trong danh sách xe.`);
-  for (const [, h] of String(post.html).matchAll(/<a href="([^"]+)"/g)) {
-    if (/^https:\/\//.test(h)) continue;
-    if (!h.startsWith('/')) { e.push(`Link "${h}" không hợp lệ: link trong web bắt đầu bằng /, link ra ngoài bắt đầu bằng https://`); continue; }
-    const p = h.split(/[?#]/)[0].replace(/\/$/, '') || '/';
-    if (!paths.has(p)) e.push(`Link "${h}" trỏ tới trang không có trên web.`);
-  }
-  return e;
-}
+// Kiểm tra bài đã đăng: luật nằm ở blog.rules.js (dùng chung với trang quản trị), mặc định lấy danh sách xe của site.
+export { POST_LIMITS } from './blog.rules.js';
+export const checkPost = (post, { paths, carSlugs = new Set(xe.all().map((c) => c.slug)) }) => rulesCheckPost(post, { paths, carSlugs });

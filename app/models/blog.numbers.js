@@ -200,12 +200,7 @@ export function numbers() {
 }
 
 // Thay {{khóa}} bằng số; khóa lạ → lỗi (để build hỏng thay vì đăng bài thiếu số).
-export function fill(text, nums, file = '') {
-  return text.replace(/\{\{\s*([\w.-]+)\s*\}\}/g, (_, k) => {
-    if (!(k in nums)) throw new Error(`${file}: không có ô số "{{${k}}}". Xem các ô có sẵn ở trang /bang-so-lieu.`);
-    return nums[k];
-  });
-}
+export { fill } from './blog.rules.js';
 
 // Giải nghĩa khóa số để đưa cho AI viết nháp (AI chỉ được ghi {{khóa}}, không tự viết số).
 export const CAR_KEYS = {
