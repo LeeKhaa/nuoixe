@@ -1,0 +1,62 @@
+{
+  "hash": "6bea0a77298c",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "commons": "File:Vietnam 08 - 72 - Saigon traffic (3171362682).jpg",
+      "query": "Vietnam traffic sign",
+      "chon": 1,
+      "ungVien": [
+        "File:Vietnam 08 - 72 - Saigon traffic (3171362682).jpg",
+        "File:MD 24 Vietnam Veterans Memorial Highway sign, May 2023.jpg",
+        "File:2019-05-21 12 52 30 Sign for U.S. Route 1 Business (Baltimore Pike) on a traffic light at Maryland State Route 24 (Vietnam Veterans Memorial Highway) in Bel Air, Harford County, Maryland.jpg",
+        "File:Kim Ma motorbike traffic HN.jpg",
+        "File:Road sign, Hải Vân Pass, Vietnam (6944549862).jpg",
+        "File:Road sign, Hải Vân Pass, Vietnam (6944548894).jpg",
+        "File:2019-05-21 12 52 32 Sign for U.S. Route 1 Business (Baltimore Pike) on a traffic light at Maryland State Route 24 (Vietnam Veterans Memorial Highway) in Bel Air, Harford County, Maryland.jpg",
+        "File:Trafikpolicano en Hanojo 2.jpg"
+      ],
+      "moTa": "Yes, this is the sidewalk that everyone is skirting down, the street being too packed. Ah, the crazy traffic of Saigon. Definitely more crowded and chaotic than Hanoi, I've never seen so many 2-wheelers packed into streets (and sidewalks!) like here.",
+      "credit": "Ảnh: McKay Savage from London, UK · CC BY 2.0 · Wikimedia Commons",
+      "artist": "McKay Savage from London, UK",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Vietnam_08_-_72_-_Saigon_traffic_(3171362682).jpg"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "commons": "File:Trường Chinh Street, Hanoi 005.jpg",
+      "query": "Hanoi street signs",
+      "chon": 1,
+      "ungVien": [
+        "File:Trường Chinh Street, Hanoi 005.jpg",
+        "File:Đông Tác Street, Hanoi 01.jpg",
+        "File:Lê Lai street sign, Hanoi (2018).jpg",
+        "File:Quốc Tử Giám Street, Hanoi 02.jpg",
+        "File:Huỳnh Thúc Kháng Street, Hanoi 23-Jun-22 007.jpg",
+        "File:Hoàng Tích Trí Street, Hanoi 01.jpg",
+        "File:MAERSK HANOI Container Ship (Port Koper SIKOP, 2023).jpg",
+        "File:Nguyễn Đình Chiểu Street, Hanoi 2022-10-02 15.jpg"
+      ],
+      "moTa": "Trường Chinh Street, Hanoi",
+      "credit": "Ảnh: Ltn12345 · CC BY-SA 4.0 · Wikimedia Commons",
+      "artist": "Ltn12345",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tr%C6%B0%E1%BB%9Dng_Chinh_Street,_Hanoi_005.jpg"
+    }
+  ]
+}
