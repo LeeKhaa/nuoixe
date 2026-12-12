@@ -60,7 +60,23 @@ export function giaXang(today = vnToday()) {
           delta: p ? (i.price === p.price ? 'không đổi' : `${i.price < p.price ? '▼' : '▲'} ${formatVND(Math.abs(i.price - p.price))}`) : '–', down: p && i.price < p.price, up: p && i.price > p.price };
       }),
       since: formatDate(items.at(-1).effective.slice(0, 10)),
+      ...fuelTables(x.price),
     },
+  };
+}
+
+// Bảng tính từ giá kỳ này: đổ N nghìn được bao nhiêu lít; đổ đầy bình từng xe hết bao nhiêu (dung tích bình theo hãng).
+const AMOUNTS = [20000, 30000, 50000, 100000];
+const POPULAR = ['vision', 'wave-alpha-110'];
+export function fuelTables(price, models = onSale()) {
+  const lit = (v) => (Math.round((v / price) * 100) / 100).toLocaleString('vi-VN');
+  const pop = POPULAR.map((s) => models.find((m) => m.slug === s)).filter((m) => m?.fuel?.l100);
+  const km = (v, m) => Math.round(((v / price) / m.fuel.l100) * 100);
+  return {
+    popular: pop.map((m) => ({ name: m.fullName })),
+    byAmount: AMOUNTS.map((v) => ({ money: formatVND(v), lit: lit(v), km: pop.map((m) => ({ v: km(v, m) })) })),
+    fullTank: models.filter((m) => m.tank).sort((a, b) => a.tank - b.tank || a.fullName.localeCompare(b.fullName, 'vi'))
+      .map((m) => ({ slug: m.slug, name: m.fullName, tank: m.tank.toLocaleString('vi-VN'), money: formatVND(Math.round((m.tank * price) / 100) * 100) })),
   };
 }
 

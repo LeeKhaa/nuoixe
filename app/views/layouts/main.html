@@ -7,7 +7,8 @@
   <title>{{pageTitle}}</title>
   <meta name="description" content="{{description}}">
   {{#noindex}}<meta name="robots" content="noindex">{{/noindex}}
-  {{^noindex}}<link rel="canonical" href="{{canonical}}">{{/noindex}}
+  {{#toolOnly}}<meta name="robots" content="noindex, follow">{{/toolOnly}}
+  {{^noindex}}{{^toolOnly}}<link rel="canonical" href="{{canonical}}">{{/toolOnly}}{{/noindex}}
   {{#site.googleVerification}}<meta name="google-site-verification" content="{{site.googleVerification}}">{{/site.googleVerification}}
   {{#site.bingVerification}}<meta name="msvalidate.01" content="{{site.bingVerification}}">{{/site.bingVerification}}
   {{#site.adsenseClient}}<meta name="google-adsense-account" content="{{site.adsenseClient}}">

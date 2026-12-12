@@ -246,6 +246,8 @@ function makeKind(K) {
             : `Ôn lại câu đã làm sai và câu chưa học trong ${total} câu thi bằng lái ${K.name}. Tiến độ lưu trên máy của bạn, không cần đăng ký.`,
           path, current: HOME, crumbs: crumbs({ name, path }),
         }),
+        // Trang ôn tập chỉ có khung (câu hỏi do JS lấy theo tiến độ trên máy), trùng ý định với trang chương Sa hình → không index, vẫn theo link.
+        toolOnly: true,
         k: k(), h1: isSa ? `Luyện sa hình: ${sa.count} câu` : 'Ôn câu sai và câu chưa học',
         modes: MODES.map((m) => ({ ...m, on: m.v === mode })), src: src(),
         clientJson: json({ mode, base: BASE, questions: D.questions.map(({ id, group, q, opts, ans, liet, img }) => ({ id, group, q, opts, ans, liet, img })), groups: groupShort }),
