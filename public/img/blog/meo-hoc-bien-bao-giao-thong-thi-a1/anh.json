@@ -1,0 +1,38 @@
+{
+  "hash": "858747f7b86b",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "commons": "File:Trường Chinh Street, Hanoi 005.jpg",
+      "moTa": "Trường Chinh Street, Hanoi",
+      "credit": "Ảnh: Ltn12345 · CC BY-SA 4.0 · Wikimedia Commons",
+      "artist": "Ltn12345",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tr%C6%B0%E1%BB%9Dng_Chinh_Street,_Hanoi_005.jpg"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "commons": "File:Road sign, Hải Vân Pass, Vietnam (6944549862).jpg",
+      "moTa": "&lt;a href=\"http://en.wikipedia.org/wiki/Hải_Vân_Pass\" rel=\"nofollow\"&gt;The Hải Vân Pass&lt;/a&gt; (\"ocean cloud pass\"), is an approximately 21 km long mountain pass on National Road 1A in Vietnam. It traverses a spur of the larger Annamite Range that juts into the South China Sea, on the border of",
+      "credit": "Ảnh: David McKelvey from Brisbane, Australia · CC BY 2.0 · Wikimedia Commons",
+      "artist": "David McKelvey from Brisbane, Australia",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Road_sign,_H%E1%BA%A3i_V%C3%A2n_Pass,_Vietnam_(6944549862).jpg"
+    }
+  ]
+}
