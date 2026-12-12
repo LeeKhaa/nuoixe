@@ -1,6 +1,7 @@
 // Thi bằng lái: xe máy A1, A và ô tô hạng B. Mỗi loại có trang tổng quan, thi thử,
 // học theo chương, trang từng câu. Câu hỏi lấy nguyên văn bộ 600 câu của Cục CSGT
 // (xem scripts/nguon/tach-bo-600.py).
+import fs from 'node:fs';
 import { site } from '../config.js';
 import DA from '../../data/thi-bang-lai.json' with { type: 'json' };
 import DB from '../../data/thi-bang-lai-b.json' with { type: 'json' };
@@ -138,6 +139,13 @@ function makeKind(K) {
     ];
   }
 
+  // Hình câu hỏi cần lưu để thi khi mất mạng: số hình và dung lượng (đọc từ public/img/thi-bang-lai)
+  function offline() {
+    const ids = D.questions.filter((q) => q.img).map((q) => q.id);
+    const bytes = ids.reduce((a, id) => { try { return a + fs.statSync(new URL(`../../public/img/thi-bang-lai/c${id}.webp`, import.meta.url)).size; } catch { return a; } }, 0);
+    return { images: ids.length, mb: (Math.max(bytes, 1e5) / 1e6).toLocaleString('vi-VN', { maximumFractionDigits: 1 }) };
+  }
+
   function thiThu() {
     const r = rulesView();
     return {
@@ -148,7 +156,7 @@ function makeKind(K) {
           description: `Đề ngẫu nhiên ${r.now.count} câu đúng cấu trúc đề thi thật (${r.structureText}), đồng hồ ${r.now.minutes} phút, chấm đạt hay không đạt như thi thật.`,
           path: `${BASE}/thi-thu`, current: HOME, crumbs: crumbs({ name: 'Thi thử', path: `${BASE}/thi-thu` }),
         }),
-        k: k(), r, src: src(),
+        k: k(), r, src: src(), off: offline(),
         clientJson: json({ rules: D.rules, questions: D.questions, groups: groupShort, hangs: K.hangs, base: BASE }),
       },
     };

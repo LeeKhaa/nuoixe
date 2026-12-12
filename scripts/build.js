@@ -67,6 +67,7 @@ export async function build() {
   write(path.join(DIST, 'admin', 'meta.json'), JSON.stringify(adminMeta(paths)));
   fs.cpSync(path.join(ROOT, 'node_modules/marked/lib/marked.esm.js'), path.join(DIST, 'js/vendor/marked.js'));
   versionAssets();
+  writeServiceWorker(routes.map((r) => r.path));
   addCsp();
   return pages.map((p) => p.path || p);
 }
@@ -142,6 +143,43 @@ function commitSha() {
 const walk = (dir) => fs.readdirSync(dir, { withFileTypes: true }).flatMap((d) => (d.isDirectory() ? walk(path.join(dir, d.name)) : [path.join(dir, d.name)]));
 
 // Một mã phiên bản cho cả bản build = băm nội dung mọi file CSS/JS.
+// Trang thi bằng lái lưu sẵn để dùng khi mất mạng (tổng quan, thi thử, ôn tập, sa hình, mẹo) của mỗi loại bằng
+export const OFFLINE_PAGE = /^\/thi-bang-lai-[a-z-]+?(\/(thi-thu|on-tap|luyen-sa-hinh|meo-nho))?$/;
+// Danh sách tệp cho service worker: các trang trên + CSS/JS/font chúng dùng (theo cả import trong JS và url() trong CSS)
+export function offlineFiles(paths, dist = DIST) {
+  const pages = paths.filter((p) => OFFLINE_PAGE.test(p) && fs.existsSync(path.join(dist, p, 'index.html')));
+  const files = new Set(['/favicon.svg']);
+  const seen = new Set();
+  const visit = (url) => {
+    if (seen.has(url)) return;
+    seen.add(url);
+    const local = path.join(dist, new URL(url, 'https://x').pathname);
+    if (!fs.existsSync(local)) return;
+    files.add(url);
+    const text = fs.readFileSync(local, 'utf8');
+    const base = new URL(url, 'https://x');
+    const refs = url.split('?')[0].endsWith('.js')
+      ? [...text.matchAll(/(?:from|import)\s*\(?\s*['"](\.{1,2}\/[^'"]+)['"]/g)].map((m) => m[1])
+      : url.split('?')[0].endsWith('.css') ? [...text.matchAll(/url\(\s*['"]?([^'")]+)['"]?\s*\)/g)].map((m) => m[1]).filter((u) => !u.startsWith('data:')) : [];
+    for (const r of refs) { const u = new URL(r, base); visit(u.pathname + u.search); }
+  };
+  for (const p of pages) {
+    const html = fs.readFileSync(path.join(dist, p, 'index.html'), 'utf8');
+    for (const m of html.matchAll(/(?:href|src)="(\/(?:css|js|fonts)\/[^"]+)"/g)) visit(m[1]);
+  }
+  return [...pages, ...[...files].sort()];
+}
+export function writeServiceWorker(paths, dist = DIST) {
+  const list = offlineFiles(paths, dist);
+  const hash = crypto.createHash('sha256');
+  for (const f of list) { const local = path.join(dist, f.split('?')[0], f.includes('.') ? '' : 'index.html'); if (fs.existsSync(local)) hash.update(fs.readFileSync(local)); }
+  const src = fs.readFileSync(path.join(ROOT, 'app/offline/sw.js'), 'utf8')
+    .replace("const VERSION = '__VERSION__';", 'const VERSION = ' + JSON.stringify(hash.digest('hex').slice(0, 10)) + ';')
+    .replace('const PRECACHE = __PRECACHE__;', `const PRECACHE = ${JSON.stringify(list, null, 2)};`);
+  fs.writeFileSync(path.join(dist, 'sw.js'), src);
+  return list;
+}
+
 export function versionAssets(dist = DIST) {
   const files = walk(dist);
   const assets = files.filter((f) => /\.(css|js)$/.test(f)).sort();

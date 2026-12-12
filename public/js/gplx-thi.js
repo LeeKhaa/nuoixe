@@ -1,6 +1,7 @@
 // Thi thử bằng lái (xe máy A1, A hoặc ô tô B): bốc đề đúng cấu trúc, đếm giờ, chấm khi nộp bài (giống phần mềm thi thật).
 import { ruleFor, makeExam, grade, verdict } from './models/gplx.model.js';
 import { addExam, mark } from './gplx-store.js';
+import { offlineCard } from './thi-offline.js';
 
 const D = JSON.parse(document.getElementById('gx-data').textContent);
 const byId = Object.fromEntries(D.questions.map((q) => [q.id, q]));
@@ -127,6 +128,7 @@ function submit(auto = false) {
 }
 
 $('gx-start').addEventListener('click', start);
+offlineCard($('gx-off'), D.questions);
 r(result, 'again').addEventListener('click', start);
 r(exam, 'grid').addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) show(Number(b.dataset.k)); });
 r(exam, 'main').addEventListener('click', (e) => { const b = e.target.closest('.gx-opt'); if (b) choose(Number(b.dataset.v)); });

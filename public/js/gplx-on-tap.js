@@ -1,5 +1,8 @@
 // Ôn tập từng câu: câu làm sai, câu chưa làm, sa hình, điểm liệt. Chọn ý là biết đúng sai ngay, lưu tiến độ trên máy.
 import { load, mark } from './gplx-store.js';
+import { register } from './thi-offline.js';
+
+register(); // lưu sẵn phần thi bằng lái để dùng khi mất mạng
 
 const D = JSON.parse(document.getElementById('gx-data').textContent);
 const $ = (id) => document.getElementById(id);

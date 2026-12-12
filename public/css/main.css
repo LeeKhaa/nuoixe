@@ -182,6 +182,13 @@
 .peer__name { display: flex; flex-direction: column; min-width: 0; }
 .peer__name a { color: var(--ink); font-weight: 600; text-decoration: none; }
 .peer__name a:hover { color: var(--primary); text-decoration: underline; }
+.xe-budget { margin-top: var(--space-8); }
+.xe-budget > p { margin: var(--space-2) 0 var(--space-4); }
+.xe-page .xe-budget .table tbody th { font-weight: 600; color: var(--ink); font-size: 15px; line-height: 22px; border-bottom: 1px solid var(--line); white-space: normal; }
+.xe-budget tbody th .badge { margin-left: var(--space-1); }
+.xe-budget .table th a { color: var(--ink); }
+.xe-page .xe-budget .table td.is-num { white-space: nowrap; }
+.xe-budget__less { color: var(--on-success-soft); font-weight: 600; }
 .xe-page__sources { margin: 0; }
 .xe-page__sources a { color: inherit; }
 .xe-page__note { max-width: 860px; }
@@ -882,6 +889,12 @@ button.gx-opt:hover { border-color: var(--line-strong); background: var(--surfac
 /* Màn thi */
 .gx-intro:not([hidden]) { max-width: 760px; display: flex; flex-direction: column; gap: var(--space-4); }
 .gx-go { display: flex; align-items: center; gap: var(--space-4); flex-wrap: wrap; }
+.gx-off:not([hidden]) { display: flex; align-items: center; gap: var(--space-3); padding: 12px 16px; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--surface); }
+.gx-off > svg { flex: none; width: 22px; height: 22px; fill: none; stroke: var(--muted); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.gx-off > div { flex: 1; min-width: 0; }
+.gx-off b { display: block; font-size: 15px; }
+.gx-off.is-done > svg { stroke: var(--on-success-soft); }
+@media (max-width: 599px) { .gx-off:not([hidden]) { flex-wrap: wrap; } .gx-off > .btn { width: 100%; } }
 .gx-exam:not([hidden]) { display: grid; grid-template-columns: 240px minmax(0, 1fr); grid-template-rows: auto 1fr auto; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--bg); overflow: hidden; }
 .gx-top { grid-column: 1 / -1; display: flex; align-items: center; gap: var(--space-4); padding: 10px 16px; border-bottom: 1px solid var(--line); background: var(--surface); font-size: 15px; }
 .gx-muted { color: var(--muted); }

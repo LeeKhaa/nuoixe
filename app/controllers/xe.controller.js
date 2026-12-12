@@ -48,6 +48,29 @@ function peerView(m, p) {
   };
 }
 
+// Bảng "Xe khác cùng tầm giá": xe đang xem ở dòng đầu để so, chênh giá và tiền xăng (30 km/ngày) so với xe này
+export function budgetTable(m, exclude) {
+  if (m.status !== 'dang-ban') return null;
+  const alts = xe.budgetPeers(m, exclude);
+  if (alts.length < 2) return null;
+  const base = fuelMonth(m, 30).total;
+  const sign = (v, f) => (v === 0 ? 'bằng' : `${v > 0 ? '+' : '−'}${f(Math.abs(v))}`);
+  const row = (x, self) => {
+    const fuel = fuelMonth(x, 30).total;
+    return {
+      self, name: x.fullName, href: `/xe/${x.slug}`, type: x.typeLabel,
+      price: `${formatTr(x.price.min)} tr`,
+      priceDiff: self ? '' : sign(x.price.min - m.price.min, (v) => `${formatTr(v)} tr`),
+      fuel: formatVND(fuel) + (udc(x) ? '*' : ''),
+      fuelDiff: self ? '' : sign(Math.round((fuel - base) / 1000) * 1000, formatVND),
+      cheaperFuel: !self && fuel < base,
+      compare: self ? null : `/so-sanh-xe?a=${m.slug}&b=${x.slug}`,
+    };
+  };
+  const prices = [m, ...alts].map((x) => x.price.min);
+  return { range: formatTrRange(Math.min(...prices), Math.max(...prices)), udcMix: new Set([m, ...alts].map(udc)).size > 1, rows: [row(m, true), ...alts.map((x) => row(x, false))] };
+}
+
 function faq(m, peer) {
   const f30 = fuelMonth(m, 30);
   const list = [
@@ -125,6 +148,7 @@ export function detail(slug) {
         compare: peers[0] ? `/so-sanh-xe?a=${m.slug}&b=${peers[0].slug}` : null,
       },
       peers: peers.map((p) => peerView(m, p)),
+      budget: budgetTable(m, peers.map((p) => p.slug)),
       faq: fq,
       sources,
       facts: facts(m).filter((f) => !f.label.startsWith('Giá')),

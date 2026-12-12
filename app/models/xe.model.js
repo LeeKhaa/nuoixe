@@ -87,6 +87,16 @@ export const hasPage = (m) => !!(m?.fuel && m.price && m.tank);
 export function withPage() { return all().filter(hasPage); }
 
 // Xe cùng loại, giá gần nhất (tối đa n chiếc), ưu tiên xe đang bán.
+// Xe đang bán có giá gần giá xe m (mọi loại xe), bỏ các xe trong exclude. Ưu tiên trong ±25%, thiếu thì nới tới ±50%.
+export const BUDGET_BAND = [0.25, 0.5];
+export function budgetPeers(m, exclude = [], n = 4) {
+  const skip = new Set([m.slug, ...exclude]);
+  const gap = (x) => Math.abs(x.price.min - m.price.min) / m.price.min;
+  const pool = withPage().filter((x) => !skip.has(x.slug) && x.status === 'dang-ban').sort((a, b) => gap(a) - gap(b) || a.fuel.l100 - b.fuel.l100);
+  const near = pool.filter((x) => gap(x) <= BUDGET_BAND[0]);
+  const list = near.length >= 3 ? near : pool.filter((x) => gap(x) <= BUDGET_BAND[1]);
+  return list.slice(0, n);
+}
 export function peers(m, n = 3) {
   return withPage()
     .filter((x) => x.slug !== m.slug && x.type === m.type)

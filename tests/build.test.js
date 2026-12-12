@@ -740,3 +740,45 @@ test('a11y: chip chương là link (aria-current), không gắn aria-pressed', (
     assert.doesNotMatch(html, /<a [^>]*aria-pressed/);
   }
 });
+
+test('trang xe: bảng xe khác cùng tầm giá (đang bán, giá gần, không trùng xe cùng phân khúc)', () => {
+  for (const m of xe.withPage().filter((x) => x.status === 'dang-ban')) {
+    const peers = xe.peers(m).map((p) => p.slug);
+    const alts = xe.budgetPeers(m, peers);
+    for (const a of alts) {
+      assert.notEqual(a.slug, m.slug);
+      assert.ok(!peers.includes(a.slug), `${m.slug}: ${a.slug} đã có ở cùng phân khúc`);
+      assert.equal(a.status, 'dang-ban');
+      assert.ok(Math.abs(a.price.min - m.price.min) / m.price.min <= xe.BUDGET_BAND[1], `${m.slug}: ${a.slug} lệch giá quá xa`);
+    }
+    const t = xeCtrl.budgetTable(m, peers);
+    if (t) { assert.equal(t.rows[0].self, true); assert.equal(t.rows.length, alts.length + 1); }
+  }
+  const html = read('/xe/vision/index.html');
+  assert.match(html, /id="cung-tam-gia"/);
+  assert.match(html, /href="\/so-sanh-xe\?a=vision&amp;b=[a-z0-9-]+"/);
+  const stopped = xe.withPage().find((x) => x.status !== 'dang-ban');
+  if (stopped) assert.equal(xeCtrl.budgetTable(stopped, []), null);
+});
+
+test('thi bằng lái khi mất mạng: sw.js liệt kê trang thi + CSS/JS/font có thật, manifest chỉ ở trang thi', async () => {
+  const sw = read('/sw.js');
+  assert.doesNotMatch(sw, /__VERSION__';|= __PRECACHE__/);
+  const list = JSON.parse(sw.match(/const PRECACHE = (\[[\s\S]*?\]);/)[1]);
+  for (const p of ['/thi-bang-lai-xe-may/thi-thu', '/thi-bang-lai-o-to/thi-thu', '/thi-bang-lai-xe-may/on-tap']) assert.ok(list.includes(p), p);
+  for (const f of list) {
+    const local = f.includes('.') ? `dist${f.split('?')[0]}` : `dist${f}/index.html`;
+    assert.ok(fs.existsSync(local), `thiếu ${f}`);
+  }
+  // Mọi module JS trang thi thử import phải có trong danh sách (thiếu là mất mạng hỏng trang)
+  for (const js of ['/js/gplx-thi.js', '/js/thi-offline.js', '/js/models/gplx.model.js', '/js/gplx-store.js']) assert.ok(list.some((f) => f.startsWith(`${js}?v=`)), js);
+  assert.match(read('/thi-bang-lai-xe-may/thi-thu/index.html'), /<link rel="manifest" href="\/thi-bang-lai.webmanifest">/);
+  assert.match(read('/thi-bang-lai-xe-may/thi-thu/index.html'), /id="gx-off"/);
+  assert.doesNotMatch(read('/xe/vision/index.html'), /rel="manifest"/);
+  const man = JSON.parse(fs.readFileSync('dist/thi-bang-lai.webmanifest', 'utf8'));
+  assert.ok(man.start_url.startsWith(man.scope));
+  for (const i of man.icons) assert.ok(fs.existsSync(`dist${i.src}`), i.src);
+  assert.match(fs.readFileSync('dist/_headers', 'utf8'), /\/sw\.js\n\s+Cache-Control: no-cache/);
+  // Phạm vi service worker không vượt ra ngoài phần thi bằng lái
+  assert.match(read('/js/thi-offline.js'), /scope: '\/thi-bang-lai'/);
+});

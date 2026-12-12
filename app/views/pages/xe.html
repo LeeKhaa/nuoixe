@@ -78,5 +78,18 @@
     </aside>
   </div>
 
+  {{#budget}}
+  <section class="xe-section xe-budget" aria-labelledby="cung-tam-gia">
+    <h2 class="t-h2" id="cung-tam-gia">Xe khác cùng tầm giá</h2>
+    <p class="muted">Xe đang bán, giá đề xuất trong khoảng {{range}}, mọi loại xe. Tiền xăng tính cho 30 km/ngày, 26 ngày/tháng, xăng {{fuelPrice}}/lít.</p>
+    <div class="table-wrap"><table class="table">
+      <caption class="visually-hidden">So {{xe.name}} với xe khác cùng tầm giá</caption>
+      <thead><tr><th scope="col">Xe</th><th scope="col" class="hide-sm">Loại</th><th scope="col" class="is-num">Giá từ</th><th scope="col" class="is-num hide-sm">Chênh giá</th><th scope="col" class="is-num">Tiền xăng/tháng</th><th scope="col" class="is-num hide-sm">Chênh xăng</th><th scope="col" class="hide-sm"><span class="visually-hidden">So sánh</span></th></tr></thead>
+      <tbody>{{#rows}}<tr{{#self}} class="is-selected"{{/self}}><th scope="row">{{#self}}{{name}} <span class="badge badge--primary">Xe này</span>{{/self}}{{^self}}<a href="{{href}}">{{name}}</a>{{/self}}</th><td class="hide-sm">{{type}}</td><td class="is-num">{{price}}</td><td class="is-num hide-sm">{{priceDiff}}</td><td class="is-num">{{fuel}}</td><td class="is-num hide-sm{{#cheaperFuel}} xe-budget__less{{/cheaperFuel}}">{{fuelDiff}}</td><td class="hide-sm">{{#compare}}<a class="btn btn--ghost btn--sm" href="{{compare}}">So sánh<span class="visually-hidden"> {{xe.name}} với {{name}}</span></a>{{/compare}}</td></tr>{{/rows}}</tbody>
+    </table></div>
+    {{#udcMix}}<p class="t-small muted">* Honda đo mức ăn xăng theo cách mới (UDC), thường cao hơn cách đo cũ, nên chênh tiền xăng giữa xe có * và xe không có * chỉ để tham khảo.</p>{{/udcMix}}
+  </section>
+  {{/budget}}
+
   <details class="tk-note xe-page__sources"><summary>Nguồn số liệu</summary><p>{{#sources}}<a href="{{url}}" rel="noopener" target="_blank">{{host}}</a> (tra {{date}}){{^last}} · {{/last}}{{/sources}}. Thấy số sai? <a href="/lien-he">Báo cho chúng tôi</a>.</p></details>
 </div>

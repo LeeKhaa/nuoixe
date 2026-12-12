@@ -1,5 +1,8 @@
 // Học theo chương: bấm 1 ý → tô đúng/sai ngay, mở đáp án, lưu tiến độ trên máy.
 import { load, mark } from './gplx-store.js';
+import { register } from './thi-offline.js';
+
+register(); // lưu sẵn phần thi bằng lái để dùng khi mất mạng
 
 const list = document.getElementById('gx-list');
 const cards = [...list.querySelectorAll('.gx-card')];

@@ -1,5 +1,8 @@
 // Trang tổng quan thi bằng lái: chọn hạng, lần thi gần nhất, tiến độ từng chương.
 import { load, ago } from './gplx-store.js';
+import { register } from './thi-offline.js';
+
+register(); // lưu sẵn phần thi bằng lái để dùng khi mất mạng
 
 const d = load();
 const go = document.getElementById('gx-go');

@@ -29,3 +29,11 @@
 /ban-dung.txt
   Cache-Control: no-cache
   X-Robots-Tag: noindex
+
+# Service worker phần thi bằng lái (tạo lúc build): luôn lấy bản mới để trình duyệt cập nhật kịp
+/sw.js
+  Cache-Control: no-cache
+
+/thi-bang-lai.webmanifest
+  Content-Type: application/manifest+json
+  Cache-Control: public, max-age=86400
