@@ -22,6 +22,7 @@ import {
 } from './admin-core.js';
 import { dataRoute } from './admin-data.js';
 import { seoRoute } from './admin-seo.js';
+import { luotRoute } from './admin-luot.js';
 import {
   buildStatus, addRedirect, removeRedirect, hasRedirect, hubPathOf, redirectChange, REDIRECTS, scheduleRoute, planRoute,
   readSchedule, SCHEDULE_KEY, publishDue,
@@ -559,6 +560,11 @@ export async function admin(request, env) {
   // Kế hoạch bài: chỉ dùng KV
   if (route === 'plan') {
     try { return await planRoute(route, request, env); } catch (e) { console.log('plan lỗi', e?.stack || e); return fail(500, 'Lỗi máy chủ.'); }
+  }
+  // Lượt dùng, link 404, sao lưu: Durable Object + KV (thêm chuyển hướng thì cần GitHub, tự kiểm trong luotRoute)
+  try { const r = await luotRoute(route, request, env, url); if (r) return r; } catch (e) {
+    if (e instanceof GhError) return fail(e.status === 409 ? 409 : 502, e.message);
+    console.log('luot lỗi', e?.stack || e); return fail(500, 'Lỗi máy chủ.');
   }
   if (!env.GH_TOKEN) return fail(503, 'Chưa có GH_TOKEN: chưa đọc, ghi được GitHub.');
   const slug = url.searchParams.get('slug') || '';

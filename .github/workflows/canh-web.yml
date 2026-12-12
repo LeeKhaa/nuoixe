@@ -1,0 +1,27 @@
+# Canh web sập: mỗi 30 phút mở trang chủ, một công cụ, trang thi thử và API của worker.
+# Lỗi 2 lần liền thì mở issue "Web đang lỗi" (GitHub gửi email cho chủ repo); web chạy lại thì tự đóng.
+name: Canh web
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: canh-web
+  cancel-in-progress: false
+jobs:
+  canh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - run: node scripts/canh-web.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -29,6 +29,9 @@
   },
   // Bộ nhớ đếm lượt + câu trả lời đã lưu (Cloudflare KV, namespace nuoixe-chat)
   "kv_namespaces": [{ "binding": "CHAT_KV", "id": "40417487bfa04ec48e3cb9223780c88e" }],
+  // Đếm lượt dùng công cụ và link lỗi 404 (worker/so-lieu.js): Durable Object dùng SQLite, có trong gói miễn phí
+  "durable_objects": { "bindings": [{ "name": "SO_LIEU", "class_name": "SoLieu" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["SoLieu"] }],
   // Bản xem trước cho nhánh khác main (nhánh bài nháp nhap/…): Cloudflare chạy "wrangler preview", cần khối này.
   // Dùng chung KV với bản chính (chỉ là bộ đếm lượt hỏi trợ lý), không có khóa AI nên trợ lý không trả lời ở bản xem trước.
   "previews": {

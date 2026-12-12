@@ -598,3 +598,46 @@ test('kế hoạch bài: thêm, chặn trùng, đổi trạng thái, ghi chú, x
   assert.equal((await call('plan', { method: 'POST', body: { op: 'nope' }, e })).status, 400);
   assert.equal((await call('plan', { e: env({ CHAT_KV: null }) })).status, 503);
 });
+
+// ---------- Giai đoạn 3: lượt dùng, chuyển hướng link 404, sao lưu ----------
+test('lượt dùng: đọc số từ Durable Object; thêm chuyển hướng cho link 404 vào _redirects (mục riêng) và quên link đó', async () => {
+  const seen = [];
+  const SO_LIEU = { idFromName: () => 'chinh', get: () => ({ fetch: async (u, init) => {
+    seen.push(String(u));
+    if (String(u).includes('/doc')) return Response.json({ ev: [{ day: new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10), name: 'xem:chi-phi-nuoi-xe', n: 3 }], nf: [{ path: '/blog/cu-xyz', ref: 'google.com', n: 2, last: '2999-01-01' }] });
+    return new Response(null, { status: 204 });
+  } }) };
+  const e = env({ SO_LIEU });
+  const u = await call('luot-dung?days=7', { e });
+  assert.equal(u.status, 200);
+  assert.equal(u.data.items[0].xem, 3);
+  assert.equal(u.data.notFound[0].path, '/blog/cu-xyz');
+  assert.equal((await call('luot-dung', { e: env() })).status, 503, 'chưa gắn bộ đếm');
+
+  assert.equal((await call('redirect', { method: 'POST', body: { from: '/chi-phi-nuoi-xe', to: '/blog' }, e })).status, 409, 'đang có trang');
+  assert.equal((await call('redirect', { method: 'POST', body: { from: '/blog/cu-xyz', to: '/khong-co-trang' }, e })).status, 400, 'đích không có');
+  assert.equal((await call('redirect', { method: 'POST', body: { from: 'https://x.vn/a', to: '/blog' }, e })).status, 400);
+  const r = await call('redirect', { method: 'POST', body: { from: '/blog/cu-xyz', to: '/chi-phi-nuoi-xe' }, e });
+  assert.equal(r.status, 200);
+  const text = fileText('public/_redirects');
+  assert.match(text, new RegExp(`${flow.MARK_404.replace(/[()]/g, '\\$&')}\\n/blog/cu-xyz /chi-phi-nuoi-xe 301`));
+  assert.match(lastCommit().message, /Chuyển hướng link lỗi 404: \/blog\/cu-xyz → \/chi-phi-nuoi-xe/);
+  assert.ok(seen.some((x) => x.endsWith('/quen-404')));
+  assert.deepEqual(checkRedirects(text, new Set(routes.map((x) => x.path))), [], 'build vẫn chạy được');
+  const again = await call('redirect', { method: 'POST', body: { from: '/blog/cu-xyz', to: '/chi-phi-nuoi-xe' }, e });
+  assert.equal(again.data.unchanged, true);
+});
+
+test('sao lưu: liệt kê, tải một bản, khôi phục (bản hiện tại được lưu trước)', async () => {
+  const kvm = new Map([['ke-hoach', '[{"id":"moi"}]'], ['sao-luu:ke-hoach:2026-12-01', '[{"id":"cu"}]'], ['sao-luu:ke-hoach:moi-nhat', '[{"id":"cu"}]']]);
+  const CHAT_KV = { get: async (k) => kvm.get(k) ?? null, put: async (k, v) => { kvm.set(k, v); }, list: async ({ prefix }) => ({ keys: [...kvm.keys()].filter((k) => k.startsWith(prefix)).map((name) => ({ name })) }) };
+  const e = env({ CHAT_KV });
+  const l = await call('backup', { e });
+  assert.deepEqual(l.data.items, [{ key: 'ke-hoach', day: '2026-12-01' }]);
+  assert.deepEqual((await call('backup?key=ke-hoach&day=2026-12-01', { e })).data.data, [{ id: 'cu' }]);
+  assert.equal((await call('backup?key=chat&day=2026-12-01', { e })).status, 400);
+  const r = await call('backup/restore', { method: 'POST', body: { key: 'ke-hoach', day: '2026-12-01' }, e });
+  assert.equal(r.status, 200);
+  assert.equal(kvm.get('ke-hoach'), '[{"id":"cu"}]');
+  assert.ok([...kvm.entries()].some(([k, v]) => k.startsWith('sao-luu:ke-hoach:2') && k !== 'sao-luu:ke-hoach:2026-12-01' && v === '[{"id":"moi"}]'), 'bản trước khi khôi phục được giữ lại');
+});

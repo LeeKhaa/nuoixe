@@ -381,3 +381,13 @@ body.ad { margin: 0; background: var(--surface); color: var(--ink); font-family:
 .ad-plan__table th:last-child, .ad-plan__table td:last-child { padding-right: var(--space-5); }
 .ad-select--sm { height: var(--control-h-sm); font-size: 14px; }
 @media (max-width: 900px) { .ad-plan__add { grid-template-columns: 1fr; } }
+
+/* Lượt dùng (public/js/admin/luotdung.js) */
+.ad-luot { display: flex; flex-direction: column; gap: var(--space-5); }
+.ad-luot__path { display: block; margin-top: 2px; }
+.ad-luot__path a { color: inherit; }
+.ad-luot__msg { margin: var(--space-2) 0 0; font-size: 13px; }
+.ad-luot__empty { margin-bottom: var(--space-5); }
+.ad-backup__list { list-style: none; margin: 0; padding: 0; }
+.ad-backup__list li { display: flex; align-items: center; gap: var(--space-3); padding: var(--space-3) var(--space-5); border-top: 1px solid var(--line); }
+.ad-backup__list li > span { flex: 1; }

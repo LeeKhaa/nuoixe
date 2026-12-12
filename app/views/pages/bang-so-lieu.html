@@ -9,10 +9,11 @@
     <h2 id="sl-xe">Theo mẫu xe</h2>
     <div class="field sl-page__car"><label class="field__label" for="sl-car">Chọn xe</label>
       <select class="select" id="sl-car">{{#cars}}<option value="{{slug}}"{{#first}} selected{{/first}}>{{name}}</option>{{/cars}}</select></div>
-    {{#cars}}<div class="table-wrap" data-car="{{slug}}"{{^first}} hidden{{/first}}><table class="table sl-t">
+    <div class="table-wrap"><table class="table sl-t">
       <thead><tr><th scope="col">Ô</th><th scope="col">Ý nghĩa</th><th scope="col" class="is-num">Số hiện tại</th><th scope="col"><span class="visually-hidden">Chép</span></th></tr></thead>
-      <tbody>{{#rows}}<tr data-q="{{key}} {{note}}"><td><code>{{tag}}</code></td><td>{{note}}</td><td class="is-num">{{value}}</td><td><button type="button" class="btn btn--secondary btn--sm" data-copy="{{key}}">Chép</button></td></tr>{{/rows}}</tbody>
-    </table></div>{{/cars}}
+      <tbody id="sl-car-rows">{{#firstRows}}<tr data-q="{{key}} {{note}}"><td><code>{{tag}}</code></td><td>{{note}}</td><td class="is-num">{{value}}</td><td><button type="button" class="btn btn--secondary btn--sm" data-copy="{{key}}">Chép</button></td></tr>{{/firstRows}}</tbody>
+    </table></div>
+    <script type="application/json" id="sl-car-data">{{{carJson}}}</script>
   </section>
 
   {{#groups}}<section class="sl-sec">

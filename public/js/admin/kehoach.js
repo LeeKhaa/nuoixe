@@ -41,6 +41,10 @@ export async function planPage(main, params = new URLSearchParams()) {
       <div class="ad-card__head"><h2>Gợi ý từ Google</h2><span class="ad-muted">Từ khoá sắp lên trang 1 · 28 ngày</span></div>
       <div id="kh-seo-body"><p class="ad-muted">Đang tải…</p></div>
     </section>
+    <section class="ad-card ad-card--flush" id="kh-backup">
+      <div class="ad-card__head"><h2>Bản sao lưu</h2><span class="ad-muted">Kế hoạch và lịch hẹn giờ đăng tự sao lưu mỗi ngày lúc 3 giờ sáng (khi có thay đổi), giữ 60 ngày</span></div>
+      <div id="kh-backup-body"><p class="ad-empty">Đang tải…</p></div>
+    </section>
   </div>`;
 
   const $ = (s) => main.querySelector(s);
@@ -128,7 +132,39 @@ export async function planPage(main, params = new URLSearchParams()) {
     }));
   }
 
+  // ----- Bản sao lưu (worker/sao-luu.js) -----
+  const KEY_NAME = { 'ke-hoach': 'Kế hoạch bài', 'hen-dang': 'Lịch hẹn giờ đăng' };
+  async function drawBackup() {
+    const box = $('#kh-backup-body');
+    let r;
+    try { r = await api('backup'); } catch (e) { box.innerHTML = `<p class="ad-empty">Chưa tải được: ${esc(e.message)}</p>`; return; }
+    if (!r.items.length) { box.innerHTML = '<p class="ad-empty">Chưa có bản sao lưu. Bản đầu tiên được tạo lúc 3 giờ sáng sau khi có dữ liệu.</p>'; return; }
+    box.innerHTML = `<ul class="ad-backup__list">${r.items.slice(0, 20).map((x) => `<li><span><b>${esc(KEY_NAME[x.key] || x.key)}</b> · ${esc(x.day.split('-').reverse().join('/'))}</span>
+      <button class="btn btn--ghost btn--sm" type="button" data-dl="${esc(x.key)}|${esc(x.day)}">Tải về</button>
+      <button class="btn btn--secondary btn--sm" type="button" data-restore="${esc(x.key)}|${esc(x.day)}">Khôi phục</button></li>`).join('')}</ul>`;
+  }
+  $('#kh-backup').addEventListener('click', async (e) => {
+    const b = e.target.closest('[data-dl], [data-restore]');
+    if (!b) return;
+    const [key, day] = (b.dataset.dl || b.dataset.restore).split('|');
+    const name = `${KEY_NAME[key] || key} ngày ${day.split('-').reverse().join('/')}`;
+    try {
+      if (b.dataset.dl) {
+        const r = await api(`backup?key=${encodeURIComponent(key)}&day=${encodeURIComponent(day)}`);
+        const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(new Blob([JSON.stringify(r.data, null, 2)], { type: 'application/json' })), download: `${key}-${day}.json` });
+        a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+        return;
+      }
+      if (!confirm(`Khôi phục ${name}? Dữ liệu hiện tại được sao lưu trước, nên vẫn quay lại được.`)) return;
+      b.setAttribute('aria-busy', 'true');
+      await api('backup/restore', { method: 'POST', body: { key, day } });
+      toast(`Đã khôi phục ${name}.`, 'success');
+      planPage(main, new URLSearchParams(st.f !== 'mo' ? `loc=${st.f}` : ''));
+    } catch (err) { b.removeAttribute('aria-busy'); toast(err.message, 'danger'); }
+  });
+
   drawRows();
+  drawBackup();
   api('seo?days=28').then((d) => { st.seo = d; }, (e) => { st.seoErr = e; }).then(drawSeo);
   onReload(main, () => planPage(main, new URLSearchParams(st.f !== 'mo' ? `loc=${st.f}` : '')));
 }

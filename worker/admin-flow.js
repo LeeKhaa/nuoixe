@@ -55,13 +55,19 @@ const lines = (text) => String(text || '').replace(/\r\n/g, '\n').replace(/\n+$/
 const src = (line) => (/^\s*#/.test(line) || !line.trim() ? null : line.trim().split(/\s+/)[0]);
 
 // Thêm "from to 301"; link cũ đang trỏ tới from thì trỏ thẳng tới to (không chuyển hướng 2 lần)
-export function addRedirect(text, from, to) {
+export const MARK_404 = '# Link lỗi 404: thêm từ trang quản trị (Lượt dùng → Link lỗi 404)';
+export function addRedirect(text, from, to, mark = MARK) {
   const out = lines(text).filter((l) => src(l) !== from).map((l) => {
     const p = l.trim().split(/\s+/);
     return src(l) && p[1] === from ? [p[0], to, ...p.slice(2)].join(' ') : l;
   });
-  if (!out.includes(MARK)) out.push('', MARK);
-  out.push(`${from} ${to} 301`);
+  const line = `${from} ${to} 301`;
+  const i = out.indexOf(mark);
+  if (i < 0) { out.push('', mark, line); return `${out.join('\n').replace(/^\n+/, '')}\n`; }
+  // Thêm vào cuối mục của nó (trước dòng trống hoặc chú thích kế tiếp)
+  let j = i + 1;
+  while (j < out.length && out[j].trim() && !/^\s*#/.test(out[j])) j++;
+  out.splice(j, 0, line);
   return `${out.join('\n').replace(/^\n+/, '')}\n`;
 }
 export function removeRedirect(text, from) {

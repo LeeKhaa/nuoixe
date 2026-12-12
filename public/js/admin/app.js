@@ -6,6 +6,7 @@ import { dataPage } from './solieu.js';
 import { chatPage } from './troly.js';
 import { seoPage } from './hieuqua.js';
 import { planPage } from './kehoach.js';
+import { usagePage } from './luotdung.js';
 
 export const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 
@@ -111,6 +112,7 @@ async function route() {
   else if (a === 'tro-ly') { nav('chat'); await chatPage(main); }
   else if (a === 'hieu-qua') { nav('seo'); await seoPage(main, new URLSearchParams(qs || '')); }
   else if (a === 'ke-hoach') { nav('plan'); await planPage(main, new URLSearchParams(qs || '')); }
+  else if (a === 'luot-dung') { nav('usage'); await usagePage(main, new URLSearchParams(qs || '')); }
   else { nav('overview'); await overview(main); }
   main.focus({ preventScroll: true });
 }

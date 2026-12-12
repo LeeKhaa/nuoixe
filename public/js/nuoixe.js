@@ -195,3 +195,47 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fold); else fold();
 })();
+
+// Đếm lượt dùng ẩn danh (worker/so-lieu.js): mở trang công cụ, lần đầu bấm/nhập trên trang, trang lỗi 404.
+// Không cookie, không gửi nội dung người dùng nhập. Bỏ qua khi trình duyệt bật "Không theo dõi" hoặc do máy tự chạy.
+(function () {
+  var nav = navigator;
+  var off = nav.webdriver || nav.doNotTrack === '1' || window.doNotTrack === '1' || nav.globalPrivacyControl === true;
+  var sent = {};
+  function dem(data, again) {
+    var key = typeof data === 'string' ? data : data.n;
+    if (off || (!again && sent[key])) return;
+    sent[key] = 1;
+    var body = JSON.stringify(typeof data === 'string' ? { n: data } : data);
+    try {
+      if (nav.sendBeacon) nav.sendBeacon('/api/dem', new Blob([body], { type: 'text/plain' }));
+      else fetch('/api/dem', { method: 'POST', body: body, keepalive: true });
+    } catch (e) { /* không đếm được thì thôi */ }
+  }
+  window.NuoiXe = window.NuoiXe || {};
+  window.NuoiXe.dem = dem;
+
+  function start() {
+    if (document.querySelector('[data-404]')) {
+      var ref = document.referrer, same = false;
+      try { same = !!ref && new URL(ref).origin === location.origin; } catch (e) { ref = ''; }
+      dem({ n: '404', path: location.pathname, ref: ref, same: same });
+      return;
+    }
+    var root = document.querySelector('.tool-page, .sl-page, .hm-top');
+    if (!root) return;
+    var p = location.pathname.replace(/\/+$/, '').slice(1)
+      .replace(/\/cau-\d+$/, '/cau')
+      .replace(/^gia-lan-banh\/.+$/, 'gia-lan-banh/xe');
+    var name = (p || 'trang-chu').replace(/\//g, '.');
+    if (!/^[a-z0-9][a-z0-9.-]{1,59}$/.test(name)) return;
+    dem('xem:' + name);
+    var used = function (e) {
+      if (e.type === 'click' && !(e.target.closest && e.target.closest('button, [role="tab"], select, input, label'))) return;
+      dem('dung:' + name);
+      ['input', 'change', 'click'].forEach(function (t) { document.removeEventListener(t, used, true); });
+    };
+    ['input', 'change', 'click'].forEach(function (t) { document.addEventListener(t, used, true); });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+})();

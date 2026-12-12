@@ -44,7 +44,7 @@ export async function offlineCard(box, questions) {
     // Trang và CSS/JS do service worker lưu lúc cài: chờ nó sẵn sàng (tối đa 15 giây)
     const ready = await Promise.race([navigator.serviceWorker.ready.then(() => true), new Promise((r) => setTimeout(() => r(false), 15000))]);
     btn.disabled = false; btn.removeAttribute('aria-busy');
-    if (!fail && ready) { done(); return; }
+    if (!fail && ready) { done(); window.NuoiXe?.dem?.('ev:thi.luu-may', true); return; }
     text.textContent = `Chưa lưu xong (${n}/${urls.length} hình). Kiểm tra mạng rồi bấm thử lại.`;
     btn.textContent = 'Thử lại';
   });

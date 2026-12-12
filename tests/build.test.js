@@ -537,7 +537,16 @@ test('trang ẩn /bang-so-lieu: đủ mọi ô số liệu, noindex, không vào
   const html = read('/bang-so-lieu/index.html');
   const { numbers } = await import('../app/models/blog.numbers.js');
   const n = numbers();
-  for (const k of Object.keys(n)) assert.ok(html.includes(`data-copy="${k}"`), k);
+  // Ô chung và xe đầu dựng sẵn; các xe khác nằm trong khối JSON (JS dựng bảng khi đổi xe), trang phải nhẹ
+  const car = JSON.parse(html.match(/<script type="application\/json" id="sl-car-data">([^<]*)<\/script>/)[1]);
+  for (const k of Object.keys(n)) {
+    const [slug, ...rest] = k.split('.');
+    const i = car.values[slug] ? car.keys.indexOf(rest.join('.')) : -1;
+    if (i >= 0) assert.equal(String(car.values[slug][i]), String(n[k]).replace(/&amp;/g, '&'), k);
+    else assert.ok(html.includes(`data-copy="${k}"`), k);
+  }
+  assert.ok(Buffer.byteLength(html) < 120_000, `trang nặng ${Buffer.byteLength(html)} byte`);
+  assert.ok((html.match(/<tr/g) || []).length < 400);
   assert.ok(html.includes('<meta name="robots" content="noindex">'));
   assert.doesNotMatch(fs.readFileSync(new URL('../dist/sitemap.xml', import.meta.url), 'utf8'), /bang-so-lieu/);
 });

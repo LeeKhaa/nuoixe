@@ -212,6 +212,7 @@ const GROUPS = [
   ['Số có nguồn', /^sl\./],
   ['Khác', /./],
 ];
+const carRows = (n, slug) => Object.keys(CAR_KEYS).map((k) => ({ key: `${slug}.${k}`, tag: `{{${slug}.${k}}}`, note: CAR_KEYS[k], value: n[`${slug}.${k}`] }));
 export function soLieu() {
   const n = numbers();
   const notes = Object.fromEntries(researched().flatMap((it) => [[`sl.${it.key}`, it.note], [`sl.${it.key}.ngay`, `ngày tra số ${it.key}`]]));
@@ -231,7 +232,11 @@ export function soLieu() {
       count: Object.keys(n).length,
       groups,
       carKeys: Object.entries(CAR_KEYS).map(([k, note]) => ({ k, note })),
-      cars: cars.map((m, i) => ({ slug: m.slug, name: m.fullName, first: i === 0, rows: Object.keys(CAR_KEYS).map((k) => ({ key: `${m.slug}.${k}`, tag: `{{${m.slug}.${k}}}`, note: CAR_KEYS[k], value: n[`${m.slug}.${k}`] })) })),
+      // Chỉ dựng sẵn bảng của xe đầu; số các xe khác để gọn trong một khối JSON, JS dựng bảng khi đổi xe
+      // (trước đây ~70 bảng ẩn làm trang nặng ~300 KB, hơn 6.000 thẻ).
+      cars: cars.map((m, i) => ({ slug: m.slug, name: m.fullName, first: i === 0 })),
+      firstRows: cars.length ? carRows(n, cars[0].slug) : [],
+      carJson: JSON.stringify({ keys: Object.keys(CAR_KEYS), notes: Object.values(CAR_KEYS), values: Object.fromEntries(cars.map((m) => [m.slug, Object.keys(CAR_KEYS).map((k) => n[`${m.slug}.${k}`] ?? '')])) }).replace(/</g, '\\u003c'),
       example: '{{vision.xang30}}',
     },
   };

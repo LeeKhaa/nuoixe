@@ -12,6 +12,8 @@ const intro = $('gx-intro'), exam = $('gx-exam'), result = $('gx-result'), h1 = 
 const r = (root, k) => root.querySelector(`[data-r="${k}"]`);
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 
+const KIND = D.base.replace(/^\/thi-bang-lai-?/, '') || 'xe-may';
+const dem = (e) => window.NuoiXe?.dem?.(`ev:thi.${KIND}.${e}`, true);
 const asked = new URLSearchParams(location.search).get('hang');
 let hang = D.hangs.includes(asked) ? asked : D.hangs[0];
 let ids = [], answers = {}, cur = 0, endAt = 0, startAt = 0, timer = 0;
@@ -29,6 +31,7 @@ function img(q) {
 
 function start() {
   ids = makeExam(D.questions, rule);
+  dem(`bat-dau.${hang.toLowerCase()}`);
   answers = {}; cur = 0; startAt = Date.now(); endAt = startAt + rule.minutes * 60e3;
   intro.hidden = true; result.hidden = true; exam.hidden = false;
   document.body.classList.add('gx-focus');
@@ -92,6 +95,7 @@ function submit(auto = false) {
   const g = grade(ids, answers, byId, rule, hang);
   const spent = Math.min(Date.now(), endAt) - startAt;
   addExam({ at: Date.now(), hang, correct: g.correct, total: g.total, passed: g.passed });
+  dem(`${g.passed ? 'dat' : 'truot'}.${hang.toLowerCase()}`);
   for (const id of ids) if (id in answers) mark(id, answers[id] === byId[id].ans);
   exam.hidden = true; result.hidden = false;
   h1.textContent = `Kết quả: ${g.passed ? 'Đạt' : 'Không đạt'}`;

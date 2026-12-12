@@ -1,0 +1,154 @@
+// Kiểm tra bản build (dist/) bằng trình duyệt thật (Chromium qua Playwright), chạy trong CI sau npm run build.
+// Mỗi trang: lỗi JavaScript, vi phạm CSP (đọc từ dist/_headers như Cloudflare), tràn ngang trên điện thoại,
+// xê dịch bố cục (CLS) quá 0,1, link nội bộ trỏ tới trang không có. Thêm vài luồng chính: thi thử, thi khi mất mạng.
+// Chạy: node scripts/kiem-trinh-duyet.mjs   (cần gói playwright và Chromium: npx playwright install chromium)
+import http from 'node:http';
+import fs from 'node:fs';
+import path from 'node:path';
+import { createRequire } from 'node:module';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const DIST = path.join(ROOT, 'dist');
+const loadPlaywright = () => {
+  for (const base of [import.meta.url, 'file:///opt/node-tools/']) { try { return createRequire(base)('playwright'); } catch { /* thử chỗ khác */ } }
+  throw new Error('Chưa có gói playwright: npm i --no-save playwright && npx playwright install chromium');
+};
+
+// ----- Máy chủ tĩnh giống Cloudflare: bỏ / cuối, trang lỗi 404.html, header từ _headers -----
+const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.webp': 'image/webp', '.jpg': 'image/jpeg', '.png': 'image/png', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.xml': 'application/xml', '.webmanifest': 'application/manifest+json', '.txt': 'text/plain' };
+export function headerRules(text) {
+  const rules = []; let cur = null;
+  for (const line of text.split('\n')) {
+    if (!line.trim() || line.trim().startsWith('#')) continue;
+    if (!/^\s/.test(line)) { cur = { pattern: line.trim(), headers: {} }; rules.push(cur); continue; }
+    const i = line.indexOf(':');
+    if (cur && i > 0) cur.headers[line.slice(0, i).trim().toLowerCase()] = line.slice(i + 1).trim();
+  }
+  return rules;
+}
+const matches = (pattern, p) => new RegExp(`^${pattern.replace(/[.+?^${}()|[\]\\]/g, '\\$&').replace(/\*/g, '.*')}$`).test(p);
+export function resolveFile(p) {
+  const clean = decodeURIComponent(p.split(/[?#]/)[0]).replace(/\/+$/, '') || '/';
+  const cands = clean === '/' ? ['index.html'] : [clean.slice(1), `${clean.slice(1)}/index.html`];
+  for (const c of cands) { const f = path.join(DIST, c); if (f.startsWith(DIST) && fs.existsSync(f) && fs.statSync(f).isFile()) return f; }
+  return null;
+}
+function serve() {
+  const rules = headerRules(fs.readFileSync(path.join(DIST, '_headers'), 'utf8'));
+  const server = http.createServer((req, res) => {
+    const p = req.url.split('?')[0];
+    if (p.startsWith('/api/')) { res.writeHead(204); res.end(); return; } // đếm lượt, trợ lý: không có ở đây
+    let f = resolveFile(p), code = 200;
+    if (!f) { f = path.join(DIST, '404.html'); code = 404; }
+    const headers = { 'content-type': TYPES[path.extname(f)] || 'application/octet-stream' };
+    for (const r of rules) if (matches(r.pattern, p)) Object.assign(headers, r.headers);
+    delete headers['strict-transport-security']; delete headers['upgrade-insecure-requests'];
+    if (headers['content-security-policy']) headers['content-security-policy'] = headers['content-security-policy'].replace(/;\s*upgrade-insecure-requests/, '');
+    res.writeHead(code, headers);
+    fs.createReadStream(f).pipe(res);
+  });
+  return new Promise((ok) => server.listen(0, '127.0.0.1', () => ok(server)));
+}
+
+// ----- Danh sách trang: mọi trang trong sitemap trừ trang từng câu thi và bài blog (lấy mẫu) -----
+export function pickPages(sitemap) {
+  const all = [...sitemap.matchAll(/<loc>https?:\/\/[^/]+([^<]*)<\/loc>/g)].map((m) => m[1] || '/');
+  const blog = all.filter((p) => p.startsWith('/blog/'));
+  const cau = all.filter((p) => /\/cau-\d+$/.test(p));
+  const xe = all.filter((p) => /^\/(xe|gia-lan-banh)\/[^/]+$/.test(p));
+  const rest = all.filter((p) => !blog.includes(p) && !cau.includes(p) && !xe.includes(p));
+  const every = (list, n) => list.filter((_, i) => i % Math.max(1, Math.floor(list.length / n)) === 0).slice(0, n);
+  return [...rest, ...every(blog, 12), ...every(cau, 4), ...every(xe, 8), '/khong-co-trang-nay'];
+}
+
+const IGNORE_CONSOLE = /Failed to load resource|net::ERR|cloudflareinsights|challenges\.cloudflare/;
+const INIT = () => {
+  window.__csp = []; window.__cls = 0;
+  addEventListener('securitypolicyviolation', (e) => window.__csp.push(`${e.violatedDirective} ${e.blockedURI || ''} ${e.sourceFile || ''}:${e.lineNumber || ''}`));
+  new PerformanceObserver((l) => { for (const e of l.getEntries()) if (!e.hadRecentInput) window.__cls += e.value; }).observe({ type: 'layout-shift', buffered: true });
+};
+
+async function checkPage(ctx, base, p, mobile, problems, links) {
+  const pg = await ctx.newPage();
+  const err = [];
+  pg.on('pageerror', (e) => err.push(`lỗi JS: ${e.message}`));
+  pg.on('console', (m) => { if (m.type() === 'error' && !IGNORE_CONSOLE.test(m.text())) err.push(`console: ${m.text()}`); });
+  let status = 0;
+  try { status = (await pg.goto(base + p, { waitUntil: 'load', timeout: 30000 }))?.status() || 0; } catch (e) { err.push(`không mở được: ${e.message.split('\n')[0]}`); }
+  await pg.waitForTimeout(mobile ? 1200 : 400);
+  const info = await pg.evaluate(() => ({
+    csp: window.__csp || [], cls: window.__cls || 0,
+    over: document.documentElement.scrollWidth - document.documentElement.clientWidth,
+    links: [...document.querySelectorAll('a[href^="/"]')].map((a) => a.getAttribute('href')),
+  })).catch(() => ({ csp: [], cls: 0, over: 0, links: [] }));
+  const where = `${p} (${mobile ? 'điện thoại' : 'máy tính'})`;
+  if (p === '/khong-co-trang-nay' ? status !== 404 : status !== 200) err.push(`mã trả về ${status}`);
+  for (const c of info.csp) err.push(`CSP chặn: ${c}`);
+  if (mobile && info.over > 1) err.push(`tràn ngang ${info.over}px`);
+  if (mobile && info.cls > 0.1) err.push(`xê dịch bố cục CLS ${info.cls.toFixed(3)}`);
+  for (const e of err) problems.push(`${where}: ${e}`);
+  for (const l of info.links) links.add(l);
+  await pg.close();
+}
+
+// Thi thử: bắt đầu, chọn ý, nộp bài, có kết quả
+async function flowExam(ctx, base, problems) {
+  const pg = await ctx.newPage();
+  const err = []; pg.on('pageerror', (e) => err.push(e.message));
+  await pg.goto(`${base}/thi-bang-lai-xe-may/thi-thu`);
+  await pg.click('#gx-start');
+  await pg.locator('.gx-main button, .gx-main [role="radio"], .gx-main label').first().click().catch(() => err.push('không chọn được ý'));
+  pg.once('dialog', (d) => d.accept());
+  await pg.click('[data-r="submit"]');
+  await pg.waitForSelector('#gx-result:not([hidden])', { timeout: 10000 }).catch(() => err.push('nộp bài không ra kết quả'));
+  for (const e of err) problems.push(`Luồng thi thử: ${e}`);
+  await pg.close();
+}
+
+// Thi khi mất mạng: lưu vào máy, tắt mạng, mở lại trang thi thử
+async function flowOffline(browser, base, problems) {
+  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 } });
+  await ctx.route((u) => !u.href.startsWith(base), (r) => r.abort());
+  const pg = await ctx.newPage();
+  try {
+    await pg.goto(`${base}/thi-bang-lai-xe-may/thi-thu`);
+    await pg.click('[data-r="off-save"]');
+    await pg.waitForSelector('#gx-off.is-done', { timeout: 60000 });
+    await ctx.setOffline(true);
+    await pg.goto(`${base}/thi-bang-lai-xe-may/thi-thu`);
+    await pg.click('#gx-start');
+    await pg.waitForSelector('#gx-exam:not([hidden])', { timeout: 5000 });
+  } catch (e) { problems.push(`Luồng thi khi mất mạng: ${e.message.split('\n')[0]}`); }
+  await ctx.close();
+}
+
+export async function main() {
+  const { chromium } = loadPlaywright();
+  const server = await serve();
+  const base = `http://127.0.0.1:${server.address().port}`;
+  const pages = pickPages(fs.readFileSync(path.join(DIST, 'sitemap.xml'), 'utf8'));
+  const redirects = new Set(fs.readFileSync(path.join(DIST, '_redirects'), 'utf8').split('\n').filter((l) => l.trim() && !l.trim().startsWith('#')).map((l) => l.trim().split(/\s+/)[0]));
+  const browser = await chromium.launch();
+  const problems = [], links = new Set();
+  const t = Date.now();
+  for (const [w, h, mobile, list] of [[390, 844, true, pages], [1440, 900, false, pages.filter((p) => !p.startsWith('/blog/') && !/\/cau-\d+$/.test(p))]]) {
+    const ctx = await browser.newContext({ viewport: { width: w, height: h } });
+    await ctx.addInitScript(INIT);
+    await ctx.route((u) => !u.href.startsWith(base), (r) => r.abort()); // không gọi ra ngoài (Cloudflare Analytics, Turnstile)
+    for (const p of list) await checkPage(ctx, base, p, mobile, problems, links);
+    if (!mobile) await flowExam(ctx, base, problems);
+    await ctx.close();
+  }
+  await flowOffline(browser, base, problems);
+  for (const l of links) {
+    const p = l.split(/[?#]/)[0];
+    if (!p || p.startsWith('/api/') || p.startsWith('/cdn-cgi/')) continue;
+    if (!resolveFile(p) && !redirects.has(p.replace(/\/+$/, ''))) problems.push(`Link hỏng: ${p}`);
+  }
+  await browser.close(); server.close();
+  console.log(`Đã kiểm ${pages.length} trang (điện thoại + máy tính), ${links.size} link nội bộ, 2 luồng, trong ${Math.round((Date.now() - t) / 1000)} giây.`);
+  if (problems.length) { console.log(`\n${problems.length} lỗi:\n- ${[...new Set(problems)].join('\n- ')}`); process.exitCode = 1; } else console.log('Không có lỗi.');
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) await main();
