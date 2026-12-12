@@ -27,7 +27,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main
           fetch-depth: 0
@@ -41,7 +41,7 @@ jobs:
           if [ "$CU" = "$HEAD" ]; then echo "che_do=" >> "$GITHUB_OUTPUT"; echo "Đã báo tới $HEAD, không có gì mới"; exit 0; fi
           echo "che_do=so-sanh" >> "$GITHUB_OUTPUT"; echo "cu=$CU" >> "$GITHUB_OUTPUT"
           git log --oneline "$CU..$HEAD"
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         if: steps.moc.outputs.che_do != ''
         with:
           node-version-file: .nvmrc
