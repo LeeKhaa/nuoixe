@@ -7,7 +7,6 @@ Công cụ rà: `npm run build && node scripts/kiem-seo.js` (thêm `--chi-tiet` 
 
 | Mức | Lỗi | Số trang | Ghi chú |
 |---|---|---|---|
-| P1 | URL http:// nhận hiển thị trên GSC | 1 | `http://camnangxeviet.com/thi-bang-lai-xe-may/thi-thu`. Chờ chủ web bật Always Use HTTPS ở Cloudflare; sau đó kiểm GSC không còn URL http. |
 | P2 | Title tự viết > 60 ký tự | 9 | `/` (66), `/luat-xe-may` (65), `/thi-bang-lai-xe-may` (64), `/thi-bang-lai-o-to` (63), `/muc-phat-xe-may` (63), `/thi-bang-lai-o-to/on-tap`, `/thi-bang-lai-*/van-hoa-giao-thong`, `/xe/wave-alpha-phien-ban-co-dien` (72), 1 bài blog (61, do đuôi tên web — sửa ở `/dang-bai`). Đổi title trang chủ/trụ cột là thử nghiệm thứ hạng: ghi `seo/thu-nghiem.md` trước khi đổi. |
 | P2 | Description ngoài 120–160 ký tự | 286 | Đa số trang câu hỏi thi (câu hỏi ngắn + đáp án < 120 ký tự, viết thêm chữ đệm không có ích); còn ~20 trang công cụ/chương dài 165–218 hoặc ngắn < 100. |
 | P2 | Anchor "chi tiết" → `/chinh-sach-bao-mat#tro-ly` | 969 | Ở chân khung trợ lý AI (`app/views/partials/chat.html`). Đổi chữ là đổi giao diện → cần PR chờ duyệt; giá trị SEO thấp. |
@@ -26,7 +25,7 @@ Công cụ rà: `npm run build && node scripts/kiem-seo.js` (thêm `--chi-tiet` 
 - **Trang đổi 24 giờ qua**: bài mới `/blog/bao-hiem-xe-may-bat-buoc` (link trụ cột Luật xe máy, BlogPosting + FAQ + Breadcrumb, ô số đã thay hết, dòng "Nguồn ảnh" cuối bài); bỏ dòng ghi công dưới ảnh (PR #35); `/blog/cach-tinh-tien-xang-di-lam` cập nhật (PR của SEO Executive hôm nay).
 - **GSC**: Windsor vẫn chỉ có số đến 09/12 (7 ngày 82 hiển thị / 2 nhấp), không có dữ liệu mới để so; không thấy URL lạ mới.
 - **Rà dist/**: P0 0 · P1 0 · P2 1.267 (không đổi so với 11/12: anchor "chi tiết" 971, mô tả ngoài 120–160 286, title tự viết > 60 9, ảnh > 200 KB 1). Không sửa thêm: các P2 còn lại hoặc là thử nghiệm title (chờ đủ số GSC), hoặc đổi giao diện (cần PR chờ duyệt, giá trị thấp).
-- **Chờ chủ web**: Always Use HTTPS (Cloudflare) chưa xác nhận.
+- **Chờ chủ web**: không còn. Chủ web xác nhận 12/12 đã bật Always Use HTTPS (từ 10–11/12); URL http còn trên GSC chỉ là dữ liệu cũ, không theo dõi nữa.
 
 ### 2026-12-11 — SÂU (lần đầu)
 - **Build/test**: `main` 05ac6a5 qua (182 test), build 719 trang + 404, 971 file HTML (252 trang không vào sitemap là trang câu hỏi ô tô dùng chung với bộ xe máy, canonical về trang xe máy — đúng thiết kế).
