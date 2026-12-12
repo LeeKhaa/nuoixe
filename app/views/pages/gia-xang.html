@@ -34,6 +34,26 @@
       </table></div>
       <p class="tk-note">Lịch sử giá lưu từ kỳ {{since}}, mỗi kỳ mới tự thêm vào. Giá xăng điều chỉnh vào thứ Năm hằng tuần, áp dụng từ 15:00.</p>
     </section>
+    <section class="tk-card" aria-labelledby="gx-lit">
+      <div class="tk-card__h"><h2 id="gx-lit">Đổ xăng bao nhiêu tiền được bao nhiêu lít?</h2><span class="t-small muted">giá {{price}}/lít</span></div>
+      <div class="table-wrap"><table class="table">
+        <caption class="visually-hidden">Số lít xăng và quãng đường đi được theo số tiền đổ, giá vùng 1 kỳ này</caption>
+        <thead><tr><th scope="col">Đổ</th><th scope="col" class="is-num">Được (lít)</th>{{#popular}}<th scope="col" class="is-num">{{name}} đi được</th>{{/popular}}</tr></thead>
+        <tbody>{{#byAmount}}<tr><th scope="row">{{money}}</th><td class="is-num">{{lit}}</td>{{#km}}<td class="is-num">~{{v}} km</td>{{/km}}</tr>{{/byAmount}}</tbody>
+      </table></div>
+      <p class="tk-note">Số lít = tiền đổ ÷ giá vùng 1 kỳ này. Số km tính theo mức tiêu hao nhiên liệu hãng công bố, đi thực tế trong phố thường được ít hơn. Xem cách tính chi tiết ở bài <a href="/blog/cach-tinh-tien-xang-di-lam">cách tính tiền xăng đi làm</a>.</p>
+    </section>
+
+    <section class="tk-card" aria-labelledby="gx-tank">
+      <div class="tk-card__h"><h2 id="gx-tank">Đổ đầy bình xăng xe máy hết bao nhiêu tiền?</h2><span class="t-small muted">giá {{price}}/lít</span></div>
+      <div class="table-wrap"><table class="table">
+        <caption class="visually-hidden">Tiền đổ đầy bình xăng từng mẫu xe máy theo giá vùng 1 kỳ này</caption>
+        <thead><tr><th scope="col">Xe</th><th scope="col" class="is-num">Bình xăng (lít)</th><th scope="col" class="is-num">Đổ đầy hết</th></tr></thead>
+        <tbody>{{#fullTank}}<tr><th scope="row"><a href="/xe/{{slug}}">{{name}}</a></th><td class="is-num">{{tank}}</td><td class="is-num">~{{money}}</td></tr>{{/fullTank}}</tbody>
+      </table></div>
+      <p class="tk-note">Dung tích bình theo thông số của hãng; tiền đổ đầy làm tròn 100 đ, tính khi bình cạn hẳn nên đổ thực tế thường ít hơn.</p>
+    </section>
+
     <p class="tk-links"><a href="/chi-phi-nuoi-xe">Tính tiền xăng mỗi tháng cho xe của bạn →</a><a href="/xe-dien-hay-xe-xang">So với xe máy điện →</a></p>
   </div>
 </div>

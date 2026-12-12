@@ -26,7 +26,7 @@ test('mỗi route có đường dẫn riêng, bắt đầu bằng /', () => {
 });
 
 test('build ra trang chủ, 404 và file tĩnh', () => {
-  assert.deepEqual(pages, routes.filter((r) => !r.draft && !r.nositemap).map((r) => r.path));
+  assert.deepEqual(pages, routes.filter((r) => !r.draft && !r.nositemap && !r.noindex).map((r) => r.path));
   for (const f of ['/index.html', '/404.html', '/css/tokens.css', '/css/components.css', '/css/main.css', '/js/nuoixe.js', '/favicon.svg', '/_headers', '/robots.txt']) {
     assert.ok(fs.existsSync(new URL(`../dist${f}`, import.meta.url)), `thiếu ${f}`);
   }
@@ -226,10 +226,10 @@ test('danh sách /xe: đủ xe, link tới từng trang; trang chủ và menu d�
 test('sitemap.xml có mọi trang (trừ 404), robots.txt trỏ tới sitemap', async () => {
   const { routes } = await import('../app/routes.js');
   const xml = read('/sitemap.xml');
-  for (const r of routes.filter((x) => !x.draft && !x.nositemap)) assert.ok(xml.includes(`<loc>${site.url}${r.path}</loc>`), r.path);
+  for (const r of routes.filter((x) => !x.draft && !x.nositemap && !x.noindex)) assert.ok(xml.includes(`<loc>${site.url}${r.path}</loc>`), r.path);
   assert.ok(!/<loc>[^<]*\/404(\.html)?<\/loc>/.test(xml)); // trang 404 (không phải /cau-404)
-  assert.equal((xml.match(/<url>/g) || []).length, routes.filter((x) => !x.draft && !x.nositemap).length);
-  for (const r of routes.filter((x) => x.nositemap)) assert.ok(!xml.includes(`<loc>${site.url}${r.path}</loc>`), r.path);
+  assert.equal((xml.match(/<url>/g) || []).length, routes.filter((x) => !x.draft && !x.nositemap && !x.noindex).length);
+  for (const r of routes.filter((x) => x.nositemap || x.noindex)) assert.ok(!xml.includes(`<loc>${site.url}${r.path}</loc>`), r.path);
   assert.ok(read('/robots.txt').includes(`Sitemap: ${site.url}/sitemap.xml`));
 });
 
@@ -240,6 +240,13 @@ test('mọi trang: 1 thẻ h1, title, description, canonical khớp đường d�
     assert.equal((html.match(/<h1[ >]/g) || []).length, 1, r.path);
     assert.match(html, /<title>[^<]{10,}<\/title>/, r.path);
     assert.match(html, /<meta name="description" content="[^"]{30,}">/, r.path);
+    // Trang ôn tập chỉ có khung (noindex): có robots noindex, follow, không canonical
+    if (r.noindex) {
+      assert.ok(html.includes('<meta name="robots" content="noindex, follow">'), r.path);
+      assert.ok(!html.includes('rel="canonical"'), r.path);
+      assert.match(html, /<html lang="vi"/, r.path);
+      continue;
+    }
     // Trang trùng (nositemap) trỏ canonical về bản gốc bên xe máy
     const canon = r.nositemap ? r.path.replace('/thi-bang-lai-o-to/', '/thi-bang-lai-xe-may/') : r.path;
     assert.ok(html.includes(`<link rel="canonical" href="${site.url}${canon}">`), r.path);
@@ -397,6 +404,11 @@ test('trang giá xăng, xe điện, phí sang tên: kết quả dựng sẵn, c�
   const gx = read('/gia-xang/index.html');
   assert.match(gx, /class="gx-chart gx-chart--d"/);
   assert.match(gx, /petrolimex\.com\.vn\/ndi\/thong-cao-bao-chi/);
+  // Bảng đổ N nghìn được bao nhiêu lít, đổ đầy bình từng xe (link tới trang xe)
+  assert.match(gx, /id="gx-lit"/);
+  assert.match(gx, /<th scope="row">20\.000\sđ<\/th><td class="is-num">[\d,]+<\/td>/);
+  assert.match(gx, /id="gx-tank"/);
+  assert.match(gx, /<a href="\/xe\/vision">Honda Vision<\/a><\/th><td class="is-num">4,8<\/td><td class="is-num">~[\d.]+\s?đ</);
   const xd = read('/xe-dien-hay-xe-xang/index.html');
   assert.match(xd, /data-r="save"[^>]*>[\d.]+\sđ</);
   assert.match(xd, /yamaha-motor\.com\.vn\/xe\/neos/);
@@ -647,4 +659,17 @@ test('trang quản trị: noindex, không vào sitemap, robots chặn, có dữ 
   assert.deepEqual(Object.keys(m.categories), ['chi-phi', 'tra-gop', 'chon-xe', 'kien-thuc', 'luat-xe']);
   // Model luật bài chạy được trên trình duyệt (không dùng node:)
   assert.doesNotMatch(read('/js/models/blog.rules.js'), /from 'node:/);
+});
+
+test('fuelTables: số lít = tiền ÷ giá, tiền đổ đầy = bình × giá làm tròn 100 đ', async () => {
+  const { fuelTables } = await import('../app/controllers/thongtin.controller.js');
+  const t = fuelTables(20000, [
+    { slug: 'vision', fullName: 'Honda Vision', tank: 4.8, fuel: { l100: 1.88 } },
+    { slug: 'wave-alpha-110', fullName: 'Honda Wave Alpha 110', tank: 3.7, fuel: { l100: 1.72 } },
+    { slug: 'khong-binh', fullName: 'Xe X', tank: null, fuel: { l100: 2 } },
+  ]);
+  assert.equal(t.byAmount[0].lit, '1');
+  assert.deepEqual(t.byAmount[0].km.map((k) => k.v), [53, 58]);
+  assert.deepEqual(t.fullTank.map((x) => x.slug), ['wave-alpha-110', 'vision']);
+  assert.match(t.fullTank[1].money, /^96\.000\s?đ$/);
 });

@@ -20,6 +20,14 @@ Công cụ rà: `npm run build && node scripts/kiem-seo.js` (thêm `--chi-tiet` 
 
 ## Nhật ký
 
+### 2026-12-12 — Báo cáo "Đã thu thập dữ liệu – hiện chưa được lập chỉ mục" (33 URL, GSC chốt 07/12)
+- **Dữ liệu**: file xuất GSC chủ web gửi (Coverage Drilldown). Cả 33 URL crawl ngày **09/12**, tức 1 ngày sau khi site lên và **trước** các PR nâng chất lượng 11/12 (giải thích câu thi, bài viết lại). Gồm cả trang chủ và mọi trang trụ cột/công cụ.
+- **Phân loại**: 1 trang chủ · 12 trang công cụ/trụ cột (/chi-phi-nuoi-xe, /tra-gop-xe-may, /gia-xang, /gia-lan-banh, /so-sanh-xe, /xe, /muc-phat-xe-may, /kiem-dinh-khi-thai, /xe-dien-hay-xe-xang, /thi-bang-lai-xe-may, /thi-bang-lai-o-to, /chinh-sach-bao-mat) · 8 câu thi xe máy · 2 câu thi ô tô (cau-20, cau-34: canonical về bản xe máy, đúng thiết kế) · 2 trang ôn tập (/thi-bang-lai-xe-may/luyen-sa-hinh, /thi-bang-lai-o-to/on-tap) · 4 trang xe · 1 giá lăn bánh (/freego) · 2 bài blog · /chi-phi-nuoi-xe?xe=vision (canonical về /chi-phi-nuoi-xe, đúng) · /rss.xml (feed, không cần index).
+- **Kết luận**: không có lỗi kỹ thuật (0 noindex, canonical đúng, có trong sitemap, 0 trang mồ côi). Khi cả trang chủ cũng "chưa index" ở lần crawl đầu thì nguyên nhân chính là **tên miền mới 1 ngày, chưa có tín hiệu tin cậy/liên kết ngoài**, không phải từng trang hỏng. Google sẽ crawl lại; cần thời gian + link ngoài + yêu cầu lập chỉ mục thủ công cho vài trang chính.
+- **Đã sửa (PR này)**: (1) /thi-bang-lai-*/on-tap và /luyen-sa-hinh (4 URL) chỉ có khung, câu hỏi do JS lấy theo tiến độ trên máy, trùng ý định với trang chương Sa hình → `noindex, follow`, bỏ khỏi sitemap (cờ route `noindex`, layout biến `toolOnly`). (2) /gia-xang mỏng nhất trong nhóm trụ cột (244 chữ) mà đang có hiển thị → thêm 2 bảng dựng sẵn từ giá kỳ này: "đổ 20k/30k/50k/100k được bao nhiêu lít, Vision/Wave đi bao xa" và "đổ đầy bình từng xe hết bao nhiêu" (30 xe, link tới /xe/*; trang xe trước đó ít link vào: winner-x 4, wave-rsx 6).
+- **Không làm**: không noindex trang câu thi (đã có giải thích riêng từ 11/12, chờ crawl lại); không đụng /rss.xml, ?xe= (đã canonical).
+- **Đo lại**: 26/12 xin chủ web xuất lại báo cáo Lập chỉ mục trang; mong số "Đã thu thập – chưa index" giảm, trang chủ + trụ cột được index.
+
 ### 2026-12-12 — NHANH
 - **Build/test**: `main` 18732ad qua (216 test), build 721 trang + 404, 973 file HTML.
 - **Trang đổi 24 giờ qua**: bài mới `/blog/bao-hiem-xe-may-bat-buoc` (link trụ cột Luật xe máy, BlogPosting + FAQ + Breadcrumb, ô số đã thay hết, dòng "Nguồn ảnh" cuối bài); bỏ dòng ghi công dưới ảnh (PR #35); `/blog/cach-tinh-tien-xang-di-lam` cập nhật (PR của SEO Executive hôm nay).

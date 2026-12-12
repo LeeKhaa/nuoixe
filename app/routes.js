@@ -33,8 +33,8 @@ export const routes = [
   ...gplx.KINDS.flatMap((g) => [
     { path: g.BASE, handler: g.hub },
     { path: `${g.BASE}/thi-thu`, handler: g.thiThu },
-    { path: `${g.BASE}/on-tap`, handler: () => g.onTap('sai') },
-    { path: `${g.BASE}/luyen-sa-hinh`, handler: () => g.onTap('sa-hinh') },
+    { path: `${g.BASE}/on-tap`, handler: () => g.onTap('sai'), noindex: true },
+    { path: `${g.BASE}/luyen-sa-hinh`, handler: () => g.onTap('sa-hinh'), noindex: true },
     { path: `${g.BASE}/meo-nho`, handler: g.meoNho },
     ...g.CHAPTERS.map((c) => ({ path: c.href, handler: () => g.chapter(c.slug) })),
     // Câu trùng với bộ xe máy: trang vẫn có nhưng canonical về bản xe máy, không vào sitemap
