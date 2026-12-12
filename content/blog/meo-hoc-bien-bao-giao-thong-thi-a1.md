@@ -12,7 +12,8 @@ anh:
     alt: "Biển cấm quay đầu xe ở ngã tư Trường Chinh, Hà Nội"
     chu_thich: "Biển cấm quay đầu: hình tròn viền đỏ, gạch chéo đỏ, thuộc nhóm biển báo cấm (ảnh Hà Nội)"
   - commons: "File:Road sign, Hải Vân Pass, Vietnam (6944549862).jpg"
-    alt: "Biển báo bên đường đèo Hải Vân"
+    alt: "Biển nền xanh báo địa phận Đà Nẵng trên đèo Hải Vân"
+    chu_thich: "Biển chữ nhật nền xanh chữ trắng thuộc nhóm biển chỉ dẫn: chỉ báo thông tin, không cấm hay bắt buộc"
 summary: "Đừng học thuộc từng câu. Nhìn hình dạng và màu để biết biển thuộc nhóm nào (tròn viền đỏ là cấm, tam giác vàng là nguy hiểm, tròn xanh là hiệu lệnh, vuông xanh là chỉ dẫn), rồi học kỹ các cặp biển dễ nhầm. Phần biển báo có {{sl.gplx-a1-bien-bao}} trong bộ {{sl.gplx-a1-bo-cau}} ôn thi A1, mỗi đề có 8 câu."
 faq:
   - q: "Đề thi lý thuyết A1 có bao nhiêu câu biển báo?"
@@ -58,6 +59,8 @@ Một câu trong bộ đề hỏi thẳng "có bao nhiêu nhóm biển báo hi�
 | Biển chỉ dẫn | Vuông hoặc chữ nhật, nền xanh | Thông tin, hướng đi, nơi chốn | Vuông xanh là "biết thêm" |
 | Biển phụ | Vuông hoặc chữ nhật, nền trắng, viền đen | Bổ sung cho biển chính | Đi kèm, đứng dưới biển khác |
 
+![Biển nền xanh báo địa phận Đà Nẵng trên đèo Hải Vân](anh-2)
+
 Có một ngoại lệ đáng nhớ: biển **STOP (Dừng lại)** nền đỏ chữ trắng thuộc nhóm **hiệu lệnh**, và gặp biển này thì **mọi xe, kể cả xe ưu tiên**, đều phải dừng. Bộ đề có hẳn một câu hỏi "khi gặp biển nào xe ưu tiên theo luật định vẫn phải dừng lại", đáp án là biển STOP.
 
 Khi đọc đề, hãy xác định nhóm trước khi đọc đáp án. Câu hỏi "biển nào cấm…" thì loại ngay các biển tam giác vàng và vuông xanh; câu hỏi "biển nào chỉ dẫn…" thì tìm biển vuông xanh. Cách này loại được một nửa lựa chọn trước khi phải nhớ chi tiết.
@@ -92,8 +95,6 @@ Thêm hai điểm hay bị hỏi kèm hình:
 
 - **Vòng xuyến có biển bắt buộc đi theo đảo an toàn**: khi muốn chuyển hướng, người lái **bắt buộc** chạy vòng theo hướng mũi tên.
 - **Làn đường dành riêng cho từng loại xe**: tại đoạn có biển này, xe **được phép chuyển sang làn khác** khi bảo đảm an toàn; đây là câu nhiều người chọn nhầm "không được".
-
-![Biển báo trên phố có xe máy qua lại](anh-2)
 
 ## Mẹo 4: Nhớ thứ tự hiệu lực khi biển, đèn và người điều khiển "nói khác nhau"
 
