@@ -35,7 +35,7 @@ function setupCard(e) {
     <h2>Kết nối Google Search Console</h2>
     <p>${esc(e.message)} Kết nối một lần (miễn phí), sau đó trang này hiện lượt bấm, lượt hiển thị, vị trí trên Google của từng bài.</p>
     <ol>${(e.data?.setup || []).map((s) => `<li>${esc(s)}</li>`).join('')}</ol>
-    <p class="ad-muted">Khóa chỉ dán vào Cloudflare (Secret), không gửi qua chat, không đưa lên GitHub. Tài khoản dịch vụ chỉ có quyền đọc số liệu.</p>
+    <p class="ad-muted">Client secret và mã làm mới chỉ dán vào Cloudflare (Secret), không gửi qua chat, không đưa lên GitHub. Quyền xin là chỉ đọc số liệu Search Console.</p>
   </section>`;
 }
 

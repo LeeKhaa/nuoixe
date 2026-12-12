@@ -26,6 +26,12 @@ beforeEach(() => {
     calls.push({ url, init });
     if (url.endsWith('/cdn-cgi/access/certs')) return Response.json({ keys: [jwk] });
     if (url === 'https://oauth2.googleapis.com/token') {
+      const form = new URLSearchParams(String(init.body));
+      if (form.get('grant_type') === 'refresh_token') {
+        if (form.get('client_id') !== 'id-gia' || form.get('client_secret') !== 'bi-mat-gia') return Response.json({ error: 'invalid_client' }, { status: 401 });
+        if (form.get('refresh_token') !== 'ma-lam-moi') return Response.json({ error: 'invalid_grant' }, { status: 400 });
+        return Response.json({ access_token: 'tok', expires_in: 3599 });
+      }
       const assertion = new URLSearchParams(String(init.body)).get('assertion');
       const [hh, pp, ss] = assertion.split('.');
       const ok = await subtle.verify('RSASSA-PKCS1-v1_5', sa.publicKey, Buffer.from(ss, 'base64url'), new TextEncoder().encode(`${hh}.${pp}`));
@@ -94,4 +100,23 @@ test('hiệu quả: khoảng ngày lùi 3 ngày, kỳ trước nối liền', ()
   const s = shape({ totCur: [], totPrev: [], pagesCur: [], pagesPrev: [], pq: [row([`${U}/x/`, 'q'], 0, 50, NEAR.to + 1)] }, 7, r);
   assert.deepEqual(s.near, []);
   assert.equal(s.totals.cur.clicks, 0);
+});
+
+test('hiệu quả: đăng nhập bằng tài khoản Google của chủ trang (mã làm mới), báo rõ khi mã hỏng', async () => {
+  const oauth = { GSC_CLIENT_EMAIL: '', GSC_PRIVATE_KEY: '', GSC_OAUTH_CLIENT_ID: 'id-gia', GSC_OAUTH_CLIENT_SECRET: 'bi-mat-gia', GSC_REFRESH_TOKEN: 'ma-lam-moi' };
+  const r = await call('seo?days=28', env(oauth));
+  assert.equal(r.status, 200, JSON.stringify(r.data));
+  assert.equal(r.data.totals.cur.clicks, 100);
+  const tok = calls.filter((c) => c.url.includes('oauth2'));
+  assert.equal(tok.length, 1);
+  assert.equal(new URLSearchParams(String(tok[0].init.body)).get('grant_type'), 'refresh_token');
+  resetSeoCache();
+  const bad = await call('seo?days=28', env({ ...oauth, GSC_REFRESH_TOKEN: 'cu' }));
+  assert.equal(bad.status, 503);
+  assert.match(bad.data.error, /hết hạn hoặc đã bị thu hồi/);
+  resetSeoCache();
+  assert.match((await call('seo?days=28', env({ ...oauth, GSC_OAUTH_CLIENT_SECRET: 'sai' }))).data.error, /CLIENT_SECRET sai/);
+  resetSeoCache(); gscStatus = 403;
+  assert.match((await call('seo?days=7', env(oauth))).data.error, /chủ sở hữu trang/);
+  assert.equal((await call('seo?days=7', env({ ...oauth, GSC_REFRESH_TOKEN: '' }))).data.setup.length, 5, 'thiếu một mã thì coi như chưa cấu hình');
 });
