@@ -12,6 +12,7 @@
     </header>
     {{{heroHtml}}}
     <div class="post__body">{{{post.html}}}</div>
+    {{#photoCredits}}<p class="post__credits">Nguồn ảnh: {{{photoCredits}}}</p>{{/photoCredits}}
 
     {{#post.tool}}<a class="bn-cta" href="{{href}}">{{{icons.calc}}}<span><small>Tự tính với số của bạn</small><b>{{title}}</b><span>{{desc}}</span></span><span class="btn btn--primary">Mở công cụ</span></a>{{/post.tool}}
 

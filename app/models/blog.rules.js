@@ -46,11 +46,19 @@ export function picture(img, { sizes, attrs = '' }) {
 }
 // Cột bài rộng tối đa 720px (màn ≥ 1100px), dưới đó gần full màn hình trừ lề 2 × 16px
 export const POST_SIZES = '(min-width: 1100px) 720px, calc(100vw - 32px)';
+// Dưới ảnh chỉ có chú thích; công tác giả/giấy phép gom về 1 dòng "Nguồn ảnh" cuối bài (photoCredits), vẫn đúng giấy phép CC
 export function figure(img, { hero = false } = {}) {
-  const credit = img.credit ? (img.source ? `<a href="${escAttr(img.source)}" rel="nofollow noopener" target="_blank">${escAttr(img.credit)}</a>` : escAttr(img.credit)) : '';
-  const cap = [escAttr(img.caption), credit].filter(Boolean).join(' · ');
+  const cap = escAttr(img.caption);
   const load = hero ? 'fetchpriority="high"' : 'loading="lazy"';
   return `<figure class="post__fig${hero ? ' post__fig--hero' : ''}">${picture(img, { sizes: POST_SIZES, attrs: `${load} decoding="async"` })}${cap ? `<figcaption>${cap}</figcaption>` : ''}</figure>`;
+}
+// Dòng "Nguồn ảnh" cuối bài: mỗi ảnh có credit (bỏ chữ "Ảnh: " ở đầu), link tới trang tệp gốc
+export function photoCredits(images = []) {
+  const seen = new Set();
+  return images.filter((i) => i?.credit && !seen.has(i.credit) && seen.add(i.credit)).map((i) => {
+    const text = escAttr(String(i.credit).replace(/^Ảnh:\s*/i, ''));
+    return i.source ? `<a href="${escAttr(i.source)}" rel="nofollow noopener" target="_blank">${text}</a>` : text;
+  }).join('; ');
 }
 // Dòng ![mô tả](anh-N) → khối <figure>; ảnh chưa có tệp thì bỏ dòng đó
 export function placeImages(md, images) {
@@ -167,13 +175,13 @@ export function validate(front, file = '', { cums = null } = {}) {
 // Kiểm tra bài đã đăng: chạy mỗi lần build (sai thì build dừng, bài không lên web) và khi bấm Đăng ở trang quản trị.
 // Cho phép gõ số tay và link ra ngoài (https://), nhưng link nội bộ phải trỏ tới trang có thật.
 export const POST_LIMITS = { title: [20, 70], description: [80, 170] };
-// Alt ảnh: chỉ mô tả nội dung ảnh, ngắn (khoảng 50 ký tự). Nguồn, tác giả, giấy phép, link ảnh để ở chú thích/credit, không ở alt.
+// Alt ảnh: chỉ mô tả nội dung ảnh, ngắn (khoảng 50 ký tự). Nguồn, tác giả, giấy phép, link ảnh hiện ở dòng "Nguồn ảnh" cuối bài, không ở alt.
 export const ALT_MAX = 60;
 const ALT_NGUON = /https?:|www\.|wikimedia|commons|nguồn|tác giả|giấy phép|\bcc[ -]?by|\bcc0\b|public domain|ảnh:|photo|©/i;
 export function checkAlt(alt) {
   const a = String(alt || '').trim();
   if (!a) return 'Ảnh thiếu alt: viết 1 câu ngắn mô tả nội dung ảnh.';
-  if (ALT_NGUON.test(a)) return `Alt "${a}" chứa nguồn/link ảnh. Alt chỉ mô tả nội dung ảnh; nguồn để ở chú thích.`;
+  if (ALT_NGUON.test(a)) return `Alt "${a}" chứa nguồn/link ảnh. Alt chỉ mô tả nội dung ảnh; nguồn ảnh tự hiện ở dòng "Nguồn ảnh" cuối bài.`;
   if (a.length > ALT_MAX) return `Alt "${a}" dài ${a.length} ký tự, cần ≤ ${ALT_MAX} (khoảng 50 ký tự là vừa).`;
   return null;
 }

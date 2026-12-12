@@ -252,6 +252,8 @@ body > main { flex: 1 0 auto; }
 .post__fig img { display: block; width: 100%; height: auto; border-radius: 12px; background: var(--line); }
 .post__fig figcaption { font-size: 14px; line-height: 20px; color: var(--muted); }
 .post__fig figcaption a { color: inherit; font-weight: 400; text-decoration: underline; }
+.post__credits { margin: var(--space-4) 0 0; font-size: 13px; line-height: 18px; color: var(--muted); }
+.post__credits a { color: inherit; font-weight: 400; text-decoration: underline; }
 .post__fig--hero { margin: var(--space-5) 0; }
 .bl-faq { display: flex; flex-direction: column; gap: var(--space-3); margin-top: var(--space-5); }
 .bl-faq h2 { margin: 0; scroll-margin-top: calc(var(--header-h) + var(--space-5)); }
