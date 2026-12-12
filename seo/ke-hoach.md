@@ -36,19 +36,26 @@ Site mới (Google bắt đầu hiển thị từ 8/12), nên tháng này lo **n
 - câu hỏi trọng lượng đơn lẻ ("lead bao nhiêu kg", "wave alpha bao nhiêu ký") → trả lời bằng trang /xe/*, không viết bài riêng
 
 **Bài cũ cần cập nhật** (tính là 1 bài của ngày, giữ slug, ghi `updated:`):
-1. `cach-tinh-tien-xang-di-lam` — đã có hiển thị vị trí 8–9 cho "20k tiền xăng đi được bao nhiêu km", "đi 60km hết bao nhiêu tiền xăng": thêm phần trả lời thẳng 2 câu này bằng ô số giá xăng; lên ≥ 1.000 chữ. *(/seo-executive làm 12/12 nếu /dang-bai chưa làm)*
+1. ~~`cach-tinh-tien-xang-di-lam`~~ — xong 12/12 (SEO Executive). Không sửa lại trước 26/12 (đang đo).
 2. `lai-phang-va-lai-giam-dan` (760 chữ) — bổ sung ví dụ tính bằng công cụ /tra-gop-xe-may.
 3. `mua-xe-may-cho-sinh-vien` (~950 chữ) — thêm phần chi phí gửi xe/thay nhớt có nguồn.
 
 ## Việc của /seo-executive (việc tăng trưởng, mỗi ngày 1 việc)
 
 - [x] 11/12: link nội bộ cụm Chọn xe (3 bài, ghi `seo/thu-nghiem.md`)
-- [ ] Cập nhật `cach-tinh-tien-xang-di-lam` cho 2 query đang hiển thị (nếu /dang-bai chưa nhận)
+- [x] 12/12: cập nhật `cach-tinh-tien-xang-di-lam` cho 2 query đang hiển thị (thêm ô số `xang20k.*`, `xang60.*`, `{xe}.km-20k`, `{xe}.tien-60km`; ghi `seo/thu-nghiem.md`)
 - [ ] Link nội bộ cụm Nuôi xe và Trả góp: bài trả góp → /gia-lan-banh; bài chi phí → /gia-xang
 - [ ] Rà công cụ nhận ít link nội bộ (sau khi /seo-ky-thuat có bản đồ link)
 - [ ] Off-page: tìm 1–3 câu hỏi diễn đàn/báo về tiền xăng, trả góp mà công cụ trả lời trực tiếp; soạn sẵn cho chủ web
 
 ## Nhật ký điều hành (mới nhất ở trên)
+
+### 2026-12-12 (thứ Bảy, ngày thường)
+- Sức khỏe: `npm test` 216/216, build 721 trang đạt. /seo-ky-thuat NHANH: P0 0, P1 0.
+- /dang-bai: 11/12 chiều đăng `kiem-dinh-khi-thai-xe-may-bao-nhieu-tien`, 12/12 sáng đăng `bao-hiem-xe-may-bat-buoc` (cụm Luật, đúng kế hoạch; số có nguồn qua ô `sl.*`, đã link trụ cột). Bài nháp "tiết kiệm xăng" 11/12 đã bị xóa qua /admin, không đăng lại.
+- GSC: Windsor chưa có số sau 09/12 → không so được tuần; giữ baseline 82 hiển thị / 2 nhấp.
+- Tăng trưởng: cập nhật `cach-tinh-tien-xang-di-lam` trả lời thẳng "20k tiền xăng đi được bao nhiêu km" và "đi 60 km hết bao nhiêu tiền xăng" (bảng + 2 FAQ, số tự tính từ giá xăng).
+- Việc tăng trưởng tiếp theo: link nội bộ cụm Nuôi xe và Trả góp.
 
 ### 2026-12-11 (lần chạy đầu)
 - Cài `/seo-executive` (chạy mỗi ngày 11:13), tạo `seo/chien-luoc.md`, `seo/ke-hoach.md`, `seo/thu-nghiem.md`; `/dang-bai` Bước 1 đọc file này.

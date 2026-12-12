@@ -2,7 +2,7 @@
 title: "Cách tính tiền xăng xe máy đi làm mỗi tháng (có bảng)"
 description: "Cách tính tiền xăng xe máy mỗi tháng từ quãng đường, mức ăn xăng và giá xăng, kèm bảng tiền xăng các xe phổ biến khi đi 15, 30, 50 km/ngày."
 date: 2026-12-06T09:04
-updated: 2026-12-11
+updated: 2026-12-12
 reviewed: 2026-12-06
 keyword: "cách tính tiền xăng xe máy"
 category: chi-phi
@@ -14,6 +14,10 @@ faq:
     a: "Lấy 100 chia cho mức ăn xăng. Ví dụ {{ab160.ten}} ăn {{ab160.l100}} L/100 km thì đi được khoảng {{ab160.kml}} km mỗi lít, theo số hãng công bố."
   - q: "Đi làm 30 km mỗi ngày thì tiền xăng bao nhiêu một tháng?"
     a: "Tùy xe. Đi 26 ngày, xăng {{xang.gia}}/lít: {{vision.ten}} khoảng {{vision.xang30}}, {{ab160.ten}} khoảng {{air-blade-160.xang30}}, {{wave-alpha-110.ten}} khoảng {{wave-alpha-110.xang30}} mỗi tháng."
+  - q: "20k tiền xăng đi được bao nhiêu km?"
+    a: "Với xăng {{xang.gia}}/lít, 20.000 đ mua được khoảng {{xang20k.lit}} lít. Xe ăn 2 L/100 km đi được khoảng {{xang20k.km}} km; theo số hãng công bố, {{wave-alpha-110.ten}} đi khoảng {{wave-alpha-110.km-20k}} km, {{vision.ten}} khoảng {{vision.km-20k}} km, {{ab160.ten}} khoảng {{air-blade-160.km-20k}} km."
+  - q: "Đi 60 km hết bao nhiêu tiền xăng xe máy?"
+    a: "Xe ăn 2 L/100 km cần {{xang60.lit}} lít cho 60 km, tức khoảng {{xang60.tien}} với xăng {{xang.gia}}/lít. Xe số tiết kiệm như {{wave-alpha-110.ten}} hết khoảng {{wave-alpha-110.tien-60km}}, xe ga như {{ab160.ten}} khoảng {{air-blade-160.tien-60km}}."
   - q: "Có nên dùng số ăn xăng của hãng không?"
     a: "Dùng để ước tính và so giữa các xe thì được. Thực tế thường khác vì cách chạy, tải, đường kẹt. Nếu bạn đã đo được số của xe mình thì dùng số đó."
   - q: "Giá xăng tăng thì tiền xăng mỗi tháng tăng bao nhiêu?"
@@ -61,6 +65,34 @@ Nếu xe bạn đổ loại xăng rẻ hơn, hãy thay giá đó vào công th�
 ## Ví dụ 2: {{ab160.ten}} đi 30 km mỗi ngày
 
 Hãng công bố mức ăn xăng {{ab160.l100}} L/100 km. Đi 30 km/ngày, 26 ngày là {{ab30.km}} km, hết {{ab30.lit}} lít, khoảng **{{ab30.tien}}** mỗi tháng. Bình xăng {{ab.binh}} lít, đổ đầy hết khoảng {{ab.day-binh}}.
+
+## 20k tiền xăng đi được bao nhiêu km?
+
+Với giá {{xang.gia}}/lít, **20.000 đ mua được khoảng {{xang20k.lit}} lít**. Số km đi được = số lít × km mỗi lít của xe:
+
+- Xe ăn 2 L/100 km (tức 50 km mỗi lít): khoảng **{{xang20k.km}} km**.
+- {{future-125-fi.ten}}: khoảng {{future-125-fi.km-20k}} km.
+- {{wave-alpha-110.ten}}: khoảng {{wave-alpha-110.km-20k}} km.
+- {{vision.ten}}: khoảng {{vision.km-20k}} km.
+- {{lead-125.ten}}: khoảng {{lead-125.km-20k}} km.
+- {{ab160.ten}}: khoảng {{air-blade-160.km-20k}} km.
+
+Các số trên dùng mức ăn xăng hãng công bố, nên đi phố đông thực tế thường ngắn hơn một chút. Muốn tính cho số tiền khác (50k, 100k), làm tương tự: số tiền ÷ giá xăng × km mỗi lít.
+
+## Đi 60 km hết bao nhiêu tiền xăng?
+
+Tiền xăng cho một quãng đường = số km × mức ăn xăng ÷ 100 × giá xăng. Với 60 km (ví dụ đi làm 30 km mỗi chiều):
+
+| Xe | Mức ăn xăng (hãng) | Tiền xăng 60 km |
+|---|---:|---:|
+| Xe ăn 2 L/100 km | 2 L/100 km | {{xang60.tien}} |
+| {{future-125-fi.ten}} | {{future-125-fi.l100}} L/100 km | {{future-125-fi.tien-60km}} |
+| {{wave-alpha-110.ten}} | {{wave-alpha-110.l100}} L/100 km | {{wave-alpha-110.tien-60km}} |
+| {{vision.ten}} | {{vision.l100}} L/100 km | {{vision.tien-60km}} |
+| {{lead-125.ten}} | {{lead-125.l100}} L/100 km | {{lead-125.tien-60km}} |
+| {{ab160.ten}} | {{ab160.l100}} L/100 km | {{air-blade-160.tien-60km}} |
+
+Nếu ngày nào cũng đi 60 km thì nhân với số ngày đi trong tháng; cột "30 km/ngày" ở bảng dưới đã tính sẵn cho trường hợp đi 30 km mỗi ngày, còn 60 km/ngày thì gấp đôi cột đó.
 
 ## Bảng tiền xăng các xe phổ biến
 
