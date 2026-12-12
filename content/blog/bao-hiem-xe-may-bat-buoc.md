@@ -1,6 +1,6 @@
 ---
 title: "Bảo hiểm xe máy bắt buộc 2026: còn phải mua, giá bao nhiêu?"
-description: "Bảo hiểm xe máy bắt buộc vẫn phải mua sau 15/12/2026: giá {{phi.bao-hiem}}/năm gồm VAT, bồi thường tới đâu, khi nào bị từ chối và không có bị phạt bao nhiêu."
+description: "Bảo hiểm xe máy bắt buộc vẫn phải mua sau 15/12/2026: giá {{phi.bao-hiem}}/năm gồm VAT, bồi thường tới đâu, khi nào bị từ chối và không mua thì bị phạt bao nhiêu."
 date: 2026-12-12T08:45
 draft: true
 keyword: "bảo hiểm xe máy bắt buộc"
@@ -8,11 +8,11 @@ category: luat-xe
 tool: /muc-phat-xe-may
 cars: [vision, wave-alpha-110]
 anh:
-  - tim: "Hanoi motorbike traffic"
-    alt: "Mô tả tạm, sửa lại sau khi xem ảnh"
-    chu_thich: "Mọi xe máy lưu thông ở Việt Nam đều phải có bảo hiểm TNDS bắt buộc còn hạn"
-  - tim: "Vietnam traffic police"
-    alt: "Mô tả tạm, sửa lại sau khi xem ảnh"
+  - commons: "File:Kim Ma motorbike traffic HN.jpg"
+    alt: "Dòng xe máy đông đúc chờ qua giao lộ ở Hà Nội buổi tối, phía sau là biểu tượng Khuê Văn Các"
+    chu_thich: "Mọi xe máy lưu thông ở Việt Nam đều phải có bảo hiểm TNDS bắt buộc còn hạn (ảnh Hà Nội)"
+  - commons: "File:A City Police Traffic Patrol Vehicle.jpg"
+    alt: "Xe ô tô tuần tra màu trắng sọc xanh có chữ Cảnh sát giao thông trên một con phố ở Việt Nam"
     chu_thich: "Khi bị kiểm tra, có thể xuất trình giấy chứng nhận bảo hiểm bản giấy hoặc bản điện tử"
 summary: "Vẫn bắt buộc. Thông tư 158/2026/TT-BTC chỉ bãi bỏ Thông tư 04/2021/TT-BTC (văn bản hướng dẫn cũ) từ 15/12/2026; nghĩa vụ mua nằm ở Luật Kinh doanh bảo hiểm 2022 và Nghị định 67/2023/NĐ-CP. Phí xe từ 50 cc là {{sl.bh-phi-tren-50cc}}/năm chưa VAT ({{phi.bao-hiem}} gồm VAT), không có bị phạt {{sl.phat-khong-bh-tu}} đến {{sl.phat-khong-bh-den}}."
 faq:
@@ -42,7 +42,7 @@ Không. Thứ bị bỏ là **Thông tư 04/2021/TT-BTC**, không phải bảo h
 
 Nói gọn: nếu bạn đang có giấy chứng nhận còn hạn thì không phải làm gì thêm. Nếu đã hết hạn, nên mua lại, vì mức phạt và quyền lợi không thay đổi.
 
-![Xe máy lưu thông trên đường phố Việt Nam](anh-1)
+![Dòng xe máy chờ qua giao lộ ở Hà Nội](anh-1)
 
 ## Bảo hiểm xe máy bắt buộc giá bao nhiêu?
 
@@ -54,7 +54,7 @@ Phí do nhà nước quy định ở Phụ lục I Nghị định 67/2023/NĐ-CP
 | Mô tô 2 bánh dưới 50 cc | {{sl.bh-phi-duoi-50cc}} | xe số, xe ga 50 cc cho học sinh |
 | Xe máy điện | {{sl.bh-phi-xe-may-dien}} | xe máy điện các hãng |
 
-Với xe từ 50 cc, số tiền bạn thực trả là **{{phi.bao-hiem}} một năm**, chia ra khoảng **{{phi.bao-hiem-thang}} mỗi tháng**. Đây là khoản nhỏ nhất trong chi phí nuôi xe; bạn có thể xem nó đứng cạnh tiền xăng, nhớt, gửi xe ra sao bằng [công cụ tính chi phí nuôi xe](/chi-phi-nuoi-xe), hoặc đọc bài [nuôi xe máy 1 tháng hết bao nhiêu tiền](/blog/chi-phi-nuoi-xe-may-1-thang).
+Với xe từ 50 cc, số tiền bạn thực trả là **{{phi.bao-hiem}} một năm**, chia ra khoảng **{{phi.bao-hiem-thang}} mỗi tháng**. Đây là một trong những khoản nhỏ nhất của chi phí nuôi xe; bạn có thể xem nó đứng cạnh tiền xăng, nhớt, gửi xe ra sao bằng [công cụ tính chi phí nuôi xe](/chi-phi-nuoi-xe), hoặc đọc bài [nuôi xe máy 1 tháng hết bao nhiêu tiền](/blog/chi-phi-nuoi-xe-may-1-thang).
 
 Vài điều nên biết về giá:
 
@@ -87,7 +87,7 @@ Nghị định 67/2023/NĐ-CP liệt kê các trường hợp công ty bảo hi�
 
 Hai trường hợp đầu cho thấy giấy chứng nhận bảo hiểm chỉ có giá trị khi bạn lái xe đúng luật. Nếu chưa có bằng, xem [lệ phí thi bằng lái](/le-phi-thi-bang-lai) và ôn ở trang [thi thử bằng lái xe máy](/thi-bang-lai-xe-may).
 
-![Cảnh sát giao thông làm nhiệm vụ trên đường](anh-2)
+![Xe tuần tra của Cảnh sát giao thông](anh-2)
 
 ## Không có bảo hiểm xe máy bị phạt bao nhiêu?
 
