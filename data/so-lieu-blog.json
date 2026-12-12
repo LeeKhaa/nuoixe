@@ -219,6 +219,97 @@
           "quote": "TP.HCM dự kiến có 300 điểm kiểm định khí thải xe máy vào cuối năm 2027"
         }
       ]
+    },
+    {
+      "key": "bh-phi-tren-50cc",
+      "value": 60000,
+      "unit": "đ",
+      "note": "Phí bảo hiểm bắt buộc TNDS 1 năm, mô tô 2 bánh từ 50 cc trở lên, chưa gồm VAT (Phụ lục I Nghị định 67/2023/NĐ-CP)",
+      "checked": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://vksndtc.gov.vn/tin-tong-hop/quy-dinh-moi-ve-bao-hiem-bat-buoc-trach-nhiem-dan--d8-t11592.html?Page=1",
+          "quote": "mô tô 2 bánh từ 50cc trở lên là 60.000 đồng"
+        }
+      ]
+    },
+    {
+      "key": "bh-phi-duoi-50cc",
+      "value": 55000,
+      "unit": "đ",
+      "note": "Phí bảo hiểm bắt buộc TNDS 1 năm, mô tô 2 bánh dưới 50 cc, chưa gồm VAT (Phụ lục I Nghị định 67/2023/NĐ-CP)",
+      "checked": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://vksndtc.gov.vn/tin-tong-hop/quy-dinh-moi-ve-bao-hiem-bat-buoc-trach-nhiem-dan--d8-t11592.html?Page=1",
+          "quote": "mô tô 2 bánh dưới 50 cc là 55.000 đồng"
+        }
+      ]
+    },
+    {
+      "key": "bh-phi-xe-may-dien",
+      "value": 55000,
+      "unit": "đ",
+      "note": "Phí bảo hiểm bắt buộc TNDS 1 năm, xe máy điện, chưa gồm VAT (Phụ lục I Nghị định 67/2023/NĐ-CP)",
+      "checked": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://vksndtc.gov.vn/tin-tong-hop/quy-dinh-moi-ve-bao-hiem-bat-buoc-trach-nhiem-dan--d8-t11592.html?Page=1",
+          "quote": "xe máy điện là 55.000 đồng"
+        }
+      ]
+    },
+    {
+      "key": "bh-muc-nguoi",
+      "value": 150,
+      "unit": "triệu đồng",
+      "note": "Mức trách nhiệm bảo hiểm bắt buộc TNDS chủ xe cơ giới với thiệt hại về sức khỏe, tính mạng: cho một người trong một vụ tai nạn (Nghị định 67/2023/NĐ-CP)",
+      "checked": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://vksndtc.gov.vn/tin-tong-hop/quy-dinh-moi-ve-bao-hiem-bat-buoc-trach-nhiem-dan--d8-t11592.html?Page=1",
+          "quote": "là 150 triệu đồng cho một người trong một vụ tai nạn"
+        }
+      ]
+    },
+    {
+      "key": "bh-muc-tai-san",
+      "value": 50,
+      "unit": "triệu đồng",
+      "note": "Mức trách nhiệm bảo hiểm bắt buộc TNDS với thiệt hại tài sản do xe mô tô hai bánh, ba bánh, xe gắn máy (kể cả xe máy điện) gây ra, trong một vụ tai nạn (Nghị định 67/2023/NĐ-CP)",
+      "checked": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://vksndtc.gov.vn/tin-tong-hop/quy-dinh-moi-ve-bao-hiem-bat-buoc-trach-nhiem-dan--d8-t11592.html?Page=1",
+          "quote": "là 50 triệu đồng trong một vụ tai nạn"
+        }
+      ]
+    },
+    {
+      "key": "phat-khong-bh-tu",
+      "value": 200000,
+      "unit": "đ",
+      "note": "Mức phạt thấp nhất người điều khiển xe mô tô, xe gắn máy không có giấy chứng nhận bảo hiểm bắt buộc TNDS còn hiệu lực (điểm b khoản 2 Điều 18 Nghị định 168/2024/NĐ-CP)",
+      "checked": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://hethongphapluat.com/phap-luat/node/12919",
+          "quote": "Phạt tiền từ 200.000 đồng đến 300.000 đồng đối với người điều khiển xe mô tô, xe gắn máy"
+        }
+      ]
+    },
+    {
+      "key": "phat-khong-bh-den",
+      "value": 300000,
+      "unit": "đ",
+      "note": "Mức phạt cao nhất người điều khiển xe mô tô, xe gắn máy không có giấy chứng nhận bảo hiểm bắt buộc TNDS còn hiệu lực (điểm b khoản 2 Điều 18 Nghị định 168/2024/NĐ-CP)",
+      "checked": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://hethongphapluat.com/phap-luat/node/12919",
+          "quote": "Phạt tiền từ 200.000 đồng đến 300.000 đồng đối với người điều khiển xe mô tô, xe gắn máy"
+        }
+      ]
     }
   ]
 }
