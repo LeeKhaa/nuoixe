@@ -1,8 +1,8 @@
 ---
 title: "Mẹo học biển báo giao thông thi A1: nhớ nhanh, ít nhầm"
 description: "Mẹo học biển báo giao thông thi A1: đoán nhóm biển qua hình và màu, phân biệt các cặp biển dễ nhầm, lộ trình ôn {{sl.gplx-a1-bien-bao}} biển báo trong 5 buổi."
-date: 2026-12-12T16:40
-draft: true
+date: 2026-12-12T16:25
+reviewed: 2026-12-12
 keyword: "mẹo học biển báo giao thông thi A1"
 category: kien-thuc
 cum: thi-bang-lai
