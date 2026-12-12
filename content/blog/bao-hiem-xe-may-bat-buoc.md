@@ -1,8 +1,8 @@
 ---
 title: "Bảo hiểm xe máy bắt buộc 2026: còn phải mua, giá bao nhiêu?"
 description: "Bảo hiểm xe máy bắt buộc vẫn phải mua sau 15/12/2026: giá {{phi.bao-hiem}}/năm gồm VAT, bồi thường tới đâu, khi nào bị từ chối và không mua thì bị phạt bao nhiêu."
-date: 2026-12-12T08:45
-draft: true
+date: 2026-12-12T08:22
+reviewed: 2026-12-12
 keyword: "bảo hiểm xe máy bắt buộc"
 category: luat-xe
 tool: /muc-phat-xe-may
