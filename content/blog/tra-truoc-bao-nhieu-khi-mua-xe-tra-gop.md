@@ -78,6 +78,6 @@ Nếu tiền góp đó quá sức, đừng kéo kỳ hạn ra cho nhẹ tháng m
 3. **Chọn kỳ hạn ngắn nhất** mà tiền góp vẫn nằm trong mức trên. Trong ví dụ trên, rút ngắn kỳ hạn giảm lãi nhiều hơn trả trước thêm.
 4. **Hỏi rõ gói vay**: lãi phẳng hay giảm dần, có bảo hiểm khoản vay, phí hồ sơ, phí thu hộ, phí trả trước hạn không. Xin ghi vào giấy.
 
-Mọi số trong bài tính theo công thức lãi giảm dần, dùng giá hãng đề xuất. Giá cửa hàng và điều kiện vay thật có thể khác.
+Mọi số trong bài tính theo công thức lãi giảm dần, dùng giá hãng đề xuất. Giá cửa hàng và điều kiện vay thật có thể khác. Ngoài tiền trả trước, khi nhận xe bạn còn phải nộp lệ phí trước bạ, phí biển số và bảo hiểm; xem tổng số tiền này bằng [công cụ tính giá lăn bánh](/gia-lan-banh) để không bị thiếu tiền lúc ra cửa hàng.
 
 Muốn biết với xe và số tiền của mình thì nên trả trước bao nhiêu, nhập giá xe, mức trả trước và kỳ hạn vào [công cụ tính trả góp xe máy](/tra-gop-xe-may) để so ngay tiền góp mỗi tháng và lãi suất thật. Giá và tiền nuôi xe hằng tháng của xe ví dụ có ở trang [{{ab160.ten}}](/xe/air-blade-160).

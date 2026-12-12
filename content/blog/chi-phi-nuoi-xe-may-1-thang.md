@@ -57,7 +57,7 @@ Bảng dưới tính với giá xăng {{xang.gia}}/lít ({{xang.ghi-chu}}), 26 n
 | [{{vision.ten}}](/xe/vision) | {{vision.l100}} | {{vision.xang15}} | {{vision.xang30}} | {{vision.xang50}} |
 | [{{air-blade-160.ten}}](/xe/air-blade-160) | {{air-blade-160.l100}} | {{air-blade-160.xang15}} | {{air-blade-160.xang30}} | {{air-blade-160.xang50}} |
 
-Số hãng công bố đo trong điều kiện chuẩn. Đi phố đông, chở nặng, lốp non hơi thì thực tế tốn hơn. Giá xăng cũng đổi theo kỳ điều chỉnh, nên con số trên tự cập nhật theo giá mới nhất. Muốn hiểu kỹ cách tính, xem bài [cách tính tiền xăng đi làm mỗi tháng](/blog/cach-tinh-tien-xang-di-lam).
+Số hãng công bố đo trong điều kiện chuẩn. Đi phố đông, chở nặng, lốp non hơi thì thực tế tốn hơn. Giá xăng cũng đổi theo kỳ điều chỉnh, nên con số trên tự cập nhật theo giá mới nhất (xem [giá xăng hôm nay](/gia-xang) và lịch sử điều chỉnh). Muốn hiểu kỹ cách tính, xem bài [cách tính tiền xăng đi làm mỗi tháng](/blog/cach-tinh-tien-xang-di-lam).
 
 ## Tiền gửi xe: phụ thuộc nơi bạn sống
 

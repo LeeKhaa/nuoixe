@@ -61,7 +61,7 @@ Nhiều người tính tiền nuôi xe chỉ nghĩ tới xăng. Thật ra ở H�
 | [{{vision.ten}}](/xe/vision), đi 30 km/ngày | {{vision.xang30}} | {{sl.gui-xe-thang-hn}} |
 | [{{wave-alpha-110.ten}}](/xe/wave-alpha-110), đi 15 km/ngày | {{wave-alpha-110.xang15}} | {{sl.gui-xe-thang-hn}} |
 
-Tiền xăng tính theo mức ăn xăng hãng công bố, 26 ngày/tháng, giá xăng {{xang.gia}}/lít ({{xang.ghi-chu}}). Mức hãng công bố là số tham khảo, giá xăng đổi theo từng kỳ điều chỉnh.
+Tiền xăng tính theo mức ăn xăng hãng công bố, 26 ngày/tháng, giá xăng {{xang.gia}}/lít ({{xang.ghi-chu}}). Mức hãng công bố là số tham khảo, giá xăng đổi theo từng kỳ điều chỉnh; giá mới nhất có ở trang [giá xăng hôm nay](/gia-xang).
 
 Nhà gần chỗ làm, đi xe số tiết kiệm xăng, thì vé gửi xe tháng còn đắt hơn tiền xăng **{{gx.wave-xang15-chenh}}**. Muốn biết tiền xăng của bạn tính ra sao, xem [cách tính tiền xăng đi làm](/blog/cach-tinh-tien-xang-di-lam).
 
