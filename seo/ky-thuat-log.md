@@ -21,6 +21,13 @@ Công cụ rà: `npm run build && node scripts/kiem-seo.js` (thêm `--chi-tiet` 
 
 ## Nhật ký
 
+### 2026-12-12 — NHANH
+- **Build/test**: `main` 18732ad qua (216 test), build 721 trang + 404, 973 file HTML.
+- **Trang đổi 24 giờ qua**: bài mới `/blog/bao-hiem-xe-may-bat-buoc` (link trụ cột Luật xe máy, BlogPosting + FAQ + Breadcrumb, ô số đã thay hết, dòng "Nguồn ảnh" cuối bài); bỏ dòng ghi công dưới ảnh (PR #35); `/blog/cach-tinh-tien-xang-di-lam` cập nhật (PR của SEO Executive hôm nay).
+- **GSC**: Windsor vẫn chỉ có số đến 09/12 (7 ngày 82 hiển thị / 2 nhấp), không có dữ liệu mới để so; không thấy URL lạ mới.
+- **Rà dist/**: P0 0 · P1 0 · P2 1.267 (không đổi so với 11/12: anchor "chi tiết" 971, mô tả ngoài 120–160 286, title tự viết > 60 9, ảnh > 200 KB 1). Không sửa thêm: các P2 còn lại hoặc là thử nghiệm title (chờ đủ số GSC), hoặc đổi giao diện (cần PR chờ duyệt, giá trị thấp).
+- **Chờ chủ web**: Always Use HTTPS (Cloudflare) chưa xác nhận.
+
 ### 2026-12-11 — SÂU (lần đầu)
 - **Build/test**: `main` 05ac6a5 qua (182 test), build 719 trang + 404, 971 file HTML (252 trang không vào sitemap là trang câu hỏi ô tô dùng chung với bộ xe máy, canonical về trang xe máy — đúng thiết kế).
 - **GSC** (30 ngày, gói trial chỉ 30 ngày nên chưa so được 28 vs 28): 9 hiển thị, 0 nhấp; `/gia-xang` 6 hiển thị vị trí 8,7; `/thi-bang-lai-xe-may/bien-bao` 3 hiển thị vị trí 8. Không có URL lạ (www, workers.dev, `?`, `/` cuối). Chưa trang nào đủ 14 ngày để kết luận "0 hiển thị = chưa index" (bài cũ nhất đăng 06/12). Không có ăn thịt từ khóa. Không có file Page indexing/PageSpeed trong `seo/du-lieu/`.

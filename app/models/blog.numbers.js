@@ -140,6 +140,12 @@ export function numbers() {
   set('ab30.tien', formatVND(fab.total));
   set('ab.day-binh', formatVND(ab.tank * xang.price));
   set('ab.binh', formatSo(ab.tank, 1));
+  // 20.000 đ xăng đi được bao xa, đi 60 km hết bao nhiêu (xe ăn 2 L/100 km)
+  const lit20k = 20000 / xang.price;
+  set('xang20k.lit', formatSo(lit20k, 2));
+  set('xang20k.km', formatSo(lit20k * 50));
+  set('xang60.lit', formatSo(60 * 2 / 100, 1));
+  set('xang60.tien', formatVND(60 * 2 / 100 * xang.price));
   // Mọi mẫu xe có trang: {slug}.ten, .gia, .l100, .xang30, .gop12… (xem CAR_KEYS)
   for (const m of xe.withPage()) {
     const g = (months) => plan({ price: m.price.min, downPct: 30, months, ratePct: 1.5 });
@@ -152,6 +158,8 @@ export function numbers() {
       'tra-truoc': formatVND(g12.down), gop12: formatVND(g12.monthly), 'gop12-lai': formatVND(g12.interest),
       gop24: formatVND(g24.monthly), 'gop24-lai': formatVND(g24.interest),
       nuoi30: formatVND(fuel(30, m.fuel.l100).total + bhThang),
+      'km-20k': formatSo((20000 / xang.price) * m.kmPerLitre),
+      'tien-60km': formatVND((60 * m.fuel.l100 / 100) * xang.price),
     };
     // Thông số hãng công bố (có thì mới có ô)
     if (m.specs?.weight?.kg) v.kg = `${formatSo(m.specs.weight.kg, 0)} kg`;
@@ -209,6 +217,7 @@ export const CAR_KEYS = {
   xang15: 'tiền xăng/tháng khi đi 15 km/ngày, 26 ngày', xang30: 'tiền xăng/tháng khi đi 30 km/ngày, 26 ngày', xang50: 'tiền xăng/tháng khi đi 50 km/ngày, 26 ngày',
   'tra-truoc': 'trả trước 30% giá thấp nhất', gop12: 'trả góp mỗi tháng: trả trước 30%, 12 tháng, lãi giảm dần 1,5%/tháng', 'gop12-lai': 'tổng lãi gói 12 tháng đó',
   gop24: 'trả góp mỗi tháng: trả trước 30%, 24 tháng, lãi giảm dần 1,5%/tháng', 'gop24-lai': 'tổng lãi gói 24 tháng đó',
+  'km-20k': 'số km đi được với 20.000 đ tiền xăng (mức ăn xăng hãng công bố)', 'tien-60km': 'tiền xăng đi 60 km',
   nuoi30: 'tiền xăng (30 km/ngày, 26 ngày) + bảo hiểm bắt buộc chia 12, mỗi tháng; chưa gồm gửi xe, nhớt, bảo dưỡng',
   kg: 'khối lượng bản thân, kèm "kg" (chỉ xe có số hãng công bố)', yen: 'chiều cao yên, kèm "mm" (chỉ xe có số hãng công bố)',
 };
@@ -220,6 +229,8 @@ export const GENERAL_KEYS = {
   'sangten.con-lai-1': 'tỷ lệ chất lượng còn lại xe dùng trong 1 năm (tính lệ phí trước bạ)', 'sangten.con-lai-2': 'tỷ lệ còn lại: trên 1 đến 3 năm',
   'sangten.con-lai-3': 'tỷ lệ còn lại: trên 3 đến 6 năm', 'sangten.con-lai-4': 'tỷ lệ còn lại: trên 6 đến 10 năm', 'sangten.con-lai-5': 'tỷ lệ còn lại: trên 10 năm',
   'phi.bao-hiem': 'bảo hiểm TNDS bắt buộc xe máy trên 50 cc, 1 năm, gồm VAT (Nghị định 67/2023)', 'phi.bao-hiem-thang': 'bảo hiểm đó chia 12 tháng',
+  'xang20k.lit': 'số lít mua được với 20.000 đ', 'xang20k.km': 'số km đi được với 20.000 đ, xe ăn 2 L/100 km',
+  'xang60.lit': 'số lít để đi 60 km, xe ăn 2 L/100 km', 'xang60.tien': 'tiền xăng đi 60 km, xe ăn 2 L/100 km',
   'xang.gia': 'giá xăng RON 95 site đang dùng (đồng/lít)', 'xang.ghi-chu': 'ghi chú giá xăng, vd. "giá vùng 1 từ 03/12/2026"; viết trong ngoặc sau {{xang.gia}}', 'ngay-du-lieu': 'ngày tra dữ liệu xe',
   'vay.so-vay': 'số vay ví dụ (Air Blade 160, trả trước 30%)', 'phang.tong-lai': 'tổng lãi phẳng 1,5%/tháng 12 tháng của khoản vay ví dụ',
   'giam.tong-lai': 'tổng lãi giảm dần 1,5%/tháng 12 tháng của khoản vay ví dụ', 'phang.lai-that-nam': 'lãi suất thật/năm của lãi phẳng 1,5%/tháng',
