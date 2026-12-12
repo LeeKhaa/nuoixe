@@ -8,9 +8,9 @@ category: kien-thuc
 cum: thi-bang-lai
 tool: /thi-bang-lai-xe-may
 anh:
-  - tim: "Vietnam road sign"
+  - tim: "Vietnam traffic sign"
     alt: "Biển báo giao thông bên đường ở Việt Nam"
-  - tim: "Hanoi traffic sign"
+  - tim: "Hanoi street signs"
     alt: "Biển báo trên phố có xe máy qua lại"
 summary: "Đừng học thuộc từng câu. Nhìn hình dạng và màu để biết biển thuộc nhóm nào (tròn viền đỏ là cấm, tam giác vàng là nguy hiểm, tròn xanh là hiệu lệnh, vuông xanh là chỉ dẫn), rồi học kỹ các cặp biển dễ nhầm. Phần biển báo có {{sl.gplx-a1-bien-bao}} trong bộ {{sl.gplx-a1-bo-cau}} ôn thi A1, mỗi đề có 8 câu."
 faq:
