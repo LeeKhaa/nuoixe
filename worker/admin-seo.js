@@ -123,10 +123,10 @@ export function shape({ totCur, totPrev, pagesCur, pagesPrev, pq }, days, range)
 }
 
 const dataCache = new Map();
-export async function seoData(env, days, now = Date.now()) {
+export async function seoData(env, days, now = Date.now(), { fresh = false } = {}) {
   const k = `${env.GSC_SITE || DEFAULT_SITE}|${days}`;
   const hit = dataCache.get(k);
-  if (hit && now - hit.at < CACHE_MS) return hit.data;
+  if (hit && !fresh && now - hit.at < CACHE_MS) return hit.data;
   const token = await accessToken(env, now);
   const range = ranges(days, now);
   const q = (r, extra = {}) => query(env, token, { ...r, type: 'web', dataState: 'final', ...extra });
@@ -157,7 +157,7 @@ export async function seoRoute(route, request, env) {
   const days = Number(url.searchParams.get('days') || 28);
   if (!DAYS.includes(days)) return fail(400, 'Số ngày không hợp lệ.');
   try {
-    const d = await seoData(env, days);
+    const d = await seoData(env, days, Date.now(), { fresh: url.searchParams.get('fresh') === '1' });
     const path = url.searchParams.get('path');
     if (path) {
       const p = d.pages.find((x) => x.path === path) || null;

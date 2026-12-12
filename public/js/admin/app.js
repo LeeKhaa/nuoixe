@@ -61,6 +61,18 @@ export function errorBox(e) {
   return `<div class="alert alert--danger" role="alert"><p><b>Không tải được.</b> ${esc(e.message)}</p></div>`;
 }
 
+// Nút “Làm mới”: hiện đang tải, chạy lại màn hình, báo giờ đã làm mới
+export function onReload(main, run) {
+  const b = main.querySelector('[data-reload]');
+  if (!b) return;
+  b.addEventListener('click', async () => {
+    b.disabled = true; b.setAttribute('aria-busy', 'true'); b.textContent = 'Đang tải…';
+    await run();
+    const d = new Date(Date.now() + 7 * 3600e3);
+    toast(`Đã làm mới lúc ${String(d.getUTCHours()).padStart(2, '0')}:${String(d.getUTCMinutes()).padStart(2, '0')}.`, 'success');
+  });
+}
+
 // Hộp thoại tạm: thêm vào trang, đóng là gỡ. Nút [data-close] đóng hộp.
 export function openDialog(html, { wide = false } = {}) {
   const d = document.createElement('dialog');

@@ -1,6 +1,6 @@
 // Màn Trợ lý: lượt hỏi AI hôm nay so với giới hạn, 👍/👎 14 ngày, câu trả lời bị chấm 👎 để sửa trợ lý.
 // Chỉ đọc bộ đếm có sẵn trong KV; web không lưu nội dung câu hỏi, trừ câu người dùng chấm 👎 (90 ngày, không kèm IP).
-import { api, esc, when, toast, errorBox } from './app.js';
+import { api, esc, when, toast, errorBox, onReload } from './app.js';
 
 const dm = (iso) => iso.slice(5, 10).split('-').reverse().join('/');
 
@@ -20,7 +20,7 @@ export async function chatPage(main) {
     </section>`;
   if (!t.kv) {
     main.innerHTML = `${head}<div class="alert alert--warning"><p>Worker chưa gắn KV (CHAT_KV) nên không có số đếm lượt hỏi và đánh giá.</p></div>${ai}`;
-    main.querySelector('[data-reload]').addEventListener('click', () => chatPage(main));
+    onReload(main, () => chatPage(main));
     return;
   }
   const up = t.feedback.reduce((s, x) => s + x.up, 0), down = t.feedback.reduce((s, x) => s + x.down, 0);
@@ -53,7 +53,7 @@ export async function chatPage(main) {
       <details><summary>Câu trả lời của trợ lý</summary><p class="ad-fbl__a">${esc(x.a)}</p></details>
     </li>`).join('')}</ul>` : '<p class="ad-muted">Không có câu nào bị chấm 👎.</p>'}
   </section>`;
-  main.querySelector('[data-reload]').addEventListener('click', () => chatPage(main));
+  onReload(main, () => chatPage(main));
   main.querySelectorAll('[data-done]').forEach((b) => b.addEventListener('click', async () => {
     b.setAttribute('aria-busy', 'true'); b.disabled = true;
     try { await api('tro-ly/xong', { method: 'POST', body: { id: b.dataset.done } }); b.closest('li').remove(); toast('Đã bỏ khỏi danh sách.', 'success'); }

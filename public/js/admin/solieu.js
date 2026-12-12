@@ -1,6 +1,6 @@
 // Màn Số liệu: giá xăng (hiện tại + lịch sử), giá xe, cảnh báo số liệu cũ / việc cập nhật lỗi,
 // sửa tay khi thấy sai (bắt buộc ghi link nguồn), lịch sử sửa và hoàn tác lần sửa tay gần nhất.
-import { api, esc, when, ago, toast, errorBox, openDialog, parseMoney, money, setGuard } from './app.js';
+import { api, esc, when, ago, toast, errorBox, onReload, openDialog, parseMoney, money, setGuard } from './app.js';
 import { runBadge } from './overview.js';
 
 const fold = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/gi, 'd').toLowerCase();
@@ -110,7 +110,7 @@ export async function dataPage(main, params = new URLSearchParams()) {
   tables(main, state, draw);
 
   const reload = () => dataPage(main, new URLSearchParams(location.hash.split('?')[1] || ''));
-  main.querySelector('[data-reload]').addEventListener('click', reload);
+  onReload(main, reload);
   main.querySelector('[data-edit-xang]').addEventListener('click', () => editXang(d, reload));
   rows.addEventListener('click', (e) => { const s = e.target.closest('[data-edit-xe]')?.dataset.editXe; if (s) editXe(d, d.xe.models.find((mo) => mo.slug === s), reload); });
   main.querySelectorAll('[data-undo]').forEach((b) => b.addEventListener('click', async () => {

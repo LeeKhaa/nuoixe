@@ -83,6 +83,8 @@ test('hiệu quả: ký JWT tài khoản dịch vụ, gộp số theo trang, t�
   assert.equal(one.data.page.clicks, 30);
   assert.equal(calls.length, n, 'lần sau lấy từ bộ nhớ, không gọi Google');
   assert.equal((await call('seo?days=28&path=/blog/khong-co')).data.page, null);
+  await call('seo?days=28&fresh=1');
+  assert.ok(calls.length > n + 1, 'bấm Làm mới thì lấy lại từ Google');
 });
 
 test('hiệu quả: chưa thêm tài khoản vào Search Console thì hướng dẫn rõ', async () => {

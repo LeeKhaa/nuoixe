@@ -1,6 +1,6 @@
 // Màn Hiệu quả: số liệu Google Search Console (lượt bấm, hiển thị, CTR, vị trí) cho cả web và từng bài,
 // từ khoá sắp lên trang 1. Chỉ đọc. Chưa kết nối thì hiện các bước kết nối.
-import { api, esc, when, errorBox, meta, money } from './app.js';
+import { api, esc, when, errorBox, meta, money, onReload } from './app.js';
 
 const PERIODS = [7, 28, 90];
 const dm = (iso) => String(iso || '').slice(5, 10).split('-').reverse().join('/');
@@ -39,7 +39,7 @@ function setupCard(e) {
   </section>`;
 }
 
-export async function seoPage(main, params = new URLSearchParams()) {
+export async function seoPage(main, params = new URLSearchParams(), { fresh = false } = {}) {
   const days = PERIODS.includes(Number(params.get('ky'))) ? Number(params.get('ky')) : 28;
   const head = (sub) => `
   <header class="ad-head">
@@ -50,11 +50,11 @@ export async function seoPage(main, params = new URLSearchParams()) {
     </div>
   </header>`;
   const wire = () => {
-    main.querySelector('[data-reload]')?.addEventListener('click', () => seoPage(main, params));
+    onReload(main, () => seoPage(main, params, { fresh: true }));
     main.querySelectorAll('[data-ky]').forEach((b) => b.addEventListener('click', () => { location.hash = `#/hieu-qua?ky=${b.dataset.ky}`; }));
   };
   let d, m;
-  try { [d, m] = await Promise.all([api(`seo?days=${days}`), meta()]); } catch (e) {
+  try { [d, m] = await Promise.all([api(`seo?days=${days}${fresh ? '&fresh=1' : ''}`), meta()]); } catch (e) {
     main.innerHTML = head('Số liệu từ Google Search Console.') + (e.data?.setup ? setupCard(e) : errorBox(e));
     wire();
     return;
