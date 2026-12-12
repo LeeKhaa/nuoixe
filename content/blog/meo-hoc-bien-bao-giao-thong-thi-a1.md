@@ -8,10 +8,11 @@ category: kien-thuc
 cum: thi-bang-lai
 tool: /thi-bang-lai-xe-may
 anh:
-  - tim: "Vietnam traffic sign"
-    alt: "Biển báo giao thông bên đường ở Việt Nam"
-  - tim: "Hanoi street signs"
-    alt: "Biển báo trên phố có xe máy qua lại"
+  - commons: "File:Trường Chinh Street, Hanoi 005.jpg"
+    alt: "Biển cấm quay đầu xe ở ngã tư Trường Chinh, Hà Nội"
+    chu_thich: "Biển cấm quay đầu: hình tròn viền đỏ, gạch chéo đỏ, thuộc nhóm biển báo cấm (ảnh Hà Nội)"
+  - commons: "File:Road sign, Hải Vân Pass, Vietnam (6944549862).jpg"
+    alt: "Biển báo bên đường đèo Hải Vân"
 summary: "Đừng học thuộc từng câu. Nhìn hình dạng và màu để biết biển thuộc nhóm nào (tròn viền đỏ là cấm, tam giác vàng là nguy hiểm, tròn xanh là hiệu lệnh, vuông xanh là chỉ dẫn), rồi học kỹ các cặp biển dễ nhầm. Phần biển báo có {{sl.gplx-a1-bien-bao}} trong bộ {{sl.gplx-a1-bo-cau}} ôn thi A1, mỗi đề có 8 câu."
 faq:
   - q: "Đề thi lý thuyết A1 có bao nhiêu câu biển báo?"
@@ -43,7 +44,7 @@ Bộ câu hỏi ôn cho A1, A có **{{sl.gplx-a1-bo-cau}}**, chọn từ bộ **
 
 Một điều nên biết: hiện chỉ có 8 câu biển báo, nên sai quá 4 câu ở phần này là chắc chắn trượt dù các phần khác làm đúng hết. Câu hỏi biển báo luôn kèm hình, đáp án thường là "Biển 1", "Biển 2", "Cả ba biển", nên **phải nhận ra biển**, không đoán theo chữ được.
 
-![Biển báo giao thông bên đường ở Việt Nam](anh-1)
+![Biển cấm quay đầu xe ở ngã tư Trường Chinh, Hà Nội](anh-1)
 
 ## Mẹo 1: Nhìn hình dạng và màu để biết biển thuộc nhóm nào
 
