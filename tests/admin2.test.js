@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import { parse as parseYaml } from 'yaml';
-import { admin, resetAccessCache, resetMetaCache, jpegSize, linkingFiles, analyse, gitSha, summarize } from '../worker/admin.js';
+import { admin, resetAccessCache, resetMetaCache, jpegSize, linkingFiles, analyse, gitSha, summarize, publishScheduled } from '../worker/admin.js';
 import { parseTokenExpiry } from '../worker/admin-core.js';
 import { TABLE_PATHS, scan, editableFields, editTable, checkTable } from '../worker/data-tables.js';
 import { editXang, editXe, warnings, STALE } from '../worker/admin-data.js';
@@ -50,7 +50,7 @@ beforeEach(() => {
   const blog = fs.readdirSync(new URL('content/blog/', ROOT)).map((f) => `content/blog/${f}`);
   const cum = fs.readdirSync(new URL('content/cum/', ROOT)).map((f) => `content/cum/${f}`);
   const imgs = fs.readdirSync(new URL('public/img/blog/xe-may-cho-nu/', ROOT)).map((f) => `public/img/blog/xe-may-cho-nu/${f}`);
-  seed([...blog, ...cum, ...imgs, 'data/xe.json', 'data/xang.json', 'data/lich-su-xang.json', ...TABLE_PATHS]);
+  seed(['public/_redirects', ...blog, ...cum, ...imgs, 'data/xe.json', 'data/xang.json', 'data/lich-su-xang.json', ...TABLE_PATHS]);
   globalThis.fetch = async (url, init = {}) => {
     url = String(url);
     const method = init.method || 'GET';
@@ -85,6 +85,9 @@ beforeEach(() => {
       if (failPatch || repo.commits.get(body.sha).parents[0] !== repo.head) return Response.json({ message: 'not fast forward' }, { status: 422 });
       repo.head = body.sha; return ok({});
     }
+    const cr = path.match(/^\/commits\/([0-9a-z]+)\/check-runs$/);
+    if (cr) return ok({ check_runs: repo.checks || [] });
+    if (path.startsWith('/compare/')) return ok({ ahead_by: 2, base_commit: { commit: { message: 'Bản đang chạy\n\nchi tiết', author: { date: '2026-12-10T00:00:00Z' } } } });
     const cm = path.match(/^\/commits\/([0-9a-z]+)$/);
     if (cm) {
       const c = repo.commits.get(cm[1]);
@@ -98,6 +101,15 @@ beforeEach(() => {
     }
     if (path.startsWith('/actions/workflows/')) return ok({ workflow_runs: [] });
     const ct = path.match(/^\/contents\/(.+)$/);
+    if (ct && method === 'PUT') {
+      const f = decodeURIComponent(ct[1]);
+      const t = new Map(treeOf('main'));
+      if ((t.get(f) || undefined) !== (body.sha || undefined)) return Response.json({ message: 'sha' }, { status: 409 });
+      const b = blobSha(body.content); repo.blobs.set(b, body.content); t.set(f, b);
+      const tid = `t${repo.n++}`; repo.trees.set(tid, t);
+      const id = `c${repo.n++}`.padEnd(40, '0'); repo.commits.set(id, { tree: tid, parents: [repo.head], message: body.message }); repo.head = id;
+      return ok({ content: { sha: b }, commit: { sha: id } });
+    }
     if (ct) {
       const t = treeOf(u.searchParams.get('ref') || 'main');
       const f = decodeURIComponent(ct[1]);
@@ -151,12 +163,17 @@ test('xoá bài: một commit xoá bài + toàn bộ ảnh; khôi phục lại �
   assert.ok([...treeOf('main').keys()].every((f) => !f.includes(slug)));
   assert.match(lastCommit().message, /^Xoá bài: Xe máy cho nữ/);
   assert.match(lastCommit().message, new RegExp(`^slug: ${slug}$`, 'm'));
+  // Link cũ chuyển 301 về trang trụ cột của cụm (chuyên mục chon-xe → /chon-xe-may), cùng commit xoá
+  assert.equal(r.data.redirect, '/chon-xe-may');
+  assert.match(fileText('public/_redirects'), new RegExp(`^/blog/${slug} /chon-xe-may 301$`, 'm'));
+  assert.match(fileText('public/_redirects'), /^\/blog\/chuyen-muc \/blog 301$/m, 'giữ các dòng cũ');
   const list = await call('posts');
   assert.equal(list.data.deleted[0].slug, slug);
   const back = await call('restore', { method: 'POST', body: { commit: list.data.deleted[0].sha } });
   assert.equal(back.status, 200, JSON.stringify(back.data));
   assert.deepEqual([...treeOf('main')].filter(([f]) => f.includes(slug)).sort(), before.sort());
   assert.match(lastCommit().message, /^Khôi phục bài:/);
+  assert.equal(fileText('public/_redirects'), read('public/_redirects').toString(), 'khôi phục thì gỡ dòng 301, tệp như cũ');
   assert.equal((await call('restore', { method: 'POST', body: { commit: list.data.deleted[0].sha } })).status, 409, 'đã có bài');
   assert.equal((await call('posts')).data.deleted.length, 0);
 });
@@ -450,4 +467,134 @@ test('bảng số liệu qua API: đọc, lưu một commit chỉ một tệp, h
   assert.equal(u.status, 200, JSON.stringify(u.data));
   assert.equal(fileText('data/dien.json'), before);
   assert.match(lastCommit().message, /^Hoàn tác: Sửa số liệu: Giá điện/);
+});
+
+// ---------- Giai đoạn 2: bản dựng, 301, hẹn giờ, kế hoạch ----------
+const flow = await import('../worker/admin-flow.js');
+const { checkRedirects } = await import('../scripts/build.js');
+const memKV = (init = {}) => {
+  const kvm = new Map(Object.entries(init).map(([k, v]) => [k, JSON.stringify(v)]));
+  return { kvm, get: async (k, t) => (kvm.has(k) ? (t === 'json' ? JSON.parse(kvm.get(k)) : kvm.get(k)) : null), put: async (k, v) => { kvm.set(k, v); }, delete: async (k) => { kvm.delete(k); } };
+};
+
+test('301: thêm, gỡ, không chuyển 2 lần; build chặn chuyển hướng che trang hoặc trỏ trang không có', () => {
+  const base = '# Chuyển hướng\n/blog/chuyen-muc /blog 301\n';
+  const a = flow.addRedirect(base, '/blog/a', '/blog/b');
+  assert.match(a, /^\/blog\/a \/blog\/b 301$/m);
+  const b = flow.addRedirect(a, '/blog/b', '/nuoi-xe-may');
+  assert.match(b, /^\/blog\/a \/nuoi-xe-may 301$/m, 'link cũ trỏ thẳng đích mới');
+  assert.match(b, /^\/blog\/b \/nuoi-xe-may 301$/m);
+  assert.equal(flow.addRedirect(b, '/blog/b', '/nuoi-xe-may'), b, 'thêm lại không nhân đôi');
+  assert.ok(flow.hasRedirect(b, '/blog/a'));
+  assert.equal(flow.removeRedirect(flow.removeRedirect(b, '/blog/a'), '/blog/b'), base, 'gỡ hết thì tệp như cũ');
+  assert.equal(flow.hubPathOf({ category: 'tra-gop' }, M), '/mua-xe-tra-gop');
+  assert.equal(flow.hubPathOf({ category: 'chon-xe', cum: 'luat-xe-may' }, M), '/luat-xe-may');
+  assert.equal(flow.hubPathOf({}, M), '/blog');
+  const paths = new Set(['/blog', '/blog/co', '/nuoi-xe-may']);
+  assert.deepEqual(checkRedirects('/blog/cu /nuoi-xe-may 301\n# x\n', paths), []);
+  assert.equal(checkRedirects('/blog/co /blog 301\n', paths).length, 1, 'che trang đang có');
+  assert.equal(checkRedirects('/blog/cu /khong-co 301\n', paths).length, 1, 'đích không có');
+  // Tệp thật đang đúng
+  assert.deepEqual(checkRedirects(read('public/_redirects').toString(), new Set(routes.map((r) => r.path))), []);
+});
+
+test('bài mới trùng đường dẫn bài đã xoá: gỡ dòng 301 cùng commit', async () => {
+  const t = treeOf('main');
+  const c = Buffer.from(`${read('public/_redirects')}\n/blog/bai-moi-tinh /blog 301\n`).toString('base64');
+  repo.blobs.set(blobSha(c), c); t.set('public/_redirects', blobSha(c));
+  const r = await call('post', { method: 'PUT', body: { action: 'draft', newSlug: 'bai-moi-tinh', post: { title: 'Bài mới tinh để thử đường dẫn đã xoá', body: 'Nội dung bài thử đủ dài để qua kiểm tra đoạn mở đầu: người đọc cần biết chi phí, cách tính và nguồn số liệu rõ ràng.' } } });
+  assert.equal(r.status, 200, JSON.stringify(r.data));
+  assert.ok(fileText('content/blog/bai-moi-tinh.md'));
+  assert.doesNotMatch(fileText('public/_redirects'), /bai-moi-tinh/);
+  assert.equal(r.data.sha, treeOf('main').get('content/blog/bai-moi-tinh.md'));
+});
+
+test('bản dựng: tình trạng ok / đang dựng / lỗi, web đang chạy bản nào, chậm mấy thay đổi', async () => {
+  const head = { sha: 'abc1234def', commit: { message: 'Sửa bài: A\n\nchi tiết', author: { date: '2026-12-12T00:00:00Z' } }, html_url: 'u' };
+  const ok = flow.buildState(head, [{ name: 'test', status: 'completed', conclusion: 'success' }], 'abc1234def', null);
+  assert.equal(ok.state, 'ok'); assert.equal(ok.onWeb, true); assert.equal(ok.behind, 0);
+  assert.equal(flow.buildState(head, [{ name: 'Workers Builds: nuoixe', status: 'in_progress' }], 'zzz9999', null).state, 'building');
+  const bad = flow.buildState(head, [{ name: 'Workers Builds: nuoixe', status: 'completed', conclusion: 'failure', details_url: 'd', output: { title: 'Build failed', summary: 'x'.repeat(900) } }], 'fff0000', { ahead_by: 3, base_commit: { commit: { message: 'Bản cũ', author: { date: 'd0' } } } });
+  assert.equal(bad.state, 'failed'); assert.equal(bad.onWeb, false); assert.equal(bad.behind, 3);
+  assert.equal(bad.failed[0].title, 'Build failed'); assert.ok(bad.failed[0].summary.length <= 400);
+  assert.deepEqual(bad.live, { sha: 'fff0000', message: 'Bản cũ', at: 'd0' });
+  assert.equal(bad.head.message, 'Sửa bài: A');
+  // Qua API: tạo một commit, check của nó lỗi, web vẫn chạy bản gốc
+  await call('post', { method: 'PUT', body: { action: 'draft', newSlug: 'bai-thu-ban-dung', post: { title: 'Bài thử bản dựng lỗi trong trang quản trị', body: 'Nội dung bài thử đủ dài để qua kiểm tra đoạn mở đầu: người đọc cần biết chi phí, cách tính và nguồn số liệu rõ ràng.' } } });
+  repo.checks = [{ name: 'Workers Builds: nuoixe', status: 'completed', conclusion: 'failure', details_url: 'https://dash', output: { title: 'Build failed' } }];
+  const assets = { fetch: async (rq) => (String(rq.url).endsWith('/ban-dung.txt') ? new Response('c0'.padEnd(40, '0')) : Response.json(META)) };
+  const r = await call('build', { e: env({ ASSETS: assets }) });
+  assert.equal(r.status, 200, JSON.stringify(r.data));
+  assert.equal(r.data.state, 'failed');
+  assert.equal(r.data.failed[0].url, 'https://dash');
+  assert.equal(r.data.behind, 2);
+  assert.equal(r.data.live.message, 'Bản đang chạy');
+});
+
+test('hẹn giờ đăng: kiểm tra giờ, chặn bài chưa đạt, tới giờ thì cron đăng và bỏ lịch', async () => {
+  const now = Date.parse('2026-12-12T03:00:00Z'); // 10:00 giờ VN
+  assert.match(flow.checkAt('2026-12-12T10:02', now), /5 phút/);
+  assert.match(flow.checkAt('2027-06-01T08:00', now), /90 ngày/);
+  assert.match(flow.checkAt('12/12/2026 8:00', now), /không hợp lệ/);
+  assert.equal(flow.checkAt('2026-12-13T08:00', now), null);
+  assert.deepEqual(flow.dueSlugs({ a: { at: '2026-12-12T09:59' }, b: { at: '2026-12-12T10:01' }, c: { at: '2026-12-12T09:00', error: 'x' } }, now), ['a']);
+
+  // Bài nháp đạt chuẩn: lấy một bài thật, đổi đường dẫn, để nháp
+  const { Document, parseDocument } = await import('yaml');
+  const parts = splitPost(read('content/blog/xe-may-cho-nu.md').toString());
+  const fm = parseDocument(parts.front); fm.delete('anh'); fm.set('draft', true);
+  const src = `---\n${fm.toString()}---\n${parts.body.replace(/^\n/, '')}`;
+  const c = Buffer.from(src).toString('base64'); repo.blobs.set(blobSha(c), c); treeOf('main').set('content/blog/bai-hen-gio.md', blobSha(c));
+  const KV = memKV();
+  const e = env({ CHAT_KV: KV });
+  const later = new Date(Date.now() + 2 * 86400e3 + 7 * 3600e3).toISOString().slice(0, 16);
+  assert.equal((await call('schedule', { method: 'POST', body: { slug: FIXTURE, at: later }, e })).status, 422, 'bài nháp chưa đạt');
+  assert.equal((await call('schedule', { method: 'POST', body: { slug: 'xe-may-cho-nu', at: later }, e })).status, 409, 'bài đã đăng');
+  const r = await call('schedule', { method: 'POST', body: { slug: 'bai-hen-gio', at: later }, e });
+  assert.equal(r.status, 200, JSON.stringify(r.data));
+  assert.equal(r.data.items['bai-hen-gio'].at, later);
+  assert.equal(r.data.items['bai-hen-gio'].by, 'chu@vi-du.vn');
+  assert.equal((await call('schedule', { e })).data.items['bai-hen-gio'].at, later);
+  // Chưa tới giờ: cron không làm gì
+  const head0 = repo.head;
+  assert.deepEqual(await publishScheduled(new Date(), e), []);
+  assert.equal(repo.head, head0);
+  // Tới giờ: một commit đăng bài, bỏ khỏi lịch
+  const out = await publishScheduled(new Date(Date.parse(`${later}:00+07:00`) + 60e3), e);
+  assert.deepEqual(out, [{ slug: 'bai-hen-gio', result: 'đã đăng' }]);
+  assert.match(lastCommit().message, /^Đăng bài theo lịch: /);
+  assert.doesNotMatch(fileText('content/blog/bai-hen-gio.md'), /^draft:/m);
+  assert.deepEqual(JSON.parse(KV.kvm.get('hen-dang')), {});
+  // Huỷ hẹn
+  await KV.put('hen-dang', JSON.stringify({ [FIXTURE]: { at: later } }));
+  assert.deepEqual((await call('schedule/cancel', { method: 'POST', body: { slug: FIXTURE }, e })).data.items, {});
+  // Không có KV thì báo rõ
+  assert.equal((await call('schedule', { e: env({ CHAT_KV: null }) })).status, 503);
+});
+
+test('kế hoạch bài: thêm, chặn trùng, đổi trạng thái, ghi chú, xoá; lưu KV', async () => {
+  let items = [];
+  const add = (o) => { const r = flow.planApply(items, { op: 'add', ...o }); if (!r.error) items = r.items; return r; };
+  assert.ok(add({ text: 'ab' }).error, 'quá ngắn');
+  assert.ok(!add({ text: 'xe ga nào ít hao xăng', kind: 'seo', slug: 'top-xe', stats: { position: 12.4, impressions: 460, clicks: 0 } }).error);
+  assert.ok(add({ text: 'Xe ga nào ít hao xăng' }).error, 'trùng việc đang mở');
+  assert.ok(!add({ text: 'Bài: chi phí nuôi Vision 1 năm', slug: '../x' }).error);
+  assert.equal(items[0].slug, '', 'slug sai bị bỏ');
+  assert.equal(items[1].kind, 'seo'); assert.equal(items[1].stats.position, 12.4);
+  const id = items[1].id;
+  assert.ok(flow.planApply(items, { op: 'update', id, status: 'xyz' }).error);
+  items = flow.planApply(items, { op: 'update', id, status: 'xong', note: '  đã thêm đoạn so sánh  ' }).items;
+  assert.equal(items[1].status, 'xong'); assert.equal(items[1].note, 'đã thêm đoạn so sánh');
+  assert.ok(!add({ text: 'xe ga nào ít hao xăng' }).error, 'việc cũ đã xong thì thêm lại được');
+  assert.ok(flow.planApply(items, { op: 'remove', id: 'khong-co' }).error);
+  assert.equal(flow.planApply(items, { op: 'remove', id }).items.length, items.length - 1);
+  // Qua API
+  const KV = memKV();
+  const e = env({ CHAT_KV: KV, GH_TOKEN: '' });
+  const r = await call('plan', { method: 'POST', body: { op: 'add', text: 'Viết bài thay nhớt xe ga bao lâu một lần' }, e });
+  assert.equal(r.status, 200, JSON.stringify(r.data));
+  assert.equal(JSON.parse(KV.kvm.get('ke-hoach')).length, 1);
+  assert.equal((await call('plan', { e })).data.items[0].status, 'can-lam');
+  assert.equal((await call('plan', { method: 'POST', body: { op: 'nope' }, e })).status, 400);
+  assert.equal((await call('plan', { e: env({ CHAT_KV: null }) })).status, 503);
 });

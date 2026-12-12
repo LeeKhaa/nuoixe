@@ -42,6 +42,8 @@ export async function build() {
   const paths = new Set(routes.map((r) => r.path));
   const bad = blog.all().flatMap((p) => checkPost(p, { paths }).map((m) => `- Bài "${p.slug}": ${m}`));
   if (bad.length) throw new Error(`Bài blog chưa đạt, chưa đăng được:\n${bad.join('\n')}`);
+  const redirErr = checkRedirects(fs.readFileSync(path.join(ROOT, 'public/_redirects'), 'utf8'), paths);
+  if (redirErr.length) throw new Error(`public/_redirects sai:\n${redirErr.join('\n')}`);
 
   const pages = [];
   for (const route of routes) {
@@ -67,6 +69,19 @@ export async function build() {
   versionAssets();
   addCsp();
   return pages.map((p) => p.path || p);
+}
+
+// Chuyển hướng không được che trang đang có (vd. khôi phục bài mà còn dòng 301 cũ) và phải trỏ tới trang có thật
+export function checkRedirects(text, paths) {
+  const errs = [];
+  for (const line of text.split('\n')) {
+    const t = line.trim();
+    if (!t || t.startsWith('#')) continue;
+    const [from, to] = t.split(/\s+/);
+    if (paths.has(from)) errs.push(`- ${from} đang có trang nhưng vẫn bị chuyển hướng tới ${to}: xoá dòng này.`);
+    if (to?.startsWith('/') && !/[*:]/.test(to) && !paths.has(to.split(/[?#]/)[0])) errs.push(`- ${from} chuyển tới ${to} nhưng ${to} không có trang.`);
+  }
+  return errs;
 }
 
 // Script viết thẳng trong HTML được chạy (không tính khối dữ liệu JSON, JSON-LD)

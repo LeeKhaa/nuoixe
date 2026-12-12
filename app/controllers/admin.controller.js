@@ -47,6 +47,9 @@ export function meta(paths) {
     cars: xe.withPage().map((c) => ({ slug: c.slug, name: c.fullName })),
     categories: blog.CATEGORIES,
     cums: cum.all().map((h) => h.slug),
+    // Xoá bài: link cũ chuyển 301 về trang trụ cột của cụm (worker/admin-flow.js → hubPathOf)
+    categoryHub: cum.CATEGORY_HUB,
+    cumPaths: Object.fromEntries(cum.all().map((h) => [h.slug, h.path])),
     tools: Object.fromEntries(Object.entries(blog.TOOLS).map(([k, v]) => [k, v.title])),
     limits: POST_LIMITS,
     paths: [...paths].sort(),

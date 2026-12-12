@@ -22,6 +22,10 @@ import {
 } from './admin-core.js';
 import { dataRoute } from './admin-data.js';
 import { seoRoute } from './admin-seo.js';
+import {
+  buildStatus, addRedirect, removeRedirect, hasRedirect, hubPathOf, redirectChange, REDIRECTS, scheduleRoute, planRoute,
+  readSchedule, SCHEDULE_KEY, publishDue,
+} from './admin-flow.js';
 
 export { resetMetaCache, vnNow } from './admin-core.js';
 
@@ -309,10 +313,23 @@ async function savePost(env, body) {
   const title = String(parseYaml(splitPost(raw).front)?.title || slug);
   const verb = { draft: isNew ? 'Viết nháp' : 'Lưu nháp', publish: old && !editable(old.raw).draft ? 'Sửa bài' : 'Đăng bài', hide: 'Ẩn bài' }[action];
   const restored = body.restoredFrom ? ` (khôi phục từ ${String(body.restoredFrom).slice(0, 7)})` : '';
+  const message = `${verb}: ${title}${restored}\n\nLưu từ trang quản trị.`;
+  // Bài mới trùng đường dẫn một bài đã xoá: gỡ dòng chuyển hướng cũ cùng lúc, kẻo /blog/<slug> vẫn bị chuyển đi
+  if (isNew && hasRedirect((await readText(env, REDIRECTS))?.text, `/blog/${slug}`)) {
+    const head = await mainHead(env);
+    const redir = await redirectChange(env, head, (t) => removeRedirect(t, `/blog/${slug}`));
+    if (redir) {
+      const c = await commitFiles(env, head, message, [{ path: path(slug), content: toB64(raw) }, redir]);
+      const now = await readPost(env, slug, c);
+      return json({ ok: true, slug, sha: now.sha, commit: c.slice(0, 7), post: editable(raw) });
+    }
+  }
   const put = await gh(env, `/contents/${path(slug)}`, {
     method: 'PUT',
-    body: JSON.stringify({ message: `${verb}: ${title}${restored}\n\nLưu từ trang quản trị.`, content: toB64(raw), branch: 'main', ...(old ? { sha: old.sha } : {}) }),
+    body: JSON.stringify({ message, content: toB64(raw), branch: 'main', ...(old ? { sha: old.sha } : {}) }),
   }).catch((e) => { if (e.status === 409 || e.status === 422) throw new GhError(409, 'Bài vừa được sửa ở nơi khác. Tải lại bài để xem bản mới rồi sửa tiếp.'); throw e; });
+  // Đăng tay bài đang hẹn giờ thì bỏ lịch hẹn
+  if (action === 'publish') await unschedule(env, slug);
   return json({ ok: true, slug, sha: put.content.sha, commit: put.commit.sha.slice(0, 7), post: editable(raw) });
 }
 
@@ -349,10 +366,16 @@ async function deletePost(env, body) {
   const refs = [...linkingFiles(slug, files), ...(m.codeRefs?.[slug] || [])];
   if (refs.length) return fail(409, 'Chưa xoá được: còn trang dẫn link tới bài này. Bỏ link ở các trang dưới đây trước (hoặc ẩn bài thay vì xoá).', { refs });
   const title = titleOf(post.text, slug);
-  const sha = await commitFiles(env, head, `Xoá bài: ${title}\n\nXoá từ trang quản trị.\nslug: ${slug}`, [
-    { path: path(slug), delete: true }, ...imgs.map((f) => ({ path: f.path, delete: true })),
+  // Link cũ /blog/<slug> chuyển 301 về trang trụ cột của cụm chủ đề (Google, người có link cũ không gặp trang 404)
+  let front = {};
+  try { front = parseYaml(splitPost(post.text)?.front || '') || {}; } catch {}
+  const to = hubPathOf(front, m);
+  const redir = await redirectChange(env, head, (t) => addRedirect(t, `/blog/${slug}`, to));
+  const sha = await commitFiles(env, head, `Xoá bài: ${title}\n\nXoá từ trang quản trị. Link cũ chuyển 301 về ${to}.\nslug: ${slug}`, [
+    { path: path(slug), delete: true }, ...imgs.map((f) => ({ path: f.path, delete: true })), ...(redir ? [redir] : []),
   ]);
-  return json({ ok: true, commit: sha.slice(0, 7), files: 1 + imgs.length });
+  await unschedule(env, slug);
+  return json({ ok: true, commit: sha.slice(0, 7), files: 1 + imgs.length, redirect: to });
 }
 
 // Bài đã xoá gần đây (từ lịch sử commit), trừ bài đã có lại
@@ -390,8 +413,9 @@ async function restorePost(env, body) {
     md = { path: path(slug), content: toB64(compose(old.text, editable(old.text), 'hide')) };
     asDraft = errors;
   }
+  const redir = await redirectChange(env, head, (t) => removeRedirect(t, `/blog/${slug}`));
   const done = await commitFiles(env, head, `Khôi phục bài: ${titleOf(old.text, slug)}\n\nKhôi phục từ trang quản trị (bản trước lần xoá ${sha.slice(0, 7)}).\nslug: ${slug}`, [
-    md, ...imgs.map((f) => ({ path: f.path, sha: f.sha })),
+    md, ...imgs.map((f) => ({ path: f.path, sha: f.sha })), ...(redir ? [redir] : []),
   ]);
   return json({ ok: true, slug, commit: done.slice(0, 7), asDraft });
 }
@@ -499,6 +523,14 @@ async function removeImage(env, body) {
   return json({ ok: true, sha: await gitSha(raw), post: editable(raw), images: keep ? manifest : null });
 }
 
+async function unschedule(env, slug) {
+  if (!env.CHAT_KV) return;
+  try { const s = await readSchedule(env); if (s[slug]) { delete s[slug]; await env.CHAT_KV.put(SCHEDULE_KEY, JSON.stringify(s)); } } catch {}
+}
+// Hàm admin.js cho phần hẹn giờ (admin-flow.js không import ngược để tránh vòng)
+export const flowDeps = { readPost, analyse, compose, editable, meta };
+export const publishScheduled = (now, env) => publishDue(now, env, flowDeps);
+
 // Token GitHub còn dùng được không, hết hạn khi nào (một lần gọi nhẹ tới repo)
 async function tokenStatus(env) {
   try {
@@ -524,11 +556,18 @@ export async function admin(request, env) {
   if (route === 'seo') {
     try { const r = await seoRoute(route, request, env); if (r) return r; } catch (e) { console.log('seo lỗi', e?.stack || e); return fail(500, 'Lỗi máy chủ.'); }
   }
+  // Kế hoạch bài: chỉ dùng KV
+  if (route === 'plan') {
+    try { return await planRoute(route, request, env); } catch (e) { console.log('plan lỗi', e?.stack || e); return fail(500, 'Lỗi máy chủ.'); }
+  }
   if (!env.GH_TOKEN) return fail(503, 'Chưa có GH_TOKEN: chưa đọc, ghi được GitHub.');
   const slug = url.searchParams.get('slug') || '';
   if (slug && !SLUG.test(slug)) return fail(400, 'Slug không hợp lệ.');
   try {
     if (route === 'overview' && request.method === 'GET') return json(await overview(env));
+    if (route === 'build' && request.method === 'GET') return json(await buildStatus(env));
+    const sch = await scheduleRoute(route, request, env, auth, flowDeps);
+    if (sch) return sch;
     if (route === 'run' && request.method === 'POST') return await run(env, await request.json());
     if (route === 'posts' && request.method === 'GET') return await posts(env);
     if (route === 'post' && request.method === 'GET' && slug) {

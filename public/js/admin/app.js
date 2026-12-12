@@ -5,6 +5,7 @@ import { editor } from './editor.js';
 import { dataPage } from './solieu.js';
 import { chatPage } from './troly.js';
 import { seoPage } from './hieuqua.js';
+import { planPage } from './kehoach.js';
 
 export const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 
@@ -109,6 +110,7 @@ async function route() {
   else if (a === 'so-lieu') { nav('data'); await dataPage(main, new URLSearchParams(qs || '')); }
   else if (a === 'tro-ly') { nav('chat'); await chatPage(main); }
   else if (a === 'hieu-qua') { nav('seo'); await seoPage(main, new URLSearchParams(qs || '')); }
+  else if (a === 'ke-hoach') { nav('plan'); await planPage(main, new URLSearchParams(qs || '')); }
   else { nav('overview'); await overview(main); }
   main.focus({ preventScroll: true });
 }
@@ -121,8 +123,17 @@ const DAY = 86400e3;
 export const TOKEN_WARN_DAYS = 14;
 // Còn bao nhiêu ngày: null = token không đặt hạn
 export const tokenDays = (t, now = Date.now()) => (t?.expires ? Math.floor((Date.parse(t.expires) - now) / DAY) : null);
+// Dải thông báo đầu trang: mỗi loại (token, bản dựng) một ô riêng; html rỗng = gỡ ô
+export function banner(key, html, kind = 'danger') {
+  const box = document.getElementById('ad-banner');
+  let el = box.querySelector(`[data-banner="${key}"]`);
+  if (!html) { el?.remove(); box.hidden = !box.children.length; return; }
+  if (!el) { el = document.createElement('div'); el.dataset.banner = key; box.append(el); }
+  el.className = `ad-banner__item ad-banner__item--${kind}`;
+  el.innerHTML = html;
+  box.hidden = false;
+}
 function tokenBanner(t) {
-  const el = document.getElementById('ad-banner');
   if (!t) return;
   const days = tokenDays(t);
   let msg = '';
@@ -130,8 +141,26 @@ function tokenBanner(t) {
   else if (days !== null && days < 0) msg = `<b>Token GitHub đã hết hạn</b> ngày ${esc(when(t.expires).slice(0, 10))}. Chưa lưu bài, sửa số liệu hay chạy việc được.`;
   else if (days !== null && days < TOKEN_WARN_DAYS) msg = `<b>Token GitHub hết hạn ${days === 0 ? 'hôm nay' : `sau ${days} ngày`}</b> (${esc(when(t.expires).slice(0, 10))}). Hết hạn là không lưu bài, sửa số liệu hay chạy việc được nữa.`;
   if (!msg) return;
-  el.innerHTML = `<p>${msg}</p><p class="ad-banner__how">Cách thay: GitHub → Settings → Developer settings → Fine-grained tokens → tạo token mới (chỉ repo nuoixe; Contents và Actions: Read and write) → Cloudflare → Worker nuoixe → Settings → Variables and Secrets → sửa <code>GH_TOKEN</code>. <a href="https://github.com/settings/personal-access-tokens" target="_blank" rel="noopener">Mở trang token ↗</a></p>`;
-  el.hidden = false;
+  banner('token', `<p>${msg}</p><p class="ad-banner__how">Cách thay: GitHub → Settings → Developer settings → Fine-grained tokens → tạo token mới (chỉ repo nuoixe; Contents và Actions: Read and write) → Cloudflare → Worker nuoixe → Settings → Variables and Secrets → sửa <code>GH_TOKEN</code>. <a href="https://github.com/settings/personal-access-tokens" target="_blank" rel="noopener">Mở trang token ↗</a></p>`);
 }
+
+// Bản dựng của commit mới nhất hỏng: báo ngay đầu trang (web vẫn chạy bản cũ). Hỏi lại mỗi 2 phút khi đang mở trang.
+export function buildBanner(b) {
+  if (!b || b.state !== 'failed') { banner('build', ''); return; }
+  const f = b.failed[0];
+  const live = b.live ? `Web vẫn chạy bản <code>${esc(b.live.sha)}</code>${b.live.message ? ` · ${esc(b.live.message)}` : ''}${b.live.at ? ` (${esc(ago(b.live.at))})` : ''}` : '';
+  const lag = b.onWeb ? 'Bản mới nhất đã lên web, chỉ phần kiểm tra báo lỗi.' : `${live}${b.behind ? `; <b>${b.behind} thay đổi chưa lên web</b>` : ''}.`;
+  banner('build', `<p><b>Bản dựng mới nhất bị lỗi</b> ở bước “${esc(f.name)}”${f.title ? `: ${esc(f.title)}` : ''}. ${lag}</p>
+    <p class="ad-banner__how">Thay đổi gây lỗi: <a href="${esc(b.head.url)}" target="_blank" rel="noopener"><code>${esc(b.head.sha)}</code> ${esc(b.head.message)}</a>${b.failed.length > 1 ? ` · lỗi thêm ở ${b.failed.slice(1).map((x) => `“${esc(x.name)}”`).join(', ')}` : ''}.
+    Thường gỡ được bằng cách sửa lại hoặc hoàn tác lần lưu đó. <a href="${esc(f.url)}" target="_blank" rel="noopener">Xem chi tiết lỗi ↗</a></p>`);
+}
+export const buildStatus = () => api('build').then((b) => { buildBanner(b); return b; });
+const BUILD_POLL = 120e3;
+function pollBuild() {
+  if (document.visibilityState === 'visible') buildStatus().catch(() => {});
+}
+setInterval(pollBuild, BUILD_POLL);
+document.addEventListener('visibilitychange', pollBuild);
+pollBuild();
 me().then((m) => { document.getElementById('ad-user').textContent = m.email; tokenBanner(m.token); }).catch(() => {});
 route();

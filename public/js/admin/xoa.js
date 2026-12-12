@@ -10,7 +10,7 @@ export function deletePost({ slug, title, sha, draft }) {
       <p class="ad-dlg__lead"><b>${esc(title)}</b><br><code>/blog/${esc(slug)}</code></p>
       <ul class="ad-list">
         <li>Bài và ảnh của bài bị xoá khỏi GitHub, web cập nhật sau 1–2 phút.</li>
-        ${draft ? '' : '<li>Link <code>/blog/' + esc(slug) + '</code> sẽ báo “không tìm thấy”; Google bỏ dần khỏi kết quả tìm kiếm.</li>'}
+        <li>Link <code>/blog/${esc(slug)}</code> tự chuyển (301) về trang chủ đề của bài, không báo “không tìm thấy”. Google dần thay link cũ bằng trang chủ đề.</li>
         <li>Lấy lại được ở mục <b>Bài đã xoá gần đây</b> (trang Bài viết).</li>
       </ul>
       ${draft ? '' : '<div class="alert alert--warning"><p>Chỉ muốn gỡ tạm khỏi web? Dùng <b>Ẩn bài</b> trong trình soạn: bài về nháp, giữ nguyên đường dẫn để đăng lại sau.</p></div>'}
@@ -27,9 +27,9 @@ export function deletePost({ slug, title, sha, draft }) {
     go.addEventListener('click', async () => {
       go.disabled = true; go.setAttribute('aria-busy', 'true'); go.textContent = 'Đang xoá…';
       try {
-        await api('delete', { method: 'POST', body: { slug, sha } });
+        const r = await api('delete', { method: 'POST', body: { slug, sha } });
         done = true;
-        toast('Đã xoá bài. Web cập nhật sau 1–2 phút.', 'success');
+        toast(`Đã xoá bài. Link cũ chuyển về ${r.redirect || 'trang chủ đề'}. Web cập nhật sau 1–2 phút.`, 'success');
         d.close();
       } catch (e) {
         go.removeAttribute('aria-busy'); go.textContent = 'Xoá bài';
@@ -48,7 +48,7 @@ export function deletePost({ slug, title, sha, draft }) {
 }
 
 export async function restorePost(item) {
-  if (!confirm(`Khôi phục bài “${item.title}”? Bài và ảnh quay lại như trước lúc xoá.`)) return false;
+  if (!confirm(`Khôi phục bài “${item.title}”? Bài và ảnh quay lại như trước lúc xoá, link /blog/${item.slug} hết chuyển hướng.`)) return false;
   try {
     const r = await api('restore', { method: 'POST', body: { commit: item.sha } });
     toast(r.asDraft?.length ? `Đã khôi phục thành nháp (bài không còn đạt kiểm tra: ${r.asDraft[0]})` : 'Đã khôi phục bài. Web cập nhật sau 1–2 phút.', r.asDraft?.length ? 'info' : 'success');

@@ -1,6 +1,6 @@
 // Trình soạn bài: tiêu đề, nội dung Markdown (thanh công cụ, chèn ô số), thông tin bài, xem trước đúng giao diện blog,
 // kiểm tra theo đúng luật lúc build, lưu nháp / đăng / ẩn, lịch sử và khôi phục bản cũ.
-import { api, meta, esc, when, ago, toast, errorBox, setGuard } from './app.js';
+import { api, meta, esc, when, ago, toast, errorBox, setGuard, openDialog } from './app.js';
 import {
   fillSafe, unknownKeys, validate, autoDescription, guessCategory, cleanPasted, render, placeImages, postImages, figure, checkPost, slugify, dropImageRef, POST_LIMITS,
 } from '../models/blog.rules.js';
@@ -38,12 +38,36 @@ export function check(post, slug, m, { publish, manifest = m.images[slug] || nul
   return { errors, notes, html, toc, front, images };
 }
 
+// Giờ Việt Nam dạng ô datetime-local: 2026-12-20T08:00
+const vnLocal = (ms) => new Date(ms + 7 * 3600e3).toISOString().slice(0, 16);
+const henMin = () => vnLocal(Date.now() + 10 * 60e3);
+// Mặc định: 8:00 sáng mai
+const henDefault = () => `${vnLocal(Date.now() + 86400e3).slice(0, 10)}T08:00`;
+function henQuick() {
+  const day = (n) => vnLocal(Date.now() + n * 86400e3).slice(0, 10);
+  const out = [];
+  const today8pm = `${day(0)}T20:00`;
+  if (Date.parse(`${today8pm}:00+07:00`) > Date.now() + 15 * 60e3) out.push({ label: '20:00 hôm nay', at: today8pm });
+  out.push({ label: '8:00 sáng mai', at: `${day(1)}T08:00` }, { label: '8:00 ngày kia', at: `${day(2)}T08:00` });
+  return out;
+}
+export function untilText(at, now = Date.now()) {
+  const m = Math.round((Date.parse(`${at}:00+07:00`) - now) / 60e3);
+  if (m <= 0) return 'đang đăng';
+  if (m < 60) return `còn ${m} phút`;
+  if (m < 48 * 60) return `còn ${Math.floor(m / 60)} giờ ${m % 60 ? `${m % 60} phút` : ''}`.trim();
+  return `còn ${Math.round(m / 1440)} ngày`;
+}
+export const henBadge = (h) => (h.error ? '<span class="badge badge--danger">Hẹn giờ lỗi</span>' : `<span class="badge badge--primary">Hẹn ${esc(when(h.at).slice(0, 5))} ${esc(h.at.slice(11, 16))}</span>`);
+
 export async function editor(main, slug) {
   let m, data;
   try {
     [m, data] = await Promise.all([meta(), slug ? api(`post?slug=${encodeURIComponent(slug)}`) : { post: { ...EMPTY }, sha: null }]);
   } catch (e) { main.innerHTML = errorBox(e); return; }
-  const st = { slug, sha: data.sha, post: { ...EMPTY, ...data.post }, saved: '', restoredFrom: null, tab: 'write', busy: false, lastField: null, serverErrors: null,
+  // Lịch hẹn đăng của bài nháp (KV); lỗi đọc lịch thì coi như chưa hẹn
+  const hen = slug && data.post.draft ? await api('schedule').then((r) => r.items?.[slug] || null, () => null) : null;
+  const st = { hen, slug, sha: data.sha, post: { ...EMPTY, ...data.post }, saved: '', restoredFrom: null, tab: 'write', busy: false, lastField: null, serverErrors: null,
     images: slug ? (data.images ?? null) : null, local: {} };
   const snapshot = () => JSON.stringify([st.post.title, st.post.category, st.post.description, st.post.summary, st.post.tool, st.post.cars, st.post.faq, st.post.body, st.newSlug]);
   st.saved = snapshot();
@@ -96,6 +120,7 @@ export async function editor(main, slug) {
     </div>
     <aside class="ad-ed__side">
       <section class="ad-card ad-check" id="ed-check" aria-live="polite"></section>
+      <section class="ad-card ad-hen" id="ed-hen" hidden></section>
       <section class="ad-card" id="ed-img"></section>
       ${slug && !data.post.draft ? '<section class="ad-card ad-seo-card"><h2 class="ad-card__t">Trên Google · 28 ngày</h2><div id="ed-seo"><p class="ad-muted">Đang tải…</p></div></section>' : ''}
       <section class="ad-card">
@@ -207,7 +232,8 @@ export async function editor(main, slug) {
     const dl = fillSafe(st.post.description.trim(), m.numbers).length;
     if (dl) counter($('#c-desc'), dl, POST_LIMITS.description); else { $('#c-desc').textContent = 'tự lấy'; $('#c-desc').classList.remove('is-bad'); }
     $('#ed-h').textContent = st.post.title.trim() || (isNew() ? 'Bài mới' : st.slug);
-    $('#ed-status').innerHTML = isNew() ? '<span class="badge badge--neutral">Chưa lưu</span>' : st.post.draft ? '<span class="badge badge--warning">Nháp</span>' : '<span class="badge badge--success">Đã đăng</span>';
+    $('#ed-status').innerHTML = isNew() ? '<span class="badge badge--neutral">Chưa lưu</span>' : st.post.draft ? `<span class="badge badge--warning">Nháp</span>${st.hen ? ` ${henBadge(st.hen)}` : ''}` : '<span class="badge badge--success">Đã đăng</span>';
+    drawHen();
     $('#ed-dirty').textContent = dirty() ? (st.restoredFrom ? `Đang dùng bản cũ ${st.restoredFrom.slice(0, 7)}, chưa lưu` : 'Có thay đổi chưa lưu') : '';
     const s = effSlug();
     $('#ed-slug').innerHTML = isNew()
@@ -222,22 +248,25 @@ export async function editor(main, slug) {
     $('#ed-actions').innerHTML = `
       ${isNew() ? '' : '<button class="btn btn--ghost btn--sm ad-del" type="button" data-act="delete">Xoá bài</button><button class="btn btn--secondary btn--sm" type="button" data-act="history">Lịch sử</button>'}
       ${pub ? '<button class="btn btn--secondary btn--sm" type="button" data-act="hide">Ẩn bài</button>' : '<button class="btn btn--secondary btn--sm" type="button" data-act="draft">Lưu nháp</button>'}
+      ${pub ? '' : `<button class="btn btn--secondary btn--sm" type="button" data-act="schedule"${blocked ? ' aria-disabled="true" title="Sửa lỗi ở khung Kiểm tra trước"' : ''}>${st.hen ? 'Đổi giờ hẹn' : 'Hẹn giờ đăng'}</button>`}
       <button class="btn btn--primary btn--sm" type="button" data-act="publish"${blocked ? ' aria-disabled="true" title="Sửa lỗi ở khung Kiểm tra trước"' : ''}>${pub ? 'Cập nhật' : 'Đăng bài'}</button>`;
   }
   $('#ed-actions').addEventListener('click', (e) => {
     const a = e.target.closest('[data-act]')?.dataset.act;
     if (a === 'history') openHistory();
+    else if (a === 'schedule') scheduleDialog();
     else if (a === 'delete') removePost();
     else if (a) save(a);
   });
 
   // ----- Lưu -----
-  async function save(action) {
-    if (st.busy) return;
-    if (action === 'publish' && result.errors.length) { toast('Bài còn lỗi, xem khung Kiểm tra bên phải.', 'danger'); return; }
-    if (action === 'draft' && !st.post.title.trim()) { toast('Cần có tiêu đề trước khi lưu.', 'danger'); title.focus(); return; }
-    if (action === 'hide' && !confirm('Ẩn bài này khỏi web? Bài chuyển về nháp, vẫn sửa và đăng lại được.')) return;
-    if (action === 'publish' && (isNew() || st.post.draft) && !confirm('Đăng bài lên web? Web cập nhật sau khoảng 1–2 phút.')) return;
+  async function save(action, { quiet = false } = {}) {
+    if (st.busy) return false;
+    if (action === 'publish' && result.errors.length) { toast('Bài còn lỗi, xem khung Kiểm tra bên phải.', 'danger'); return false; }
+    if (action === 'draft' && !st.post.title.trim()) { toast('Cần có tiêu đề trước khi lưu.', 'danger'); title.focus(); return false; }
+    if (action === 'hide' && !confirm('Ẩn bài này khỏi web? Bài chuyển về nháp, vẫn sửa và đăng lại được.')) return false;
+    if (action === 'publish' && (isNew() || st.post.draft) && !confirm(`Đăng bài lên web ngay?${st.hen ? ' Lịch hẹn giờ sẽ bị bỏ.' : ''} Web cập nhật sau khoảng 1–2 phút.`)) return false;
+    let ok = false;
     st.busy = true;
     main.querySelectorAll('[data-act]').forEach((b) => b.setAttribute('aria-busy', 'true'));
     try {
@@ -246,9 +275,11 @@ export async function editor(main, slug) {
       st.slug = r.slug; st.sha = r.sha; st.post = { ...EMPTY, ...r.post }; st.restoredFrom = null; st.newSlug = undefined;
       drawImages();
       st.saved = snapshot();
-      toast({ draft: 'Đã lưu nháp.', publish: 'Đã lưu. Web cập nhật sau khoảng 1–2 phút.', hide: 'Đã ẩn bài, bài chuyển về nháp.' }[action], 'success');
+      if (action === 'publish') st.hen = null;
+      if (!quiet) toast({ draft: 'Đã lưu nháp.', publish: 'Đã lưu. Web cập nhật sau khoảng 1–2 phút.', hide: 'Đã ẩn bài, bài chuyển về nháp.' }[action], 'success');
       if (!was) { history.replaceState(null, '', `#/bai/${r.slug}`); }
       fillForm(); update();
+      ok = true;
     } catch (e) {
       if (e.data?.errors) { st.serverErrors = e.data.errors; drawCheck(); }
       toast(e.message, 'danger');
@@ -256,6 +287,65 @@ export async function editor(main, slug) {
       st.busy = false;
       main.querySelectorAll('[data-act]').forEach((b) => b.removeAttribute('aria-busy'));
     }
+    return ok;
+  }
+
+  // ----- Hẹn giờ đăng (bài nháp) -----
+  function drawHen() {
+    const box = $('#ed-hen');
+    if (!box) return;
+    box.hidden = !st.hen || !st.post.draft;
+    if (box.hidden) return;
+    box.innerHTML = `<h2 class="ad-card__t">Hẹn giờ đăng</h2>
+      ${st.hen.error
+    ? `<p class="ad-bad">Tới giờ hẹn nhưng chưa đăng được: ${esc(st.hen.error)}</p><p class="ad-muted">Sửa bài rồi hẹn lại giờ khác.</p>`
+    : `<p><b>${esc(when(st.hen.at))}</b> <span class="ad-muted">(${esc(untilText(st.hen.at))})</span></p><p class="ad-muted">Đến giờ, bài tự đăng lên web (chậm nhất 5 phút), web cập nhật thêm 1–2 phút. Sửa bài thì nhớ <b>Lưu nháp</b>: lúc đăng sẽ lấy bản nháp đã lưu.</p>`}
+      <button class="btn btn--ghost btn--sm" type="button" data-unhen>Huỷ hẹn giờ</button>`;
+    box.querySelector('[data-unhen]').addEventListener('click', async (e) => {
+      if (!confirm('Huỷ hẹn giờ? Bài vẫn là nháp.')) return;
+      e.target.setAttribute('aria-busy', 'true');
+      try { await api('schedule/cancel', { method: 'POST', body: { slug: st.slug } }); st.hen = null; drawHead(); toast('Đã huỷ hẹn giờ.', 'success'); } catch (err) { toast(err.message, 'danger'); e.target.removeAttribute('aria-busy'); }
+    });
+  }
+  function scheduleDialog() {
+    if (result.errors.length) { toast('Bài còn lỗi, xem khung Kiểm tra bên phải. Sửa xong mới hẹn giờ được.', 'danger'); return; }
+    const d = openDialog(`
+      <div class="ad-dlg__head"><h2>Hẹn giờ đăng bài</h2><button class="ad-x" type="button" data-close aria-label="Đóng">×</button></div>
+      <p class="ad-dlg__lead"><b>${esc(st.post.title.trim() || 'Bài mới')}</b></p>
+      <label class="ad-lbl ad-lbl--plain" for="hen-at">Ngày giờ đăng (giờ Việt Nam)</label>
+      <input class="ad-input" id="hen-at" type="datetime-local" step="300" min="${henMin()}" value="${esc(st.hen?.at || henDefault())}">
+      <div class="ad-chips" role="group" aria-label="Chọn nhanh">${henQuick().map((q) => `<button class="chip" type="button" data-at="${q.at}">${q.label}</button>`).join('')}</div>
+      <ul class="ad-list">
+        <li>${dirty() || isNew() ? 'Bài sẽ được <b>lưu nháp</b> trước, rồi hẹn giờ.' : 'Đến giờ, bản nháp đã lưu sẽ được đăng.'}</li>
+        <li>Đăng chậm nhất 5 phút sau giờ hẹn; web cập nhật thêm 1–2 phút.</li>
+        <li>Đổi ý: bấm <b>Huỷ hẹn giờ</b>, hoặc <b>Đăng bài</b> để đăng ngay.</li>
+      </ul>
+      <p class="ad-bad" data-err hidden></p>
+      <div class="ad-dlg__foot">
+        <button class="btn btn--secondary btn--sm" type="button" data-close>Huỷ</button>
+        <button class="btn btn--primary btn--sm" type="button" data-go>Hẹn giờ</button>
+      </div>`);
+    const input = d.querySelector('#hen-at'), go = d.querySelector('[data-go]'), err = d.querySelector('[data-err]');
+    d.querySelectorAll('[data-at]').forEach((b) => b.addEventListener('click', () => { input.value = b.dataset.at; }));
+    go.addEventListener('click', async () => {
+      err.hidden = true;
+      const at = input.value.slice(0, 16);
+      if (!at) { err.textContent = 'Chọn ngày giờ đăng.'; err.hidden = false; return; }
+      go.setAttribute('aria-busy', 'true'); go.disabled = true;
+      try {
+        if ((dirty() || isNew()) && !(await save('draft', { quiet: true }))) throw new Error('Chưa lưu được bản nháp, chưa hẹn giờ.');
+        const r = await api('schedule', { method: 'POST', body: { slug: st.slug, at } });
+        st.hen = r.items[st.slug];
+        drawHead();
+        d.close();
+        toast(`Đã hẹn đăng lúc ${when(at)}.`, 'success');
+      } catch (e) {
+        err.innerHTML = esc(e.message) + (e.data?.errors ? `<br>${e.data.errors.map(esc).join('<br>')}` : '');
+        err.hidden = false;
+        go.removeAttribute('aria-busy'); go.disabled = false;
+      }
+    });
+    input.focus();
   }
   main.addEventListener('keydown', (e) => {
     if ((e.ctrlKey || e.metaKey) && e.key === 's') { e.preventDefault(); save(!isNew() && !st.post.draft ? 'publish' : 'draft'); }

@@ -1,13 +1,15 @@
 // Màn Bài viết: danh sách bài (đã đăng + nháp), lọc theo chuyên mục, trạng thái, tìm theo tên; cờ việc cần xử lý.
 import { api, meta, esc, when, ago, errorBox } from './app.js';
 import { deletePost, restorePost } from './xoa.js';
+import { henBadge } from './editor.js';
 
 const fold = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/gi, 'd').toLowerCase();
 const STATUS = [['', 'Tất cả'], ['dang', 'Đã đăng'], ['nhap', 'Nháp'], ['xu-ly', 'Cần xử lý']];
 
 export async function postList(main, params = new URLSearchParams()) {
   let p, m;
-  try { [p, m] = await Promise.all([api('posts'), meta()]); } catch (e) { main.innerHTML = errorBox(e); return; }
+  let hen = {};
+  try { [p, m, hen] = await Promise.all([api('posts'), meta(), api('schedule').then((r) => r.items || {}, () => ({}))]); } catch (e) { main.innerHTML = errorBox(e); return; }
   const state = { q: params.get('q') || '', cat: params.get('muc') || '', loc: params.get('loc') || '' };
   const count = (k) => p.posts.filter((x) => match(x, { ...state, q: '', loc: k })).length;
   main.innerHTML = `
@@ -41,7 +43,7 @@ export async function postList(main, params = new URLSearchParams()) {
     rows.innerHTML = list.map((x) => `<tr>
       <td class="ad-post-title"><a href="#/bai/${esc(x.slug)}">${esc(x.title)}</a><small class="ad-sub">/blog/${esc(x.slug)} · ${x.words.toLocaleString('vi-VN')} chữ</small></td>
       <td>${esc(x.categoryLabel)}</td>
-      <td>${x.draft ? '<span class="badge badge--warning">Nháp</span>' : '<span class="badge badge--success">Đã đăng</span>'}</td>
+      <td>${x.draft ? `<span class="badge badge--warning">Nháp</span>${hen[x.slug] ? ` ${henBadge(hen[x.slug])}` : ''}` : '<span class="badge badge--success">Đã đăng</span>'}</td>
       <td><span class="ad-nowrap">${esc(when(x.updated).slice(0, 10))}</span></td>
       <td><div class="ad-flags">${x.errors.length ? `<span class="badge badge--danger" title="${esc(x.errors.join('\n'))}">Lỗi khi build</span>` : ''}${x.flags.map((f) => `<span class="badge badge--neutral">${esc(f.label)}</span>`).join('')}</div></td>
       <td class="ad-cell-act">${x.draft ? '' : `<a class="ad-ext" href="/blog/${esc(x.slug)}" target="_blank" rel="noopener" title="Xem trên web" aria-label="Xem trên web">↗</a>`}<button class="ad-ext ad-ext--del" type="button" data-del="${esc(x.slug)}" title="Xoá bài" aria-label="Xoá bài ${esc(x.title)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg></button></td>
