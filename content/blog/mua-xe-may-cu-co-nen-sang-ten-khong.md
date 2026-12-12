@@ -9,10 +9,10 @@ tool: /phi-sang-ten-xe
 cars: [vision, wave-alpha-110, air-blade-125, sh-mode-125]
 anh:
   - commons: "File:Honda dealer, Au Co, West Lake (6923130608).jpg"
-    alt: "Xe số Honda Wave màu đỏ đỗ trước cửa hàng Honda trên phố Âu Cơ, Hà Nội"
+    alt: "Xe Honda Wave màu đỏ trước cửa hàng Honda"
     chu_thich: "Xe máy trước một cửa hàng Honda ở Hà Nội"
   - commons: "File:Hanoi street scene- motorbikes (22522817795).jpg"
-    alt: "Người đi xe tay ga dừng chờ đèn đỏ trên một con phố ở Hà Nội"
+    alt: "Người đi xe tay ga chờ đèn đỏ ở Hà Nội"
 summary: "Nên sang tên, và phải làm trong 30 ngày kể từ ngày ký giấy mua bán. Không sang tên, chủ xe cá nhân bị phạt {{sl.phat-khong-sang-ten-tu}} đến {{sl.phat-khong-sang-ten-den}}, trong khi tổng lệ phí sang tên một chiếc {{vision.ten}} đã dùng 3 đến 6 năm chỉ khoảng {{sangten.vision.5nam-tong}}."
 faq:
   - q: "Mua xe máy cũ không sang tên có bị phạt không?"

@@ -9,10 +9,10 @@ tool: /muc-phat-xe-may
 cars: [vision, wave-alpha-110]
 anh:
   - commons: "File:Kim Ma motorbike traffic HN.jpg"
-    alt: "Dòng xe máy đông đúc chờ qua giao lộ ở Hà Nội buổi tối, phía sau là biểu tượng Khuê Văn Các"
+    alt: "Dòng xe máy chờ qua giao lộ ở Hà Nội buổi tối"
     chu_thich: "Mọi xe máy lưu thông ở Việt Nam đều phải có bảo hiểm TNDS bắt buộc còn hạn (ảnh Hà Nội)"
   - commons: "File:A City Police Traffic Patrol Vehicle.jpg"
-    alt: "Xe ô tô tuần tra màu trắng sọc xanh có chữ Cảnh sát giao thông trên một con phố ở Việt Nam"
+    alt: "Xe tuần tra Cảnh sát giao thông trên phố"
     chu_thich: "Khi bị kiểm tra, có thể xuất trình giấy chứng nhận bảo hiểm bản giấy hoặc bản điện tử"
 summary: "Vẫn bắt buộc. Thông tư 158/2026/TT-BTC chỉ bãi bỏ Thông tư 04/2021/TT-BTC (văn bản hướng dẫn cũ) từ 15/12/2026; nghĩa vụ mua nằm ở Luật Kinh doanh bảo hiểm 2022 và Nghị định 67/2023/NĐ-CP. Phí xe từ 50 cc là {{sl.bh-phi-tren-50cc}}/năm chưa VAT ({{phi.bao-hiem}} gồm VAT), không có bị phạt {{sl.phat-khong-bh-tu}} đến {{sl.phat-khong-bh-den}}."
 faq:

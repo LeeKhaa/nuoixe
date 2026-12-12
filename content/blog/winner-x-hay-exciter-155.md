@@ -9,9 +9,9 @@ tool: /chi-phi-nuoi-xe
 cars: [winner-x, exciter-155-vva]
 anh:
   - commons: "File:Honda winner in anthoi phuquoc.jpg"
-    alt: "Xe côn tay Honda Winner X màu đỏ bạc đỗ gần biển An Thới, Phú Quốc"
+    alt: "Xe Honda Winner X màu đỏ bạc đỗ gần biển Phú Quốc"
   - commons: "File:Yamaha Y15ZR V2.jpg"
-    alt: "Xe côn tay Yamaha Y15ZR màu xanh, dòng xe anh em của Yamaha Exciter"
+    alt: "Xe côn tay Yamaha Y15ZR màu xanh"
     chu_thich: "Yamaha Y15ZR bản Malaysia, tương ứng Exciter 150 đời trước, không phải Exciter 155 VVA"
 summary: "Xét trên khía cạnh kinh tế, {{winner-x.ten}} tốn ít tiền hơn {{exciter-155-vva.ten}} nhờ giá đề xuất từ {{winner-x.gia}} cùng mức ăn xăng thấp hơn là {{winner-x.l100}} lít/100 km."
 faq:

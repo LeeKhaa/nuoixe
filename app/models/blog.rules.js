@@ -167,6 +167,16 @@ export function validate(front, file = '', { cums = null } = {}) {
 // Kiểm tra bài đã đăng: chạy mỗi lần build (sai thì build dừng, bài không lên web) và khi bấm Đăng ở trang quản trị.
 // Cho phép gõ số tay và link ra ngoài (https://), nhưng link nội bộ phải trỏ tới trang có thật.
 export const POST_LIMITS = { title: [20, 70], description: [80, 170] };
+// Alt ảnh: chỉ mô tả nội dung ảnh, ngắn (khoảng 50 ký tự). Nguồn, tác giả, giấy phép, link ảnh để ở chú thích/credit, không ở alt.
+export const ALT_MAX = 60;
+const ALT_NGUON = /https?:|www\.|wikimedia|commons|nguồn|tác giả|giấy phép|\bcc[ -]?by|\bcc0\b|public domain|ảnh:|photo|©/i;
+export function checkAlt(alt) {
+  const a = String(alt || '').trim();
+  if (!a) return 'Ảnh thiếu alt: viết 1 câu ngắn mô tả nội dung ảnh.';
+  if (ALT_NGUON.test(a)) return `Alt "${a}" chứa nguồn/link ảnh. Alt chỉ mô tả nội dung ảnh; nguồn để ở chú thích.`;
+  if (a.length > ALT_MAX) return `Alt "${a}" dài ${a.length} ký tự, cần ≤ ${ALT_MAX} (khoảng 50 ký tự là vừa).`;
+  return null;
+}
 export function checkPost(post, { paths, carSlugs }) {
   const e = [];
   const [tMin, tMax] = POST_LIMITS.title, [dMin, dMax] = POST_LIMITS.description;
@@ -176,6 +186,8 @@ export function checkPost(post, { paths, carSlugs }) {
   else if (desc.length < dMin || desc.length > dMax) e.push(`Mô tả dài ${desc.length} ký tự, cần từ ${dMin} đến ${dMax} ký tự.`);
   if (/<h1[ >]/.test(post.html)) e.push('Trong bài không dùng tiêu đề cấp 1 (#). Dùng ## cho mục lớn, ### cho mục nhỏ.');
   if (!/<h2[ >]/.test(post.html)) e.push('Bài cần ít nhất 1 mục lớn (dòng bắt đầu bằng ##).');
+  const alts = [post.hero?.alt, ...[...String(post.html).matchAll(/<img [^>]*alt="([^"]*)"/g)].map((m) => m[1].replace(/&quot;/g, '"').replace(/&amp;/g, '&'))].filter((a) => a !== undefined);
+  for (const a of new Set(alts)) { const x = checkAlt(a); if (x) e.push(x); }
   if (post.imagesMissing) e.push('Bài có ảnh (anh:) nhưng chưa tải ảnh: chạy workflow "Ảnh bài viết" cho bài này rồi build lại.');
   if (/CẦN KIỂM TRA/i.test(`${title} ${post.html}`)) e.push('Bài còn chữ [CẦN KIỂM TRA]: kiểm tra số đó (hoặc thay bằng ô số ở /bang-so-lieu) rồi xoá chữ này.');
   for (const c of post.cars || []) if (!carSlugs.has(c)) e.push(`Xe liên quan "${c}" không có trong danh sách xe.`);
