@@ -12,7 +12,9 @@ const imgUrl = (q) => `/img/thi-bang-lai/c${q.id}.webp`;
 
 // Nút "Lưu vào máy" trên trang thi thử. questions: các câu của loại bằng đang xem.
 export async function offlineCard(box, questions) {
-  if (!ok || !box) return;
+  if (!box) return;
+  // Khung hiện sẵn từ HTML (js-only) để không đẩy nội dung khi JS chạy xong; trình duyệt không hỗ trợ thì ẩn
+  if (!ok) { box.hidden = true; return; }
   const reg = register();
   const urls = [...new Set(questions.filter((q) => q.img).map(imgUrl))];
   const btn = box.querySelector('[data-r="off-save"]'), text = box.querySelector('[data-r="off-text"]'), title = box.querySelector('[data-r="off-title"]');
@@ -25,7 +27,6 @@ export async function offlineCard(box, questions) {
     btn.remove(); // .btn có display riêng nên thuộc tính hidden không ẩn được
     box.querySelector('svg path')?.setAttribute('d', 'M5 12l5 5 9-10'); // biểu tượng tải xuống → dấu tích
   };
-  box.hidden = false;
   if (!(await missing()).length && (await reg)) { done(); return; }
   btn.addEventListener('click', async () => {
     btn.disabled = true; btn.setAttribute('aria-busy', 'true');

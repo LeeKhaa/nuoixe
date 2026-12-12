@@ -18,7 +18,7 @@
       <div class="chips" data-group="hang" aria-label="Hạng bằng"{{^k.multi}} hidden{{/k.multi}}>{{#k.hangs}}<button class="chip" type="button" data-v="{{h}}" aria-pressed="{{#on}}true{{/on}}{{^on}}false{{/on}}">Hạng {{h}}</button>{{/k.hangs}}</div>
       <button class="btn btn--primary btn--lg" type="button" id="gx-start">Bắt đầu thi</button>
     </div>
-    <div class="gx-off" id="gx-off" hidden>
+    <div class="gx-off js-only" id="gx-off">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 19h14"/></svg>
       <div><b data-r="off-title">Thi khi không có mạng</b><p class="gx-small" data-r="off-text">Lưu trang này và {{off.images}} hình câu hỏi (khoảng {{off.mb}} MB) vào máy. Sau đó mở trang này khi mất mạng vẫn thi được.</p></div>
       <button class="btn btn--secondary btn--sm" type="button" data-r="off-save">Lưu vào máy</button>

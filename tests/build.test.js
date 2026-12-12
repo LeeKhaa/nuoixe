@@ -773,7 +773,7 @@ test('thi bằng lái khi mất mạng: sw.js liệt kê trang thi + CSS/JS/font
   // Mọi module JS trang thi thử import phải có trong danh sách (thiếu là mất mạng hỏng trang)
   for (const js of ['/js/gplx-thi.js', '/js/thi-offline.js', '/js/models/gplx.model.js', '/js/gplx-store.js']) assert.ok(list.some((f) => f.startsWith(`${js}?v=`)), js);
   assert.match(read('/thi-bang-lai-xe-may/thi-thu/index.html'), /<link rel="manifest" href="\/thi-bang-lai.webmanifest">/);
-  assert.match(read('/thi-bang-lai-xe-may/thi-thu/index.html'), /id="gx-off"/);
+  assert.match(read("/thi-bang-lai-xe-may/thi-thu/index.html"), /class="gx-off js-only" id="gx-off"/);
   assert.doesNotMatch(read('/xe/vision/index.html'), /rel="manifest"/);
   const man = JSON.parse(fs.readFileSync('dist/thi-bang-lai.webmanifest', 'utf8'));
   assert.ok(man.start_url.startsWith(man.scope));
