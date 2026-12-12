@@ -44,11 +44,17 @@ Site mới (Google bắt đầu hiển thị từ 8/12), nên tháng này lo **n
 
 - [x] 11/12: link nội bộ cụm Chọn xe (3 bài, ghi `seo/thu-nghiem.md`)
 - [x] 12/12: cập nhật `cach-tinh-tien-xang-di-lam` cho 2 query đang hiển thị (thêm ô số `xang20k.*`, `xang60.*`, `{xe}.km-20k`, `{xe}.tien-60km`; ghi `seo/thu-nghiem.md`)
-- [ ] Link nội bộ cụm Nuôi xe và Trả góp: bài trả góp → /gia-lan-banh; bài chi phí → /gia-xang
+- [x] 12/12 (lượt 2): link nội bộ cụm Nuôi xe và Trả góp: 2 bài trả góp (trả trước, 12 hay 24 tháng) → /gia-lan-banh; 2 bài chi phí (nuôi xe 1 tháng, gửi xe Hà Nội) → /gia-xang. Bỏ qua `xe-tay-ga-tiet-kiem-xang-nhat` vì đang đo thử nghiệm link đến 08/01.
 - [ ] Rà công cụ nhận ít link nội bộ (sau khi /seo-ky-thuat có bản đồ link)
 - [ ] Off-page: tìm 1–3 câu hỏi diễn đàn/báo về tiền xăng, trả góp mà công cụ trả lời trực tiếp; soạn sẵn cho chủ web
 
 ## Nhật ký điều hành (mới nhất ở trên)
+
+### 2026-12-12 lượt 2 (chủ web yêu cầu chạy thêm)
+- Gỡ việc Always Use HTTPS khỏi danh sách chờ: chủ web đã bật từ 10–11/12 (PR #37).
+- Link nội bộ cụm Nuôi xe + Trả góp (4 bài, ghi `seo/thu-nghiem.md`).
+- GSC 28 ngày (số đến 09/12): không query không thương hiệu nào đạt ngưỡng làm mới (≥ 10 hiển thị, vị trí 5–20); nhiều nhất là "biển báo giao thông camnangxe" 7 hiển thị vị trí 7,6 (thương hiệu). Chưa làm mới trang nào.
+- Off-page: tìm thảo luận về tiền xăng xe máy, chưa thấy chỗ phù hợp (thread voz "chi phí nuôi xe" là ô tô, từ 2023). Chưa có mục cho chủ web.
 
 ### 2026-12-12 (thứ Bảy, ngày thường)
 - Sức khỏe: `npm test` 216/216, build 721 trang đạt. /seo-ky-thuat NHANH: P0 0, P1 0.

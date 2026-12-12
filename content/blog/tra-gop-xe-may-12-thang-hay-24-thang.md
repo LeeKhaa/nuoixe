@@ -62,7 +62,7 @@ Cùng điều kiện trả trước 30%, lãi giảm dần 1,5%/tháng, tính tr
 | [{{air-blade-160.ten}}](/xe/air-blade-160) | {{air-blade-160.gop12}} | {{air-blade-160.gop12-lai}} | {{air-blade-160.gop24}} | {{air-blade-160.gop24-lai}} |
 | [{{sh-mode-125.ten}}](/xe/sh-mode-125) | {{sh-mode-125.gop12}} | {{sh-mode-125.gop12-lai}} | {{sh-mode-125.gop24}} | {{sh-mode-125.gop24-lai}} |
 
-Xe càng rẻ thì tiền góp 12 tháng càng thấp và khoản lãi chênh giữa hai kỳ hạn càng nhỏ. Với xe giá thấp, thường dễ chọn 12 tháng hơn.
+Xe càng rẻ thì tiền góp 12 tháng càng thấp và khoản lãi chênh giữa hai kỳ hạn càng nhỏ. Với xe giá thấp, thường dễ chọn 12 tháng hơn. Bảng trên chỉ tính khoản vay; tiền phải mang theo lúc nhận xe còn gồm trước bạ, biển số và bảo hiểm, có ở [công cụ tính giá lăn bánh](/gia-lan-banh).
 
 ## Khi nào nên chọn 12 tháng, khi nào 24 tháng?
 
