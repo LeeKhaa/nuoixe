@@ -22,6 +22,9 @@ hoi:
   - q: "Vượt đèn đỏ xe máy phạt bao nhiêu?"
     a: "Phạt {{phat.den-do}} và trừ {{phat.den-do.diem}} bằng lái, theo {{phat.nghi-dinh}}."
     link: /muc-phat-xe-may
+  - q: "Xe máy có còn phải mua bảo hiểm bắt buộc không?"
+    a: "Còn. Từ 15/12/2026 chỉ Thông tư 04/2021/TT-BTC bị bãi bỏ; nghĩa vụ mua vẫn theo Luật Kinh doanh bảo hiểm 2022 và Nghị định 67/2023/NĐ-CP. Xe từ 50 cc trả {{phi.bao-hiem}}/năm, không có bị phạt {{sl.phat-khong-bh-tu}} đến {{sl.phat-khong-bh-den}}."
+    link: /blog/bao-hiem-xe-may-bat-buoc
 ---
 Người đi xe máy cần nắm năm nhóm quy định: **giấy tờ phải mang**, **bằng lái đúng hạng**, **mức phạt các lỗi hay gặp**, **sang tên khi mua bán xe** và **kiểm định khí thải**. Mỗi mục dưới đây tóm tắt điều cần biết và dẫn tới trang tra cứu chi tiết có ghi rõ văn bản, điều khoản.
 
@@ -29,7 +32,7 @@ Người đi xe máy cần nắm năm nhóm quy định: **giấy tờ phải ma
 
 - **Giấy phép lái xe** đúng hạng xe đang lái.
 - **Giấy chứng nhận đăng ký xe**.
-- **Giấy chứng nhận bảo hiểm trách nhiệm dân sự bắt buộc** còn hạn ({{phi.bao-hiem}}/năm cho xe trên 50 cc).
+- **Giấy chứng nhận bảo hiểm trách nhiệm dân sự bắt buộc** còn hạn ({{phi.bao-hiem}}/năm cho xe trên 50 cc; xem [bảo hiểm xe máy bắt buộc trả tới đâu](/blog/bao-hiem-xe-may-bat-buoc)).
 
 Giấy tờ đã tích hợp trên ứng dụng VNeID có thể xuất trình bản điện tử. Thiếu giấy tờ khi bị kiểm tra: không có đăng ký xe bị phạt {{phat.dang-ky}}, không có bảo hiểm bị phạt {{phat.bao-hiem}}.
 
