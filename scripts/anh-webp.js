@@ -9,12 +9,15 @@ import { createRequire } from 'node:module';
 const OUT = new URL('../public/img/blog/', import.meta.url);
 export const WEBP_W = [480, 800, 1200];
 export const WEBP_Q = 0.78;
+// Ảnh nhiều chi tiết (đám đông, lá cây) vẫn có thể quá nặng: hạ dần chất lượng tới khi ≤ 200 KB (mức kiểm tra SEO báo ảnh nặng)
+export const WEBP_MAX = 200 * 1024;
+const WEBP_STEPS = [0.7, 0.62, 0.55, 0.5];
 export const webpName = (file, w) => file.replace(/\.jpe?g$/i, `-${w}.webp`);
 
 // Ghi các bản WebP cạnh tệp jpg, trả về danh sách cỡ đã ghi (ghi vào anh.json → build mới dùng)
 export async function makeWebp(page, dir, file) {
   const b64 = fs.readFileSync(new URL(file, dir)).toString('base64');
-  const out = await page.evaluate(async ({ b64, widths, q }) => {
+  const out = await page.evaluate(async ({ b64, widths, q, max, steps }) => {
     const img = new Image();
     img.src = `data:image/jpeg;base64,${b64}`;
     await img.decode();
@@ -25,9 +28,14 @@ export async function makeWebp(page, dir, file) {
       const x = c.getContext('2d');
       x.imageSmoothingQuality = 'high';
       x.drawImage(img, 0, 0, c.width, c.height);
-      return [w, c.toDataURL('image/webp', q).split(',')[1]];
+      let data = c.toDataURL('image/webp', q).split(',')[1];
+      for (const lower of steps) {
+        if (data.length * 0.75 <= max) break;
+        data = c.toDataURL('image/webp', lower).split(',')[1];
+      }
+      return [w, data];
     });
-  }, { b64, widths: WEBP_W, q: WEBP_Q });
+  }, { b64, widths: WEBP_W, q: WEBP_Q, max: WEBP_MAX, steps: WEBP_STEPS });
   for (const [w, data] of out) fs.writeFileSync(new URL(webpName(file, w), dir), Buffer.from(data, 'base64'));
   return out.map(([w]) => w);
 }

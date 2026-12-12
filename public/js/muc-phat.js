@@ -3,6 +3,7 @@ import { match } from './models/mucphat.model.js';
 
 const D = JSON.parse(document.getElementById('mp-data').textContent);
 const form = document.getElementById('muc-phat');
+form.addEventListener('submit', (e) => e.preventDefault()); // lọc tại chỗ, không gửi form (Enter trong ô tìm)
 const rows = [...document.querySelectorAll('.mp-table tbody tr')];
 const $ = (k) => document.querySelector(`[data-r="${k}"]`);
 let group = '';

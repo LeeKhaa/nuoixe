@@ -714,3 +714,29 @@ test('blog phân trang: trang 2 không có khối nổi bật, có thanh chuyể
   assert.equal(out.prev, '/blog');
   assert.notEqual(out.first, out.first2);
 });
+
+test('bảo mật: HSTS + CSP có mã băm khớp mọi script viết trong trang, không có on…= trong HTML', async () => {
+  const { inlineHashes } = await import('../scripts/build.js');
+  const headers = read('/_headers');
+  assert.match(headers, /Strict-Transport-Security: max-age=31536000/);
+  const csp = headers.match(/Content-Security-Policy: (.*)/)[1];
+  assert.match(csp, /default-src 'self'/);
+  assert.match(csp, /object-src 'none'/);
+  assert.match(csp, /frame-ancestors 'none'/);
+  assert.doesNotMatch(csp, /script-src[^;]*'unsafe-inline'/);
+  const files = fs.readdirSync(new URL('../dist', import.meta.url), { recursive: true }).filter((f) => f.endsWith('.html'));
+  const htmls = files.map((f) => read(`/${f}`));
+  const hashes = inlineHashes(htmls);
+  assert.ok(hashes.length >= 2 && hashes.length <= 8, `số đoạn script trong trang: ${hashes.length}`);
+  for (const h of hashes) assert.ok(csp.includes(h), `thiếu ${h}`);
+  // Xử lý sự kiện viết thẳng trong thẻ (onclick=…) bị CSP chặn: phải gắn bằng JS
+  files.forEach((f, i) => assert.doesNotMatch(htmls[i], /<[a-z][^>]*\son[a-z]+="/i, f));
+});
+
+test('a11y: chip chương là link (aria-current), không gắn aria-pressed', () => {
+  for (const base of ['/thi-bang-lai-xe-may', '/thi-bang-lai-o-to']) {
+    const html = read(`${base}/sa-hinh/index.html`);
+    assert.match(html, /<a class="chip" href="[^"]+" aria-current="page">/);
+    assert.doesNotMatch(html, /<a [^>]*aria-pressed/);
+  }
+});

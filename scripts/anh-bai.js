@@ -161,7 +161,11 @@ export async function processPost(slug, front, page) {
     await page.setViewportSize({ width: W, height: H });
     await show(page, photoHtml(src, pos, W, H));
     const file = `${i + 1}.jpg`;
-    await page.screenshot({ path: new URL(file, dir).pathname, type: 'jpeg', quality: 80 });
+    // Ảnh nhiều chi tiết có thể quá 200 KB ở chất lượng 80: hạ dần (mức kiểm tra SEO báo ảnh nặng)
+    for (const quality of [80, 72, 64, 58]) {
+      await page.screenshot({ path: new URL(file, dir).pathname, type: 'jpeg', quality });
+      if (fs.statSync(new URL(file, dir)).size <= 200 * 1024) break;
+    }
     const webp = await makeWebp(page, dir, file); // bản WebP 480/800/1200 cho điện thoại
     const desc = strip(info.extmetadata?.ImageDescription?.value).slice(0, 300);
     items.push({ file, width: W, height: H, webp, commons: title, ...(a.tim ? { query: a.tim, chon: Number(a.chon) || 1, ungVien: others } : {}), ...(a.cat ? { cat: a.cat } : {}), moTa: desc, credit: c.text, artist: c.artist, license: c.license, source: info.descriptionurl });

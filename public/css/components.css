@@ -113,7 +113,7 @@ html:not(.js) .js-only { display: none !important; }
   text-decoration: none; cursor: pointer; transition: background-color var(--duration-fast) var(--ease-standard);
 }
 .chip:hover { background: var(--surface); }
-.chip[aria-pressed="true"], .chip[aria-current="true"] { background: var(--ink); border-color: var(--ink); color: var(--bg); font-weight: 600; }
+.chip[aria-pressed="true"], .chip[aria-current="true"], a.chip[aria-current="page"] { background: var(--ink); border-color: var(--ink); color: var(--bg); font-weight: 600; }
 .chip--suggest { border-color: var(--line); background: var(--surface); }
 .chip--suggest:hover { background: var(--primary-soft); color: var(--on-primary-soft); border-color: transparent; }
 @media (pointer: coarse) { .chip { min-height: var(--touch-min); } }

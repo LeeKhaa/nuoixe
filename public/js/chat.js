@@ -111,3 +111,27 @@ $('chat-close').addEventListener('click', () => setOpen(false));
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !panel.hidden) setOpen(false); });
 form.addEventListener('submit', (e) => { e.preventDefault(); const q = input.value; input.value = ''; send(q); });
 for (const chip of panel.querySelectorAll('.chip--suggest')) chip.addEventListener('click', () => send(chip.textContent));
+
+// Điện thoại: nút trợ lý tạm ẩn khi đang cuộn xuống đọc hoặc đang nhập vào ô của công cụ (để không che chữ, ô nhập);
+// cuộn lên, về đầu hoặc tới cuối trang thì hiện lại
+const small = matchMedia('(max-width: 599px)');
+let lastY = scrollY;
+let ticking = false;
+const away = (on) => opener.classList.toggle('is-away', on && small.matches);
+const typingInForm = () => { const a = document.activeElement; return !!a && a !== input && /^(INPUT|SELECT|TEXTAREA)$/.test(a.tagName) && !panel.contains(a); };
+window.addEventListener('scroll', () => {
+  if (ticking) return;
+  ticking = true;
+  requestAnimationFrame(() => {
+    ticking = false;
+    const y = scrollY;
+    const atEnd = innerHeight + y >= document.documentElement.scrollHeight - 8;
+    if (y < 80 || atEnd) away(typingInForm());
+    else if (Math.abs(y - lastY) > 6) away(y > lastY || typingInForm());
+    lastY = y;
+  });
+}, { passive: true });
+document.addEventListener('focusin', () => { if (typingInForm()) away(true); });
+document.addEventListener('focusout', () => setTimeout(() => { if (!typingInForm()) away(false); }, 0));
+small.addEventListener('change', () => away(false));
+opener.addEventListener('focus', () => away(false));

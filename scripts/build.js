@@ -11,6 +11,7 @@ import { fileURLToPath } from 'node:url';
 import { routes, notFound, browserModels } from '../app/routes.js';
 import { render } from '../app/core/render.js';
 import { tokensCss } from './tokens.js';
+import { site } from '../app/config.js';
 import { sitemap, robots, adsTxt } from '../app/controllers/seo.controller.js';
 import { rss, aiBrief, searchIndex } from '../app/controllers/blog.controller.js';
 import * as blog from '../app/models/blog.model.js';
@@ -64,7 +65,44 @@ export async function build() {
   write(path.join(DIST, 'admin', 'meta.json'), JSON.stringify(adminMeta(paths)));
   fs.cpSync(path.join(ROOT, 'node_modules/marked/lib/marked.esm.js'), path.join(DIST, 'js/vendor/marked.js'));
   versionAssets();
+  addCsp();
   return pages.map((p) => p.path || p);
+}
+
+// Script viết thẳng trong HTML được chạy (không tính khối dữ liệu JSON, JSON-LD)
+const RUNNABLE = /<script(?![^>]*\bsrc=)(?![^>]*type="application\/(?:ld\+)?json")[^>]*>([\s\S]*?)<\/script>/g;
+export function inlineHashes(htmls) {
+  const set = new Set();
+  for (const h of htmls) for (const m of h.matchAll(RUNNABLE)) set.add(`'sha256-${crypto.createHash('sha256').update(m[1]).digest('base64')}'`);
+  return [...set].sort();
+}
+
+// Content-Security-Policy: trình duyệt chỉ chạy script của web, các đoạn script trong trang có mã băm khớp,
+// Cloudflare Web Analytics và Turnstile (chống spam trợ lý). Lỡ ai chèn được mã lạ vào trang thì mã đó không chạy.
+// Mã băm tính lại mỗi lần build nên sửa đoạn script trong layout không cần sửa tay ở đây.
+export function cspValue(hashes) {
+  return [
+    "default-src 'self'",
+    `script-src 'self' ${hashes.join(' ')} https://static.cloudflareinsights.com https://challenges.cloudflare.com`,
+    "style-src 'self' 'unsafe-inline'",
+    "img-src 'self' data: blob:",
+    "font-src 'self'",
+    "connect-src 'self' https://cloudflareinsights.com https://static.cloudflareinsights.com",
+    'frame-src https://challenges.cloudflare.com',
+    "object-src 'none'",
+    "base-uri 'self'",
+    "form-action 'self'",
+    "frame-ancestors 'none'",
+    'upgrade-insecure-requests',
+  ].join('; ');
+}
+
+function addCsp() {
+  // Bật quảng cáo AdSense thì quảng cáo cần tải từ rất nhiều tên miền Google: bỏ CSP thay vì chặn nhầm quảng cáo
+  if (site.adsenseClient) return;
+  const files = fs.readdirSync(DIST, { recursive: true }).filter((f) => f.endsWith('.html'));
+  const hashes = inlineHashes(files.map((f) => fs.readFileSync(path.join(DIST, f), 'utf8')));
+  fs.appendFileSync(path.join(DIST, '_headers'), `\n# Tạo lúc build (scripts/build.js → addCsp)\n/*\n  Content-Security-Policy: ${cspValue(hashes)}\n`);
 }
 
 // Dữ liệu trang quản trị + tóm tắt sẵn từng bài (kèm sha tệp trong git): danh sách bài chỉ tính lại bài đã đổi sau bản build

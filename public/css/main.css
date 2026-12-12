@@ -313,7 +313,11 @@ body.has-result-bar .chat-launcher { bottom: calc(76px + var(--space-3)); }
   /* Nút trợ lý chỉ còn biểu tượng để không che ô nhập */
   .chat-launcher { width: 52px; padding: 0; justify-content: center; }
   .chat-launcher span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  /* Tạm ẩn khi cuộn xuống hoặc đang nhập (public/js/chat.js) */
+  .chat-launcher { transition: transform .2s ease, opacity .2s ease; }
+  .chat-launcher.is-away { transform: translateY(calc(100% + var(--space-6))); opacity: 0; pointer-events: none; }
 }
+@media (max-width: 599px) and (prefers-reduced-motion: reduce) { .chat-launcher { transition: none; } }
 @media (max-width: 359px) { .result-bar__value { font-size: 15px; } .result-bar__btn { padding-inline: var(--space-3); } }
 
 /* ---------- So sánh 2 xe ---------- */
@@ -1228,3 +1232,7 @@ a.bn-thumb { text-decoration: none; }
 @media (max-width: 719px) { .cm-other--5 { grid-template-columns: minmax(0, 1fr); } }
 .cm-guide .table td:first-child, .cm-guide .table th:first-child { min-width: 170px; }
 .cm-guide .table td.is-num { white-space: nowrap; }
+
+/* Link "Xem tất cả →" đứng riêng: vùng bấm cao tối thiểu 24px (WCAG 2.2, cỡ đích bấm) */
+.hm-link, .bn-topic__all, .rp__h > a, .bn-hub > a { display: inline-flex; align-items: center; min-height: 24px; }
+.bn-topic__all, .bn-hub > a { align-self: flex-start; }

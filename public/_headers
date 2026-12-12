@@ -3,6 +3,8 @@
   X-Frame-Options: DENY
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+  # Trình duyệt nhớ 1 năm: luôn vào web bằng HTTPS, kể cả khi gõ http://
+  Strict-Transport-Security: max-age=31536000
 
 # CSS/JS luôn được gọi kèm ?v=<mã build> (scripts/build.js), đổi code là đổi địa chỉ → cache lâu được
 /css/*
