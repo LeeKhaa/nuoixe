@@ -55,37 +55,79 @@ export function categories(posts) {
   ];
 }
 
-// /blog: mọi bài, mới cập nhật trước
-export function list() {
+// /blog: mọi bài, mới cập nhật trước. Mỗi trang PER_PAGE bài; quá thì sang /blog/trang/2, /blog/trang/3…
+// (đường dẫn có "/trang/" nên không bao giờ trùng tên bài /blog/<bai>)
+export const PER_PAGE = Number(process.env.BLOG_PER_PAGE) || 30;
+export const pagePath = (n) => (n <= 1 ? '/blog' : `/blog/trang/${n}`);
+export const pageCount = (total = blog.all().length) => Math.max(1, Math.ceil(total / PER_PAGE));
+const sorted = () => blog.all().map(row).sort((a, b) => b.updated.localeCompare(a.updated));
+
+// Thanh chuyển trang: ‹ Trước · 1 … 4 5 6 … 12 · Sau ›
+export function pager(cur, n) {
+  if (n <= 1) return null;
+  const want = new Set([1, n, cur - 1, cur, cur + 1].filter((i) => i >= 1 && i <= n));
+  const items = [];
+  let last = 0;
+  for (const i of [...want].sort((a, b) => a - b)) {
+    if (i - last > 1) items.push({ gap: true });
+    items.push({ n: i, href: pagePath(i), current: i === cur });
+    last = i;
+  }
+  return {
+    items,
+    prev: cur > 1 ? pagePath(cur - 1) : null,
+    next: cur < n ? pagePath(cur + 1) : null,
+    label: `Trang ${cur}/${n}`,
+  };
+}
+
+// Dữ liệu ô tìm bài khi blog có nhiều trang: trình duyệt tải /blog/tim-bai.json để tìm trong mọi bài, không chỉ trang đang xem
+export function searchIndex() {
+  return JSON.stringify(sorted().map((r) => ({
+    href: r.href, title: r.title, description: r.description, category: r.category, categoryLabel: r.categoryLabel,
+    catHref: r.catHref, thumb: r.thumb, thumbSet: r.thumbSet, date: r.date, updated: r.updated, find: r.find,
+  })));
+}
+
+export function list(page = 1) {
   const all = blog.all();
-  const rows = all.map(row).sort((a, b) => b.updated.localeCompare(a.updated));
-  // Khối nổi bật: bài mới nhất + tối đa 3 bài kế, chừa lại ít nhất 2 bài cho danh sách bên dưới
-  const nTop = Math.min(4, Math.max(0, rows.length - 2));
+  const every = sorted();
+  const pages = pageCount(every.length);
+  const rows = every.slice((page - 1) * PER_PAGE, page * PER_PAGE);
+  // Khối nổi bật (chỉ trang 1): bài mới nhất + tối đa 3 bài kế, chừa lại ít nhất 2 bài cho danh sách bên dưới
+  const nTop = page === 1 ? Math.min(4, Math.max(0, rows.length - 2)) : 0;
   rows.slice(0, nTop).forEach((r) => { r.top = true; });
-  // Xem theo chủ đề: mỗi cụm 3 bài mới nhất, link về trang trụ cột của cụm
-  const topics = cum.all().map((h) => {
+  // Xem theo chủ đề (chỉ trang 1): mỗi cụm 3 bài mới nhất, link về trang trụ cột của cụm
+  const topics = page > 1 ? [] : cum.all().map((h) => {
     const ps = all.filter((p) => p.hub.slug === h.slug).sort((a, b) => b.updated.localeCompare(a.updated));
     return { key: h.slug, label: h.short, href: h.path, icon: hubIcon(h.slug), count: ps.length, posts: ps.slice(0, 3).map(row) };
   }).filter((t) => t.count);
+  const from = (page - 1) * PER_PAGE + 1;
+  const path = pagePath(page);
   return {
     view: 'pages/blog-list',
     data: {
       ...meta({
-        title: 'Blog: tiền nuôi xe, trả góp, chọn xe',
-        description: 'Bài ngắn, có số, có nguồn về chi phí nuôi xe máy, trả góp và chọn xe. Số trong bài tính bằng công cụ của Cẩm Nang Xe Việt.',
-        path: '/blog', current: '/blog',
-        crumbs: [{ name: 'Blog', path: '/blog' }],
+        title: page === 1 ? 'Blog: tiền nuôi xe, trả góp, chọn xe' : `Blog: tiền nuôi xe, trả góp, chọn xe (trang ${page})`,
+        description: page === 1
+          ? 'Bài ngắn, có số, có nguồn về chi phí nuôi xe máy, trả góp và chọn xe. Số trong bài tính bằng công cụ của Cẩm Nang Xe Việt.'
+          : `Trang ${page}/${pages} các bài viết về chi phí nuôi xe máy, trả góp và chọn xe của Cẩm Nang Xe Việt, mới cập nhật trước.`,
+        path, current: '/blog',
+        crumbs: page === 1 ? [{ name: 'Blog', path: '/blog' }] : [{ name: 'Blog', path: '/blog' }, { name: `Trang ${page}`, path }],
       }),
       icons: ICONS,
-      heading: 'Blog',
+      heading: page === 1 ? 'Blog' : `Blog – trang ${page}`,
       cats: categories(all).filter((c) => !c.key || c.count),
       tools: TOOL_LINKS,
       posts: rows,
       lead: nTop ? { ...rows[0], eager: true } : null, // ảnh bài đầu là LCP trên điện thoại: tải ngay, không lazy
       subs: rows.slice(1, nTop),
       topics,
-      listTitle: 'Mới cập nhật',
-      total: rows.length,
+      listTitle: page === 1 ? 'Mới cập nhật' : `Bài cũ hơn · trang ${page}`,
+      total: every.length,
+      range: pages > 1 ? `bài ${from}–${from + rows.length - 1}` : '',
+      pages,
+      pager: pager(page, pages),
     },
   };
 }

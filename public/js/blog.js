@@ -43,11 +43,45 @@ function listPage() {
   const total = count.innerHTML;
   const orig = new Map(rows.map((r) => [r, [...r.querySelectorAll('[data-hl]')].map((el) => el.textContent)]));
   q.value = new URLSearchParams(location.search).get('q') || '';
+  // Blog nhiều trang: trang này chỉ có 30 bài, nên khi tìm thì lấy danh sách mọi bài (/blog/tim-bai.json) và hiện kết quả riêng
+  const multi = Number(rowsBox.dataset.pages) > 1;
+  const found = document.getElementById('bl-found');
+  const pagerNav = document.getElementById('bn-pager');
+  let index = null;
+  let loading = null;
+  const loadIndex = () => (loading ||= fetch('/blog/tim-bai.json').then((r) => (r.ok ? r.json() : Promise.reject(r.status))).then((d) => { index = d; }).catch(() => { loading = null; }));
+  const thumb = (p) => (p.thumb
+    ? `<picture>${p.thumbSet ? `<source type="image/webp" srcset="${esc(p.thumbSet)}" sizes="(max-width: 699px) 112px, (max-width: 1099px) 33vw, 260px">` : ''}<img src="${esc(p.thumb)}" alt="" loading="lazy" decoding="async" width="1200" height="800"></picture>`
+    : `<span class="bn-ph bn-ph--${esc(p.category)}" aria-hidden="true"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16a8 8 0 0 1 16 0"/><path d="M12 16l4-5"/></svg><b>${esc(p.categoryLabel)}</b></span>`);
+  const card = (p, term) => `<article class="bn-item"><a class="bn-thumb" href="${esc(p.href)}" tabindex="-1" aria-hidden="true">${thumb(p)}</a><div>
+    <h3><a href="${esc(p.href)}">${highlight(p.title, term)}</a></h3><p class="bn-sapo">${highlight(p.description, term)}</p>
+    <p class="bn-meta"><a href="${esc(p.catHref)}">${esc(p.categoryLabel)}</a><time datetime="${esc(p.updated)}">${esc(p.date)}</time></p></div></article>`;
 
   // Chưa tìm: các bài đầu nằm ở khối nổi bật, danh sách là các bài còn lại.
   // Đang tìm: ẩn khối nổi bật và khối chủ đề, danh sách hiện mọi bài khớp.
   function apply() {
     const term = fold(q.value.trim());
+    if (multi && term && !index) {
+      // Chưa có danh sách mọi bài: tải xong mới tìm; tải hỏng thì applyAll tìm tạm trong trang này
+      loadIndex().then(() => { if (fold(q.value.trim()) === term) applyAll(term); });
+      return;
+    }
+    if (multi && term) return applyAll(term);
+    return applyPage(term);
+  }
+
+  // Tìm trong mọi bài (blog nhiều trang)
+  function applyAll(term) {
+    if (!index) return applyPage(term);
+    const hits = index.filter((p) => p.find.includes(term));
+    rows.forEach((r) => { r.hidden = true; });
+    found.innerHTML = hits.map((p) => card(p, term)).join('');
+    found.hidden = !hits.length;
+    finish(term, hits.length);
+  }
+
+  function applyPage(term) {
+    if (found) { found.hidden = true; found.innerHTML = ''; }
     let n = 0;
     for (const r of rows) {
       const ok = !term || r.dataset.find.includes(term);
@@ -55,7 +89,12 @@ function listPage() {
       r.hidden = !ok || (!term && r.hasAttribute('data-top'));
       r.querySelectorAll('[data-hl]').forEach((el, i) => { el.innerHTML = highlight(orig.get(r)[i], term); });
     }
+    finish(term, n);
+  }
+
+  function finish(term, n) {
     blocks.forEach((b) => { b.hidden = !!term; });
+    if (pagerNav) pagerNav.hidden = !!term;
     empty.hidden = n > 0;
     head.textContent = term ? 'Kết quả tìm' : title;
     count.innerHTML = term ? `<strong>${n} bài</strong> <span class="muted">khớp “${esc(q.value.trim())}”</span> · <a href="${location.pathname}" data-clear>Xóa</a>` : total;

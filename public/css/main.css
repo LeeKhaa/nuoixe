@@ -1051,6 +1051,16 @@ a.bn-thumb { text-decoration: none; }
 .bn-list__h a { color: var(--primary); }
 .bn-item { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: var(--space-5); padding-block: var(--space-5); border-bottom: 1px solid var(--line); }
 .bn-item[hidden] { display: none; }
+/* Chuyển trang danh sách blog (quá 30 bài) */
+.bn-pager { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); padding-top: var(--space-6); }
+.bn-pager[hidden] { display: none; }
+.bn-pager__nums { display: flex; gap: var(--space-2); margin: 0; padding: 0; list-style: none; }
+.bn-pager__nums a, .bn-pager__step { display: inline-flex; align-items: center; justify-content: center; min-width: 40px; height: 40px; padding-inline: var(--space-3); border: 1px solid var(--line); border-radius: var(--radius-md); color: var(--ink); text-decoration: none; font-weight: 600; background: var(--surface); }
+.bn-pager__nums a:hover, a.bn-pager__step:hover { border-color: var(--primary); color: var(--primary); }
+.bn-pager__nums a[aria-current="page"] { background: var(--primary); border-color: var(--primary); color: var(--on-primary); }
+.bn-pager__step[aria-disabled="true"] { color: var(--muted); background: transparent; }
+.bn-pager__gap { display: inline-flex; align-items: center; min-width: 24px; justify-content: center; color: var(--muted); }
+@media (max-width: 699px) { .bn-pager__txt { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; } .bn-pager__nums { gap: var(--space-1); } }
 .bn-item h3 { margin: 0 0 6px; font-size: 19px; line-height: 27px; }
 .bn-item .bn-sapo { margin-bottom: 8px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .bn-item mark { background: var(--warning-soft); color: var(--ink); padding: 0 2px; border-radius: 2px; }
@@ -1142,6 +1152,8 @@ a.bn-thumb { text-decoration: none; }
 /* Mới cập nhật: 2 bài một hàng; bài nổi bật: ảnh nhỏ lại để chữ không bị trống */
 #bl-rows { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-6); }
 #bl-rows .bl-empty { grid-column: 1 / -1; }
+#bl-found { display: contents; } /* kết quả tìm mọi trang: vẫn xếp 2 cột như danh sách */
+#bl-found[hidden] { display: none; }
 .bn-item { grid-template-columns: 168px minmax(0, 1fr); gap: var(--space-4); padding-block: var(--space-4); align-items: start; }
 .bn-item h3 { font-size: 17px; line-height: 24px; }
 .bn-item .bn-sapo { font-size: 14px; line-height: 21px; -webkit-line-clamp: 2; }

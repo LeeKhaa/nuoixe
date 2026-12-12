@@ -45,6 +45,8 @@ export const routes = [
   // Mỗi xe đủ dữ liệu một trang /xe/[ma]
   ...xe.withPage().map((m) => ({ path: `/xe/${m.slug}`, handler: () => xeCtrl.detail(m.slug) })),
   { path: '/blog', handler: () => blogCtrl.list() },
+  // Quá 30 bài: /blog/trang/2, /blog/trang/3… (trang 1 là /blog)
+  ...Array.from({ length: blogCtrl.pageCount() - 1 }, (_, i) => ({ path: blogCtrl.pagePath(i + 2), handler: () => blogCtrl.list(i + 2) })),
   // lastmod trong sitemap = ngày sửa bài (updated), để Google/Bing biết bài nào mới đổi
   ...blog.all().map((p) => ({ path: `/blog/${p.slug}`, handler: () => blogCtrl.post(p.slug), lastmod: p.updated.slice(0, 10) })),
   ...blog.drafts().map((p) => ({ path: `/blog/${p.slug}`, handler: () => blogCtrl.post(p.slug), draft: true })),

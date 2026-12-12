@@ -12,7 +12,7 @@ import { routes, notFound, browserModels } from '../app/routes.js';
 import { render } from '../app/core/render.js';
 import { tokensCss } from './tokens.js';
 import { sitemap, robots, adsTxt } from '../app/controllers/seo.controller.js';
-import { rss, aiBrief } from '../app/controllers/blog.controller.js';
+import { rss, aiBrief, searchIndex } from '../app/controllers/blog.controller.js';
 import * as blog from '../app/models/blog.model.js';
 import { checkPost } from '../app/models/blog.check.js';
 import * as adminCtrl from '../app/controllers/admin.controller.js';
@@ -54,6 +54,7 @@ export async function build() {
   write(path.join(DIST, 'robots.txt'), robots());
   if (adsTxt()) write(path.join(DIST, 'ads.txt'), adsTxt());
   write(path.join(DIST, 'rss.xml'), rss());
+  write(path.join(DIST, 'blog', 'tim-bai.json'), searchIndex()); // ô tìm bài khi blog nhiều trang
   write(path.join(DIST, 'huong-dan-ai.md'), aiBrief());
   // Mã commit của bản đang chạy: Action IndexNow đọc file này để biết Cloudflare đã deploy xong chưa
   write(path.join(DIST, 'ban-dung.txt'), `${commitSha()}\n`);

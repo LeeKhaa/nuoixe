@@ -42,9 +42,9 @@
     <section class="bn-list" aria-labelledby="bn-list-h">
       <div class="bn-list__h">
         <h2 id="bn-list-h">{{listTitle}}</h2>
-        <p class="t-small" id="bl-count" aria-live="polite"><strong>{{total}} bài viết</strong></p>
+        <p class="t-small" id="bl-count" aria-live="polite"><strong>{{total}} bài viết</strong>{{#range}} <span class="muted">· {{range}}</span>{{/range}}</p>
       </div>
-      <div id="bl-rows">
+      <div id="bl-rows" data-pages="{{pages}}">
         {{#posts}}<article class="bn-item" data-muc="{{category}}" data-find="{{find}}" data-date="{{updated}}"{{#top}} data-top{{/top}}>
           <a class="bn-thumb" href="{{href}}" tabindex="-1" aria-hidden="true">{{> partials/post-thumb}}</a>
           <div>
@@ -53,8 +53,14 @@
             <p class="bn-meta"><a href="{{catHref}}">{{categoryLabel}}</a><time datetime="{{updated}}">{{date}}</time></p>
           </div>
         </article>{{/posts}}
+        <div id="bl-found" hidden></div>
         <p id="bl-empty" class="bl-empty" hidden>Không có bài nào khớp. <a href="/blog" data-clear>Xóa bộ lọc</a></p>
       </div>
+      {{#pager}}<nav class="bn-pager" id="bn-pager" aria-label="Chuyển trang">
+        {{#prev}}<a class="bn-pager__step" href="{{prev}}" rel="prev">‹<span class="bn-pager__txt"> Trang trước</span></a>{{/prev}}{{^prev}}<span class="bn-pager__step" aria-disabled="true">‹<span class="bn-pager__txt"> Trang trước</span></span>{{/prev}}
+        <ol class="bn-pager__nums">{{#items}}{{#gap}}<li class="bn-pager__gap" aria-hidden="true">…</li>{{/gap}}{{^gap}}<li><a href="{{href}}"{{#current}} aria-current="page"{{/current}}><span class="visually-hidden">Trang </span>{{n}}</a></li>{{/gap}}{{/items}}</ol>
+        {{#next}}<a class="bn-pager__step" href="{{next}}" rel="next"><span class="bn-pager__txt">Trang sau </span>›</a>{{/next}}{{^next}}<span class="bn-pager__step" aria-disabled="true"><span class="bn-pager__txt">Trang sau </span>›</span>{{/next}}
+      </nav>{{/pager}}
     </section>
 
     <aside class="bn-side" aria-label="Công cụ và chủ đề">

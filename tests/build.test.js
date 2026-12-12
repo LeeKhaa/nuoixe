@@ -4,6 +4,7 @@ import { site } from '../app/config.js';
 import * as xe from '../app/models/xe.model.js';
 import * as xeCtrl from '../app/controllers/xe.controller.js';
 import fs from 'node:fs';
+import { execFileSync } from 'node:child_process';
 import { build } from '../scripts/build.js';
 import { routes } from '../app/routes.js';
 import { render } from '../app/core/render.js';
@@ -672,4 +673,44 @@ test('fuelTables: số lít = tiền ÷ giá, tiền đổ đầy = bình × gi�
   assert.deepEqual(t.byAmount[0].km.map((k) => k.v), [53, 58]);
   assert.deepEqual(t.fullTank.map((x) => x.slug), ['wave-alpha-110', 'vision']);
   assert.match(t.fullTank[1].money, /^96\.000\s?đ$/);
+});
+
+test('blog phân trang: quá 30 bài sang /blog/trang/2; ô tìm có danh sách mọi bài', async () => {
+  const b = await import('../app/controllers/blog.controller.js');
+  const blog = await import('../app/models/blog.model.js');
+  assert.equal(b.PER_PAGE, 30);
+  assert.equal(b.pageCount(30), 1);
+  assert.equal(b.pageCount(31), 2);
+  assert.equal(b.pagePath(1), '/blog');
+  assert.equal(b.pagePath(3), '/blog/trang/3');
+  assert.equal(b.pager(1, 1), null);
+  const p = b.pager(6, 12);
+  assert.deepEqual(p.items.map((i) => (i.gap ? '…' : i.n)), [1, '…', 5, 6, 7, '…', 12]);
+  assert.equal(p.prev, '/blog/trang/5');
+  assert.equal(p.next, '/blog/trang/7');
+  assert.equal(b.pager(1, 3).prev, null);
+  // Số trang trong build khớp số bài
+  const n = b.pageCount(blog.all().length);
+  for (let i = 2; i <= n; i++) assert.ok(fs.existsSync(new URL(`../dist/blog/trang/${i}/index.html`, import.meta.url)), `trang ${i}`);
+  assert.ok(!fs.existsSync(new URL(`../dist/blog/trang/${n + 1}`, import.meta.url)));
+  const idx = JSON.parse(read('/blog/tim-bai.json'));
+  assert.equal(idx.length, blog.all().length);
+  assert.ok(idx.every((x) => x.href.startsWith('/blog/') && x.title && x.find));
+  assert.match(read('/blog/index.html'), new RegExp(`data-pages="${n}"`));
+});
+
+test('blog phân trang: trang 2 không có khối nổi bật, có thanh chuyển trang, canonical riêng', () => {
+  const code = `const b = await import('./app/controllers/blog.controller.js');
+    const r1 = b.list(1).data, r2 = b.list(2).data;
+    console.log(JSON.stringify({ n1: r1.posts.length, n2: r2.posts.length, lead2: r2.lead, topics2: r2.topics.length,
+      canon: r2.canonical, cur: r2.pager.items.find((i) => i.current).n, prev: r2.pager.prev, first: r1.posts[0].slug, first2: r2.posts[0].slug }));`;
+  const out = JSON.parse(execFileSync(process.execPath, ['--input-type=module', '-e', code], { cwd: new URL('..', import.meta.url), env: { ...process.env, BLOG_PER_PAGE: '4' } }).toString());
+  assert.equal(out.n1, 4);
+  assert.equal(out.n2, 4);
+  assert.equal(out.lead2, null);
+  assert.equal(out.topics2, 0);
+  assert.match(out.canon, /\/blog\/trang\/2$/);
+  assert.equal(out.cur, 2);
+  assert.equal(out.prev, '/blog');
+  assert.notEqual(out.first, out.first2);
 });
