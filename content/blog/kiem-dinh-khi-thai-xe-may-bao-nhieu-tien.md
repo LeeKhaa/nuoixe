@@ -9,10 +9,10 @@ tool: /kiem-dinh-khi-thai
 cars: [vision, wave-alpha-110]
 anh:
   - commons: "File:Roundabout at Nguyen Hue - Le Loi intersection, Saigon.jpg"
-    alt: "Vòng xoay Nguyễn Huệ – Lê Lợi ở TP.HCM với xe máy, taxi và khách sạn Rex bên phải"
+    alt: "Xe máy và taxi ở vòng xoay Nguyễn Huệ, TP.HCM"
     chu_thich: "TP.HCM cùng Hà Nội là nơi bắt đầu kiểm định khí thải xe máy từ 01/07/2027"
   - commons: "File:Mekanik motor - motorcycle mechanic.jpg"
-    alt: "Thợ sửa xe ngồi tháo lắp phần động cơ của một chiếc xe máy số trong xưởng"
+    alt: "Thợ tháo lắp động cơ xe máy số trong xưởng"
     chu_thich: "Bảo dưỡng định kỳ giúp xe dễ đạt chuẩn khí thải (ảnh minh hoạ)"
 summary: "Chưa có giá chính thức: đến ngày tra {{sl.kdkt-gia-han.ngay}}, Bộ Xây dựng mới có dự thảo cho cơ sở đăng kiểm tự định giá nhưng không vượt giá tối đa nhà nước quy định, và Quyết định 13/2026/QĐ-TTg yêu cầu địa phương lo nguồn lực để miễn phí lần kiểm định đầu tiên. Hà Nội, TP.HCM bắt đầu từ 01/07/2027."
 faq:

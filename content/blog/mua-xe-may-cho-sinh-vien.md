@@ -9,7 +9,7 @@ tool: /chi-phi-nuoi-xe
 cars: []
 anh:
   - commons: "File:Honda Wave 125 S 2007.jpg"
-    alt: "Xe số Honda Wave màu xanh dương đỗ bên hồ, dòng xe số tiết kiệm hợp với sinh viên"
+    alt: "Xe số Honda Wave màu xanh dương đỗ bên hồ"
     chu_thich: "Honda Wave 125 S bản Thái Lan đời 2007, kiểu dáng khác Wave Alpha bán ở Việt Nam"
 summary: "Khi mua xe máy cho sinh viên, ưu tiên hàng đầu là giá xe và mức tiêu thụ nhiên liệu. Những mẫu xe như {{wave-alpha-110.ten}} có giá từ {{wave-alpha-110.gia}} hoặc {{vision.ten}} từ {{vision.gia}} là lựa chọn phổ biến giúp tối ưu chi phí."
 faq:

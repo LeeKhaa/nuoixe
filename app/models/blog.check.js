@@ -3,7 +3,7 @@
 import { parse as parseYaml } from 'yaml';
 import { numbers, fill } from './blog.numbers.js';
 import { validate, slugify, TOOLS } from './blog.model.js';
-import { checkPost as rulesCheckPost } from './blog.rules.js';
+import { checkPost as rulesCheckPost, checkAlt } from './blog.rules.js';
 import * as xe from './xe.model.js';
 import * as cum from './cum.model.js';
 
@@ -49,6 +49,9 @@ export function checkDraft(raw, { keyword = '', existing = [], nums = numbers(),
   const bodyRaw = m[2];
   const body = fill(bodyRaw, nums);
   e.push(...validate(front, '').map((x) => x.replace(/^: /, '')));
+  // Alt ảnh: chỉ mô tả nội dung, ngắn, không nguồn/link (cả anh[].alt và dòng ![mô tả](anh-N))
+  const alts = [...(Array.isArray(front.anh) ? front.anh.map((a) => a?.alt) : []), ...[...body.matchAll(/^!\[([^\]]*)\]\(anh-\d+\)/gm)].map((x) => x[1])];
+  for (const a of new Set(alts)) { const x = checkAlt(a); if (x) e.push(x); }
 
   // SEO
   const [tMin, tMax] = LIMITS.title, [dMin, dMax] = LIMITS.description;

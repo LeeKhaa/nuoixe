@@ -7,7 +7,7 @@ import * as cum from './cum.model.js';
 import { fill, validate as rulesValidate, slugify, cleanPasted, autoDescription, guessCategory, CATEGORIES, TOOLS, render, placeImages, imageDir, webpSrcset, postImages as images } from './blog.rules.js';
 
 // Luật dùng chung (build, trang quản trị, API) nằm ở blog.rules.js
-export { CATEGORIES, TOOLS, slugify, cleanPasted, autoDescription, guessCategory, figure, picture, webpSrcset, POST_SIZES, placeImages, imageDir } from './blog.rules.js';
+export { CATEGORIES, TOOLS, slugify, cleanPasted, autoDescription, guessCategory, figure, photoCredits, picture, webpSrcset, POST_SIZES, placeImages, imageDir } from './blog.rules.js';
 export const renderMarkdown = (md) => render(md);
 
 const DIR = new URL('../../content/blog/', import.meta.url);

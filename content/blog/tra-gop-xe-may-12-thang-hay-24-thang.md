@@ -9,7 +9,7 @@ tool: /tra-gop-xe-may
 cars: [air-blade-160, vision, lead-125, wave-alpha-110, sh-mode-125]
 anh:
   - commons: "File:Honda dealer, Au Co, West Lake (6923130608).jpg"
-    alt: "Xe tay ga trưng bày trước cửa hàng Honda trên đường Âu Cơ, Tây Hồ, Hà Nội"
+    alt: "Xe tay ga trưng bày trước cửa hàng Honda ở Hà Nội"
 summary: "Trả được thì chọn 12 tháng: cùng khoản vay {{vay.so-vay}}, lãi giảm dần 1,5%/tháng, 24 tháng tốn {{ky24.tong-lai}} tiền lãi, khoảng {{ky.lai-24-gap-12}} so với {{ky12.tong-lai}} của 12 tháng. Chỉ chọn 24 tháng khi tiền góp 12 tháng vượt sức trả mỗi tháng."
 faq:
   - q: "Trả góp 24 tháng có lãi suất cao hơn 12 tháng không?"
