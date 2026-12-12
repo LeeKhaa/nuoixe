@@ -1,0 +1,57 @@
+{
+  "hash": "2cadf1cb4afb",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "commons": "File:Kim Ma motorbike traffic HN.jpg",
+      "query": "Hanoi motorbike traffic",
+      "chon": 1,
+      "ungVien": [
+        "File:Kim Ma motorbike traffic HN.jpg",
+        "File:Hanoi Traffic (174818911).jpeg",
+        "File:Roundabout at Nguyen Hue - Le Loi intersection, Saigon.jpg"
+      ],
+      "moTa": "Motorbike traffic on Nguyen Chi Thanh St., in front of the Daewoo Hotel, Hanoi, during the \"1000 Years of Thang Long\" celebration, October 2010.",
+      "credit": "Ảnh: Dragfyre · CC BY-SA 3.0 · Wikimedia Commons",
+      "artist": "Dragfyre",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kim_Ma_motorbike_traffic_HN.jpg"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "commons": "File:A City Police Traffic Patrol Vehicle.jpg",
+      "query": "Vietnam traffic police",
+      "chon": 1,
+      "ungVien": [
+        "File:A City Police Traffic Patrol Vehicle.jpg",
+        "File:Vietnam Police motorcycle 2007.jpg",
+        "File:Vietnamese Traffic Police CSGT Suzuki Police Car.jpg",
+        "File:Police motorcycle, Ho Chi Minh (LRM 20230826 171335).jpg",
+        "File:Traffic police in Tay Ho in 2015.jpg",
+        "File:Traffic police.jpg",
+        "File:Vietnam 1999.Hanoi.Rue et motocyclette (27).jpg",
+        "File:An officers at the crossroad in Vietnam (39305865424).jpg"
+      ],
+      "moTa": "A City Police Traffic Patrol Vehicle",
+      "credit": "Ảnh: Police Motorcade · CC BY-SA 4.0 · Wikimedia Commons",
+      "artist": "Police Motorcade",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:A_City_Police_Traffic_Patrol_Vehicle.jpg"
+    }
+  ]
+}

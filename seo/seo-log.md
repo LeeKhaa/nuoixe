@@ -22,6 +22,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 | 2026-12-11 | mua-xe-may-cu-co-nen-sang-ten-khong | mua xe máy cũ có nên sang tên không |
 | 2026-12-11 | xe-may-cho-nu | xe máy cho nữ |
 | 2026-12-11 | kiem-dinh-khi-thai-xe-may-bao-nhieu-tien | kiểm định khí thải xe máy bao nhiêu tiền |
+| 2026-12-12 | bao-hiem-xe-may-bat-buoc | bảo hiểm xe máy bắt buộc |
 
 ## Title/meta đã sửa (để đo lại sau ≥ 14 ngày)
 
@@ -41,6 +42,15 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 - **Việc dở**: …
 - **Việc cần quyết định**: …
 -->
+
+### 2026-12-12
+- **GSC** (28 ngày, gói trial không đọc được kỳ trước nên không so sánh): 19 dòng, 1 nhấp, khoảng 27 hiển thị. Trang có hiển thị: /thi-bang-lai-xe-may/bien-bao ("biển báo giao thông camnangxe" 7 hiển thị, vị trí ~7,6; "mẹo học biển báo a1" vị trí 3), blog cach-tinh-tien-xang-di-lam (vị trí 8–9), /kiem-dinh-khi-thai (vị trí 6), /le-phi-thi-bang-lai (vị trí 83). Không trang nào ≥ 50 hiển thị: không có ứng viên sửa CTR, không có trang tụt. Dữ liệu chưa đủ để kết luận.
+- **Kế hoạch**: (1) thời sự: "bảo hiểm xe máy bắt buộc" — nhu cầu 4 (goiY 13 + nhiều biến thể "còn bắt buộc không", "có bỏ hay không") / thời sự 5 (Thông tư 158/2026/TT-BTC bãi bỏ TT 04/2021 từ 15/12/2026, báo đưa tin 7–10/12) / thắng 4 (top là tin báo, thiếu bảng giá + mức bồi thường + trường hợp từ chối) / công cụ 5 (/muc-phat-xe-may, /chi-phi-nuoi-xe, /gia-lan-banh) / không trùng 5 = 23/25. (2) evergreen (chiều): "mẹo học biển báo giao thông thi A1" (ưu tiên #5 ke-hoach.md, `cum: thi-bang-lai`) — nhu cầu 4 / thời sự 2 / thắng 3 / công cụ 5 (/thi-bang-lai-xe-may/bien-bao) / không trùng 4 = 18/25; bài phải nhắm ý định "mẹo nhớ", không lặp danh sách biển của trang biển báo.
+- **Kiểm ăn thịt từ khóa (seo-research, rà nhẹ)**: /muc-phat-xe-may nhắm "mức phạt", /gia-lan-banh nhắm "giá lăn bánh", /luat-xe-may chỉ nhắc 1 dòng bảo hiểm → bài là trang đích duy nhất cho "bảo hiểm xe máy bắt buộc"; sau khi bài lên, thêm link từ câu bảo hiểm ở /luat-xe-may.
+- **Sáng**: đăng bao-hiem-xe-may-bat-buoc (từ khóa "bảo hiểm xe máy bắt buộc", https://camnangxeviet.com/blog/bao-hiem-xe-may-bat-buoc, PR #33), 7 số mới trong so-lieu-blog.json (phí theo loại xe, mức trách nhiệm, phạt).
+  - Cổng chất lượng 8/8: (1) mở đầu trả lời thẳng "vẫn phải mua, giá không đổi, không có vẫn bị phạt"; (2) góc mới so với tin báo top: bảng phí theo loại xe + mức bồi thường tối đa + 5 trường hợp bị từ chối bồi thường + làm rõ NĐ 220/2026 không đổi phí/mức bồi thường xe máy; (3) mọi số là ô sl.* có nguồn và ngày tra 12/12/2026, phí gồm VAT dùng ô phi.bao-hiem có sẵn; (4) văn bản còn hiệu lực: Luật KDBH 2022, NĐ 67/2023 (NĐ 220/2026 chỉ sửa phần xây dựng), NĐ 168/2024 điểm b khoản 2 Điều 18 (khớp data/phat-xe-may.json), TT 158/2026 hiệu lực 15/12/2026; (5) không trùng; (6) 7 link nội bộ, 5 link công cụ; (7) title 58 ký tự, description 154 ký tự; (8) đã đọc lại, sửa câu "khoản nhỏ nhất" thành "một trong những khoản nhỏ nhất". Skill: seo-research (rà nhẹ, không lập Research Pack); seo-aeo/seo-geo/seo-images/seo-schema rà theo tiêu chí, không chạy đủ gói. Schema: BlogPosting, FAQPage (5 câu), BreadcrumbList khớp nội dung.
+  - Ảnh: "Kim Ma motorbike traffic HN.jpg" (dòng xe máy Hà Nội, biểu tượng Khuê Văn Các), "A City Police Traffic Patrol Vehicle.jpg" (xe CSGT Việt Nam), cả hai từ Commons qua workflow.
+  - Việc dở: sau khi bài lên, thêm link từ câu bảo hiểm ở mục "Giấy tờ phải mang" của /luat-xe-may (PR riêng).
 
 ### 2026-12-11
 - **Thiết lập**: chủ site gửi quy trình SEO hằng ngày, chế độ TỰ ĐĂNG. Lệnh `/dang-bai` và `/bao-cao-tuan` cập nhật theo quy trình mới; bài mới phải 1.000–2.000 chữ, title ≤ 60 ký tự, description 140–155 ký tự, ≥ 2 link nội bộ + ≥ 1 link công cụ (kiem-bai.js kiểm tự động).
