@@ -310,6 +310,147 @@
           "quote": "Phạt tiền từ 200.000 đồng đến 300.000 đồng đối với người điều khiển xe mô tô, xe gắn máy"
         }
       ]
+    },
+    {
+      "key": "gplx-a1-bo-cau",
+      "value": 250,
+      "unit": "câu",
+      "note": "Số câu hỏi dùng cho sát hạch lý thuyết mô tô hạng A1, A (Phụ lục 1 Công văn 2262/CSGT-P5), chọn từ bộ 600 câu",
+      "checked": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://cdn.thuvienphapluat.vn/uploads/tintuc/2025/05/12/CV-2262-trang-2.pdf",
+          "quote": "NHÓM 250 CÂU HỎI DÙNG CHO SÁT HẠCH LÁI XE MÔ TÔ HẠNG A1, A"
+        },
+        {
+          "url": "https://luatvietnam.vn/giao-thong/thi-bang-lai-xe-a1-863-104039-article.html",
+          "quote": "sát hạch cấp Giấy phép lái xe hạng A1 gồm 250 câu được chọn lọc từ bộ 600 câu hỏi"
+        }
+      ]
+    },
+    {
+      "key": "gplx-bo-600",
+      "value": 600,
+      "unit": "câu",
+      "note": "Bộ câu hỏi sát hạch lái xe cơ giới đường bộ của Cục CSGT (áp dụng từ 01/06/2025)",
+      "checked": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://luatvietnam.vn/giao-thong/thi-bang-lai-xe-a1-863-104039-article.html",
+          "quote": "sát hạch cấp Giấy phép lái xe hạng A1 gồm 250 câu được chọn lọc từ bộ 600 câu hỏi"
+        }
+      ]
+    },
+    {
+      "key": "gplx-a1-bien-bao",
+      "value": 90,
+      "unit": "câu",
+      "note": "Số câu nhóm Báo hiệu đường bộ trong bộ câu hỏi hạng A1, A (Phụ lục 1 Công văn 2262/CSGT-P5)",
+      "checked": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://cdn.thuvienphapluat.vn/uploads/tintuc/2025/05/12/CV-2262-trang-2.pdf",
+          "quote": "4. Nhóm câu hỏi Báo hiệu đường bộ (90 câu trong bộ 600 câu hỏi)"
+        }
+      ]
+    },
+    {
+      "key": "gplx-a1-liet",
+      "value": 20,
+      "unit": "câu",
+      "note": "Số câu điểm liệt trong bộ câu hỏi hạng A1",
+      "checked": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://luatvietnam.vn/giao-thong/thi-bang-lai-xe-a1-863-104039-article.html",
+          "quote": "20 câu điểm liệt"
+        }
+      ]
+    },
+    {
+      "key": "gplx-a1-phut",
+      "value": 19,
+      "unit": "phút",
+      "note": "Thời gian làm bài lý thuyết hạng A1 (Thông tư 12/2025/TT-BCA, áp dụng đến hết 28/02/2027)",
+      "checked": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://lsvn.vn/bo-cuc-de-thi-bang-lai-xe-may-hang-a-a1-tu-01-03-2025-a154507.html",
+          "quote": "Thời gian làm bài là 19 phút."
+        },
+        {
+          "url": "https://luatvietnam.vn/giao-thong/thi-bang-lai-xe-a1-863-104039-article.html",
+          "quote": "Thời gian làm bài là 19 phút."
+        }
+      ]
+    },
+    {
+      "key": "gplx-a1-dat",
+      "value": 21,
+      "unit": "câu",
+      "note": "Điểm đạt lý thuyết hạng A1: từ 21/25 điểm (mỗi câu 1 điểm), Thông tư 12/2025/TT-BCA",
+      "checked": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://lsvn.vn/bo-cuc-de-thi-bang-lai-xe-may-hang-a-a1-tu-01-03-2025-a154507.html",
+          "quote": "Điểm đạt yêu cầu đối với hạng A1: Từ 21/25 điểm trở lên;"
+        },
+        {
+          "url": "https://luatvietnam.vn/giao-thong/thi-bang-lai-xe-a1-863-104039-article.html",
+          "quote": "Từ 21/25 điểm trở lên"
+        }
+      ]
+    },
+    {
+      "key": "gplx-2027-cau",
+      "value": 40,
+      "unit": "câu",
+      "note": "Số câu đề lý thuyết hạng A1, A từ 01/03/2027 (Thông tư 108/2026/TT-BCA)",
+      "checked": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://tienphong.vn/quy-dinh-moi-ve-sat-hach-lai-xe-tang-so-luong-cau-hoi-ly-thuyet-post1855861.tpo",
+          "quote": "Tăng số lượng câu hỏi trong bài sát hạch từ 25 câu lên 40 câu"
+        },
+        {
+          "url": "https://nguoiquansat.vn/quy-dinh-moi-ve-sat-hach-lai-xe-tang-so-luong-cau-hoi-ly-thuyet-301288.html",
+          "quote": "Tăng số lượng câu hỏi trong bài sát hạch từ 25 câu lên 40 câu"
+        }
+      ]
+    },
+    {
+      "key": "gplx-2027-phut",
+      "value": 27,
+      "unit": "phút",
+      "note": "Thời gian làm bài lý thuyết hạng A1, A từ 01/03/2027 (Thông tư 108/2026/TT-BCA)",
+      "checked": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://tienphong.vn/quy-dinh-moi-ve-sat-hach-lai-xe-tang-so-luong-cau-hoi-ly-thuyet-post1855861.tpo",
+          "quote": "thời gian làm bài từ 19 phút tăng lên 27 phút"
+        },
+        {
+          "url": "https://nguoiquansat.vn/quy-dinh-moi-ve-sat-hach-lai-xe-tang-so-luong-cau-hoi-ly-thuyet-301288.html",
+          "quote": "thời gian làm bài từ 19 phút tăng lên 27 phút"
+        }
+      ]
+    },
+    {
+      "key": "gplx-2027-dat",
+      "value": 36,
+      "unit": "câu",
+      "note": "Số câu phải đúng để đạt lý thuyết hạng A1, A từ 01/03/2027 (Thông tư 108/2026/TT-BCA)",
+      "checked": "2026-12-12",
+      "sources": [
+        {
+          "url": "https://tienphong.vn/quy-dinh-moi-ve-sat-hach-lai-xe-tang-so-luong-cau-hoi-ly-thuyet-post1855861.tpo",
+          "quote": "đạt khi trả lời đúng 36/40 câu hỏi"
+        },
+        {
+          "url": "https://nguoiquansat.vn/quy-dinh-moi-ve-sat-hach-lai-xe-tang-so-luong-cau-hoi-ly-thuyet-301288.html",
+          "quote": "đạt khi trả lời đúng 36/40 câu hỏi"
+        }
+      ]
     }
   ]
 }
