@@ -142,3 +142,24 @@ test('mô tô B1: 300 câu của Phụ lục II, 30 câu điểm liệt, đề 2
   const ch = b1.chapter('bien-bao').data.cards;
   assert.ok(ch.every((c) => /^\/thi-bang-lai-(xe-may|o-to)\/cau-\d+$/.test(c.href)));
 });
+
+test('thi lại ưu tiên câu chưa gặp: gặp hết bộ câu sau số đề ít nhất có thể, đề vẫn đúng cấu trúc', () => {
+  const D1 = JSON.parse(fs.readFileSync(new URL('../data/thi-bang-lai-b1.json', import.meta.url)));
+  for (const [bank, hang] of [[D, 'A1'], [DB, 'B'], [D1, 'B1']]) {
+    const { rule } = ruleFor(bank.rules, '2026-12-13');
+    // Số đề tối thiểu: chương cần nhiều lượt nhất (số câu của chương / số câu chương đó trong một đề)
+    const groupOf = (s) => bank.questions.filter((q) => (s.group === 'liet' ? q.liet : [].concat(s.group).includes(q.group) && !q.liet));
+    const need = Math.max(...rule.structure.map((s) => Math.ceil(groupOf(s).length / s.n)));
+    const seen = new Set(); let n = 0; const r = rng(3);
+    while (seen.size < bank.questions.length && n < 1000) {
+      const ids = makeExam(bank.questions, rule, r, seen);
+      assert.equal(new Set(ids).size, rule.count, `${hang}: đề đủ ${rule.count} câu khác nhau`);
+      assert.equal(ids.filter((id) => bank.questions.find((q) => q.id === id).liet).length, 1, `${hang}: đúng 1 câu điểm liệt`);
+      ids.forEach((id) => seen.add(id)); n++;
+    }
+    assert.equal(n, need, `${hang}: gặp hết ${bank.questions.length} câu sau ${need} đề`);
+  }
+  // Đã gặp hết: vẫn bốc đủ đề như thường
+  const { rule } = ruleFor(D.rules, '2026-12-13');
+  assert.equal(makeExam(D.questions, rule, rng(1), new Set(D.questions.map((q) => q.id))).length, rule.count);
+});

@@ -1,6 +1,6 @@
 // Thi thử bằng lái (xe máy A1, A hoặc ô tô B): bốc đề đúng cấu trúc, đếm giờ, chấm khi nộp bài (giống phần mềm thi thật).
 import { ruleFor, forHang, makeExam, grade, verdict } from './models/gplx.model.js';
-import { addExam, mark } from './gplx-store.js';
+import { addExam, mark, seen, addSeen, resetSeen } from './gplx-store.js';
 import { offlineCard } from './thi-offline.js';
 
 const D = JSON.parse(document.getElementById('gx-data').textContent);
@@ -39,7 +39,7 @@ function img(q) {
 }
 
 function start() {
-  ids = makeExam(D.questions, rule);
+  ids = makeExam(D.questions, rule, Math.random, seen());
   dem(`bat-dau.${hang.toLowerCase()}`);
   answers = {}; cur = 0; startAt = Date.now(); endAt = startAt + rule.minutes * 60e3;
   intro.hidden = true; result.hidden = true; exam.hidden = false;
@@ -106,6 +106,7 @@ function submit(auto = false) {
   addExam({ at: Date.now(), hang, correct: g.correct, total: g.total, passed: g.passed });
   dem(`${g.passed ? 'dat' : 'truot'}.${hang.toLowerCase()}`);
   for (const id of ids) if (id in answers) mark(id, answers[id] === byId[id].ans);
+  addSeen(ids); showSeen();
   exam.hidden = true; result.hidden = false;
   h1.textContent = `Kết quả: ${g.passed ? 'Đạt' : 'Không đạt'}`;
   const v = r(result, 'verdict');
@@ -140,6 +141,17 @@ function submit(auto = false) {
   scrollTo(0, 0); h1.focus();
 }
 
+// Đã gặp bao nhiêu câu của bộ đề (đề sau ưu tiên câu chưa gặp)
+function showSeen() {
+  const set = seen(); const n = D.questions.filter((q) => set.has(q.id)).length;
+  for (const box of document.querySelectorAll('[data-r="seen"]')) {
+    box.hidden = n === 0;
+    r(box, 'seen-n').textContent = `${n}/${D.questions.length}`;
+    r(box, 'seen-t').textContent = n >= D.questions.length ? ' Bạn đã gặp hết bộ câu, đề mới bốc ngẫu nhiên.' : ' Đề mới ưu tiên câu bạn chưa gặp.';
+  }
+}
+showSeen();
+for (const b of document.querySelectorAll('[data-r="seen-reset"]')) b.addEventListener('click', () => { if (confirm('Xóa danh sách câu đã gặp và bắt đầu lại từ đầu?')) { resetSeen(); showSeen(); } });
 $('gx-start').addEventListener('click', start);
 offlineCard($('gx-off'), D.questions);
 r(result, 'again').addEventListener('click', start);
