@@ -22,6 +22,9 @@ hoi:
   - q: "Winner X hay Exciter 155 tốn ít tiền hơn?"
     a: "{{winner-x.ten}} giá từ {{winner-x.gia}}, ăn {{winner-x.l100}} L/100 km; {{exciter-155-vva.ten}} giá từ {{exciter-155-vva.gia}}, ăn {{exciter-155-vva.l100}} L/100 km. Đi 30 km/ngày, tiền xăng lần lượt khoảng {{winner-x.xang30}} và {{exciter-155-vva.xang30}} mỗi tháng."
     link: /blog/winner-x-hay-exciter-155
+  - q: "Xe côn tay nào tiết kiệm xăng nhất?"
+    a: "Theo số Yamaha Việt Nam công bố, MT-15 ăn khoảng {{sl.mt15-l100}}, thấp nhất nhóm côn tay đang bán. Dưới 50 triệu, Exciter 150 và {{exciter-155-vva.ten}} ({{exciter-155-vva.l100}} L/100 km) ăn ít xăng nhất."
+    link: /blog/xe-con-tay-nao-tiet-kiem-xang-nhat
 ---
 Chọn xe máy dễ hơn khi trả lời lần lượt bốn câu: **tổng tiền bỏ ra được bao nhiêu**, **mỗi ngày đi bao xa**, **người lái cao và khỏe đến đâu**, và **cần xe số, tay ga hay côn tay**. Trang này gom số liệu các mẫu đang bán ({{ngay-du-lieu}}) để trả lời từng câu, rồi dẫn tới bài phân tích và công cụ tính chi tiết.
 

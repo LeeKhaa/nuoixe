@@ -25,6 +25,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 | 2026-12-12 | bao-hiem-xe-may-bat-buoc | bảo hiểm xe máy bắt buộc |
 | 2026-12-12 | meo-hoc-bien-bao-giao-thong-thi-a1 | mẹo học biển báo giao thông thi A1 |
 | 2026-12-13 | gan-dien-thoai-len-xe-may-co-bi-phat-khong | gắn điện thoại lên xe máy có bị phạt không |
+| 2026-12-13 | xe-con-tay-nao-tiet-kiem-xang-nhat | xe côn tay nào tiết kiệm xăng nhất |
 
 ## Title/meta đã sửa (để đo lại sau ≥ 14 ngày)
 
@@ -55,6 +56,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 - **Chiều (16:13)**: đăng xe-con-tay-nao-tiet-kiem-xang-nhat (từ khóa "xe côn tay nào tiết kiệm xăng nhất", https://camnangxeviet.com/blog/xe-con-tay-nao-tiet-kiem-xang-nhat, PR #46), theo kế hoạch sáng (ưu tiên #6 ke-hoach.md, 19/25), 5 số mới trong so-lieu-blog.json (mức ăn xăng + giá MT-15, XS155R, giá Exciter 150 từ yamaha-motor.com.vn, tra 13/12/2026).
   - Cổng chất lượng 8/8: (1) mở đầu trả lời thẳng "MT-15 đứng đầu, Exciter 150/155 thấp nhất nhóm dưới 50 triệu, CBR150R cuối"; (2) góc mới so với top: thêm MT-15/XS155R (số Yamaha VN) mà site chưa có trang xe, cảnh báo Winner R đo theo UDC nên không so thẳng, bảng tiền xăng 15/30/50 km theo giá xăng hiện hành, so côn tay với tay ga/xe số; (3) mọi số là ô {{xe.*}} hoặc sl.* có nguồn; Suzuki Raider/Satria không xếp vì trang Suzuki VN không ghi mức tiêu thụ; (4) không có nội dung pháp luật; (5) không trùng (xe tay ga tiết kiệm xăng nhất, winner r ăn xăng, winner x hay exciter 155 là ý định khác, bài link sang cả ba); (6) link: /chon-xe-may, 3 bài blog, 8 trang xe, công cụ /so-sanh-xe, /chi-phi-nuoi-xe, /gia-lan-banh; (7) title 54, description 145 ký tự; (8) đã đọc lại, sửa câu "Exciter 155 ăn ít xăng nhất dưới 50 triệu" (Exciter 150 thấp hơn 0,02) và bỏ suy đoán vì sao MT-15 ít xăng hơn R15. Skill seo-aeo/seo-geo/seo-images/seo-schema rà theo tiêu chí, không chạy đủ gói.
   - Ảnh: "Yamaha MT 15 Green version.jpg" (MT-15 trước đại lý ở Ấn Độ, CC BY-SA 4.0, ảnh đầu bài), "2023 Honda CBR150R ABS.jpg" (cửa hàng Thái Lan, CC BY-SA 4.0); chú thích nói rõ nơi chụp. Ảnh tìm "Yamaha MT-15" lần đầu ra MT-09 Tracer nên đã ghim tệp khác.
+  - Trụ cột: thêm mục hoi "Xe côn tay nào tiết kiệm xăng nhất?" ở /chon-xe-may trỏ về bài (PR riêng sau khi bài lên).
   - Việc cần quyết định: ô sl.* hiển thị số lẻ chỉ 1 chữ số (blog.numbers.js `show`), nên MT-15 1,936 hiện "1,9" và Exciter 150 2,05 không dùng được (sẽ hiện "2,1", cao hơn Exciter 155 2,07 là sai thứ tự). Đề xuất: thêm MT-15, XS155R, Exciter 150 vào data/xe.json (nguồn Yamaha VN đã có trong so-lieu-blog.json) để có trang /xe và đủ ô tiền xăng; hoặc cho sl.* giữ đúng số chữ số thập phân của nguồn.
 
 ### 2026-12-12
