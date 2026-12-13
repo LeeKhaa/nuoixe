@@ -571,6 +571,71 @@
           "quote": "Phạt tiền từ 100.000 đồng đến 200.000 đồng"
         }
       ]
+    },
+    {
+      "key": "mt15-l100",
+      "value": 1.936,
+      "unit": "lít/100 km",
+      "note": "Mức tiêu thụ nhiên liệu Yamaha MT-15 do Yamaha Motor Việt Nam công bố (1,936 l/100km; hiển thị làm tròn 1 chữ số)",
+      "checked": "2026-12-13",
+      "sources": [
+        {
+          "url": "https://yamaha-motor.com.vn/xe/mt-15-b8d6/",
+          "quote": "Mức tiêu thụ nhiên liệu (l/100km) 1,936"
+        }
+      ]
+    },
+    {
+      "key": "mt15-gia",
+      "value": 69000000,
+      "unit": "đ",
+      "note": "Giá bán lẻ đề xuất Yamaha MT-15",
+      "checked": "2026-12-13",
+      "sources": [
+        {
+          "url": "https://yamaha-motor.com.vn/xe/mt-15-b8d6/",
+          "quote": "Giá bán lẻ đề xuất 69.000.000 VNĐ"
+        }
+      ]
+    },
+    {
+      "key": "xs155r-l100",
+      "value": 2,
+      "unit": "lít/100 km",
+      "note": "Mức tiêu thụ nhiên liệu Yamaha XS155R do Yamaha Motor Việt Nam công bố (2,00 l/100km)",
+      "checked": "2026-12-13",
+      "sources": [
+        {
+          "url": "https://yamaha-motor.com.vn/xe/xs155r-2025-bpj2/",
+          "quote": "Mức tiêu thụ nhiên liệu (l/100km) 2,00"
+        }
+      ]
+    },
+    {
+      "key": "xs155r-gia",
+      "value": 78000000,
+      "unit": "đ",
+      "note": "Giá bán lẻ đề xuất Yamaha XS155R",
+      "checked": "2026-12-13",
+      "sources": [
+        {
+          "url": "https://yamaha-motor.com.vn/xe/xs155r-2025-bpj2/",
+          "quote": "Giá bán lẻ đề xuất 78.000.000 VNĐ"
+        }
+      ]
+    },
+    {
+      "key": "exciter150-gia",
+      "value": 45800000,
+      "unit": "đ",
+      "note": "Giá bán lẻ đề xuất Yamaha Exciter 150 phiên bản giới hạn màu mới (Yamaha công bố mức tiêu thụ 2,05 l/100km)",
+      "checked": "2026-12-13",
+      "sources": [
+        {
+          "url": "https://yamaha-motor.com.vn/xe/exciter-150-phien-ban-gioi-han-mau-moi-2ndy/",
+          "quote": "Giá bán lẻ đề xuất 45.800.000 VNĐ"
+        }
+      ]
     }
   ]
 }
