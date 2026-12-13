@@ -1,8 +1,8 @@
 ---
 title: "Gắn điện thoại lên xe máy có bị phạt không? Luật 2026"
 description: "Gắn điện thoại lên xe máy xem bản đồ có bị phạt không: giá đỡ thì không, cầm máy khi xe chạy phạt {{sl.phat-dien-thoai-xm-tu}} đến {{sl.phat-dien-thoai-xm-den}}, trừ 4 điểm bằng lái."
-date: 2026-12-13T08:45
-draft: true
+date: 2026-12-13T08:23
+reviewed: 2026-12-13
 keyword: "gắn điện thoại lên xe máy có bị phạt không"
 category: luat-xe
 tool: /muc-phat-xe-may
