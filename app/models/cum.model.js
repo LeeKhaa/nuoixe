@@ -19,12 +19,12 @@ export const CATEGORY_HUB = {
   'luat-xe': 'luat-xe-may',
 };
 
-// Cụm có sẵn trang riêng (không sinh từ content/cum): thi bằng lái dùng trang tổng quan /thi-bang-lai-xe-may
+// Cụm có sẵn trang riêng (không sinh từ content/cum): thi bằng lái dùng trang chọn hạng bằng /thi-bang-lai
 const BUILT_IN = {
   'thi-bang-lai': {
-    slug: 'thi-bang-lai', path: '/thi-bang-lai-xe-may', short: 'Thi bằng lái', builtIn: true,
-    lead: 'Thi thử đề như thi thật, học theo chương, mẹo nhớ và lệ phí thi bằng A1, A, B.',
-    tools: ['/thi-bang-lai-xe-may', '/thi-bang-lai-o-to', '/le-phi-thi-bang-lai'],
+    slug: 'thi-bang-lai', path: '/thi-bang-lai', short: 'Thi bằng lái', builtIn: true,
+    lead: 'Thi thử đề như thi thật, học theo chương, mẹo nhớ và lệ phí thi bằng lái mọi hạng.',
+    tools: ['/thi-bang-lai', '/thi-bang-lai-xe-may', '/thi-bang-lai-mo-to-b1', '/thi-bang-lai-o-to', '/le-phi-thi-bang-lai'],
   },
 };
 

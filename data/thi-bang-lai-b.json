@@ -12,19 +12,19 @@
    "name": "Công văn 2262/CSGT-P5 ngày 07/05/2025",
    "by": "Cục Cảnh sát giao thông",
    "url": "https://www.csgt.vn/m/vanbanphapluat/319/Bo-600-cau-hoi-danh-cho-sat-hach-lai-xe-co-gioi-duong-bo.html",
-   "note": "Hạng B dùng đủ 600 câu, trong đó 60 câu điểm liệt (Phụ lục 3); cấu trúc đề 30 câu hạng B (mục II.1)."
+   "note": "Hạng B, C1, C, D1, D2, D, BE, C1E, CE, D1E, D2E, DE dùng đủ 600 câu, trong đó 60 câu điểm liệt (Phụ lục 3); cấu trúc đề: hạng B 30 câu, C1 35 câu, C 40 câu, D1, D2, D, BE, C1E, CE, D1E, D2E, DE 45 câu (mục II.1–II.4)."
   },
   "tt12": {
    "name": "Thông tư 12/2025/TT-BCA",
    "effective": "2025-03-01",
    "url": "https://vbpl.vn/TW/Lists/vbpq/Attachments/175618/PL%20TT%2012-TT-BCA.%202025.docx",
-   "note": "Phụ lục IV mục A: thi lý thuyết hạng B 30 câu, 20 phút, đạt từ 27/30; mỗi đề có 1 câu điểm liệt, sai là không đạt. Mục A và C (thực hành) áp dụng đến hết 28/02/2027; mục B (mô phỏng tình huống giao thông) và khoản 4 Điều 4 hết hiệu lực từ 01/07/2026 (khoản 6 Điều 41 Thông tư 108/2026/TT-BCA)."
+   "note": "Phụ lục IV mục A: thi lý thuyết hạng B 30 câu 20 phút đạt từ 27; C1 35 câu 22 phút đạt từ 32; C 40 câu 24 phút đạt từ 36; D1, D2, D 45 câu 26 phút đạt từ 41. Phụ lục V (BE, D1E, D2E, DE) và VI (C1E, CE): 45 câu, 26 phút, đạt từ 41. Mỗi đề có 1 câu điểm liệt, sai là không đạt. Áp dụng đến hết 28/02/2027 (khoản 6 Điều 41 Thông tư 108/2026/TT-BCA)."
   },
   "tt108": {
    "name": "Thông tư 108/2026/TT-BCA",
    "effective": "2026-07-01",
    "url": "https://luatnguyen.vn/van-ban-phap-luat/thong-tu-108-2026-tt-bca-cua-bo-cong-an-quy-dinh-ve-sat-hach-cap-giay-phep-lai-xe-cap-su-dung-giay-phep-lai-xe-quoc-te-4384.html",
-   "note": "Ký ngày 29/06/2026. Phụ lục III: từ 01/03/2027 (khoản 2 Điều 41) đề lý thuyết hạng B gồm 50 câu, 33 phút, mỗi câu 1 điểm, đạt từ 45/50; phụ lục không quy định câu điểm liệt. Thực hành trong hình hạng B gồm 11 bài liên hoàn. Đối chiếu bản PDF đầy đủ của thông tư."
+   "note": "Ký ngày 29/06/2026. Phụ lục III: từ 01/03/2027 (khoản 2 Điều 41) đề lý thuyết hạng B gồm 50 câu, 33 phút, mỗi câu 1 điểm, đạt từ 45/50; phụ lục không quy định câu điểm liệt. Thực hành trong hình hạng B gồm 11 bài liên hoàn. Đối chiếu bản PDF đầy đủ của thông tư. Web chưa đối chiếu được số liệu từ 01/03/2027 của các hạng C1, C, D1, D2, D, BE, C1E, CE, D1E, D2E, DE."
   }
  },
  "groups": [
@@ -66,7 +66,18 @@
    "count": 30,
    "minutes": 20,
    "pass": {
-    "B": 27
+    "B": 27,
+    "C1": 32,
+    "C": 36,
+    "D1": 41,
+    "D2": 41,
+    "D": 41,
+    "BE": 41,
+    "C1E": 41,
+    "CE": 41,
+    "D1E": 41,
+    "D2E": 41,
+    "DE": 41
    },
    "liet": true,
    "structure": [
@@ -98,7 +109,383 @@
      "group": "sa-hinh",
      "n": 9
     }
-   ]
+   ],
+   "hangs": {
+    "C1": {
+     "count": 35,
+     "minutes": 22,
+     "structure": [
+      {
+       "group": "liet",
+       "n": 1
+      },
+      {
+       "group": "quy-dinh",
+       "n": 10
+      },
+      {
+       "group": "van-hoa",
+       "n": 1
+      },
+      {
+       "group": "ky-thuat",
+       "n": 2
+      },
+      {
+       "group": "cau-tao",
+       "n": 1
+      },
+      {
+       "group": "bien-bao",
+       "n": 10
+      },
+      {
+       "group": "sa-hinh",
+       "n": 10
+      }
+     ]
+    },
+    "C": {
+     "count": 40,
+     "minutes": 24,
+     "structure": [
+      {
+       "group": "liet",
+       "n": 1
+      },
+      {
+       "group": "quy-dinh",
+       "n": 10
+      },
+      {
+       "group": "van-hoa",
+       "n": 1
+      },
+      {
+       "group": "ky-thuat",
+       "n": 2
+      },
+      {
+       "group": "cau-tao",
+       "n": 1
+      },
+      {
+       "group": "bien-bao",
+       "n": 14
+      },
+      {
+       "group": "sa-hinh",
+       "n": 11
+      }
+     ]
+    },
+    "D1": {
+     "count": 45,
+     "minutes": 26,
+     "structure": [
+      {
+       "group": "liet",
+       "n": 1
+      },
+      {
+       "group": "quy-dinh",
+       "n": 10
+      },
+      {
+       "group": "van-hoa",
+       "n": 1
+      },
+      {
+       "group": "ky-thuat",
+       "n": 2
+      },
+      {
+       "group": "cau-tao",
+       "n": 1
+      },
+      {
+       "group": "bien-bao",
+       "n": 16
+      },
+      {
+       "group": "sa-hinh",
+       "n": 14
+      }
+     ]
+    },
+    "D2": {
+     "count": 45,
+     "minutes": 26,
+     "structure": [
+      {
+       "group": "liet",
+       "n": 1
+      },
+      {
+       "group": "quy-dinh",
+       "n": 10
+      },
+      {
+       "group": "van-hoa",
+       "n": 1
+      },
+      {
+       "group": "ky-thuat",
+       "n": 2
+      },
+      {
+       "group": "cau-tao",
+       "n": 1
+      },
+      {
+       "group": "bien-bao",
+       "n": 16
+      },
+      {
+       "group": "sa-hinh",
+       "n": 14
+      }
+     ]
+    },
+    "D": {
+     "count": 45,
+     "minutes": 26,
+     "structure": [
+      {
+       "group": "liet",
+       "n": 1
+      },
+      {
+       "group": "quy-dinh",
+       "n": 10
+      },
+      {
+       "group": "van-hoa",
+       "n": 1
+      },
+      {
+       "group": "ky-thuat",
+       "n": 2
+      },
+      {
+       "group": "cau-tao",
+       "n": 1
+      },
+      {
+       "group": "bien-bao",
+       "n": 16
+      },
+      {
+       "group": "sa-hinh",
+       "n": 14
+      }
+     ]
+    },
+    "BE": {
+     "count": 45,
+     "minutes": 26,
+     "structure": [
+      {
+       "group": "liet",
+       "n": 1
+      },
+      {
+       "group": "quy-dinh",
+       "n": 10
+      },
+      {
+       "group": "van-hoa",
+       "n": 1
+      },
+      {
+       "group": "ky-thuat",
+       "n": 2
+      },
+      {
+       "group": "cau-tao",
+       "n": 1
+      },
+      {
+       "group": "bien-bao",
+       "n": 16
+      },
+      {
+       "group": "sa-hinh",
+       "n": 14
+      }
+     ]
+    },
+    "C1E": {
+     "count": 45,
+     "minutes": 26,
+     "structure": [
+      {
+       "group": "liet",
+       "n": 1
+      },
+      {
+       "group": "quy-dinh",
+       "n": 10
+      },
+      {
+       "group": "van-hoa",
+       "n": 1
+      },
+      {
+       "group": "ky-thuat",
+       "n": 2
+      },
+      {
+       "group": "cau-tao",
+       "n": 1
+      },
+      {
+       "group": "bien-bao",
+       "n": 16
+      },
+      {
+       "group": "sa-hinh",
+       "n": 14
+      }
+     ]
+    },
+    "CE": {
+     "count": 45,
+     "minutes": 26,
+     "structure": [
+      {
+       "group": "liet",
+       "n": 1
+      },
+      {
+       "group": "quy-dinh",
+       "n": 10
+      },
+      {
+       "group": "van-hoa",
+       "n": 1
+      },
+      {
+       "group": "ky-thuat",
+       "n": 2
+      },
+      {
+       "group": "cau-tao",
+       "n": 1
+      },
+      {
+       "group": "bien-bao",
+       "n": 16
+      },
+      {
+       "group": "sa-hinh",
+       "n": 14
+      }
+     ]
+    },
+    "D1E": {
+     "count": 45,
+     "minutes": 26,
+     "structure": [
+      {
+       "group": "liet",
+       "n": 1
+      },
+      {
+       "group": "quy-dinh",
+       "n": 10
+      },
+      {
+       "group": "van-hoa",
+       "n": 1
+      },
+      {
+       "group": "ky-thuat",
+       "n": 2
+      },
+      {
+       "group": "cau-tao",
+       "n": 1
+      },
+      {
+       "group": "bien-bao",
+       "n": 16
+      },
+      {
+       "group": "sa-hinh",
+       "n": 14
+      }
+     ]
+    },
+    "D2E": {
+     "count": 45,
+     "minutes": 26,
+     "structure": [
+      {
+       "group": "liet",
+       "n": 1
+      },
+      {
+       "group": "quy-dinh",
+       "n": 10
+      },
+      {
+       "group": "van-hoa",
+       "n": 1
+      },
+      {
+       "group": "ky-thuat",
+       "n": 2
+      },
+      {
+       "group": "cau-tao",
+       "n": 1
+      },
+      {
+       "group": "bien-bao",
+       "n": 16
+      },
+      {
+       "group": "sa-hinh",
+       "n": 14
+      }
+     ]
+    },
+    "DE": {
+     "count": 45,
+     "minutes": 26,
+     "structure": [
+      {
+       "group": "liet",
+       "n": 1
+      },
+      {
+       "group": "quy-dinh",
+       "n": 10
+      },
+      {
+       "group": "van-hoa",
+       "n": 1
+      },
+      {
+       "group": "ky-thuat",
+       "n": 2
+      },
+      {
+       "group": "cau-tao",
+       "n": 1
+      },
+      {
+       "group": "bien-bao",
+       "n": 16
+      },
+      {
+       "group": "sa-hinh",
+       "n": 14
+      }
+     ]
+    }
+   }
   },
   {
    "id": "tt108",

@@ -48,7 +48,7 @@ function show() {
   const card = el('article', 'gx-card');
   const head = el('p', 'gx-q');
   const small = el('small');
-  const a = el('a', null, `Câu ${q.id}`); a.href = `${D.base}/cau-${q.id}`; small.append(a, ` · ${D.groups[q.group] || ''}`);
+  const a = el('a', null, `Câu ${q.id}`); a.href = D.hrefs?.[q.id] || `${D.base}/cau-${q.id}`; small.append(a, ` · ${D.groups[q.group] || ''}`);
   if (q.liet) small.append(' ', el('span', 'badge badge--danger', 'Điểm liệt'));
   head.append(small, q.q);
   const body = el('div', `gx-body${q.img ? ' has-img' : ''}`);

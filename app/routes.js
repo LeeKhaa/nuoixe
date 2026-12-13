@@ -30,6 +30,7 @@ export const routes = [
   { path: '/phi-sang-ten-xe', handler: thongtin.sangTen },
   { path: '/muc-phat-xe-may', handler: thongtin.mucPhat },
   // Thi bằng lái A1, A: tổng quan, thi thử, 6 chương học, 250 trang từng câu
+  { path: gplx.LANDING, handler: gplx.chung },
   ...gplx.KINDS.flatMap((g) => [
     { path: g.BASE, handler: g.hub },
     { path: `${g.BASE}/thi-thu`, handler: g.thiThu },

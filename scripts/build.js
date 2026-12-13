@@ -144,7 +144,7 @@ const walk = (dir) => fs.readdirSync(dir, { withFileTypes: true }).flatMap((d) =
 
 // Một mã phiên bản cho cả bản build = băm nội dung mọi file CSS/JS.
 // Trang thi bằng lái lưu sẵn để dùng khi mất mạng (tổng quan, thi thử, ôn tập, sa hình, mẹo) của mỗi loại bằng
-export const OFFLINE_PAGE = /^\/thi-bang-lai-[a-z-]+?(\/(thi-thu|on-tap|luyen-sa-hinh|meo-nho))?$/;
+export const OFFLINE_PAGE = /^\/thi-bang-lai-[a-z0-9-]+?(\/(thi-thu|on-tap|luyen-sa-hinh|meo-nho))?$/;
 // Danh sách tệp cho service worker: các trang trên + CSS/JS/font chúng dùng (theo cả import trong JS và url() trong CSS)
 export function offlineFiles(paths, dist = DIST) {
   const pages = paths.filter((p) => OFFLINE_PAGE.test(p) && fs.existsSync(path.join(dist, p, 'index.html')));

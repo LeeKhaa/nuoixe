@@ -1,4 +1,4 @@
-// Thi bằng lái A1, A: chọn quy tắc đề theo ngày, bốc đề đúng cấu trúc, chấm điểm.
+// Thi bằng lái mọi hạng: chọn quy tắc đề theo ngày, lấy số câu, thời gian, cấu trúc riêng của hạng, bốc đề, chấm điểm.
 // Dùng chung cho build (trang tĩnh) và trình duyệt (màn thi thử).
 
 // Quy tắc đề đang áp dụng ở ngày `iso` (YYYY-MM-DD). Quy tắc mới chưa có cấu trúc đề công bố
@@ -8,6 +8,11 @@ export function ruleFor(rules, iso) {
   if (now && now.structure) return { rule: now, pending: null };
   const last = rules.filter((r) => r.structure).at(-1);
   return { rule: last, pending: now || null };
+}
+
+// Quy tắc của một hạng: số câu, phút, cấu trúc riêng (rule.hangs[hạng]) đè lên phần chung của quy tắc
+export function forHang(rule, hang) {
+  return rule ? { ...rule, ...(rule.hangs?.[hang] || {}) } : rule;
 }
 
 // Số ngẫu nhiên có hạt giống (để test lặp lại được)
@@ -24,10 +29,12 @@ function pick(list, n, rand) {
 
 // Đề thi: danh sách số câu, xếp theo thứ tự chương như bộ câu hỏi.
 // Nhóm "liet" lấy từ câu điểm liệt; các nhóm khác không lấy lại câu điểm liệt.
+// group có thể là danh sách chương ("kỹ thuật lái xe hoặc cấu tạo sửa chữa" của đề mô tô).
 export function makeExam(questions, rule, rand = Math.random) {
   const ids = [];
   for (const { group, n } of rule.structure) {
-    const pool = questions.filter((q) => (group === 'liet' ? q.liet : q.group === group && !q.liet)).map((q) => q.id);
+    const any = [].concat(group);
+    const pool = questions.filter((q) => (group === 'liet' ? q.liet : any.includes(q.group) && !q.liet)).map((q) => q.id);
     if (pool.length < n) throw new Error(`Nhóm ${group} chỉ có ${pool.length} câu, cần ${n}`);
     ids.push(...pick(pool, n, rand));
   }

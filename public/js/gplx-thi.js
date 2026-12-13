@@ -1,12 +1,13 @@
 // Thi thử bằng lái (xe máy A1, A hoặc ô tô B): bốc đề đúng cấu trúc, đếm giờ, chấm khi nộp bài (giống phần mềm thi thật).
-import { ruleFor, makeExam, grade, verdict } from './models/gplx.model.js';
+import { ruleFor, forHang, makeExam, grade, verdict } from './models/gplx.model.js';
 import { addExam, mark } from './gplx-store.js';
 import { offlineCard } from './thi-offline.js';
 
 const D = JSON.parse(document.getElementById('gx-data').textContent);
 const byId = Object.fromEntries(D.questions.map((q) => [q.id, q]));
 const today = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10);
-const { rule } = ruleFor(D.rules, today);
+const { rule: base } = ruleFor(D.rules, today);
+let rule = base;
 const $ = (id) => document.getElementById(id);
 const intro = $('gx-intro'), exam = $('gx-exam'), result = $('gx-result'), h1 = $('gx-h1');
 const r = (root, k) => root.querySelector(`[data-r="${k}"]`);
@@ -19,7 +20,15 @@ let hang = D.hangs.includes(asked) ? asked : D.hangs[0];
 let ids = [], answers = {}, cur = 0, endAt = 0, startAt = 0, timer = 0;
 
 const chips = intro.querySelector('[data-group="hang"]');
-function setHang(v) { hang = v; for (const x of chips.querySelectorAll('.chip')) x.setAttribute('aria-pressed', String(x.dataset.v === v)); }
+function setHang(v) {
+  hang = v; rule = forHang(base, v);
+  // Số câu, phút, điểm đạt đổi theo hạng
+  if (D.hangs.length > 2) {
+    r(intro, 'hang-head').textContent = `Hạng ${v}: Đề ${rule.count} câu · ${rule.minutes} phút · 1 câu điểm liệt`;
+    r(intro, 'hang-info').textContent = `Hạng ${v} đạt khi đúng từ ${rule.pass[v]}/${rule.count} câu. Sai câu điểm liệt là không đạt.`;
+    r(intro, 'hang-struct').textContent = rule.structure.map((s) => `${s.n} ${s.group === 'liet' ? 'điểm liệt' : [].concat(s.group).map((g) => D.groups[g].toLowerCase()).join(' hoặc ')}`).join(', ');
+  }
+  for (const x of chips.querySelectorAll('.chip')) x.setAttribute('aria-pressed', String(x.dataset.v === v)); }
 setHang(hang);
 chips.addEventListener('click', (e) => { const c = e.target.closest('.chip'); if (c) setHang(c.dataset.v); });
 
@@ -110,7 +119,7 @@ function submit(auto = false) {
     const q = byId[id];
     const art = el('article', 'gx-card is-done');
     const p = el('p', 'gx-q'); const s = el('small');
-    const a = el('a', null, `Câu ${id}`); a.href = `${D.base}/cau-${id}`; s.append(a, ` · ${D.groups[q.group]}`);
+    const a = el('a', null, `Câu ${id}`); a.href = D.hrefs?.[id] || `${D.base}/cau-${id}`; s.append(a, ` · ${D.groups[q.group]}`);
     if (q.liet) s.append(' ', el('span', 'badge badge--danger', 'Điểm liệt'));
     p.append(s, q.q); art.append(p);
     if (q.img) art.append(img(q));

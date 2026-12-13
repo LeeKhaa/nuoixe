@@ -18,7 +18,7 @@ import lePhi from '../../data/le-phi-thi-bang-lai.json' with { type: 'json' };
 const TOOL_INFO = {
   ...blog.TOOLS,
   '/tim-xe': { title: 'Tìm xe hợp với bạn', desc: 'Lọc xe theo ngân sách, kiểu xe, mức ăn xăng' },
-  '/thi-bang-lai-o-to': { title: 'Thi thử bằng lái ô tô', desc: 'Đề hạng B như thi thật, có đáp án' },
+  '/thi-bang-lai-o-to': { title: 'Thi thử bằng lái ô tô', desc: 'Đề hạng B, C, D, E như thi thật, có đáp án' },
 };
 
 // Lỗi phạt dùng trong trang luật: khóa {{phat.<khóa>}} → mức phạt của lỗi có tên bắt đầu bằng chuỗi này

@@ -75,7 +75,7 @@ test('hạng B: đủ 600 câu theo 6 chương của Công văn 2262, 60 câu đ
 
 test('hạng B: đến 28/02/2027 đề 30 câu, 20 phút, đạt 27; từ 01/03/2027 đề 50 câu/33 phút/đạt 45 chưa có cấu trúc → vẫn thi đề 30 câu, báo chờ', () => {
   const a = ruleFor(DB.rules, '2026-12-08');
-  assert.equal(a.rule.count, 30); assert.equal(a.rule.minutes, 20); assert.deepEqual(a.rule.pass, { B: 27 }); assert.equal(a.pending, null);
+  assert.equal(a.rule.count, 30); assert.equal(a.rule.minutes, 20); assert.equal(a.rule.pass.B, 27); assert.equal(a.pending, null);
   const b = ruleFor(DB.rules, '2027-03-01');
   assert.equal(b.rule.count, 30); assert.equal(b.pending.id, 'tt108');
   assert.deepEqual([b.pending.count, b.pending.minutes, b.pending.pass.B], [50, 33, 45]);
@@ -102,4 +102,43 @@ test('hạng B bốc đề: 30 câu, 1 điểm liệt, 8/1/1/1/9/9 theo nhóm (k
   assert.equal(grade(ids, wrong(notLiet.slice(0, 4)), byIdB, rule, 'B').passed, false);
   assert.equal(grade(ids, wrong([lietId]), byIdB, rule, 'B').lietWrong, true);
   assert.equal(grade(ids, wrong([lietId]), byIdB, rule, 'B').passed, false);
+});
+
+test('mọi hạng ô tô: số câu, phút, điểm đạt, cấu trúc đề theo Thông tư 12/2025 và Công văn 2262', async () => {
+  const { forHang } = await import('../app/models/gplx.model.js');
+  const { rule } = ruleFor(DB.rules, '2026-12-08');
+  const want = { B: [30, 20, 27, [8, 1, 1, 1, 9, 9]], C1: [35, 22, 32, [10, 1, 2, 1, 10, 10]], C: [40, 24, 36, [10, 1, 2, 1, 14, 11]] };
+  for (const h of ['D1', 'D2', 'D', 'BE', 'C1E', 'CE', 'D1E', 'D2E', 'DE']) want[h] = [45, 26, 41, [10, 1, 2, 1, 16, 14]];
+  for (const [h, [count, minutes, pass, parts]] of Object.entries(want)) {
+    const r = forHang(rule, h);
+    assert.deepEqual([r.count, r.minutes, r.pass[h]], [count, minutes, pass], h);
+    const ids = makeExam(DB.questions, r, rng(7));
+    assert.equal(new Set(ids).size, count, h);
+    const qs = ids.map((id) => byIdB[id]);
+    assert.equal(qs.filter((q) => q.liet).length, 1, h);
+    const n = (g) => qs.filter((q) => !q.liet && q.group === g).length;
+    assert.deepEqual(['quy-dinh', 'van-hoa', 'ky-thuat', 'cau-tao', 'bien-bao', 'sa-hinh'].map(n), parts, h);
+  }
+});
+
+test('mô tô B1: 300 câu của Phụ lục II, 30 câu điểm liệt, đề 25 câu/19 phút/đạt 23, không có trang câu riêng', async () => {
+  const D1 = JSON.parse(fs.readFileSync(new URL('../data/thi-bang-lai-b1.json', import.meta.url)));
+  assert.equal(D1.questions.length, 300);
+  assert.equal(D1.questions.filter((q) => q.liet).length, 30);
+  const byB = Object.fromEntries(DB.questions.map((q) => [q.id, q]));
+  for (const q of D1.questions) { assert.equal(q.q, byB[q.id].q); assert.equal(q.ans, byB[q.id].ans); if (q.liet) assert.ok(byB[q.id].liet, q.id); }
+  const { rule } = ruleFor(D1.rules, '2026-12-08');
+  assert.deepEqual([rule.count, rule.minutes, rule.pass.B1], [25, 19, 23]);
+  for (let s = 1; s <= 30; s++) {
+    const ids = makeExam(D1.questions, rule, rng(s));
+    assert.equal(new Set(ids).size, 25);
+    const qs = ids.map((id) => byB[id]);
+    assert.equal(qs.filter((q) => D1.questions.find((x) => x.id === q.id).liet).length, 1);
+    assert.equal(qs.filter((q) => ['ky-thuat', 'cau-tao'].includes(q.group) && !D1.questions.find((x) => x.id === q.id).liet).length, 1);
+  }
+  const { KINDS } = await import('../app/controllers/gplx.controller.js');
+  const b1 = KINDS.find((k) => k.key === 'b1');
+  assert.equal(b1.questionIds().length, 0);
+  const ch = b1.chapter('bien-bao').data.cards;
+  assert.ok(ch.every((c) => /^\/thi-bang-lai-(xe-may|o-to)\/cau-\d+$/.test(c.href)));
 });

@@ -426,7 +426,7 @@ test('trang giá xăng, xe điện, phí sang tên: kết quả dựng sẵn, c�
   assert.match(mp, /congbao\.chinhphu\.vn\/van-ban\/nghi-dinh-so-168-2024/);
   assert.match(home, /class="site-nav__link" href="\/muc-phat-xe-may"[^>]*>Mức phạt</);
   const homeNav = [...home.matchAll(/class="site-nav__link" href="([^"]+)"/g)].map((m) => m[1]);
-  assert.deepEqual(homeNav, ['/thi-bang-lai-xe-may', '/muc-phat-xe-may', '/blog']);
+  assert.deepEqual(homeNav, ['/thi-bang-lai', '/muc-phat-xe-may', '/blog']);
   // Mọi trang: mục "Công cụ" (thả xuống) có đủ công cụ, giống nhau ở trang chủ và trang khác; chân trang có đủ trang
   const blog = read('/blog/index.html');
   const { MENU } = await import('../app/controllers/shared.js');
@@ -436,7 +436,7 @@ test('trang giá xăng, xe điện, phí sang tên: kết quả dựng sẵn, c�
     for (const l of MENU.flatMap((g) => g.links)) assert.ok(page.includes(`class="site-nav__item" href="${l.href}"`), `menu thiếu ${l.href}`);
   }
   const blogDesk = [...blog.matchAll(/class="site-nav__link" href="([^"]+)"/g)].map((m) => m[1]);
-  assert.deepEqual(blogDesk, ['/thi-bang-lai-xe-may', '/muc-phat-xe-may', '/blog']);
+  assert.deepEqual(blogDesk, ['/thi-bang-lai', '/muc-phat-xe-may', '/blog']);
   // Điện thoại: không còn thanh tab dưới đáy, mọi trang nằm trong nút ☰; nút trợ lý tròn ở góc dưới
   assert.doesNotMatch(home, /tabbar/);
   assert.doesNotMatch(read('/css/main.css'), /tabbar|site-header__menu \{ display: none/);
@@ -492,26 +492,27 @@ test('thi bằng lái ô tô hạng B: 600 trang câu, 7 chương, quy tắc 30 
   for (const q of D.questions.filter((x) => x.img)) assert.ok(fs.existsSync(new URL(`../dist/img/thi-bang-lai/c${q.id}.webp`, import.meta.url)), `hình ${q.id}`);
   for (const s of ['quy-dinh-chung', 'bien-bao', 'sa-hinh', 'ky-thuat-lai-xe', 'cau-tao-sua-chua', 'van-hoa-giao-thong', 'cau-diem-liet']) assert.ok(fs.existsSync(new URL(`../dist/thi-bang-lai-o-to/${s}/index.html`, import.meta.url)), s);
   const hub = read('/thi-bang-lai-o-to/index.html');
-  assert.match(hub, /Thi bằng lái ô tô hạng B<\/h1>/);
-  assert.match(hub, /Đề 30 câu · 20 phút/);
-  assert.match(hub, /Hạng B: đúng từ 27\/30 câu\./);
-  assert.match(hub, /600 câu dành cho hạng B \(60 câu điểm liệt\)/);
+  assert.match(hub, /Thi bằng lái ô tô hạng B, C, D, E<\/h1>/);
+  assert.match(hub, /Đề 30–45 câu · 20–26 phút tùy hạng/);
+  assert.match(hub, /<th scope="row">B<\/th><td class="is-num">30<\/td><td class="is-num">20 phút<\/td><td class="is-num">27\/30<\/td>/);
+  assert.match(hub, /600 câu dành cho hạng B, C1, C, D1, D2, D, BE, C1E, CE, D1E, D2E, DE \(60 câu điểm liệt\)/);
   assert.match(hub, /không còn thi mô phỏng/);
   assert.match(hub, /Đề 50 câu · 33 phút/);
   assert.match(hub, /Đúng từ 45\/50 câu/);
   assert.match(hub, /data-gx-store="motomath:gplx-b"/);
   assert.match(hub, /href="\/thi-bang-lai-o-to\/thi-thu\?hang=B"/);
   assert.match(hub, /class="gx-kinds__item" href="\/thi-bang-lai-o-to" aria-current="page"/);
-  assert.ok(!hub.includes('data-group="hang"'), 'chỉ 1 hạng: không cần nút chọn hạng');
+  assert.match(hub, /data-group="hang".*data-v="DE"/s);
+  assert.match(hub, /href="\/thi-bang-lai-o-to\/thi-thu\?hang=C1E">Thi thử/);
   // Menu: vẫn sáng mục "Thi bằng lái"
-  assert.match(hub, /href="\/thi-bang-lai-xe-may"[^>]*aria-current="page"/);
+  assert.match(hub, /href="\/thi-bang-lai"[^>]*aria-current="page"/);
   assert.match(read('/thi-bang-lai-o-to/cau-diem-liet/index.html'), /60 câu dùng cho thi bằng lái hạng B/);
   const c = read('/thi-bang-lai-o-to/cau-264/index.html');
   assert.match(c, /href="\/thi-bang-lai-o-to\/cau-265"/);
   assert.match(c, /href="\/thi-bang-lai-o-to\/thi-thu"/);
   const thi = read('/thi-bang-lai-o-to/thi-thu/index.html');
   const data = JSON.parse(thi.match(/id="gx-data">(.*?)<\/script>/s)[1]);
-  assert.deepEqual(data.hangs, ['B']);
+  assert.deepEqual(data.hangs, ['B', 'C1', 'C', 'D1', 'D2', 'D', 'BE', 'C1E', 'CE', 'D1E', 'D2E', 'DE']);
   assert.equal(data.base, '/thi-bang-lai-o-to');
   assert.equal(data.questions.length, 600);
 });
@@ -790,4 +791,24 @@ test('thi bằng lái khi mất mạng: sw.js liệt kê trang thi + CSS/JS/font
   assert.match(fs.readFileSync('dist/_headers', 'utf8'), /\/sw\.js\n\s+Cache-Control: no-cache/);
   // Phạm vi service worker không vượt ra ngoài phần thi bằng lái
   assert.match(read('/js/thi-offline.js'), /scope: '\/thi-bang-lai'/);
+});
+
+test('trang chọn hạng bằng /thi-bang-lai: 5 nhóm, 15 hạng, số liệu khớp quy định, link thi thử đúng hạng', async () => {
+  const html = read('/thi-bang-lai/index.html');
+  const { allHangs } = await import('../app/controllers/gplx.controller.js');
+  assert.match(html, /<h1>Thi thử bằng lái xe<\/h1>/);
+  assert.match(html, /class="site-nav__link" href="\/thi-bang-lai"[^>]*aria-current="page"/);
+  const groups = [...html.matchAll(/<h2 id="tb-[^"]+">([^<]+)<\/h2>/g)].map((m) => m[1]);
+  assert.deepEqual(groups, ['Xe máy, mô tô', 'Ô tô con', 'Xe tải', 'Xe khách', 'Kéo rơ moóc']);
+  const badges = [...html.matchAll(/<span class="tb-badge">([^<]+)<\/span>/g)].map((m) => m[1]);
+  assert.deepEqual(badges, ['A1', 'A', 'B1', 'B', 'C1', 'C', 'D1', 'D2', 'D', 'BE', 'C1E', 'CE', 'D1E', 'D2E', 'DE']);
+  for (const r of allHangs().flatMap((g) => g.rows)) {
+    const card = html.slice(html.indexOf(`href="${r.href}"`), html.indexOf(`href="${r.href}"`) + 900);
+    assert.ok(card.includes(`<b>${r.count}</b> câu · <b>${r.minutes}</b> phút`), `hạng ${r.h}: số câu, phút`);
+    assert.ok(card.includes(`đạt từ <b>${r.pass}/${r.count}</b>`), `hạng ${r.h}: điểm đạt`);
+  }
+  // Mọi trang thi bằng lái có breadcrumb về /thi-bang-lai
+  for (const p of ['/thi-bang-lai-xe-may', '/thi-bang-lai-mo-to-b1', '/thi-bang-lai-o-to/thi-thu', '/le-phi-thi-bang-lai']) {
+    assert.match(read(`${p}/index.html`), /<a href="\/thi-bang-lai">Thi bằng lái<\/a>/, p);
+  }
 });

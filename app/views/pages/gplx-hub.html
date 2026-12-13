@@ -1,17 +1,18 @@
 <div class="container tool-page" data-gx-store="{{k.store}}">
   <div class="tool-page__head gx-head">
     {{> partials/breadcrumb}}
-    <h1 class="t-h2">Thi bằng lái {{k.name}}</h1>
+    <h1 class="t-h2">Thi bằng lái {{k.all}}</h1>
     {{> partials/gx-kinds}}
   </div>
 
   <div class="gx-hero">
     <div>
       <div class="gx-rule">
-        <div><small>Đang áp dụng{{#r.now.untilDate}} đến {{r.now.untilDate}}{{/r.now.untilDate}}</small><b>Đề {{r.now.count}} câu · {{r.now.minutes}} phút</b>
-          <ul><li>{{#r.now.passList}}Hạng {{h}}: đúng từ {{n}}/{{r.now.count}} câu. {{/r.now.passList}}</li><li>Có 1 câu điểm liệt, sai là không đạt</li><li>Đề bốc ngẫu nhiên từ {{total}} câu dành cho hạng {{k.short}} ({{k.lietCount}} câu điểm liệt)</li></ul></div>
-        {{#r.next}}<div><small>Áp dụng từ {{fromDate}}</small>{{#known}}<b>Đề {{count}} câu · {{minutes}} phút</b>
-          <ul><li>Đúng từ {{passN}}/{{count}} câu, không quy định câu điểm liệt</li></ul>{{/known}}{{^known}}<b>Theo quy định mới</b>
+        <div><small>Đang áp dụng{{#r.now.untilDate}} đến {{r.now.untilDate}}{{/r.now.untilDate}}</small>{{#r.range}}<b>Đề {{count}} câu · {{minutes}} phút tùy hạng</b>
+          <ul><li>{{k.hangs.length}} hạng: {{k.hangList}}. Số câu, thời gian, điểm đạt từng hạng ở bảng bên dưới</li>{{/r.range}}{{^r.range}}<b>Đề {{r.now.count}} câu · {{r.now.minutes}} phút</b>
+          <ul><li>{{#r.now.passList}}Hạng {{h}}: đúng từ {{n}}/{{count}} câu. {{/r.now.passList}}</li>{{/r.range}}<li>Có 1 câu điểm liệt, sai là không đạt</li><li>Đề bốc ngẫu nhiên từ {{total}} câu dành cho hạng {{#r.range}}{{k.hangList}}{{/r.range}}{{^r.range}}{{k.short}}{{/r.range}} ({{k.lietCount}} câu điểm liệt)</li></ul></div>
+        {{#r.next}}<div><small>Áp dụng từ {{fromDate}}</small>{{#known}}<b>{{#r.nextHang}}Hạng {{r.nextHang}}: {{/r.nextHang}}Đề {{count}} câu · {{minutes}} phút</b>
+          <ul><li>Đúng từ {{passN}}/{{count}} câu, không quy định câu điểm liệt</li>{{#r.nextHang}}<li>Các hạng khác: web chưa có số liệu đã đối chiếu với văn bản, sẽ cập nhật</li>{{/r.nextHang}}</ul>{{/known}}{{^known}}<b>Theo quy định mới</b>
           <ul><li>Trước ngày này vẫn thi theo đề {{r.now.count}} câu</li></ul>{{/known}}</div>{{/r.next}}
       </div>
       {{#r.pending}}<div class="alert alert--warning gx-pending"><p>Từ {{fromDate}} đề thi{{#known}} gồm {{count}} câu, {{minutes}} phút{{/known}}. Đề thi thử sẽ chuyển sang cấu trúc mới khi bộ đề mới được ban hành.</p></div>{{/r.pending}}
@@ -20,11 +21,21 @@
     <aside class="gx-start" aria-labelledby="gx-start-h">
       <h2 id="gx-start-h">Thi thử như thi thật</h2>
       {{#k.multi}}<div class="chips" data-group="hang">{{#k.hangs}}<button class="chip" type="button" data-v="{{h}}" aria-pressed="{{#on}}true{{/on}}{{^on}}false{{/on}}">Hạng {{h}}</button>{{/k.hangs}}</div>{{/k.multi}}
-      <p class="gx-small">Đề ngẫu nhiên đúng cấu trúc đề thật: {{r.structureText}}.</p>
+      <p class="gx-small">{{^r.range}}Đề ngẫu nhiên đúng cấu trúc đề thật: {{r.structureText}}.{{/r.range}}{{#r.range}}Đề ngẫu nhiên đúng số câu, cấu trúc và đồng hồ của hạng bạn chọn.{{/r.range}}</p>
       <a class="btn btn--primary btn--block" id="gx-go" data-base="{{k.base}}" href="{{k.base}}/thi-thu?hang={{k.first}}">Bắt đầu thi thử</a>
       <p class="gx-small" id="gx-last" hidden></p>
     </aside>
   </div>
+
+  <section class="gx-sec" aria-labelledby="gx-hang-h">
+    <h2 id="gx-hang-h">Đề thi lý thuyết các hạng bằng</h2>
+    <div class="gx-hangs">{{#allHangs}}<div class="table-wrap"><table class="table gx-hangs__t">
+      <caption><a href="{{href}}">{{label}}</a> <small>bộ {{bank}} câu</small></caption>
+      <thead><tr><th scope="col">Hạng</th><th scope="col" class="is-num">Số câu</th><th scope="col" class="is-num">Thời gian</th><th scope="col" class="is-num">Đạt từ</th><th scope="col"><span class="visually-hidden">Thi thử</span></th></tr></thead>
+      <tbody>{{#rows}}<tr><th scope="row">{{h}}</th><td class="is-num">{{count}}</td><td class="is-num">{{minutes}} phút</td><td class="is-num">{{pass}}/{{count}}</td><td><a href="{{href}}">Thi thử</a></td></tr>{{/rows}}</tbody>
+    </table></div>{{/allHangs}}</div>
+    <p class="gx-small">Mỗi đề có 1 câu điểm liệt, sai là không đạt. Theo Thông tư 12/2025/TT-BCA và Công văn 2262/CSGT-P5, áp dụng đến hết 28/02/2027.</p>
+  </section>
 
   <section class="gx-sec" aria-labelledby="gx-ch-h">
     <h2 id="gx-ch-h">Học theo chương</h2>

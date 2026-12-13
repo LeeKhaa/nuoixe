@@ -31,7 +31,7 @@ test('trang mẹo nhớ chỉ dẫn tới câu có trong bộ đề của loại
   for (const K of KINDS) {
     const { data } = K.meoNho();
     assert.ok(data.tips.length >= 5, K.key);
-    const ids = new Set(K.questionIds());
+    const ids = new Set(K.bankIds());
     for (const t of data.tips) for (const r of t.refs) assert.ok(ids.has(r.id), `${K.key}: câu ${r.id}`);
   }
 });
@@ -41,7 +41,7 @@ test('ôn tập và luyện sa hình: đủ câu cho trình duyệt, đúng ch�
     const sa = K.onTap('sa-hinh');
     const d = JSON.parse(sa.data.clientJson);
     assert.equal(d.mode, 'sa-hinh');
-    assert.equal(d.questions.length, K.questionIds().length);
+    assert.equal(d.questions.length, K.bankIds().length);
     assert.ok(d.questions.some((q) => q.group === 'sa-hinh'));
     assert.match(sa.data.pageTitle, /sa hình/);
     const html = ((r) => render(r.view, r.data))(K.onTap('sai'));

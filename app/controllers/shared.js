@@ -28,13 +28,14 @@ export const MENU = [
   // Chỉ ở chân trang (trên menu đã có mục riêng)
   more: [
     { label: 'Thi bằng lái xe máy', href: '/thi-bang-lai-xe-may' },
+    { label: 'Thi bằng lái mô tô B1', href: '/thi-bang-lai-mo-to-b1' },
     { label: 'Thi bằng lái ô tô', href: '/thi-bang-lai-o-to' },
     { label: 'Lệ phí thi bằng lái', href: '/le-phi-thi-bang-lai' },
     { label: 'Mức phạt xe máy', href: '/muc-phat-xe-may' },
   ] },
 ];
 export const NAV = [
-  { label: 'Thi bằng lái', href: '/thi-bang-lai-xe-may' },
+  { label: 'Thi bằng lái', href: '/thi-bang-lai' },
   { label: 'Mức phạt', href: '/muc-phat-xe-may' },
   { label: 'Blog', href: '/blog' },
 ];
