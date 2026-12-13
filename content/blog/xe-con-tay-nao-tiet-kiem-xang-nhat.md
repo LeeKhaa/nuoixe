@@ -9,9 +9,11 @@ tool: /so-sanh-xe
 cars: [exciter-155-vva, yzf-r15, winner-r, cbr150r, winner-x]
 anh:
   - commons: "File:Yamaha MT 15 Green version.jpg"
-    alt: "Xe côn tay Yamaha MT-15"
+    alt: "Yamaha MT-15 xanh rêu mâm vàng đỗ trước đại lý"
+    chu_thich: "Yamaha MT-15 bản bán ở Ấn Độ, chụp trước một đại lý Yamaha"
   - commons: "File:2023 Honda CBR150R ABS.jpg"
-    alt: "Xe côn tay Honda CBR150R"
+    alt: "Honda CBR150R ABS đỏ trắng xanh trong cửa hàng"
+    chu_thich: "Honda CBR150R ABS đời 2023 tại một cửa hàng ở Thái Lan"
 summary: "Trong các xe côn tay đang bán có số hãng công bố, Yamaha MT-15 ăn ít xăng nhất (khoảng {{sl.mt15-l100}}), kế đến XS155R ({{sl.xs155r-l100}}) và {{exciter-155-vva.ten}} ({{exciter-155-vva.l100}} lít/100 km). {{cbr150r.ten}} ăn nhiều nhất ({{cbr150r.l100}} lít/100 km)."
 faq:
   - q: "Xe côn tay nào tiết kiệm xăng nhất hiện nay?"
@@ -42,7 +44,7 @@ Số liệu là mức tiêu thụ nhiên liệu hãng công bố (Honda Việt N
 
 Yamaha Exciter 150 (giá đề xuất từ {{sl.exciter150-gia}}) vẫn được bán; Yamaha công bố Exciter 150 ăn xăng ít hơn Exciter 155 một chút (chỉ chênh ở chữ số thập phân thứ hai), nên hai xe gần như ngang nhau. Suzuki Raider và Satria là hai xe côn tay quen thuộc khác, nhưng trang sản phẩm của Suzuki Việt Nam không ghi mức tiêu thụ nhiên liệu, nên bài không xếp hạng hai xe này thay vì đoán số.
 
-![Xe côn tay Honda CBR150R](anh-2)
+![Honda CBR150R ABS đỏ trắng xanh trong cửa hàng](anh-2)
 
 ## Vì sao MT-15 ăn ít xăng hơn R15 dù cùng máy?
 
