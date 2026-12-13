@@ -8,9 +8,9 @@ category: chon-xe
 tool: /so-sanh-xe
 cars: [exciter-155-vva, yzf-r15, winner-r, cbr150r, winner-x]
 anh:
-  - tim: "Yamaha MT-15"
+  - commons: "File:Yamaha MT 15 Green version.jpg"
     alt: "Xe côn tay Yamaha MT-15"
-  - tim: "Honda CBR150R"
+  - commons: "File:2023 Honda CBR150R ABS.jpg"
     alt: "Xe côn tay Honda CBR150R"
 summary: "Trong các xe côn tay đang bán có số hãng công bố, Yamaha MT-15 ăn ít xăng nhất (khoảng {{sl.mt15-l100}}), kế đến XS155R ({{sl.xs155r-l100}}) và {{exciter-155-vva.ten}} ({{exciter-155-vva.l100}} lít/100 km). {{cbr150r.ten}} ăn nhiều nhất ({{cbr150r.l100}} lít/100 km)."
 faq:
