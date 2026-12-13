@@ -38,15 +38,16 @@ function img(q) {
   return i;
 }
 
-function start() {
-  ids = makeExam(D.questions, rule, Math.random, seen());
+// same: thi lại đúng đề vừa làm; không thì bốc đề mới
+function start(same = false) {
+  if (same !== true || !ids.length) ids = makeExam(D.questions, rule, Math.random, seen());
   dem(`bat-dau.${hang.toLowerCase()}`);
   answers = {}; cur = 0; startAt = Date.now(); endAt = startAt + rule.minutes * 60e3;
   intro.hidden = true; result.hidden = true; exam.hidden = false;
   document.body.classList.add('gx-focus');
   h1.textContent = `Thi thử hạng ${hang}`;
   r(exam, 'title').textContent = `Thi thử hạng ${hang}`;
-  r(exam, 'sub').textContent = `Đề ngẫu nhiên · ${ids.length} câu · đạt từ ${rule.pass[hang]}`;
+  r(exam, 'sub').textContent = `${same === true ? 'Thi lại đề vừa làm' : 'Đề ngẫu nhiên'} · ${ids.length} câu · đạt từ ${rule.pass[hang]}`;
   const grid = r(exam, 'grid'); grid.replaceChildren();
   ids.forEach((id, k) => { const b = el('button', null, String(k + 1)); b.type = 'button'; b.dataset.k = k; b.setAttribute('aria-label', `Câu ${k + 1}`); grid.append(b); });
   clearInterval(timer); timer = setInterval(tick, 1000); tick();
@@ -152,9 +153,10 @@ function showSeen() {
 }
 showSeen();
 for (const b of document.querySelectorAll('[data-r="seen-reset"]')) b.addEventListener('click', () => { if (confirm('Xóa danh sách câu đã gặp và bắt đầu lại từ đầu?')) { resetSeen(); showSeen(); } });
-$('gx-start').addEventListener('click', start);
+$('gx-start').addEventListener('click', () => start());
 offlineCard($('gx-off'), D.questions);
-r(result, 'again').addEventListener('click', start);
+r(result, 'again').addEventListener('click', () => start());
+r(result, 'retry').addEventListener('click', () => start(true));
 r(exam, 'grid').addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) show(Number(b.dataset.k)); });
 r(exam, 'main').addEventListener('click', (e) => { const b = e.target.closest('.gx-opt'); if (b) choose(Number(b.dataset.v)); });
 r(exam, 'prev').addEventListener('click', () => show(cur - 1));

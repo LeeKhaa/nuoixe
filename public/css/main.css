@@ -1320,3 +1320,4 @@ a.bn-thumb { text-decoration: none; }
 .gx-seen__reset { padding: 0; border: 0; background: none; color: var(--primary); font: inherit; text-decoration: underline; cursor: pointer; }
 .gx-seen__reset:hover { color: var(--primary-hover); }
 .gx-start .gx-seen { margin: var(--space-3) 0; }
+.gx-again { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-2); margin-bottom: var(--space-2); }
