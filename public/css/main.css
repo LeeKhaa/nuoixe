@@ -1263,13 +1263,13 @@ a.bn-thumb { text-decoration: none; }
 .tb-hero { background: var(--surface); border-bottom: 1px solid var(--line); }
 .tb-hero__in { padding-block: 20px 22px; }
 .tb-hero h1 { margin: 8px 0 0; font-size: 32px; line-height: 40px; letter-spacing: -.01em; }
-.tb-grp { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: var(--space-5); padding: 28px 0; border-bottom: 1px solid var(--line); scroll-margin-top: var(--header-h); }
+.tb-grp { display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: var(--space-5); padding: 28px 0; border-bottom: 1px solid var(--line); scroll-margin-top: var(--header-h); }
 .tb-grp:last-of-type { border-bottom: 0; }
 .tb-grp__h { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
 .tb-grp__h h2 { margin: 0; font-size: 20px; line-height: 28px; }
 .tb-grp__h small { font-size: 14px; color: var(--muted); }
 .tb-grp__i { color: var(--primary); }
-.tb-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 14px; list-style: none; margin: 0; padding: 0; }
+.tb-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; list-style: none; margin: 0; padding: 0; }
 .tb-card { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--bg); transition: border-color var(--duration-fast), box-shadow var(--duration-fast); }
 .tb-card:hover { border-color: var(--line-strong); box-shadow: var(--shadow-md); }
 .tb-card__main { flex: 1; display: flex; flex-direction: column; align-items: flex-start; gap: 10px; padding: 14px 14px 12px; color: var(--ink); text-decoration: none; border-radius: var(--radius-lg) var(--radius-lg) 0 0; }
@@ -1277,10 +1277,8 @@ a.bn-thumb { text-decoration: none; }
 .tb-badge { min-width: 52px; height: 52px; padding: 0 10px; display: grid; place-items: center; border-radius: var(--radius-md); background: var(--primary-soft); color: var(--on-primary-soft); font-size: 22px; font-weight: 700; letter-spacing: -.02em; }
 .tb-card__b { display: flex; flex-direction: column; gap: 8px; }
 .tb-card__d { font-size: 14px; line-height: 20px; min-height: 40px; }
-.tb-mini { font-size: 13px; line-height: 20px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.tb-mini { font-size: 13px; line-height: 20px; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .tb-mini b { color: var(--ink); }
-.tb-sep { display: none; }
-.tb-pass { display: block; }
 .tb-chev { display: none; flex: none; color: var(--muted); }
 .tb-card__f { display: flex; gap: 6px; padding: 0 12px 12px; }
 .tb-card__f .btn { flex: 1; padding-inline: 0; font-size: 14px; }
@@ -1292,7 +1290,11 @@ a.bn-thumb { text-decoration: none; }
   .tb-grp__h { flex-direction: row; align-items: center; gap: 10px; }
   .tb-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
-@media (max-width: 899px) { .tb-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } .tb-note { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 1439px) and (min-width: 1200px) { .tb-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+/* Thẻ hẹp: chữ số câu · phút · điểm đạt nhỏ lại một chút để vẫn nằm trên 1 dòng */
+@media (min-width: 1200px) and (max-width: 1599px) { .tb-mini { font-size: 12px; } }
+@media (max-width: 1099px) and (min-width: 900px) { .tb-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 899px) { .tb-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .tb-note { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 599px) {
   .tb-hero__in { padding-block: 14px 16px; }
   .tb-hero h1 { font-size: 24px; line-height: 32px; }
@@ -1306,8 +1308,7 @@ a.bn-thumb { text-decoration: none; }
   .tb-badge { width: 56px; min-width: 56px; height: 48px; font-size: 18px; flex: none; }
   .tb-card__b { flex: 1; gap: 2px; }
   .tb-card__d { min-height: 0; font-size: 15px; font-weight: 600; }
-  .tb-sep { display: inline; }
-  .tb-pass { display: inline; }
+  .tb-mini { white-space: normal; }
   .tb-chev { display: block; }
   .tb-card__f { display: none; }
   .tb-note { margin: var(--space-4) 0 var(--space-6); }
