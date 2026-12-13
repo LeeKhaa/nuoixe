@@ -24,6 +24,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 | 2026-12-11 | kiem-dinh-khi-thai-xe-may-bao-nhieu-tien | kiểm định khí thải xe máy bao nhiêu tiền |
 | 2026-12-12 | bao-hiem-xe-may-bat-buoc | bảo hiểm xe máy bắt buộc |
 | 2026-12-12 | meo-hoc-bien-bao-giao-thong-thi-a1 | mẹo học biển báo giao thông thi A1 |
+| 2026-12-13 | gan-dien-thoai-len-xe-may-co-bi-phat-khong | gắn điện thoại lên xe máy có bị phạt không |
 
 ## Title/meta đã sửa (để đo lại sau ≥ 14 ngày)
 
@@ -43,6 +44,14 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 - **Việc dở**: …
 - **Việc cần quyết định**: …
 -->
+
+### 2026-12-13
+- **GSC** (28 ngày, gói trial không đọc được kỳ trước nên không so sánh): 46 dòng, 1 nhấp ("giá xe air blade 2026 tại hà nội" → /gia-lan-banh/air-blade-160), khoảng 57 hiển thị. Nhiều hiển thị nhất: "biển báo giao thông camnangxe" (/thi-bang-lai-xe-may/bien-bao, 10 hiển thị, vị trí ~8); blog cach-tinh-tien-xang-di-lam có 5 query "đi N km hết bao nhiêu tiền xăng" vị trí 7–10; /xe/vario-125 vị trí 10–11 cho "vario 125 1 lít xăng đi được bao nhiêu km". Không trang nào ≥ 50 hiển thị: không có ứng viên sửa CTR, không có trang tụt. Dữ liệu chưa đủ để kết luận.
+- **Kế hoạch**: (1) thời sự (sáng): "gắn điện thoại lên xe máy có bị phạt không" — nhu cầu 4 (câu hỏi phổ biến, nhiều biến thể "xem Google Maps", "dừng đèn đỏ", "tai nghe") / thời sự 4 (CafeF 01/12, Việt Báo 06/12/2026 đăng lại câu hỏi) / thắng 4 (top là bài hỏi–đáp luật sư, thiếu bảng tình huống + so sánh xe máy/ô tô/xe đạp + trừ điểm) / công cụ 5 (/muc-phat-xe-may) / không trùng 5 = 22/25. Ngoài danh sách ưu tiên ke-hoach.md, chọn vì thời sự ≥ 20 điểm và lấp cụm Luật đang mỏng. (2) evergreen (chiều): "xe côn tay nào tiết kiệm xăng nhất" (ưu tiên #6 ke-hoach.md) — nhu cầu 4 (goiY 16) / thời sự 2 / thắng 4 (site có L/100 km hãng công bố từng xe) / công cụ 5 (/so-sanh-xe, /chi-phi-nuoi-xe) / không trùng 4 (khác "xe tay ga tiết kiệm xăng nhất") = 19/25.
+- **Kiểm ăn thịt từ khóa (seo-research, rà nhẹ)**: /muc-phat-xe-may là bảng mọi lỗi (ý định "mức phạt"), bài nhắm ý định hỏi–đáp "có bị phạt không" và link sang bảng; không bài blog nào nói về điện thoại.
+- **Sáng**: đăng gan-dien-thoai-len-xe-may-co-bi-phat-khong (từ khóa "gắn điện thoại lên xe máy có bị phạt không", https://camnangxeviet.com/blog/gan-dien-thoai-len-xe-may-co-bi-phat-khong), 8 số mới trong so-lieu-blog.json (phạt dùng điện thoại xe máy/gây tai nạn/ô tô/xe đạp).
+  - PR #43. Cổng chất lượng 8/8: (1) mở đầu trả lời thẳng "không, nếu máy kẹp trên giá đỡ và chỉ nhìn; cầm máy khi xe chạy bị phạt + trừ 4 điểm"; (2) góc mới so với top (bài hỏi–đáp luật sư một ý): bảng 6 tình huống (giá đỡ, cầm máy, đèn đỏ, tai nghe, gây tai nạn, dừng sát lề), bảng so sánh xe máy/ô tô/xe đạp, giải thích trừ điểm 12 điểm và phục hồi, mẹo gắn an toàn (khuyến cáo rung camera của Apple); (3) mọi số là ô sl.phat-dien-thoai-* có nguồn (hcc.nghean.gov.vn, baophapluat.vn, LuatVietnam, Người Quan Sát), tra 13/12/2026, khớp data/phat-xe-may.json; (4) văn bản còn hiệu lực: Luật 36/2024/QH15 khoản 6 Điều 9 và Điều 58, NĐ 168/2024 (NĐ 238/2026 không đổi tiền phạt xe máy); chỗ luật chưa rõ (chạm màn hình trên giá, đèn đỏ) ghi rõ là chưa rõ/ý kiến luật sư; (5) không trùng; (6) link: /luat-xe-may, /muc-phat-xe-may, /thi-bang-lai-xe-may, 2 bài blog, 2 trang xe; (7) title 53, description 145 ký tự; (8) đã đọc lại, sửa câu mở đầu cho tự nhiên. Skill seo-aeo/seo-geo/seo-images/seo-schema rà theo tiêu chí, không chạy đủ gói. Schema: BlogPosting, FAQPage (4 câu), BreadcrumbList.
+  - Ảnh: "Detailed view of a motorcycle dashboard and handlebar with a smartphone mount.jpg" (điện thoại trên giá đỡ tay lái, CC BY 2.0, ảnh đầu bài), "Hanoi Traffic (174818911).jpeg" (dòng xe Hà Nội, biển 30E, CC BY 3.0). Bỏ ảnh Kim Mã vì bài bảo hiểm đã dùng.
 
 ### 2026-12-12
 - **GSC** (28 ngày, gói trial không đọc được kỳ trước nên không so sánh): 19 dòng, 1 nhấp, khoảng 27 hiển thị. Trang có hiển thị: /thi-bang-lai-xe-may/bien-bao ("biển báo giao thông camnangxe" 7 hiển thị, vị trí ~7,6; "mẹo học biển báo a1" vị trí 3), blog cach-tinh-tien-xang-di-lam (vị trí 8–9), /kiem-dinh-khi-thai (vị trí 6), /le-phi-thi-bang-lai (vị trí 83). Không trang nào ≥ 50 hiển thị: không có ứng viên sửa CTR, không có trang tụt. Dữ liệu chưa đủ để kết luận.
