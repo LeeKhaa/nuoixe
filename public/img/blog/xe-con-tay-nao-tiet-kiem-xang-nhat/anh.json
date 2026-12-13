@@ -1,5 +1,5 @@
 {
-  "hash": "cc46fe428031",
+  "hash": "1386eed59f00",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,24 +11,12 @@
         800,
         1200
       ],
-      "commons": "File:YAMAHA MT-09 Tracer, photographed in Takurazaki, October 2024 - 7956.jpg",
-      "query": "Yamaha MT-15",
-      "chon": 1,
-      "ungVien": [
-        "File:YAMAHA MT-09 Tracer, photographed in Takurazaki, October 2024 - 7956.jpg",
-        "File:Yamaha M-Slaz 150 (MT-15).jpg",
-        "File:Yamaha Xabre 150.JPG",
-        "File:Yamaha MT 15 Green version.jpg",
-        "File:Yamaha MT 15 Green version 2.jpg",
-        "File:Yamaha MT-125 (1).jpg",
-        "File:Yamaha MT15 2.jpg",
-        "File:Yamaha MT15 4.jpg"
-      ],
-      "moTa": "Yamaha MT-09 Tracer, (2015 model), EBL-RN36J / N703E, Matte Gray Metallic 3, photographed in Takurazaki, Wakayama.",
-      "credit": "Ảnh: Laitche · CC BY-SA 4.0 · Wikimedia Commons",
-      "artist": "Laitche",
+      "commons": "File:Yamaha MT 15 Green version.jpg",
+      "moTa": "Yamaha MT 15 Green version from India.",
+      "credit": "Ảnh: Ganesh Mohan T · CC BY-SA 4.0 · Wikimedia Commons",
+      "artist": "Ganesh Mohan T",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:YAMAHA_MT-09_Tracer,_photographed_in_Takurazaki,_October_2024_-_7956.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Yamaha_MT_15_Green_version.jpg"
     },
     {
       "file": "2.jpg",
@@ -39,24 +27,12 @@
         800,
         1200
       ],
-      "commons": "File:CBR150R from Penang Malaysia.JPG",
-      "query": "Honda CBR150R",
-      "chon": 1,
-      "ungVien": [
-        "File:CBR150R from Penang Malaysia.JPG",
-        "File:2021 Honda CBR150R ABS.jpg",
-        "File:2023 Honda CBR150R ABS.jpg",
-        "File:Honda CBR150R Repsol.jpg",
-        "File:Honda CBR150R in a room.jpg",
-        "File:Honda CBR150R - August 2 2016.jpg",
-        "File:CBR150R Repsol Edition.JPG",
-        "File:CBR150R meter panel.JPG"
-      ],
-      "moTa": "CBR150R",
-      "credit": "Ảnh: Vrx01 · CC BY 3.0 · Wikimedia Commons",
-      "artist": "Vrx01",
-      "license": "CC BY 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:CBR150R_from_Penang_Malaysia.JPG"
+      "commons": "File:2023 Honda CBR150R ABS.jpg",
+      "moTa": "2023 Honda CBR150R ABS in S.P. Hybrid, Khon Kaen, Thailand.",
+      "credit": "Ảnh: Chanokchon · CC BY-SA 4.0 · Wikimedia Commons",
+      "artist": "Chanokchon",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2023_Honda_CBR150R_ABS.jpg"
     }
   ]
 }
