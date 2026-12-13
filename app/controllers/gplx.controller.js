@@ -206,7 +206,8 @@ function makeKind(K) {
       view: 'pages/gplx-chuong',
       data: {
         ...meta({
-          title: `${c.short}: ${c.count} câu thi bằng lái ${K.name} có đáp án`,
+          // ≤ 60 ký tự: tên chương dài (Văn hóa giao thông, Cấu tạo, sửa chữa) thì bỏ đuôi "có đáp án"
+          title: [`${c.short}: ${c.count} câu thi bằng lái ${K.name} có đáp án`, `${c.short}: ${c.count} câu thi bằng lái ${K.name}`].find((t) => t.length <= 60) || `${c.short}: ${c.count} câu thi bằng lái ${K.name}`,
           description: `${c.count} câu ${c.label.toLowerCase()} trong đề thi bằng lái ${K.name}. Bấm chọn để biết đúng sai ngay.`,
           path: c.href, current: LANDING, crumbs: crumbs({ name: c.short, path: c.href }),
         }),

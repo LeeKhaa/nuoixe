@@ -7,7 +7,7 @@ Công cụ rà: `npm run build && node scripts/kiem-seo.js` (thêm `--chi-tiet` 
 
 | Mức | Lỗi | Số trang | Ghi chú |
 |---|---|---|---|
-| P2 | Title tự viết > 60 ký tự | 9 | `/` (66), `/luat-xe-may` (65), `/thi-bang-lai-xe-may` (64), `/thi-bang-lai-o-to` (63), `/muc-phat-xe-may` (63), `/thi-bang-lai-o-to/on-tap`, `/thi-bang-lai-*/van-hoa-giao-thong`, `/xe/wave-alpha-phien-ban-co-dien` (72), 1 bài blog (61, do đuôi tên web — sửa ở `/dang-bai`). Đổi title trang chủ/trụ cột là thử nghiệm thứ hạng: ghi `seo/thu-nghiem.md` trước khi đổi. |
+| P2 | Title tự viết > 60 ký tự | 8 | `/` (66), `/luat-xe-may` (65), `/thi-bang-lai-xe-may` (64), `/thi-bang-lai-o-to` (72), `/thi-bang-lai-mo-to-b1` (65, trang mới 13/12, cùng hàm title với 2 trang thi kia), `/muc-phat-xe-may` (63), `/mua-xe-tra-gop` (61), `/xe/wave-alpha-phien-ban-co-dien` (72). Trang chương "Văn hóa giao thông"/"Cấu tạo, sửa chữa" đã sửa 13/12. Đổi title trang chủ/trụ cột là thử nghiệm thứ hạng: ghi `seo/thu-nghiem.md` trước khi đổi. |
 | P2 | Description ngoài 120–160 ký tự | 286 | Đa số trang câu hỏi thi (câu hỏi ngắn + đáp án < 120 ký tự, viết thêm chữ đệm không có ích); còn ~20 trang công cụ/chương dài 165–218 hoặc ngắn < 100. |
 | P2 | Anchor "chi tiết" → `/chinh-sach-bao-mat#tro-ly` | 969 | Ở chân khung trợ lý AI (`app/views/partials/chat.html`). Đổi chữ là đổi giao diện → cần PR chờ duyệt; giá trị SEO thấp. |
 | P2 | Ảnh > 200 KB | 1 | `img/blog/gui-xe-may-o-ha-noi-moi-thang-het-bao-nhieu/1-1200.webp` 224 KB (ảnh nhiều chi tiết; chất lượng 0,5 vẫn > 200 KB; chỉ màn hình lớn tải). Gốc: `scripts/anh-bai.js` chụp JPEG chất lượng cố định 80 → ảnh Commons nhiều chi tiết vượt 200 KB. |
@@ -19,6 +19,13 @@ Công cụ rà: `npm run build && node scripts/kiem-seo.js` (thêm `--chi-tiet` 
 | 2026-12-11 | Title ≤ 60 (bỏ đuôi tên web khi quá dài; câu hỏi thi cắt ở 60), description giá lăn bánh ≤ 160 | 2026-12-25 | CTR/hiển thị nhóm `/thi-bang-lai-*/cau-*` và `/gia-lan-banh/*` (hiện gần 0, site mới) |
 
 ## Nhật ký
+
+### 2026-12-13 — NHANH (SEO Executive, Chủ nhật)
+- **Build/test**: `npm test` 245/245, build 730 trang đạt.
+- **Trang đổi 24 giờ**: trang chọn hạng /thi-bang-lai + đề mô tô B1 và ô tô C1…DE (commit e814040…bbd0567), bài `gan-dien-thoai-len-xe-may-co-bi-phat-khong`. Rà: P0 0, P1 0.
+- **Đã sửa (PR này)**: title trang chương thi > 60 ký tự (4 trang: `/thi-bang-lai-{xe-may,o-to,mo-to-b1}/van-hoa-giao-thong`, `/thi-bang-lai-mo-to-b1/cau-tao-sua-chua`, 61–63 ký tự) → bỏ đuôi "có đáp án" khi quá 60 (`gplx.controller.js` hàm `chapter`). Title-dai 12 → 8.
+- **GSC** (Windsor, số đến 11/12): ngày 9/12 73 hiển thị, 10/12 213, 11/12 285; 7 ngày 5–11/12: 7 nhấp, 580 hiển thị, vị trí TB ~15. Phần lớn hiển thị là query ẩn danh. URL có tham số trên GSC (`/thi-thu?hang=A1`, bản `http://`) đều có canonical đúng → không sửa.
+- **Không làm**: title các trang trụ cột thi (cùng một hàm cho xe máy/ô tô/B1, trang xe máy đang có hiển thị) → để thử nghiệm sau 26/12.
 
 ### 2026-12-12 — Báo cáo "Đã thu thập dữ liệu – hiện chưa được lập chỉ mục" (33 URL, GSC chốt 07/12)
 - **Dữ liệu**: file xuất GSC chủ web gửi (Coverage Drilldown). Cả 33 URL crawl ngày **09/12**, tức 1 ngày sau khi site lên và **trước** các PR nâng chất lượng 11/12 (giải thích câu thi, bài viết lại). Gồm cả trang chủ và mọi trang trụ cột/công cụ.
