@@ -8,10 +8,10 @@ category: luat-xe
 tool: /muc-phat-xe-may
 cars: [vision, wave-alpha-110]
 anh:
-  - tim: "smartphone motorcycle mount"
-    alt: "Điện thoại gắn trên giá đỡ ở tay lái xe máy"
+  - commons: "File:Detailed view of a motorcycle dashboard and handlebar with a smartphone mount.jpg"
+    alt: "Điện thoại kẹp trên giá đỡ gắn ở tay lái xe máy"
     chu_thich: "Điện thoại kẹp cố định trên giá đỡ, người lái không phải cầm máy khi xe chạy"
-  - tim: "Hanoi motorbike traffic"
+  - commons: "File:Hanoi Traffic (174818911).jpeg"
     alt: "Dòng xe máy trên đường phố Việt Nam"
     chu_thich: "Cấm dùng tay cầm điện thoại áp dụng cho mọi người lái xe đang di chuyển trên đường bộ"
 summary: "Không, nếu điện thoại kẹp chắc trên giá đỡ và bạn chỉ nhìn bản đồ mà không cầm máy. Luật chỉ cấm dùng tay cầm và sử dụng điện thoại khi xe đang chạy; vi phạm bị phạt {{sl.phat-dien-thoai-xm-tu}} đến {{sl.phat-dien-thoai-xm-den}} và trừ 4 điểm bằng lái, gây tai nạn thì {{sl.phat-dien-thoai-tai-nan-tu}} đến {{sl.phat-dien-thoai-tai-nan-den}}."
@@ -40,7 +40,7 @@ Lỗi gồm **hai vế cùng lúc**: tay cầm máy và sử dụng máy, trong 
 
 Ranh giới nằm ở bàn tay. Tháo máy khỏi giá để xem cho rõ, cầm lên nghe gọi, hay một tay lái một tay giữ máy vì giá lỏng đều là "tay cầm và sử dụng".
 
-![Điện thoại gắn trên giá đỡ ở tay lái xe máy](anh-1)
+![Điện thoại kẹp trên giá đỡ gắn ở tay lái xe máy](anh-1)
 
 ## Trường hợp nào vẫn bị phạt khi dùng điện thoại trên xe máy?
 
