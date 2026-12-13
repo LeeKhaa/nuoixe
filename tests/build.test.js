@@ -424,6 +424,24 @@ test('trang giá xăng, xe điện, phí sang tên: kết quả dựng sẵn, c�
   assert.equal((mp.match(/<tr data-i>/g) || []).length, 36);
   assert.match(mp, /Vượt đèn đỏ[\s\S]*?4–6 triệu[\s\S]*?−4 điểm/);
   assert.match(mp, /congbao\.chinhphu\.vn\/van-ban\/nghi-dinh-so-168-2024/);
+  // Ô tô: đủ mọi lỗi trong tệp, nút chuyển Xe máy | Ô tô ở cả 2 trang, lọc loại xe chỉ có ở trang ô tô
+  const oto = read('/muc-phat-o-to/index.html');
+  const otoData = JSON.parse(fs.readFileSync(new URL('../data/phat-o-to.json', import.meta.url)));
+  assert.equal((oto.match(/<tr data-i>/g) || []).length, otoData.items.length);
+  assert.ok(otoData.items.length > 200);
+  for (const [page, on] of [[mp, '/muc-phat-xe-may'], [oto, '/muc-phat-o-to']]) {
+    const tabs = [...page.matchAll(/<nav class="mp-veh"[\s\S]*?<\/nav>/g)][0][0];
+    assert.deepEqual([...tabs.matchAll(/href="([^"]+)"/g)].map((m) => m[1]), ['/muc-phat-xe-may', '/muc-phat-o-to']);
+    assert.match(tabs, new RegExp(`href="${on}" aria-current="page"`));
+    assert.match(page, /class="site-nav__link" href="\/muc-phat-xe-may" aria-current="page"/);
+  }
+  assert.match(oto, /data-k="xe"[\s\S]*?Xe con[\s\S]*?Xe khách[\s\S]*?Xe tải/);
+  assert.doesNotMatch(mp, /data-k="xe"/);
+  assert.match(oto, /Không chấp hành hiệu lệnh của đèn tín hiệu giao thông[\s\S]*?18–20 triệu[\s\S]*?−4 điểm[\s\S]*?điểm b khoản 9 Điều 6/);
+  assert.match(oto, /chở người có thu tiền[^<]*<span class="mp-tag">Sửa theo NĐ 238<\/span>[\s\S]*?12–14 triệu[\s\S]*?−6 điểm/);
+  assert.match(oto, /Chở quá số người[\s\S]*?400\.000–600\.000 đ \/ người vượt[\s\S]*?−4–10 điểm/);
+  assert.match(oto, /Đua xe ô tô trái phép[\s\S]*?Không phạt tiền[\s\S]*?Tước bằng 22–24 tháng[\s\S]*?Tịch thu xe/);
+  assert.match(oto, /Áp dụng từ 01\/01\/2029/);
   assert.match(home, /class="site-nav__link" href="\/muc-phat-xe-may"[^>]*>Mức phạt</);
   const homeNav = [...home.matchAll(/class="site-nav__link" href="([^"]+)"/g)].map((m) => m[1]);
   assert.deepEqual(homeNav, ['/thi-bang-lai', '/muc-phat-xe-may', '/blog']);

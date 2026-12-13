@@ -121,3 +121,39 @@ test('mức phạt: lỗi nào cũng có nhóm hợp lệ, căn cứ điều kho
   }
   for (const d of [phatData.decree, phatData.amend]) assert.match(d.url, /^https:\/\/congbao\.chinhphu\.vn\//);
 });
+
+import otoData from '../data/phat-o-to.json' with { type: 'json' };
+
+test('mức phạt ô tô: tiền theo đầu người, không phạt tiền; lọc loại xe giữ lỗi chung', () => {
+  assert.equal(mpMoney({ min: 400000, max: 600000, per: 'người vượt' }), '400.000–600.000 đ / người vượt');
+  assert.equal(mpMoney({ extra: 'Tịch thu xe' }), 'Không phạt tiền');
+  const chung = { group: 'toc-do', name: 'Chạy quá tốc độ trên 35 km/h' };
+  const tai = { group: 'tai', name: 'Nhận, trả hàng trên đường cao tốc', xe: 'tai' };
+  for (const xe of ['', 'con', 'khach', 'tai']) assert.ok(mpMatch(chung, '', '', xe), xe);
+  assert.deepEqual(['', 'con', 'khach', 'tai'].map((xe) => mpMatch(tai, '', '', xe)), [true, false, false, true]);
+});
+
+test('mức phạt ô tô: mỗi lỗi có nhóm, điều khoản ô tô, khung tiền đúng chiều, không trùng căn cứ', () => {
+  const ids = new Set(otoData.groups.map((g) => g.id));
+  const refs = new Set();
+  for (const i of otoData.items) {
+    assert.ok(ids.has(i.group), i.name);
+    assert.match(i.ref, /^(điểm [a-zđ] )?khoản \d+a?\b.* Điều (6|13|17|18|20|21|22|23|24|34|35)$/, i.ref);
+    assert.ok(!refs.has(i.ref), `trùng căn cứ ${i.ref}`);
+    refs.add(i.ref);
+    if ('max' in i) assert.ok(i.min > 0 && i.max > i.min, i.name);
+    else assert.ok(i.warning || i.extra, `lỗi không phạt tiền phải là cảnh cáo hoặc tịch thu: ${i.name}`);
+    if (i.points) assert.match(String(i.points), /^(2|3|4|6|8|10|4–10)$/, i.name);
+    if (i.xe) assert.ok(['khach', 'tai'].includes(i.xe), i.name);
+    if (i.from) assert.ok(i.from > otoData.amend.effective, i.name);
+  }
+  // Khung tiền chuẩn của Điều 6 (NĐ 168): khoản → [min, max] triệu
+  const K6 = { 1: [0.4, 0.6], 2: [0.6, 0.8], 3: [0.8, 1], 4: [2, 3], 5: [4, 6], 6: [6, 8], 7: [12, 14], 8: [16, 18], 9: [18, 20], 10: [20, 22], 11: [30, 40], 12: [40, 50], 13: [50, 70] };
+  for (const i of otoData.items.filter((x) => / Điều 6$/.test(x.ref) && 'max' in x)) {
+    const k = Number(i.ref.match(/khoản (\d+)/)[1]);
+    assert.deepEqual([i.min / 1e6, i.max / 1e6], K6[k], i.ref);
+  }
+  // Lỗi NĐ 238 bổ sung phải có mặt
+  for (const r of ['khoản 1a Điều 6', 'khoản 8a Điều 20', 'điểm n khoản 5 Điều 20', 'điểm e khoản 8 Điều 21']) assert.ok(otoData.items.some((i) => i.ref === r && i.nd238), r);
+  for (const d of [otoData.decree, otoData.amend]) assert.match(d.url, /^https:\/\/congbao\.chinhphu\.vn\//);
+});

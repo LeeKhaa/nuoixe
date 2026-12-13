@@ -23,6 +23,7 @@ export const PAGES = {
   'gia-xang': ['Tra cứu', 'Giá xăng hôm nay', 'Giá vùng 1, vùng 2 và lịch sử các kỳ điều chỉnh'],
   'kiem-dinh-khi-thai': ['Tra cứu', 'Xe máy có phải kiểm định khí thải?', 'Ngày bắt đầu, mức khí thải và hạn cuối theo năm sản xuất'],
   'muc-phat-xe-may': ['Tra cứu', 'Mức phạt lỗi xe máy', 'Vượt đèn đỏ, nồng độ cồn, mũ bảo hiểm, trừ điểm bằng lái'],
+  'muc-phat-o-to': ['Tra cứu', 'Mức phạt lỗi ô tô', 'Đủ lỗi ô tô, xe khách, xe tải theo NĐ 168, sửa đổi NĐ 238'],
   'thi-bang-lai': ['Thi thử bằng lái xe', '15 hạng: A1, A, B1, B, C, D, E', 'Đề như thi thật, có đáp án, học theo chương'],
   'thi-bang-lai-xe-may': ['Thi bằng lái xe máy A1, A', 'Thi thử 250 câu có đáp án', 'Đề ngẫu nhiên như thi thật, học theo chương, có hình'],
   'thi-bang-lai-mo-to-b1': ['Thi bằng lái mô tô B1', 'Thi thử 300 câu có đáp án', 'Đề 25 câu như thi thật, học theo chương, có hình'],

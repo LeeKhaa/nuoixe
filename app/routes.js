@@ -29,6 +29,7 @@ export const routes = [
   { path: '/xe-dien-hay-xe-xang', handler: thongtin.xeDien },
   { path: '/phi-sang-ten-xe', handler: thongtin.sangTen },
   { path: '/muc-phat-xe-may', handler: thongtin.mucPhat },
+  { path: '/muc-phat-o-to', handler: thongtin.mucPhatOto },
   // Thi bằng lái A1, A: tổng quan, thi thử, 6 chương học, 250 trang từng câu
   { path: gplx.LANDING, handler: gplx.chung },
   ...gplx.KINDS.flatMap((g) => [

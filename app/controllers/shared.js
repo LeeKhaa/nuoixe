@@ -32,6 +32,7 @@ export const MENU = [
     { label: 'Thi bằng lái ô tô', href: '/thi-bang-lai-o-to' },
     { label: 'Lệ phí thi bằng lái', href: '/le-phi-thi-bang-lai' },
     { label: 'Mức phạt xe máy', href: '/muc-phat-xe-may' },
+    { label: 'Mức phạt ô tô', href: '/muc-phat-o-to' },
   ] },
 ];
 export const NAV = [

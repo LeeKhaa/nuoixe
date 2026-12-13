@@ -15,6 +15,7 @@ import feesLanBanh from '../../data/phi-lan-banh.json' with { type: 'json' };
 import feesSangTen from '../../data/phi-sang-ten.json' with { type: 'json' };
 import rulesKhiThai from '../../data/khi-thai.json' with { type: 'json' };
 import phat from '../../data/phat-xe-may.json' with { type: 'json' };
+import phatOto from '../../data/phat-o-to.json' with { type: 'json' };
 
 const DAYS = 26;
 const pct = (x, d = 1) => `${formatSo(x * 100, d)}%`;
@@ -93,8 +94,11 @@ export const TOOLS = [
   },
   {
     name: 'muc_phat',
-    description: 'Tra mức phạt vi phạm giao thông xe máy (Nghị định 168/2024). Ví dụ: vượt đèn đỏ, nồng độ cồn, không mũ bảo hiểm, không bằng lái, quá tốc độ.',
-    parameters: { type: 'object', properties: { loi: { type: 'string', description: 'Lỗi vi phạm, vài chữ chính. Ví dụ "đèn đỏ", "nồng độ cồn".' } }, required: ['loi'] },
+    description: 'Tra mức phạt vi phạm giao thông xe máy hoặc ô tô, xe khách, xe tải (Nghị định 168/2024, sửa đổi bởi Nghị định 238/2026). Ví dụ: vượt đèn đỏ, nồng độ cồn, không mũ bảo hiểm, không thắt dây an toàn, quá tải, quá tốc độ.',
+    parameters: { type: 'object', properties: {
+      loi: { type: 'string', description: 'Lỗi vi phạm, vài chữ chính. Ví dụ "đèn đỏ", "nồng độ cồn".' },
+      loai_xe: { type: 'string', enum: ['xe_may', 'o_to'], description: 'xe_may (mô tô, xe gắn máy) hoặc o_to (ô tô con, xe khách, xe tải). Mặc định xe_may.' },
+    }, required: ['loi'] },
   },
   {
     name: 'phi_sang_ten',
@@ -227,23 +231,34 @@ const run = {
     };
   },
   muc_phat(a) {
-    const STOP = new Set(['loi', 'phat', 'bao', 'nhieu', 'tien', 'xe', 'may', 'muc', 'bi', 'khi', 'thi', 'co', 'khong', 'la', 'gi', 'cua', 'nam', 'moi']);
+    // Ô tô khi gọi rõ loai_xe hoặc câu hỏi nói ô tô, xe khách, xe tải
+    const oto = a.loai_xe === 'o_to' || (a.loai_xe !== 'xe_may' && /\b(o ?to|xe (hoi|con|khach|tai|dau keo|container))\b/.test(foldPhat(a.loi || '')));
+    const P = oto ? { d: phatOto, href: '/muc-phat-o-to', ten: 'ô tô' } : { d: phat, href: '/muc-phat-xe-may', ten: 'xe máy' };
+    const STOP = new Set(['loi', 'phat', 'bao', 'nhieu', 'tien', 'xe', 'may', 'muc', 'bi', 'khi', 'thi', 'co', 'khong', 'la', 'gi', 'cua', 'nam', 'moi', 'o', 'to', 'oto', 'hoi']);
     // Cách gọi đời thường → chữ trong tên lỗi ("uống rượu" = nồng độ cồn, "nẹt pô" = rú ga)
-    const SYN = { ruou: 'nong do con', bia: 'nong do con', say: 'nong do con', nhau: 'nong do con', con: 'nong do con', mu: 'mu bao hiem', non: 'mu bao hiem', bang: 'bang lai', gplx: 'bang lai', dien: 'dien thoai', toc: 'toc do' };
+    const SYN = { ruou: 'nong do con', bia: 'nong do con', say: 'nong do con', nhau: 'nong do con', con: 'nong do con', mu: 'mu bao hiem', non: 'mu bao hiem', bang: 'bang lai', gplx: 'bang lai', dien: 'dien thoai', toc: 'toc do', day: 'day an toan' };
     const raw = foldPhat(a.loi || '').replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter((w) => w && !STOP.has(w));
     const words = [...new Set(raw.flatMap((w) => (SYN[w] ? SYN[w].split(' ') : [w])))];
-    if (!words.length) return { error: 'Cần tên lỗi vi phạm, ví dụ "vượt đèn đỏ".', links: [{ href: '/muc-phat-xe-may', label: 'Tra mức phạt' }] };
+    if (!words.length) return { error: 'Cần tên lỗi vi phạm, ví dụ "vượt đèn đỏ".', links: [{ href: P.href, label: 'Tra mức phạt' }] };
     // Khớp nguyên chữ; cần ít nhất nửa số chữ người dùng gõ ("bay trên trời" không ra lỗi nào)
     const need = Math.max(1, Math.ceil(words.length / 2));
-    const scored = phat.items.map((i) => { const have = new Set(foldPhat(i.name).replace(/[^a-z0-9 ]/g, ' ').split(/\s+/)); return { i, n: words.filter((w) => have.has(w)).length }; })
-      .filter((x) => x.n >= need).sort((x, y) => y.n - x.n);
-    const best = scored.filter((x) => x.n === scored[0]?.n).slice(0, 4);
-    if (!best.length) return { error: `Không thấy lỗi "${a.loi}" trong bảng mức phạt xe máy của web.`, links: [{ href: '/muc-phat-xe-may', label: 'Tra mức phạt' }] };
-    const data = { van_ban: `${phat.decree.name}${phat.amend ? `, sửa đổi bởi ${phat.amend.name}` : ''}`, cac_loi: best.map(({ i }) => ({ loi: i.name, muc_phat: phatMoney(i), can_cu: i.ref })) };
+    // Cộng thêm khi tên lỗi có đúng cụm chữ đã gõ ("vượt đèn đỏ") hoặc khung % chứa số % đã gõ ("quá tải 60%")
+    const phrase = raw.join(' ');
+    const pct = Number(foldPhat(a.loi || '').match(/(\d+)\s*%/)?.[1]);
+    const inPct = (name) => [...name.matchAll(/tren (\d+)%(?: den (\d+)%)?/g)].some(([, lo, hi]) => pct > Number(lo) && (!hi || pct <= Number(hi)));
+    const scored = P.d.items.map((i) => {
+      const f = foldPhat(i.name).replace(/[^a-z0-9% ]/g, ' ').replace(/\s+/g, ' ');
+      const have = new Set(f.split(' '));
+      const n = words.filter((w) => have.has(w)).length;
+      return { i, n, s: n + (raw.length > 1 && f.includes(phrase) ? raw.length : 0) + (pct && inPct(f) ? 2 : 0) };
+    }).filter((x) => x.n >= need).sort((x, y) => y.s - x.s);
+    const best = scored.filter((x) => x.s === scored[0]?.s).slice(0, 4);
+    if (!best.length) return { error: `Không thấy lỗi "${a.loi}" trong bảng mức phạt ${P.ten} của web.`, links: [{ href: P.href, label: 'Tra mức phạt' }] };
+    const data = { loai_xe: P.ten, van_ban: `${P.d.decree.name}${P.d.amend ? `, sửa đổi bởi ${P.d.amend.name}` : ''}`, cac_loi: best.map(({ i }) => ({ loi: i.name, muc_phat: phatMoney(i), ...(i.points ? { tru_diem: `${i.points} điểm` } : {}), ...(i.ban ? { tuoc_bang: i.ban } : {}), ...(i.extra ? { phat_them: i.extra } : {}), can_cu: i.ref })) };
     return {
       data,
       summary: `${data.cac_loi.map((l) => `${l.loi}: ${l.muc_phat} (${l.can_cu})`).join('; ')}. Theo ${data.van_ban}.`,
-      links: [{ href: '/muc-phat-xe-may', label: 'Bảng mức phạt xe máy' }],
+      links: [{ href: P.href, label: `Bảng mức phạt ${P.ten}` }],
     };
   },
   phi_sang_ten(a) {

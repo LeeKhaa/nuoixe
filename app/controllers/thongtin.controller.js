@@ -13,6 +13,7 @@ import dien from '../../data/dien.json' with { type: 'json' };
 import xeDienData from '../../data/xe-dien.json' with { type: 'json' };
 import sangTenRules from '../../data/phi-sang-ten.json' with { type: 'json' };
 import phat from '../../data/phat-xe-may.json' with { type: 'json' };
+import phatOto from '../../data/phat-o-to.json' with { type: 'json' };
 import { formatVND, formatSo } from '../models/so.js';
 import { meta, formatDate } from './shared.js';
 
@@ -178,25 +179,69 @@ export function sangTen() {
   };
 }
 
-// ---------- Mức phạt xe máy ----------
-export function mucPhat() {
-  const groups = Object.fromEntries(phat.groups.map((g) => [g.id, g.label]));
-  const doc = (d) => ({ ...d, date: formatDate(d.effective) });
+// ---------- Mức phạt xe máy, ô tô ----------
+// Hai trang chung một khung; nút chuyển Xe máy | Ô tô ở đầu trang. Ô tô có thêm lọc loại xe.
+export const PHAT = {
+  'xe-may': { path: '/muc-phat-xe-may', label: 'Xe máy', data: phat },
+  'o-to': { path: '/muc-phat-o-to', label: 'Ô tô', data: phatOto },
+};
+const XE = [{ v: '', label: 'Mọi loại xe' }, { v: 'con', label: 'Xe con' }, { v: 'khach', label: 'Xe khách' }, { v: 'tai', label: 'Xe tải' }];
+
+function phatPage(kind, text) {
+  const { path, data: d } = PHAT[kind];
+  const groups = Object.fromEntries(d.groups.map((g) => [g.id, g.label]));
+  const doc = (x) => ({ ...x, date: formatDate(x.effective) });
   return {
     view: 'pages/muc-phat',
     data: {
-      ...meta({
-        title: `Mức phạt lỗi xe máy ${site.year}: vượt đèn đỏ, nồng độ cồn, mũ bảo hiểm`,
-        description: `${phat.items.length} lỗi xe máy thường gặp: mức phạt tiền, trừ điểm bằng lái, tước bằng theo Nghị định 168/2024/NĐ-CP (đã gồm sửa đổi của Nghị định 238/2026). Mỗi lỗi ghi rõ điều khoản.`,
-        path: '/muc-phat-xe-may',
-        current: '/muc-phat-xe-may',
-        crumbs: [{ name: 'Mức phạt xe máy', path: '/muc-phat-xe-may' }],
-      }),
-      groups: phat.groups,
-      count: phat.items.length,
-      items: phat.items.map((i) => ({ ...i, money: money(i), groupLabel: groups[i.group] })),
-      decree: doc(phat.decree), amend: doc(phat.amend), updated: formatDate(phat.updated),
-      clientJson: json({ items: phat.items }),
+      ...meta({ ...text.meta, path, current: PHAT['xe-may'].path, crumbs: [{ name: text.crumb, path }] }), // mục "Mức phạt" trên menu sáng ở cả 2 trang
+      ...text.page,
+      tabs: Object.entries(PHAT).map(([k, t]) => ({ href: t.path, label: t.label, on: k === kind })),
+      xe: kind === 'o-to' ? XE : null,
+      groups: d.groups,
+      count: d.items.length,
+      items: d.items.map((i) => ({ ...i, money: money(i), groupLabel: groups[i.group], from: i.from ? formatDate(i.from) : '' })),
+      decree: doc(d.decree), amend: doc(d.amend), updated: formatDate(d.updated),
+      clientJson: json({ items: d.items.map(({ group, name, xe }) => ({ group, name, xe })) }),
     },
   };
+}
+
+export function mucPhat() {
+  return phatPage('xe-may', {
+    crumb: 'Mức phạt xe máy',
+    meta: {
+      title: `Mức phạt lỗi xe máy ${site.year}: vượt đèn đỏ, nồng độ cồn, mũ bảo hiểm`,
+      description: `${phat.items.length} lỗi xe máy thường gặp: mức phạt tiền, trừ điểm bằng lái, tước bằng theo Nghị định 168/2024/NĐ-CP (đã gồm sửa đổi của Nghị định 238/2026). Mỗi lỗi ghi rõ điều khoản.`,
+    },
+    page: {
+      h1: `Mức phạt lỗi xe máy ${site.year}`,
+      lead: `Theo ${phat.decree.name}, đã gồm sửa đổi của ${phat.amend.name} (từ ${formatDate(phat.amend.effective)}, không đổi số tiền phạt xe máy). Mỗi lỗi ghi rõ điều khoản để bạn đối chiếu.`,
+      placeholder: 'Tìm lỗi: đèn đỏ, nồng độ cồn, mũ bảo hiểm…',
+      countLabel: 'lỗi xe máy thường gặp', countSub: 'xe mô tô, xe gắn máy',
+      scope: 'Trang chỉ gồm lỗi thường gặp khi đi xe máy cá nhân, không gồm lỗi riêng của xe kinh doanh vận tải.',
+      emptyHint: '"tốc độ", "cồn", "biển số"',
+      links: [{ href: '/kiem-dinh-khi-thai', label: 'Xe máy có phải kiểm định khí thải không' }, { href: '/gia-lan-banh', label: 'Giá lăn bánh xe mới' }],
+    },
+  });
+}
+
+export function mucPhatOto() {
+  const d = phatOto;
+  return phatPage('o-to', {
+    crumb: 'Mức phạt ô tô',
+    meta: {
+      title: `Mức phạt lỗi ô tô ${site.year}: đủ ${d.items.length} lỗi theo NĐ 168, sửa đổi NĐ 238`,
+      description: `Đủ ${d.items.length} lỗi của người lái ô tô, xe khách, xe tải: mức phạt tiền, trừ điểm bằng lái, tước bằng theo Nghị định 168/2024/NĐ-CP, đã cập nhật sửa đổi của Nghị định 238/2026 (từ 15/8/2026). Mỗi lỗi ghi rõ điểm, khoản, điều.`,
+    },
+    page: {
+      h1: `Mức phạt lỗi ô tô ${site.year}`,
+      lead: `Đủ các lỗi của người lái ô tô trong ${d.decree.name}, đã cập nhật sửa đổi của ${d.amend.name} (từ ${formatDate(d.amend.effective)}). Lỗi được sửa có nhãn "Sửa theo NĐ 238". Mỗi lỗi ghi rõ điều khoản để bạn đối chiếu.`,
+      placeholder: 'Tìm lỗi: đèn đỏ, cồn, dây an toàn…',
+      countLabel: 'lỗi ô tô', countSub: 'ô tô con, xe khách, xe tải',
+      scope: 'Gồm lỗi của người lái ô tô (quy tắc giao thông, điều kiện xe, giấy tờ, xe khách, xe tải, quá tải, quá khổ). Không gồm lỗi riêng của chủ xe, doanh nghiệp vận tải, xe máy chuyên dùng.',
+      emptyHint: '"tốc độ", "cồn", "dây an toàn"',
+      links: [{ href: '/thi-bang-lai-o-to', label: 'Thi thử bằng lái ô tô' }, { href: '/le-phi-thi-bang-lai', label: 'Lệ phí thi, cấp bằng lái' }],
+    },
+  });
 }

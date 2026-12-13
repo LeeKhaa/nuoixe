@@ -15,6 +15,7 @@ export const TOOLS = {
   '/xe-dien-hay-xe-xang': { title: 'Xe điện hay xe xăng', desc: 'So tiền sạc với tiền xăng mỗi tháng' },
   '/phi-sang-ten-xe': { title: 'Phí sang tên xe máy', desc: 'Lệ phí trước bạ và đăng ký khi mua xe cũ' },
   '/muc-phat-xe-may': { title: 'Mức phạt lỗi xe máy', desc: 'Tra mức phạt và trừ điểm bằng lái' },
+  '/muc-phat-o-to': { title: 'Mức phạt lỗi ô tô', desc: 'Đủ lỗi ô tô, xe khách, xe tải theo NĐ 168, NĐ 238' },
   '/kiem-dinh-khi-thai': { title: 'Kiểm định khí thải xe máy', desc: 'Ngày bắt đầu và hạn theo năm sản xuất' },
   '/thi-bang-lai-xe-may': { title: 'Thi thử bằng lái xe máy', desc: 'Đề ngẫu nhiên như thi thật, có đáp án' },
   '/le-phi-thi-bang-lai': { title: 'Lệ phí thi bằng lái', desc: 'Phí sát hạch và cấp bằng xe máy, ô tô' },

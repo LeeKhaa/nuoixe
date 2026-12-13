@@ -255,6 +255,7 @@ export const AI_LINKS = {
   '/xe-dien-hay-xe-xang': 'so xe điện và xe xăng',
   '/phi-sang-ten-xe': 'phí sang tên xe máy',
   '/muc-phat-xe-may': 'mức phạt vi phạm giao thông xe máy',
+  '/muc-phat-o-to': 'mức phạt vi phạm giao thông ô tô',
   '/kiem-dinh-khi-thai': 'kiểm định khí thải xe máy',
   '/thi-bang-lai-xe-may': 'ôn thi bằng lái xe máy',
   '/chon-xe-may': 'cẩm nang chọn xe máy (trang trụ cột của bài chọn xe)',

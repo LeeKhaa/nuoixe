@@ -8,6 +8,7 @@ export const TABLES = {
   'phi-sang-ten': { path: 'data/phi-sang-ten.json', title: 'Phí sang tên xe máy cũ', page: '/phi-sang-ten-xe' },
   'le-phi-thi-bang-lai': { path: 'data/le-phi-thi-bang-lai.json', title: 'Lệ phí thi, cấp bằng lái', page: '/le-phi-thi-bang-lai' },
   'phat-xe-may': { path: 'data/phat-xe-may.json', title: 'Mức phạt lỗi xe máy', page: '/muc-phat-xe-may' },
+  'phat-o-to': { path: 'data/phat-o-to.json', title: 'Mức phạt lỗi ô tô', page: '/muc-phat-o-to' },
   dien: { path: 'data/dien.json', title: 'Giá điện sinh hoạt (tính tiền sạc xe điện)', page: '' },
   'xe-dien': { path: 'data/xe-dien.json', title: 'Xe máy điện: điện tiêu thụ, giá', page: '' },
 };

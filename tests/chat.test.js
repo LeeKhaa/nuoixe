@@ -207,6 +207,13 @@ test('công cụ mới: tìm xe theo ngân sách, lăn bánh, mức phạt, sang
   assert.equal(l.links[0].href, '/gia-lan-banh/vision');
   assert.match(execute('muc_phat', { loi: 'vượt đèn đỏ' }).summary, /Vượt đèn đỏ.*triệu/);
   assert.ok(execute('muc_phat', { loi: 'bay trên trời' }).error);
+  // Ô tô: gọi rõ loại xe hoặc câu hỏi nói ô tô, xe tải
+  assert.match(execute('muc_phat', { loi: 'ô tô vượt đèn đỏ' }).summary, /^Không chấp hành hiệu lệnh của đèn tín hiệu.*18–20 triệu \(điểm b khoản 9 Điều 6\)/);
+  assert.match(execute('muc_phat', { loi: 'không thắt dây an toàn', loai_xe: 'o_to' }).summary, /Người lái không thắt dây an toàn.*800\.000 đ–1 triệu/);
+  const tai = execute('muc_phat', { loi: 'xe tải chở quá tải 60%' });
+  assert.equal(tai.data.cac_loi[0].can_cu, 'điểm a khoản 6 Điều 21');
+  assert.equal(tai.links[0].href, '/muc-phat-o-to');
+  assert.equal(execute('muc_phat', { loi: 'vượt đèn đỏ' }).links[0].href, '/muc-phat-xe-may');
   assert.match(execute('phi_sang_ten', { gia_xe_moi: 40000000, so_nam_da_dung: 2 }).data.le_phi_truoc_ba, /^280\.000\s?đ$/);
   assert.match(execute('kiem_dinh_khi_thai', { noi: 'tp-hcm', nam_san_xuat: 2012 }).summary, /Mức 2/);
   const tc = execute('tra_cuu_xe', { xe: 'air blade' });
