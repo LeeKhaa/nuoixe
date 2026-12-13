@@ -49,7 +49,7 @@ Theo {{phat.nghi-dinh}}, đã gồm sửa đổi của {{phat.sua-doi}}:
 
 [[phat]]
 
-Tra đủ các lỗi, có ô tìm nhanh và điều khoản từng lỗi ở [mức phạt lỗi xe máy](/muc-phat-xe-may).
+Tra đủ các lỗi, có ô tìm nhanh và điều khoản từng lỗi ở [mức phạt lỗi xe máy](/muc-phat-xe-may). Gắn điện thoại trên giá đỡ để xem bản đồ khác gì cầm máy khi lái, xem bài [gắn điện thoại lên xe máy có bị phạt không](/blog/gan-dien-thoai-len-xe-may-co-bi-phat-khong).
 
 ## Mua bán xe cũ: sang tên trong 30 ngày
 
