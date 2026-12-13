@@ -1,8 +1,8 @@
 ---
 title: "Xe côn tay nào tiết kiệm xăng nhất? Bảng số hãng 2026"
 description: "Xe côn tay nào tiết kiệm xăng nhất? Bảng mức ăn xăng hãng công bố của MT-15, XS155R, Exciter, Winner R, R15, CBR150R kèm tiền xăng mỗi tháng."
-date: 2026-12-13T16:40
-draft: true
+date: 2026-12-13T16:21
+reviewed: 2026-12-13
 keyword: "xe côn tay nào tiết kiệm xăng nhất"
 category: chon-xe
 tool: /so-sanh-xe
