@@ -109,13 +109,13 @@ Cách nhớ: cái gì "mới đặt ra cho tình huống lúc này" thì có hi�
 
 Dưới đây là cách chia {{sl.gplx-a1-bien-bao}} biển báo ra học dần, mỗi buổi khoảng nửa giờ, phù hợp với người đi làm hoặc sinh viên ôn buổi tối:
 
-1. **Buổi 1: năm nhóm biển.** Học bảng ở mẹo 1, rồi làm lướt chương Biển báo trong mục [ôn thi bằng lái xe máy](/thi-bang-lai-xe-may), chỉ cần gọi đúng tên nhóm của từng biển, chưa cần nhớ đáp án.
+1. **Buổi 1: năm nhóm biển.** Học bảng ở mẹo 1, rồi làm lướt [chương biển báo thi A1, A](/thi-bang-lai-xe-may/bien-bao), chỉ cần gọi đúng tên nhóm của từng biển, chưa cần nhớ đáp án.
 2. **Buổi 2: biển cấm.** Nhóm này có nhiều dạng câu: cấm loại xe, cấm rẽ, cấm quay đầu, cấm đỗ, tốc độ. Chú ý câu hỏi ngược "biển nào **được** rẽ trái", "biển nào xe mô tô **được** đi vào".
 3. **Buổi 3: biển nguy hiểm.** Giao nhau, đường sắt, đường hẹp, trẻ em, dốc, đường hầm. Học theo cặp ở mẹo 3.
 4. **Buổi 4: hiệu lệnh, chỉ dẫn và biển "hết".** Ôn quy luật vạch chéo và biển STOP.
 5. **Buổi 5: thi thử.** Làm vài đề thi thử có tính giờ, ghi lại những câu biển báo làm sai và ôn lại đúng những câu đó, không ôn lại cả chương.
 
-Mục thi bằng lái của site có trang riêng cho từng câu, kèm giải thích và phần mẹo nhớ đã kiểm khớp với đáp án gốc, nên khi sai câu nào bạn mở đúng câu đó để đọc lại. Khi đã sẵn sàng đi thi, xem trước [lệ phí thi bằng lái xe máy](/le-phi-thi-bang-lai) để chuẩn bị đủ tiền.
+Mục thi bằng lái của site có trang riêng cho từng câu, kèm giải thích và phần [mẹo nhớ thi bằng lái A1](/thi-bang-lai-xe-may/meo-nho) đã kiểm khớp với đáp án gốc, nên khi sai câu nào bạn mở đúng câu đó để đọc lại. Khi đã sẵn sàng đi thi, xem trước [lệ phí thi bằng lái xe máy](/le-phi-thi-bang-lai) để chuẩn bị đủ tiền.
 
 ## Học biển báo xong rồi, nên làm gì tiếp?
 
