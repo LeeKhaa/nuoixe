@@ -1,5 +1,5 @@
 {
-  "hash": "b539bcc099a4",
+  "hash": "ed6aaad93545",
   "cover": "cover.jpg",
   "items": [
     {
@@ -12,11 +12,6 @@
         1200
       ],
       "commons": "File:Detailed view of a motorcycle dashboard and handlebar with a smartphone mount.jpg",
-      "query": "smartphone motorcycle mount",
-      "chon": 1,
-      "ungVien": [
-        "File:Detailed view of a motorcycle dashboard and handlebar with a smartphone mount.jpg"
-      ],
       "moTa": "Close up of a motorcycle dashboard with a round display and smartphone holder mounted on the handlebar. Sunlight filters through leaves, creating a vibrant outdoor scene.",
       "credit": "Ảnh: Shixart1985 · CC BY 2.0 · Wikimedia Commons",
       "artist": "Shixart1985",
@@ -32,19 +27,12 @@
         800,
         1200
       ],
-      "commons": "File:Kim Ma motorbike traffic HN.jpg",
-      "query": "Hanoi motorbike traffic",
-      "chon": 1,
-      "ungVien": [
-        "File:Kim Ma motorbike traffic HN.jpg",
-        "File:Hanoi Traffic (174818911).jpeg",
-        "File:Roundabout at Nguyen Hue - Le Loi intersection, Saigon.jpg"
-      ],
-      "moTa": "Motorbike traffic on Nguyen Chi Thanh St., in front of the Daewoo Hotel, Hanoi, during the \"1000 Years of Thang Long\" celebration, October 2010.",
-      "credit": "Ảnh: Dragfyre · CC BY-SA 3.0 · Wikimedia Commons",
-      "artist": "Dragfyre",
-      "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Kim_Ma_motorbike_traffic_HN.jpg"
+      "commons": "File:Hanoi Traffic (174818911).jpeg",
+      "moTa": "Taken on a car in Hanoi, leaving for Halong Bay. It is crazy how many motorbikes are on the roads.",
+      "credit": "Ảnh: Benjamin Arnold · CC BY 3.0 · Wikimedia Commons",
+      "artist": "Benjamin Arnold",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hanoi_Traffic_(174818911).jpeg"
     }
   ]
 }
