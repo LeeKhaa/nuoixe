@@ -1,52 +1,47 @@
 {
  "note": "Gợi ý tìm kiếm Google (hl=vi, gl=vn) cho các từ khóa gốc về xe máy, xếp theo điểm phổ biến; và xu hướng tìm kiếm Google Trends VN liên quan xe. Tạo bởi scripts/tu-khoa-hot.js.",
- "updated": "2026-12-12",
- "xuHuong": [
-  {
-   "q": "xe",
-   "traffic": "1000+"
-  }
- ],
+ "updated": "2026-12-13",
+ "xuHuong": [],
  "xuHuongTatCa": [
   {
-   "q": "nữ diễn viên",
+   "q": "trường học",
+   "traffic": "200+"
+  },
+  {
+   "q": "hành khách",
+   "traffic": "200+"
+  },
+  {
+   "q": "triều tiên",
+   "traffic": "200+"
+  },
+  {
+   "q": "cá sấu",
+   "traffic": "200+"
+  },
+  {
+   "q": "ws wanderers đấu với wellington",
+   "traffic": "200+"
+  },
+  {
+   "q": "bitcoin",
+   "traffic": "200+"
+  },
+  {
+   "q": "xin chào thứ bảy",
+   "traffic": "200+"
+  },
+  {
+   "q": "luật sư",
    "traffic": "100+"
   },
   {
-   "q": "xe",
-   "traffic": "1000+"
-  },
-  {
-   "q": "lich thi dau bong da",
-   "traffic": "200+"
-  },
-  {
-   "q": "đồng nai đấu với ninh bình",
-   "traffic": "5000+"
-  },
-  {
-   "q": "hồng lĩnh hà tĩnh đấu với đà nẵng",
-   "traffic": "2000+"
-  },
-  {
-   "q": "hải phòng đấu với bắc ninh",
-   "traffic": "1000+"
-  },
-  {
-   "q": "diễn viên",
-   "traffic": "200+"
-  },
-  {
-   "q": "sxmt",
-   "traffic": "50000+"
-  },
-  {
-   "q": "serbia",
+   "q": "atacama",
    "traffic": "500+"
   },
   {
-   "q": "doanh nghiệp",
-   "traffic": "200+"
+   "q": "remix",
+   "traffic": "100+"
   }
  ],
  "goiY": [
@@ -71,10 +66,6 @@
    "diem": 19
   },
   {
-   "q": "honda vision 2026",
-   "diem": 19
-  },
-  {
    "q": "air blade 2026",
    "diem": 19
   },
@@ -95,6 +86,10 @@
    "diem": 19
   },
   {
+   "q": "xăng e10 giá bao nhiêu",
+   "diem": 19
+  },
+  {
    "q": "thi bằng lái a1 bao nhiêu tiền",
    "diem": 19
   },
@@ -104,6 +99,10 @@
   },
   {
    "q": "xe điện vinfast giá",
+   "diem": 18
+  },
+  {
+   "q": "honda vision 2026",
    "diem": 18
   },
   {
@@ -123,14 +122,6 @@
    "diem": 18
   },
   {
-   "q": "vario 160 giá bao nhiêu",
-   "diem": 18
-  },
-  {
-   "q": "xăng e10 giá bao nhiêu",
-   "diem": 18
-  },
-  {
    "q": "xe máy điện vinfast",
    "diem": 17
   },
@@ -139,15 +130,7 @@
    "diem": 17
   },
   {
-   "q": "honda vision 2026 giá",
-   "diem": 17
-  },
-  {
    "q": "sh mode giá",
-   "diem": 17
-  },
-  {
-   "q": "honda lead giá",
    "diem": 17
   },
   {
@@ -163,15 +146,23 @@
    "diem": 17
   },
   {
+   "q": "vario 160 giá bao nhiêu",
+   "diem": 17
+  },
+  {
    "q": "nvx 2026",
    "diem": 17
   },
   {
-   "q": "giá xăng hôm nay",
+   "q": "xăng e10 giá hôm nay",
    "diem": 17
   },
   {
    "q": "bằng lái xe máy 2026",
+   "diem": 17
+  },
+  {
+   "q": "bảo hiểm xe máy giá bao nhiêu",
    "diem": 17
   },
   {
@@ -183,6 +174,10 @@
    "diem": 16
   },
   {
+   "q": "honda lead giá",
+   "diem": 16
+  },
+  {
    "q": "xe máy cũ giá rẻ dưới 2 triệu",
    "diem": 16
   },
@@ -191,11 +186,11 @@
    "diem": 16
   },
   {
-   "q": "bảo hiểm xe máy giá bao nhiêu",
-   "diem": 16
+   "q": "xe máy điện honda",
+   "diem": 15
   },
   {
-   "q": "xe máy điện honda",
+   "q": "xe máy điện vinfast 2026",
    "diem": 15
   },
   {
@@ -208,6 +203,14 @@
   },
   {
    "q": "giá xe vision 2026",
+   "diem": 15
+  },
+  {
+   "q": "honda vision 2026 sport",
+   "diem": 15
+  },
+  {
+   "q": "honda vision giá",
    "diem": 15
   },
   {
@@ -247,11 +250,11 @@
    "diem": 15
   },
   {
-   "q": "xe máy điện vinfast có nên mua",
-   "diem": 14
+   "q": "bảo hiểm xe máy bao nhiêu tiền",
+   "diem": 15
   },
   {
-   "q": "honda vision giá",
+   "q": "xe máy điện vinfast có nên mua",
    "diem": 14
   },
   {
@@ -267,6 +270,10 @@
    "diem": 14
   },
   {
+   "q": "wave alpha 2026 giá bao nhiêu",
+   "diem": 14
+  },
+  {
    "q": "thay nhớt xe máy bao nhiêu tiền",
    "diem": 14
   },
@@ -279,10 +286,6 @@
    "diem": 14
   },
   {
-   "q": "bảo hiểm xe máy bao nhiêu tiền",
-   "diem": 14
-  },
-  {
    "q": "mua xe máy có nên xem ngày không",
    "diem": 13
   },
@@ -291,19 +294,11 @@
    "diem": 13
   },
   {
-   "q": "honda vision 2026 sport",
-   "diem": 13
-  },
-  {
    "q": "air blade 2026 giá bao nhiêu tiền",
    "diem": 13
   },
   {
    "q": "yamaha janus 2026 khi nào ra mắt",
-   "diem": 13
-  },
-  {
-   "q": "wave alpha 2026 giá bao nhiêu",
    "diem": 13
   },
   {
@@ -335,14 +330,6 @@
    "diem": 13
   },
   {
-   "q": "xe máy điện yadea",
-   "diem": 12
-  },
-  {
-   "q": "xe máy cũ",
-   "diem": 12
-  },
-  {
    "q": "xe máy điện có nên rửa không",
    "diem": 12
   },
@@ -356,10 +343,6 @@
   },
   {
    "q": "xe điện vinfast 2026",
-   "diem": 12
-  },
-  {
-   "q": "sh mode giá bao nhiêu",
    "diem": 12
   },
   {
@@ -391,7 +374,15 @@
    "diem": 11
   },
   {
-   "q": "sh mode bao nhiêu cc",
+   "q": "honda sh 2026",
+   "diem": 11
+  },
+  {
+   "q": "sh mode giá 2026",
+   "diem": 11
+  },
+  {
+   "q": "sh mode giá bao nhiêu",
    "diem": 11
   },
   {
@@ -399,7 +390,15 @@
    "diem": 11
   },
   {
+   "q": "wave alpha giá bao nhiêu",
+   "diem": 11
+  },
+  {
    "q": "vario 160 giá",
+   "diem": 11
+  },
+  {
+   "q": "xe máy cũ giá rẻ dưới 3 triệu",
    "diem": 11
   },
   {
@@ -409,6 +408,10 @@
   {
    "q": "mức phạt xe máy 2026",
    "diem": 11
+  },
+  {
+   "q": "xe máy điện yadea",
+   "diem": 10
   },
   {
    "q": "xe máy nào đạt chuẩn euro 4",
@@ -619,6 +622,10 @@
    "diem": 10
   },
   {
+   "q": "honda vision giá bao nhiêu",
+   "diem": 10
+  },
+  {
    "q": "honda vision nước nào sản xuất",
    "diem": 10
   },
@@ -667,10 +674,6 @@
    "diem": 10
   },
   {
-   "q": "honda sh 2026",
-   "diem": 10
-  },
-  {
    "q": "honda sh giá bao nhiêu",
    "diem": 10
   },
@@ -680,6 +683,10 @@
   },
   {
    "q": "sh mode nào có abs",
+   "diem": 10
+  },
+  {
+   "q": "sh mode bao nhiêu cc",
    "diem": 10
   },
   {
@@ -795,10 +802,6 @@
    "diem": 10
   },
   {
-   "q": "wave alpha giá bao nhiêu",
-   "diem": 10
-  },
-  {
    "q": "future 125",
    "diem": 10
   },
@@ -911,7 +914,7 @@
    "diem": 10
   },
   {
-   "q": "xe máy cũ giá 1 triệu",
+   "q": "xe máy cũ",
    "diem": 10
   },
   {
@@ -992,6 +995,10 @@
   },
   {
    "q": "xăng e10 hay e5 tốt hơn",
+   "diem": 10
+  },
+  {
+   "q": "giá xăng dầu hôm nay",
    "diem": 10
   },
   {
@@ -1283,7 +1290,7 @@
    "diem": 9
   },
   {
-   "q": "giá xe máy điện vinfast mới nhất",
+   "q": "giá xe máy điện",
    "diem": 9
   },
   {
@@ -1455,6 +1462,10 @@
    "diem": 9
   },
   {
+   "q": "honda vision 2027",
+   "diem": 9
+  },
+  {
    "q": "honda vision 2026 khi nào ra mắt",
    "diem": 9
   },
@@ -1464,10 +1475,6 @@
   },
   {
    "q": "vision honda hay yamaha",
-   "diem": 9
-  },
-  {
-   "q": "honda vision giá bao nhiêu",
    "diem": 9
   },
   {
@@ -1627,7 +1634,7 @@
    "diem": 9
   },
   {
-   "q": "wave alpha mới",
+   "q": "wave alpha 110cc",
    "diem": 9
   },
   {
@@ -1815,10 +1822,6 @@
    "diem": 9
   },
   {
-   "q": "xăng e10 hôm nay",
-   "diem": 9
-  },
-  {
    "q": "xăng e10 khi nào bán",
    "diem": 9
   },
@@ -1839,11 +1842,7 @@
    "diem": 9
   },
   {
-   "q": "xăng e10 giá bao nhiêu hôm nay",
-   "diem": 9
-  },
-  {
-   "q": "giá xăng dầu hôm nay",
+   "q": "giá xăng",
    "diem": 9
   },
   {
@@ -1851,7 +1850,7 @@
    "diem": 9
   },
   {
-   "q": "giá xăng bao nhiêu tiền",
+   "q": "giá xăng bao nhiêu",
    "diem": 9
   },
   {
@@ -2055,6 +2054,10 @@
    "diem": 9
   },
   {
+   "q": "xe máy điện vinfast mới nhất",
+   "diem": 8
+  },
+  {
    "q": "xe máy nào cốp rộng nhất",
    "diem": 8
   },
@@ -2103,7 +2106,7 @@
    "diem": 8
   },
   {
-   "q": "giá xe máy điện",
+   "q": "giá xe máy honda hôm nay",
    "diem": 8
   },
   {
@@ -2127,7 +2130,7 @@
    "diem": 8
   },
   {
-   "q": "xe tay ga yamaha",
+   "q": "xe tay ga honda",
    "diem": 8
   },
   {
@@ -2279,6 +2282,10 @@
    "diem": 8
   },
   {
+   "q": "honda vision 2026 bản đặc biệt",
+   "diem": 8
+  },
+  {
    "q": "nên mua honda vision hay yamaha janus",
    "diem": 8
   },
@@ -2311,7 +2318,7 @@
    "diem": 8
   },
   {
-   "q": "honda sh150i",
+   "q": "honda sh mode",
    "diem": 8
   },
   {
@@ -2348,10 +2355,6 @@
   },
   {
    "q": "sh mode hay ab",
-   "diem": 8
-  },
-  {
-   "q": "sh mode giá 2025",
    "diem": 8
   },
   {
@@ -2440,14 +2443,6 @@
   },
   {
    "q": "yamaha janus 2026 bản giới hạn",
-   "diem": 8
-  },
-  {
-   "q": "yamaha janus giá 2025",
-   "diem": 8
-  },
-  {
-   "q": "yamaha grande 2025 khi nào ra mắt",
    "diem": 8
   }
  ]
