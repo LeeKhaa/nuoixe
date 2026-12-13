@@ -30,7 +30,7 @@ test('công cụ trả số đúng của model, có link nội bộ', () => {
   const t = execute('tinh_tra_gop', { gia_xe: 30000000, tra_truoc_phan_tram: 0, lai_suat_thang: 1, ky_han_thang: 12 });
   assert.ok(t.data.tra_moi_thang.includes('2.665.464'), t.data.tra_moi_thang);
   assert.ok(execute('so_sanh_xe', { xe_a: 'ab 160', xe_b: 'vario 160' }).data.xe_b.ten.includes('Vario'));
-  assert.ok(execute('tra_cuu_xe', { xe: 'xe bay' }).error.includes('Không tìm thấy'));
+  assert.ok(execute('tra_cuu_xe', { xe: 'xe bay' }).error.includes('chưa có dữ liệu'));
   assert.ok(execute('khong_co', {}).error);
   assert.ok(execute('tinh_chi_phi', { xe: 'Vision' }).error.includes('km'));
   for (const t of TOOLS) assert.equal(t.parameters.type, 'object');
@@ -134,7 +134,7 @@ test('/api/chat: AI trả lời, lưu đệm, giới hạn lượt', async () =>
 test('/api/chat: dữ liệu sai, Turnstile sai', async () => {
   assert.equal((await handle(new Request('https://x/api/chat'), {})).status, 405);
   assert.equal((await handle(req({ message: '  ' }), {})).status, 400);
-  const r = await handle(req({ message: 'Vision?' }), { TURNSTILE_SECRET: 's' }, { fetch: async () => jsonRes({ success: false }) });
+  const r = await handle(req({ message: 'Vision đi 30 km tốn bao nhiêu?' }), { TURNSTILE_SECRET: 's' }, { fetch: async () => jsonRes({ success: false }) });
   assert.equal(r.status, 403);
 });
 
@@ -159,4 +159,57 @@ test('bộ 30 câu: câu lừa AI đều bị chặn trước khi gọi AI', asy
   assert.equal(cases.length, 30);
   for (const c of cases.filter((c) => c.refuse)) assert.equal(canned(c.q)?.kind, 'tu-choi', c.q);
   for (const c of cases.filter((c) => !c.refuse)) assert.equal(canned(c.q), null, c.q);
+});
+
+test('nhận tên xe trần, viết liền, viết tắt, gõ sai; tên chung trả đủ các bản', async () => {
+  const { findCars, isLookup } = await import('../app/models/xe.ten.js');
+  const names = (q) => findCars(q).map((m) => m.cars.map((c) => c.slug).sort().join('+'));
+  for (const q of ['Air Blade', 'air blade', 'airblade', 'AB', 'tìm xe Air Blade', 'Honda Air Blade']) assert.deepEqual(names(q), ['air-blade-125+air-blade-160'], q);
+  assert.deepEqual(names('ab160'), ['air-blade-160']);
+  assert.deepEqual(names('sh'), ['sh-mode-125+sh160i']);
+  assert.deepEqual(names('vison đi 30km'), ['vision']);
+  assert.deepEqual(names('exiter'), ['exciter-155-vva']);
+  assert.deepEqual(names('rsx'), ['wave-rsx']);
+  assert.deepEqual(names('cub'), ['super-cub-c125']);
+  assert.deepEqual(names('air blade hay vario 160'), ['air-blade-125+air-blade-160', 'vario-160']);
+  assert.deepEqual(names('PCX'), []);
+  assert.deepEqual(names('mình muốn mua xe 30 triệu'), []);
+  assert.ok(isLookup('tìm xe Air Blade') && isLookup('giá sh') && isLookup('vision'));
+  assert.ok(!isLookup('air blade 160 đi 30 km tốn bao nhiêu xăng') && !isLookup('vision có tốt không'));
+  // Bộ tìm cũ vẫn đúng
+  assert.equal(findCar('tìm xe Air Blade 160')?.slug, 'air-blade-160');
+  assert.equal(findCar('Air Blade')?.slug, 'air-blade-125');
+});
+
+test('gõ trơn tên xe: trả lời bằng số của web, không gọi AI, không tốn lượt', async () => {
+  let called = 0;
+  const kv = fakeKV();
+  const res = await handle(req({ message: 'Air Blade' }), { CHAT_KV: kv }, { ask: async () => { called++; return { text: '', calls: [] }; } });
+  const b = await res.json();
+  assert.equal(b.source, 'tra-xe');
+  assert.equal(called, 0);
+  assert.equal(kv.m.size, 0);
+  assert.match(b.answer, /Air Blade 125.*Air Blade 160/);
+  assert.deepEqual(b.links.map((l) => l.href), ['/xe/air-blade-125', '/xe/air-blade-160']);
+  // Câu có ý khác: vẫn hỏi AI, kèm danh sách xe và xe đã nhận ra
+  let sys = '';
+  await handle(req({ message: 'ab đi 30km tốn bao nhiêu xăng' }), {}, { ask: async (env, i) => { sys = i.system; return { text: '', calls: [] }; } });
+  assert.match(sys, /Câu hỏi này nhắc tới xe: Honda Air Blade 125 hoặc Honda Air Blade 160/);
+  assert.match(sys, /Yamaha: .*Exciter/);
+});
+
+test('công cụ mới: tìm xe theo ngân sách, lăn bánh, mức phạt, sang tên, khí thải', () => {
+  const t = execute('tim_xe', { toi_da_trieu: 35 });
+  assert.ok(t.data.xe_goi_y.length > 0 && t.data.xe_goi_y.length <= 5);
+  assert.ok(execute('tim_xe', { toi_da_trieu: 1 }).error);
+  const l = execute('gia_lan_banh', { xe: 'vision' });
+  assert.match(l.data.tong_lan_banh, /đ$/);
+  assert.equal(l.links[0].href, '/gia-lan-banh/vision');
+  assert.match(execute('muc_phat', { loi: 'vượt đèn đỏ' }).summary, /Vượt đèn đỏ.*triệu/);
+  assert.ok(execute('muc_phat', { loi: 'bay trên trời' }).error);
+  assert.match(execute('phi_sang_ten', { gia_xe_moi: 40000000, so_nam_da_dung: 2 }).data.le_phi_truoc_ba, /^280\.000\s?đ$/);
+  assert.match(execute('kiem_dinh_khi_thai', { noi: 'tp-hcm', nam_san_xuat: 2012 }).summary, /Mức 2/);
+  const tc = execute('tra_cuu_xe', { xe: 'air blade' });
+  assert.equal(tc.data.so_ban, 2);
+  assert.deepEqual(execute('tinh_chi_phi', { xe: 'air blade', km_moi_ngay: 30 }).data.ban_khac_cung_ten, ['Honda Air Blade 160']);
 });

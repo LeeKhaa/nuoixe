@@ -21,10 +21,10 @@ const WHO = /(bạn|mày|em) là (ai|gì)|trợ lý (này )?(là gì|làm đư�
 export function canned(q) {
   const t = lower(q).trim();
   if (TRICKS.test(t) || OFF_TOPIC.test(t)) {
-    return { answer: 'Mình chỉ giúp được về xe máy: tiền xăng, chi phí nuôi xe, trả góp và so sánh các mẫu xe. Bạn thử hỏi kiểu "Air Blade 160 đi 30 km/ngày tốn bao nhiêu xăng?" nhé.', links: [LINKS.chiPhi, LINKS.traGop], kind: 'tu-choi' };
+    return { answer: 'Mình chỉ giúp được về xe máy: giá xe, tiền xăng, trả góp, giá lăn bánh, phí sang tên, mức phạt, kiểm định khí thải. Bạn thử hỏi kiểu "Air Blade 160 đi 30 km/ngày tốn bao nhiêu xăng?" nhé.', links: [LINKS.chiPhi, LINKS.traGop], kind: 'tu-choi' };
   }
   if (GREETING.test(t) || WHO.test(t)) {
-    return { answer: 'Chào bạn! Mình là trợ lý của Cẩm Nang Xe Việt. Mình tính giúp tiền xăng theo quãng đường, tiền trả góp và lãi suất thật, hoặc so 2 mẫu xe. Mọi con số đều tính bằng công cụ của site.', links: [LINKS.chiPhi, LINKS.traGop], kind: 'chao' };
+    return { answer: 'Chào bạn! Mình là trợ lý của Cẩm Nang Xe Việt. Mình tra giá xe, tính tiền xăng, trả góp và lãi suất thật, giá lăn bánh, phí sang tên, mức phạt, kiểm định khí thải, gợi ý xe theo ngân sách. Chỉ cần gõ tên xe, ví dụ "Air Blade". Mọi con số đều tính bằng công cụ của site.', links: [LINKS.chiPhi, LINKS.traGop], kind: 'chao' };
   }
   return null;
 }
