@@ -12,7 +12,7 @@ anh:
     alt: "Điện thoại kẹp trên giá đỡ gắn ở tay lái xe máy"
     chu_thich: "Điện thoại kẹp cố định trên giá đỡ, người lái không phải cầm máy khi xe chạy"
   - commons: "File:Hanoi Traffic (174818911).jpeg"
-    alt: "Dòng xe máy trên đường phố Việt Nam"
+    alt: "Dòng xe máy và ô tô trên một con phố Hà Nội"
     chu_thich: "Cấm dùng tay cầm điện thoại áp dụng cho mọi người lái xe đang di chuyển trên đường bộ"
 summary: "Không, nếu điện thoại kẹp chắc trên giá đỡ và bạn chỉ nhìn bản đồ mà không cầm máy. Luật chỉ cấm dùng tay cầm và sử dụng điện thoại khi xe đang chạy; vi phạm bị phạt {{sl.phat-dien-thoai-xm-tu}} đến {{sl.phat-dien-thoai-xm-den}} và trừ 4 điểm bằng lái, gây tai nạn thì {{sl.phat-dien-thoai-tai-nan-tu}} đến {{sl.phat-dien-thoai-tai-nan-den}}."
 faq:
@@ -87,7 +87,7 @@ Từ năm 2025, mỗi giấy phép lái xe có **12 điểm** (Điều 58 Luật
 
 Điểm còn lại xem được trong ứng dụng VNeID. Muốn hiểu bức tranh luật lệ chung cho người đi xe máy (giấy tờ phải mang, bảo hiểm, khí thải, trừ điểm), đọc [cẩm nang luật xe máy](/luat-xe-may).
 
-![Dòng xe máy trên đường phố Việt Nam](anh-2)
+![Dòng xe máy và ô tô trên một con phố Hà Nội](anh-2)
 
 ## Gắn điện thoại lên xe máy thế nào cho an toàn?
 
