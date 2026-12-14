@@ -8,8 +8,8 @@ category: chi-phi
 tool: /chi-phi-nuoi-xe
 cars: [vision, wave-alpha-110, air-blade-160]
 anh:
-  - tim: "scooter refueling gas station"
-    alt: "Xe máy đang đổ xăng ở cây xăng"
+  - pexels: "5594382"
+    alt: "Người phụ nữ đổ xăng vào bình xăng xe tay ga"
   - ai: "a mechanic changing engine oil of a scooter in a small motorbike repair shop in Vietnam, oil draining into a pan, close-up, daylight"
     alt: "Thợ thay nhớt cho xe tay ga ở tiệm sửa xe"
     chu_thich: "Ảnh minh họa: thay nhớt định kỳ là khoản chi đều đặn"
