@@ -1,10 +1,8 @@
 // Màn Hiệu quả: số liệu Google Search Console (lượt bấm, hiển thị, CTR, vị trí) cho cả web và từng bài,
 // từ khoá sắp lên trang 1. Chỉ đọc. Chưa kết nối thì hiện các bước kết nối.
-import { api, esc, when, errorBox, meta, money, onReload } from './app.js';
+import { api, esc, errorBox, meta, money, onReload } from './app.js';
 
 const PERIODS = [7, 28, 90];
-const dm = (iso) => String(iso || '').slice(5, 10).split('-').reverse().join('/');
-const dmy = (iso) => String(iso || '').slice(0, 10).split('-').reverse().join('/');
 const pct = (x) => `${(x * 100).toLocaleString('vi-VN', { maximumFractionDigits: 1 })}%`;
 const pos = (x) => (x ? x.toLocaleString('vi-VN', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) : '—');
 const UP = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>';
@@ -43,7 +41,7 @@ export async function seoPage(main, params = new URLSearchParams(), { fresh = fa
   const days = PERIODS.includes(Number(params.get('ky'))) ? Number(params.get('ky')) : 28;
   const head = (sub) => `
   <header class="ad-head">
-    <div><h1>Hiệu quả trên Google</h1><p>${sub}</p></div>
+    <div><h1>Hiệu quả trên Google</h1>${sub ? `<p>${sub}</p>` : ''}</div>
     <div class="ad-head__actions">
       <div class="segmented ad-seg" role="radiogroup" aria-label="Khoảng thời gian">${PERIODS.map((p) => `<button class="segmented__item" type="button" role="radio" data-ky="${p}" aria-checked="${p === days}">${p} ngày</button>`).join('')}</div>
       <a class="btn btn--primary btn--sm ad-new" href="#/bai/moi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Viết bài mới</a><button class="btn btn--secondary btn--sm" type="button" data-reload>Làm mới</button>
@@ -67,9 +65,8 @@ export async function seoPage(main, params = new URLSearchParams(), { fresh = fa
     .sort((a, b) => b.clicks - a.clicks || b.impressions - a.impressions);
   const others = d.pages.filter((p) => !isPost(p.path)).slice(0, 12);
   const t = d.totals;
-  const span = `${dm(d.range.cur.startDate)}–${dmy(d.range.cur.endDate)}`;
 
-  main.innerHTML = `${head(`Số liệu Search Console ${esc(span)}, so với ${days} ngày trước đó. Giống “${days} ngày qua” trên Search Console; số 1–2 ngày gần nhất có thể còn tăng nhẹ. Lấy lúc ${esc(when(d.at))}.`)}
+  main.innerHTML = `${head('')}
   <div class="stats ad-stats">
     <div class="stat"><span class="stat__label">Lượt bấm</span><span class="stat__value">${money(t.cur.clicks)}</span><span class="stat__note">${delta(t.cur.clicks, t.prev.clicks)}</span></div>
     <div class="stat"><span class="stat__label">Lượt hiển thị</span><span class="stat__value">${money(t.cur.impressions)}</span><span class="stat__note">${delta(t.cur.impressions, t.prev.impressions)}</span></div>
