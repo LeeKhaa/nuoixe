@@ -22,6 +22,9 @@ hoi:
   - q: "Bảo hiểm xe máy bắt buộc bao nhiêu tiền?"
     a: "Bảo hiểm trách nhiệm dân sự bắt buộc cho xe máy trên 50 cc là {{phi.bao-hiem}}/năm (đã gồm VAT), khoảng {{phi.bao-hiem-thang}} mỗi tháng."
     link: /blog/chi-phi-nuoi-xe-may-1-thang
+  - q: "Xăng E10 có hại xe máy không?"
+    a: "Với hầu hết xe đang chạy thì không: Honda, Yamaha, Piaggio, SYM xác nhận đa số mẫu xe dùng được E10. Xe Yamaha chế hòa khí sản xuất trước 2017 và một số mẫu Suzuki đời cũ nên giữ xăng E5."
+    link: /blog/xang-e10-co-hai-xe-may-khong
 ---
 Nuôi xe máy tốn nhiều hay ít chủ yếu do **tiền xăng**, mà tiền xăng lại phụ thuộc hai thứ bạn biết rõ: mỗi ngày đi bao xa và xe ăn bao nhiêu xăng. Các khoản còn lại (bảo hiểm, gửi xe, nhớt, bảo dưỡng) hoặc cố định, hoặc tùy nơi ở. Trang này tách từng khoản, kèm bảng tiền xăng của các mẫu xe phổ biến và công cụ để tự tính với số của bạn.
 
