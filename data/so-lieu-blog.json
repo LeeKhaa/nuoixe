@@ -636,6 +636,62 @@
           "quote": "Giá bán lẻ đề xuất 45.800.000 VNĐ"
         }
       ]
+    },
+    {
+      "key": "e10-ethanol",
+      "value": 10,
+      "unit": "%",
+      "note": "Tỷ lệ ethanol tối đa (theo khối lượng) trong xăng E10: 8–10%; E5 là 4–7,5% (Bộ Công Thương, 85 câu hỏi về xăng E10)",
+      "checked": "2026-12-14",
+      "sources": [
+        {
+          "url": "https://cdn.haiphong.gov.vn/gov-hpg/6787/tintuc/2026/6/85-cau-hoi-va-giai-dap-thac-mac-cua-nguoi-tieu-dung-ve-xang-e10639159326694318164.pdf",
+          "quote": "với tỷ lệ phối trộn theo khối lượng E100/xăng nền lần lượt là 4-7.5% (E5) và 8-10% (E10)"
+        }
+      ]
+    },
+    {
+      "key": "e10-hao-them",
+      "value": 3,
+      "unit": "%",
+      "note": "Mức tiêu hao nhiên liệu của xăng E10 có thể nhiều hơn xăng khoáng cùng loại khoảng 2–3% (Bộ Công Thương); có thử nghiệm cho kết quả ngược lại",
+      "checked": "2026-12-14",
+      "sources": [
+        {
+          "url": "https://cdn.haiphong.gov.vn/gov-hpg/6787/tintuc/2026/6/85-cau-hoi-va-giai-dap-thac-mac-cua-nguoi-tieu-dung-ve-xang-e10639159326694318164.pdf",
+          "quote": "chênh lệch tiêu hao nhiên liệu nhiều hơn so với xăng khoáng cùng loại ở khoảng 2-3%"
+        }
+      ]
+    },
+    {
+      "key": "e10-tach-pha",
+      "value": 3,
+      "unit": "tháng",
+      "note": "Thử nghiệm để xăng E10 đến 3 tháng chưa tách pha (Bộ Công Thương)",
+      "checked": "2026-12-14",
+      "sources": [
+        {
+          "url": "https://cdn.haiphong.gov.vn/gov-hpg/6787/tintuc/2026/6/85-cau-hoi-va-giai-dap-thac-mac-cua-nguoi-tieu-dung-ve-xang-e10639159326694318164.pdf",
+          "quote": "để đến 03 tháng, xăng E10 chưa tách pha"
+        }
+      ]
+    },
+    {
+      "key": "honda-octan",
+      "value": 91,
+      "unit": "RON",
+      "note": "Honda Việt Nam khuyến cáo xe dùng nhiên liệu có chỉ số octan từ 91 trở lên, hàm lượng ethanol không vượt quá 10%",
+      "checked": "2026-12-14",
+      "sources": [
+        {
+          "url": "https://vtcnews.vn/honda-len-tieng-ve-kha-nang-tuong-thich-cua-cac-dong-o-to-xe-may-voi-xang-e10-ar1021190.html",
+          "quote": "hãng khuyến cáo các phương tiện sử dụng nhiên liệu có chỉ số Octan từ 91 trở lên"
+        },
+        {
+          "url": "https://tienphong.vn/nhieu-hang-xe-cong-bo-danh-muc-xe-tuong-thich-voi-xang-e10-post1847902.tpo",
+          "quote": "trị số octan từ 91 trở lên"
+        }
+      ]
     }
   ]
 }

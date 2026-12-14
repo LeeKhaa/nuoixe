@@ -1,0 +1,38 @@
+{
+  "hash": "5d846fcd08cc",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "commons": "File:Saigon Petro gas station in Vietnam.jpg",
+      "moTa": "Benzínová pumpa",
+      "credit": "Ảnh: thaophamxd · CC BY 3.0 · Wikimedia Commons",
+      "artist": "thaophamxd",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Saigon_Petro_gas_station_in_Vietnam.jpg"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "commons": "File:Yezdi Roadking 2 two stroke engine closeup. two-wheeler motor macro photo motorcycle Ideal Jawa. India traditional vintage Desi Indian bike. Image photographed India by Etan Doronne.jpg",
+      "moTa": "Yezdi Roadking 2 two stroke engine closeup two-wheeler motor macro photo cylinder gearbox carburetor exhaust motorcycle by Ideal Jawa Mysore. India traditional vintage Desi Indian bike. Image photographed in Kerala, India by Etan Doronne myindiaexperience.com",
+      "credit": "Ảnh: Etan Doronne · CC BY-SA 3.0 · Wikimedia Commons",
+      "artist": "Etan Doronne",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Yezdi_Roadking_2_two_stroke_engine_closeup._two-wheeler_motor_macro_photo_motorcycle_Ideal_Jawa._India_traditional_vintage_Desi_Indian_bike._Image_photographed_India_by_Etan_Doronne.jpg"
+    }
+  ]
+}
