@@ -26,6 +26,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 | 2026-12-12 | meo-hoc-bien-bao-giao-thong-thi-a1 | mẹo học biển báo giao thông thi A1 |
 | 2026-12-13 | gan-dien-thoai-len-xe-may-co-bi-phat-khong | gắn điện thoại lên xe máy có bị phạt không |
 | 2026-12-13 | xe-con-tay-nao-tiet-kiem-xang-nhat | xe côn tay nào tiết kiệm xăng nhất |
+| 2026-12-14 | xang-e10-co-hai-xe-may-khong | xăng E10 có hại xe máy không |
 
 ## Title/meta đã sửa (để đo lại sau ≥ 14 ngày)
 
@@ -45,6 +46,12 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 - **Việc dở**: …
 - **Việc cần quyết định**: …
 -->
+
+### 2026-12-14
+- **GSC** (28 ngày, gói trial không đọc được kỳ trước nên không so sánh): 84 dòng, 2 nhấp ("giá xe air blade 2026 tại hà nội" → /gia-lan-banh/air-blade-160; "đi 5km hết bao nhiêu tiền xăng" → blog cach-tinh-tien-xang-di-lam vị trí 8), khoảng 130 hiển thị. Nhiều hiển thị nhất: "biển báo giao thông camnangxe" (/thi-bang-lai-xe-may/bien-bao, 18 hiển thị, vị trí ~7,7). Blog cach-tinh-tien-xang-di-lam có 7 query "đi N km hết bao nhiêu tiền xăng" vị trí 7–11; /gia-lan-banh/sh-mode-125 vị trí 8 cho "sh mode 2026 giá bao nhiêu". Không trang nào ≥ 50 hiển thị: không có ứng viên sửa CTR, không có trang tụt. Dữ liệu chưa đủ để kết luận.
+- **Kế hoạch**: không có chủ đề thời sự nào ≥ 15 điểm trong 7 ngày qua (tin bảo hiểm TT 158/2026 đã có bài 12/12), nên chọn 2 chủ đề trong danh sách ưu tiên ke-hoach.md. (1) sáng: "xăng E10 có hại xe máy không" (ưu tiên #4) — nhu cầu 5 (goiY "xăng e10 giá bao nhiêu" 19 + hơn 15 biến thể "e10 hay e5", "có nên đổ đầy bình", "khi nào áp dụng") / thời sự 2 / thắng 4 (top là tin rời từng hãng; bài gom đủ Honda, Yamaha, Suzuki, VAMM, Bộ Công Thương vào 1 bảng + tiền xăng theo xe) / công cụ 5 (/gia-xang, /chi-phi-nuoi-xe) / không trùng 5 = 21/25. Không nhắm "xăng e10 giá bao nhiêu" vì /gia-xang đã trả lời giá. (2) chiều: "thi bằng lái A1 bao nhiêu tiền" (ưu tiên #2, `cum: thi-bang-lai`) — nhu cầu 5 (goiY 19) / thời sự 3 (đề mới từ 1/3/2027) / thắng 3 / công cụ 5 (/le-phi-thi-bang-lai, /thi-bang-lai-xe-may) / không trùng 3 = 19/25. Chú ý ăn thịt từ khóa với /le-phi-thi-bang-lai (chỉ phí sát hạch + cấp bằng): bài nhắm tổng chi phí (học phí trung tâm, khám sức khỏe, lệ phí), link sang trang lệ phí; chỉ đưa học phí khi có ≥ 2 nguồn.
+- **Kiểm ăn thịt từ khóa (seo-research, rà nhẹ)**: /gia-xang nhắm "giá xăng hôm nay"/"xăng e10 giá bao nhiêu"; chưa bài nào nói về độ tương thích E10. Bỏ dòng chủ đề E10 cũ (chưa viết) trong chu-de.csv, thay bằng từ khóa mới.
+- **Sáng**: đăng xang-e10-co-hai-xe-may-khong (từ khóa "xăng E10 có hại xe máy không", https://camnangxeviet.com/blog/xang-e10-co-hai-xe-may-khong, PR #__PR__), 4 số mới trong so-lieu-blog.json (tỷ lệ ethanol E10, hao xăng thêm 2–3%, 3 tháng chưa tách pha, Honda octan 91).
 
 ### 2026-12-13
 - **GSC** (28 ngày, gói trial không đọc được kỳ trước nên không so sánh): 46 dòng, 1 nhấp ("giá xe air blade 2026 tại hà nội" → /gia-lan-banh/air-blade-160), khoảng 57 hiển thị. Nhiều hiển thị nhất: "biển báo giao thông camnangxe" (/thi-bang-lai-xe-may/bien-bao, 10 hiển thị, vị trí ~8); blog cach-tinh-tien-xang-di-lam có 5 query "đi N km hết bao nhiêu tiền xăng" vị trí 7–10; /xe/vario-125 vị trí 10–11 cho "vario 125 1 lít xăng đi được bao nhiêu km". Không trang nào ≥ 50 hiển thị: không có ứng viên sửa CTR, không có trang tụt. Dữ liệu chưa đủ để kết luận.
