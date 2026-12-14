@@ -692,6 +692,139 @@
           "quote": "trị số octan từ 91 trở lên"
         }
       ]
+    },
+    {
+      "key": "gplx-phi-ly-thuyet",
+      "value": 60000,
+      "unit": "đ",
+      "note": "Phí sát hạch lý thuyết xe máy hạng A1, A, B1 mỗi lần thi, Thông tư 154/2025/TT-BTC, từ 1/1/2026",
+      "checked": "2026-12-14",
+      "sources": [
+        {
+          "url": "https://tuoitre.vn/thong-tin-ve-phi-sat-hach-lai-xe-moi-doi-voi-cac-hang-tu-ngay-1-1-2026-20260103120002755.htm",
+          "quote": "Sát hạch lý thuyết mức thu: 60.000 đồng/lần"
+        },
+        {
+          "url": "https://thuvienphapluat.vn/chinh-sach-phap-luat-moi/vn/iThong/102319/muc-thu-phi-thi-sat-hach-lai-xe-hang-a-va-a1-tu-1-1-2026",
+          "quote": "Sát hạch lý thuyết: 60.000 đồng/Lần"
+        }
+      ]
+    },
+    {
+      "key": "gplx-phi-thuc-hanh",
+      "value": 70000,
+      "unit": "đ",
+      "note": "Phí sát hạch thực hành xe máy hạng A1, A, B1 mỗi lần thi, Thông tư 154/2025/TT-BTC, từ 1/1/2026",
+      "checked": "2026-12-14",
+      "sources": [
+        {
+          "url": "https://tuoitre.vn/thong-tin-ve-phi-sat-hach-lai-xe-moi-doi-voi-cac-hang-tu-ngay-1-1-2026-20260103120002755.htm",
+          "quote": "Sát hạch thực hành mức thu: 70.000 đồng/lần."
+        },
+        {
+          "url": "https://thuvienphapluat.vn/chinh-sach-phap-luat-moi/vn/iThong/102319/muc-thu-phi-thi-sat-hach-lai-xe-hang-a-va-a1-tu-1-1-2026",
+          "quote": "Sát hạch thực hành: 70.000 đồng/Lần"
+        }
+      ]
+    },
+    {
+      "key": "gplx-le-phi-cap",
+      "value": 115000,
+      "unit": "đ",
+      "note": "Lệ phí cấp, đổi, cấp lại giấy phép lái xe mỗi lần, Thông tư 154/2025/TT-BTC, từ 1/1/2026",
+      "checked": "2026-12-14",
+      "sources": [
+        {
+          "url": "https://tuoitre.vn/thong-tin-ve-phi-sat-hach-lai-xe-moi-doi-voi-cac-hang-tu-ngay-1-1-2026-20260103120002755.htm",
+          "quote": "Cấp, đổi, cấp lại giấy phép lái xe (quốc gia và quốc tế) mức thu: 115.000 đồng/lần."
+        }
+      ]
+    },
+    {
+      "key": "gplx-le-phi-cap-cu",
+      "value": 135000,
+      "unit": "đ",
+      "note": "Lệ phí cấp giấy phép lái xe trước 1/1/2026 (nộp trực tiếp)",
+      "checked": "2026-12-14",
+      "sources": [
+        {
+          "url": "https://tuoitre.vn/thong-tin-ve-phi-sat-hach-lai-xe-moi-doi-voi-cac-hang-tu-ngay-1-1-2026-20260103120002755.htm",
+          "quote": "Giảm so với mức thu trước đây là 135.000 đồng/lần."
+        }
+      ]
+    },
+    {
+      "key": "gplx-bao-luu",
+      "value": 1,
+      "unit": "năm",
+      "note": "Phần sát hạch đã đạt được bảo lưu 1 năm (Thông tư 12/2025/TT-BCA)",
+      "checked": "2026-12-14",
+      "sources": [
+        {
+          "url": "https://vov.vn/xa-hoi/thong-tu-moi-cho-phep-nguoi-truot-phan-ly-thuyet-van-duoc-thi-cac-phan-con-lai-post1158459.vov",
+          "quote": "được bảo lưu kết quả nội dung sát hạch đã đạt trong thời gian 1 năm"
+        }
+      ]
+    },
+    {
+      "key": "ksk-lai-xe-tu",
+      "value": 200000,
+      "unit": "đ",
+      "note": "Mức thấp của chi phí khám sức khỏe thi bằng lái (ước tính thực tế, không có giá nhà nước)",
+      "checked": "2026-12-14",
+      "sources": [
+        {
+          "url": "https://hoatieu.vn/phap-luat/dieu-kien-va-le-phi-thi-bang-lai-xe-a1-117246",
+          "quote": "chi phí này dao động từ 200.000 đồng đến 400.000 đồng."
+        },
+        {
+          "url": "https://luatduonggia.vn/phap-luat/giay-kham-suc-khoe-bang-lai-xe-a1-b1-b2-c-bao-nhieu/",
+          "quote": "thông thường sẽ dao động ở mức 200.000 đồng đến 700.000 đồng."
+        }
+      ]
+    },
+    {
+      "key": "ksk-lai-xe-den",
+      "value": 700000,
+      "unit": "đ",
+      "note": "Mức cao của chi phí khám sức khỏe thi bằng lái ở bệnh viện công (Luật Dương Gia)",
+      "checked": "2026-12-14",
+      "sources": [
+        {
+          "url": "https://luatduonggia.vn/phap-luat/giay-kham-suc-khoe-bang-lai-xe-a1-b1-b2-c-bao-nhieu/",
+          "quote": "thông thường sẽ dao động ở mức 200.000 đồng đến 700.000 đồng."
+        }
+      ]
+    },
+    {
+      "key": "ksk-phong-kham-tphcm",
+      "value": 450000,
+      "unit": "đ",
+      "note": "Giá gói khám sức khỏe lái xe tại 2 phòng khám ở TP.HCM (BookingCare cập nhật 27/07/2026)",
+      "checked": "2026-12-14",
+      "sources": [
+        {
+          "url": "https://bookingcare.vn/cam-nang/kham-suc-khoe-lai-xe-bao-nhieu-tien-bang-gia-5-dia-chi-tai-tphcm-p4150.html",
+          "quote": "Giá gói khám sức khỏe lái xe tại PK Golden Healthcare là 450.000 đồng."
+        },
+        {
+          "url": "https://bookingcare.vn/cam-nang/kham-suc-khoe-lai-xe-bao-nhieu-tien-bang-gia-5-dia-chi-tai-tphcm-p4150.html",
+          "quote": "Gói khám sức khỏe lái xe tại Saigon Healthcare có giá là 450.000 đồng."
+        }
+      ]
+    },
+    {
+      "key": "ksk-lai-xe-den-hoatieu",
+      "value": 400000,
+      "unit": "đ",
+      "note": "Mức cao chi phí khám sức khỏe thi bằng A1 theo Hoatieu",
+      "checked": "2026-12-14",
+      "sources": [
+        {
+          "url": "https://hoatieu.vn/phap-luat/dieu-kien-va-le-phi-thi-bang-lai-xe-a1-117246",
+          "quote": "chi phí này dao động từ 200.000 đồng đến 400.000 đồng."
+        }
+      ]
     }
   ]
 }

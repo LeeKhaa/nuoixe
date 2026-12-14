@@ -1,0 +1,40 @@
+{
+  "hash": "e0a3e65d1c99",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:34888554",
+      "nguon": "pexels",
+      "moTa": "Motorcyclist navigating a strategic urban training course with cones and barriers.",
+      "credit": "Ảnh: David Ramsamy · Pexels",
+      "artist": "David Ramsamy",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/urban-motorcycle-training-course-in-action-34888554/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:6749698",
+      "nguon": "pexels",
+      "moTa": "Optometrist examining a patient's eyes with specialized equipment in a clinic setting.",
+      "credit": "Ảnh: Antoni Shkraba · Pexels",
+      "artist": "Antoni Shkraba",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/a-patient-having-eye-examination-6749698/"
+    }
+  ]
+}
