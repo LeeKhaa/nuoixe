@@ -1585,7 +1585,7 @@
         },
         "seatHeight": 768,
         "trunk": {
-          "litres": 25
+          "litres": 27
         },
         "brake": {
           "text": "Đĩa trước, tang trống sau, ABS",
@@ -2060,7 +2060,8 @@
         },
         "seatHeight": 815,
         "trunk": {
-          "litres": 27
+          "litres": 37,
+          "note": "lên đến 37 lít"
         },
         "brake": {
           "text": "Đĩa trước, đĩa sau; ABS ở bản YZF-R15M",
