@@ -11,9 +11,9 @@ anh:
   - pexels: "34888554"
     alt: "Người lái xe máy tập qua bãi có cọc và lốp xe"
     chu_thich: "Ảnh minh họa bãi tập lái; phần thực hành A1 thi trên sân sát hạch, phí tính theo từng lần thi"
-  - pexels: "6749715"
-    alt: "Bác sĩ chỉ bảng đo thị lực trong phòng khám"
-    chu_thich: "Đo thị lực là một phần của khám sức khỏe lái xe; giá khám tùy nơi"
+  - pexels: "6749698"
+    alt: "Bác sĩ khám mắt cho người đến khám bằng máy soi"
+    chu_thich: "Khám mắt là một phần của khám sức khỏe lái xe; giá khám tùy nơi"
 summary: "Phần nhà nước thu là cố định cả nước: sát hạch lý thuyết {{sl.gplx-phi-ly-thuyet}}, thực hành {{sl.gplx-phi-thuc-hanh}} mỗi lần thi, và {{sl.gplx-le-phi-cap}} lệ phí cấp bằng khi đạt (Thông tư 154/2025/TT-BTC). Cộng thêm học phí ở cơ sở đào tạo (mỗi nơi một giá) và giấy khám sức khỏe, thường từ {{sl.ksk-lai-xe-tu}} đến {{sl.ksk-lai-xe-den}}."
 faq:
   - q: "Thi bằng lái A1 năm 2026 phí sát hạch bao nhiêu?"
@@ -73,7 +73,7 @@ Hồ sơ thi bằng lái cần giấy khám sức khỏe cho người lái xe. N
 
 Muốn tiết kiệm, hỏi trước giá ở bệnh viện công cấp quận, huyện gần nhà, và hỏi cơ sở đào tạo xem họ có đưa học viên đi khám theo đoàn không. Giấy khám có thời hạn, nên khám gần ngày nộp hồ sơ để không phải khám lại.
 
-![Bác sĩ chỉ bảng đo thị lực trong phòng khám](anh-2)
+![Bác sĩ khám mắt cho người đến khám bằng máy soi](anh-2)
 
 ## Thi trượt thì tốn thêm bao nhiêu?
 
