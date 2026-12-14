@@ -10,7 +10,7 @@ cars: [vision, wave-alpha-110, air-blade-160]
 anh:
   - pexels: "5594382"
     alt: "Người phụ nữ đổ xăng vào bình xăng xe tay ga"
-  - ai: "a mechanic changing engine oil of a scooter in a small motorbike repair shop in Vietnam, oil draining into a pan, close-up, daylight"
+  - ai: "close-up of used engine oil draining from the drain bolt under a scooter engine into a black plastic pan, mechanic hand holding a wrench, small motorbike repair shop in Vietnam, daylight, plain unbranded objects"
     alt: "Thợ thay nhớt cho xe tay ga ở tiệm sửa xe"
     chu_thich: "Ảnh minh họa: thay nhớt định kỳ là khoản chi đều đặn"
 summary: "Đi 30 km/ngày, 26 ngày/tháng, {{vision.ten}} tốn khoảng {{vision.nuoi30}} mỗi tháng cho xăng và bảo hiểm bắt buộc. Gửi xe tháng trên phố trong Vành đai I Hà Nội thêm {{sl.gui-xe-thang-hn}}, chưa kể nhớt và bảo dưỡng."
