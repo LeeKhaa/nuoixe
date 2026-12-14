@@ -8,8 +8,9 @@ category: kien-thuc
 tool: /gia-xang
 cars: [vision, wave-alpha-110, sirius]
 anh:
-  - commons: "File:XĂNG DẦU LAN PHƯỢNG - panoramio.jpg"
-    alt: "Cột bơm xăng tại cây xăng ở Việt Nam"
+  - commons: "File:Saigon Petro gas station in Vietnam.jpg"
+    alt: "Cây xăng Saigon Petro với các cột bơm bên đường"
+    chu_thich: "Một cây xăng ở Việt Nam"
   - commons: "File:Yezdi Roadking 2 two stroke engine closeup. two-wheeler motor macro photo motorcycle Ideal Jawa. India traditional vintage Desi Indian bike. Image photographed India by Etan Doronne.jpg"
     alt: "Động cơ xe máy đời cũ có bộ chế hòa khí lộ ra"
     chu_thich: "Bộ chế hòa khí (bình xăng con) trên một xe máy đời cũ chụp ở Ấn Độ"
