@@ -1,5 +1,5 @@
 {
-  "hash": "a9f4e25f19ad",
+  "hash": "fc2f3f842f95",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,20 +11,12 @@
         800,
         1200
       ],
-      "commons": "File:Saigon Petro gas station in Vietnam.jpg",
-      "query": "gas station Vietnam",
-      "chon": 1,
-      "ungVien": [
-        "File:Saigon Petro gas station in Vietnam.jpg",
-        "File:CNG station in Vietnam (CNG PRU system) by Phuc Sang Minh Gas.jpg",
-        "File:Nam Trung Yên Gas Station of Mạc Thái Tông Street 03-01-2016.jpg",
-        "File:XĂNG DẦU LAN PHƯỢNG - panoramio.jpg"
-      ],
-      "moTa": "Benzínová pumpa",
+      "commons": "File:XĂNG DẦU LAN PHƯỢNG - panoramio.jpg",
+      "moTa": "LAN PHONG OIL (gas station)",
       "credit": "Ảnh: thaophamxd · CC BY 3.0 · Wikimedia Commons",
       "artist": "thaophamxd",
       "license": "CC BY 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Saigon_Petro_gas_station_in_Vietnam.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:X%C4%82NG_D%E1%BA%A6U_LAN_PH%C6%AF%E1%BB%A2NG_-_panoramio.jpg"
     },
     {
       "file": "2.jpg",
