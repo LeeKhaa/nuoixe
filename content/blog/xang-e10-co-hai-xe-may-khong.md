@@ -8,10 +8,11 @@ category: kien-thuc
 tool: /gia-xang
 cars: [vision, wave-alpha-110, sirius]
 anh:
-  - tim: "Petrolimex"
-    alt: "Cột bơm xăng tại cây xăng Petrolimex"
-  - tim: "motorcycle carburetor"
-    alt: "Bộ chế hòa khí của động cơ xe máy"
+  - tim: "gas station Vietnam"
+    alt: "Cột bơm xăng tại cây xăng ở Việt Nam"
+  - commons: "File:Yezdi Roadking 2 two stroke engine closeup. two-wheeler motor macro photo motorcycle Ideal Jawa. India traditional vintage Desi Indian bike. Image photographed India by Etan Doronne.jpg"
+    alt: "Động cơ xe máy đời cũ có bộ chế hòa khí lộ ra"
+    chu_thich: "Bộ chế hòa khí (bình xăng con) trên một xe máy đời cũ chụp ở Ấn Độ"
 summary: "Với hầu hết xe máy đang chạy ở Việt Nam, xăng E10 không gây hại: Honda, Yamaha, Piaggio, SYM xác nhận đa số mẫu xe dùng được mà không cần chỉnh sửa. Nhóm nên giữ xăng E5 là xe Yamaha chế hòa khí sản xuất trước 2017, một số mẫu Suzuki đời cũ và xe quá cũ lâu không bảo dưỡng hệ thống nhiên liệu."
 faq:
   - q: "Xăng E10 có làm hỏng động cơ xe máy không?"
@@ -56,7 +57,7 @@ Với Suzuki, danh sách xe chưa được xác nhận là theo trang của hãn
 
 Như vậy, các xe phổ biến nhất trên site như [{{vision.ten}}](/xe/vision), [{{wave-alpha-110.ten}}](/xe/wave-alpha-110) (Honda) hay các xe Yamaha phun xăng điện tử đều thuộc nhóm dùng được E10.
 
-![Bộ chế hòa khí của động cơ xe máy](anh-2)
+![Động cơ xe máy đời cũ có bộ chế hòa khí lộ ra](anh-2)
 
 ## Cách tự kiểm xe của bạn trong 3 bước
 
