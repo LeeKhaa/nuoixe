@@ -10,6 +10,7 @@ Công cụ rà: `npm run build && node scripts/kiem-seo.js` (thêm `--chi-tiet` 
 | P2 | Title tự viết > 60 ký tự | 8 | `/` (66), `/luat-xe-may` (65), `/thi-bang-lai-xe-may` (64), `/thi-bang-lai-o-to` (72), `/thi-bang-lai-mo-to-b1` (65, trang mới 13/12, cùng hàm title với 2 trang thi kia), `/muc-phat-xe-may` (63), `/mua-xe-tra-gop` (61), `/xe/wave-alpha-phien-ban-co-dien` (72). Trang chương "Văn hóa giao thông"/"Cấu tạo, sửa chữa" đã sửa 13/12. Đổi title trang chủ/trụ cột là thử nghiệm thứ hạng: ghi `seo/thu-nghiem.md` trước khi đổi. |
 | P2 | Description ngoài 120–160 ký tự | 286 | Đa số trang câu hỏi thi (câu hỏi ngắn + đáp án < 120 ký tự, viết thêm chữ đệm không có ích); còn ~20 trang công cụ/chương dài 165–218 hoặc ngắn < 100. |
 | P2 | Anchor "chi tiết" → `/chinh-sach-bao-mat#tro-ly` | 969 | Ở chân khung trợ lý AI (`app/views/partials/chat.html`). Đổi chữ là đổi giao diện → cần PR chờ duyệt; giá trị SEO thấp. |
+| P2 | Trang chương thi không link ngược bài blog | 1 (bien-bao) | PR 14/12 khối "Bài viết về <chương>" (template `gplx-chuong`, đổi giao diện) **chờ chủ web duyệt**. |
 | P2 | Ảnh > 200 KB | 1 | `img/blog/gui-xe-may-o-ha-noi-moi-thang-het-bao-nhieu/1-1200.webp` 224 KB (ảnh nhiều chi tiết; chất lượng 0,5 vẫn > 200 KB; chỉ màn hình lớn tải). Gốc: `scripts/anh-bai.js` chụp JPEG chất lượng cố định 80 → ảnh Commons nhiều chi tiết vượt 200 KB. |
 
 ## Đo lại
@@ -19,6 +20,13 @@ Công cụ rà: `npm run build && node scripts/kiem-seo.js` (thêm `--chi-tiet` 
 | 2026-12-11 | Title ≤ 60 (bỏ đuôi tên web khi quá dài; câu hỏi thi cắt ở 60), description giá lăn bánh ≤ 160 | 2026-12-25 | CTR/hiển thị nhóm `/thi-bang-lai-*/cau-*` và `/gia-lan-banh/*` (hiện gần 0, site mới) |
 
 ## Nhật ký
+
+### 2026-12-14 — SÂU (SEO Executive, thứ Hai)
+- **Build/test**: `main` 4af0015, `npm test` 247/247, build 733 trang + 404, 991 file HTML.
+- **Rà toàn site** (`kiem-seo.js`): P0 0 · P1 0 · P2 1.292 (anchor "chi tiết" 989, mô tả ngoài 120–160 294, title tự viết > 60 9). Canonical, sitemap 733 URL, robots, 6 redirect, link nội bộ + anchor, H1, JSON-LD, ảnh: đạt. Mọi trang đi tới được từ trang chủ, sâu nhất 3 click, 0 mồ côi.
+- **Kiến trúc link**: công cụ/trụ cột đều có link từ menu toàn site (989 trang). Bài blog mới nhận ~18 link từ khối "bài mới"; bài cũ chỉ còn link ngữ cảnh: ít nhất `vi-sao-winner-r-an-xang-cao-hon-winner-x` (2), `cach-tinh-tien-xang-di-lam`, `lai-phang-va-lai-giam-dan`, `tra-gop-0-phan-tram-co-that-khong`, `mua-xe-may-cu-co-nen-sang-ten-khong` (3). Trang chương thi chưa có khối bài liên quan → PR chờ duyệt.
+- **GSC** (Windsor, số đến 12/12): URL lạ chỉ có bản `http://` (thi-thu, xe/blade, xe/sirius-fi) và `?hang=A1`, đều canonical đúng, dữ liệu cũ. Không trang tụt. Ăn thịt nhẹ ở vị trí > 80 (xem báo cáo tuần), chưa cần quyết.
+- **Không làm**: title trang trụ cột (chờ đủ số GSC, sau 26/12); mô tả trang câu thi (giá trị thấp).
 
 ### 2026-12-13 — NHANH (SEO Executive, Chủ nhật)
 - **Build/test**: `npm test` 245/245, build 730 trang đạt.

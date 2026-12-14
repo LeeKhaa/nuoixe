@@ -11,34 +11,28 @@ Site mới (Google bắt đầu hiển thị từ 8/12), nên tháng này lo **n
 3. Mỗi cụm: bài con ↔ trụ cột ↔ công cụ link đủ; công cụ nhận nhiều link nội bộ nhất.
 4. Từ 25/12: đủ dữ liệu GSC để chọn trang vị trí 5–20 làm mới; xin chủ web file "Lập chỉ mục trang" từ GSC.
 
-## Tuần 11–14/12/2026
+## Tuần 14–20/12/2026
 
-**Cụm ưu tiên**: Luật xe máy, Thi bằng lái. Phụ: Nuôi xe (bài có hiển thị).
+**Cụm ưu tiên**: Thi bằng lái, Luật xe máy (vẫn mỏng). Phụ: Mua xe trả góp (trụ cột /mua-xe-tra-gop đang có hiển thị nhưng vị trí 37–99 cho "trả góp xe máy", cần bài con mạnh hơn).
 
 ### Giao cho /dang-bai
 
-**Chủ đề ưu tiên** (theo thứ tự; vẫn chấm điểm và qua cổng chất lượng):
+**Chủ đề ưu tiên** (theo thứ tự; vẫn chấm điểm và qua cổng chất lượng; 14 lượt trong tuần, còn lại tự chọn theo từ khóa hot):
 
 | # | Từ khóa | Cụm | Công cụ dẫn tới | Vì sao |
 |---|---|---|---|---|
-| 1 | ~~kiểm định khí thải xe máy 2026~~ (xong 11/12) | Luật xe máy | /kiem-dinh-khi-thai | Trang công cụ đã có hiển thị vị trí 6 cho "kiểm định khí thải xe máy"; goiY 18. **Chú ý ăn thịt từ khóa**: bài phải nhắm ý định hỏi–đáp (ai phải kiểm, khi nào, phạt bao nhiêu, mốc áp dụng có nguồn), link sang công cụ; không lặp nội dung trang công cụ. |
-| 2 | bằng lái xe máy bao nhiêu tiền (lệ phí thi A1/A 2026) | Thi bằng lái (`cum: thi-bang-lai`) | /le-phi-thi-bang-lai, /thi-bang-lai-xe-may/thi-thu | goiY 15; trang lệ phí đã có hiển thị cho "đăng ký bằng lái xe máy bao nhiêu tiền" (vị trí 83, cần bài hỗ trợ). Kiểm trùng với /le-phi-thi-bang-lai trước khi viết. |
-| 3 | biển số xe máy 5 số có từ khi nào | Luật xe máy | /luat-xe-may, /phi-sang-ten-xe | goiY 15; cụm Luật mỏng. Chỉ viết khi có nguồn văn bản (thông tư đăng ký xe). |
-| 4 | xăng E10 bao nhiêu cồn / xe máy nào dùng được E10 | Nuôi xe máy | /gia-xang, /chi-phi-nuoi-xe | goiY 20; đã có trong `content/chu-de.csv`. Thời sự (lộ trình E10). |
-| 5 | ~~mẹo học biển báo giao thông thi A1~~ (xong 12/12) | Thi bằng lái | /thi-bang-lai-xe-may/bien-bao | GSC: "mẹo học biển báo a1" vị trí 3, "biển báo giao thông" có 8 hiển thị. Bài hướng dẫn dẫn tới trang biển báo. |
-| 6 | xe côn tay nào tiết kiệm xăng nhất | Chọn xe | /so-sanh-xe, /chi-phi-nuoi-xe | goiY 16; bổ sung cụm Chọn xe (không trùng "xe tay ga tiết kiệm xăng nhất"). |
+| 1 | thi bằng lái A1 bao nhiêu tiền (tổng chi phí) | Thi bằng lái (`cum: thi-bang-lai`) | /le-phi-thi-bang-lai, /thi-bang-lai-xe-may | goiY 19; đã chọn cho chiều 14/12. Nhắm tổng chi phí, không lặp trang lệ phí. |
+| 2 | lãi suất mua xe máy trả góp 2026 | Mua xe trả góp | /tra-gop-xe-may | GSC: "lãi suất vay mua xe máy (trả góp)" 7 hiển thị nhưng chỉ có trang công cụ ở vị trí 91–99. Chỉ viết khi có lãi suất công bố của ≥ 2 công ty tài chính (nguồn https, ngày tra). |
+| 3 | biển số xe máy 5 số có từ khi nào | Luật xe máy | /luat-xe-may, /phi-sang-ten-xe | Giữ từ tuần trước; chỉ viết khi có nguồn văn bản. |
+| 4 | thi bằng lái A1 mấy câu đậu / đề mới 2027 | Thi bằng lái | /thi-bang-lai-xe-may/thi-thu | Ô `sl.*` đã có (25 câu/21 điểm đến 28/02/2027, 40 câu/36 điểm từ 01/03/2027). Kiểm trùng với trang trụ cột thi trước khi viết. |
+| 5 | dung tích bình xăng / đổ đầy bình bao nhiêu tiền (Wave, Sirius, Vision) | Nuôi xe máy | /gia-xang, /xe/* | GSC: "dung tích bình xăng xe wave/sirius", "xe vision đổ đầy bình xăng bao nhiêu tiền" vị trí 6–10 trên trang /xe/*. Một bài bảng tổng hợp, không viết từng xe. |
 
-**Tránh** (đã có bài/trang hoặc ý định mỏng):
-- sang tên xe máy bao nhiêu, mua xe máy cũ có nên sang tên → đã có bài + /phi-sang-ten-xe
-- xe máy cho nữ, giá xe máy cho nữ, xe máy cho nữ cao 1m40 → đã có bài (cập nhật bài đó nếu cần, không viết mới)
-- màu xe ("honda vision 2026 đen/bạc đen/nâu xám", "lead 2026 các màu") → ý định xem ảnh/màu, site không có lợi thế
-- "mua xe máy có nên cúng/xem ngày" → ngoài chủ đề tài chính/luật của site
-- câu hỏi trọng lượng đơn lẻ ("lead bao nhiêu kg", "wave alpha bao nhiêu ký") → trả lời bằng trang /xe/*, không viết bài riêng
+**Tránh**: như tuần trước (sang tên, xe cho nữ, màu xe, xem ngày, trọng lượng đơn lẻ) + "xăng E10" (đã có bài 14/12) + "xe côn tay tiết kiệm xăng" (13/12).
 
 **Bài cũ cần cập nhật** (tính là 1 bài của ngày, giữ slug, ghi `updated:`):
-1. ~~`cach-tinh-tien-xang-di-lam`~~ — xong 12/12 (SEO Executive). Không sửa lại trước 26/12 (đang đo).
-2. `lai-phang-va-lai-giam-dan` (760 chữ) — bổ sung ví dụ tính bằng công cụ /tra-gop-xe-may.
-3. `mua-xe-may-cho-sinh-vien` (~950 chữ) — thêm phần chi phí gửi xe/thay nhớt có nguồn.
+1. ~~`lai-phang-va-lai-giam-dan`~~, ~~`mua-xe-may-cho-sinh-vien`~~ — xong 14/12 (báo cáo tuần). Không sửa lại trước 28/12.
+2. `tra-gop-0-phan-tram-co-that-khong` (825 chữ) — thêm cách đọc hợp đồng 0% (phí hồ sơ, bảo hiểm khoản vay) bằng số từ công cụ.
+3. `winner-x-hay-exciter-155` (863 chữ), `gui-xe-may-o-ha-noi-moi-thang-het-bao-nhieu` (873 chữ) — bổ sung thật, có nguồn.
 
 ## Việc của /seo-executive (việc tăng trưởng, mỗi ngày 1 việc)
 
@@ -46,11 +40,20 @@ Site mới (Google bắt đầu hiển thị từ 8/12), nên tháng này lo **n
 - [x] 12/12: cập nhật `cach-tinh-tien-xang-di-lam` cho 2 query đang hiển thị (thêm ô số `xang20k.*`, `xang60.*`, `{xe}.km-20k`, `{xe}.tien-60km`; ghi `seo/thu-nghiem.md`)
 - [x] 12/12 (lượt 2): link nội bộ cụm Nuôi xe và Trả góp: 2 bài trả góp (trả trước, 12 hay 24 tháng) → /gia-lan-banh; 2 bài chi phí (nuôi xe 1 tháng, gửi xe Hà Nội) → /gia-xang. Bỏ qua `xe-tay-ga-tiet-kiem-xang-nhat` vì đang đo thử nghiệm link đến 08/01.
 - [x] 13/12: link nội bộ cụm Thi bằng lái: bài `meo-hoc-bien-bao-giao-thong-thi-a1` → trang chương /thi-bang-lai-xe-may/bien-bao và /meo-nho (ghi `seo/thu-nghiem.md`).
-- [ ] Trang chương /thi-bang-lai-xe-may/bien-bao chưa link ngược tới bài mẹo (template `gplx-chuong` không có khối bài liên quan; thêm khối là đổi giao diện → PR chờ duyệt, cân nhắc thứ Hai)
+- [x] 14/12: báo cáo tuần + cập nhật 2 bài cũ (`lai-phang-va-lai-giam-dan`, `mua-xe-may-cho-sinh-vien`).
+- [ ] Trang chương thi chưa link ngược tới bài blog: 14/12 mở PR khối "Bài viết về <chương>" ở template `gplx-chuong` (đổi giao diện → **chờ chủ web duyệt**).
 - [ ] Rà công cụ nhận ít link nội bộ (sau khi /seo-ky-thuat có bản đồ link)
 - [ ] Off-page: tìm 1–3 câu hỏi diễn đàn/báo về tiền xăng, trả góp mà công cụ trả lời trực tiếp; soạn sẵn cho chủ web
 
 ## Nhật ký điều hành (mới nhất ở trên)
+
+### 2026-12-14 (thứ Hai: /seo-ky-thuat SÂU + /bao-cao-tuan)
+- Sức khỏe: `npm test` 247/247, build 733 trang đạt. /seo-ky-thuat SÂU: P0 0, P1 0, P2 1.292 (không đổi loại). Bản đồ link: sâu nhất 3 click, 0 trang mồ côi; bài blog cũ nhận ít link ngữ cảnh nhất là `vi-sao-winner-r-an-xang-cao-hon-winner-x` (2 bài link tới).
+- /dang-bai: 13/12 chiều `xe-con-tay-nao-tiet-kiem-xang-nhat` (1.470 chữ, ưu tiên #6), 14/12 sáng `xang-e10-co-hai-xe-may-khong` (1.630 chữ, ưu tiên #4, đã thêm hỏi đáp ở /nuoi-xe-may). Đọc lại: không còn ô số chưa điền, link nội bộ đúng, có trụ cột.
+- GSC (số đến 12/12): tuần 05–11/12 7 nhấp / 580 hiển thị (tuần trước 0). 06–12/12: 9 nhấp / 872 hiển thị. Tăng do site mới được Google thấy, chưa phải xu hướng.
+- Tăng trưởng: cập nhật 2 bài cũ dưới 1.000 chữ (ghi `seo/thu-nghiem.md`); PR chờ duyệt khối bài liên quan ở trang chương thi.
+- Thử nghiệm đến hạn: chưa có (sớm nhất 26/12).
+- Chiều nay /dang-bai: ưu tiên #1 (thi bằng lái A1 bao nhiêu tiền) như đã chọn. Sáng mai: #2 nếu đủ nguồn lãi suất, không thì #4.
 
 ### 2026-12-13 (Chủ nhật, ngày thường)
 - Sức khỏe: `npm test` 245/245, build 730 trang đạt. /seo-ky-thuat NHANH: P0 0, P1 0; rút title 4 trang chương thi > 60 ký tự.
