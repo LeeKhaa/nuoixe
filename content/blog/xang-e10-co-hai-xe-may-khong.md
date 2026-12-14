@@ -17,11 +17,11 @@ anh:
 summary: "Với hầu hết xe máy đang chạy ở Việt Nam, xăng E10 không gây hại: Honda, Yamaha, Piaggio, SYM xác nhận đa số mẫu xe dùng được mà không cần chỉnh sửa. Nhóm nên giữ xăng E5 là xe Yamaha chế hòa khí sản xuất trước 2017, một số mẫu Suzuki đời cũ và xe quá cũ lâu không bảo dưỡng hệ thống nhiên liệu."
 faq:
   - q: "Xăng E10 có làm hỏng động cơ xe máy không?"
-    a: "Bộ Công Thương cho biết chưa ghi nhận bằng chứng E10 làm hỏng động cơ. Honda Việt Nam khẳng định xe của hãng dùng được nhiên liệu có ethanol không quá {{sl.e10-ethanol}}, đúng mức của xăng E10."
+    a: "Bộ Công Thương cho biết chưa ghi nhận bằng chứng E10 làm hỏng động cơ. Honda Việt Nam khẳng định xe của hãng dùng được nhiên liệu có ethanol không quá 10%, đúng mức của xăng E10."
   - q: "Xe máy đời cũ có đổ xăng E10 được không?"
     a: "Tùy hãng. Yamaha khuyên xe chế hòa khí sản xuất trước 2017 dùng E5; Suzuki liệt kê Viva 110, Smash, Shogun, Hayate, EN150 và một số mẫu khác chưa được xác nhận dùng E10. Xe Honda bán chính hãng dùng được E10."
   - q: "Đổ xăng E10 có hao xăng hơn không?"
-    a: "Có thể hao hơn một chút. Bộ Công Thương ước mức tiêu hao nhiều hơn xăng khoáng cùng loại khoảng 2 đến {{sl.e10-hao-them}}, và có thử nghiệm cho kết quả ngược lại."
+    a: "Có thể hao hơn một chút. Bộ Công Thương ước mức tiêu hao nhiều hơn xăng khoáng cùng loại khoảng 2 đến 3%, và có thử nghiệm cho kết quả ngược lại."
   - q: "Xăng E10 để lâu trong bình có sao không?"
     a: "Ethanol hút ẩm mạnh hơn xăng khoáng nên không nên trữ E10 quá lâu. Thử nghiệm của Bộ Công Thương cho thấy để đến {{sl.e10-tach-pha}} xăng E10 vẫn chưa tách pha."
   - q: "Xăng E5 còn bán đến khi nào?"
@@ -33,7 +33,7 @@ Bài dưới đây gom lại hãng nào nói gì, cách tự kiểm xe của b�
 
 ## Xăng E10 là gì, khác xăng E5 ở đâu?
 
-Xăng E10 là xăng khoáng pha thêm cồn sinh học (ethanol). Theo giải đáp của Bộ Công Thương, tỷ lệ ethanol theo khối lượng trong xăng E10 là từ 8 đến {{sl.e10-ethanol}}, còn xăng E5 pha ít ethanol hơn. Từ ngày 1/6/2026, theo Thông tư 50/2025/TT-BCT, xăng E10 được bán trên toàn quốc thay cho xăng khoáng; xăng E5 vẫn được bán song song đến hết năm 2030.
+Xăng E10 là xăng khoáng pha thêm cồn sinh học (ethanol). Theo giải đáp của Bộ Công Thương, tỷ lệ ethanol theo khối lượng trong xăng E10 là từ 8 đến 10%, còn xăng E5 pha ít ethanol hơn. Từ ngày 1/6/2026, theo Thông tư 50/2025/TT-BCT, xăng E10 được bán trên toàn quốc thay cho xăng khoáng; xăng E5 vẫn được bán song song đến hết năm 2030.
 
 Các công cụ trên site tính tiền xăng theo giá xăng E10 của Petrolimex, hiện là **{{xang.gia}}/lít** ({{xang.ghi-chu}}). Xem các kỳ điều chỉnh ở trang [giá xăng hôm nay](/gia-xang).
 
@@ -49,14 +49,14 @@ Cuối tháng 5/2026, Hiệp hội các nhà sản xuất xe máy Việt Nam (VA
 
 | Hãng | Xe dùng được E10 | Xe nên giữ xăng E5 hoặc cần kiểm tra |
 |---|---|---|
-| Honda | Xe máy bán chính hãng, vì hãng khuyến cáo xăng từ {{sl.honda-octan}} trở lên và ethanol không quá {{sl.e10-ethanol}} | Không nêu mẫu nào; xem hướng dẫn chọn xăng trong sổ tay của xe |
+| Honda | Xe máy bán chính hãng, vì hãng khuyến cáo xăng từ {{sl.honda-octan}} trở lên và ethanol không quá 10% | Không nêu mẫu nào; xem hướng dẫn chọn xăng trong sổ tay của xe |
 | Yamaha | Toàn bộ xe phun xăng điện tử (FI); xe chế hòa khí sản xuất từ 2017 | Xe chế hòa khí sản xuất trước 2017 |
 | Suzuki | Raider/Satria FI, GSX, Burgman, Gixxer, V-Strom, Address; cả Xbike, Axelo | Viva 110, Smash, Revo, Shogun, Amity, Hayate, Skyride, UA125, EN150, GZ150, GD110 |
 | Piaggio, SYM | Phần lớn mẫu xe, không cần thay đổi kỹ thuật | Hãng không nêu danh sách riêng |
 
 Với Suzuki, danh sách xe chưa được xác nhận là theo trang của hãng mà báo Người Quan Sát dẫn lại giữa tháng 6/2026. Hãng nói các xe này có thể tiếp tục dùng xăng E5, hoặc dùng E10 sau khi kiểm tra và thay định kỳ các chi tiết hệ thống nhiên liệu.
 
-Như vậy, các xe phổ biến nhất trên site như [{{vision.ten}}](/xe/vision), [{{wave-alpha-110.ten}}](/xe/wave-alpha-110) (Honda) hay các xe Yamaha phun xăng điện tử đều thuộc nhóm dùng được E10.
+Như vậy, các xe phổ biến nhất trên site như [{{vision.ten}}](/xe/vision), [{{wave-alpha-110.ten}}](/xe/wave-alpha-110) hay các xe Yamaha phun xăng điện tử đều thuộc nhóm dùng được E10.
 
 ![Động cơ xe máy đời cũ có bộ chế hòa khí lộ ra](anh-2)
 
@@ -77,13 +77,13 @@ Với các xe này, cơ quan trên khuyên:
 - Làm đúng hướng dẫn nhiên liệu của nhà sản xuất.
 - Xe không hợp E10 thì **chuyển sang dùng xăng E5**.
 - Kiểm tra định kỳ ống dẫn, gioăng, lọc xăng và kim phun (hoặc bình xăng con).
-- Chỉ mua xăng ở cửa hàng có giấy phép, không tự pha ethanol vào xăng.
+- Chỉ mua xăng ở cửa hàng được cấp phép.
 
-Bộ Công Thương cũng lưu ý ngược lại: đừng tự mua cồn pha vào xăng ở nhà. Xăng E10 bán ở cây xăng được pha đúng tỷ lệ theo quy chuẩn, còn tự pha thì không kiểm soát được.
+Bộ Công Thương cũng nhắc: đừng tự mua cồn pha vào xăng ở nhà. Xăng E10 bán ở cây xăng được pha đúng tỷ lệ theo quy chuẩn, còn tự pha thì không kiểm soát được.
 
 ## Đổ xăng E10 có hao xăng hơn không? Tính ra tiền
 
-Theo giải đáp của Bộ Công Thương, mức tiêu hao của xăng E10 có thể **nhiều hơn xăng khoáng cùng loại khoảng 2 đến {{sl.e10-hao-them}}**, và cũng có thử nghiệm cho thấy xe đi được xa hơn khi dùng E10. Nói cách khác, chênh lệch là nhỏ và tùy xe, tùy cách chạy.
+Theo giải đáp của Bộ Công Thương, mức tiêu hao của xăng E10 có thể **nhiều hơn xăng khoáng cùng loại khoảng 2 đến 3%**, và cũng có thử nghiệm cho thấy xe đi được xa hơn khi dùng E10. Nói cách khác, chênh lệch nhỏ và không phải xe nào cũng hao hơn.
 
 Để dễ hình dung, đây là tiền xăng mỗi tháng của hai xe phổ biến khi đi 30 km/ngày, 26 ngày/tháng, theo mức ăn xăng hãng công bố và giá {{xang.gia}}/lít:
 
@@ -92,7 +92,7 @@ Theo giải đáp của Bộ Công Thương, mức tiêu hao của xăng E10 có
 | [{{vision.ten}}](/xe/vision) | {{vision.l100}} | {{vision.xang30}} |
 | [{{wave-alpha-110.ten}}](/xe/wave-alpha-110) | {{wave-alpha-110.l100}} | {{wave-alpha-110.xang30}} |
 
-Nếu E10 làm xe hao thêm {{sl.e10-hao-them}} ở mức cao nhất, phần tăng thêm chỉ bằng {{sl.e10-hao-them}} của các con số trên, tức là một khoản nhỏ so với tổng tiền nuôi xe. Muốn tính đúng với quãng đường của bạn, dùng công cụ [tính chi phí nuôi xe](/chi-phi-nuoi-xe) hoặc xem cách tính trong bài [cách tính tiền xăng đi làm](/blog/cach-tinh-tien-xang-di-lam).
+Nếu E10 làm xe hao thêm 3% ở mức cao nhất, phần tăng thêm chỉ bằng 3% của các con số trên, tức là một khoản nhỏ so với tổng tiền nuôi xe. Muốn tính đúng với quãng đường của bạn, dùng công cụ [tính chi phí nuôi xe](/chi-phi-nuoi-xe) hoặc xem cách tính trong bài [cách tính tiền xăng đi làm](/blog/cach-tinh-tien-xang-di-lam).
 
 ## Có nên đổ đầy bình, để xe lâu ngày với E10?
 
