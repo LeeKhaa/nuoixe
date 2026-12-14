@@ -47,7 +47,7 @@ Các công cụ trên site tính tiền xăng theo giá xăng E10 của Petrolim
 
 Cuối tháng 5/2026, Hiệp hội các nhà sản xuất xe máy Việt Nam (VAMM) cho biết các hãng thành viên đã rà các mẫu xe đang lưu hành. Kết quả, cùng thông báo riêng của từng hãng mà báo chí đăng lại, tóm tắt như sau:
 
-| Hãng | Xe dùng được E10 | Xe nên giữ xăng E5 hoặc cần kiểm tra |
+| Hãng | Xe dùng được E10 | Xe nên giữ xăng E5 hoặc phải kiểm tra trước |
 |---|---|---|
 | Honda | Xe máy bán chính hãng, vì hãng khuyến cáo xăng từ {{sl.honda-octan}} trở lên và ethanol không quá 10% | Không nêu mẫu nào; xem hướng dẫn chọn xăng trong sổ tay của xe |
 | Yamaha | Toàn bộ xe phun xăng điện tử (FI); xe chế hòa khí sản xuất từ 2017 | Xe chế hòa khí sản xuất trước 2017 |
