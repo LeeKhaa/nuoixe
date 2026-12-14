@@ -119,7 +119,8 @@ async function cloudflareAi(prompt, seed, fetchFn) {
   const model = env('CLOUDFLARE_AI_MODEL') || '@cf/black-forest-labs/flux-1-schnell';
   const r = await fetchFn(`https://api.cloudflare.com/client/v4/accounts/${acc}/ai/run/${model}`, {
     method: 'POST', headers: { authorization: `Bearer ${tok}`, 'content-type': 'application/json' },
-    body: JSON.stringify({ prompt, steps: 8, seed }),
+    // flux-1-schnell không nhận seed: đổi seed: trong bài chỉ để tạo lại ảnh khác
+    body: JSON.stringify({ prompt, steps: 8, ...(/flux-1-schnell/.test(model) ? {} : { seed }) }),
   });
   const j = await r.json().catch(() => ({}));
   const img = j.result?.image || j.image;
