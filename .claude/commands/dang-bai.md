@@ -126,27 +126,44 @@ Mục nào trượt thì sửa rồi kiểm lại. **Sửa 2 lần vẫn trượ
 
 ## 7a. Bài viết (ảnh + tự merge)
 
-**Ảnh minh hoạ bắt buộc**: 1–3 ảnh thật từ Wikimedia Commons (CC0, CC BY, CC BY-SA, public domain). Mạng của phiên không vào được Commons, nên workflow **"Ảnh bài viết"** (chạy khi đẩy nhánh `nhap/*`) tìm và tải ảnh.
+**Ảnh minh hoạ bắt buộc**: 1–3 ảnh **thật sự đúng nội dung đoạn nó minh họa** (chủ web 14/12: ảnh Commons cũ, không sát nội dung là không đạt). Mạng của phiên không vào được các kho ảnh, nên workflow **"Ảnh bài viết"** (chạy khi đẩy nhánh `nhap/*`) tìm, tải hoặc tạo ảnh. **Không lấy ảnh Google Images bất kỳ** (bản quyền, rủi ro DMCA/AdSense).
 
-1. Ghi vào phần đầu bài (ảnh 1 là ảnh đầu bài, cũng là nền ảnh chia sẻ link):
+Thứ tự ưu tiên nguồn:
+1. **Ảnh chụp mới, giấy phép dùng thương mại**: Pexels, Pixabay (`tim:` tự tìm Pexels → Pixabay → Commons). Từ tìm tiếng Anh, tả **cảnh cụ thể** cần minh họa ("mechanic changing scooter oil", "motorbike traffic jam rain"), không chỉ tên chủ đề.
+2. **Ảnh báo chí / press kit của hãng** (Honda, Yamaha, Piaggio, VinFast… Việt Nam) cho bài về một mẫu xe cụ thể, **chỉ khi trang đó là trang tin báo chí/thư viện ảnh cho báo chí của hãng** (không lấy ảnh từ báo khác, đại lý, Facebook). `url:` link tệp ảnh, `ghi_cong:` tên hãng, `trang:` link trang tin. Ghi trang nguồn vào thân PR.
+3. **Wikimedia Commons** (`commons:`): khi cần ảnh đúng một địa điểm, biển báo, mẫu xe cũ ở Việt Nam mà kho ảnh trên không có.
+4. **Ảnh minh họa AI** (`ai:`) — **chỉ khi không có ảnh thật nào hợp** sau khi đã xem lưới ứng viên. Lời tả tiếng Anh cụ thể (người, đồ vật, bối cảnh Việt Nam, góc chụp); script tự thêm "ảnh chụp thật, không chữ, không logo, không biển số đọc được, không mặt người nhận ra được". **Không dùng AI để tả một mẫu xe cụ thể, biển báo, giấy tờ, bảng giá** (AI vẽ sai chi tiết → thông tin sai). Ảnh AI tự ghi "Ảnh minh họa tạo bằng AI" ở dòng Nguồn ảnh; `chu_thich` nên có chữ "minh họa". Muốn ảnh khác: đổi `seed:` (2, 3…).
+
+1. Ghi vào phần đầu bài (ảnh 1 là ảnh đầu bài, cũng là nền ảnh chia sẻ link). Mỗi ảnh **đúng một** nguồn:
    ```yaml
    anh:
-     - tim: "honda vision scooter"        # từ tìm trên Commons, ngắn, tiếng Anh thường ra nhiều ảnh hơn
+     - tim: "mechanic changing scooter engine oil"   # tìm Pexels → Pixabay → Commons; nguon: pexels|pixabay|commons để ép 1 nguồn
        alt: "Mô tả tạm, sửa lại sau khi xem ảnh"   # ~50 ký tự, chỉ mô tả ảnh, không nguồn/link
        chu_thich: "Chú thích dưới ảnh (tuỳ chọn)"
        cat: center                         # top | center | bottom (tuỳ chọn)
-     - commons: "File:Ten_tep_chinh_xac.jpg"   # hoặc ghi thẳng tên tệp nếu đã biết
+     - pexels: "1234567"                  # ghim ảnh đã chọn (hoặc pixabay: "id", commons: "File:Ten_tep.jpg")
+       alt: "…"
+     - url: "https://…/anh-bao-chi.jpg"   # ảnh báo chí của hãng
+       ghi_cong: "Honda Việt Nam"
+       trang: "https://… trang tin gốc"
+       alt: "…"
+     - ai: "a young woman checking the tire pressure of a scooter at a small roadside repair shop in Vietnam, morning light"
+       seed: 1
        alt: "…"
    ```
-   Ảnh 2, 3 chèn trong thân bài bằng một dòng riêng `![mô tả](anh-2)`. `chon: 2` lấy ảnh đạt thứ 2 của cùng từ tìm.
+   Ảnh 2, 3 chèn trong thân bài bằng một dòng riêng `![mô tả](anh-2)`, đặt ngay cạnh đoạn nó minh họa. `chon: N` lấy ứng viên thứ N của cùng từ tìm.
 2. Tạo nhánh `nhap/<slug>` từ main, commit "Bài nháp: <title>" (bài + `content/chu-de.csv` + `data/so-lieu-blog.json` + `seo/seo-log.md` nếu đổi), đẩy lên, mở PR vào main bằng `gh api repos/LeeKhaa/nuoixe/pulls` với **tiêu đề PR `blog: <tiêu đề bài>`** (thân PR: từ khóa, điểm chấm, kết quả cổng chất lượng, số mới kèm nguồn, ảnh dùng).
 3. Chờ workflow ảnh xong (kiểm mỗi 30 giây, tối đa 10 phút):
    `gh api "repos/LeeKhaa/nuoixe/actions/workflows/anh-bai.yml/runs?branch=nhap/<slug>&per_page=1" --jq '.workflow_runs[0] | .status + " " + (.conclusion // "")'`
-   Thất bại: xem log (`.../actions/runs/<id>/jobs`, rồi `.../actions/jobs/<job_id>/logs`), thường do sai tên tệp hoặc giấy phép không tự do; đổi ảnh, đẩy lại.
-4. `git pull` nhánh, **đọc từng ảnh** `public/img/blog/<slug>/N.jpg` và `cover.jpg`, xem `anh.json` (`moTa` mô tả gốc, `ungVien` ảnh đạt khác):
-   - Bài về Việt Nam (luật, giao thông, mua bán) thì ảnh đường phố phải chụp ở Việt Nam: xem biển số, chữ trên biển hiệu (Commons có nhiều ảnh Thái Lan dễ nhầm). Ảnh một mẫu xe chụp ở nước ngoài thì được, chú thích nói rõ.
-   - Ảnh không hợp, mờ, cận mặt người, chữ quảng cáo lớn: đổi `tim:`/`chon:` hoặc ghi `commons:` một tệp trong `ungVien`, đẩy lại.
-   - Ảnh ổn: **thay `tim:` bằng `commons: "<tệp>"`** và **viết lại `alt` đúng cái thấy trong ảnh**: tiếng Việt, **ngắn khoảng 50 ký tự (tối đa 60)**, chỉ mô tả nội dung ảnh. **Alt không chứa nguồn, tác giả, giấy phép hay link ảnh** (không "ảnh: Wikimedia Commons", không "CC BY-SA", không URL); công tác giả (`anh.json`) tự hiện ở dòng "Nguồn ảnh" cuối bài, không hiện dưới ảnh. Ý giải thích thêm để ở `chu_thich`. Dòng `![mô tả](anh-N)` trong thân bài theo cùng luật. Không gán tên mẫu xe khi không chắc. `npm test`/`kiem-bai.js` báo lỗi khi alt dài quá hoặc chứa nguồn/link.
+   Thất bại: xem log (`.../actions/runs/<id>/jobs`, rồi `.../actions/jobs/<job_id>/logs`), thường do sai tên tệp/id, giấy phép không tự do, hoặc thiếu secret (log ghi "bỏ qua pexels: chưa có secret…"); đổi ảnh, đẩy lại.
+4. **Chọn ảnh sát nội dung nhất** (bước quan trọng nhất, không lấy đại ảnh đầu tiên):
+   - Với mỗi `tim:`, workflow vẽ lưới tối đa 12 ứng viên (số thứ tự + khóa `pexels:…`/`pixabay:…`/`commons:…`) và đẩy lên nhánh riêng `ung-vien/nhap/<slug>`: `git fetch origin ung-vien/nhap/<slug> && git show FETCH_HEAD:<slug>-anh-N.jpg > /tmp/uv-N.jpg`, rồi **xem ảnh** đó.
+   - Chọn ứng viên khớp nhất **với đoạn văn ảnh đứng cạnh** (đúng hành động/đồ vật/bối cảnh, ưu tiên bối cảnh Việt Nam hoặc trung tính). Không có ứng viên nào hợp: thử 1–2 từ tìm khác; vẫn không có thì dùng `ai:`.
+   - `git pull` nhánh, **đọc từng ảnh** `public/img/blog/<slug>/N.jpg` và `cover.jpg`, xem `anh.json` (`moTa`, `chosen`, `ungVien`).
+   - Bài về Việt Nam (luật, giao thông, mua bán) thì ảnh đường phố phải ở Việt Nam hoặc trung tính (không lộ biển số/biển hiệu nước khác; Commons có nhiều ảnh Thái Lan dễ nhầm). Ảnh một mẫu xe chụp ở nước ngoài thì được, chú thích nói rõ.
+   - Ảnh không hợp, mờ, cận mặt người, chữ quảng cáo lớn: đổi `tim:`/`chon:`, đẩy lại.
+   - Ảnh ổn: **thay `tim:` bằng khóa ghim** (`pexels: "<id>"`, `pixabay: "<id>"` hoặc `commons: "<tệp>"` — lấy từ `chosen` trong `anh.json`) và **viết lại `alt` đúng cái thấy trong ảnh**: tiếng Việt, **ngắn khoảng 50 ký tự (tối đa 60)**, chỉ mô tả nội dung ảnh. **Alt không chứa nguồn, tác giả, giấy phép hay link ảnh** (không "ảnh: Pexels", không "CC BY-SA", không URL); công tác giả (`anh.json`) tự hiện ở dòng "Nguồn ảnh" cuối bài, không hiện dưới ảnh. Ý giải thích thêm để ở `chu_thich`. Dòng `![mô tả](anh-N)` trong thân bài theo cùng luật. Không gán tên mẫu xe khi không chắc. `npm test`/`kiem-bai.js` báo lỗi khi alt dài quá hoặc chứa nguồn/link.
+   - Ảnh AI: xem kỹ lỗi kiểu AI (tay/chân méo, bánh xe biến dạng, chữ rác, xe lạ không giống xe thật). Lỗi thì đổi `seed:` hoặc sửa lời tả, đẩy lại; 3 lần không đạt thì bỏ ảnh đó.
    - Kiểm bằng `seo-aeo-geo-ultimate:seo-images`. Commit "Ảnh: sửa mô tả", đẩy lên.
 5. `npm test` và `BLOG_DRAFTS=1 npm run build`; `dist/blog/<slug>/index.html` có `<figure` và `og:image` trỏ `cover.jpg`. Chạy `seo-aeo-geo-ultimate:seo-schema` trên trang đó; lỗi trong bài thì sửa, lỗi template chung thì ghi "Việc cần quyết định".
 6. Merge (commit vào main mang tiêu đề `blog: <tiêu đề bài>`):

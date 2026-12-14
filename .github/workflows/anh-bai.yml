@@ -1,5 +1,10 @@
-# Tải ảnh minh hoạ cho bài blog từ Wikimedia Commons (danh sách anh: trong phần đầu bài), cắt cỡ, tạo ảnh chia sẻ link,
-# rồi commit vào chính nhánh đó. Tự chạy khi đẩy bài lên nhánh nhap/…; hoặc bấm tay: Actions → "Ảnh bài viết" → Run workflow.
+# Tải ảnh minh hoạ cho bài blog (danh sách anh: trong phần đầu bài) từ Pexels, Pixabay, Wikimedia Commons, ảnh báo chí của hãng,
+# hoặc tạo ảnh minh họa bằng AI; cắt cỡ, tạo ảnh chia sẻ link, rồi commit vào chính nhánh đó.
+# Lưới ứng viên của mỗi từ tìm (tim:) được đẩy lên nhánh ung-vien/<nhánh> để chọn ảnh sát nội dung nhất.
+# Secrets (Settings → Secrets and variables → Actions), thiếu cái nào thì bỏ qua nguồn đó:
+#   PEXELS_API_KEY, PIXABAY_API_KEY             tìm ảnh chụp (miễn phí)
+#   CLOUDFLARE_ACCOUNT_ID, CLOUDFLARE_AI_TOKEN  ảnh AI qua Cloudflare Workers AI (gói miễn phí hằng ngày)
+#   GEMINI_API_KEY                              ảnh AI dự phòng (model ảnh của Gemini thường cần bật trả phí) Tự chạy khi đẩy bài lên nhánh nhap/…; hoặc bấm tay: Actions → "Ảnh bài viết" → Run workflow.
 name: Ảnh bài viết
 on:
   push:
@@ -30,7 +35,22 @@ jobs:
       - name: Tải và cắt ảnh
         env:
           SLUG: ${{ inputs.slug }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_AI_TOKEN: ${{ secrets.CLOUDFLARE_AI_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          UNG_VIEN_DIR: ung-vien
         run: node scripts/anh-bai.js $SLUG
+      # Lưới ứng viên → nhánh riêng ung-vien/<nhánh> (không merge, không lên web). Xem: git fetch origin ung-vien/<nhánh>
+      - name: Đẩy lưới ảnh ứng viên
+        if: always() && hashFiles('ung-vien/*.jpg') != ''
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          rm -rf /tmp/uv && mkdir /tmp/uv && cp ung-vien/*.jpg /tmp/uv/ && cd /tmp/uv
+          git init -q -b uv && git add . && git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm "Ứng viên ảnh: ${GITHUB_REF_NAME}"
+          git push -qf "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "uv:refs/heads/ung-vien/${GITHUB_REF_NAME}"
       - name: Kiểm tra build
         run: npm test && BLOG_DRAFTS=1 npm run build
       - name: Commit ảnh
