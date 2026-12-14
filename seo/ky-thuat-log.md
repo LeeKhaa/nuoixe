@@ -21,6 +21,17 @@ Công cụ rà: `npm run build && node scripts/kiem-seo.js` (thêm `--chi-tiet` 
 
 ## Nhật ký
 
+### 2026-12-14 — Mail Search Console về Lập chỉ mục trang (đọc Gmail + màn hình GSC)
+- **Nguồn**: 9 mail sc-noreply (10–14/12) + báo cáo Lập chỉ mục trang trên GSC (cập nhật 11/12): **698 đã lập chỉ mục**, 634 chưa.
+- **Chưa lập chỉ mục, từng lý do**:
+  - Đã phát hiện – chưa lập chỉ mục **313** (vd. `/gia-lan-banh/*`): Google biết URL, chưa tới lượt crawl. Site mới, không lỗi; link nội bộ đủ (giá lăn bánh ≥ 4 link, xe ≥ 5).
+  - Trang có lệnh chuyển hướng **162**: bản `http://`, `www.` và `/so-sanh-xe?a=…&b=…`. Đúng thiết kế (HTTPS, www → gốc).
+  - Trang thay thế có thẻ chính tắc thích hợp **156**: câu thi ô tô trùng bộ xe máy, bản `http://`, URL có tham số (`/tra-gop-xe-may?…`, `/gia-lan-banh?xe=…`). Đúng thiết kế.
+  - Đã thu thập – chưa lập chỉ mục **2** (từ 33 hôm 12/12): `/blog/meo-hoc-bien-bao-giao-thong-thi-a1` (bài đăng 12/12, ~2.100 chữ, chỉ mới) và `/rss.xml`.
+  - Trùng lặp, chưa chọn chính tắc **1**: `http://camnangxeviet.com/rss.xml`.
+- **Đã sửa (PR này)**: `/rss.xml` thêm `X-Robots-Tag: noindex` (feed không cần index; hết 2 dòng lỗi lặp lại).
+- **Chủ web**: đừng bấm "Xác thực bản sửa lỗi" cho 2 lý do đúng thiết kế (chuyển hướng, trang thay thế) — sẽ luôn "không thành công" và Google gửi mail lại.
+
 ### 2026-12-14 — SÂU (SEO Executive, thứ Hai)
 - **Build/test**: `main` 4af0015, `npm test` 247/247, build 733 trang + 404, 991 file HTML.
 - **Rà toàn site** (`kiem-seo.js`): P0 0 · P1 0 · P2 1.292 (anchor "chi tiết" 989, mô tả ngoài 120–160 294, title tự viết > 60 9). Canonical, sitemap 733 URL, robots, 6 redirect, link nội bộ + anchor, H1, JSON-LD, ảnh: đạt. Mọi trang đi tới được từ trang chủ, sâu nhất 3 click, 0 mồ côi.

@@ -25,6 +25,11 @@
 /img/*
   Cache-Control: public, max-age=2592000
 
+# Feed RSS cho trình đọc tin, không phải trang: báo Google đừng lập chỉ mục
+# (GSC 14/12 xếp /rss.xml vào "Trùng lặp, chưa chọn chính tắc" và "Đã thu thập – chưa lập chỉ mục")
+/rss.xml
+  X-Robots-Tag: noindex
+
 # Mã commit bản đang chạy (Action IndexNow đọc để biết deploy xong chưa): không cache, không lập chỉ mục
 /ban-dung.txt
   Cache-Control: no-cache
