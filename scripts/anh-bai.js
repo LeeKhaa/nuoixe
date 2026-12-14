@@ -1,13 +1,16 @@
-// Tải và cắt ảnh minh hoạ cho bài blog từ Wikimedia Commons (chạy trong GitHub Actions: workflow "Ảnh bài viết").
+// Tải/tạo và cắt ảnh minh hoạ cho bài blog (chạy trong GitHub Actions: workflow "Ảnh bài viết").
 //   node scripts/anh-bai.js [slug ...]     không ghi slug: mọi bài có anh: mà ảnh chưa tải hoặc đã đổi
-// Phần đầu bài:  anh:
-//                  - commons: "File:Ten_anh.jpg"   (tệp trên commons.wikimedia.org, giấy phép tự do)
-//                    hoặc tim: "honda vision scooter"  (tìm trên Commons, tự lấy ảnh đầu tiên đạt giấy phép và cỡ; chon: 2 = lấy ảnh đạt thứ 2)
+// Phần đầu bài:  anh:  (mỗi ảnh đúng MỘT nguồn; nguồn và cách chọn: scripts/anh-nguon.js, quy trình: .claude/commands/dang-bai.md)
+//                  - tim: "motorbike rain"         tìm Pexels → Pixabay → Commons, lấy ứng viên thứ chon: (mặc định 1); nguon: pexels|pixabay|commons để ép 1 nguồn
+//                    pexels: "123456" | pixabay: "123456" | commons: "File:Ten_anh.jpg"   ghim một ảnh cụ thể (sau khi đã xem ứng viên)
+//                    url: "https://…/anh.jpg"  ghi_cong: "Honda Việt Nam"  trang: "https://…"   ảnh báo chí của hãng (khi điều khoản cho phép)
+//                    ai: "a mechanic checking a scooter tire pressure at a small roadside shop"  seed: 2   ảnh minh họa AI (khi không có ảnh thật hợp)
 //                    alt: "mô tả đúng nội dung ảnh"
 //                    cat: top | center | bottom     (tuỳ chọn: giữ phần nào khi cắt 3:2)
 //                  - tai_len: tai-xxxx.jpg            ảnh tải lên từ trang quản trị (đã cắt sẵn): giữ nguyên tệp, không tải lại
 // Ra public/img/blog/<slug>/: 1.jpg, 2.jpg… (1200×800) kèm bản WebP 1-480/800/1200.webp, cover.jpg (1200×630, ảnh chia sẻ link có tiêu đề bài),
-// anh.json (cỡ ảnh, tác giả, giấy phép, link nguồn → build ghi chú thích ghi công tác giả dưới ảnh).
+// anh.json (cỡ ảnh, tác giả, giấy phép, link nguồn → dòng "Nguồn ảnh" cuối bài).
+// Với tim:, thêm ảnh lưới ứng viên vào $UNG_VIEN_DIR (mặc định ung-vien/, workflow đẩy lên nhánh ung-vien/<nhánh>) để Claude xem rồi ghim.
 // Cần Playwright: npm i --no-save playwright && npx playwright install --with-deps chromium
 import fs from 'node:fs';
 import crypto from 'node:crypto';
@@ -20,20 +23,29 @@ import { numbers, fill } from '../app/models/blog.numbers.js';
 import { CATEGORIES } from '../app/models/blog.model.js';
 import { fontFaces, logo } from './og-anh.js';
 import { makeWebp, webpName } from './anh-webp.js';
+import { resolve, download } from './anh-nguon.js';
 
 const BLOG = new URL('../content/blog/', import.meta.url);
 const OUT = new URL('../public/img/blog/', import.meta.url);
-const UA = 'nuoixe-anh-bai/1.0 (GitHub Actions; static blog image fetcher)';
+const SHEETS = process.env.UNG_VIEN_DIR || 'ung-vien';
 export const W = 1200, H = 800, OG_H = 630;
-// Giấy phép cho dùng lại kể cả thương mại (có ghi công)
-export const FREE = /^(cc0|cc[ -]by(-sa)?[ -][\d.]+|cc[ -]by(-sa)?$|public domain|pd\b|pd-|attribution$|attribution-sharealike)/i;
+export { FREE } from './anh-nguon.js';
 
-const strip = (h) => String(h || '').replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/\s+/g, ' ').trim();
-export const specHash = (anh) => crypto.createHash('sha1').update(JSON.stringify(anh.map((a) => [a.tai_len ? `tai:${a.tai_len}` : a.commons || `tim:${a.tim}:${a.chon || 1}`, a.cat || '']))).digest('hex').slice(0, 12);
-// Ảnh i đã tải khớp mô tả: cùng tệp Commons (hoặc cùng câu tìm), cùng cách cắt
-// Ảnh tải lên: cùng tệp
-const same = (a, m) => !!m && (a.tai_len ? !!m.tai_len && m.file === a.tai_len : !m.tai_len && (a.cat || '') === (m.cat || '') && (a.commons ? norm(a.commons) === norm(m.commons) : a.tim === m.query && (a.chon || 1) === (m.chon || 1)));
 const norm = (f) => String(f || '').replace(/_/g, ' ').trim();
+// Khóa nhận diện một mục anh: (đổi khóa hoặc cách cắt → làm lại ảnh)
+export function specKey(a) {
+  if (a.tai_len) return `tai:${a.tai_len}`;
+  if (a.commons) return `commons:${norm(a.commons)}`;
+  if (a.pexels) return `pexels:${a.pexels}`;
+  if (a.pixabay) return `pixabay:${a.pixabay}`;
+  if (a.url) return `url:${a.url}`;
+  if (a.ai) return `ai:${a.ai}:${Number(a.seed) || 1}`;
+  return `tim:${a.tim}:${Number(a.chon) || 1}:${a.nguon || ''}`;
+}
+// Khóa của ảnh đã tải (anh.json); bản cũ chưa ghi spec thì suy ra như trước
+const manKey = (m) => m.spec || (m.tai_len ? `tai:${m.file}` : m.query ? `tim:${m.query}:${m.chon || 1}:` : `commons:${norm(m.commons)}`);
+export const specHash = (anh) => crypto.createHash('sha1').update(JSON.stringify(anh.map((a) => [specKey(a), a.cat || '']))).digest('hex').slice(0, 12);
+export const same = (a, m) => !!m && specKey(a) === manKey(m) && (a.tai_len || (a.cat || '') === (m.cat || ''));
 
 export function readPost(slug, nums = numbers()) {
   const raw = fs.readFileSync(new URL(`${slug}.md`, BLOG), 'utf8');
@@ -50,53 +62,7 @@ export function needsWork(slug, front) {
   return anh.length !== man.items?.length || anh.some((a, i) => !same(a, man.items[i]));
 }
 
-export function credit(info) {
-  const em = info.extmetadata || {};
-  const artist = strip(em.Artist?.value) || 'Không rõ tác giả';
-  const license = strip(em.LicenseShortName?.value) || '';
-  return { artist: artist.slice(0, 80), license, text: `Ảnh: ${artist.slice(0, 80)} · ${license} · Wikimedia Commons` };
-}
-
-async function commonsInfo(file) {
-  const u = new URL('https://commons.wikimedia.org/w/api.php');
-  Object.entries({ action: 'query', format: 'json', formatversion: '2', titles: file, prop: 'imageinfo', iiprop: 'url|size|mime|extmetadata', iiurlwidth: '1600' }).forEach(([k, v]) => u.searchParams.set(k, v));
-  const r = await fetch(u, { headers: { 'user-agent': UA } });
-  if (!r.ok) throw new Error(`${file}: Commons trả ${r.status}`);
-  const page = (await r.json()).query?.pages?.[0];
-  const info = page?.imageinfo?.[0];
-  if (!info) throw new Error(`${file}: không có trên Wikimedia Commons (kiểm tra lại tên tệp)`);
-  return info;
-}
-
-const IIPROP = { prop: 'imageinfo', iiprop: 'url|size|mime|extmetadata', iiurlwidth: '1600' };
-async function api(params) {
-  const u = new URL('https://commons.wikimedia.org/w/api.php');
-  Object.entries({ action: 'query', format: 'json', formatversion: '2', ...params }).forEach(([k, v]) => u.searchParams.set(k, v));
-  const r = await fetch(u, { headers: { 'user-agent': UA } });
-  if (!r.ok) throw new Error(`Commons trả ${r.status}`);
-  return r.json();
-}
-// Ảnh dùng được: giấy phép tự do, ảnh chụp (jpg/png), ngang, đủ rộng
-export const usable = (info, minW = 1200) => FREE.test(credit(info).license) && /image\/(jpeg|png)/.test(info.mime || '')
-  && (info.width || 0) >= minW && info.width / (info.height || 1) >= 1.2 && info.width / (info.height || 1) <= 2.2;
-async function commonsSearch(q, pick = 1) {
-  const j = await api({ generator: 'search', gsrsearch: `${q} filetype:bitmap`, gsrnamespace: '6', gsrlimit: '40', ...IIPROP });
-  const pages = (j.query?.pages || []).sort((a, b) => a.index - b.index).filter((p) => p.imageinfo?.[0]);
-  for (const minW of [1200, 800]) {
-    const ok = pages.filter((p) => usable(p.imageinfo[0], minW));
-    if (ok.length >= pick) return { title: ok[pick - 1].title, info: ok[pick - 1].imageinfo[0], others: ok.slice(0, 8).map((p) => p.title) };
-  }
-  throw new Error(`tìm "${q}" trên Commons không ra ảnh đạt (giấy phép tự do, ngang, rộng ≥ 800px). Đổi từ tìm (tiếng Anh thường ra nhiều hơn).`);
-}
-
-async function download(url) {
-  for (let i = 0; i < 3; i++) {
-    const r = await fetch(url, { headers: { 'user-agent': UA } });
-    if (r.ok) return { buf: Buffer.from(await r.arrayBuffer()), mime: r.headers.get('content-type') || 'image/jpeg' };
-    await new Promise((s) => setTimeout(s, 2000 * (i + 1)));
-  }
-  throw new Error(`không tải được ${url}`);
-}
+const sniff = (buf) => (buf[0] === 0x89 ? 'image/png' : buf[0] === 0x52 ? 'image/webp' : 'image/jpeg');
 
 // Mở trang từ tệp tạm (file://) để nạp được phông Be Vietnam Pro trong public/fonts
 const TMP = path.join(os.tmpdir(), `anh-bai-${process.pid}.html`);
@@ -128,6 +94,20 @@ function uploaded(slug) {
   return (JSON.parse(fs.readFileSync(f, 'utf8')).items || []).filter((m) => m.tai_len);
 }
 
+// Lưới ứng viên của một từ tìm: số thứ tự (= chon:), nguồn và khóa để ghim (pexels: 123 …). Chỉ để Claude xem, không lên web.
+async function sheet(page, slug, n, q, all) {
+  fs.mkdirSync(SHEETS, { recursive: true });
+  const cells = all.map((c, k) => `<figure><img src="${esc(c.url)}"><figcaption><b>${k + 1}</b> ${esc(c.key.slice(0, 60))}<br>${esc((c.moTa || '').slice(0, 70))}</figcaption></figure>`).join('');
+  await page.setViewportSize({ width: 1600, height: 900 });
+  fs.writeFileSync(TMP, `<!DOCTYPE html><html><head><meta charset="utf-8"><style>*{margin:0}body{font:14px sans-serif;padding:8px;width:1584px}
+h1{font-size:18px;margin:4px}main{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
+figcaption{padding:2px 4px;height:36px;overflow:hidden}b{background:#c2410c;color:#fff;padding:0 6px}</style></head>
+<body><h1>${esc(slug)} · ảnh ${n} · tim: "${esc(q)}"</h1><main>${cells}</main></body></html>`);
+  await page.goto(`file://${TMP}`);
+  await page.waitForLoadState('networkidle').catch(() => {});
+  await page.screenshot({ path: path.join(SHEETS, `${slug}-anh-${n}.jpg`), type: 'jpeg', quality: 70, fullPage: true });
+}
+
 export async function processPost(slug, front, page) {
   const anh = front.anh;
   const dir = new URL(`${slug}/`, OUT);
@@ -147,14 +127,8 @@ export async function processPost(slug, front, page) {
       console.log(`  ${m.file} (ảnh tải lên, giữ nguyên)`);
       continue;
     }
-    let info, title = a.commons, others;
-    if (a.commons) info = await commonsInfo(a.commons);
-    else if (a.tim) ({ info, title, others } = await commonsSearch(a.tim, Number(a.chon) || 1));
-    else throw new Error(`ảnh ${i + 1}: cần commons:, tim: hoặc tai_len:`);
-    const c = credit(info);
-    if (!FREE.test(c.license)) throw new Error(`${a.commons}: giấy phép "${c.license}" không cho dùng lại tự do. Chọn ảnh CC0, CC BY hoặc CC BY-SA.`);
-    if ((info.width || 0) < 800) throw new Error(`${a.commons}: ảnh gốc chỉ rộng ${info.width}px, cần ít nhất 800px`);
-    const { buf, mime } = await download(info.thumburl || info.url);
+    const { img, all } = await resolve(a, { log: console.log });
+    const { buf, mime } = img.buf ? { buf: img.buf, mime: sniff(img.buf) } : await download(img.url);
     const src = `data:${mime};base64,${buf.toString('base64')}`;
     const pos = ['top', 'bottom'].includes(a.cat) ? a.cat : 'center';
     if (!first) first = { src, pos };
@@ -167,9 +141,12 @@ export async function processPost(slug, front, page) {
       if (fs.statSync(new URL(file, dir)).size <= 200 * 1024) break;
     }
     const webp = await makeWebp(page, dir, file); // bản WebP 480/800/1200 cho điện thoại
-    const desc = strip(info.extmetadata?.ImageDescription?.value).slice(0, 300);
-    items.push({ file, width: W, height: H, webp, commons: title, ...(a.tim ? { query: a.tim, chon: Number(a.chon) || 1, ungVien: others } : {}), ...(a.cat ? { cat: a.cat } : {}), moTa: desc, credit: c.text, artist: c.artist, license: c.license, source: info.descriptionurl });
-    console.log(`  ${file} ← ${title} (${c.license}, ${c.artist})${desc ? ` · ${desc.slice(0, 120)}` : ''}`);
+    const ungVien = all ? all.slice(0, 12).map((c) => c.key) : undefined;
+    items.push({ file, width: W, height: H, webp, spec: specKey(a), nguon: img.nguon, ...(img.commons ? { commons: img.commons } : {}),
+      ...(a.tim ? { query: a.tim, chon: Number(a.chon) || 1, chosen: img.key, ungVien } : {}), ...(a.cat ? { cat: a.cat } : {}),
+      moTa: img.moTa || '', credit: img.credit, artist: img.artist, license: img.license, source: img.source || '' });
+    console.log(`  ${file} ← ${img.key} (${img.license}, ${img.artist})${img.moTa ? ` · ${img.moTa.slice(0, 120)}` : ''}`);
+    if (all?.length) await sheet(page, slug, i + 1, a.tim, all.slice(0, 12));
   }
   await page.setViewportSize({ width: W, height: OG_H });
   await show(page, coverHtml(first.src, first.pos, CATEGORIES[front.category] || 'Blog', String(front.title || '')));

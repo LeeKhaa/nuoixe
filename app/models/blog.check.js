@@ -8,7 +8,21 @@ import * as xe from './xe.model.js';
 import * as cum from './cum.model.js';
 
 const INTERNAL = [...Object.keys(TOOLS), '/blog', '/gioi-thieu', '/thi-bang-lai-o-to', '/tim-xe'];
-// Ảnh minh hoạ: bài mới phải có ít nhất 1 ảnh (ảnh đầu bài), mỗi ảnh có nguồn Wikimedia Commons và mô tả (alt)
+// Nguồn một ảnh (scripts/anh-nguon.js): tim: (tìm Pexels/Pixabay/Commons), pexels:/pixabay: (id ảnh), commons: (tệp), url: + ghi_cong: (ảnh báo chí của hãng), ai: (ảnh AI)
+const NGUON = ['pexels', 'pixabay', 'commons'];
+export function imageSourceErrors(a, n) {
+  const has = (k) => String(a?.[k] ?? '').trim() !== '';
+  const kinds = ['tim', 'pexels', 'pixabay', 'commons', 'url', 'ai'].filter(has);
+  if (kinds.length !== 1) return [`ảnh ${n}: cần đúng một trong tim:, pexels:, pixabay:, commons:, url:, ai: (đang có ${kinds.length ? kinds.join(', ') : 'không có'})`];
+  const k = kinds[0], v = String(a[k]).trim();
+  if (k === 'commons' && !/^File:.+\.(jpe?g|png)$/i.test(v)) return [`ảnh ${n}: commons: phải là "File:Ten_anh.jpg"`];
+  if ((k === 'pexels' || k === 'pixabay') && !/^\d+$/.test(v)) return [`ảnh ${n}: ${k}: là số id ảnh`];
+  if (k === 'url' && (!/^https:\/\//.test(v) || !has('ghi_cong'))) return [`ảnh ${n}: url: cần link https và ghi_cong: (tên hãng/tác giả để ghi nguồn)`];
+  if (k === 'tim' && has('nguon') && !NGUON.includes(String(a.nguon))) return [`ảnh ${n}: nguon: chỉ nhận ${NGUON.join(', ')}`];
+  if (k === 'ai' && v.length < 20) return [`ảnh ${n}: ai: cần lời tả cảnh cụ thể (tiếng Anh, ≥ 20 ký tự)`];
+  return [];
+}
+// Ảnh minh hoạ: bài mới phải có ít nhất 1 ảnh (ảnh đầu bài), mỗi ảnh có nguồn và mô tả (alt)
 export const IMG = { min: 1, max: 4, alt: [15, 125] };
 export function checkImages(front, body) {
   const e = [];
@@ -17,7 +31,7 @@ export function checkImages(front, body) {
   if (anh.length > IMG.max) e.push(`tối đa ${IMG.max} ảnh`);
   anh.forEach((a, i) => {
     if (a?.tai_len) { if (!/^tai-[a-z0-9]+\.jpg$/.test(String(a.tai_len))) e.push(`ảnh ${i + 1}: tai_len phải là tên tệp tải lên từ trang quản trị (tai-….jpg)`); }
-    else if (a?.commons ? !/^File:.+\.(jpe?g|png)$/i.test(String(a.commons)) : !String(a?.tim || '').trim()) e.push(`ảnh ${i + 1}: cần commons: "File:Ten_anh.jpg" (tệp Wikimedia Commons) hoặc tim: "từ tìm ảnh trên Commons"`);
+    else e.push(...imageSourceErrors(a, i + 1));
     const alt = String(a?.alt || '');
     if (alt.length < IMG.alt[0] || alt.length > IMG.alt[1]) e.push(`ảnh ${i + 1}: alt dài ${alt.length} ký tự, cần ${IMG.alt[0]}–${IMG.alt[1]} (tả đúng nội dung ảnh, tiếng Việt)`);
   });
@@ -79,7 +93,7 @@ export function checkDraft(raw, { keyword = '', existing = [], nums = numbers(),
   const bodyKeys = keys.filter((k) => bodyRaw.includes(k));
   if (bodyKeys.length < LIMITS.placeholders) e.push(`cần ít nhất ${LIMITS.placeholders} số lấy từ ô {{khóa}} trong thân bài (đang có ${bodyKeys.length})`);
   const carNums = new Set(xe.all().flatMap((c) => (c.name.match(/\d+/g) || []).map(Number)));
-  const plain = raw.replace(LEGAL_REF, ' ').replace(/^\s*-?\s*(commons|tim|chon|cat|tai_len):.*$/gm, '').replace(/\{\{[^}]*\}\}/g, ' ').replace(/^(date|reviewed|updated):.*$/gm, '').replace(/\]\([^)]*\)/g, ']').replace(/^(tool|cars):.*$/gm, '');
+  const plain = raw.replace(LEGAL_REF, ' ').replace(/^\s*-?\s*(commons|tim|chon|cat|tai_len|pexels|pixabay|url|ghi_cong|trang|ai|seed|nguon):.*$/gm, '').replace(/\{\{[^}]*\}\}/g, ' ').replace(/^(date|reviewed|updated):.*$/gm, '').replace(/\]\([^)]*\)/g, ']').replace(/^(tool|cars):.*$/gm, '');
   const bad = [...new Set((plain.match(/\d[\d.,]*\d|\d/g) || []).filter((t) => {
     const v = toNum(t);
     return !(Number.isInteger(v) && v <= 12) && !ALLOWED.has(v) && !carNums.has(v) && !isYear(v);

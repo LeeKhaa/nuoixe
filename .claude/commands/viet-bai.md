@@ -94,7 +94,7 @@ faq:
 
 Không ghi `reviewed`. Chỉ người dùng duyệt mới được thêm.
 
-**Ảnh minh hoạ (bắt buộc):** thêm danh sách `anh:` (1–3 ảnh Wikimedia Commons, ghi `tim:` hoặc `commons:`) và chèn ảnh trong bài bằng `![mô tả](anh-N)`, làm đúng mục "Bước 4. Ảnh minh hoạ" trong `.claude/commands/dang-bai.md`. Workflow "Ảnh bài viết" tự tải ảnh khi đẩy nhánh `nhap/<slug>`. **Alt ảnh** (cả `alt:` và `![mô tả]`) chỉ mô tả nội dung ảnh, ngắn khoảng 50 ký tự (tối đa 60), **không chứa nguồn, tác giả, giấy phép hay link ảnh**; nguồn ảnh tự hiện ở dòng "Nguồn ảnh" cuối bài.
+**Ảnh minh hoạ (bắt buộc):** thêm danh sách `anh:` (1–3 ảnh sát nội dung: ưu tiên ảnh chụp Pexels/Pixabay qua `tim:`, rồi ảnh báo chí của hãng `url:`, Commons `commons:`, cuối cùng ảnh AI `ai:`) và chèn ảnh trong bài bằng `![mô tả](anh-N)`, làm đúng mục "7a. Bài viết (ảnh + tự merge)" trong `.claude/commands/dang-bai.md`. Workflow "Ảnh bài viết" tự tải ảnh khi đẩy nhánh `nhap/<slug>`. **Alt ảnh** (cả `alt:` và `![mô tả]`) chỉ mô tả nội dung ảnh, ngắn khoảng 50 ký tự (tối đa 60), **không chứa nguồn, tác giả, giấy phép hay link ảnh**; nguồn ảnh tự hiện ở dòng "Nguồn ảnh" cuối bài.
 
 # Bước 5. Tự kiểm và sửa
 
