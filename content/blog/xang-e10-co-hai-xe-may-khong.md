@@ -8,7 +8,7 @@ category: kien-thuc
 tool: /gia-xang
 cars: [vision, wave-alpha-110, sirius]
 anh:
-  - tim: "gas station Vietnam"
+  - commons: "File:XĂNG DẦU LAN PHƯỢNG - panoramio.jpg"
     alt: "Cột bơm xăng tại cây xăng ở Việt Nam"
   - commons: "File:Yezdi Roadking 2 two stroke engine closeup. two-wheeler motor macro photo motorcycle Ideal Jawa. India traditional vintage Desi Indian bike. Image photographed India by Etan Doronne.jpg"
     alt: "Động cơ xe máy đời cũ có bộ chế hòa khí lộ ra"
