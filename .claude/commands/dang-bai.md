@@ -105,7 +105,7 @@ Lập brief bằng `seo-aeo-geo-ultimate:seo-content`, rồi viết theo `viet-b
 - **Từ khóa chính** ở `title`, đoạn đầu và 1–2 mục `##`, không nhồi.
 - `title` **≤ 60 ký tự** (30–60), `description` **140–155 ký tự** sau khi điền số, không giật tít.
 
-`node scripts/kiem-bai.js content/blog/<slug>.md` kiểm tự động: độ dài title/description, 1.000–2.000 chữ, ≥ 2 link nội bộ + ≥ 1 link công cụ, số tự viết, ảnh, trùng bài. Sửa tới khi đạt.
+`node scripts/kiem-bai.js content/blog/<slug>.md` kiểm tự động: độ dài title/description, 1.000–2.000 chữ, ≥ 2 link nội bộ + ≥ 1 link công cụ, số tự viết, ảnh, trùng bài. Link nội bộ tới mọi trang có thật đều hợp lệ, kể cả trang con như `/thi-bang-lai-xe-may/bien-bao`, `/thi-bang-lai-xe-may/meo-nho` (nên link thẳng trang con đúng ý thay vì trang gốc). Sửa tới khi đạt.
 
 # Bước 6. Cổng chất lượng (bắt buộc trước khi đăng)
 

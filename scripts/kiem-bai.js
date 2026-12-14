@@ -6,6 +6,7 @@ import path from 'node:path';
 import { checkDraft } from '../app/models/blog.check.js';
 import { numbers, CAR_KEYS, GENERAL_KEYS } from '../app/models/blog.numbers.js';
 import { index } from '../app/models/blog.model.js';
+import { routes } from '../app/routes.js';
 
 export function listKeys(nums = numbers()) {
   const out = ['# Khóa chung'];
@@ -27,7 +28,7 @@ export function checkFile(file, { nums = numbers(), existing = index() } = {}) {
   const raw = fs.readFileSync(file, 'utf8');
   const slug = path.basename(file, '.md');
   const keyword = (raw.match(/^keyword:\s*"?(.*?)"?\s*$/m) || [])[1] || '';
-  const errors = checkDraft(raw, { keyword, nums, existing: existing.filter((p) => p.slug !== slug) });
+  const errors = checkDraft(raw, { keyword, nums, existing: existing.filter((p) => p.slug !== slug), paths: new Set(routes.map((r) => r.path)) });
   if (!keyword) errors.unshift('thiếu dòng keyword: "<từ khóa chính>" trong phần đầu');
   return errors;
 }

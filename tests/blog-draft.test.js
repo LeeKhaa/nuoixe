@@ -18,6 +18,10 @@ test('bắt số AI tự viết, khóa lạ, link ngoài, thiếu từ khóa, tr
   has(checkDraft(draft({ extra: ' {{vision.gia-ao}}' }), { keyword: 'vision hay lead', existing, nums }), 'không tồn tại');
   has(checkDraft(draft({ extra: ' [nguồn](https://vi.wikipedia.org)' }), { keyword: 'vision hay lead', existing, nums }), 'link không hợp lệ');
   has(checkDraft(draft({ extra: ' [xe lạ](/xe/xe-bay)' }), { keyword: 'vision hay lead', existing, nums }), 'link không hợp lệ');
+  // Trang con có thật (route) hợp lệ khi truyền paths; trang không có thì vẫn lỗi
+  const paths = new Set(['/thi-bang-lai-xe-may/bien-bao']);
+  assert.ok(!checkDraft(draft({ extra: ' [biển báo](/thi-bang-lai-xe-may/bien-bao)' }), { keyword: 'vision hay lead', existing, nums, paths }).some((m) => m.includes('link không hợp lệ')));
+  has(checkDraft(draft({ extra: ' [chương lạ](/thi-bang-lai-xe-may/khong-co)' }), { keyword: 'vision hay lead', existing, nums, paths }), 'link không hợp lệ');
   has(checkDraft(draft({ title: 'Nên mua xe tay ga nào cho người đi làm phố?' }), { keyword: 'vision hay lead', existing, nums }), 'title phải chứa');
   has(checkDraft(draft({ title: 'Lãi phẳng và lãi giảm dần: gói nào rẻ hơn với vision hay lead?' }), { keyword: 'vision hay lead', existing, nums }), 'quá giống');
   has(checkDraft(draft({ extra: ' Hai xe chênh nhau vài triệu đồng.' }), { keyword: 'vision hay lead', existing, nums }), 'bằng chữ');
