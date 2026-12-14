@@ -2,7 +2,6 @@
 title: "Cách tính tiền xăng xe máy đi làm mỗi tháng (có bảng)"
 description: "Cách tính tiền xăng xe máy mỗi tháng từ quãng đường, mức ăn xăng và giá xăng, kèm bảng tiền xăng các xe phổ biến khi đi 15, 30, 50 km/ngày."
 date: 2026-12-06T09:04
-updated: 2026-12-12
 reviewed: 2026-12-06
 keyword: "cách tính tiền xăng xe máy"
 category: chi-phi

@@ -29,7 +29,7 @@ Site mới (Google bắt đầu hiển thị từ 8/12), nên tháng này lo **n
 
 **Tránh**: như tuần trước (sang tên, xe cho nữ, màu xe, xem ngày, trọng lượng đơn lẻ) + "xăng E10" (đã có bài 14/12) + "xe côn tay tiết kiệm xăng" (13/12).
 
-**Bài cũ cần cập nhật** (tính là 1 bài của ngày, giữ slug, ghi `updated:`):
+**Bài cũ cần cập nhật** (tính là 1 bài của ngày, giữ slug, giữ `date`, không ghi `updated:`):
 1. ~~`lai-phang-va-lai-giam-dan`~~, ~~`mua-xe-may-cho-sinh-vien`~~ — xong 14/12 (báo cáo tuần). Không sửa lại trước 28/12.
 2. `tra-gop-0-phan-tram-co-that-khong` (825 chữ) — thêm cách đọc hợp đồng 0% (phí hồ sơ, bảo hiểm khoản vay) bằng số từ công cụ.
 3. `winner-x-hay-exciter-155` (863 chữ), `gui-xe-may-o-ha-noi-moi-thang-het-bao-nhieu` (873 chữ) — bổ sung thật, có nguồn.

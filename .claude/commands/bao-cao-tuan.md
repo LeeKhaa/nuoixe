@@ -39,14 +39,14 @@ Dùng skill `seo-aeo-geo-ultimate:seo-performance` để đọc số đúng các
 
 # Bước 3. Làm mới tối đa 2 trang + cập nhật 2 bài cũ
 
-**a. Cập nhật 2 bài cũ có số liệu lỗi thời**: chọn 2 bài blog có số/quy định đã cũ (giá xe, giá xăng, mức phạt, lãi suất đổi; văn bản luật bị thay thế; `updated` lâu nhất) hoặc còn dưới 1.000 chữ (ghi trong nhật ký). Cập nhật số qua ô `{{khóa}}`/`data/so-lieu-blog.json` có nguồn và ngày, bổ sung nội dung thật (không độn), ghi `updated: <hôm nay>`. Bài trùng với trang làm mới ở mục b thì tính chung.
+**a. Cập nhật 2 bài cũ có số liệu lỗi thời**: chọn 2 bài blog có số/quy định đã cũ (giá xe, giá xăng, mức phạt, lãi suất đổi; văn bản luật bị thay thế) hoặc còn dưới 1.000 chữ (ghi trong nhật ký). Cập nhật số qua ô `{{khóa}}`/`data/so-lieu-blog.json` có nguồn và ngày, bổ sung nội dung thật (không độn); giữ nguyên `date`, **không thêm/sửa `updated:`** (chủ web 14/12: sửa bài không đổi ngày đăng/cập nhật hiển thị). Bài trùng với trang làm mới ở mục b thì tính chung.
 
 **b. Làm mới theo Search Console**: chọn tối đa **2** trang từ mục 2.3 (ưu tiên hiển thị cao nhất), bỏ trang đã làm mới trong 21 ngày qua (xem `seo/bao-cao-tuan.md`). Không có ứng viên đạt ngưỡng thì **không sửa gì**, chỉ báo cáo; không sửa cho có.
 
 - **Bài blog** (`content/blog/<slug>.md`): dựa trên các query thật trang đó đang có hiển thị:
   - thêm/viết lại đoạn trả lời thẳng cho query đó (đoạn mở đầu, một mục `##`, hoặc một câu FAQ), đưa cụm từ của query vào `title`/`description`/H2 nếu tự nhiên;
   - cập nhật số đã cũ (dùng ô `{{khóa}}`, xem `node scripts/kiem-bai.js --khoa`), thêm link nội bộ từ 1–2 bài liên quan tới trang này;
-  - ghi `updated: <hôm nay YYYY-MM-DD>` ở phần đầu bài. Không đổi `slug`, không đổi `date`.
+  - Không đổi `slug`; giữ nguyên `date`, **không thêm/sửa `updated:`** (chủ web 14/12: sửa bài không đổi ngày đăng/cập nhật hiển thị). Ngày sửa chỉ ghi trong nhật ký `seo/`.
   - Kiểm bằng `seo-aeo-geo-ultimate:seo-content` (rà biên tập) và `seo-aeo-geo-ultimate:seo-aeo` (trả lời thẳng query chưa).
 - **Trang công cụ/thông tin** (vd `/gia-xang`, `/thi-bang-lai-xe-may/...`): nằm trong code (template/model), **không tự sửa**; ghi đề xuất cụ thể (title/description/đoạn mới) vào báo cáo và mục "Việc cần quyết định" của `seo/seo-log.md` để chủ site quyết.
 - Không đổi URL, không xóa nội dung đang có thứ hạng, không nhồi từ khóa.

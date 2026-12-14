@@ -830,3 +830,9 @@ test('trang chọn hạng bằng /thi-bang-lai: 5 nhóm, 15 hạng, số liệu 
     assert.match(read(`${p}/index.html`), /<a href="\/thi-bang-lai">Thi bằng lái<\/a>/, p);
   }
 });
+
+test('bài blog không có updated: sửa bài giữ nguyên ngày đăng hiển thị (yêu cầu chủ web 14/12/2026)', () => {
+  const dir = new URL('../content/blog/', import.meta.url);
+  const bad = fs.readdirSync(dir).filter((f) => f.endsWith('.md') && /^updated:/m.test(fs.readFileSync(new URL(f, dir), 'utf8').split(/\n---\n/)[0]));
+  assert.deepEqual(bad, []);
+});

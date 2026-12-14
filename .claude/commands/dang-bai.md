@@ -88,7 +88,7 @@ Chấm mỗi ứng viên **1–5** theo 5 tiêu chí, cộng điểm (tối đa 
 Chạy `seo-aeo-geo-ultimate:seo-research` với ứng viên tốt nhất để kiểm ý định và ăn thịt từ khóa (kể cả với trang công cụ như `/kiem-dinh-khi-thai`, `/muc-phat-xe-may`).
 
 - Lần sáng chọn **2 chủ đề: 1 thời sự + 1 evergreen** (khi không có chủ đề thời sự nào đạt ≥ 15 điểm thì chọn 2 evergreen và ghi lý do). Ghi cả 2 vào nhật ký ngay (mục "Kế hoạch") kèm điểm từng tiêu chí, để lần chiều dùng.
-- Ứng viên **gần giống bài cũ** (cùng ý định): **không viết bài mới, mà cập nhật bài cũ** (thêm mục, số mới, FAQ; ghi `updated: <hôm nay>`; giữ slug và `date`). Lần cập nhật đó tính là 1 bài của ngày.
+- Ứng viên **gần giống bài cũ** (cùng ý định): **không viết bài mới, mà cập nhật bài cũ** (thêm mục, số mới, FAQ; giữ slug; giữ nguyên `date`, **không thêm/sửa `updated:`** (chủ web 14/12: sửa bài không đổi ngày đăng/cập nhật hiển thị)). Lần cập nhật đó tính là 1 bài của ngày.
 - Xếp vào **cụm chủ đề**: chon-xe → `/chon-xe-may`, tra-gop → `/mua-xe-tra-gop`, chi-phi/kien-thuc → `/nuoi-xe-may`, luat-xe → `/luat-xe-may`, bài thi bằng lái ghi `cum: thi-bang-lai`. Ưu tiên lấp chỗ trống của cụm mỏng.
 - Thêm 1 dòng vào `content/chu-de.csv` cho từ khóa đã chọn (`trang_thai` = `da-viet`).
 
@@ -159,7 +159,7 @@ Cập nhật bài cũ (Bước 4): làm trên nhánh `nhap/<slug-bai-cu>` như t
 
 Từ Bước 2b, chọn tối đa **2 bài blog** (chỉ sửa được `title`/`description` trong `content/blog/<slug>.md`; trang công cụ là code, chỉ ghi đề xuất vào "Việc cần quyết định"). Bỏ trang đã sửa title/meta trong 14 ngày qua (xem nhật ký).
 
-- Title mới vẫn chứa từ khóa chính, đưa vào cụm từ query thật đang có hiển thị, ≤ 60 ký tự, không giật tít; description 140–155 ký tự nói rõ người đọc nhận được gì. Giữ slug, `date`; ghi `updated: <hôm nay>`.
+- Title mới vẫn chứa từ khóa chính, đưa vào cụm từ query thật đang có hiển thị, ≤ 60 ký tự, không giật tít; description 140–155 ký tự nói rõ người đọc nhận được gì. Giữ slug; giữ nguyên `date`, **không thêm/sửa `updated:`** (chủ web 14/12: sửa bài không đổi ngày đăng/cập nhật hiển thị).
 - Ghi vào nhật ký **cũ → mới**, kèm vị trí, hiển thị, CTR lúc sửa (để thứ Hai đo lại sau ≥ 14 ngày).
 - Đăng: nhánh `seo/ctr-<yyyy-mm-dd>` (không dùng `nhap/`, vì workflow duyệt bài sẽ tìm bài theo tên nhánh), PR tiêu đề `blog: sửa title/meta <slug>`; `kiem-bai.js` không áp dụng cho bài đã đăng, chạy `npm test` và `npm run build`, rồi tự merge như trên. Có thể gộp vào PR của bài trong cùng lần chạy.
 

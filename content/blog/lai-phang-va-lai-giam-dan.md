@@ -2,7 +2,6 @@
 title: "Lãi phẳng và lãi giảm dần: cách tính, gói nào rẻ hơn?"
 description: "Cùng 1,5%/tháng nhưng lãi phẳng tính trên số vay ban đầu nên lãi thật gần gấp đôi lãi giảm dần. Cách tính, lịch trả nợ, bảng quy đổi dễ hiểu."
 date: 2026-12-06T09:03
-updated: 2026-12-14
 reviewed: 2026-12-06
 keyword: "lãi phẳng và lãi giảm dần"
 category: tra-gop

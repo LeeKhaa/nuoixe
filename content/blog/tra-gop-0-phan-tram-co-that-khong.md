@@ -2,7 +2,6 @@
 title: "Trả góp 0% có thật là 0% không? Cách tính lãi thật"
 description: "Trả góp 0% nhưng phải mua bảo hiểm khoản vay và trả phí thu hộ thì lãi suất thật không còn là 0%. Cách tính, ví dụ với {{ab160.ten}} và câu nên hỏi."
 date: 2026-12-06T09:02
-updated: 2026-12-11
 reviewed: 2026-12-06
 keyword: "trả góp 0%"
 category: tra-gop
