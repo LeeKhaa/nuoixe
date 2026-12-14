@@ -1,8 +1,8 @@
 ---
 title: "Thi bằng lái A1 bao nhiêu tiền? Đủ các khoản năm 2026"
 description: "Thi bằng lái A1 bao nhiêu tiền: phí thi lý thuyết {{sl.gplx-phi-ly-thuyet}}, thực hành {{sl.gplx-phi-thuc-hanh}}, cấp bằng {{sl.gplx-le-phi-cap}}, cộng học phí và tiền khám sức khỏe tự trả."
-date: 2026-12-14T16:40
-draft: true
+date: 2026-12-14T16:31
+reviewed: 2026-12-14
 keyword: "thi bằng lái A1 bao nhiêu tiền"
 category: kien-thuc
 cum: thi-bang-lai
