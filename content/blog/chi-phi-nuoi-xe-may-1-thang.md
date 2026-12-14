@@ -8,8 +8,11 @@ category: chi-phi
 tool: /chi-phi-nuoi-xe
 cars: [vision, wave-alpha-110, air-blade-160]
 anh:
-  - commons: "File:Nam Trung Yên Gas Station of Mạc Thái Tông Street 03-01-2016.jpg"
-    alt: "Xe máy vào đổ xăng ở cây xăng Petrolimex, Hà Nội"
+  - pexels: "5594382"
+    alt: "Người phụ nữ đổ xăng vào bình xăng xe tay ga"
+  - ai: "close-up of used engine oil draining from the drain bolt under a scooter engine into a black plastic pan, mechanic hand holding a wrench, small motorbike repair shop in Vietnam, daylight, plain unbranded objects"
+    alt: "Thợ thay nhớt cho xe tay ga ở tiệm sửa xe"
+    chu_thich: "Ảnh minh họa: thay nhớt định kỳ là khoản chi đều đặn"
 summary: "Đi 30 km/ngày, 26 ngày/tháng, {{vision.ten}} tốn khoảng {{vision.nuoi30}} mỗi tháng cho xăng và bảo hiểm bắt buộc. Gửi xe tháng trên phố trong Vành đai I Hà Nội thêm {{sl.gui-xe-thang-hn}}, chưa kể nhớt và bảo dưỡng."
 faq:
   - q: "Nuôi xe máy 1 tháng tốn bao nhiêu là bình thường?"
@@ -78,6 +81,8 @@ Bảo hiểm trách nhiệm dân sự bắt buộc cho xe máy trên 50 cc là *
 Bảo hiểm tự nguyện (vật chất xe, người ngồi trên xe) là tùy chọn, giá do từng công ty bảo hiểm đưa ra.
 
 ## Thay nhớt và bảo dưỡng
+
+![Thợ thay nhớt cho xe tay ga ở tiệm sửa xe](anh-2)
 
 Nhớt thay theo số km, nên quy ra tháng như sau:
 
