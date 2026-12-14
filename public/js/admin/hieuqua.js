@@ -69,7 +69,7 @@ export async function seoPage(main, params = new URLSearchParams(), { fresh = fa
   const t = d.totals;
   const span = `${dm(d.range.cur.startDate)}–${dmy(d.range.cur.endDate)}`;
 
-  main.innerHTML = `${head(`Số liệu Search Console ${esc(span)}, so với ${days} ngày trước đó. Google trễ 2–3 ngày; lấy lúc ${esc(when(d.at))}.`)}
+  main.innerHTML = `${head(`Số liệu Search Console ${esc(span)}, so với ${days} ngày trước đó. Giống “${days} ngày qua” trên Search Console; số 1–2 ngày gần nhất có thể còn tăng nhẹ. Lấy lúc ${esc(when(d.at))}.`)}
   <div class="stats ad-stats">
     <div class="stat"><span class="stat__label">Lượt bấm</span><span class="stat__value">${money(t.cur.clicks)}</span><span class="stat__note">${delta(t.cur.clicks, t.prev.clicks)}</span></div>
     <div class="stat"><span class="stat__label">Lượt hiển thị</span><span class="stat__value">${money(t.cur.impressions)}</span><span class="stat__note">${delta(t.cur.impressions, t.prev.impressions)}</span></div>

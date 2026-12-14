@@ -10,13 +10,15 @@
 // Chung:
 //   GSC_SITE          (tùy chọn) tên trang trong Search Console: sc-domain:camnangxeviet.com (mặc định)
 //                     hoặc https://camnangxeviet.com/ nếu trang được thêm theo tiền tố URL
-// Số liệu Google trễ 2–3 ngày nên kỳ xem kết thúc 3 ngày trước hôm nay. Kết quả giữ trong bộ nhớ 1 giờ.
+// Lấy số giống mặc định của Search Console (gồm số mới chưa chốt, dataState 'all'): kỳ xem kết thúc ở ngày
+// mới nhất Google đã có số, nên khớp với "28 ngày qua" trên Search Console. Số 1–2 ngày cuối có thể còn tăng nhẹ.
+// Kết quả giữ trong bộ nhớ 1 giờ (nút Làm mới lấy lại ngay).
 import { json, fail } from './admin-core.js';
 
 export const DEFAULT_SITE = 'sc-domain:camnangxeviet.com';
 const SCOPE = 'https://www.googleapis.com/auth/webmasters.readonly';
 const TOKEN_URL = 'https://oauth2.googleapis.com/token';
-const LAG_DAYS = 3;
+const LAG_DAYS = 3; // chỉ dùng khi Google chưa có số ngày nào gần đây
 const DAYS = [7, 28, 90];
 const CACHE_MS = 3600e3;
 // “Sắp lên trang 1”: vị trí trung bình 8–20 và đủ lượt hiển thị (tính theo 28 ngày)
@@ -89,10 +91,11 @@ async function query(env, token, body) {
   return d.rows || [];
 }
 
-// Khoảng ngày: kỳ đang xem (kết thúc LAG_DAYS ngày trước) và kỳ trước đó cùng độ dài
-export function ranges(days, now = Date.now()) {
+// Khoảng ngày: kỳ đang xem kết thúc ở endDate ('YYYY-MM-DD', ngày mới nhất có số) và kỳ trước đó cùng độ dài.
+// Không có endDate thì lùi LAG_DAYS ngày từ hôm nay.
+export function ranges(days, endDate, now = Date.now()) {
   const D = 864e5;
-  const end = now - LAG_DAYS * D;
+  const end = endDate ? Date.parse(`${endDate}T00:00:00Z`) - 7 * 3600e3 : now - LAG_DAYS * D;
   return {
     cur: { startDate: day(end - (days - 1) * D), endDate: day(end) },
     prev: { startDate: day(end - (2 * days - 1) * D), endDate: day(end - days * D) },
@@ -128,8 +131,13 @@ export async function seoData(env, days, now = Date.now(), { fresh = false } = {
   const hit = dataCache.get(k);
   if (hit && !fresh && now - hit.at < CACHE_MS) return hit.data;
   const token = await accessToken(env, now);
-  const range = ranges(days, now);
-  const q = (r, extra = {}) => query(env, token, { ...r, type: 'web', dataState: 'final', ...extra });
+  const q = (r, extra = {}) => query(env, token, { ...r, type: 'web', dataState: 'all', ...extra });
+  // Ngày mới nhất Google đã có số (thường hôm qua hoặc hôm kia), như Search Console dùng cho "28 ngày qua"
+  const recent = await q({ startDate: day(now - 10 * 864e5), endDate: day(now) }, { dimensions: ['date'] });
+  // Bỏ ngày hôm nay theo giờ Mỹ (giờ của Search Console): số trong ngày chưa đủ, Search Console cũng không tính vào "28 ngày qua"
+  const todayPT = new Date(now - 8 * 3600e3).toISOString().slice(0, 10);
+  const latest = recent.map((r) => r.keys[0]).filter((d) => d < todayPT).sort().pop() || '';
+  const range = ranges(days, latest, now);
   const [totCur, totPrev, pagesCur, pagesPrev, pq] = await Promise.all([
     q(range.cur), q(range.prev),
     q(range.cur, { dimensions: ['page'], rowLimit: 1000 }),

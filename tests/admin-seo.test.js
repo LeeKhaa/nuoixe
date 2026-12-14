@@ -18,6 +18,7 @@ const PEM = `-----BEGIN PRIVATE KEY-----\\n${Buffer.from(await subtle.exportKey(
 
 const row = (keys, clicks, impressions, position) => ({ keys, clicks, impressions, ctr: impressions ? clicks / impressions : 0, position });
 const U = 'https://camnangxeviet.com';
+const LATEST = '2026-12-12'; // ngày mới nhất Google có số (giả lập)
 let calls, gscStatus;
 beforeEach(() => {
   resetAccessCache(); resetSeoCache(); calls = []; gscStatus = 200;
@@ -44,8 +45,10 @@ beforeEach(() => {
       assert.equal(init.headers.authorization, 'Bearer tok');
       assert.ok(url.includes(encodeURIComponent('sc-domain:camnangxeviet.com')));
       const b = JSON.parse(init.body);
-      const prev = b.startDate < ranges(28).cur.startDate;
+      assert.equal(b.dataState, 'all', 'lấy cả số chưa chốt như Search Console');
       const dims = (b.dimensions || []).join(',');
+      if (dims === 'date') return Response.json({ rows: [row([LATEST], 3, 90, 9), row(['2026-12-10'], 4, 100, 9)] });
+      const prev = b.startDate < ranges(28, LATEST).cur.startDate;
       if (!dims) return Response.json({ rows: [row([], prev ? 80 : 100, 4000, prev ? 14 : 12.5)] });
       if (dims === 'page') return Response.json({ rows: prev ? [row([`${U}/blog/a`], 10, 300, 15)] : [row([`${U}/blog/a`], 30, 900, 9.4), row([`${U}/gia-xang`], 50, 2000, 6)] });
       return Response.json({ rows: [row([`${U}/blog/a`, 'tiền xăng đi làm'], 5, 400, 11.2), row([`${U}/blog/a`, 'xăng'], 0, 3, 15), row([`${U}/gia-xang`, 'giá xăng hôm nay'], 50, 2000, 3)] });
@@ -71,6 +74,7 @@ test('hiệu quả: chưa cấu hình thì báo các bước kết nối, không
 test('hiệu quả: ký JWT tài khoản dịch vụ, gộp số theo trang, từ khoá sắp lên trang 1, giữ trong bộ nhớ', async () => {
   const r = await call('seo?days=28');
   assert.equal(r.status, 200, JSON.stringify(r.data));
+  assert.deepEqual(r.data.range.cur, { startDate: '2026-11-15', endDate: LATEST }, 'kỳ xem kết thúc ở ngày mới nhất có số');
   assert.equal(r.data.totals.cur.clicks, 100);
   assert.equal(r.data.totals.prev.clicks, 80);
   const a = r.data.pages.find((x) => x.path === '/blog/a');
@@ -95,8 +99,9 @@ test('hiệu quả: chưa thêm tài khoản vào Search Console thì hướng d
   assert.equal((await call('seo?days=7', env({ GSC_PRIVATE_KEY: 'rác' }))).status, 503);
 });
 
-test('hiệu quả: khoảng ngày lùi 3 ngày, kỳ trước nối liền', () => {
-  const r = ranges(28, Date.parse('2026-12-11T03:00:00Z'));
+test('hiệu quả: kỳ xem kết thúc ở ngày mới nhất có số, kỳ trước nối liền; chưa có số thì lùi 3 ngày', () => {
+  assert.deepEqual(ranges(7, '2026-12-12'), { cur: { startDate: '2026-12-06', endDate: '2026-12-12' }, prev: { startDate: '2026-11-29', endDate: '2026-12-05' } });
+  const r = ranges(28, '', Date.parse('2026-12-11T03:00:00Z'));
   assert.deepEqual(r.cur, { startDate: '2026-11-11', endDate: '2026-12-08' });
   assert.deepEqual(r.prev, { startDate: '2026-10-14', endDate: '2026-11-10' });
   const s = shape({ totCur: [], totPrev: [], pagesCur: [], pagesPrev: [], pq: [row([`${U}/x/`, 'q'], 0, 50, NEAR.to + 1)] }, 7, r);
