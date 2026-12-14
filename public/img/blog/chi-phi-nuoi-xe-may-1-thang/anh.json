@@ -1,5 +1,5 @@
 {
-  "hash": "cf05caa7355f",
+  "hash": "54a3dc23976f",
   "cover": "cover.jpg",
   "items": [
     {
@@ -28,9 +28,9 @@
         800,
         1200
       ],
-      "spec": "ai:a mechanic changing engine oil of a scooter in a small motorbike repair shop in Vietnam, oil draining into a pan, close-up, daylight:1",
+      "spec": "ai:close-up of used engine oil draining from the drain bolt under a scooter engine into a black plastic pan, mechanic hand holding a wrench, small motorbike repair shop in Vietnam, daylight, plain unbranded objects:1",
       "nguon": "ai",
-      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): a mechanic changing engine oil of a scooter in a small motorbike repair shop in Vietnam, oil draining into a pan, close-up, daylight",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): close-up of used engine oil draining from the drain bolt under a scooter engine into a black plastic pan, mechanic hand holding a wrench, small motorbike repair shop in Vietnam, daylight, plain unbranded objects",
       "credit": "Ảnh minh họa tạo bằng AI",
       "artist": "AI",
       "license": "Ảnh tạo bằng AI",
