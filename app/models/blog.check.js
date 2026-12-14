@@ -36,7 +36,8 @@ const toNum = (t) => Number(t.replace(/\.(?=\d{3}\b)/g, '').replace(',', '.'));
 
 export const LIMITS = { title: [30, 60], description: [140, 155], words: [1000, 2000], blogLinks: 2, placeholders: 3, faq: 2, h2: 3 };
 
-export function checkDraft(raw, { keyword = '', existing = [], nums = numbers(), images = true } = {}) {
+// paths: tập đường dẫn route thật của web (kiem-bai.js truyền vào); có thì link tới mọi trang con có thật (vd /thi-bang-lai-xe-may/bien-bao) đều hợp lệ
+export function checkDraft(raw, { keyword = '', existing = [], nums = numbers(), images = true, paths = null } = {}) {
   const e = [];
   const m = String(raw).match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
   if (!m) return ['Thiếu phần đầu YAML nằm giữa hai dòng ---'];
@@ -97,6 +98,7 @@ export function checkDraft(raw, { keyword = '', existing = [], nums = numbers(),
     if (!h.startsWith('/')) return true;
     const p = h.split(/[?#]/)[0];
     if (INTERNAL.includes(p) || cum.all().some((h) => h.path === p)) return false;
+    if (paths?.has(p.replace(/\/$/, '') || '/')) return false;
     if (p.startsWith('/xe/')) return !slugs.has(p.slice(4));
     if (p.startsWith('/blog/')) return !existing.some((x) => x.slug === p.slice(6));
     return true;

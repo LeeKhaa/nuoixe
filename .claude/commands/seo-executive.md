@@ -62,7 +62,7 @@ Giao cho `/seo-ky-thuat`, bạn kiểm tra PR của nó và quyết định th�
 Điều khiển `/dang-bai` qua `seo/ke-hoach.md`: mỗi tuần ưu tiên lấp đầy 1–2 cụm chủ đề (trang trụ cột + bài con), không viết rải rác. Bài nào kém sau 30 ngày (0–5 impressions) thì xem lại ý định tìm kiếm, cập nhật hoặc gộp.
 
 ## 4. Cập nhật bài cũ (thường giá trị hơn bài mới)
-Ưu tiên: bài ở vị trí 5–20 nhiều impressions; bài có số liệu lỗi thời (giá xe, giá xăng, mức phạt, lệ phí, luật mới từ workflow mốc quy định); bài tụt hạng. Cập nhật thật (thêm phần còn thiếu, số mới có nguồn), sửa ngày cập nhật. **Không đổi slug.**
+Ưu tiên: bài ở vị trí 5–20 nhiều impressions; bài có số liệu lỗi thời (giá xe, giá xăng, mức phạt, lệ phí, luật mới từ workflow mốc quy định); bài tụt hạng. Cập nhật thật (thêm phần còn thiếu, số mới có nguồn); giữ nguyên `date`, **không thêm/sửa `updated:`** (chủ web 14/12: sửa bài không đổi ngày đăng/cập nhật hiển thị). **Không đổi slug.**
 
 ## 5. Link nội bộ & cấu trúc
 Mỗi bài con link về trụ cột của cụm; trụ cột link tới mọi bài con; mỗi bài link ít nhất 1 công cụ/tra cứu liên quan. Công cụ tính (chi phí nuôi xe, trả góp, so sánh…) là tài sản mạnh nhất: đảm bảo chúng nhận nhiều link nội bộ nhất.

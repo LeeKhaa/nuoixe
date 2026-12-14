@@ -2,7 +2,6 @@
 title: "Winner R ăn xăng bao nhiêu? Vì sao cao hơn Winner X"
 description: "Winner R ăn {{winner-r.l100}} L/100 km theo Honda, cao hơn Winner X ({{winner-x.l100}}). Lý do là cách đo khác nhau, kèm bảng tiền xăng mỗi tháng và cách tự đo."
 date: 2026-12-06T09:01
-updated: 2026-12-11
 reviewed: 2026-12-06
 keyword: "winner r ăn xăng"
 category: chon-xe
