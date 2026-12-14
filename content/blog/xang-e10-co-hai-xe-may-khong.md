@@ -1,8 +1,8 @@
 ---
 title: "Xăng E10 có hại xe máy không? Xe nào nên dùng E5"
 description: "Xăng E10 có hại xe máy không? Danh sách xe Honda, Yamaha, Suzuki dùng được E10, xe nên giữ E5, mức hao xăng thêm và tiền xăng mỗi tháng thực tế."
-date: 2026-12-14T08:45
-draft: true
+date: 2026-12-14T08:31
+reviewed: 2026-12-14
 keyword: "xăng E10 có hại xe máy không"
 category: kien-thuc
 tool: /gia-xang
