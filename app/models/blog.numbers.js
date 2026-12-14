@@ -80,6 +80,20 @@ export function numbers() {
   set('giam24.tra-thang', formatVND(red24.monthly));
   set('giam24.tong-lai', formatVND(red24.interest));
   set('chenh.phang-giam', formatVND(flat.interest - red.interest));
+  // Lịch trả nợ lãi giảm dần của gói mẫu: tháng 1, 2, 3, 6 và tháng cuối
+  for (const m of [1, 2, 3, 6, 12]) {
+    const r = red.schedule[m - 1];
+    set(`lich.t${m}.goc`, formatVND(r.principal));
+    set(`lich.t${m}.lai`, formatVND(r.interest));
+    set(`lich.t${m}.con`, formatVND(r.balance));
+  }
+  // Bảng quy đổi: lãi phẳng x%/tháng tương đương lãi suất thật mỗi năm (tính trên dư nợ còn lại)
+  for (const r of [1, 1.2, 1.5, 2]) {
+    const k = String(r).replace('.', '-');
+    set(`qd${k}.k12`, pct(plan({ ...base, ratePct: r, method: 'phang' }).realYearly));
+    set(`qd${k}.muc`, pct(r / 100));
+    set(`qd${k}.giam12`, pct(plan({ ...base, ratePct: r }).realYearly));
+  }
   set('0.tra-thang', formatVND(zero.monthly));
   set('0.bao-hiem', formatVND(zero.insurance));
   set('0.thu-ho-ca-ky', formatVND(15000 * 12));
@@ -234,6 +248,8 @@ export const GENERAL_KEYS = {
   'xang.gia': 'giá xăng RON 95 site đang dùng (đồng/lít)', 'xang.ghi-chu': 'ghi chú giá xăng, vd. "giá vùng 1 từ 03/12/2026"; viết trong ngoặc sau {{xang.gia}}', 'ngay-du-lieu': 'ngày tra dữ liệu xe',
   'vay.so-vay': 'số vay ví dụ (Air Blade 160, trả trước 30%)', 'phang.tong-lai': 'tổng lãi phẳng 1,5%/tháng 12 tháng của khoản vay ví dụ',
   'giam.tong-lai': 'tổng lãi giảm dần 1,5%/tháng 12 tháng của khoản vay ví dụ', 'phang.lai-that-nam': 'lãi suất thật/năm của lãi phẳng 1,5%/tháng',
-  'giam.lai-that-nam': 'lãi suất thật/năm của lãi giảm dần 1,5%/tháng', '0.lai-that-nam': 'lãi suất thật/năm của gói 0% có bảo hiểm 5% + phí thu hộ 15.000 đ/tháng',
+  'giam.lai-that-nam': 'lãi suất thật/năm của lãi giảm dần 1,5%/tháng',
+  'lich.t1.goc': 'lịch trả nợ gói mẫu (lãi giảm dần 1,5%, 12 tháng): gốc tháng 1; có t1/t2/t3/t6/t12 × goc/lai/con (gốc, lãi, nợ còn lại)',
+  'qd1-5.k12': 'lãi phẳng 1,5%/tháng (12 tháng) quy ra lãi suất thật/năm; có qd1, qd1-2, qd1-5, qd2 × k12 (lãi phẳng) / giam12 (lãi giảm dần cùng con số)', '0.lai-that-nam': 'lãi suất thật/năm của gói 0% có bảo hiểm 5% + phí thu hộ 15.000 đ/tháng',
   '0.tong-them': 'tổng tiền trả thêm của gói 0% đó so với mua thẳng',
 };

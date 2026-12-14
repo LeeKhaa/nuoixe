@@ -1,6 +1,7 @@
 ---
 date: 2026-12-10T14:43
 reviewed: 2026-12-10
+updated: 2026-12-14
 keyword: "mua xe máy cho sinh viên"
 title: "Kinh nghiệm mua xe máy cho sinh viên tiết kiệm nhất"
 description: "Hướng dẫn mua xe máy cho sinh viên từ việc chọn xe số hay xe ga, tính tiền xăng hàng tháng đến bài toán ngân sách nuôi xe thực tế khi đi học."
@@ -47,7 +48,22 @@ Bên cạnh số tiền mua xe ban đầu, chi phí vận hành xe mỗi tháng 
 
 *   **Tiền xăng:** Nếu đi lại nhẹ nhàng khoảng 15 km/ngày trong 26 ngày/tháng, tiền xăng chỉ tốn {{wave-alpha-110.xang15}} với xe Wave Alpha hoặc {{vision.xang15}} với xe Vision. Nếu đi làm thêm nhiều khoảng 50 km/ngày, số tiền xăng mỗi tháng có thể lên tới {{wave-alpha-110.xang50}} hoặc {{vision.xang50}}.
 *   **Bảo hiểm bắt buộc:** Phí bảo hiểm TNDS bắt buộc theo quy định là {{phi.bao-hiem}} (tương đương {{phi.bao-hiem-thang}} mỗi tháng).
-*   **Chi phí thay nhớt và gửi xe:** Tùy thuộc vào giá vé tháng tại ký túc xá hoặc khu nhà trọ, cộng thêm việc thay nhớt định kỳ sau mỗi quãng đường nhất định.
+*   **Gửi xe:** Ký túc xá và nhà trọ mỗi nơi một giá. Nếu phải gửi ở điểm trông giữ trên lòng đường, hè phố tại Hà Nội, vé tháng trong Vành đai I là {{sl.gui-xe-thang-hn}}, các phố hạn chế xe ở khu lõi là {{sl.gui-xe-thang-hn-loi}}; gửi lượt cả ngày và đêm là {{sl.gui-xe-luot-hn}}/lượt. Cách tính khi nào nên mua vé tháng có ở bài [gửi xe máy ở Hà Nội mỗi tháng hết bao nhiêu](/blog/gui-xe-may-o-ha-noi-moi-thang-het-bao-nhieu).
+*   **Thay nhớt, bảo dưỡng:** Làm theo lịch trong sổ bảo hành của xe (mỗi hãng, mỗi mẫu một khác), và để riêng một khoản nhỏ mỗi tháng thay vì đợi hỏng mới sửa.
+
+## Chi phí và giấy tờ sinh viên hay quên
+
+Ngoài xăng và gửi xe, có vài khoản không phát sinh hằng tháng nhưng dễ làm hụt ngân sách nếu không biết trước:
+
+| Khoản | Xe mới mua | Xe cũ mua lại |
+|---|---|---|
+| Bảo hiểm bắt buộc | {{phi.bao-hiem}}/năm, mua ngay khi nhận xe | {{phi.bao-hiem}}/năm, kiểm tra hạn của giấy cũ |
+| Kiểm định khí thải | Lần đầu sau {{sl.kdkt-lan-dau-xe-moi}} tính từ ngày xuất xưởng, gần như hết thời đi học chưa phải kiểm | Xe càng nhiều năm tuổi thì chu kỳ càng ngắn; xe đời sâu nhất phải kiểm mỗi {{sl.kdkt-chu-ky-tren-12-nam}} |
+| Sang tên | Không cần, xe đứng tên bạn hoặc gia đình từ đầu | Bắt buộc làm; chủ xe không làm thủ tục bị phạt {{sl.phat-khong-sang-ten-tu}} đến {{sl.phat-khong-sang-ten-den}} |
+
+Chu kỳ kiểm định và mức phí cụ thể tra ở công cụ [kiểm định khí thải xe máy](/kiem-dinh-khi-thai). Nếu định mua xe cũ của anh chị khóa trên cho rẻ, đọc trước bài [mua xe máy cũ có nên sang tên không](/blog/mua-xe-may-cu-co-nen-sang-ten-khong) và tính lệ phí bằng công cụ [phí sang tên xe máy](/phi-sang-ten-xe), vì tiền sang tên có thể làm chiếc xe cũ không còn rẻ như ban đầu.
+
+Với xe mới, cách nhẹ nhất cho sinh viên là mua bảo hiểm một lần cho cả năm, giữ giấy tờ xe (đăng ký, bảo hiểm) trong ví hoặc dùng bản điện tử trên ứng dụng VNeID nếu đã tích hợp, để tránh bị phạt vì quên giấy tờ khi đi đường.
 
 Bạn có thể tự tính cụ thể cho quãng đường đi lại của mình thông qua công cụ [tính chi phí nuôi xe máy](/chi-phi-nuoi-xe) để lên ngân sách chi tiêu hàng tháng cho chính xác.
 

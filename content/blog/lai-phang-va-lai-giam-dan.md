@@ -1,8 +1,8 @@
 ---
 title: "Lãi phẳng và lãi giảm dần: cách tính, gói nào rẻ hơn?"
-description: "Cùng 1,5%/tháng nhưng lãi phẳng tính trên số vay ban đầu nên lãi thật gần gấp đôi lãi giảm dần. Cách tính, ví dụ trả góp {{ab160.ten}} và cách nhận biết."
+description: "Cùng 1,5%/tháng nhưng lãi phẳng tính trên số vay ban đầu nên lãi thật gần gấp đôi lãi giảm dần. Cách tính, lịch trả nợ, bảng quy đổi dễ hiểu."
 date: 2026-12-06T09:03
-updated: 2026-12-11
+updated: 2026-12-14
 reviewed: 2026-12-06
 keyword: "lãi phẳng và lãi giảm dần"
 category: tra-gop
@@ -43,6 +43,20 @@ Công thức trả đều mỗi tháng: **P × r ÷ (1 − (1 + r)<sup>−n</sup
 
 Tổng tiền lãi: **{{giam.tong-lai}}**.
 
+### Lịch trả nợ lãi giảm dần từng tháng
+
+Bảng dưới là lịch trả nợ của khoản vay {{vay.so-vay}}, 12 tháng, lãi giảm dần 1,5%/tháng. Tháng nào cũng trả {{giam.tra-thang}}, chỉ có tỷ lệ gốc và lãi bên trong thay đổi:
+
+| Tháng | Trả gốc | Trả lãi | Nợ còn lại |
+|---|---:|---:|---:|
+| 1 | {{lich.t1.goc}} | {{lich.t1.lai}} | {{lich.t1.con}} |
+| 2 | {{lich.t2.goc}} | {{lich.t2.lai}} | {{lich.t2.con}} |
+| 3 | {{lich.t3.goc}} | {{lich.t3.lai}} | {{lich.t3.con}} |
+| 6 | {{lich.t6.goc}} | {{lich.t6.lai}} | {{lich.t6.con}} |
+| 12 | {{lich.t12.goc}} | {{lich.t12.lai}} | {{lich.t12.con}} |
+
+Tiền lãi tháng cuối chỉ còn {{lich.t12.lai}}, vì lúc đó bạn chỉ còn nợ một tháng gốc. Nếu là lãi phẳng, tháng cuối bạn vẫn trả {{lai.thang-dau}} tiền lãi như tháng đầu. Đây là cách nhanh nhất để kiểm tra lịch trả nợ công ty tài chính đưa cho bạn.
+
 ## So sánh lãi phẳng và lãi giảm dần
 
 | Mục | Lãi phẳng | Lãi giảm dần |
@@ -54,6 +68,19 @@ Tổng tiền lãi: **{{giam.tong-lai}}**.
 | Lãi suất thật mỗi năm | {{phang.lai-that-nam}} | {{giam.lai-that-nam}} |
 
 Chênh nhau **{{chenh.phang-giam}}** tiền lãi chỉ vì cách tính. Lãi phẳng 1,5%/tháng tương đương lãi giảm dần khoảng **{{phang.lai-that-thang}}/tháng**.
+
+## Bảng quy đổi lãi phẳng sang lãi suất thật
+
+Nhân viên tư vấn thường báo lãi theo tháng. Bảng sau quy các mức hay gặp ra lãi suất thật mỗi năm (tính trên dư nợ còn lại, kỳ hạn 12 tháng, khoản vay ví dụ ở trên), để bạn so với lãi vay tiêu dùng ngân hàng hoặc thẻ tín dụng:
+
+| Con số ghi trên giấy | Nếu là lãi phẳng | Nếu là lãi giảm dần |
+|---|---:|---:|
+| 1%/tháng | {{qd1.k12}}/năm | {{qd1.giam12}}/năm |
+| {{qd1-2.muc}}/tháng | {{qd1-2.k12}}/năm | {{qd1-2.giam12}}/năm |
+| 1,5%/tháng | {{qd1-5.k12}}/năm | {{qd1-5.giam12}}/năm |
+| 2%/tháng | {{qd2.k12}}/năm | {{qd2.giam12}}/năm |
+
+Cách đọc: một gói "lãi phẳng 1%/tháng" ({{qd1.k12}}/năm) thật ra đắt hơn gói "lãi giảm dần 1,5%/tháng" ({{qd1-5.giam12}}/năm), dù con số 1% nghe rẻ hơn. Vì vậy chỉ so hai gói khi đã quy về cùng một kiểu tính. Bảng chưa gồm phí hồ sơ, bảo hiểm khoản vay; có các khoản này thì lãi suất thật còn cao hơn.
 
 ## Vì sao lãi phẳng "nghe rẻ" mà thật ra đắt?
 
@@ -82,6 +109,14 @@ Chọn kỳ hạn thế nào cho vừa sức có ở bài [trả góp xe máy 12
 ## Trả trước nhiều hơn để bớt lãi
 
 Số vay càng nhỏ thì tiền lãi càng ít. Cùng 12 tháng, lãi giảm dần 1,5%/tháng: trả trước 30% mất {{tt30.lai12}} tiền lãi, trả trước 50% chỉ mất {{tt50.lai12}}, bớt được **{{tt.bot-lai-30-50-12}}**. Xem thêm [trả trước bao nhiêu khi mua xe trả góp](/blog/tra-truoc-bao-nhieu-khi-mua-xe-tra-gop).
+
+## Tự tính gói của bạn bằng công cụ trong 3 bước
+
+1. Mở [công cụ tính trả góp xe máy](/tra-gop-xe-may), chọn xe (hoặc nhập giá xe đúng như báo giá cửa hàng) và mức trả trước.
+2. Nhập kỳ hạn, lãi suất tháng và chọn đúng kiểu tính **lãi phẳng** hay **lãi giảm dần** như hợp đồng ghi. Có bảo hiểm khoản vay, phí thu hộ thì nhập luôn.
+3. Xem dòng **lãi suất thật mỗi năm** và **tổng tiền phải trả thêm**. Làm lại với gói thứ hai rồi so hai con số này, không so con số "%/tháng" trên tờ quảng cáo.
+
+Nếu cửa hàng chỉ báo "góp mỗi tháng bao nhiêu", bạn vẫn kiểm tra được: lấy tiền góp mỗi tháng nhân số tháng, trừ đi số vay, ra tổng tiền lãi và phí bạn sẽ trả.
 
 ## Nên làm gì trước khi ký
 
