@@ -12,6 +12,7 @@ const PIX = { id: 7, imageWidth: 1920, imageHeight: 1280, pageURL: 'https://pixa
 test('khóa ảnh: ảnh cũ (Commons, tim) không bị tải lại; nguồn mới có khóa riêng', () => {
   assert.ok(same({ commons: 'File:A_b.jpg' }, { commons: 'File:A b.jpg' }));
   assert.ok(same({ tim: 'honda vision' }, { query: 'honda vision', chon: 1 }));
+  assert.ok(same({ commons: 'File:Kim Ma.jpg' }, { commons: 'File:Kim Ma.jpg', query: 'Hanoi traffic', chon: 1 })); // tim: cũ đã ghim
   assert.ok(!same({ tim: 'honda vision', chon: 2 }, { query: 'honda vision', chon: 1 }));
   assert.ok(!same({ commons: 'File:A.jpg', cat: 'top' }, { commons: 'File:A.jpg' }));
   assert.ok(same({ tai_len: 'tai-ab.jpg' }, { tai_len: true, file: 'tai-ab.jpg' }));
@@ -68,7 +69,7 @@ test('ảnh AI: Cloudflare trước, lỗi thì sang Gemini; không key nào th�
   const r = await aiImage({ ai: 'a scooter parked at a Vietnamese gas station', seed: 5 }, cf);
   assert.equal(r.credit, 'Ảnh minh họa tạo bằng AI');
   assert.equal(r.key, 'ai:a scooter parked at a Vietnamese gas station:5');
-  assert.equal(body.seed, 5);
+  assert.equal(body.seed, undefined); // flux-1-schnell không nhận seed
   assert.match(body.prompt, /No text/);
   assert.deepEqual([...r.buf], [0xff, 0xd8, 0xff]);
   process.env.GEMINI_API_KEY = 'g';

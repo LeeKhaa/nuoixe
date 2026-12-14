@@ -42,10 +42,10 @@ export function specKey(a) {
   if (a.ai) return `ai:${a.ai}:${Number(a.seed) || 1}`;
   return `tim:${a.tim}:${Number(a.chon) || 1}:${a.nguon || ''}`;
 }
-// Khóa của ảnh đã tải (anh.json); bản cũ chưa ghi spec thì suy ra như trước
-const manKey = (m) => m.spec || (m.tai_len ? `tai:${m.file}` : m.query ? `tim:${m.query}:${m.chon || 1}:` : `commons:${norm(m.commons)}`);
+// Khóa của ảnh đã tải (anh.json); bản cũ chưa ghi spec: ghim commons: khớp theo tệp (kể cả ảnh từng tìm bằng tim:), tim: khớp theo câu tìm
+const manKey = (m, a) => m.spec || (m.tai_len ? `tai:${m.file}` : a.commons || !m.query ? `commons:${norm(m.commons)}` : `tim:${m.query}:${m.chon || 1}:`);
 export const specHash = (anh) => crypto.createHash('sha1').update(JSON.stringify(anh.map((a) => [specKey(a), a.cat || '']))).digest('hex').slice(0, 12);
-export const same = (a, m) => !!m && specKey(a) === manKey(m) && (a.tai_len || (a.cat || '') === (m.cat || ''));
+export const same = (a, m) => !!m && specKey(a) === manKey(m, a) && (a.tai_len || (a.cat || '') === (m.cat || ''));
 
 export function readPost(slug, nums = numbers()) {
   const raw = fs.readFileSync(new URL(`${slug}.md`, BLOG), 'utf8');
