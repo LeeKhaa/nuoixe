@@ -18,6 +18,10 @@
       </div>
     </aside>
   </div>
+  {{#chapPosts.length}}<section class="gx-sec rp" aria-labelledby="gx-posts-h">
+    <div class="rp__h"><h2 id="gx-posts-h">Bài viết về {{c.short}}</h2></div>
+    <div class="rp__list">{{#chapPosts}}{{> partials/post-card}}{{/chapPosts}}</div>
+  </section>{{/chapPosts.length}}
   {{> partials/gx-src}}
 </div>
 <script type="module" src="/js/gplx-hoc.js"></script>

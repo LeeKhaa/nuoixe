@@ -163,3 +163,15 @@ test('thi lại ưu tiên câu chưa gặp: gặp hết bộ câu sau số đề
   const { rule } = ruleFor(D.rules, '2026-12-13');
   assert.equal(makeExam(D.questions, rule, rng(1), new Set(D.questions.map((q) => q.id))).length, rule.count);
 });
+
+test('trang chương: liệt kê bài blog có link tới chương đó (link ngược), không lấy bài không link', async () => {
+  const { KINDS } = await import('../app/controllers/gplx.controller.js');
+  const blog = await import('../app/models/blog.model.js');
+  const a = KINDS.find((k) => k.key === 'xe-may');
+  for (const c of ['bien-bao', 'sa-hinh']) {
+    const d = a.chapter(c).data;
+    const linked = blog.all().filter((p) => p.html.includes(`href="${d.c.href}"`)).map((p) => `/blog/${p.slug}`);
+    assert.ok(d.chapPosts.length <= 3);
+    assert.ok(d.chapPosts.every((p) => linked.includes(p.href)), c);
+  }
+});

@@ -213,6 +213,8 @@ function makeKind(K) {
         }),
         k: k(), c, chapters: CHAPTERS.map((x) => ({ ...x, on: x.slug === slug })),
         cards: c.ids.map((id) => card(byId[id])), src: src(),
+        // Bài blog có link tới chương này: link ngược từ chương về bài (cụm Thi bằng lái)
+        chapPosts: blog.all().filter((p) => p.html.includes(`href="${c.href}"`)).slice(0, 3).map(blog.card),
       },
     };
   }
