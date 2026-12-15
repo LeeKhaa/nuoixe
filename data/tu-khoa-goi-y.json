@@ -1,47 +1,47 @@
 {
  "note": "Gợi ý tìm kiếm Google (hl=vi, gl=vn) cho các từ khóa gốc về xe máy, xếp theo điểm phổ biến; và xu hướng tìm kiếm Google Trends VN liên quan xe. Tạo bởi scripts/tu-khoa-hot.js.",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "xuHuong": [],
  "xuHuongTatCa": [
   {
-   "q": "vtv go",
+   "q": "dune 3",
    "traffic": "200+"
   },
   {
-   "q": "lào cai",
-   "traffic": "100+"
+   "q": "al-hazm đấu với al qadisiya",
+   "traffic": "1000+"
   },
   {
-   "q": "doanh thu",
-   "traffic": "2000+"
-  },
-  {
-   "q": "álvaro arbeloa",
-   "traffic": "200+"
-  },
-  {
-   "q": "sân vận động",
+   "q": "lê giang patrik",
    "traffic": "500+"
   },
   {
-   "q": "bánh mì",
+   "q": "thu hà ceri",
+   "traffic": "100+"
+  },
+  {
+   "q": "tài xế taxi",
    "traffic": "200+"
   },
   {
-   "q": "bất động sản",
+   "q": "forexfactory",
+   "traffic": "100+"
+  },
+  {
+   "q": "vũ linh",
+   "traffic": "500+"
+  },
+  {
+   "q": "triệu tảo nhi",
+   "traffic": "100+"
+  },
+  {
+   "q": "real madrid castilla – real zaragoza",
    "traffic": "200+"
   },
   {
-   "q": "hồ tiêu",
-   "traffic": "200+"
-  },
-  {
-   "q": "lưu trú",
-   "traffic": "1000+"
-  },
-  {
-   "q": "sân bay",
-   "traffic": "1000+"
+   "q": "dune",
+   "traffic": "500+"
   }
  ],
  "goiY": [
@@ -66,10 +66,6 @@
    "diem": 19
   },
   {
-   "q": "xe điện vinfast giá",
-   "diem": 19
-  },
-  {
    "q": "honda vision 2026",
    "diem": 19
   },
@@ -90,12 +86,20 @@
    "diem": 19
   },
   {
+   "q": "vario 160 2026",
+   "diem": 19
+  },
+  {
    "q": "thi bằng lái a1 bao nhiêu tiền",
    "diem": 19
   },
   {
    "q": "sang tên xe máy bao nhiêu tiền",
    "diem": 19
+  },
+  {
+   "q": "xe điện vinfast giá",
+   "diem": 18
   },
   {
    "q": "sh mode 2026",
@@ -114,7 +118,7 @@
    "diem": 18
   },
   {
-   "q": "vario 160 2026",
+   "q": "vario 160 giá bao nhiêu",
    "diem": 18
   },
   {
@@ -138,6 +142,10 @@
    "diem": 17
   },
   {
+   "q": "honda lead giá",
+   "diem": 17
+  },
+  {
    "q": "exciter 2026",
    "diem": 17
   },
@@ -147,10 +155,6 @@
   },
   {
    "q": "wave alpha 2026",
-   "diem": 17
-  },
-  {
-   "q": "vario 160 giá bao nhiêu",
    "diem": 17
   },
   {
@@ -167,10 +171,6 @@
   },
   {
    "q": "xe côn tay giá rẻ dưới 30 triệu",
-   "diem": 16
-  },
-  {
-   "q": "honda lead giá",
    "diem": 16
   },
   {
@@ -210,15 +210,15 @@
    "diem": 15
   },
   {
-   "q": "honda vision giá",
-   "diem": 15
-  },
-  {
    "q": "honda sh 2026 giá bao nhiêu",
    "diem": 15
   },
   {
    "q": "sh mode 2026 giá bao nhiêu",
+   "diem": 15
+  },
+  {
+   "q": "honda lead 2026 giá",
    "diem": 15
   },
   {
@@ -254,7 +254,7 @@
    "diem": 14
   },
   {
-   "q": "honda vision 2026 sport",
+   "q": "honda vision giá",
    "diem": 14
   },
   {
@@ -262,15 +262,11 @@
    "diem": 14
   },
   {
-   "q": "sh mode giá 2026",
-   "diem": 14
-  },
-  {
-   "q": "honda lead 2026 giá",
-   "diem": 14
-  },
-  {
    "q": "winner x 2026",
+   "diem": 14
+  },
+  {
+   "q": "future 125 fi 2026",
    "diem": 14
   },
   {
@@ -298,6 +294,10 @@
    "diem": 13
   },
   {
+   "q": "honda vision 2026 sport",
+   "diem": 13
+  },
+  {
    "q": "air blade 2026 giá bao nhiêu tiền",
    "diem": 13
   },
@@ -306,7 +306,11 @@
    "diem": 13
   },
   {
-   "q": "future 125 fi 2026",
+   "q": "future 125 giá bao nhiều màu trắng",
+   "diem": 13
+  },
+  {
+   "q": "future 125 2026",
    "diem": 13
   },
   {
@@ -350,6 +354,10 @@
    "diem": 12
   },
   {
+   "q": "honda lead 2026 bản đặc biệt",
+   "diem": 12
+  },
+  {
    "q": "honda lead giá bao nhiêu tiền",
    "diem": 12
   },
@@ -362,11 +370,7 @@
    "diem": 12
   },
   {
-   "q": "future 125 giá bao nhiều màu trắng",
-   "diem": 12
-  },
-  {
-   "q": "future 125 2026",
+   "q": "vario 160 giá",
    "diem": 12
   },
   {
@@ -378,19 +382,15 @@
    "diem": 12
   },
   {
-   "q": "xe máy cũ",
-   "diem": 11
-  },
-  {
    "q": "giá xe máy hayate mới",
    "diem": 11
   },
   {
-   "q": "honda lead 2026 bản đặc biệt",
+   "q": "sh mode giá 2026",
    "diem": 11
   },
   {
-   "q": "vario 160 giá",
+   "q": "sh mode giá bao nhiêu",
    "diem": 11
   },
   {
@@ -403,10 +403,6 @@
   },
   {
    "q": "mức phạt xe máy 2026",
-   "diem": 11
-  },
-  {
-   "q": "đăng ký xe máy hết bao nhiêu tiền",
    "diem": 11
   },
   {
@@ -682,10 +678,6 @@
    "diem": 10
   },
   {
-   "q": "sh mode giá bao nhiêu",
-   "diem": 10
-  },
-  {
    "q": "sh mode nào có abs",
    "diem": 10
   },
@@ -922,6 +914,10 @@
    "diem": 10
   },
   {
+   "q": "xe máy cũ",
+   "diem": 10
+  },
+  {
    "q": "xe máy cũ bao nhiêu tiền",
    "diem": 10
   },
@@ -1131,6 +1127,10 @@
   },
   {
    "q": "đăng ký xe máy online",
+   "diem": 10
+  },
+  {
+   "q": "đăng ký xe máy hết bao nhiêu tiền",
    "diem": 10
   },
   {
@@ -1434,6 +1434,10 @@
    "diem": 9
   },
   {
+   "q": "xe điện vinfast evo",
+   "diem": 9
+  },
+  {
    "q": "xe điện vinfast nào không cần bằng lái",
    "diem": 9
   },
@@ -1534,6 +1538,10 @@
    "diem": 9
   },
   {
+   "q": "honda lead 2026 abs",
+   "diem": 9
+  },
+  {
    "q": "honda lead 2026 khi nào ra mắt",
    "diem": 9
   },
@@ -1546,7 +1554,7 @@
    "diem": 9
   },
   {
-   "q": "winner x v4",
+   "q": "winner x v3",
    "diem": 9
   },
   {
@@ -1634,7 +1642,7 @@
    "diem": 9
   },
   {
-   "q": "wave alpha mới",
+   "q": "wave alpha 110cc",
    "diem": 9
   },
   {
@@ -1663,10 +1671,6 @@
   },
   {
    "q": "future 125 2026 giá bao nhiêu",
-   "diem": 9
-  },
-  {
-   "q": "vario 160 abs",
    "diem": 9
   },
   {
@@ -1854,7 +1858,7 @@
    "diem": 9
   },
   {
-   "q": "giá xăng bao nhiêu tiền",
+   "q": "giá xăng bao nhiêu",
    "diem": 9
   },
   {
@@ -1966,7 +1970,7 @@
    "diem": 9
   },
   {
-   "q": "đăng ký xe máy",
+   "q": "đăng ký xe máy điện online",
    "diem": 9
   },
   {
@@ -2056,10 +2060,6 @@
   {
    "q": "bảo hiểm xe máy giá bao nhiêu 1 năm",
    "diem": 9
-  },
-  {
-   "q": "xe máy điện vinfast mới nhất",
-   "diem": 8
   },
   {
    "q": "xe máy nào cốp rộng nhất",
@@ -2254,10 +2254,6 @@
    "diem": 8
   },
   {
-   "q": "xe điện vinfast mới nhất",
-   "diem": 8
-  },
-  {
    "q": "xe điện vinfast nào chạy xa nhất",
    "diem": 8
   },
@@ -2362,11 +2358,7 @@
    "diem": 8
   },
   {
-   "q": "honda lead 2027",
-   "diem": 8
-  },
-  {
-   "q": "honda lead 2026 abs",
+   "q": "honda lead 125",
    "diem": 8
   },
   {
@@ -2386,7 +2378,7 @@
    "diem": 8
   },
   {
-   "q": "winner x v3",
+   "q": "winner x v4",
    "diem": 8
   },
   {
@@ -2443,6 +2435,14 @@
   },
   {
    "q": "yamaha janus bao nhiêu kg",
+   "diem": 8
+  },
+  {
+   "q": "yamaha janus 2026 bản giới hạn",
+   "diem": 8
+  },
+  {
+   "q": "yamaha janus giá 2025",
    "diem": 8
   }
  ]
