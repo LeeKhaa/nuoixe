@@ -14,7 +14,7 @@ anh:
   - pexels: "6749698"
     alt: "Bác sĩ khám mắt cho người đến khám bằng máy soi"
     chu_thich: "Khám mắt là một phần của khám sức khỏe lái xe; giá khám tùy nơi"
-summary: "Phần nhà nước thu là cố định cả nước: sát hạch lý thuyết {{sl.gplx-phi-ly-thuyet}}, thực hành {{sl.gplx-phi-thuc-hanh}} mỗi lần thi, và {{sl.gplx-le-phi-cap}} lệ phí cấp bằng khi đạt (Thông tư 154/2025/TT-BTC). Cộng thêm học phí ở cơ sở đào tạo (mỗi nơi một giá) và giấy khám sức khỏe, thường từ {{sl.ksk-lai-xe-tu}} đến {{sl.ksk-lai-xe-den}}."
+summary: "Phần nhà nước thu là cố định cả nước: sát hạch lý thuyết {{sl.gplx-phi-ly-thuyet}}, thực hành {{sl.gplx-phi-thuc-hanh}} mỗi lần thi, và {{sl.gplx-le-phi-cap}} lệ phí cấp bằng khi đạt, tổng {{lephi.tong}} nếu đạt ngay lần đầu (Thông tư 154/2025/TT-BTC). Cộng thêm học phí ở cơ sở đào tạo (mỗi nơi một giá) và giấy khám sức khỏe, thường từ {{sl.ksk-lai-xe-tu}} đến {{sl.ksk-lai-xe-den}}."
 faq:
   - q: "Thi bằng lái A1 năm 2026 phí sát hạch bao nhiêu?"
     a: "Theo Thông tư 154/2025/TT-BTC áp dụng từ 1/1/2026, phí sát hạch lý thuyết là {{sl.gplx-phi-ly-thuyet}} và thực hành là {{sl.gplx-phi-thuc-hanh}} mỗi lần, áp dụng thống nhất cả nước."
@@ -27,7 +27,7 @@ faq:
   - q: "Đã có bằng ô tô thi A1 có phải thi lý thuyết không?"
     a: "Không. Người có bằng lái ô tô còn hiệu lực được miễn phần lý thuyết khi thi A1, nên bớt được khoản phí sát hạch lý thuyết."
 ---
-Thi bằng lái A1 bao nhiêu tiền gồm hai phần. **Phần nhà nước thu là cố định cả nước**: phí sát hạch lý thuyết **{{sl.gplx-phi-ly-thuyet}}**, thực hành **{{sl.gplx-phi-thuc-hanh}}** mỗi lần thi, và lệ phí cấp bằng **{{sl.gplx-le-phi-cap}}** khi đạt. **Phần còn lại tùy nơi**: học phí ở cơ sở đào tạo và tiền khám sức khỏe, thường là khoản lớn hơn.
+Thi bằng lái A1 bao nhiêu tiền gồm hai phần. **Phần nhà nước thu là cố định cả nước**: phí sát hạch lý thuyết **{{sl.gplx-phi-ly-thuyet}}**, thực hành **{{sl.gplx-phi-thuc-hanh}}** mỗi lần thi, và lệ phí cấp bằng **{{sl.gplx-le-phi-cap}}** khi đạt, cộng lại **{{lephi.tong}}** nếu thi đạt ngay lần đầu. **Phần còn lại tùy nơi**: học phí ở cơ sở đào tạo và tiền khám sức khỏe, thường là khoản lớn hơn.
 
 Bài này tách từng khoản, chỉ ra khoản nào bắt buộc, khoản nào bớt được, và thi trượt thì tốn thêm bao nhiêu. Bảng lệ phí cập nhật theo văn bản mới nhất nằm ở trang [lệ phí thi bằng lái](/le-phi-thi-bang-lai) của site.
 
@@ -45,7 +45,7 @@ Một người thi bằng A1 lần đầu sẽ trả năm khoản sau. Ba khoả
 
 Theo Tuổi Trẻ, lệ phí cấp bằng **{{sl.gplx-le-phi-cap}}** đã giảm so với mức **{{sl.gplx-le-phi-cap-cu}}** trước đây. Các bài viết cũ trên mạng vẫn hay ghi mức cũ hoặc phí sát hạch theo Thông tư 188/2016, nên khi đọc nên xem bài đó dẫn văn bản nào.
 
-Tổng ba khoản nhà nước thu khi thi đạt ngay lần đầu được cộng sẵn ở [bảng lệ phí thi bằng lái](/le-phi-thi-bang-lai), kèm mức của bằng ô tô để so.
+Cộng ba khoản trên, người thi đạt cả lý thuyết lẫn thực hành ngay lần đầu nộp cho nhà nước **{{lephi.tong}}**. Mức của bằng ô tô để so nằm ở [bảng lệ phí thi bằng lái](/le-phi-thi-bang-lai).
 
 ![Người lái xe máy tập qua bãi có cọc và lốp xe](anh-1)
 
@@ -81,7 +81,7 @@ Phí sát hạch tính **theo lần thi**, nên trượt phần nào thì thi l�
 
 | Tình huống | Phải nộp thêm |
 |---|---|
-| Đạt cả hai phần ngay lần đầu | không, chỉ nộp lệ phí cấp bằng |
+| Đạt cả hai phần ngay lần đầu | không, tổng phần nhà nước thu là {{lephi.tong}} |
 | Trượt lý thuyết, đạt thực hành | {{sl.gplx-phi-ly-thuyet}} cho mỗi lần thi lại lý thuyết |
 | Đạt lý thuyết, trượt thực hành | {{sl.gplx-phi-thuc-hanh}} cho mỗi lần thi lại thực hành |
 | Trượt cả hai | {{sl.gplx-phi-ly-thuyet}} + {{sl.gplx-phi-thuc-hanh}} cho mỗi lần thi lại |

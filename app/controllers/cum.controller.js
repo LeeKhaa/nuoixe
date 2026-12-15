@@ -12,7 +12,6 @@ import { meta, formatDate, organizationLd } from './shared.js';
 import { ICONS, hubIcon } from './blog.controller.js';
 import phat from '../../data/phat-xe-may.json' with { type: 'json' };
 import khiThai from '../../data/khi-thai.json' with { type: 'json' };
-import lePhi from '../../data/le-phi-thi-bang-lai.json' with { type: 'json' };
 
 // Tên và mô tả ngắn của trang công cụ (dùng cho thẻ công cụ trên trang trụ cột)
 const TOOL_INFO = {
@@ -77,11 +76,6 @@ export function hubNumbers() {
   for (const [g, v] of Object.entries(khiThai.start)) n[`khithai.${g}`] = formatDate(v.date);
   n['khithai.quyet-dinh'] = khiThai.decision.name;
   n['khithai.gia-han'] = `${khiThai.graceMonths} tháng`;
-  n['lephi.ly-thuyet'] = formatVND(lePhi.moto.items[0].vnd);
-  n['lephi.thuc-hanh'] = formatVND(lePhi.moto.items[1].vnd);
-  n['lephi.cap-bang'] = formatVND(lePhi.license.vnd);
-  n['lephi.tong'] = formatVND(lePhi.moto.items.reduce((s, i) => s + i.vnd, 0) + lePhi.license.vnd);
-  n['lephi.thong-tu'] = lePhi.source.name;
   return n;
 }
 

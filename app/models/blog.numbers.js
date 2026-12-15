@@ -7,6 +7,7 @@ import { plan } from './tragop.model.js';
 import { formatSo, formatVND } from './so.js';
 import phi from '../../data/phi-lan-banh.json' with { type: 'json' };
 import sangTen from '../../data/phi-sang-ten.json' with { type: 'json' };
+import lePhi from '../../data/le-phi-thi-bang-lai.json' with { type: 'json' };
 import { transfer } from './sangten.model.js';
 import fs from 'node:fs';
 
@@ -184,6 +185,12 @@ export function numbers() {
   set('winner.chenh-l100', formatSo(wr.fuel.l100 - wx.fuel.l100, 2));
   set('winner.chenh-pct', pct(wr.fuel.l100 / wx.fuel.l100 - 1, 0));
   set('ngay-du-lieu', xe.updated().split('-').reverse().join('/'));
+  // Lệ phí thi bằng lái xe máy (A1, A, B1) theo data/le-phi-thi-bang-lai.json, dùng chung với trang /le-phi-thi-bang-lai và trụ cột
+  set('lephi.ly-thuyet', formatVND(lePhi.moto.items[0].vnd));
+  set('lephi.thuc-hanh', formatVND(lePhi.moto.items[1].vnd));
+  set('lephi.cap-bang', formatVND(lePhi.license.vnd));
+  set('lephi.tong', formatVND(lePhi.moto.items.reduce((s, i) => s + i.vnd, 0) + lePhi.license.vnd));
+  set('lephi.thong-tu', lePhi.source.name);
   // Số research: {{sl.<key>}} = giá trị kèm đơn vị, {{sl.<key>.ngay}} = ngày tra
   for (const it of researched()) {
     set(`sl.${it.key}`, show(it));
