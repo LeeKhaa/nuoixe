@@ -62,7 +62,7 @@ test('trang chủ: giá xăng kỳ này, thuế phí khi mua xe, mốc quy đị
   const today = moc.vnToday();
   const next = moc.list(today).find((m) => !m.done);
   if (next) assert.ok(html.includes(next.title), 'mốc sắp tới gần nhất');
-  assert.match(html, /Theo NĐ 175\/2025\/NĐ-CP \(trước bạ\)/);
+  assert.doesNotMatch(html, /Chưa gồm chênh giá đại lý|Xe của bạn có phải kiểm định khí thải\?|bài và công cụ/, 'bỏ ghi chú dưới bảng, mốc và chủ đề');
   assert.doesNotMatch(html, /Ăn xăng ít nhất|car-row|class="hm-tool"/);
   assert.doesNotMatch(html, /Nguồn: |lấy từ trang chính thức/);
 });

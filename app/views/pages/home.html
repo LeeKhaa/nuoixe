@@ -43,16 +43,22 @@
   <div class="hm-main">
     {{#lead}}<section class="hm-news" aria-labelledby="bai-moi">
       <h2 class="hm-h2" id="bai-moi">Bài mới <a href="/blog">Tất cả bài viết</a></h2>
-      <article class="hm-lead">
-        <a class="hm-lead__img" href="{{href}}" tabindex="-1" aria-hidden="true">{{> partials/post-thumb}}</a>
-        <div>
+      <div class="hm-news__g">
+        <article class="hm-lead">
+          <a class="hm-lead__img" href="{{href}}" tabindex="-1" aria-hidden="true">{{> partials/post-thumb}}</a>
           <a class="hm-kick" href="{{catHref}}">{{categoryLabel}}</a>
           <h3 class="hm-lead__t"><a href="{{href}}">{{title}}</a></h3>
-          <p>{{description}}</p>
           <p class="hm-by"><b>Admin</b> · <time datetime="{{date}}">{{dateText}}</time></p>
-        </div>
-      </article>
-      <ul class="hm-rows">{{#list}}<li><time datetime="{{date}}">{{dayMonth}}</time><a href="{{href}}">{{title}}</a><span>{{categoryLabel}}</span></li>{{/list}}</ul>
+        </article>
+        <ul class="hm-side">{{#side}}<li>
+          <a class="hm-side__img" href="{{href}}" tabindex="-1" aria-hidden="true">{{> partials/post-thumb}}</a>
+          <div><a href="{{href}}">{{title}}</a><time datetime="{{date}}">{{dateText}}</time></div>
+        </li>{{/side}}</ul>
+      </div>
+      <div class="hm-pair">{{#pair}}<article>
+        <a class="hm-pair__img" href="{{href}}" tabindex="-1" aria-hidden="true">{{> partials/post-thumb}}</a>
+        <h3><a href="{{href}}">{{title}}</a></h3>
+      </article>{{/pair}}</div>
     </section>{{/lead}}
 
     <section class="hm-tools" aria-labelledby="cong-cu">
@@ -73,7 +79,6 @@
           <tr><th scope="row">Bảo hiểm TNDS bắt buộc<small>xe trên 50 cc, 1 năm, gồm VAT</small></th><td class="is-num">{{insurance}}</td><td class="is-num">{{insurance}}</td></tr>
         </tbody>
       </table></div>
-      <p class="hm-note">{{#laws}}Theo {{laws}}. {{/laws}}Chưa gồm chênh giá đại lý. <a href="/gia-lan-banh">Giá lăn bánh từng xe</a></p>
     </section>
     {{/fees}}
 
@@ -86,7 +91,6 @@
           <span class="hm-st{{#done}} is-done{{/done}}" data-status>{{#done}}đã áp dụng{{/done}}{{^done}}sắp tới{{/done}}</span>
         </li>{{/milestones}}
       </ol>
-      <p class="hm-note"><a href="/kiem-dinh-khi-thai">Xe của bạn có phải kiểm định khí thải?</a></p>
     </section>
   </div>
 
@@ -95,7 +99,6 @@
     <div class="hm-topics">{{#topics}}<div>
       <h3><a href="{{href}}">{{label}}</a></h3>
       <ul>{{#posts}}<li><a href="{{href}}">{{title}}</a></li>{{/posts}}</ul>
-      <a class="hm-all" href="{{href}}">{{#count}}Cả {{count}} bài và công cụ{{/count}}{{^count}}Xem cẩm nang{{/count}}</a>
     </div>{{/topics}}</div>
   </section>{{/topics.length}}
 </div>

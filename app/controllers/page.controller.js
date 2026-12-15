@@ -60,10 +60,6 @@ function feesBlock() {
       fee1: formatVND(t.fee), fee2: formatVND(kv2.tiers[0].fee),
     })),
     sources: [fees.truocBa.source, fees.bienSo.source, fees.baoHiem.source],
-    // Văn bản gốc của từng khoản (lấy từ ghi chú trong data/phi-lan-banh.json), hiện dưới bảng
-    laws: [['trước bạ', fees.truocBa.rule], ['biển số', fees.bienSo.rule], ['bảo hiểm', fees.baoHiem.rule]]
-      .map(([k, r]) => { const m = String(r || '').match(/(Nghị định|Thông tư)\s+\d+\/\d{4}\/[A-ZĐ-]+/); return m && `${m[0].replace('Nghị định', 'NĐ').replace('Thông tư', 'TT')} (${k})`; })
-      .filter(Boolean).join(', '),
   };
 }
 
@@ -88,9 +84,9 @@ export function quickBlock(cars, fuelPrice = ron95().price) {
 // Bài mới: 1 bài lớn có ảnh + danh sách dòng các bài kế tiếp
 function postsBlock() {
   const all = blog.all();
-  const lead = all[0] && { ...blog.card(all[0]), eager: true };
-  const list = all.slice(1, 7).map((p) => { const c = blog.card(p); return { ...c, dayMonth: c.dateText.slice(0, 5) }; });
-  return { lead, list };
+  const lead = all[0] && { ...blog.card(all[0]), eager: true, big: true };
+  // Trang chủ chỉ hiện 8 bài mới nhất (1 bài lớn, hàng 3 bài vừa, 4 bài nhỏ); còn lại ở /blog
+  return { lead, pair: all.slice(1, 4).map(blog.card), side: all.slice(4, 8).map(blog.card) };
 }
 
 // Cẩm nang theo chủ đề: mỗi cụm 3 bài mới nhất thật sự có trên web
@@ -98,7 +94,7 @@ function topicsBlock() {
   const all = blog.all();
   return cum.all().map((h) => {
     const ps = all.filter((p) => p.hub.slug === h.slug);
-    return { label: h.short, href: h.path, count: ps.length, posts: ps.slice(0, 3).map((p) => ({ href: `/blog/${p.slug}`, title: p.title })) };
+    return { label: h.short, href: h.path, posts: ps.slice(0, 3).map((p) => ({ href: `/blog/${p.slug}`, title: p.title })) };
   });
 }
 
