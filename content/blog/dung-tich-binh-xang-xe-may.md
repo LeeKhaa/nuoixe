@@ -8,12 +8,12 @@ category: kien-thuc
 tool: /gia-xang
 cars: [vision, wave-alpha-110, air-blade-125, sirius]
 anh:
-  - tim: "scooter refueling gas station nozzle"
-    alt: "Vòi bơm xăng đang đổ vào bình xe tay ga"
-    chu_thich: "Đổ xăng xe máy tại cây xăng"
-  - tim: "motorcycle fuel gauge dashboard"
-    alt: "Đồng hồ báo xăng trên mặt đồng hồ xe máy"
-    chu_thich: "Vạch E hoặc vạch đỏ trên đồng hồ báo xăng là lúc nên đi đổ xăng"
+  - pexels: "5594382"
+    alt: "Người cầm vòi bơm đổ xăng vào bình xe tay ga"
+    chu_thich: "Đổ xăng cho xe tay ga tại cây xăng"
+  - pexels: "37773433"
+    alt: "Đồng hồ xe số Yamaha có kim báo xăng và vạch đỏ"
+    chu_thich: "Kim báo xăng chạm vạch đỏ là lúc nên ghé cây xăng"
 summary: "Bình xăng xe máy phổ thông chứa từ {{wave-alpha-110.binh}} lít (Wave Alpha, Blade, Super Cub) đến {{nmax.binh}} lít (NMAX); Vision {{vision.binh}} lít, Air Blade {{air-blade-125.binh}} lít, Lead {{lead-125.binh}} lít. Với giá xăng {{xang.gia}}/lít, đổ đầy bình Vision từ lúc cạn hết khoảng {{vision.day-binh}}."
 faq:
   - q: "Bình xăng xe Vision bao nhiêu lít, đổ đầy hết bao nhiêu tiền?"
@@ -31,7 +31,7 @@ faq:
 
 Bài dưới đây gom dung tích bình của hơn 30 mẫu xe Honda, Yamaha đang có trên site, kèm tiền đổ đầy, số km mỗi lít, và lượng xăng còn lại khi đồng hồ báo vạch E theo sách hướng dẫn của hãng.
 
-![Vòi bơm xăng đang đổ vào bình xe tay ga](anh-1)
+![Người cầm vòi bơm đổ xăng vào bình xe tay ga](anh-1)
 
 ## Cách đọc bảng dung tích bình xăng
 
@@ -124,7 +124,7 @@ Sách hướng dẫn sử dụng của Honda Việt Nam ghi rõ lượng xăng c
 
 Số tra trong sách hướng dẫn sử dụng đăng trên trang Honda Việt Nam, ngày {{sl.du-tru-vision.ngay}}. Yamaha chưa có số tương tự trong nguồn đã tra nên không đưa vào bảng.
 
-![Đồng hồ báo xăng trên mặt đồng hồ xe máy](anh-2)
+![Đồng hồ xe số Yamaha có kim báo xăng và vạch đỏ](anh-2)
 
 Điểm đáng chú ý là **Air Blade**: khi vạch E bắt đầu nhấp nháy, bình chỉ còn chưa tới một lít, ít hơn Lead ở cùng mốc báo. Nếu bạn đi Air Blade và thấy vạch E nhấp nháy, nên ghé cây xăng gần nhất thay vì cố đi tiếp.
 
