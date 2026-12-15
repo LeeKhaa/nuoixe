@@ -260,11 +260,11 @@ test('mọi trang: 1 thẻ h1, title, description, canonical khớp đường d�
   }
 });
 
-test('trang có đường dẫn (breadcrumb) có BreadcrumbList khớp; JSON-LD hợp lệ', async () => {
+test('không hiện đường dẫn (breadcrumb) trên trang (yêu cầu chủ web 15/12/2026); BreadcrumbList cho Google vẫn khớp; JSON-LD hợp lệ', async () => {
   const { routes } = await import('../app/routes.js');
   for (const r of routes.filter((x) => x.path !== "/" && !x.draft)) {
     const html = read(`${r.path}/index.html`);
-    assert.match(html, /class="breadcrumb"/, r.path);
+    assert.doesNotMatch(html, /class="breadcrumb"/, r.path);
     const ld = [...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].flatMap((x) => JSON.parse(x[1]));
     const bc = ld.find((x) => x['@type'] === 'BreadcrumbList');
     assert.ok(bc, r.path);
@@ -342,7 +342,7 @@ test('trang /blog kiểu báo: tab theo cụm chủ đề, khối nổi bật, x
   assert.deepEqual(dates, [...dates].sort().reverse());
   const post = read('/blog/tra-gop-0-phan-tram-co-that-khong/index.html');
   assert.doesNotMatch(post, /AI soạn nháp|Số liệu tính bằng công cụ/);
-  assert.match(post, /class="bn-kicker"[\s\S]*href="\/mua-xe-tra-gop">Mua xe trả góp</);
+  assert.doesNotMatch(post, /class="bn-kicker"|class="breadcrumb"/, "bài viết không còn đường dẫn trên đầu");
   assert.match(post, /class="bn-hub"[\s\S]*href="\/mua-xe-tra-gop"/);
   assert.match(post, /<h1 class="bl-art__title">Trả góp 0% có thật là 0% không\? Cách tính lãi thật</);
   assert.match(post, /class="bn-art__sapo"/);
@@ -645,7 +645,7 @@ test('trang trụ cột cụm chủ đề: nội dung, công cụ, mọi bài c�
     // Công cụ trong cụm: breadcrumb có cấp cụm và cuối trang link về trụ cột
     for (const t of h.tools) {
       const tool = read(`${t}/index.html`);
-      assert.match(tool, new RegExp(`<li><a href="${h.path}">${h.short}</a></li>`), `${t}: breadcrumb có ${h.short}`);
+      assert.match(tool, new RegExp(`"position":2,"name":"${h.short}","item":"https://camnangxeviet.com${h.path}"`), `${t}: BreadcrumbList có ${h.short}`);
     }
   }
   // Mỗi bài thuộc đúng một cụm
@@ -833,7 +833,7 @@ test('trang chọn hạng bằng /thi-bang-lai: 5 nhóm, 15 hạng, số liệu 
   }
   // Mọi trang thi bằng lái có breadcrumb về /thi-bang-lai
   for (const p of ['/thi-bang-lai-xe-may', '/thi-bang-lai-mo-to-b1', '/thi-bang-lai-o-to/thi-thu', '/le-phi-thi-bang-lai']) {
-    assert.match(read(`${p}/index.html`), /<a href="\/thi-bang-lai">Thi bằng lái<\/a>/, p);
+    assert.match(read(`${p}/index.html`), /"name":"Thi bằng lái","item":"https:\/\/camnangxeviet\.com\/thi-bang-lai"/, p);
   }
 });
 

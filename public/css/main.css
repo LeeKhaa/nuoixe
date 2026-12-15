@@ -272,7 +272,6 @@ body > main { flex: 1 0 auto; }
 .bl-coll > summary { list-style: none; cursor: default; }
 .bl-coll > summary::-webkit-details-marker { display: none; }
 .bl-art { max-width: 920px; width: 100%; min-width: 0; display: flex; flex-direction: column; gap: var(--space-5); }
-.bl-art > .breadcrumb { margin: 0; }
 .bl-art__head { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-3); padding-bottom: var(--space-5); border-bottom: 1px solid var(--line); }
 .bl-art__title { margin: 0; font-size: 36px; line-height: 44px; }
 .bl-art .alert { margin: 0; }
@@ -540,11 +539,6 @@ body.has-result-bar .chat-launcher { bottom: calc(76px + var(--space-3)); }
   .bl-progress { top: 56px; }
 }
 @media (max-width: 599px) {
-  .breadcrumb ol { flex-wrap: nowrap; white-space: nowrap; }
-  .breadcrumb li { flex: none; }
-  .breadcrumb li:last-child { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
-  .bl-art__head { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; column-gap: var(--space-3); }
-  .bl-art__title { grid-row: 2; grid-column: 1 / -1; }
   .chat-panel__input { font-size: 16px; }
   .chat-panel { bottom: auto; height: var(--chat-vh, 100%); }
   body.chat-open { overflow: hidden; }
@@ -1043,7 +1037,6 @@ body.gx-focus .chat-launcher { display: none; }
 
 /* ===== Blog kiểu báo điện tử: danh sách /blog và trang bài ===== */
 .bn-head { padding-top: var(--space-5); }
-.bn-head .breadcrumb { margin: 0 0 var(--space-3); }
 .bn-head__row { display: flex; align-items: center; gap: var(--space-5); padding-bottom: 12px; border-bottom: 2px solid var(--ink); }
 .bn-h1 { margin: 0; font-size: 28px; line-height: 36px; }
 .bn-tabs { display: flex; gap: 4px; flex-wrap: wrap; margin-right: auto; }
@@ -1114,11 +1107,6 @@ a.bn-thumb { text-decoration: none; }
 .bn-post { display: grid; grid-template-columns: minmax(0, 720px) 300px; justify-content: center; gap: var(--space-8); padding-block: var(--space-5) var(--space-8); align-items: start; }
 .bn-post .bl-art { max-width: 720px; }
 .bn-art__head { display: flex; flex-direction: column; gap: var(--space-3); }
-.bn-kicker { display: flex; justify-content: space-between; align-items: center; gap: var(--space-3); flex-wrap: wrap; font-size: 14px; color: var(--muted); }
-.bn-kicker .breadcrumb { margin: 0; font-size: 14px; }
-.bn-kicker a { color: var(--muted); text-decoration: none; }
-.bn-kicker li:last-child a { color: var(--primary); font-weight: 700; }
-.bn-kicker a:hover { text-decoration: underline; }
 .bn-post .bl-art__title { font-size: 34px; line-height: 44px; }
 .bn-art__sapo { margin: 0; font-size: 18px; line-height: 29px; font-weight: 600; color: var(--ink); }
 .bn-post .post__body { font-size: 18px; line-height: 30px; }

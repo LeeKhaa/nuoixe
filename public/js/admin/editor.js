@@ -364,12 +364,10 @@ export async function editor(main, slug) {
   };
   main.querySelectorAll('[data-tab]').forEach((b) => b.addEventListener('click', () => setTab(b.dataset.tab)));
   function previewHtml(r, p) {
-    const catLabel = m.categories[r.front.category] || '';
     const hero = r.images?.[0];
     const t = m.tools[r.front.tool];
     return `<article class="bl-art ad-art">
       <header class="bn-art__head">
-        <div class="bn-kicker"><nav class="breadcrumb" aria-label="Đường dẫn"><ol><li><a>Blog</a></li><li><a>${esc(catLabel)}</a></li></ol></nav></div>
         <h1 class="bl-art__title">${esc(r.front.title || 'Chưa có tiêu đề')}</h1>
         <p class="bn-by"><b>Admin</b> · <time>${esc(when(p.updated || p.date || vnNow()))}</time></p>
         <p class="bn-art__sapo">${esc(r.front.summary || r.front.description)}</p>
