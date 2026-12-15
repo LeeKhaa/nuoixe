@@ -1,0 +1,40 @@
+{
+  "hash": "afc8fff8d02f",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:8293764",
+      "nguon": "pexels",
+      "moTa": "Team collaboration on paperwork with calculator and documents on a white table.",
+      "credit": "Ảnh: RDNE Stock project · Pexels",
+      "artist": "RDNE Stock project",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/a-person-wearing-wristwatch-filling-up-the-paper-8293764/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:7111490",
+      "nguon": "pexels",
+      "moTa": "Top view of financial papers labeled 'Paid' and 'Due' beside a calculator and glasses.",
+      "credit": "Ảnh: Tara Winstead · Pexels",
+      "artist": "Tara Winstead",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/black-calculator-beside-white-papers-7111490/"
+    }
+  ]
+}
