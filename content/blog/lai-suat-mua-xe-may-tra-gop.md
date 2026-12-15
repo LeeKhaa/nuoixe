@@ -8,10 +8,12 @@ category: tra-gop
 tool: /tra-gop-xe-may
 cars: [air-blade-160, vision]
 anh:
-  - tim: "couple signing loan contract at desk"
-    alt: "Mô tả tạm, sửa lại sau khi xem ảnh"
-  - tim: "calculator and paper bills on table"
-    alt: "Mô tả tạm, sửa lại sau khi xem ảnh"
+  - pexels: "8293764"
+    alt: "Hai người ký hợp đồng, bên cạnh có máy tính bỏ túi"
+    chu_thich: "Lãi suất, cách tính lãi và biểu phí phải ghi trên hợp đồng trước khi ký."
+  - pexels: "7111490"
+    alt: "Tờ giấy ghi chữ Paid, Due cạnh máy tính bỏ túi"
+    chu_thich: "Trễ hạn một kỳ là phát sinh lãi phạt, nên ghi sẵn ngày đến hạn mỗi tháng."
 summary: "Không có một mức chung: FE Credit công bố từ 0% đến {{sl.fe-lai-xm-max}} tính trên dư nợ ban đầu, Home Credit từ 0% đến {{sl.hc-lai-xm-max}}. Lãi phẳng {{qd1-5.muc}}/tháng nghe nhỏ nhưng quy ra lãi thật khoảng {{qd1-5.k12}}/năm, nên luôn hỏi cách tính lãi và các phí trước khi ký."
 faq:
   - q: "Lãi suất mua xe máy trả góp hiện nay bao nhiêu một tháng?"
@@ -47,7 +49,6 @@ Hai điểm cần nhớ từ bảng này:
 
 Các con số này là mức công bố, có thể đổi theo từng thời kỳ. Trước khi ký, hãy hỏi nhân viên mức lãi áp cho đúng hồ sơ của bạn và xem lại trên hợp đồng.
 
-![Mô tả tạm, sửa lại sau khi xem ảnh](anh-2)
 
 ## Lãi phẳng và lãi giảm dần: vì sao cùng con số mà tiền lãi khác xa?
 
@@ -80,6 +81,8 @@ Lãi suất chỉ là một phần. Các khoản sau đây không gọi là "lã
 - **Phí trả nợ trước hạn.** Home Credit ghi rõ: khoản vay có lãi trên 0% muốn tất toán sớm phải đóng thêm **{{sl.hc-phi-tat-toan}} giá trị khoản vay**; khoản vay 0% thì miễn phí. Nếu bạn định có tiền thưởng cuối năm để trả hết sớm, khoản này có thể ăn mất phần lãi tiết kiệm được.
 - **Phạt trễ hạn.** Theo trang hỏi đáp của Home Credit, phần gốc quá hạn chịu lãi bằng **{{sl.hc-phat-goc-qua-han}} lãi suất trong hạn**, phần lãi quá hạn chịu 10%. Trễ vài kỳ là tiền phạt cộng dồn nhanh.
 - **Giá xe khi mua trả góp.** Có nơi bán giá trả góp cao hơn giá trả thẳng. Phần chênh đó cũng là chi phí vay.
+
+![Tờ giấy ghi chữ Paid, Due cạnh máy tính bỏ túi](anh-2)
 
 Gói "0%" có kèm bảo hiểm và phí thu hộ vẫn có lãi suất thật lớn hơn 0. Ví dụ cụ thể trong bài [trả góp 0% có thật không](/blog/tra-gop-0-phan-tram-co-that-khong): gói 0% kèm bảo hiểm khoản vay và phí thu hộ quy ra khoảng **{{0.lai-that-nam}}/năm**.
 
