@@ -1,8 +1,8 @@
 ---
 title: "Dung tích bình xăng xe máy: bảng các mẫu, tiền đổ đầy"
 description: "Dung tích bình xăng xe máy Honda, Yamaha đang bán: bảng hơn 30 mẫu, tiền đổ đầy bình theo giá {{xang.gia}}/lít và vạch E báo còn bao nhiêu lít xăng."
-date: 2026-12-15T08:45
-draft: true
+date: 2026-12-15T08:25
+reviewed: 2026-12-15
 keyword: "dung tích bình xăng xe máy"
 category: kien-thuc
 tool: /gia-xang
