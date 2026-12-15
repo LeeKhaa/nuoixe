@@ -44,7 +44,7 @@ Mua xe máy trả góp ở cửa hàng, khoản vay thường do một công ty 
 
 Hai điểm cần nhớ từ bảng này:
 
-- **"Từ 0%" là mức thấp nhất của chương trình khuyến mãi**, không phải mức ai cũng được. Trang của cả hai công ty đều nói lãi suất cụ thể tùy hồ sơ và khoản vay.
+- **"Từ 0%" là mức thấp nhất trong khoảng công bố**, không phải mức ai cũng được. Trang của cả hai công ty đều nói lãi suất cụ thể tùy hồ sơ và khoản vay.
 - **Mức trần rất cao.** {{sl.fe-lai-xm-max}} tính theo kiểu lãi phẳng là gần 3 lần mức {{qd2.muc}}/tháng trong bảng quy đổi bên dưới. Mức trần {{sl.hc-lai-xm-max}} của Home Credit cũng cao hơn lãi thật của gói lãi phẳng {{qd2.muc}}/tháng ({{qd2.k12}}/năm).
 
 Các con số này là mức công bố, có thể đổi theo từng thời kỳ. Trước khi ký, hãy hỏi nhân viên mức lãi áp cho đúng hồ sơ của bạn và xem lại trên hợp đồng.
@@ -80,7 +80,7 @@ Lãi suất chỉ là một phần. Các khoản sau đây không gọi là "lã
 - **Bảo hiểm khoản vay.** Nhiều gói kèm bảo hiểm, có khi cộng luôn vào số vay. Hỏi rõ có bắt buộc không và phí bao nhiêu.
 - **Phí trả nợ trước hạn.** Home Credit ghi rõ: khoản vay có lãi trên 0% muốn tất toán sớm phải đóng thêm **{{sl.hc-phi-tat-toan}} giá trị khoản vay**; khoản vay 0% thì miễn phí. Nếu bạn định có tiền thưởng cuối năm để trả hết sớm, khoản này có thể ăn mất phần lãi tiết kiệm được.
 - **Phạt trễ hạn.** Theo trang hỏi đáp của Home Credit, phần gốc quá hạn chịu lãi bằng **{{sl.hc-phat-goc-qua-han}} lãi suất trong hạn**, phần lãi quá hạn chịu 10%. Trễ vài kỳ là tiền phạt cộng dồn nhanh.
-- **Giá xe khi mua trả góp.** Có nơi bán giá trả góp cao hơn giá trả thẳng. Phần chênh đó cũng là chi phí vay.
+- **Giá xe khi mua trả góp.** Nếu cửa hàng báo giá trả góp cao hơn giá trả thẳng, phần chênh đó cũng là chi phí vay.
 
 ![Tờ giấy ghi chữ Paid, Due cạnh máy tính bỏ túi](anh-2)
 
