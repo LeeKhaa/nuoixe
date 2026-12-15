@@ -106,6 +106,6 @@ Xe đi hằng ngày thì xăng trong bình được thay liên tục nên không
 
 ## Nên làm gì tiếp?
 
-Kiểm xe của bạn theo 3 bước ở trên. Xe Honda chính hãng, xe Yamaha phun xăng hoặc chế hòa khí từ 2017 trở đi thì cứ đổ E10 như bình thường; xe nằm trong danh sách nên giữ E5 thì tiếp tục đổ E5. Muốn biết xăng đang giá bao nhiêu và mỗi tháng bạn tốn bao nhiêu, xem [giá xăng hôm nay](/gia-xang) rồi nhập quãng đường vào công cụ [tính chi phí nuôi xe](/chi-phi-nuoi-xe). Các khoản khác khi nuôi xe được tổng hợp ở [cẩm nang nuôi xe máy](/nuoi-xe-may).
+Kiểm xe của bạn theo 3 bước ở trên. Xe Honda chính hãng, xe Yamaha phun xăng hoặc chế hòa khí từ 2017 trở đi thì cứ đổ E10 như bình thường; xe nằm trong danh sách nên giữ E5 thì tiếp tục đổ E5. Muốn biết xăng đang giá bao nhiêu và mỗi tháng bạn tốn bao nhiêu, xem [giá xăng hôm nay](/gia-xang) rồi nhập quãng đường vào công cụ [tính chi phí nuôi xe](/chi-phi-nuoi-xe). Các khoản khác khi nuôi xe được tổng hợp ở [cẩm nang nuôi xe máy](/nuoi-xe-may). Nếu đang tính chuyển hẳn sang xe điện để khỏi phải chọn loại xăng, trang [xe máy điện hay xe xăng](/xe-dien-hay-xe-xang) so tiền sạc điện ở nhà với tiền xăng mỗi tháng và sau 3 năm.
 
 Thông tin trong bài tổng hợp từ giải đáp của Bộ Công Thương và thông báo của các hãng xe mà báo chí đăng tải, tra ngày {{sl.e10-ethanol.ngay}}. Hãng có thể cập nhật danh sách; khi chưa chắc, gọi đại lý chính hãng hỏi theo số khung của xe.

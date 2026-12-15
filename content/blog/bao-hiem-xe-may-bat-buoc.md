@@ -103,7 +103,7 @@ Mức phạt các lỗi giấy tờ khác (không có bằng lái, không mang �
 - **Giấy chứng nhận điện tử dùng được.** Nghị định 67/2023 cho phép giấy chứng nhận bảo hiểm điện tử; khi bị kiểm tra, mở bản điện tử trên điện thoại là được. Lưu lại email hoặc ảnh chụp để không phụ thuộc mạng.
 - **Kiểm tra thông tin trên giấy**: biển số, số khung, số máy, thời hạn. Sai biển số thì khi cần bồi thường sẽ rắc rối.
 - **Cảnh giác với giấy bảo hiểm bán quá rẻ** ở lề đường: nếu không do doanh nghiệp được phép phát hành, giấy đó không có giá trị khi bị kiểm tra hay khi xảy ra tai nạn.
-- **Mua bán xe cũ**: khi xe đổi chủ trong thời hạn bảo hiểm, chủ xe cũ có quyền chấm dứt hợp đồng theo Nghị định 67/2023. Người mua nên kiểm tra giấy bảo hiểm còn hạn hay không, cùng lúc với việc [sang tên xe máy cũ](/blog/mua-xe-may-cu-co-nen-sang-ten-khong).
+- **Mua bán xe cũ**: khi xe đổi chủ trong thời hạn bảo hiểm, chủ xe cũ có quyền chấm dứt hợp đồng theo Nghị định 67/2023. Người mua nên kiểm tra giấy bảo hiểm còn hạn hay không, cùng lúc với việc [sang tên xe máy cũ](/blog/mua-xe-may-cu-co-nen-sang-ten-khong); tiền trước bạ và lệ phí đăng ký khi sang tên tính sẵn ở trang [phí sang tên xe máy cũ](/phi-sang-ten-xe).
 
 ## Nên làm gì tiếp?
 

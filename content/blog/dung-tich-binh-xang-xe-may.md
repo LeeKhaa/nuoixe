@@ -140,4 +140,4 @@ Sách hướng dẫn của Honda có vài lưu ý áp dụng được cho hầu 
 
 ## Nên làm gì tiếp?
 
-Biết dung tích bình chỉ giúp bạn ước lúc nào phải đổ xăng. Muốn biết **mỗi tháng tốn bao nhiêu tiền xăng**, hãy nhập quãng đường đi hằng ngày vào công cụ [tính chi phí nuôi xe](/chi-phi-nuoi-xe), hoặc xem thêm các khoản khác trong [cẩm nang nuôi xe máy](/nuoi-xe-may). Nếu đang phân vân giữa hai mẫu, công cụ [so sánh 2 xe máy](/so-sanh-xe) tính sẵn tiền xăng và tổng chi phí sau 3 năm.
+Biết dung tích bình chỉ giúp bạn ước lúc nào phải đổ xăng. Muốn biết **mỗi tháng tốn bao nhiêu tiền xăng**, hãy nhập quãng đường đi hằng ngày vào công cụ [tính chi phí nuôi xe](/chi-phi-nuoi-xe), hoặc xem thêm các khoản khác trong [cẩm nang nuôi xe máy](/nuoi-xe-may). Nếu đang phân vân giữa hai mẫu, công cụ [so sánh 2 xe máy](/so-sanh-xe) tính sẵn tiền xăng và tổng chi phí sau 3 năm. Còn nếu đang cân nhắc xe không cần đổ xăng, trang [xe máy điện hay xe xăng](/xe-dien-hay-xe-xang) so tiền sạc điện ở nhà với tiền xăng của từng mẫu.
