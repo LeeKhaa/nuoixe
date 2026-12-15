@@ -27,7 +27,7 @@ Site mới (Google bắt đầu hiển thị từ 8/12), nên tháng này lo **n
 | 4 | thi bằng lái A1 mấy câu đậu / đề mới 2027 | Thi bằng lái | /thi-bang-lai-xe-may/thi-thu | Ô `sl.*` đã có (25 câu/21 điểm đến 28/02/2027, 40 câu/36 điểm từ 01/03/2027). Kiểm trùng với trang trụ cột thi trước khi viết. |
 | 5 | dung tích bình xăng / đổ đầy bình bao nhiêu tiền (Wave, Sirius, Vision) | Nuôi xe máy | /gia-xang, /xe/* | GSC: "dung tích bình xăng xe wave/sirius", "xe vision đổ đầy bình xăng bao nhiêu tiền" vị trí 6–10 trên trang /xe/*. Một bài bảng tổng hợp, không viết từng xe. |
 
-**Tránh**: như tuần trước (sang tên, xe cho nữ, màu xe, xem ngày, trọng lượng đơn lẻ) + "xăng E10" (đã có bài 14/12) + "xe côn tay tiết kiệm xăng" (13/12).
+**Tránh**: như tuần trước (sang tên, xe cho nữ, màu xe, xem ngày, trọng lượng đơn lẻ) + "xăng E10" (đã có bài 14/12) + "xe côn tay tiết kiệm xăng" (13/12) + "thi bằng lái A1 bao nhiêu tiền" (14/12) + "dung tích bình xăng / đổ đầy bình" (15/12).
 
 **Bài cũ cần cập nhật** (tính là 1 bài của ngày, giữ slug, giữ `date`, không ghi `updated:`):
 1. ~~`lai-phang-va-lai-giam-dan`~~, ~~`mua-xe-may-cho-sinh-vien`~~ — xong 14/12 (báo cáo tuần). Không sửa lại trước 28/12.
@@ -41,11 +41,18 @@ Site mới (Google bắt đầu hiển thị từ 8/12), nên tháng này lo **n
 - [x] 12/12 (lượt 2): link nội bộ cụm Nuôi xe và Trả góp: 2 bài trả góp (trả trước, 12 hay 24 tháng) → /gia-lan-banh; 2 bài chi phí (nuôi xe 1 tháng, gửi xe Hà Nội) → /gia-xang. Bỏ qua `xe-tay-ga-tiet-kiem-xang-nhat` vì đang đo thử nghiệm link đến 08/01.
 - [x] 13/12: link nội bộ cụm Thi bằng lái: bài `meo-hoc-bien-bao-giao-thong-thi-a1` → trang chương /thi-bang-lai-xe-may/bien-bao và /meo-nho (ghi `seo/thu-nghiem.md`).
 - [x] 14/12: báo cáo tuần + cập nhật 2 bài cũ (`lai-phang-va-lai-giam-dan`, `mua-xe-may-cho-sinh-vien`).
-- [ ] Trang chương thi chưa link ngược tới bài blog: 14/12 mở PR khối "Bài viết về <chương>" ở template `gplx-chuong` (đổi giao diện → **chờ chủ web duyệt**).
-- [ ] Rà công cụ nhận ít link nội bộ (sau khi /seo-ky-thuat có bản đồ link)
+- [x] Trang chương thi link ngược tới bài blog: khối "Bài viết về <chương>" (PR #51) chủ web duyệt, merge 14/12.
+- [x] 15/12: rà công cụ nhận ít link ngữ cảnh: /xe-dien-hay-xe-xang (3) và /phi-sang-ten-xe (4) ít nhất → thêm link từ `xang-e10-co-hai-xe-may-khong`, `dung-tich-binh-xang-xe-may`, `bao-hiem-xe-may-bat-buoc`. Lần sau: /muc-phat-xe-may (5), /thi-bang-lai-xe-may/thi-thu (5).
 - [ ] Off-page: tìm 1–3 câu hỏi diễn đàn/báo về tiền xăng, trả góp mà công cụ trả lời trực tiếp; soạn sẵn cho chủ web
 
 ## Nhật ký điều hành (mới nhất ở trên)
+
+### 2026-12-15 (thứ Ba, ngày thường)
+- Sức khỏe: `npm test` 254/254, build 735 trang đạt. /seo-ky-thuat NHANH: P0 0, P1 0.
+- /dang-bai: 14/12 chiều `thi-bang-lai-a1-bao-nhieu-tien` (~1.640 chữ, ưu tiên #1), 15/12 sáng `dung-tich-binh-xang-xe-may` (~1.730 chữ, ưu tiên #5, bảng 30+ xe link /xe/*). Đọc lại: số điền đủ, nguồn có ngày tra, link trụ cột đúng, không trùng từ khóa.
+- GSC: Windsor vẫn dừng ở 12/12 (như hôm qua). 7 ngày 06–12/12: 9 nhấp / 872 hiển thị; tuần trước gần 0 (site mới). Chưa có biến động thật để phản ứng.
+- Tăng trưởng: thêm link ngữ cảnh tới 2 công cụ ít link nhất (/xe-dien-hay-xe-xang, /phi-sang-ten-xe), ghi `seo/thu-nghiem.md`.
+- Chiều nay /dang-bai: ưu tiên #4 (thi A1 mấy câu đậu / đề mới 2027). Sáng mai: #2 nếu đủ nguồn lãi suất ≥ 2 công ty tài chính, không thì #3.
 
 ### 2026-12-14 (thứ Hai: /seo-ky-thuat SÂU + /bao-cao-tuan)
 - Sức khỏe: `npm test` 247/247, build 733 trang đạt. /seo-ky-thuat SÂU: P0 0, P1 0, P2 1.292 (không đổi loại). Bản đồ link: sâu nhất 3 click, 0 trang mồ côi; bài blog cũ nhận ít link ngữ cảnh nhất là `vi-sao-winner-r-an-xang-cao-hon-winner-x` (2 bài link tới).

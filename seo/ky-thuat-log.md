@@ -10,7 +10,6 @@ Công cụ rà: `npm run build && node scripts/kiem-seo.js` (thêm `--chi-tiet` 
 | P2 | Title tự viết > 60 ký tự | 8 | `/` (66), `/luat-xe-may` (65), `/thi-bang-lai-xe-may` (64), `/thi-bang-lai-o-to` (72), `/thi-bang-lai-mo-to-b1` (65, trang mới 13/12, cùng hàm title với 2 trang thi kia), `/muc-phat-xe-may` (63), `/mua-xe-tra-gop` (61), `/xe/wave-alpha-phien-ban-co-dien` (72). Trang chương "Văn hóa giao thông"/"Cấu tạo, sửa chữa" đã sửa 13/12. Đổi title trang chủ/trụ cột là thử nghiệm thứ hạng: ghi `seo/thu-nghiem.md` trước khi đổi. |
 | P2 | Description ngoài 120–160 ký tự | 286 | Đa số trang câu hỏi thi (câu hỏi ngắn + đáp án < 120 ký tự, viết thêm chữ đệm không có ích); còn ~20 trang công cụ/chương dài 165–218 hoặc ngắn < 100. |
 | P2 | Anchor "chi tiết" → `/chinh-sach-bao-mat#tro-ly` | 969 | Ở chân khung trợ lý AI (`app/views/partials/chat.html`). Đổi chữ là đổi giao diện → cần PR chờ duyệt; giá trị SEO thấp. |
-| P2 | Trang chương thi không link ngược bài blog | 1 (bien-bao) | PR 14/12 khối "Bài viết về <chương>" (template `gplx-chuong`, đổi giao diện) **chờ chủ web duyệt**. |
 | P2 | Ảnh > 200 KB | 1 | `img/blog/gui-xe-may-o-ha-noi-moi-thang-het-bao-nhieu/1-1200.webp` 224 KB (ảnh nhiều chi tiết; chất lượng 0,5 vẫn > 200 KB; chỉ màn hình lớn tải). Gốc: `scripts/anh-bai.js` chụp JPEG chất lượng cố định 80 → ảnh Commons nhiều chi tiết vượt 200 KB. |
 
 ## Đo lại
@@ -20,6 +19,13 @@ Công cụ rà: `npm run build && node scripts/kiem-seo.js` (thêm `--chi-tiet` 
 | 2026-12-11 | Title ≤ 60 (bỏ đuôi tên web khi quá dài; câu hỏi thi cắt ở 60), description giá lăn bánh ≤ 160 | 2026-12-25 | CTR/hiển thị nhóm `/thi-bang-lai-*/cau-*` và `/gia-lan-banh/*` (hiện gần 0, site mới) |
 
 ## Nhật ký
+
+### 2026-12-15 — NHANH (SEO Executive, thứ Ba)
+- **Build/test**: `main` e363c78, `npm test` 254/254, build 735 trang + 404, 993 file HTML.
+- **Trang đổi 24 giờ**: bài mới `/blog/thi-bang-lai-a1-bao-nhieu-tien` (14/12 chiều) và `/blog/dung-tich-binh-xang-xe-may` (15/12 sáng); cập nhật giá xe, mốc quy định, từ khóa hot (workflow). Rà: P0 0 · P1 0 · P2 1.294 (anchor "chi tiết" 991, mô tả 294, title 9; chỉ tăng theo số trang). Hai bài mới: 0 ô số chưa điền, BlogPosting + FAQ + Breadcrumb, link trụ cột đúng.
+- Gỡ dòng "trang chương thi không link ngược bài blog" khỏi bảng Đang mở: khối "Bài viết về <chương>" (PR #51) đã merge 14/12.
+- **GSC** (Windsor, vẫn chỉ có số đến 12/12, không có ngày mới): không URL lạ mới.
+- **Link vào công cụ** (đếm link ngữ cảnh trong `<main>`, bỏ menu): ít nhất `/xe-dien-hay-xe-xang` 3, `/phi-sang-ten-xe` 4 → thêm 3 link ngữ cảnh từ bài blog (xem `seo/thu-nghiem.md`), nay 5/5.
 
 ### 2026-12-14 — Mail Search Console về Lập chỉ mục trang (đọc Gmail + màn hình GSC)
 - **Nguồn**: 9 mail sc-noreply (10–14/12) + báo cáo Lập chỉ mục trang trên GSC (cập nhật 11/12): **698 đã lập chỉ mục**, 634 chưa.
