@@ -29,6 +29,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 | 2026-12-14 | xang-e10-co-hai-xe-may-khong | xăng E10 có hại xe máy không |
 | 2026-12-14 | thi-bang-lai-a1-bao-nhieu-tien | thi bằng lái A1 bao nhiêu tiền |
 | 2026-12-15 | dung-tich-binh-xang-xe-may | dung tích bình xăng xe máy |
+| 2026-12-15 | lai-suat-mua-xe-may-tra-gop | lãi suất mua xe máy trả góp |
 
 ## Title/meta đã sửa (để đo lại sau ≥ 14 ngày)
 
@@ -59,6 +60,8 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
   - Ảnh (Pexels, xem lưới ứng viên rồi ghim): pexels 5594382 (người đổ xăng vào bình xe tay ga, ảnh đầu bài), pexels 37773433 (đồng hồ xe số Yamaha có kim báo xăng và vạch đỏ E, đặt cạnh bảng vạch E). Bỏ các ứng viên đổ xăng ô tô.
   - Việc cần quyết định: thêm ô `<xe>.km-day-binh` (dung tích × km/lít) trong blog.numbers.js để bài trả lời thẳng "đầy bình đi được bao nhiêu km"; hiện bài chỉ đưa cách tính vì quy tắc không cho tự gõ số. Sau khi có ô thì cập nhật bài (giữ ngày đăng).
   - Việc dở: sau khi bài lên, cân nhắc thêm link từ /gia-xang (bảng đổ đầy) về bài là việc code, ghi cho /seo-executive; mục hoi /nuoi-xe-may đã đủ 6 mục nên không thêm.
+- **Chiều (16:13)**: đăng lai-suat-mua-xe-may-tra-gop (từ khóa "lãi suất mua xe máy trả góp", https://camnangxeviet.com/blog/lai-suat-mua-xe-may-tra-gop), theo kế hoạch sáng (ưu tiên #2, 18/25). Điều kiện "≥ 2 công ty tài chính công bố lãi suất" đạt: FE Credit (0%–5,7%/tháng trên dư nợ ban đầu, fecredit.com.vn/vay-mua-xe-may) và Home Credit (0%–45%/năm, bài cập nhật 06/10/2026; bảng niêm yết ghi dư nợ giảm dần). 9 số mới trong so-lieu-blog.json (lãi trần FE/HC, phí tất toán 5% và phạt gốc quá hạn 150% của Home Credit, hạn mức 100 triệu, tuổi vay, thu nhập FE), tra 15/12/2026. Không dùng tin khuyến mãi cũ (MAFC 1,88%/tháng năm 2024) và biểu phí Shinhan (chỉ ô tô).
+  - Cổng chất lượng 8/8: (1) mở đầu trả lời thẳng: không có mức chung, nêu 2 khoảng công bố và nhấn lãi thật; (2) góc mới so với top (trang của chính công ty tài chính và tin khuyến mãi "từ 0%"): bảng đặt cạnh nhau 2 công ty (lãi, cách tính, kỳ hạn, hạn mức, tuổi), chỉ ra mức trần lãi phẳng FE gần 3 lần mức 2%/tháng, bảng quy đổi lãi phẳng ra lãi thật bằng ô qd*, bảng kỳ hạn 12/24/36 và phí tất toán/phạt trễ hạn; (3) mọi số là ô sl.* có nguồn hoặc ô tính của site; (4) không viện dẫn thông tư NHNN (chưa kiểm được văn bản thay thế), mức phạt ghi là điều khoản của Home Credit; (5) không trùng: lai-phang-va-lai-giam-dan (cách tính), tra-gop-0-phan-tram (gói 0%) được link sang; (6) link: /tra-gop-xe-may, /mua-xe-tra-gop, /xe/vision, 4 bài blog cụm trả góp; (7) title 53, description 145 ký tự; (8) đã đọc lại. Skill seo-aeo/seo-geo/seo-images/seo-schema rà theo tiêu chí, không chạy đủ gói.
 
 ### 2026-12-14
 - **Báo cáo tuần** (SEO Executive 11:13): T 05–11/12 7 nhấp / 580 hiển thị (T−1: 0). Không trang đạt ngưỡng làm mới (bài tiền xăng đang đo đến 26/12). Cập nhật 2 bài cũ: lai-phang-va-lai-giam-dan, mua-xe-may-cho-sinh-vien. Chi tiết `seo/bao-cao-tuan.md`.

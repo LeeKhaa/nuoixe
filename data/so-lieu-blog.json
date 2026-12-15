@@ -968,6 +968,131 @@
           "quote": "bắt đầu nhấp nháy: xấp xỉ 1,0 L (0.26 US gal, 0.22 Imp gal)"
         }
       ]
+    },
+    {
+      "key": "fe-lai-xm-max",
+      "value": 5.7,
+      "unit": "%/tháng",
+      "note": "Lãi suất tối đa FE Credit công bố cho vay mua xe máy, tính trên dư nợ ban đầu (lãi phẳng)",
+      "checked": "2026-12-15",
+      "sources": [
+        {
+          "url": "https://www.fecredit.com.vn/vay-mua-xe-may/",
+          "quote": "mức lãi suất vay trả góp xe máy qua FE CREDIT sẽ từ 0%- 5.7% (*) một tháng"
+        }
+      ]
+    },
+    {
+      "key": "hc-lai-xm-max",
+      "value": 45,
+      "unit": "%/năm",
+      "note": "Lãi suất tối đa Home Credit nêu cho mua xe máy trả góp (bài cập nhật 06/10/2026; bảng niêm yết tính trên dư nợ giảm dần)",
+      "checked": "2026-12-15",
+      "sources": [
+        {
+          "url": "https://www.homecredit.vn/blog/tinh-lai-suat-vay-tra-gop-xe-may-tw-ug",
+          "quote": "Lãi suất khi mua xe máy trả góp qua Home Credit có thể dao động từ 0% đến 45% mỗi năm"
+        }
+      ]
+    },
+    {
+      "key": "hc-phat-goc-qua-han",
+      "value": 150,
+      "unit": "%",
+      "note": "Lãi phạt phần gốc quá hạn bằng bao nhiêu phần trăm lãi suất trong hạn (Home Credit)",
+      "checked": "2026-12-15",
+      "sources": [
+        {
+          "url": "https://www.homecredit.vn/faq/mua-xe-may-tra-gop",
+          "quote": "Số tiền phạt sẽ được tính theo mức lãi suất 150% lãi suất trong hạn đối với phần gốc quá hạn, 10% đối với lãi quá hạn."
+        }
+      ]
+    },
+    {
+      "key": "hc-phi-tat-toan",
+      "value": 5,
+      "unit": "%",
+      "note": "Phí tất toán trước hạn khoản vay xe máy có lãi trên 0% (Home Credit), tính trên giá trị khoản vay",
+      "checked": "2026-12-15",
+      "sources": [
+        {
+          "url": "https://www.homecredit.vn/faq/mua-xe-may-tra-gop",
+          "quote": "Với khoản vay có lãi suất trên 0%: khách hàng cần đóng thêm một số tiền bằng 5% giá trị khoản vay"
+        }
+      ]
+    },
+    {
+      "key": "vay-xm-toi-da",
+      "value": 100,
+      "unit": "triệu đồng",
+      "note": "Hạn mức vay mua xe máy tối đa (FE Credit, Home Credit)",
+      "checked": "2026-12-15",
+      "sources": [
+        {
+          "url": "https://www.fecredit.com.vn/vay-mua-xe-may/",
+          "quote": "FE CREDIT hỗ trợ hạn mức tối đa với khoản vay mua xe máy là 100.000.000 VND"
+        },
+        {
+          "url": "https://www.homecredit.vn/mua-xe-may-tra-gop",
+          "quote": "Số tiền vay đến 100 triệu, trả trước từ 0 đồng"
+        }
+      ]
+    },
+    {
+      "key": "fe-tuoi-tu",
+      "value": 20,
+      "unit": "tuổi",
+      "note": "Tuổi tối thiểu vay mua xe máy FE Credit",
+      "checked": "2026-12-15",
+      "sources": [
+        {
+          "url": "https://www.fecredit.com.vn/vay-mua-xe-may/",
+          "quote": "Từ 20-60 tuổi"
+        }
+      ]
+    },
+    {
+      "key": "hc-tuoi-tu",
+      "value": 18,
+      "unit": "tuổi",
+      "note": "Tuổi tối thiểu vay mua xe máy Home Credit",
+      "checked": "2026-12-15",
+      "sources": [
+        {
+          "url": "https://www.homecredit.vn/mua-xe-may-tra-gop",
+          "quote": "Là công dân Việt Nam từ 18 – 60 tuổi"
+        }
+      ]
+    },
+    {
+      "key": "vay-xm-tuoi-den",
+      "value": 60,
+      "unit": "tuổi",
+      "note": "Tuổi tối đa vay mua xe máy (FE Credit, Home Credit)",
+      "checked": "2026-12-15",
+      "sources": [
+        {
+          "url": "https://www.fecredit.com.vn/vay-mua-xe-may/",
+          "quote": "Từ 20-60 tuổi"
+        },
+        {
+          "url": "https://www.homecredit.vn/mua-xe-may-tra-gop",
+          "quote": "Là công dân Việt Nam từ 18 – 60 tuổi"
+        }
+      ]
+    },
+    {
+      "key": "fe-thu-nhap-tu",
+      "value": 3,
+      "unit": "triệu đồng/tháng",
+      "note": "Thu nhập tối thiểu trong điều kiện vay mua xe máy FE Credit",
+      "checked": "2026-12-15",
+      "sources": [
+        {
+          "url": "https://www.fecredit.com.vn/vay-mua-xe-may/",
+          "quote": "3 triệu đồng/tháng"
+        }
+      ]
     }
   ]
 }
