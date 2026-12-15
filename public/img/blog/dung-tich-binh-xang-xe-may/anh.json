@@ -1,0 +1,40 @@
+{
+  "hash": "f1e0c6fd6871",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:5594382",
+      "nguon": "pexels",
+      "moTa": "A person refuels a scooter with gasoline using a red nozzle, outdoors on a sunny day.",
+      "credit": "Ảnh: cottonbro studio · Pexels",
+      "artist": "cottonbro studio",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/a-person-in-white-skirt-filling-up-a-motorcycle-with-gas-5594382/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:37773433",
+      "nguon": "pexels",
+      "moTa": "Close-up view of a red motorcycle speedometer displaying km/h and fuel gauge.",
+      "credit": "Ảnh: Long Canon · Pexels",
+      "artist": "Long Canon",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/close-up-of-a-red-motorcycle-speedometer-37773433/"
+    }
+  ]
+}

@@ -825,6 +825,149 @@
           "quote": "chi phí này dao động từ 200.000 đồng đến 400.000 đồng."
         }
       ]
+    },
+    {
+      "key": "du-tru-vision",
+      "value": 0.9,
+      "unit": "lít",
+      "note": "Xăng còn trong bình Honda Vision (NSC110) khi vạch E nhấp nháy, theo sách hướng dẫn sử dụng",
+      "checked": "2026-12-15",
+      "sources": [
+        {
+          "url": "https://cdn.honda.com.vn/motorbike-manual/December2025/FgO9EU07CB768QM5Adl7.pdf",
+          "quote": "Lượng xăng còn lại trong bình khi vạch E (vạch thứ nhất) nhấp nháy: xấp xỉ 0,9 L (0.24 US gal, 0.20 Imp gal)"
+        }
+      ]
+    },
+    {
+      "key": "du-tru-air-blade-vach-e",
+      "value": 1.2,
+      "unit": "lít",
+      "note": "Xăng còn trong bình Honda Air Blade 125/160 khi đồng hồ chỉ còn vạch E, theo sách hướng dẫn sử dụng",
+      "checked": "2026-12-15",
+      "sources": [
+        {
+          "url": "https://cdn.honda.com.vn/motorbike-manual/November2025/yGA1ooMcYBDaX4NEkfnH.pdf",
+          "quote": "khoảng 1,2 L (0.32 US gal, 0.26 Imp gal)"
+        }
+      ]
+    },
+    {
+      "key": "du-tru-air-blade-nhap-nhay",
+      "value": 0.68,
+      "unit": "lít",
+      "note": "Xăng còn trong bình Honda Air Blade 125/160 khi vạch E nhấp nháy, theo sách hướng dẫn sử dụng",
+      "checked": "2026-12-15",
+      "sources": [
+        {
+          "url": "https://cdn.honda.com.vn/motorbike-manual/September2025/NC8346r3AExXZtAvFuMG.pdf",
+          "quote": "Lượng xăng trong bình khi chỉ còn vạch (E) (vạch thứ nhất) nhấp nháy: 0,68 L (0.180 US gal, 0.150 Imp gal)"
+        }
+      ]
+    },
+    {
+      "key": "du-tru-lead",
+      "value": 1.2,
+      "unit": "lít",
+      "note": "Xăng còn trong bình Honda Lead 125 (NHX125) khi vạch E nhấp nháy, theo sách hướng dẫn sử dụng",
+      "checked": "2026-12-15",
+      "sources": [
+        {
+          "url": "https://cdn.honda.com.vn/motorbike-manual/November2025/a1ImE0kmkoA3Vj3r5eVr.pdf",
+          "quote": "xấp xỉ 1,2 L (0.32 US gal, 0.26 Imp gal)"
+        }
+      ]
+    },
+    {
+      "key": "du-tru-vario-125",
+      "value": 1.7,
+      "unit": "lít",
+      "note": "Xăng còn trong bình Honda Vario 125 khi đồng hồ chỉ còn vạch E, theo sách hướng dẫn sử dụng",
+      "checked": "2026-12-15",
+      "sources": [
+        {
+          "url": "https://cdn.honda.com.vn/motorbike-manual/September2025/a9TLlPafDdMJUS0xI7cO.pdf",
+          "quote": "xấp xỉ 1,7 L (0.45 US gal, 0.37 Imp gal)"
+        }
+      ]
+    },
+    {
+      "key": "du-tru-sh-mode",
+      "value": 1.51,
+      "unit": "lít",
+      "note": "Xăng dự trữ trong bình Honda SH Mode 125 khi đồng hồ chỉ còn vạch E, theo sách hướng dẫn sử dụng",
+      "checked": "2026-12-15",
+      "sources": [
+        {
+          "url": "https://cdn.honda.com.vn/motorbike-manual/September2025/LqBycQConAOw1xIB2JDJ.pdf",
+          "quote": "Lượng xăng dự trữ trong bình khi chỉ còn ở vạch thứ nhất (vạch E): xấp xỉ 1,51 L"
+        }
+      ]
+    },
+    {
+      "key": "du-tru-winner-r",
+      "value": 1.42,
+      "unit": "lít",
+      "note": "Xăng còn trong bình Honda Winner R khi vạch E nhấp nháy, theo sách hướng dẫn sử dụng",
+      "checked": "2026-12-15",
+      "sources": [
+        {
+          "url": "https://cdn.honda.com.vn/motorbike-manual/September2025/im0nZUX5oUFckKyXnVNi.pdf",
+          "quote": "xấp xỉ 1,42 L (0.375 US gal, 0.312 Imp gal)"
+        }
+      ]
+    },
+    {
+      "key": "du-tru-future-125",
+      "value": 1.33,
+      "unit": "lít",
+      "note": "Xăng còn trong bình Honda Future 125 FI khi kim đồng hồ ở vạch đỏ, theo sách hướng dẫn sử dụng",
+      "checked": "2026-12-15",
+      "sources": [
+        {
+          "url": "https://cdn.honda.com.vn/motorbike-manual/September2025/AoqkctECwilfhh3sNNxU.pdf",
+          "quote": "Kim đồng hồ ở vạch đỏ có nghĩa là lượng xăng còn lại trong bình xấp xỉ 1,33 L"
+        }
+      ]
+    },
+    {
+      "key": "du-tru-wave-alpha",
+      "value": 1.02,
+      "unit": "lít",
+      "note": "Xăng còn trong bình Honda Wave Alpha 110 (AFB110) khi kim đồng hồ ở vạch đỏ, theo sách hướng dẫn sử dụng",
+      "checked": "2026-12-15",
+      "sources": [
+        {
+          "url": "https://cdn.honda.com.vn/motorbike-manual/September2025/PIcp8XLSxQmsi5X5Twsy.pdf",
+          "quote": "Kim đồng hồ ở vạch đỏ có nghĩa là lượng xăng còn lại trong bình xấp xỉ 1,02 L (0.269 US gal, 0.224 Imp gal)."
+        }
+      ]
+    },
+    {
+      "key": "du-tru-wave-rsx",
+      "value": 1.2,
+      "unit": "lít",
+      "note": "Xăng còn trong bình Honda Wave RSX FI khi kim đồng hồ ở vạch đỏ, theo sách hướng dẫn sử dụng",
+      "checked": "2026-12-15",
+      "sources": [
+        {
+          "url": "https://cdn.honda.com.vn/motorbike-manual/August2025/0Klu78brDjE7jnGeJ7gW.pdf",
+          "quote": "Kim đồng hồ ở vạch đỏ có nghĩa là lượng xăng còn lại trong bình xấp xỉ: 1,2 L (0.32 US gal, 0.26 Imp gal)"
+        }
+      ]
+    },
+    {
+      "key": "du-tru-ct125",
+      "value": 1,
+      "unit": "lít",
+      "note": "Xăng còn trong bình Honda CT125 khi vạch E bắt đầu nhấp nháy, theo sách hướng dẫn sử dụng",
+      "checked": "2026-12-15",
+      "sources": [
+        {
+          "url": "https://cdn.honda.com.vn/motorbike-manual/October2025/E7l3SK6RPjzTY9YaXGpb.pdf",
+          "quote": "bắt đầu nhấp nháy: xấp xỉ 1,0 L (0.26 US gal, 0.22 Imp gal)"
+        }
+      ]
     }
   ]
 }
