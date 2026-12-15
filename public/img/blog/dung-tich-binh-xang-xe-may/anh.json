@@ -1,0 +1,74 @@
+{
+  "hash": "4bb8c390284e",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:scooter refueling gas station nozzle:1:",
+      "nguon": "pexels",
+      "query": "scooter refueling gas station nozzle",
+      "chon": 1,
+      "chosen": "pexels:5594382",
+      "ungVien": [
+        "pexels:5594382",
+        "pexels:34058522",
+        "pexels:12377482",
+        "pexels:9796",
+        "pexels:29473917",
+        "pexels:12996956",
+        "pexels:6369306",
+        "pexels:20500734",
+        "pixabay:2709398",
+        "pixabay:1839760",
+        "pixabay:6999638",
+        "pixabay:7908694"
+      ],
+      "moTa": "A person refuels a scooter with gasoline using a red nozzle, outdoors on a sunny day.",
+      "credit": "Ảnh: cottonbro studio · Pexels",
+      "artist": "cottonbro studio",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/a-person-in-white-skirt-filling-up-a-motorcycle-with-gas-5594382/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:motorcycle fuel gauge dashboard:1:",
+      "nguon": "pexels",
+      "query": "motorcycle fuel gauge dashboard",
+      "chon": 1,
+      "chosen": "pexels:37773433",
+      "ungVien": [
+        "pexels:37773433",
+        "pexels:9384423",
+        "pexels:30369510",
+        "pexels:12174029",
+        "pexels:37787492",
+        "pexels:39264485",
+        "pexels:18314610",
+        "pexels:40638760",
+        "pixabay:433919",
+        "pixabay:3237133",
+        "pixabay:1173946",
+        "pixabay:3442848"
+      ],
+      "moTa": "Close-up view of a red motorcycle speedometer displaying km/h and fuel gauge.",
+      "credit": "Ảnh: Long Canon · Pexels",
+      "artist": "Long Canon",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/close-up-of-a-red-motorcycle-speedometer-37773433/"
+    }
+  ]
+}
