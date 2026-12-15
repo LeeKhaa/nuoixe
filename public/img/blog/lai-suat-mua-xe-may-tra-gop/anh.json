@@ -1,5 +1,5 @@
 {
-  "hash": "b2a96e33a89d",
+  "hash": "afc8fff8d02f",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,30 +11,13 @@
         800,
         1200
       ],
-      "spec": "tim:couple signing loan contract at desk:1:",
+      "spec": "pexels:8293764",
       "nguon": "pexels",
-      "query": "couple signing loan contract at desk",
-      "chon": 1,
-      "chosen": "pexels:3760067",
-      "ungVien": [
-        "pexels:3760067",
-        "pexels:8292854",
-        "pexels:7821513",
-        "pexels:8293764",
-        "pexels:8962686",
-        "pexels:7731327",
-        "pexels:7731323",
-        "pexels:36729679",
-        "pixabay:3196481",
-        "pixabay:5710164",
-        "pixabay:6688945",
-        "pixabay:945619"
-      ],
-      "moTa": "Side view of faceless formal man giving pen and paper to focused female with clenched hands at table on meeting",
-      "credit": "Ảnh: Andrea Piacquadio · Pexels",
-      "artist": "Andrea Piacquadio",
+      "moTa": "Team collaboration on paperwork with calculator and documents on a white table.",
+      "credit": "Ảnh: RDNE Stock project · Pexels",
+      "artist": "RDNE Stock project",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/crop-businessman-giving-contract-to-woman-to-sign-3760067/"
+      "source": "https://www.pexels.com/photo/a-person-wearing-wristwatch-filling-up-the-paper-8293764/"
     },
     {
       "file": "2.jpg",
@@ -45,30 +28,13 @@
         800,
         1200
       ],
-      "spec": "tim:calculator and paper bills on table:1:",
+      "spec": "pexels:7111490",
       "nguon": "pexels",
-      "query": "calculator and paper bills on table",
-      "chon": 1,
-      "chosen": "pexels:5466808",
-      "ungVien": [
-        "pexels:5466808",
-        "pexels:5900233",
-        "pexels:5900183",
-        "pexels:6693631",
-        "pexels:7111490",
-        "pexels:7654579",
-        "pexels:6694864",
-        "pexels:6694951",
-        "pixabay:10606851",
-        "pixabay:514998",
-        "pixabay:1015125",
-        "pixabay:256310"
-      ],
-      "moTa": "A hand calculating finances with a calculator next to stacks of US dollar bills.",
-      "credit": "Ảnh: olia danilevich · Pexels",
-      "artist": "olia danilevich",
+      "moTa": "Top view of financial papers labeled 'Paid' and 'Due' beside a calculator and glasses.",
+      "credit": "Ảnh: Tara Winstead · Pexels",
+      "artist": "Tara Winstead",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/close-up-photo-of-person-using-calculator-5466808/"
+      "source": "https://www.pexels.com/photo/black-calculator-beside-white-papers-7111490/"
     }
   ]
 }
