@@ -223,13 +223,13 @@ async function readPost(env, slug, ref) {
   return { raw: fromB64(d.content), sha: d.sha };
 }
 // Phần soạn được ở trang quản trị. Khóa khác trong phần đầu (anh, keyword…) giữ nguyên.
-const FIELDS = ['title', 'category', 'description', 'summary', 'tool', 'cars', 'faq'];
+const FIELDS = ['title', 'category', 'description', 'summary', 'trai_nghiem', 'tool', 'cars', 'faq'];
 export function editable(raw) {
   const parts = splitPost(raw) || { front: '', body: raw };
   const front = parseYaml(parts.front) || {};
   return {
     title: String(front.title || ''), category: front.category || '', description: String(front.description || ''),
-    summary: String(front.summary || ''), tool: front.tool || '', cars: front.cars || [],
+    summary: String(front.summary || ''), trai_nghiem: String(front.trai_nghiem || ''), tool: front.tool || '', cars: front.cars || [],
     faq: (front.faq || []).map((x) => ({ q: String(x?.q || ''), a: String(x?.a || '') })),
     draft: !!front.draft, date: String(front.date || ''), updated: String(front.updated || ''), reviewed: String(front.reviewed || ''),
     anh: Array.isArray(front.anh) ? front.anh.map((a) => ({ alt: String(a?.alt || ''), chu_thich: String(a?.chu_thich || ''), from: a?.tai_len ? 'tai-len' : 'commons' })) : [], body: parts.body.replace(/^\n/, ''),
@@ -248,6 +248,7 @@ export function compose(oldRaw, input, action, now = vnNow()) {
     category: String(input.category || ''),
     description: String(input.description || '').trim(),
     summary: String(input.summary || '').trim(),
+    trai_nghiem: String(input.trai_nghiem || '').trim(),
     tool: String(input.tool || ''),
     cars: [...new Set((Array.isArray(input.cars) ? input.cars : []).map(String).filter(Boolean))],
     faq: (Array.isArray(input.faq) ? input.faq : []).map((x) => ({ q: String(x?.q || '').trim(), a: String(x?.a || '').trim() })).filter((x) => x.q || x.a),
@@ -271,7 +272,7 @@ export function compose(oldRaw, input, action, now = vnNow()) {
     fresh.set('date', now);
     for (const k of ['category', 'tool']) if (doc.has(k)) fresh.set(k, doc.get(k));
     if (doc.has('cars')) fresh.set('cars', doc.get('cars', true));
-    for (const k of ['summary', 'faq']) if (doc.has(k)) fresh.set(k, doc.get(k, true));
+    for (const k of ['summary', 'trai_nghiem', 'faq']) if (doc.has(k)) fresh.set(k, doc.get(k, true));
     return finish(fresh, input.body, action, true, now);
   }
   return finish(doc, input.body, action, wasDraft, now);

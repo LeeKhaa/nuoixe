@@ -17,6 +17,7 @@ const PRICE = ron95().price;
 const re = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const fuelVnd = (km, l100) => formatSo(Math.round(fuelMonthly({ kmPerDay: km, daysPerMonth: 26, l100, fuelPrice: PRICE }).cost));
 
+import { postSources } from '../app/models/blog.numbers.js';
 const pages = await build();
 const read = (p) => fs.readFileSync(new URL(`../dist${p}`, import.meta.url), 'utf8');
 
@@ -54,11 +55,15 @@ test('trang chủ: giá xăng kỳ này, thuế phí khi mua xe, mốc quy đị
   assert.doesNotMatch(html, /Ví dụ: |hm-fuel__imp|Đi 30 km\/ngày bằng/);
   assert.ok(html.includes(`${fees.baoHiem.fee.toLocaleString('vi-VN').replace(/,/g, '.')}`), 'bảo hiểm');
   assert.deepEqual(moc.validate(), []);
-  for (const m of moc.list('2026-12-06')) {
-    assert.ok(html.includes(m.title), m.title);
-    assert.ok(m.sources.length > 0, `${m.title}: dữ liệu vẫn có nguồn`);
-  }
-  assert.doesNotMatch(html, /Ăn xăng ít nhất|Bài mới|car-row/);
+  for (const m of moc.list('2026-12-06')) assert.ok(m.sources.length > 0, `${m.title}: dữ liệu vẫn có nguồn`);
+  // Trang chủ hiện tối đa 5 mốc: 2 mốc vừa áp dụng + các mốc sắp tới gần nhất
+  const shown = [...html.matchAll(/<li data-date="([\d-]+)">/g)].map((m) => m[1]);
+  assert.ok(shown.length > 0 && shown.length <= 5, 'số mốc');
+  const today = moc.vnToday();
+  const next = moc.list(today).find((m) => !m.done);
+  if (next) assert.ok(html.includes(next.title), 'mốc sắp tới gần nhất');
+  assert.match(html, /Theo NĐ 175\/2025\/NĐ-CP \(trước bạ\)/);
+  assert.doesNotMatch(html, /Ăn xăng ít nhất|car-row|class="hm-tool"/);
   assert.doesNotMatch(html, /Nguồn: |lấy từ trang chính thức/);
 });
 
@@ -836,4 +841,26 @@ test('bài blog không có updated: sửa bài giữ nguyên ngày đăng hiển
   const dir = new URL('../content/blog/', import.meta.url);
   const bad = fs.readdirSync(dir).filter((f) => f.endsWith('.md') && /^updated:/m.test(fs.readFileSync(new URL(f, dir), 'utf8').split(/\n---\n/)[0]));
   assert.deepEqual(bad, []);
+});
+
+// Giao diện "như người viết" (logo biển số, người viết Admin, nguồn số liệu)
+test('đầu trang: logo biển số, ngày nằm cùng hàng menu, không có dải phụ, không còn ghi chú báo sai số liệu', () => {
+  const html = read('/index.html');
+  assert.match(html, /<span class="plate" aria-hidden="true"><span class="plate__t">CẨM NANG<\/span><span class="plate__b">Xe Việt<\/span><\/span>/);
+  assert.match(html, /<\/a>\s*<time class="site-date" id="site-date" hidden><\/time>/, 'ngày ngay sau logo trong header');
+  assert.doesNotMatch(html, /class="topbar/);
+  assert.match(html, /href="\/gioi-thieu#so-lieu"/, 'link Cách lấy số liệu ở chân trang');
+  assert.match(read('/gioi-thieu/index.html'), /<h2 id="so-lieu">/);
+  assert.doesNotMatch(html, /Báo sai số liệu/);
+});
+
+test('bài viết: người viết Admin, không ảnh/hộp tác giả; hộp nguồn lấy từ dữ liệu', () => {
+  const html = read('/blog/dung-tich-binh-xang-xe-may/index.html');
+  assert.match(html, /<p class="bn-by"><b>Admin<\/b> · <time/);
+  assert.match(html, /Số liệu trong bài lấy từ đâu/);
+  assert.doesNotMatch(html, /Về tác giả|Kiểm tra số liệu|Báo sai số liệu/);
+  const src = postSources(['xang.gia', 'vision.binh', 'phi.bao-hiem']);
+  assert.deepEqual(src.map((s) => s.label), ['Giá xăng', 'Giá đề xuất, thông số xe', 'Bảo hiểm bắt buộc']);
+  assert.ok(src[0].links[0].url.startsWith('https://'));
+  assert.deepEqual(postSources(['vay.so-vay', 'giam.tong-lai']), [], 'số tính bằng công cụ không có dòng nguồn');
 });

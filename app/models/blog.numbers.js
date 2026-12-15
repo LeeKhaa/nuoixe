@@ -260,3 +260,47 @@ export const GENERAL_KEYS = {
   'qd1-5.k12': 'lãi phẳng 1,5%/tháng (12 tháng) quy ra lãi suất thật/năm; có qd1, qd1-2, qd1-5, qd2 × k12 (lãi phẳng) / giam12 (lãi giảm dần cùng con số)', '0.lai-that-nam': 'lãi suất thật/năm của gói 0% có bảo hiểm 5% + phí thu hộ 15.000 đ/tháng',
   '0.tong-them': 'tổng tiền trả thêm của gói 0% đó so với mua thẳng',
 };
+
+// Hộp "Số liệu trong bài lấy từ đâu": từ các ô {{khóa}} bài dùng, lấy nguồn đã ghi sẵn trong data/.
+// Chỉ liệt kê nguồn thật có trong dữ liệu; ô số tính bằng công cụ (lãi, trả góp…) không có dòng nguồn riêng.
+const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
+const vnDate = (iso) => String(iso || '').slice(0, 10).split('-').reverse().join('/');
+const FUEL_CAR_FIELDS = new Set(['xang15', 'xang30', 'xang50', 'day-binh', 'km-20k', 'tien-60km', 'nuoi30']);
+export function postSources(keys) {
+  const out = [];
+  const ks = [...new Set(keys)];
+  const carSlugs = new Set(xe.all().map((m) => m.slug));
+  const carOf = (k) => { const [a, b] = k.split('.'); return b && carSlugs.has(a) ? { slug: a, field: b } : null; };
+  // Giá xăng
+  if (ks.some((k) => /^xang(\d+k?)?\./.test(k) || FUEL_CAR_FIELDS.has(carOf(k)?.field))) {
+    out.push({ label: 'Giá xăng', text: `${xang.source?.name || 'Petrolimex'}, kỳ áp dụng từ ${vnDate(xang.effective)}`, links: xang.source?.url ? [{ name: host(xang.source.url), url: xang.source.url }] : [] });
+  }
+  // Giá, thông số xe: nguồn ghi trong data/xe.json của từng xe bài nhắc tới
+  const cars = [...new Set(ks.map((k) => carOf(k)?.slug || (k.startsWith('ab160.') ? 'air-blade-160' : null)).filter(Boolean))].map((s) => xe.bySlug(s)).filter(Boolean);
+  if (cars.length || ks.includes('ngay-du-lieu')) {
+    const srcs = cars.flatMap((m) => m.sources || []);
+    const seen = new Map(); for (const s of srcs) { const h = host(s.url); if (h && !seen.has(h)) seen.set(h, s.url); }
+    out.push({ label: 'Giá đề xuất, thông số xe', text: `tra ngày ${vnDate(xe.updated())}`, links: [...seen].slice(0, 4).map(([name, url]) => ({ name, url })) });
+  }
+  if (ks.some((k) => k.startsWith('phi.'))) {
+    const law = (phi.baoHiem.rule.match(/Nghị định\s+\d+\/\d{4}\/[A-ZĐ-]+/) || [])[0];
+    if (law) out.push({ label: 'Bảo hiểm bắt buộc', text: law, links: [] });
+  }
+  if (ks.some((k) => k.startsWith('sangten.'))) {
+    const srcs = JSON.stringify(sangTen).match(/"source":\{[^}]*\}/g)?.map((x) => JSON.parse(`{${x}}`).source) || [];
+    out.push({ label: 'Phí sang tên', text: srcs.map((s) => s.name).join(', '), links: [] });
+  }
+  if (ks.some((k) => k.startsWith('lephi.'))) {
+    out.push({ label: 'Lệ phí thi bằng lái', text: `${lePhi.source.name} của ${lePhi.source.by}, áp dụng từ ${vnDate(lePhi.source.effective)}`, links: lePhi.source.url ? [{ name: host(lePhi.source.url), url: lePhi.source.url }] : [] });
+  }
+  const sl = ks.filter((k) => k.startsWith('sl.')).map((k) => k.slice(3));
+  if (sl.length) {
+    const items = researched().filter((it) => sl.includes(it.key));
+    const seen = new Map(); for (const it of items) for (const s of it.sources) { const h = host(s.url); if (h && !seen.has(h)) seen.set(h, s.url); }
+    const last = items.map((it) => it.checked).sort().pop();
+    const links = [...seen].map(([name, url]) => ({ name, url }));
+    const more = links.length > 5 ? ` và ${links.length - 5} nguồn khác` : '';
+    if (seen.size) out.push({ label: 'Số liệu khác', text: last ? `tra ngày ${vnDate(last)}` : 'nguồn', links: links.slice(0, 5), more });
+  }
+  return out;
+}

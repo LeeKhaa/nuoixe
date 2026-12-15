@@ -34,16 +34,19 @@ export const PAGES = {
 export const carPages = () => Object.fromEntries(xe.withPage().map((m) => [`xe-${m.slug}`, [`${m.typeLabel} ${m.brand}`, m.fullName, 'Giá từng phiên bản, ăn xăng, chi phí nuôi mỗi tháng']]));
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
-export const logo = (s) => `<svg width="${s}" height="${s}" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#c2410c"/><path d="M7 22a9 9 0 0 1 18 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M16 22l5-7" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>`;
-export const fontFaces = [400, 600, 700].flatMap((w) => ['vietnamese', 'latin', 'latin-ext'].map((s) => `@font-face{font-family:B;font-weight:${w};src:url(${FONTS}be-vietnam-pro-${s}-${w}-normal.woff2)}`)).join('');
+// Logo biển số (giống public/favicon.svg và partials/logo.html): biểu tượng vuông cho hình mờ, plate() cho dòng tên site
+export const logo = (s) => `<svg width="${s}" height="${s}" viewBox="0 0 32 32"><rect x="1" y="2" width="30" height="28" rx="5" fill="#fff" stroke="#1c1917" stroke-width="2"/><path d="M2 7a4 4 0 0 1 4-4h20a4 4 0 0 1 4 4v5H2z" fill="#c2410c"/><text x="16" y="26.5" text-anchor="middle" font-family="L" font-weight="700" font-size="13" fill="#1c1917">XV</text></svg>`;
+export const plate = (k = 2) => `<span style="display:inline-flex;flex-direction:column;border:${2 * k}px solid #1c1917;border-radius:${6 * k}px;overflow:hidden;line-height:1;text-align:center;background:#fff"><span style="background:#c2410c;color:#fff;font:700 ${10 * k}px/1 B;letter-spacing:.16em;padding:${4 * k}px ${10 * k}px ${3 * k}px">CẨM NANG</span><span style="color:#1c1917;font:700 ${21 * k}px/1 L;padding:${3 * k}px ${10 * k}px ${4 * k}px;white-space:nowrap">Xe Việt</span></span>`;
+export const fontFaces = [400, 600, 700].flatMap((w) => ['vietnamese', 'latin', 'latin-ext'].map((s) => `@font-face{font-family:B;font-weight:${w};src:url(${FONTS}be-vietnam-pro-${s}-${w}-normal.woff2)}`)).join('')
+  + ['vietnamese', 'latin', 'latin-ext'].map((s) => `@font-face{font-family:L;font-weight:700;src:url(${FONTS}literata-${s}-700-normal.woff2)}`).join('');
 const html = ([kicker, title, sub]) => `<!DOCTYPE html><html><head><meta charset="utf-8"><style>${fontFaces}
 *{margin:0;box-sizing:border-box}body{width:1200px;height:630px;font-family:B;background:#fff;color:#14181f;position:relative;overflow:hidden}
 .bar{position:absolute;left:0;top:0;bottom:0;width:16px;background:#c2410c}.wm{position:absolute;right:-90px;bottom:-110px;opacity:.07}
-.in{position:absolute;inset:64px 80px 56px 96px;display:flex;flex-direction:column}.br{display:flex;align-items:center;gap:16px;font-size:34px;font-weight:700}
+.in{position:absolute;inset:64px 80px 56px 96px;display:flex;flex-direction:column}.br{display:flex;align-items:center;gap:16px;font-size:34px;font-weight:700;margin-bottom:20px}
 .k{margin-top:auto;align-self:flex-start;background:#fdebe5;color:#9a3412;font-weight:600;font-size:28px;padding:8px 20px;border-radius:10px}
 h1{margin-top:20px;font-size:76px;line-height:1.1;font-weight:700;letter-spacing:-.01em;max-width:900px}
 p{margin-top:20px;font-size:34px;line-height:1.35;color:#5b6472;max-width:860px}.u{margin-top:auto;padding-top:32px;font-size:28px;font-weight:600;color:#c2410c}
-</style></head><body><div class="bar"></div><div class="wm">${logo(520)}</div><div class="in"><div class="br">${logo(56)}${esc(site.name)}</div>
+</style></head><body><div class="bar"></div><div class="wm">${logo(520)}</div><div class="in"><div class="br">${plate(1.6)}</div>
 <span class="k">${esc(kicker)}</span><h1>${esc(title)}</h1><p>${esc(sub)}</p><div class="u">${new URL(site.url).host}</div></div></body></html>`;
 
 if (import.meta.url === `file://${process.argv[1]}`) {

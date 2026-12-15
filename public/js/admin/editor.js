@@ -2,19 +2,19 @@
 // kiểm tra theo đúng luật lúc build, lưu nháp / đăng / ẩn, lịch sử và khôi phục bản cũ.
 import { api, meta, esc, when, ago, toast, errorBox, setGuard, openDialog } from './app.js';
 import {
-  fillSafe, unknownKeys, validate, autoDescription, guessCategory, cleanPasted, render, placeImages, postImages, figure, checkPost, slugify, dropImageRef, POST_LIMITS,
+  fillSafe, unknownKeys, validate, autoDescription, guessCategory, cleanPasted, render, placeImages, postImages, figure, checkPost, slugify, dropImageRef, POST_LIMITS, humanChecks,
 } from '../models/blog.rules.js';
 import { uploadDialog, RULES as IMG } from './anh.js';
 import { deletePost } from './xoa.js';
 import { seoCard } from './hieuqua.js';
 
-const EMPTY = { title: '', category: '', description: '', summary: '', tool: '', cars: [], faq: [], draft: true, date: '', updated: '', reviewed: '', anh: [], body: '' };
+const EMPTY = { title: '', category: '', description: '', summary: '', trai_nghiem: '', tool: '', cars: [], faq: [], draft: true, date: '', updated: '', reviewed: '', anh: [], body: '' };
 const vnNow = () => new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 16);
 
 // Kiểm tra như lúc build: errors chặn đăng, notes là gợi ý
 export function check(post, slug, m, { publish, manifest = m.images[slug] || null }) {
   const errors = [], notes = [];
-  const all = [post.title, post.description, post.summary, post.body, ...post.faq.flatMap((x) => [x.q, x.a])].join('\n');
+  const all = [post.title, post.description, post.summary, post.trai_nghiem || '', post.body, ...post.faq.flatMap((x) => [x.q, x.a])].join('\n');
   for (const k of unknownKeys(all, m.numbers)) errors.push(`Ô số {{${k}}} không có. Bấm “Chèn số liệu” để chọn ô có sẵn.`);
   const f = (s) => fillSafe(s, m.numbers);
   const front = {
@@ -35,7 +35,7 @@ export function check(post, slug, m, { publish, manifest = m.images[slug] || nul
   if (front.description.length < 120) notes.push(`Mô tả trên Google mới ${front.description.length} ký tự, nên 120–160.`);
   if (!front.anh?.length) notes.push('Bài chưa có ảnh minh hoạ.');
   if (/\]\((?!https:\/\/|\/|anh-)/.test(post.body)) notes.push('Có link không bắt đầu bằng / hoặc https://');
-  return { errors, notes, html, toc, front, images };
+  return { errors, notes, human: humanChecks(post, front), html, toc, front, images };
 }
 
 // Giờ Việt Nam dạng ô datetime-local: 2026-12-20T08:00
@@ -69,7 +69,7 @@ export async function editor(main, slug) {
   const hen = slug && data.post.draft ? await api('schedule').then((r) => r.items?.[slug] || null, () => null) : null;
   const st = { hen, slug, sha: data.sha, post: { ...EMPTY, ...data.post }, saved: '', restoredFrom: null, tab: 'write', busy: false, lastField: null, serverErrors: null,
     images: slug ? (data.images ?? null) : null, local: {} };
-  const snapshot = () => JSON.stringify([st.post.title, st.post.category, st.post.description, st.post.summary, st.post.tool, st.post.cars, st.post.faq, st.post.body, st.newSlug]);
+  const snapshot = () => JSON.stringify([st.post.title, st.post.category, st.post.description, st.post.summary, st.post.trai_nghiem, st.post.tool, st.post.cars, st.post.faq, st.post.body, st.newSlug]);
   st.saved = snapshot();
   const dirty = () => snapshot() !== st.saved;
   setGuard(dirty);
@@ -139,6 +139,8 @@ export async function editor(main, slug) {
         <textarea class="ad-input ad-ta" id="ed-desc" rows="3" data-field placeholder="Để trống thì lấy đoạn mở đầu bài."></textarea>
         <h2 class="ad-card__t">Trả lời ngắn</h2>
         <textarea class="ad-input ad-ta" id="ed-sum" rows="3" data-field placeholder="1–2 câu trả lời thẳng câu hỏi của bài, hiện ở đầu bài."></textarea>
+        <h2 class="ad-card__t">Trải nghiệm của mình <span class="ad-count">không bắt buộc</span></h2>
+        <textarea class="ad-input ad-ta" id="ed-exp" rows="3" data-field placeholder="Vài câu thật: xe bạn đi, mỗi lần đổ bao nhiêu tiền, gặp chuyện gì. Để trống thì bài không hiện khung này."></textarea>
       </section>
       <section class="ad-card">
         <div class="ad-card__row"><h2 class="ad-card__t">Hỏi đáp (FAQ)</h2><button class="btn btn--ghost btn--sm" type="button" id="ed-faq-add">+ Thêm câu</button></div>
@@ -162,13 +164,13 @@ export async function editor(main, slug) {
 
   const $ = (s) => main.querySelector(s);
   if ($('#ed-seo')) seoCard($('#ed-seo'), slug);
-  const title = $('#ed-title'), body = $('#ed-body'), desc = $('#ed-desc'), sum = $('#ed-sum'), cat = $('#ed-cat'), tool = $('#ed-tool');
+  const title = $('#ed-title'), body = $('#ed-body'), desc = $('#ed-desc'), sum = $('#ed-sum'), exp = $('#ed-exp'), cat = $('#ed-cat'), tool = $('#ed-tool');
   // Ô chữ ở cột phải tự cao theo nội dung
   const grow = (el) => { el.style.height = 'auto'; el.style.height = `${el.scrollHeight + 2}px`; };
   const growAll = () => main.querySelectorAll('.ad-ta').forEach(grow);
   main.addEventListener('input', (e) => { if (e.target.classList?.contains('ad-ta')) grow(e.target); });
   const fillForm = () => {
-    title.value = st.post.title; body.value = st.post.body; desc.value = st.post.description; sum.value = st.post.summary;
+    title.value = st.post.title; body.value = st.post.body; desc.value = st.post.description; sum.value = st.post.summary; exp.value = st.post.trai_nghiem || '';
     cat.value = st.post.category || ''; tool.value = st.post.tool || '';
     drawCars(); drawFaq(); requestAnimationFrame(growAll);
   };
@@ -199,7 +201,7 @@ export async function editor(main, slug) {
 
   // ----- Ô nhập chung -----
   const bind = (el, k) => el.addEventListener('input', () => { st.post[k] = el.value; changed(); });
-  bind(title, 'title'); bind(body, 'body'); bind(desc, 'description'); bind(sum, 'summary');
+  bind(title, 'title'); bind(body, 'body'); bind(desc, 'description'); bind(sum, 'summary'); bind(exp, 'trai_nghiem');
   cat.addEventListener('change', () => { st.post.category = cat.value; changed(); });
   tool.addEventListener('change', () => { st.post.tool = tool.value; changed(); });
   // Ô đang gõ cuối cùng: nơi chèn ô số
@@ -223,7 +225,9 @@ export async function editor(main, slug) {
     $('#ed-check').innerHTML = `
       <h2 class="ad-card__t">Kiểm tra trước khi đăng</h2>
       ${ok ? '<p class="ad-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Đạt, đăng được.</p>' : `<p class="ad-bad">${errs.length} lỗi cần sửa trước khi đăng:</p><ul class="ad-errs">${errs.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`}
-      ${result.notes.length ? `<p class="ad-note-h">Gợi ý</p><ul class="ad-notes">${result.notes.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}`;
+      ${result.notes.length ? `<p class="ad-note-h">Gợi ý</p><ul class="ad-notes">${result.notes.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
+      <p class="ad-note-h">Bài có đọc như người viết không?</p>
+      <ul class="ad-human">${result.human.map((x) => `<li class="${x.ok ? 'is-ok' : 'is-warn'}"><span aria-hidden="true">${x.ok ? '✓' : '!'}</span>${esc(x.text)}</li>`).join('')}</ul>`;
   }
   const counter = (el, n, [a, b], opt = '') => { el.textContent = `${n}/${b}${opt}`; el.classList.toggle('is-bad', n > 0 && (n < a || n > b)); };
   function drawHead() {
@@ -365,12 +369,14 @@ export async function editor(main, slug) {
     const t = m.tools[r.front.tool];
     return `<article class="bl-art ad-art">
       <header class="bn-art__head">
-        <div class="bn-kicker"><nav class="breadcrumb" aria-label="Đường dẫn"><ol><li><a>Blog</a></li><li><a>${esc(catLabel)}</a></li></ol></nav><time>${esc(when(p.updated || p.date || vnNow()))}</time></div>
+        <div class="bn-kicker"><nav class="breadcrumb" aria-label="Đường dẫn"><ol><li><a>Blog</a></li><li><a>${esc(catLabel)}</a></li></ol></nav></div>
         <h1 class="bl-art__title">${esc(r.front.title || 'Chưa có tiêu đề')}</h1>
+        <p class="bn-by"><b>Admin</b> · <time>${esc(when(p.updated || p.date || vnNow()))}</time></p>
         <p class="bn-art__sapo">${esc(r.front.summary || r.front.description)}</p>
       </header>
       ${hero ? figure(hero, { hero: true }) : ''}
       <div class="post__body">${r.html}</div>
+      ${String(p.trai_nghiem || '').trim() ? `<aside class="bn-exp"><b>Trải nghiệm của mình</b><p>${esc(fillSafe(p.trai_nghiem.trim(), m.numbers))}</p></aside>` : ''}
       ${t ? `<div class="bn-cta"><span><small>Tự tính với số của bạn</small><b>${esc(t)}</b></span><span class="btn btn--primary">Mở công cụ</span></div>` : ''}
       ${r.front.faq.length ? `<section class="bl-faq"><h2 class="t-h2">Câu hỏi thường gặp</h2><div class="accordion">${r.front.faq.map((f) => `<details class="accordion__item" open><summary>${esc(f.q)}</summary><div class="accordion__body"><p>${esc(f.a)}</p></div></details>`).join('')}</div></section>` : ''}
     </article>`;

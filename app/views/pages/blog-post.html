@@ -5,13 +5,18 @@
     <header class="bn-art__head">
       <div class="bn-kicker">
         <nav class="breadcrumb" aria-label="Đường dẫn"><ol><li><a href="/">Trang chủ</a></li><li><a href="{{cat.href}}">{{cat.label}}</a></li></ol></nav>
-        <time datetime="{{post.updated}}">{{post.dayText}}</time>
       </div>
       <h1 class="bl-art__title">{{post.title}}</h1>
+      <p class="bn-by"><b>Admin</b> · <time datetime="{{post.updated}}">{{post.dayText}}</time></p>
       <p class="bn-art__sapo">{{sapo}}</p>
     </header>
     {{{heroHtml}}}
+    {{#sources.length}}<aside class="bn-src" aria-label="Nguồn số liệu">
+      <b>Số liệu trong bài lấy từ đâu</b>
+      <ul>{{#sources}}<li>{{label}}: {{text}}{{#links.length}} ({{#links}}<a href="{{url}}" rel="noopener" target="_blank">{{name}}</a>{{sep}}{{/links}}{{more}}){{/links.length}}.</li>{{/sources}}</ul>
+    </aside>{{/sources.length}}
     <div class="post__body">{{{post.html}}}</div>
+    {{#experience}}<aside class="bn-exp" aria-label="Trải nghiệm của người viết"><b>Trải nghiệm của mình</b><p>{{experience}}</p></aside>{{/experience}}
     {{#photoCredits}}<p class="post__credits">Nguồn ảnh: {{{photoCredits}}}</p>{{/photoCredits}}
 
     {{#post.tool}}<a class="bn-cta" href="{{href}}">{{{icons.calc}}}<span><small>Tự tính với số của bạn</small><b>{{title}}</b><span>{{desc}}</span></span><span class="btn btn--primary">Mở công cụ</span></a>{{/post.tool}}
@@ -28,7 +33,7 @@
       <h2 id="bn-hub-h"><a href="{{href}}">{{title}}</a></h2>
       <p>{{lead}}</p>
       {{#posts.length}}<ul>{{#posts}}<li><a href="{{href}}">{{title}}</a></li>{{/posts}}</ul>{{/posts.length}}
-      <a href="{{href}}">Xem toàn bộ cẩm nang →</a>
+      <a href="{{href}}">Xem toàn bộ cẩm nang</a>
     </aside>{{/hub}}
 
     <div class="bn-share">

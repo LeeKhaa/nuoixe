@@ -26,7 +26,7 @@
         </table></div>
         {{#xe.fuel.note}}<p class="t-small muted">Ghi chú mức ăn xăng: {{xe.fuel.note}}</p>{{/xe.fuel.note}}
         {{#udc}}<p class="t-small muted">Mức ăn xăng của {{xe.name}} đo theo cách mới (UDC) của Honda, thường cao hơn cách đo cũ. Đừng so trực tiếp với xe đo cách cũ.</p>{{/udc}}
-        <p><a href="{{links.cost}}">Tính thêm gửi xe, nhớt, bảo dưỡng theo cách đi của bạn →</a></p>
+        <p><a href="{{links.cost}}">Tính thêm gửi xe, nhớt, bảo dưỡng theo cách đi của bạn</a></p>
       </section>
 
       <section class="xe-section" aria-labelledby="gia">
@@ -37,7 +37,7 @@
           <tbody>{{#versions}}<tr><th scope="row">{{name}}</th><td class="is-num is-strong">{{price}}</td></tr>{{/versions}}</tbody>
         </table></div>
         {{^stopped}}{{#priceNote}}<p class="t-small muted">{{priceNote}}</p>{{/priceNote}}{{/stopped}}
-        {{#rollon}}<div class="xe-rollon"><span>Giá lăn bánh {{rollon.version}} ở Hà Nội, TP.HCM <b>{{rollon.kv1}}</b> · tỉnh khác <b>{{rollon.kv2}}</b></span><a href="{{rollon.href}}">Xem từng phiên bản →</a></div>{{/rollon}}
+        {{#rollon}}<div class="xe-rollon"><span>Giá lăn bánh {{rollon.version}} ở Hà Nội, TP.HCM <b>{{rollon.kv1}}</b> · tỉnh khác <b>{{rollon.kv2}}</b></span><a href="{{rollon.href}}">Xem từng phiên bản</a></div>{{/rollon}}
       </section>
 
       <section class="xe-section" aria-labelledby="thong-so">
@@ -46,7 +46,7 @@
           {{#specNote}}<caption>{{specNote}}.</caption>{{/specNote}}
           <tbody>{{#facts}}<tr><th scope="row">{{label}}</th><td class="is-num">{{value}}</td></tr>{{/facts}}</tbody>
         </table></div>
-        {{^stopped}}<p><a href="{{links.compare}}">So sánh thông số với xe khác →</a></p>{{/stopped}}
+        {{^stopped}}<p><a href="{{links.compare}}">So sánh thông số với xe khác</a></p>{{/stopped}}
       </section>
 
       <section class="xe-section" aria-labelledby="hoi-dap">

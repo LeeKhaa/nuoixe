@@ -208,3 +208,21 @@ export function checkPost(post, { paths, carSlugs }) {
   }
   return e;
 }
+
+// Ô nhắc "Bài có đọc như người viết không?": quy tắc đơn giản trong trình duyệt, chỉ nhắc, không chặn đăng
+export function humanChecks(post, front = post) {
+  const title = String(front.title || '');
+  const body = String(post.body || '');
+  const out = [];
+  const formula = /^[^:]{3,}:\s.+,\s/.test(title);
+  out.push({ ok: !formula, text: formula ? 'Tiêu đề theo khuôn "X: …, …". Thử viết như câu hỏi hoặc câu nói thường.' : 'Tiêu đề không theo khuôn "X: …, …".' });
+  const year = /\b20\d\d\b/.test(title);
+  out.push({ ok: !year, text: year ? 'Tiêu đề có số năm. Chỉ giữ khi nội dung thật sự đổi theo năm.' : 'Tiêu đề không gắn số năm.' });
+  const own = !!String(post.trai_nghiem || '').trim() || /(^|[\s(])(mình|tôi)\s/i.test(body);
+  out.push({ ok: own, text: own ? 'Có trải nghiệm hoặc ý kiến riêng.' : 'Chưa có câu trải nghiệm thật. Điền ô "Trải nghiệm của mình" nếu có.' });
+  const both = /^##\s*Nên làm gì tiếp/im.test(body) && post.faq?.length > 0;
+  out.push({ ok: !both, text: both ? 'Bài có cả "Nên làm gì tiếp?" và "Câu hỏi thường gặp". Không bắt buộc bài nào cũng có cả hai.' : 'Không lặp khuôn kết bài cố định.' });
+  const ownPhoto = (post.anh || []).some((a) => a.from === 'tai-len');
+  out.push({ ok: ownPhoto, text: ownPhoto ? 'Có ảnh tự tải lên.' : 'Chưa có ảnh tự chụp (ảnh tải lên). Ảnh thật đáng tin hơn ảnh mạng.' });
+  return out;
+}

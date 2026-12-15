@@ -391,3 +391,10 @@ body.ad { margin: 0; background: var(--surface); color: var(--ink); font-family:
 .ad-backup__list { list-style: none; margin: 0; padding: 0; }
 .ad-backup__list li { display: flex; align-items: center; gap: var(--space-3); padding: var(--space-3) var(--space-5); border-top: 1px solid var(--line); }
 .ad-backup__list li > span { flex: 1; }
+/* Ô nhắc "Bài có đọc như người viết không?" */
+.ad-human { list-style: none; margin: 0; padding: 0; font-size: 13px; line-height: 20px; display: flex; flex-direction: column; gap: 4px; }
+.ad-human li { display: flex; gap: 8px; color: var(--muted); }
+.ad-human li span { flex: none; width: 14px; font-weight: 700; }
+.ad-human .is-ok span { color: var(--success); }
+.ad-human .is-warn { color: var(--ink); }
+.ad-human .is-warn span { color: var(--danger); }

@@ -6,10 +6,10 @@ import { home } from '../app/controllers/page.controller.js';
 import { post } from '../app/controllers/blog.controller.js';
 import { meta } from '../app/controllers/shared.js';
 
-test('trang chủ: 6 bài mới nhất, mới trước', () => {
+test('trang chủ: 1 bài lớn + 6 bài kế, mới nhất trước', () => {
   const { data } = home();
-  const want = blog.all().slice(0, 6).map((p) => `/blog/${p.slug}`);
-  assert.deepEqual(data.posts.map((p) => p.href), want);
+  const want = blog.all().slice(0, 7).map((p) => `/blog/${p.slug}`);
+  assert.deepEqual([data.lead, ...data.list].map((p) => p.href), want);
 });
 
 test('trang công cụ: bài liên quan đều dẫn tới đúng công cụ đó', () => {

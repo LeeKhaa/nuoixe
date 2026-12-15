@@ -76,6 +76,8 @@ function parse() {
       tool: front.tool ? { href: front.tool, ...TOOLS[front.tool] } : null,
       faq: front.faq || [],
       cars: front.cars || [],
+      // Các ô {{khóa}} bài dùng: để liệt kê nguồn số liệu ở đầu bài
+      dataKeys: [...raw.matchAll(/\{\{\s*([\w.-]+)\s*\}\}/g)].map((x) => x[1]),
       html, toc,
     };
   });

@@ -8,7 +8,7 @@
 
   {{#hoi.length}}<section class="cm-sec" aria-labelledby="cm-hoi">
     <h2 id="cm-hoi">Trả lời nhanh</h2>
-    <dl class="cm-qa">{{#hoi}}<div><dt>{{q}}</dt><dd><p>{{a}}</p><a href="{{link}}">Xem chi tiết →</a></dd></div>{{/hoi}}</dl>
+    <dl class="cm-qa">{{#hoi}}<div><dt>{{q}}</dt><dd><p>{{a}}</p><a href="{{link}}">Xem chi tiết</a></dd></div>{{/hoi}}</dl>
   </section>{{/hoi.length}}
 
   <section class="cm-sec" aria-labelledby="cm-tools">
@@ -22,7 +22,7 @@
   </div>
 
   {{#posts.length}}<section class="rp cm-sec" aria-labelledby="cm-posts">
-    <div class="rp__h"><h2 id="cm-posts">Tất cả bài viết ({{posts.length}})</h2><a href="/blog">Mọi bài trên blog →</a></div>
+    <div class="rp__h"><h2 id="cm-posts">Tất cả bài viết ({{posts.length}})</h2><a href="/blog">Mọi bài trên blog</a></div>
     <div class="rp__list">{{#posts}}{{> partials/post-card}}{{/posts}}</div>
   </section>{{/posts.length}}
 

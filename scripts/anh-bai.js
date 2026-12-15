@@ -21,7 +21,7 @@ import { parse as parseYaml } from 'yaml';
 import { site } from '../app/config.js';
 import { numbers, fill } from '../app/models/blog.numbers.js';
 import { CATEGORIES } from '../app/models/blog.model.js';
-import { fontFaces, logo } from './og-anh.js';
+import { fontFaces, plate } from './og-anh.js';
 import { makeWebp, webpName } from './anh-webp.js';
 import { resolve, download } from './anh-nguon.js';
 
@@ -84,7 +84,7 @@ img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-pos
 .k{margin-top:auto;align-self:flex-start;background:#c2410c;font-weight:600;font-size:24px;padding:6px 18px;border-radius:10px}
 h1{margin-top:18px;font-size:58px;line-height:1.12;font-weight:700;text-shadow:0 2px 12px rgba(0,0,0,.35)}
 .u{margin-top:22px;font-size:24px;font-weight:600;color:#fed7aa}
-</style></head><body><img src="${src}"><div class="sh"></div><div class="bar"></div><div class="in"><div class="br">${logo(48)}${esc(site.name)}</div>
+</style></head><body><img src="${src}"><div class="sh"></div><div class="bar"></div><div class="in"><div class="br">${plate(1.5)}</div>
 <span class="k">${esc(kicker)}</span><h1>${esc(title)}</h1><div class="u">${new URL(site.url).host}</div></div></body></html>`;
 
 // Các ảnh tải lên đang có trong anh.json
