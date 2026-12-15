@@ -1,8 +1,8 @@
 ---
 title: "Lãi suất mua xe máy trả góp 2026: bao nhiêu là hợp lý?"
 description: "Lãi suất mua xe máy trả góp 2026: FE Credit công bố tới {{sl.fe-lai-xm-max}} lãi phẳng, Home Credit tới {{sl.hc-lai-xm-max}}. Cách quy ra lãi thật và các khoản phí."
-date: 2026-12-15T16:30
-draft: true
+date: 2026-12-15T16:22
+reviewed: 2026-12-15
 keyword: "lãi suất mua xe máy trả góp"
 category: tra-gop
 tool: /tra-gop-xe-may
