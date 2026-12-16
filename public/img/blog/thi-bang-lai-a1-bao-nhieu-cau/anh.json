@@ -1,5 +1,5 @@
 {
-  "hash": "7a517ef6982a",
+  "hash": "db84753ed094",
   "cover": "cover.jpg",
   "items": [
     {
@@ -28,13 +28,30 @@
         800,
         1200
       ],
-      "spec": "pexels:30546119",
+      "spec": "tim:learner rider small scooter practice cones parking lot:1:",
       "nguon": "pexels",
-      "moTa": "A motorcyclist navigating a traffic cone course in an urban setting, enhancing skills.",
-      "credit": "Ảnh: cnrdmroglu · Pexels",
-      "artist": "cnrdmroglu",
+      "query": "learner rider small scooter practice cones parking lot",
+      "chon": 1,
+      "chosen": "pexels:35986122",
+      "ungVien": [
+        "pexels:35986122",
+        "pexels:39554935",
+        "pexels:13119038",
+        "pexels:31353695",
+        "pexels:25329297",
+        "pexels:31357222",
+        "pexels:34888554",
+        "pexels:14152623",
+        "pixabay:8022334",
+        "pixabay:7392734",
+        "pixabay:7033509",
+        "pixabay:6950344"
+      ],
+      "moTa": "Police officer on a motorcycle practicing maneuvers between traffic cones outdoors.",
+      "credit": "Ảnh: Michael Cohn · Pexels",
+      "artist": "Michael Cohn",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/motorcyclist-practicing-on-urban-roadway-course-30546119/"
+      "source": "https://www.pexels.com/photo/police-officer-practicing-motorcycle-maneuvers-35986122/"
     }
   ]
 }
