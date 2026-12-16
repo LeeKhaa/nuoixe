@@ -8,8 +8,9 @@ category: kien-thuc
 cum: thi-bang-lai
 tool: /thi-bang-lai-xe-may
 anh:
-  - tim: "computer lab rows of desktop computers students test"
-    alt: "Người làm bài thi trên máy tính trong phòng thi"
+  - pexels: "35571660"
+    alt: "Phòng máy tính nhiều người ngồi làm bài trên máy"
+    chu_thich: "Ảnh minh họa; phần lý thuyết A1 làm trắc nghiệm trên máy tính tại nơi sát hạch"
   - pexels: "30546119"
     alt: "Người lái xe máy đi qua bãi tập có cọc giao thông"
     chu_thich: "Ảnh minh họa bãi tập lái; sân thi A1 có hình số 8, vạch đường thẳng, vạch cản và đường gồ ghề"
@@ -46,7 +47,7 @@ Thông tư 108/2026/TT-BCA của Bộ Công an được ban hành cuối tháng 
 
 Điểm đáng chú ý: đề dài hơn hẳn, nhưng **số câu được phép sai vẫn là 4**. Nói cách khác, tỷ lệ đúng cần có cao hơn, nên ôn kiểu "đủ đậu" sẽ khó hơn trước. Theo Tiền Phong, nội dung câu hỏi mới sẽ bỏ kiểu "học mẹo, thi mẹo" và thêm kiến thức về Bộ luật Hình sự, xử phạt vi phạm hành chính.
 
-![Người làm bài thi trên máy tính trong phòng thi](anh-1)
+![Phòng máy tính nhiều người ngồi làm bài trên máy](anh-1)
 
 ## Đề lý thuyết A1 hiện hành gồm những câu gì?
 
