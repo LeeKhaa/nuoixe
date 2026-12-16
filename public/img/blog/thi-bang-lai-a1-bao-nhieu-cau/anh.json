@@ -1,0 +1,74 @@
+{
+  "hash": "c925c13f7e3d",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:people taking test on computers in exam room:1:",
+      "nguon": "pexels",
+      "query": "people taking test on computers in exam room",
+      "chon": 1,
+      "chosen": "pexels:6683887",
+      "ungVien": [
+        "pexels:6683887",
+        "pexels:6684150",
+        "pexels:6683886",
+        "pexels:6683673",
+        "pexels:7092572",
+        "pexels:20670596",
+        "pexels:6684047",
+        "pexels:6683579",
+        "pixabay:6517476",
+        "pixabay:6128573",
+        "pixabay:569153",
+        "pixabay:789631"
+      ],
+      "moTa": "Group of diverse students focusing on exam in classroom setting.",
+      "credit": "Ảnh: Andy Barbour · Pexels",
+      "artist": "Andy Barbour",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/students-sitting-in-the-room-6683887/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:motorcycle riding test course cones training:1:",
+      "nguon": "pexels",
+      "query": "motorcycle riding test course cones training",
+      "chon": 1,
+      "chosen": "pexels:30546119",
+      "ungVien": [
+        "pexels:30546119",
+        "pexels:34888554",
+        "pexels:35986122",
+        "pexels:39416495",
+        "pexels:25329297",
+        "pexels:25329299",
+        "pexels:13679788",
+        "pexels:39416497",
+        "pixabay:6123173",
+        "pixabay:5914643",
+        "pixabay:1486354",
+        "pixabay:83869"
+      ],
+      "moTa": "A motorcyclist navigating a traffic cone course in an urban setting, enhancing skills.",
+      "credit": "Ảnh: cnrdmroglu · Pexels",
+      "artist": "cnrdmroglu",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/motorcyclist-practicing-on-urban-roadway-course-30546119/"
+    }
+  ]
+}
