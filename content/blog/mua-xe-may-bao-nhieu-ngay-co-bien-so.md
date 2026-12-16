@@ -1,8 +1,8 @@
 ---
 title: "Mua xe máy bao nhiêu ngày có biển số? Thủ tục, lệ phí 2026"
 description: "Mua xe máy bao nhiêu ngày có biển số: biển cấp ngay khi hồ sơ hợp lệ, giấy đăng ký tối đa 2 ngày làm việc. Kèm các bước, lệ phí, mức phạt đi xe chưa biển."
-date: 2026-12-16T16:25
-draft: true
+date: 2026-12-16T16:27
+reviewed: 2026-12-16
 keyword: "mua xe máy bao nhiêu ngày có biển số"
 category: luat-xe
 tool: /gia-lan-banh
