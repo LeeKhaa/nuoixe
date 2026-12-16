@@ -11,9 +11,9 @@ anh:
   - pexels: "35571660"
     alt: "Phòng máy tính nhiều người ngồi làm bài trên máy"
     chu_thich: "Ảnh minh họa; phần lý thuyết A1 làm trắc nghiệm trên máy tính tại nơi sát hạch"
-  - tim: "learner rider small scooter practice cones parking lot"
-    alt: "Người lái xe máy đi qua bãi tập có cọc giao thông"
-    chu_thich: "Ảnh minh họa bãi tập lái; sân thi A1 có hình số 8, vạch đường thẳng, vạch cản và đường gồ ghề"
+  - pexels: "34888554"
+    alt: "Người lái xe máy nhỏ qua bãi tập có thùng và lốp"
+    chu_thich: "Ảnh minh họa bãi tập lái; sân thi A1 thật có hình số 8, vạch đường thẳng, vạch cản và đường gồ ghề"
 summary: "Đến hết tháng 2/2027, đề lý thuyết A1 có {{sl.gplx-a1-cau}}, làm trong {{sl.gplx-a1-phut}}, đậu khi đúng từ {{sl.gplx-a1-dat}} và không sai câu điểm liệt. Từ 1/3/2027 theo Thông tư 108/2026/TT-BCA, đề tăng lên {{sl.gplx-2027-cau}}, làm trong {{sl.gplx-2027-phut}}, phải đúng từ {{sl.gplx-2027-dat}}. Thực hành chấm trên thang {{sl.gplx-th-thang}}, đạt từ {{sl.gplx-th-dat}}."
 faq:
   - q: "Thi bằng lái A1 năm 2026 bao nhiêu câu?"
@@ -95,7 +95,7 @@ Thực hành A1 hiện có **4 hình**, thí sinh đi liền theo đúng thứ t
 
 Từ thang {{sl.gplx-th-thang}} và mức đạt {{sl.gplx-th-dat}}, thí sinh có thể mắc tối đa 4 lỗi bị trừ điểm. Lỗi thứ năm là trượt.
 
-![Người lái xe máy đi qua bãi tập có cọc giao thông](anh-2)
+![Người lái xe máy nhỏ qua bãi tập có thùng và lốp](anh-2)
 
 ### Thực hành từ 1/3/2027 và từ 1/1/2028
 
