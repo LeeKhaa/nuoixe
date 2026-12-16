@@ -1,5 +1,5 @@
 {
-  "hash": "6d36cb95c904",
+  "hash": "1dc8ae9ee151",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,30 +11,13 @@
         800,
         1200
       ],
-      "spec": "tim:row of new scooters in motorbike showroom:1:",
+      "spec": "pexels:33267418",
       "nguon": "pexels",
-      "query": "row of new scooters in motorbike showroom",
-      "chon": 1,
-      "chosen": "pexels:33267420",
-      "ungVien": [
-        "pexels:33267420",
-        "pexels:33267442",
-        "pexels:33267418",
-        "pexels:14152623",
-        "pexels:28655133",
-        "pexels:33267419",
-        "pexels:38935130",
-        "pexels:18372742",
-        "pixabay:6958508",
-        "pixabay:7737073",
-        "pixabay:6624573",
-        "pixabay:8104131"
-      ],
-      "moTa": "A dynamic line of vibrant scooters showcasing in various colors, parked outdoors.",
+      "moTa": "Vibrant yellow, red, and blue scooters aligned, reflecting urban lifestyle and mobility.",
       "credit": "Ảnh: Sóc Năng Động · Pexels",
       "artist": "Sóc Năng Động",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/vibrant-colorful-scooters-lined-up-outdoors-33267420/"
+      "source": "https://www.pexels.com/photo/colorful-scooters-lined-up-in-urban-setting-33267418/"
     },
     {
       "file": "2.jpg",
@@ -45,30 +28,13 @@
         800,
         1200
       ],
-      "spec": "tim:motorcycle rear license plate close up:1:",
+      "spec": "pexels:12164175",
       "nguon": "pexels",
-      "query": "motorcycle rear license plate close up",
-      "chon": 1,
-      "chosen": "pexels:12174028",
-      "ungVien": [
-        "pexels:12174028",
-        "pexels:9266607",
-        "pexels:33141061",
-        "pexels:35602520",
-        "pexels:5313393",
-        "pexels:30231898",
-        "pexels:37811590",
-        "pexels:12164175",
-        "pixabay:7006472",
-        "pixabay:5795128",
-        "pixabay:3639100",
-        "pixabay:6225725"
-      ],
-      "moTa": "Detailed view of a motorcycle's tail light and license plate in an outdoor setting.",
-      "credit": "Ảnh: Chikkku Thekkekara · Pexels",
-      "artist": "Chikkku Thekkekara",
+      "moTa": "Close-up of a customized Vespa scooter in front of a city building.",
+      "credit": "Ảnh: Anh Lưu · Pexels",
+      "artist": "Anh Lưu",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/plate-number-on-a-vehicle-12174028/"
+      "source": "https://www.pexels.com/photo/motorcycle-on-city-street-12164175/"
     }
   ]
 }
