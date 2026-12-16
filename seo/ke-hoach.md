@@ -26,8 +26,11 @@ Site mới (Google bắt đầu hiển thị từ 8/12), nên tháng này lo **n
 | 3 | biển số xe máy 5 số có từ khi nào | Luật xe máy | /luat-xe-may, /phi-sang-ten-xe | Giữ từ tuần trước; chỉ viết khi có nguồn văn bản. |
 | 4 | thi bằng lái A1 mấy câu đậu / đề mới 2027 | Thi bằng lái | /thi-bang-lai-xe-may/thi-thu | Ô `sl.*` đã có (25 câu/21 điểm đến 28/02/2027, 40 câu/36 điểm từ 01/03/2027). Kiểm trùng với trang trụ cột thi trước khi viết. |
 | 5 | dung tích bình xăng / đổ đầy bình bao nhiêu tiền (Wave, Sirius, Vision) | Nuôi xe máy | /gia-xang, /xe/* | GSC: "dung tích bình xăng xe wave/sirius", "xe vision đổ đầy bình xăng bao nhiêu tiền" vị trí 6–10 trên trang /xe/*. Một bài bảng tổng hợp, không viết từng xe. |
+| 6 | thi bằng lái A1 hay A (hạng mới theo Luật TTATGT 2024) | Thi bằng lái | /thi-bang-lai-xe-may, /le-phi-thi-bang-lai | goiY "thi bằng lái a1 hay a", "a1 hay a2" (16/12). Chỉ viết khi có văn bản luật (điều khoản hạng A1/A, dung tích, công suất xe điện); kiểm trùng với bài A1 đã có. |
+| 7 | phạt nguội xe máy: tra ở đâu, nộp thế nào | Luật xe máy | /muc-phat-xe-may | goiY "phạt nguội xe máy như thế nào / bao nhiêu tiền" (16/12). Không lặp bài sang tên (chỉ link). Nguồn: cổng CSGT/Bộ Công an, ngày tra. |
+| 8 | thi bằng lái A1 bao lâu thì có bằng | Thi bằng lái | /thi-bang-lai-xe-may/thi-thu | goiY "thi bằng lái a1 khi nào có" (16/12). Cần nguồn thời hạn cấp bằng theo thông tư hiện hành. |
 
-**Tránh**: như tuần trước (sang tên, xe cho nữ, màu xe, xem ngày, trọng lượng đơn lẻ) + "xăng E10" (đã có bài 14/12) + "xe côn tay tiết kiệm xăng" (13/12) + "thi bằng lái A1 bao nhiêu tiền" (14/12) + "dung tích bình xăng / đổ đầy bình" (15/12).
+**Tránh**: như tuần trước (sang tên, xe cho nữ, màu xe, xem ngày, trọng lượng đơn lẻ) + "xăng E10" (đã có bài 14/12) + "xe côn tay tiết kiệm xăng" (13/12) + "thi bằng lái A1 bao nhiêu tiền" (14/12) + "dung tích bình xăng / đổ đầy bình" (15/12) + "lãi suất trả góp" (15/12) + "thi A1 bao nhiêu câu / bao nhiêu điểm đậu" (16/12).
 
 **Bài cũ cần cập nhật** (tính là 1 bài của ngày, giữ slug, giữ `date`, không ghi `updated:`):
 1. ~~`lai-phang-va-lai-giam-dan`~~, ~~`mua-xe-may-cho-sinh-vien`~~ — xong 14/12 (báo cáo tuần). Không sửa lại trước 28/12.
@@ -43,9 +46,17 @@ Site mới (Google bắt đầu hiển thị từ 8/12), nên tháng này lo **n
 - [x] 14/12: báo cáo tuần + cập nhật 2 bài cũ (`lai-phang-va-lai-giam-dan`, `mua-xe-may-cho-sinh-vien`).
 - [x] Trang chương thi link ngược tới bài blog: khối "Bài viết về <chương>" (PR #51) chủ web duyệt, merge 14/12.
 - [x] 15/12: rà công cụ nhận ít link ngữ cảnh: /xe-dien-hay-xe-xang (3) và /phi-sang-ten-xe (4) ít nhất → thêm link từ `xang-e10-co-hai-xe-may-khong`, `dung-tich-binh-xang-xe-may`, `bao-hiem-xe-may-bat-buoc`. Lần sau: /muc-phat-xe-may (5), /thi-bang-lai-xe-may/thi-thu (5).
+- [x] 16/12: link ngữ cảnh tới /thi-bang-lai-xe-may/thi-thu (từ bài gắn điện thoại, thay link chung tới trang thi) và /muc-phat-xe-may (từ bài sang tên xe cũ), nay 7/7. Lần sau: bài `bao-hiem-xe-may-bat-buoc` có anchor "thi thử bằng lái xe máy" nhưng trỏ /thi-bang-lai-xe-may → đổi sang /thi-thu sau khi đo xong thử nghiệm 15/12 (29/12).
 - [ ] Off-page: tìm 1–3 câu hỏi diễn đàn/báo về tiền xăng, trả góp mà công cụ trả lời trực tiếp; soạn sẵn cho chủ web
 
 ## Nhật ký điều hành (mới nhất ở trên)
+
+### 2026-12-16 (thứ Tư, ngày thường)
+- Sức khỏe: `npm test` 258/258, build 737 trang đạt. /seo-ky-thuat NHANH: P0 0, P1 0.
+- /dang-bai: 15/12 chiều `lai-suat-mua-xe-may-tra-gop` (~1.950 chữ, ưu tiên #2), 16/12 sáng `thi-bang-lai-a1-bao-nhieu-cau` (~2.000 chữ, ưu tiên #4). Đọc lại: 0 ô số chưa điền, có FAQ, link trụ cột/công cụ đúng, không trùng từ khóa.
+- GSC (Windsor, số đến 14/12): 7 ngày 08–14/12 13 nhấp / 1.530 hiển thị, vị trí TB ~16; tuần 01–07/12 gần 0 (site mới, chưa so được). Hiển thị theo ngày 213 → 285 → 292 → 354 → 304. Trang nhiều hiển thị: `cach-tinh-tien-xang-di-lam` 468 (vị trí 6,8, 2 nhấp, CTR 0,4%: đang đo thử nghiệm 12/12, chờ 26/12 rồi mới sửa title/meta), /mua-xe-tra-gop 66 (vị trí 69), /xe/vision 59 (vị trí 8,8, 0 nhấp: ứng viên sửa title/meta khi đủ 14 ngày số). URL lạ: chỉ bản http cũ và `?hang=A1` (đã có canonical).
+- Tăng trưởng: link ngữ cảnh tới /thi-bang-lai-xe-may/thi-thu và /muc-phat-xe-may (ghi `seo/thu-nghiem.md`).
+- Thêm ưu tiên #6–#8 cho /dang-bai từ từ khóa gợi ý 16/12. Chiều nay: #3 nếu có văn bản nguồn biển số 5 số, không thì #7 (phạt nguội). Sáng mai: #6 hoặc #8.
 
 ### 2026-12-15 (thứ Ba, ngày thường)
 - Sức khỏe: `npm test` 254/254, build 735 trang đạt. /seo-ky-thuat NHANH: P0 0, P1 0.

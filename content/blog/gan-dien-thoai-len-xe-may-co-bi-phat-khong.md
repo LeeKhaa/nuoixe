@@ -100,7 +100,7 @@ Không bị phạt chưa có nghĩa là an toàn. Mấy việc nên làm:
 5. **Cẩn thận với camera điện thoại.** Apple có khuyến cáo: rung động mạnh từ động cơ xe máy công suất lớn có thể làm hỏng hệ thống chống rung quang học của camera iPhone; với xe nhỏ như xe tay ga thì nên dùng giá đỡ có giảm chấn. Xe số, xe ga phổ thông như [Honda Vision](/xe/vision) hay [Wave Alpha](/xe/wave-alpha-110) rung ít hơn, nhưng giá có giảm chấn vẫn đáng tiền.
 6. **Không đeo tai nghe** để nghe chỉ đường, vì đó là lỗi riêng theo Nghị định 168.
 
-Thêm một lưu ý cho người mới học lái: câu hỏi về hành vi bị cấm khi lái xe có trong đề lý thuyết, xem [mẹo học biển báo thi A1](/blog/meo-hoc-bien-bao-giao-thong-thi-a1) và luyện đề ở trang [thi bằng lái xe máy](/thi-bang-lai-xe-may).
+Thêm một lưu ý cho người mới học lái: câu hỏi về hành vi bị cấm khi lái xe có trong đề lý thuyết, xem [mẹo học biển báo thi A1](/blog/meo-hoc-bien-bao-giao-thong-thi-a1) và luyện đề ở trang [thi thử bằng lái xe máy A1](/thi-bang-lai-xe-may/thi-thu) (đề ngẫu nhiên, chấm điểm như thi thật).
 
 ## Nên làm gì tiếp?
 
