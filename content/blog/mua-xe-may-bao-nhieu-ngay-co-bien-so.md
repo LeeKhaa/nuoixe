@@ -12,8 +12,8 @@ anh:
     alt: "Hàng xe tay ga mới nhiều màu xếp cạnh nhau"
     chu_thich: "Ảnh minh họa xe máy mới tại cửa hàng"
   - pexels: "12164175"
-    alt: "Xe tay ga gắn biển số trắng phía sau"
-    chu_thich: "Biển số xe máy gắn phía sau xe"
+    alt: "Xe Vespa màu đen gắn biển số trắng phía sau"
+    chu_thich: "Biển số xe máy gắn ở đuôi xe; biển cấp ngay khi hồ sơ hợp lệ"
 summary: "Theo Thông tư 79/2024/TT-BCA, biển số xe máy mới được cấp ngay sau khi cơ quan đăng ký nhận đủ hồ sơ hợp lệ, còn chứng nhận đăng ký xe cấp trong không quá 2 ngày làm việc. Thời gian chờ thực tế chủ yếu nằm ở khâu kê khai và nộp lệ phí trước bạ trước khi mang xe đi đăng ký."
 faq:
   - q: "Mua xe máy mới bao lâu thì có biển số?"
@@ -57,7 +57,7 @@ Xe máy đăng ký tại **công an cấp xã** nơi bạn cư trú. Theo Thông
 
 Từ 8/6/2026, Thông tư 37/2026/TT-BCA cho phép chọn nhận kết quả qua Cổng dịch vụ công, qua bưu chính hoặc nhận trực tiếp. Dữ liệu chứng nhận đăng ký xe điện tử được tích hợp trên ứng dụng VNeID và VNeTraffic, nên bạn có thể xuất trình bản điện tử khi cần.
 
-![Xe tay ga gắn biển số trắng phía sau](anh-2)
+![Xe Vespa màu đen gắn biển số trắng phía sau](anh-2)
 
 Biển số hiện nay là **biển số định danh**, gắn với người chủ chứ không gắn với chiếc xe. Khi bạn bán xe và làm thủ tục thu hồi, biển số được giữ lại cho bạn 5 năm để gắn sang xe khác.
 
