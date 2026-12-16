@@ -81,7 +81,7 @@ Như bảng cho thấy, phí sang tên xe máy cũ chỉ bằng phần rất nh�
 
 Ngoài tiền phạt, để xe đứng tên người khác kéo theo nhiều phiền toái hơn:
 
-- **Phạt nguội gửi về chủ cũ**: camera ghi lỗi, thông báo gửi tới người đứng tên. Người bán phải đi giải trình, người mua phải đi theo nộp phạt, mất thời gian cả hai bên.
+- **Phạt nguội gửi về chủ cũ**: camera ghi lỗi, thông báo gửi tới người đứng tên. Người bán phải đi giải trình, người mua phải đi theo nộp phạt, mất thời gian cả hai bên. Tiền phạt từng lỗi (vượt đèn đỏ, quá tốc độ, thiếu gương chiếu hậu…) tra ở [bảng mức phạt lỗi xe máy](/muc-phat-xe-may).
 - **Khó bán lại**: người mua sau thường đòi xe chính chủ. Nếu chủ cũ đổi số điện thoại, chuyển nhà, bạn rất khó tìm họ để ký giấy.
 - **Rủi ro pháp lý**: xe gây tai nạn hoặc liên quan vụ việc, cơ quan chức năng sẽ xác minh người đứng tên trước. Người bán có thể bị liên lụy, người mua khó chứng minh xe là của mình nếu giấy mua bán viết tay không rõ ràng.
 - **Bảo hiểm và giấy tờ**: mua bảo hiểm, đổi giấy đăng ký khi mất đều cần thông tin chủ xe khớp với giấy tờ.
