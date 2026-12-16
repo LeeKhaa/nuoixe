@@ -1331,10 +1331,6 @@ a.bn-thumb { text-decoration: none; }
 /* Bài viết: dòng người viết, hộp nguồn số liệu, khung trải nghiệm */
 .bn-by { margin: var(--space-2) 0 0; padding: 8px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); font-size: 14px; color: var(--muted); }
 .bn-by b { color: var(--ink); font-weight: 600; }
-.bn-src { margin: var(--space-5) 0; padding: 12px 16px; border-left: 3px solid var(--ink); background: var(--surface); font-size: 14px; line-height: 22px; }
-.bn-src b { display: block; margin-bottom: 4px; }
-.bn-src ul { margin: 0; padding-left: 18px; color: var(--muted); }
-.bn-src a { color: var(--muted); }
 .bn-exp { margin: var(--space-6) 0; padding: 14px 18px; border: 1px solid var(--line-strong); }
 .bn-exp b { display: block; font-size: 12px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; }
 .bn-exp p { margin: 6px 0 0; font-size: 17px; line-height: 28px; }

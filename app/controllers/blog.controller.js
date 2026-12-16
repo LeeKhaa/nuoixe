@@ -10,7 +10,7 @@ import { meta, formatDate, organizationLd } from './shared.js';
 // "2026-12-06T18:43" → "2026-12-06T18:43:00+07:00"; chỉ có ngày thì giữ nguyên
 const isoVN = (d) => (d.includes('T') ? `${d}:00+07:00` : d);
 import { formatVND } from '../models/so.js';
-import { numbers, CAR_KEYS, GENERAL_KEYS, researched, postSources } from '../models/blog.numbers.js';
+import { numbers, CAR_KEYS, GENERAL_KEYS, researched } from '../models/blog.numbers.js';
 
 const svg = (d) => `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 export const ICONS = {
@@ -169,7 +169,6 @@ export function post(slug) {
       // Khối "Thuộc cẩm nang": link về trang trụ cột + các bài khác cùng cụm
       hub: { title: p.hub.h1 || p.hub.short, href: p.hub.path, lead: p.hub.lead, posts: blog.all().filter((x) => x.hub.slug === p.hub.slug && x.slug !== p.slug).slice(0, 4).map(blog.card) },
       sapo: p.summary || p.description,
-      sources: postSources(p.dataKeys || []).map((x) => ({ ...x, links: x.links.map((l, i, a) => ({ ...l, sep: i < a.length - 1 ? ', ' : '' })) })),
       experience: p.trai_nghiem ? String(p.trai_nghiem).trim() : '',
       latest: blog.all().filter((x) => x.slug !== p.slug).slice(0, 5).map(blog.card),
       related: blog.related({ tool: p.tool?.href, category: p.category, exclude: p.slug }, 3),

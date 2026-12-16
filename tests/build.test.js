@@ -17,7 +17,6 @@ const PRICE = ron95().price;
 const re = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const fuelVnd = (km, l100) => formatSo(Math.round(fuelMonthly({ kmPerDay: km, daysPerMonth: 26, l100, fuelPrice: PRICE }).cost));
 
-import { postSources } from '../app/models/blog.numbers.js';
 const pages = await build();
 const read = (p) => fs.readFileSync(new URL(`../dist${p}`, import.meta.url), 'utf8');
 
@@ -854,13 +853,9 @@ test('đầu trang: logo biển số, ngày nằm cùng hàng menu, không có d
   assert.doesNotMatch(html, /Báo sai số liệu/);
 });
 
-test('bài viết: người viết Admin, không ảnh/hộp tác giả; hộp nguồn lấy từ dữ liệu', () => {
+test('bài viết: người viết Admin, không ảnh/hộp tác giả, không hộp nguồn số liệu (yêu cầu chủ web 16/12/2026)', () => {
   const html = read('/blog/dung-tich-binh-xang-xe-may/index.html');
   assert.match(html, /<p class="bn-by"><b>Admin<\/b> · <time/);
-  assert.match(html, /Số liệu trong bài lấy từ đâu/);
+  assert.doesNotMatch(html, /Số liệu trong bài lấy từ đâu|class="bn-src"/);
   assert.doesNotMatch(html, /Về tác giả|Kiểm tra số liệu|Báo sai số liệu/);
-  const src = postSources(['xang.gia', 'vision.binh', 'phi.bao-hiem']);
-  assert.deepEqual(src.map((s) => s.label), ['Giá xăng', 'Giá đề xuất, thông số xe', 'Bảo hiểm bắt buộc']);
-  assert.ok(src[0].links[0].url.startsWith('https://'));
-  assert.deepEqual(postSources(['vay.so-vay', 'giam.tong-lai']), [], 'số tính bằng công cụ không có dòng nguồn');
 });

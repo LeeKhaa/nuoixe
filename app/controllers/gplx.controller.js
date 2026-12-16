@@ -127,6 +127,12 @@ function makeKind(K) {
       // Ô tô: số câu, phút khác nhau theo hạng → ghi khoảng; số liệu từ 01/03/2027 mới có của hạng B
       range: K.hangs.length > 2 ? (() => { const xs = K.hangs.map((h) => forHang(rule, h)); const span = (f) => { const v = xs.map(f); return Math.min(...v) === Math.max(...v) ? `${v[0]}` : `${Math.min(...v)}–${Math.max(...v)}`; }; return { count: span((x) => x.count), minutes: span((x) => x.minutes) }; })() : null,
       nextHang: K.hangs.length > 2 && next?.pass ? Object.keys(next.pass).join(', ') : '',
+      // Trang thi thử nhiều hạng: chữ dựng sẵn đúng như gplx-thi.js ghi cho hạng đầu, để trang không xê dịch khi mở
+      first: K.hangs.length > 2 ? (() => { const h = K.hangs[0], x = forHang(rule, h); return {
+        head: `Hạng ${h}: Đề ${x.count} câu · ${x.minutes} phút · 1 câu điểm liệt`,
+        info: `Hạng ${h} đạt khi đúng từ ${x.pass[h]}/${x.count} câu. Sai câu điểm liệt là không đạt.`,
+        struct: x.structure.map((s) => `${s.n} ${s.group === 'liet' ? 'điểm liệt' : [].concat(s.group).map((g) => groupShort[g].toLowerCase()).join(' hoặc ')}`).join(', '),
+      }; })() : null,
       structureText: rule.structure.map((s) => `${s.n} ${s.group === 'liet' ? 'điểm liệt' : [].concat(s.group).map((g) => groupShort[g].toLowerCase()).join(' hoặc ')}`).join(', '),
     };
   }
