@@ -1,8 +1,8 @@
 ---
 title: "Thi bằng lái A1 bao nhiêu câu, bao nhiêu điểm thì đậu?"
 description: "Thi bằng lái A1 bao nhiêu câu: hiện là {{sl.gplx-a1-cau}}, đúng từ {{sl.gplx-a1-dat}} là đậu; từ 1/3/2027 đề {{sl.gplx-2027-cau}}, cần {{sl.gplx-2027-dat}}. Kèm thực hành, điểm liệt, lỗi trừ điểm."
-date: 2026-12-16T08:40
-draft: true
+date: 2026-12-16T08:24
+reviewed: 2026-12-16
 keyword: "thi bằng lái A1 bao nhiêu câu"
 category: kien-thuc
 cum: thi-bang-lai
