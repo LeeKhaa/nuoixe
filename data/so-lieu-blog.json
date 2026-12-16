@@ -1093,6 +1093,109 @@
           "quote": "3 triệu đồng/tháng"
         }
       ]
+    },
+    {
+      "key": "gplx-a1-cau",
+      "value": 25,
+      "unit": "câu",
+      "note": "Số câu đề lý thuyết hạng A1 (Thông tư 12/2025/TT-BCA, áp dụng đến hết 28/02/2027)",
+      "checked": "2026-12-16",
+      "sources": [
+        {
+          "url": "https://lsvn.vn/bo-cuc-de-thi-bang-lai-xe-may-hang-a-a1-tu-01-03-2025-a154507.html",
+          "quote": "Đề thi được thiết kế dưới dạng 25 câu hỏi trắc nghiệm"
+        },
+        {
+          "url": "https://luatvietnam.vn/giao-thong/thi-bang-lai-xe-a1-863-104039-article.html",
+          "quote": "25 câu"
+        }
+      ]
+    },
+    {
+      "key": "gplx-th-thang",
+      "value": 100,
+      "unit": "điểm",
+      "note": "Thang điểm thi thực hành hạng A1 (Thông tư 12/2025/TT-BCA; giữ nguyên theo Thông tư 108/2026/TT-BCA)",
+      "checked": "2026-12-16",
+      "sources": [
+        {
+          "url": "https://lsvn.vn/bo-cuc-de-thi-bang-lai-xe-may-hang-a-a1-tu-01-03-2025-a154507.html",
+          "quote": "thang điểm sẽ là 100 điểm"
+        },
+        {
+          "url": "https://thuvienphapluat.vn/hoi-dap-phap-luat/tu-132027-thi-bang-lai-a1-bao-nhieu-diem-dau-thuc-hanh-138099575.html",
+          "quote": "Thang điểm: 100 điểm."
+        }
+      ]
+    },
+    {
+      "key": "gplx-th-dat",
+      "value": 80,
+      "unit": "điểm",
+      "note": "Điểm đạt thi thực hành hạng A1 (Thông tư 12/2025/TT-BCA; Thông tư 108/2026/TT-BCA áp dụng cho cả bài số 1 và số 2)",
+      "checked": "2026-12-16",
+      "sources": [
+        {
+          "url": "https://lsvn.vn/bo-cuc-de-thi-bang-lai-xe-may-hang-a-a1-tu-01-03-2025-a154507.html",
+          "quote": "điểm đạt thì sẽ từ 80 điểm trở lên"
+        },
+        {
+          "url": "https://thuvienphapluat.vn/hoi-dap-phap-luat/tu-132027-thi-bang-lai-a1-bao-nhieu-diem-dau-thuc-hanh-138099575.html",
+          "quote": "Điểm đạt: từ 80 điểm trở lên."
+        }
+      ]
+    },
+    {
+      "key": "gplx-th-tru",
+      "value": 5,
+      "unit": "điểm",
+      "note": "Mức trừ mỗi lỗi khi thi thực hành A1 (đè vạch, chạm chân, chết máy; quá giờ mỗi phút) theo Thông tư 12/2025/TT-BCA",
+      "checked": "2026-12-16",
+      "sources": [
+        {
+          "url": "https://lsvn.vn/bo-cuc-de-thi-bang-lai-xe-may-hang-a-a1-tu-01-03-2025-a154507.html",
+          "quote": "Bánh xe đè vào vạch giới hạn hình sát hạch, mỗi lần bị trừ 05 điểm"
+        }
+      ]
+    },
+    {
+      "key": "gplx-2027-giay-cau",
+      "value": 30,
+      "unit": "câu",
+      "note": "Đề lý thuyết A1 thi trên giấy (người dân tộc thiểu số không biết đọc, viết tiếng Việt) từ 01/03/2027, Thông tư 108/2026/TT-BCA",
+      "checked": "2026-12-16",
+      "sources": [
+        {
+          "url": "https://thuvienphapluat.vn/hoi-dap-phap-luat/tu-132027-thi-ly-thuyet-lai-xe-a1-bao-nhieu-diem-dau-138099476.html",
+          "quote": "Đề thi được thiết kế gồm 30 câu hỏi trắc nghiệm"
+        }
+      ]
+    },
+    {
+      "key": "gplx-2027-giay-dat",
+      "value": 27,
+      "unit": "câu",
+      "note": "Điểm đạt đề lý thuyết A1 thi trên giấy từ 01/03/2027, Thông tư 108/2026/TT-BCA",
+      "checked": "2026-12-16",
+      "sources": [
+        {
+          "url": "https://thuvienphapluat.vn/hoi-dap-phap-luat/tu-132027-thi-ly-thuyet-lai-xe-a1-bao-nhieu-diem-dau-138099476.html",
+          "quote": "Điểm đạt yêu cầu từ 27/30 điểm trở lên"
+        }
+      ]
+    },
+    {
+      "key": "gplx-2027-giay-phut",
+      "value": 60,
+      "unit": "phút",
+      "note": "Thời gian làm đề lý thuyết A1 trên giấy từ 01/03/2027, Thông tư 108/2026/TT-BCA",
+      "checked": "2026-12-16",
+      "sources": [
+        {
+          "url": "https://thuvienphapluat.vn/hoi-dap-phap-luat/tu-132027-thi-ly-thuyet-lai-xe-a1-bao-nhieu-diem-dau-138099476.html",
+          "quote": "Thời gian làm bài: 60 phút."
+        }
+      ]
     }
   ]
 }
