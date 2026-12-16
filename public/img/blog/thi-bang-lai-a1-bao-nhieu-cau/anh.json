@@ -1,5 +1,5 @@
 {
-  "hash": "d086d0f3f277",
+  "hash": "7a517ef6982a",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,30 +11,13 @@
         800,
         1200
       ],
-      "spec": "tim:computer lab rows of desktop computers students test:1:",
+      "spec": "pexels:35571660",
       "nguon": "pexels",
-      "query": "computer lab rows of desktop computers students test",
-      "chon": 1,
-      "chosen": "pexels:39178037",
-      "ungVien": [
-        "pexels:39178037",
-        "pexels:5530484",
-        "pexels:5539290",
-        "pexels:35571660",
-        "pexels:5530436",
-        "pexels:5539285",
-        "pexels:10638070",
-        "pexels:16171110",
-        "pixabay:99506",
-        "pixabay:3087585",
-        "pixabay:2562325",
-        "pixabay:2303851"
-      ],
-      "moTa": "An empty computer lab featuring multiple vacant workstations with modern monitors.",
-      "credit": "Ảnh: Ivan Chumak · Pexels",
-      "artist": "Ivan Chumak",
+      "moTa": "Students learning in a computer lab with multiple monitors and a teacher instructing.",
+      "credit": "Ảnh: Tuấn Nguyễn Văn · Pexels",
+      "artist": "Tuấn Nguyễn Văn",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/empty-computer-lab-with-multiple-workstations-39178037/"
+      "source": "https://www.pexels.com/photo/computer-classroom-with-focused-students-35571660/"
     },
     {
       "file": "2.jpg",
