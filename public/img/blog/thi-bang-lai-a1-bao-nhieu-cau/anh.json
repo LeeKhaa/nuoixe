@@ -1,5 +1,5 @@
 {
-  "hash": "c925c13f7e3d",
+  "hash": "d086d0f3f277",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,30 +11,30 @@
         800,
         1200
       ],
-      "spec": "tim:people taking test on computers in exam room:1:",
+      "spec": "tim:computer lab rows of desktop computers students test:1:",
       "nguon": "pexels",
-      "query": "people taking test on computers in exam room",
+      "query": "computer lab rows of desktop computers students test",
       "chon": 1,
-      "chosen": "pexels:6683887",
+      "chosen": "pexels:39178037",
       "ungVien": [
-        "pexels:6683887",
-        "pexels:6684150",
-        "pexels:6683886",
-        "pexels:6683673",
-        "pexels:7092572",
-        "pexels:20670596",
-        "pexels:6684047",
-        "pexels:6683579",
-        "pixabay:6517476",
-        "pixabay:6128573",
-        "pixabay:569153",
-        "pixabay:789631"
+        "pexels:39178037",
+        "pexels:5530484",
+        "pexels:5539290",
+        "pexels:35571660",
+        "pexels:5530436",
+        "pexels:5539285",
+        "pexels:10638070",
+        "pexels:16171110",
+        "pixabay:99506",
+        "pixabay:3087585",
+        "pixabay:2562325",
+        "pixabay:2303851"
       ],
-      "moTa": "Group of diverse students focusing on exam in classroom setting.",
-      "credit": "Ảnh: Andy Barbour · Pexels",
-      "artist": "Andy Barbour",
+      "moTa": "An empty computer lab featuring multiple vacant workstations with modern monitors.",
+      "credit": "Ảnh: Ivan Chumak · Pexels",
+      "artist": "Ivan Chumak",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/students-sitting-in-the-room-6683887/"
+      "source": "https://www.pexels.com/photo/empty-computer-lab-with-multiple-workstations-39178037/"
     },
     {
       "file": "2.jpg",
@@ -45,25 +45,8 @@
         800,
         1200
       ],
-      "spec": "tim:motorcycle riding test course cones training:1:",
+      "spec": "pexels:30546119",
       "nguon": "pexels",
-      "query": "motorcycle riding test course cones training",
-      "chon": 1,
-      "chosen": "pexels:30546119",
-      "ungVien": [
-        "pexels:30546119",
-        "pexels:34888554",
-        "pexels:35986122",
-        "pexels:39416495",
-        "pexels:25329297",
-        "pexels:25329299",
-        "pexels:13679788",
-        "pexels:39416497",
-        "pixabay:6123173",
-        "pixabay:5914643",
-        "pixabay:1486354",
-        "pixabay:83869"
-      ],
       "moTa": "A motorcyclist navigating a traffic cone course in an urban setting, enhancing skills.",
       "credit": "Ảnh: cnrdmroglu · Pexels",
       "artist": "cnrdmroglu",
