@@ -1,0 +1,40 @@
+{
+  "hash": "df49475b74ac",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:35571660",
+      "nguon": "pexels",
+      "moTa": "Students learning in a computer lab with multiple monitors and a teacher instructing.",
+      "credit": "Ảnh: Tuấn Nguyễn Văn · Pexels",
+      "artist": "Tuấn Nguyễn Văn",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/computer-classroom-with-focused-students-35571660/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:34888554",
+      "nguon": "pexels",
+      "moTa": "Motorcyclist navigating a strategic urban training course with cones and barriers.",
+      "credit": "Ảnh: David Ramsamy · Pexels",
+      "artist": "David Ramsamy",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/urban-motorcycle-training-course-in-action-34888554/"
+    }
+  ]
+}
