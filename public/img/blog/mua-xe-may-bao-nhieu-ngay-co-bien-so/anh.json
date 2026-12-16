@@ -1,0 +1,40 @@
+{
+  "hash": "1dc8ae9ee151",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:33267418",
+      "nguon": "pexels",
+      "moTa": "Vibrant yellow, red, and blue scooters aligned, reflecting urban lifestyle and mobility.",
+      "credit": "Ảnh: Sóc Năng Động · Pexels",
+      "artist": "Sóc Năng Động",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/colorful-scooters-lined-up-in-urban-setting-33267418/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:12164175",
+      "nguon": "pexels",
+      "moTa": "Close-up of a customized Vespa scooter in front of a city building.",
+      "credit": "Ảnh: Anh Lưu · Pexels",
+      "artist": "Anh Lưu",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/motorcycle-on-city-street-12164175/"
+    }
+  ]
+}

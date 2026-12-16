@@ -1196,6 +1196,62 @@
           "quote": "Thời gian làm bài: 60 phút."
         }
       ]
+    },
+    {
+      "key": "bien-kv1-40tr",
+      "value": 1400000,
+      "unit": "đ",
+      "note": "Lệ phí cấp lần đầu chứng nhận đăng ký kèm biển số xe mô tô ở khu vực I, xe trị giá trên 15 đến 40 triệu đồng (Thông tư 155/2025/TT-BTC)",
+      "checked": "2026-12-16",
+      "sources": [
+        {
+          "url": "https://baolamdong.vn/muc-thu-le-phi-dang-ky-xe-bien-so-xe-tu-1-1-2026-417325.html",
+          "quote": "Trị giá trên 15.000.000 đồng đến 40.000.000 đồng: 1.400.000"
+        }
+      ]
+    },
+    {
+      "key": "bien-kv1-tren-40tr",
+      "value": 2800000,
+      "unit": "đ",
+      "note": "Lệ phí cấp lần đầu chứng nhận đăng ký kèm biển số xe mô tô ở khu vực I, xe trị giá trên 40 triệu đồng (Thông tư 155/2025/TT-BTC)",
+      "checked": "2026-12-16",
+      "sources": [
+        {
+          "url": "https://baolamdong.vn/muc-thu-le-phi-dang-ky-xe-bien-so-xe-tu-1-1-2026-417325.html",
+          "quote": "Trị giá trên 40.000.000 đồng: 2.800.000"
+        }
+      ]
+    },
+    {
+      "key": "bien-kv2",
+      "value": 105000,
+      "unit": "đ",
+      "note": "Lệ phí cấp lần đầu chứng nhận đăng ký kèm biển số xe mô tô ở khu vực II (ngoài Hà Nội, TP.HCM), mọi mức giá xe (Thông tư 155/2025/TT-BTC)",
+      "checked": "2026-12-16",
+      "sources": [
+        {
+          "url": "https://baolamdong.vn/muc-thu-le-phi-dang-ky-xe-bien-so-xe-tu-1-1-2026-417325.html",
+          "quote": "Khu vực II 105.000"
+        },
+        {
+          "url": "https://vtv8.vtv.vn/le-phi-dang-ky-cap-bien-so-xe-may-tu-1-1-2026-quy-dinh-moi-theo-thong-tu-155-2025-tt-btc-107260106091053936.htm",
+          "quote": "Khu vực II: 105.000 đồng"
+        }
+      ]
+    },
+    {
+      "key": "bien-nguong-2",
+      "value": 40000000,
+      "unit": "đ",
+      "note": "Ngưỡng trị giá xe mô tô thứ hai khi tính lệ phí cấp biển ở khu vực I (Thông tư 155/2025/TT-BTC)",
+      "checked": "2026-12-16",
+      "sources": [
+        {
+          "url": "https://baolamdong.vn/muc-thu-le-phi-dang-ky-xe-bien-so-xe-tu-1-1-2026-417325.html",
+          "quote": "Trị giá trên 15.000.000 đồng đến 40.000.000 đồng"
+        }
+      ]
     }
   ]
 }
