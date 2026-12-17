@@ -99,7 +99,7 @@ export function traGop() {
     data: {
       ...meta({
         title: 'Tính trả góp xe máy: tiền mỗi tháng và lãi suất thật',
-        description: 'Mua xe máy trả góp mỗi tháng trả bao nhiêu, tổng lãi bao nhiêu? So tới 3 gói vay cạnh nhau: gói 0%, lãi giảm dần, lãi phẳng, xem lãi suất thật sau khi cộng các loại phí. Miễn phí.',
+        description: 'Công cụ tính trả góp xe máy: nhập giá xe, trả trước, kỳ hạn, lãi suất là ra tiền góp mỗi tháng và tổng lãi. So gói 0%, giảm dần, phẳng và lãi suất thật.',
         path: '/tra-gop-xe-may',
         current: '/tra-gop-xe-may',
         crumbs: [{ name: 'Trả góp xe máy', path: '/tra-gop-xe-may' }],
