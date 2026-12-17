@@ -253,19 +253,22 @@ test('dropImageRef: bỏ dòng ảnh n, ảnh sau lùi số; checkImages nhận 
 const XANG = JSON.parse(read('data/xang.json')), LICH = JSON.parse(read('data/lich-su-xang.json')), XE = JSON.parse(read('data/xe.json'));
 test('sửa giá xăng: kỳ mới đẩy kỳ cũ thành kỳ trước, ghi lịch sử; cùng kỳ thì sửa tại chỗ; chặn số và nguồn sai', () => {
   const url = 'https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/vi-du.html';
-  const r = editXang(XANG, LICH, { price: 19000, priceRegion2: 19380, effective: '2026-12-11T15:00', url }, '2026-12-11');
+  // Ngày lấy theo dữ liệu thật (kỳ mới = 1 ngày sau kỳ đang có), để việc tự cập nhật giá xăng không làm hỏng test
+  const day = (n) => new Date(Date.parse(XANG.ron95.effective.slice(0, 10)) + n * 864e5).toISOString().slice(0, 10);
+  const NOW = day(1), NEW = `${NOW}T15:00`, LATER = `${day(10)}T15:00`;
+  const r = editXang(XANG, LICH, { price: 19000, priceRegion2: 19380, effective: NEW, url }, NOW);
   assert.equal(r.xang.ron95.price, 19000);
   assert.equal(r.xang.ron95.previous.price, XANG.ron95.price);
-  assert.deepEqual(r.xang.ron95.source, { name: 'Petrolimex', url, accessed: '2026-12-11' });
-  assert.equal(r.lich.items[0].effective, '2026-12-11T15:00');
+  assert.deepEqual(r.xang.ron95.source, { name: 'Petrolimex', url, accessed: NOW });
+  assert.equal(r.lich.items[0].effective, NEW);
   assert.equal(r.lich.items.length, LICH.items.length + 1);
-  const same = editXang(XANG, LICH, { price: 18700, priceRegion2: '', effective: XANG.ron95.effective, url }, '2026-12-11');
+  const same = editXang(XANG, LICH, { price: 18700, priceRegion2: '', effective: XANG.ron95.effective, url }, NOW);
   assert.deepEqual(same.xang.ron95.previous, XANG.ron95.previous);
   assert.equal(same.lich.items.length, LICH.items.length);
   assert.equal(same.lich.items[0].price, 18700);
-  assert.ok(editXang(XANG, LICH, { price: 1873, effective: '2026-12-11T15:00', url }, '2026-12-11').errors);
-  assert.ok(editXang(XANG, LICH, { price: 19000, effective: '2026-12-11T15:00', url: 'http://x' }, '2026-12-11').errors);
-  assert.ok(editXang(XANG, LICH, { price: 19000, effective: '2026-12-20T15:00', url }, '2026-12-11').errors, 'ngày tương lai');
+  assert.ok(editXang(XANG, LICH, { price: 1873, effective: NEW, url }, NOW).errors);
+  assert.ok(editXang(XANG, LICH, { price: 19000, effective: NEW, url: 'http://x' }, NOW).errors);
+  assert.ok(editXang(XANG, LICH, { price: 19000, effective: LATER, url }, NOW).errors, 'ngày tương lai');
 });
 
 test('sửa giá xe: tính lại khoảng giá từ phiên bản, ghi nguồn + ngày tra, dữ liệu vẫn hợp lệ', () => {
