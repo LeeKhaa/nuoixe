@@ -1,5 +1,5 @@
 {
-  "hash": "8d9896a01847",
+  "hash": "407842c19964",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,30 +11,13 @@
         800,
         1200
       ],
-      "spec": "tim:scooters parked in a row on a street in Vietnam:1:",
+      "spec": "pexels:29127886",
       "nguon": "pexels",
-      "query": "scooters parked in a row on a street in Vietnam",
-      "chon": 1,
-      "chosen": "pexels:33267582",
-      "ungVien": [
-        "pexels:33267582",
-        "pexels:29127886",
-        "pexels:35211016",
-        "pexels:15983054",
-        "pexels:33267420",
-        "pexels:33267418",
-        "pexels:18372742",
-        "pexels:32381153",
-        "pixabay:3437294",
-        "pixabay:3451767",
-        "pixabay:6540738",
-        "pixabay:3514354"
-      ],
-      "moTa": "Row of scooters adorned with Vietnamese flags, showcasing a vibrant street scene.",
-      "credit": "Ảnh: Sóc Năng Động · Pexels",
-      "artist": "Sóc Năng Động",
+      "moTa": "A street view in Hanoi with parked motorbikes next to a vibrant, red building adorned with flags.",
+      "credit": "Ảnh: Q. Hưng Phạm · Pexels",
+      "artist": "Q. Hưng Phạm",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/scooters-in-vietnam-with-flags-displayed-33267582/"
+      "source": "https://www.pexels.com/photo/motorbikes-parked-outside-red-building-in-hanoi-29127886/"
     },
     {
       "file": "2.jpg",
@@ -45,30 +28,13 @@
         800,
         1200
       ],
-      "spec": "tim:young man riding sport motorcycle on city street Asia:1:",
+      "spec": "pexels:35426814",
       "nguon": "pexels",
-      "query": "young man riding sport motorcycle on city street Asia",
-      "chon": 1,
-      "chosen": "pexels:11137427",
-      "ungVien": [
-        "pexels:11137427",
-        "pexels:13611191",
-        "pexels:35426814",
-        "pexels:9607215",
-        "pexels:10625325",
-        "pexels:8354408",
-        "pexels:12775162",
-        "pexels:13611192",
-        "pixabay:7425079",
-        "pixabay:7033509",
-        "pixabay:6950344",
-        "pixabay:7767517"
-      ],
-      "moTa": "Man on motorcycle riding fast on urban road in Saudi Arabia.",
-      "credit": "Ảnh: Abdullah Gouiaa · Pexels",
-      "artist": "Abdullah Gouiaa",
+      "moTa": "Confident young man in formal attire posing on a sporty motorcycle on an urban road.",
+      "credit": "Ảnh: Mahadi Hassan Molla · Pexels",
+      "artist": "Mahadi Hassan Molla",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/man-in-black-jacket-riding-a-motorcycle-11137427/"
+      "source": "https://www.pexels.com/photo/stylish-young-man-posing-on-sport-motorcycle-outdoors-35426814/"
     }
   ]
 }
