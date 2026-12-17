@@ -1,8 +1,8 @@
 ---
 title: "Thi bằng lái A1 hay A? Xe nào phải có bằng A"
 description: "Thi bằng lái A1 hay A: A1 lái xe đến 125 cc, A cho xe trên 125 cc như Air Blade 160, SH160i. Bằng A1 cũ vẫn lái được xe dưới {{sl.gplx-a1-cu-cc}}, không bắt buộc đổi."
-date: 2026-12-17T16:40
-draft: true
+date: 2026-12-17T16:26
+reviewed: 2026-12-17
 keyword: "thi bằng lái A1 hay A"
 category: luat-xe
 cum: thi-bang-lai
