@@ -12,8 +12,8 @@ anh:
     alt: "Cô gái đứng ngoài phố xem điện thoại"
     chu_thich: "Ảnh minh họa; bằng lái điện tử được tích hợp vào tài khoản định danh điện tử VNeID"
   - pexels: "27650723"
-    alt: "Sân tập lái có vạch sơn uốn lượn nhìn từ trên cao"
-    chu_thich: "Ảnh minh họa sân tập lái; thi thực hành A1 làm lần lượt bài 1, bài 2 trên sân sát hạch"
+    alt: "Sân tập lái xe máy có vạch hình số 8 nhìn từ trên cao"
+    chu_thich: "Ảnh minh họa một sân tập lái ở nước ngoài; sân sát hạch A1 ở Việt Nam cũng có bài đi hình số 8"
 summary: "Theo Thông tư 108/2026/TT-BCA (hiệu lực từ 1/7/2026), người đạt sát hạch A1 được cấp bằng lái điện tử trong 2 giờ kể từ khi kỳ sát hạch kết thúc, còn thẻ PET được in và trả trong ba ngày rưỡi làm việc. Phần mất thời gian nhất là học đủ giờ và chờ lịch thi do cơ sở đào tạo sắp xếp."
 faq:
   - q: "Thi bằng lái A1 xong bao lâu thì có bằng?"
@@ -77,7 +77,7 @@ Mốc khó đoán nhất là **ngày thi**. Quy định chỉ nói hồ sơ ph�
 
 ## Thi trượt thì lâu thêm bao nhiêu?
 
-Đây là chỗ nhiều người bị chậm nhất. Từ 1/7/2026, Thông tư 108/2026/TT-BCA quy định thí sinh A1, A thi theo thứ tự **lý thuyết, bài 1, bài 2**, và **không đạt phần trước thì không được thi phần sau**. Trước đây, theo Thông tư 12/2025/TT-BCA, trượt lý thuyết vẫn được thi tiếp thực hành; quy định này đã thay đổi.
+Đây là chỗ dễ làm chậm việc có bằng nhất. Từ 1/7/2026, Thông tư 108/2026/TT-BCA quy định thí sinh A1, A thi theo thứ tự **lý thuyết, bài 1, bài 2**, và **không đạt phần trước thì không được thi phần sau**. Trước đây, theo Thông tư 12/2025/TT-BCA, trượt lý thuyết vẫn được thi tiếp thực hành; quy định này đã thay đổi.
 
 | Tình huống | Hệ quả về thời gian | Phí thi lại |
 |---|---|---|
@@ -89,7 +89,7 @@ Mỗi lần trượt là thêm một lần chờ lịch, nên cách nhanh nhất
 
 Phí từng phần và tổng chi phí khi thi lại có ở bài [thi bằng lái A1 bao nhiêu tiền](/blog/thi-bang-lai-a1-bao-nhieu-tien) và trang [lệ phí thi bằng lái](/le-phi-thi-bang-lai).
 
-![Sân tập lái có vạch sơn uốn lượn nhìn từ trên cao](anh-2)
+![Sân tập lái xe máy có vạch hình số 8 nhìn từ trên cao](anh-2)
 
 ## Thi sau 1/3/2027 có lâu hơn không?
 
