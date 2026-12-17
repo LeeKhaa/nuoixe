@@ -164,7 +164,6 @@ function makeKind(K) {
         }),
         k: k(), r, chapters: CHAPTERS, total, src: src(), extra: moreLinks(), allHangs: allHangs(),
         // Cụm "Thi bằng lái": bài blog có `cum: thi-bang-lai` + link sang cẩm nang luật xe
-        hubPosts: blog.all().filter((p) => p.hub.slug === 'thi-bang-lai').map(blog.card),
         luatHub: cum.bySlug('luat-xe-may') && { href: cum.bySlug('luat-xe-may').path, title: cum.bySlug('luat-xe-may').h1 },
       },
     };
