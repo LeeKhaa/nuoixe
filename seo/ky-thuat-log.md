@@ -20,6 +20,11 @@ Công cụ rà: `npm run build && node scripts/kiem-seo.js` (thêm `--chi-tiet` 
 
 ## Nhật ký
 
+### 2026-12-17 — NHANH (SEO Executive, thứ Năm)
+- **Build/test**: `main` 2e85326, `npm test` 258/258, build 739 trang + 404, 997 file HTML, sâu nhất 3 click.
+- **Trang đổi 24 giờ**: bài mới `/blog/mua-xe-may-bao-nhieu-ngay-co-bien-so` (16/12 chiều) và `/blog/thi-bang-lai-a1-bao-lau-co-bang` (17/12 sáng); trang chủ đổi khối bài lớn (2e85326); test /bang-so-lieu nới giới hạn (PR #66). Rà: P0 0 · P1 0 · P2 1.298 (anchor "chi tiết" 995, mô tả 294, title 9; chỉ tăng theo số trang). Hai bài mới: 0 ô số chưa điền, có FAQ, link trụ cột/công cụ đúng.
+- **GSC** (Windsor, vẫn số đến 15/12): không URL lạ mới. Xem nhật ký điều hành trong `seo/ke-hoach.md`.
+
 ### 2026-12-16 — NHANH (SEO Executive, thứ Tư)
 - **Build/test**: `main` f5bc328, `npm test` 258/258, build 737 trang + 404, 995 file HTML, sâu nhất 3 click.
 - **Trang đổi 24 giờ**: bài mới `/blog/lai-suat-mua-xe-may-tra-gop` (15/12 chiều, ~1.950 chữ) và `/blog/thi-bang-lai-a1-bao-nhieu-cau` (16/12 sáng, ~2.000 chữ); bỏ khung nguồn số liệu ở bài blog (f5bc328); bỏ breadcrumb hiển thị, giữ BreadcrumbList (84aca7d). Rà: P0 0 · P1 0 · P2 1.296 (anchor "chi tiết" 993, mô tả 294, title 9; chỉ tăng theo số trang). Hai bài mới: 0 ô số chưa điền, BlogPosting + FAQ, link trụ cột/công cụ đúng.

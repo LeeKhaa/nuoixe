@@ -34,7 +34,7 @@ Site mới (Google bắt đầu hiển thị từ 8/12), nên tháng này lo **n
 
 **Bài cũ cần cập nhật** (tính là 1 bài của ngày, giữ slug, giữ `date`, không ghi `updated:`):
 1. ~~`lai-phang-va-lai-giam-dan`~~, ~~`mua-xe-may-cho-sinh-vien`~~ — xong 14/12 (báo cáo tuần). Không sửa lại trước 28/12.
-2. `tra-gop-0-phan-tram-co-that-khong` (825 chữ) — thêm cách đọc hợp đồng 0% (phí hồ sơ, bảo hiểm khoản vay) bằng số từ công cụ.
+2. ~~`tra-gop-0-phan-tram-co-that-khong`~~ — xong 17/12 (/seo-executive: mức phí bảo hiểm, chênh giá trả góp, phí tất toán có nguồn Home Credit + mục đọc hợp đồng 5 dòng). Không sửa lại trước 31/12.
 3. `winner-x-hay-exciter-155` (863 chữ), `gui-xe-may-o-ha-noi-moi-thang-het-bao-nhieu` (873 chữ) — bổ sung thật, có nguồn.
 
 ## Việc của /seo-executive (việc tăng trưởng, mỗi ngày 1 việc)
@@ -47,9 +47,18 @@ Site mới (Google bắt đầu hiển thị từ 8/12), nên tháng này lo **n
 - [x] Trang chương thi link ngược tới bài blog: khối "Bài viết về <chương>" (PR #51) chủ web duyệt, merge 14/12.
 - [x] 15/12: rà công cụ nhận ít link ngữ cảnh: /xe-dien-hay-xe-xang (3) và /phi-sang-ten-xe (4) ít nhất → thêm link từ `xang-e10-co-hai-xe-may-khong`, `dung-tich-binh-xang-xe-may`, `bao-hiem-xe-may-bat-buoc`. Lần sau: /muc-phat-xe-may (5), /thi-bang-lai-xe-may/thi-thu (5).
 - [x] 16/12: link ngữ cảnh tới /thi-bang-lai-xe-may/thi-thu (từ bài gắn điện thoại, thay link chung tới trang thi) và /muc-phat-xe-may (từ bài sang tên xe cũ), nay 7/7. Lần sau: bài `bao-hiem-xe-may-bat-buoc` có anchor "thi thử bằng lái xe máy" nhưng trỏ /thi-bang-lai-xe-may → đổi sang /thi-thu sau khi đo xong thử nghiệm 15/12 (29/12).
+- [x] 17/12: cập nhật bài cũ `tra-gop-0-phan-tram-co-that-khong` (~830 → ~1.350 chữ, 6 ô `sl.*` mới có nguồn Home Credit; ghi `seo/thu-nghiem.md`).
 - [ ] Off-page: tìm 1–3 câu hỏi diễn đàn/báo về tiền xăng, trả góp mà công cụ trả lời trực tiếp; soạn sẵn cho chủ web
 
 ## Nhật ký điều hành (mới nhất ở trên)
+
+### 2026-12-17 (thứ Năm, ngày thường)
+- Sức khỏe: `npm test` 258/258, build 739 trang đạt. /seo-ky-thuat NHANH: P0 0, P1 0.
+- /dang-bai: 16/12 chiều `mua-xe-may-bao-nhieu-ngay-co-bien-so` (cụm Luật, TT 79/2024), 17/12 sáng `thi-bang-lai-a1-bao-lau-co-bang` (ưu tiên #8, TT 108/2026). Đọc lại: 0 ô số chưa điền, có FAQ, link trụ cột/công cụ đúng, không trùng từ khóa.
+- GSC (Windsor, số vẫn đến 15/12, như phân tích sáng nay): 7 ngày 09–15/12 15 nhấp / 1.858 hiển thị; tuần trước 02–08/12 0 nhấp / 9 hiển thị (site mới, không so được). Hiển thị đi ngang ~300–350/ngày từ 11/12, vị trí TB ~18. Chưa có biến động thật để phản ứng.
+- Đang theo dõi (chưa đủ số, không sửa): /mua-xe-tra-gop và /tra-gop-xe-may cùng lên cho "trả góp xe máy" ở vị trí 56–70 (nếu sau 26/12 vẫn vậy → đưa vào "Việc cần quyết định"); /xe/vision vị trí ~9 chưa có nhấp (sửa title/meta sau 26/12).
+- Tăng trưởng: cập nhật bài `tra-gop-0-phan-tram-co-that-khong` (ghi `seo/thu-nghiem.md`).
+- Chiều nay /dang-bai: ưu tiên #7 (phạt nguội xe máy) như đã chọn. Sáng mai: #6 (A1 hay A, chỉ khi có văn bản luật) hoặc #3 (biển số 5 số, chỉ khi có nguồn văn bản).
 
 ### 2026-12-16 (thứ Tư, ngày thường)
 - Sức khỏe: `npm test` 258/258, build 737 trang đạt. /seo-ky-thuat NHANH: P0 0, P1 0.
