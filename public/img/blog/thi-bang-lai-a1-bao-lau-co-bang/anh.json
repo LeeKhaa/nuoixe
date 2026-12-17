@@ -1,0 +1,74 @@
+{
+  "hash": "c235c972e102",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:person holding smartphone looking at screen outdoors:1:",
+      "nguon": "pexels",
+      "query": "person holding smartphone looking at screen outdoors",
+      "chon": 1,
+      "chosen": "pexels:4910124",
+      "ungVien": [
+        "pexels:4910124",
+        "pexels:4910129",
+        "pexels:18530602",
+        "pexels:6831047",
+        "pexels:5356718",
+        "pexels:17733323",
+        "pexels:3639946",
+        "pexels:242427",
+        "pixabay:410324",
+        "pixabay:410311",
+        "pixabay:1281632",
+        "pixabay:1851218"
+      ],
+      "moTa": "Close-up of a person using a smartphone outdoors, focusing on modern technology.",
+      "credit": "Ảnh: Ketut Subiyanto · Pexels",
+      "artist": "Ketut Subiyanto",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/person-in-pink-jacket-looking-at-a-smartphone-4910124/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:motorcycle riding test course cones:1:",
+      "nguon": "pexels",
+      "query": "motorcycle riding test course cones",
+      "chon": 1,
+      "chosen": "pexels:30546119",
+      "ungVien": [
+        "pexels:30546119",
+        "pexels:34888554",
+        "pexels:27650723",
+        "pexels:35986122",
+        "pexels:13679788",
+        "pexels:25329297",
+        "pexels:39416497",
+        "pexels:25329299",
+        "pixabay:6128573",
+        "pixabay:6517476",
+        "pixabay:5065426",
+        "pixabay:163340"
+      ],
+      "moTa": "A motorcyclist navigating a traffic cone course in an urban setting, enhancing skills.",
+      "credit": "Ảnh: cnrdmroglu · Pexels",
+      "artist": "cnrdmroglu",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/motorcyclist-practicing-on-urban-roadway-course-30546119/"
+    }
+  ]
+}
