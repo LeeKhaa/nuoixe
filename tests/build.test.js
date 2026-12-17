@@ -413,7 +413,7 @@ test('trang giá xăng, xe điện, phí sang tên: kết quả dựng sẵn, c�
   assert.match(gx, /id="gx-lit"/);
   assert.match(gx, /<th scope="row">20\.000\sđ<\/th><td class="is-num">[\d,]+<\/td>/);
   assert.match(gx, /id="gx-tank"/);
-  assert.match(gx, /<a href="\/xe\/vision">Honda Vision<\/a><\/th><td class="is-num">4,8<\/td><td class="is-num">~[\d.]+\s?đ</);
+  assert.match(gx, /<a href="\/xe\/vision">Honda Vision<\/a><\/th><td class="is-num">4,8<\/td><td class="is-num">khoảng [\d.]+\s?đ</);
   const xd = read('/xe-dien-hay-xe-xang/index.html');
   assert.match(xd, /data-r="save"[^>]*>[\d.]+\sđ</);
   assert.match(xd, /yamaha-motor\.com\.vn\/xe\/neos/);

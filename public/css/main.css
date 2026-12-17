@@ -1424,3 +1424,22 @@ a.bn-thumb { text-decoration: none; }
 .tk-rank { width: auto; height: auto; border-radius: 0; background: transparent; color: var(--muted); font-weight: 600; }
 .chip { border-radius: var(--radius-sm); }
 .tk-car.is-top .tk-rank { background: transparent; color: var(--ink); font-weight: 700; }
+/* Tra cứu: nhãn trong bảng thành chữ thường (không tô nền), dòng/cột đang chọn chỉ nền xám nhạt */
+.mp-pts .badge, .mp-extra .badge { min-height: 0; padding: 0; background: transparent; font-weight: 600; }
+.mp-pts .badge--warning, .mp-extra .badge--neutral { color: var(--ink); }
+.mp-extra .badge--danger { color: var(--danger); }
+.mp-extra .badge + .badge { margin-left: var(--space-2); }
+.mp-tag, .mp-tag--soon { margin-left: 6px; padding: 0; border: 0; border-radius: 0; background: transparent; color: var(--muted); font-weight: 500; }
+.mp-veh { border-radius: var(--radius-sm); }
+.mp-veh a { border-radius: 4px; }
+.table tr.is-selected { background: var(--surface); }
+.table tr.is-selected > * { font-weight: 600; }
+.cp-table .is-best { background: var(--surface); }
+.cp-table .is-best .cp-tag, .cp-tag { color: var(--ink); }
+.tg-tab__best { background: var(--surface); color: var(--ink); }
+.bn-cta { border-color: var(--line-strong); background: transparent; }
+.bn-cta small { color: var(--muted); }
+.xe-page { max-width: calc(var(--container-page) + 2 * var(--gutter)); padding-block: var(--space-7) var(--space-9); }
+.btn--ghost { color: var(--ink); text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 3px; }
+.btn--ghost:hover { background: transparent; color: var(--primary); text-decoration-color: currentColor; }
+.xe-page__title h1 { font-size: 32px; line-height: 40px; }
