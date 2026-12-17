@@ -1,6 +1,6 @@
 <div class="container tool-page">
   <div class="tool-page__head">
-    <h1 class="visually-hidden">So sánh 2 xe máy</h1>
+    <h1 class="t-h2">So sánh 2 xe máy</h1>
   </div>
 
   <form id="sosanh" class="ss-form" novalidate>
@@ -55,7 +55,7 @@
       <details class="tk-note"><summary>Nguồn</summary><p>{{#result.sources}}<span data-r="src">{{name}}: <a href="{{url}}" rel="noopener" target="_blank">{{label}}</a>, tra {{date}}{{#note}} ({{note}}){{/note}}.</span> {{/result.sources}}</p><ul>{{#feeRules}}<li>{{label}}: <a href="{{url}}" rel="noopener" target="_blank">{{src}}</a>, tra {{date}}.</li>{{/feeRules}}</ul></details>
     </div>
     <div class="btn-row">
-      <a class="btn btn--primary" href="{{result.costLink}}" data-r="cost-link">Tính thêm gửi xe, nhớt, bảo dưỡng →</a>
+      <a class="btn btn--primary" href="{{result.costLink}}" data-r="cost-link">Tính thêm gửi xe, nhớt, bảo dưỡng</a>
       <button class="btn btn--secondary" type="button" id="chia-se">Chép link so sánh</button>
     </div>
     <p class="t-small muted" id="chia-se-tb" role="status"></p>

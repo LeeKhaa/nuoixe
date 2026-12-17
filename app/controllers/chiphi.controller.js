@@ -70,7 +70,6 @@ export function chiPhi() {
         current: '/chi-phi-nuoi-xe',
         crumbs: [{ name: 'Chi phí nuôi xe', path: '/chi-phi-nuoi-xe' }],
       }),
-      pgFrame: true,
       fuelExample: xang.example, fuelNote: fuelNote(),
       maxCars: MAX_CARS,
       brands: [...new Set(cars.map((m) => m.brand))],
