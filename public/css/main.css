@@ -909,6 +909,7 @@ button.gx-opt:hover { border-color: var(--line-strong); background: var(--surfac
 .gx-tag { white-space: nowrap; }
 .gx-ans summary { cursor: pointer; color: var(--muted); font-size: 15px; }
 .gx-ans p, .gx-answer { margin: var(--space-2) 0 0; font-size: 15px; }
+.gx-ans .gx-more { font-weight: 600; }
 .gx-pn { display: flex; justify-content: space-between; gap: var(--space-3); }
 /* Màn thi */
 .gx-intro:not([hidden]) { max-width: 760px; display: flex; flex-direction: column; gap: var(--space-4); }

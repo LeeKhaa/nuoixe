@@ -4,7 +4,7 @@
     {{#img}}<img class="gx-img" src="{{src}}" width="{{w}}" height="{{h}}" loading="lazy" decoding="async" alt="Hình minh họa câu {{id}}">{{/img}}
     <div class="gx-col">
       <ol class="gx-opts">{{#opts}}<li><button class="gx-opt{{#right}} is-right{{/right}}" type="button" data-v="{{n}}"><kbd>{{n}}</kbd><span>{{text}}</span></button></li>{{/opts}}</ol>
-      <details class="gx-ans"><summary>Xem đáp án</summary><p>Đáp án đúng: <b>{{ans}}. {{ansText}}</b></p></details>
+      <details class="gx-ans"><summary>Xem đáp án</summary><p>Đáp án đúng: <b>{{ans}}. {{ansText}}</b></p><p><a class="gx-more" href="{{href}}">Giải thích chi tiết câu {{id}} →</a></p></details>
     </div>
   </div>
 </article>
