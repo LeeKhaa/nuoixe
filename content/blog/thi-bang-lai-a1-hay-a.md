@@ -14,7 +14,7 @@ anh:
     chu_thich: "Phần lớn xe phổ thông trên phố như Vision, Lead, Wave chỉ cần bằng A1"
   - pexels: "35426814"
     alt: "Thanh niên ngồi trên xe côn tay thể thao"
-    chu_thich: "Ảnh minh họa; xe côn tay thể thao trên 125 cc phải có bằng A"
+    chu_thich: "Ảnh minh họa chụp ở nước ngoài; xe côn tay Yamaha R15 có dung tích trên 125 cc nên phải có bằng A"
 summary: "Theo Luật Trật tự, an toàn giao thông đường bộ 2024, bằng A1 cấp từ 1/1/2025 chỉ lái được xe mô tô hai bánh đến 125 cc (xe điện đến 11 kW); xe trên mức đó như Air Blade 160, Vario 160, SH160i, NMAX, Exciter 155 phải có bằng A. Bằng A1 cấp trước 2025 vẫn lái được xe dưới {{sl.gplx-a1-cu-cc}} và không bắt buộc đổi."
 faq:
   - q: "Bằng A1 mới có chạy được Air Blade 160, SH160i không?"
