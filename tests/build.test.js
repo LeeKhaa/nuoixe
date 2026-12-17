@@ -819,16 +819,18 @@ test('thi bằng lái khi mất mạng: sw.js liệt kê trang thi + CSS/JS/font
 test('trang chọn hạng bằng /thi-bang-lai: 5 nhóm, 15 hạng, số liệu khớp quy định, link thi thử đúng hạng', async () => {
   const html = read('/thi-bang-lai/index.html');
   const { allHangs } = await import('../app/controllers/gplx.controller.js');
-  assert.match(html, /<h1>Thi thử bằng lái xe<\/h1>/);
+  assert.match(html, /<h1 class="pg-h1">Thi thử bằng lái xe<\/h1>/);
   assert.match(html, /class="site-nav__link" href="\/thi-bang-lai"[^>]*aria-current="page"/);
   const groups = [...html.matchAll(/<h2 id="tb-[^"]+">([^<]+)<\/h2>/g)].map((m) => m[1]);
   assert.deepEqual(groups, ['Xe máy, mô tô', 'Ô tô con', 'Xe tải', 'Xe khách', 'Kéo rơ moóc']);
-  const badges = [...html.matchAll(/<span class="tb-badge">([^<]+)<\/span>/g)].map((m) => m[1]);
+  const badges = [...html.matchAll(/<th scope="row" class="tb-h">([^<]+)<\/th>/g)].map((m) => m[1]);
   assert.deepEqual(badges, ['A1', 'A', 'B1', 'B', 'C1', 'C', 'D1', 'D2', 'D', 'BE', 'C1E', 'CE', 'D1E', 'D2E', 'DE']);
   for (const r of allHangs().flatMap((g) => g.rows)) {
-    const card = html.slice(html.indexOf(`href="${r.href}"`), html.indexOf(`href="${r.href}"`) + 900);
-    assert.ok(card.includes(`<b>${r.count}</b> câu · <b>${r.minutes}</b> phút`), `hạng ${r.h}: số câu, phút`);
-    assert.ok(card.includes(`đạt từ <b>${r.pass}/${r.count}</b>`), `hạng ${r.h}: điểm đạt`);
+    const i = html.indexOf(`<th scope="row" class="tb-h">${r.h}</th>`);
+    const row = html.slice(i, html.indexOf('</tr>', i)).replace(/\s+/g, ' ');
+    assert.ok(row.includes(`<td class="is-num">${r.count}</td> <td class="is-num">${r.minutes} phút</td>`), `hạng ${r.h}: số câu, phút`);
+    assert.ok(row.includes(`<td class="is-num">${r.pass}/${r.count}</td>`), `hạng ${r.h}: điểm đạt`);
+    assert.ok(row.includes(`href="${r.href}"`), `hạng ${r.h}: link thi thử`);
   }
   // Mọi trang thi bằng lái có breadcrumb về /thi-bang-lai
   for (const p of ['/thi-bang-lai-xe-may', '/thi-bang-lai-mo-to-b1', '/thi-bang-lai-o-to/thi-thu', '/le-phi-thi-bang-lai']) {

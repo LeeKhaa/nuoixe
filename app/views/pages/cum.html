@@ -1,38 +1,38 @@
-<div class="container cm">
-  <header class="cm-head">
-    <h1 class="t-h1 cm-h1">{{hub.h1}}</h1>
-    <p class="cm-lead">{{hub.lead}}</p>
-    <p class="cm-meta">Cập nhật {{updated}} · {{posts.length}} bài viết · {{tools.length}} công cụ</p>
-  </header>
+<div class="container pg cm">
+  <h1 class="pg-h1">{{hub.h1}}</h1>
+  <div class="pg-grid">
+    <div class="cm-main">
+      {{#intro}}<div class="post__body cm-guide cm-intro">{{{intro}}}</div>{{/intro}}
+      {{#hoi.length}}<section class="cm-sec" aria-labelledby="cm-hoi">
+        <h2 id="cm-hoi">Trả lời nhanh</h2>
+        <dl class="cm-qa">{{#hoi}}<div><dt>{{q}}</dt><dd>{{a}} <a href="{{link}}">Đọc thêm</a></dd></div>{{/hoi}}</dl>
+      </section>{{/hoi.length}}
 
-  {{#hoi.length}}<section class="cm-sec" aria-labelledby="cm-hoi">
-    <h2 id="cm-hoi">Trả lời nhanh</h2>
-    <dl class="cm-qa">{{#hoi}}<div><dt>{{q}}</dt><dd><p>{{a}}</p><a href="{{link}}">Xem chi tiết</a></dd></div>{{/hoi}}</dl>
-  </section>{{/hoi.length}}
+      <article class="post__body cm-guide">{{{html}}}</article>
 
-  <section class="cm-sec" aria-labelledby="cm-tools">
-    <h2 id="cm-tools">Công cụ tính</h2>
-    <nav class="bl-card cm-tools" aria-labelledby="cm-tools">{{#tools}}<a href="{{href}}">{{{icons.calc}}}<span><b>{{title}}</b><small>{{desc}}</small></span>{{{icons.arrow}}}</a>{{/tools}}</nav>
-  </section>
-
-  <div class="cm-body">
-    <article class="post__body cm-guide">{{{html}}}</article>
-    {{#toc.length}}<aside class="bl-rail cm-rail"><details class="bl-coll" open><summary class="bl-lbl">Trong trang</summary><nav class="bl-toc" aria-label="Mục lục">{{#toc}}<a href="#{{id}}">{{title}}</a>{{/toc}}{{#posts.length}}<a href="#cm-posts">Tất cả bài viết</a>{{/posts.length}}</nav></details></aside>{{/toc.length}}
+      <div class="cm-cols">
+        {{#posts.length}}<section aria-labelledby="cm-posts">
+          <h2 id="cm-posts">Bài viết ({{posts.length}})</h2>
+          <ul class="pg-list">{{#posts}}<li><a href="{{href}}">{{title}}</a><small>{{dateText}}</small></li>{{/posts}}</ul>
+          <p class="pg-src"><a href="/blog">Mọi bài trên blog</a></p>
+        </section>{{/posts.length}}
+        {{#related.length}}<section aria-labelledby="cm-rel">
+          <h2 id="cm-rel">Trang liên quan</h2>
+          <ul class="pg-list">{{#related}}<li><a href="{{href}}">{{title}}</a><small>{{desc}}</small></li>{{/related}}</ul>
+        </section>{{/related.length}}
+      </div>
+    </div>
+    <aside class="pg-aside cm-aside">
+      {{#toc.length}}<nav class="cm-toc" aria-labelledby="cm-toc-h"><h2 id="cm-toc-h">Trong trang</h2>{{#hoi.length}}<a href="#cm-hoi">Trả lời nhanh</a>{{/hoi.length}}{{#toc}}<a href="#{{id}}">{{title}}</a>{{/toc}}{{#posts.length}}<a href="#cm-posts">Bài viết</a>{{/posts.length}}</nav>{{/toc.length}}
+      <section aria-labelledby="cm-tools">
+        <h2 id="cm-tools">Công cụ tính</h2>
+        <ul class="pg-list">{{#tools}}<li><a href="{{href}}">{{title}}</a><small>{{desc}}</small></li>{{/tools}}</ul>
+      </section>
+    </aside>
   </div>
 
-  {{#posts.length}}<section class="rp cm-sec" aria-labelledby="cm-posts">
-    <div class="rp__h"><h2 id="cm-posts">Tất cả bài viết ({{posts.length}})</h2><a href="/blog">Mọi bài trên blog</a></div>
-    <div class="rp__list">{{#posts}}{{> partials/post-card}}{{/posts}}</div>
-  </section>{{/posts.length}}
-
-  {{#related.length}}<section class="cm-sec" aria-labelledby="cm-rel">
-    <h2 id="cm-rel">Trang liên quan</h2>
-    <nav class="bl-card cm-tools" aria-labelledby="cm-rel">{{#related}}<a href="{{href}}">{{{icons.doc}}}<span><b>{{title}}</b><small>{{desc}}</small></span>{{{icons.arrow}}}</a>{{/related}}</nav>
-  </section>{{/related.length}}
-
-  <section class="cm-sec" aria-labelledby="cm-other">
-    <h2 id="cm-other">Cẩm nang khác</h2>
-    <div class="cm-other">{{#others}}<a href="{{href}}">{{{icon}}}<b>{{label}}</b><span>{{lead}}</span></a>{{/others}}</div>
+  <section class="cm-other" aria-labelledby="cm-other">
+    <h2 id="cm-other" class="visually-hidden">Cẩm nang khác</h2>
+    {{#others}}<div><h3><a href="{{href}}">{{label}}</a></h3><p>{{lead}}</p></div>{{/others}}
   </section>
 </div>
-

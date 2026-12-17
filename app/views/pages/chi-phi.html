@@ -1,25 +1,24 @@
-<div class="container tool-page cp">
-  <div class="tool-page__head">
-    <h1 class="visually-hidden">Tính chi phí nuôi xe máy mỗi tháng</h1>
-  </div>
+<div class="container pg cp">
+  <h1 class="pg-h1">Tính chi phí nuôi xe máy mỗi tháng</h1>
 
   <form id="chiphi" class="cp-form" novalidate>
-    <section class="cp-sec" aria-labelledby="cp-1">
-      <h2 class="t-h3 cp-sec__title" id="cp-1"><span class="cp-num" aria-hidden="true">1</span>Cách bạn đi và chi phí chung <span class="cp-sub">áp dụng cho mọi xe</span></h2>
-      <p class="cp-label">Quãng đường</p>
+    <section class="cp-sec cp-in" aria-labelledby="cp-1">
+      <h2 class="cp-sec__title" id="cp-1">Quãng đường, giá xăng</h2>
       <div class="cp-grid">
         {{#fieldsDi}}{{> partials/field}}{{/fieldsDi}}
       </div>
       <details class="cp-more" open data-mobile-collapse>
-        <summary class="cp-label">Chi phí khác <span>(không bắt buộc, để trống là 0)</span></summary>
+        <summary class="cp-sec__title">Chi phí khác <span class="cp-sub">không bắt buộc, để trống là 0</span></summary>
         <div class="cp-grid">
           {{#fieldsKhac}}{{> partials/field}}{{/fieldsKhac}}
         </div>
       </details>
     </section>
 
-    <section class="cp-sec" aria-labelledby="cp-2">
-      <h2 class="t-h3 cp-sec__title" id="cp-2"><span class="cp-num" aria-hidden="true">2</span>Chọn xe để so <span class="cp-sub" data-r="count">tối đa {{maxCars}} xe · đã chọn 1</span></h2>
+    <div class="cp-out">
+      <h2 class="cp-sec__title cp-res-h" id="cp-3">Chi phí mỗi tháng <span class="cp-sub" data-r="km">{{km}} km/tháng</span></h2>
+    <section class="cp-sec cp-pick-sec" aria-labelledby="cp-2">
+      <h3 class="cp-sub-h" id="cp-2">Xe đang so <span class="cp-sub" data-r="count">tối đa {{maxCars}} xe · đã chọn 1</span></h3>
       <div class="cp-cars" id="cp-cars">
         {{#car}}<div class="cp-car" data-slug="{{slug}}">
           <div class="cp-car__head"><b class="cp-car__name">{{name}}</b><button class="cp-car__x" type="button" aria-label="Bỏ {{name}}" disabled>×</button></div>
@@ -39,7 +38,6 @@
     </section>
 
     <section class="cp-sec" id="ket-qua" aria-labelledby="cp-3">
-      <h2 class="t-h3 cp-sec__title" id="cp-3"><span class="cp-num" aria-hidden="true">3</span>Chi phí mỗi tháng <span class="cp-sub" data-r="km">{{km}} km/tháng</span></h2>
       <p class="cp-error" data-r="error" role="status" hidden>Sửa các ô đang báo lỗi để xem đủ kết quả.</p>
       <div class="table-wrap" aria-live="polite">
         <table class="table cp-table" id="cp-table">
@@ -55,14 +53,15 @@
       <div class="btn-row">
         <button class="btn btn--secondary" type="button" id="chia-se">Chép link kết quả</button>
         <button class="btn btn--ghost" type="button" id="dat-lai">Đặt lại</button>
-        <a class="btn btn--ghost" href="/so-sanh-xe" id="ss-link">So thông số, giá lăn bánh →</a>
+        <a class="btn btn--ghost" href="/so-sanh-xe" id="ss-link">So thông số, giá lăn bánh</a>
       </div>
       <p class="t-small muted" id="chia-se-tb" role="status"></p>
     </section>
+    </div>
   </form>
 
-  <section class="section tool-page__faq">
-    <h2 class="t-h2">Câu hỏi thường gặp</h2>
+  <section class="cp-faq" aria-labelledby="cp-faq-h">
+    <h2 id="cp-faq-h">Câu hỏi thường gặp</h2>
     <div class="accordion">
       {{#faq}}<details class="accordion__item"><summary>{{q}}</summary><div class="accordion__body"><p>{{a}}</p></div></details>{{/faq}}
     </div>

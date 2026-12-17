@@ -80,7 +80,7 @@ export function hubNumbers() {
 }
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-const table = (head, rows, numCols = []) => `<div class="table-wrap"><table class="table"><thead><tr>${head.map((h, i) => `<th${numCols.includes(i) ? ' class="is-num"' : ''}>${h}</th>`).join('')}</tr></thead><tbody>${rows.map((r) => `<tr>${r.map((c, i) => `<td${numCols.includes(i) ? ' class="is-num"' : ''}>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+const table = (head, rows, numCols = []) => `<div class="table-wrap"><table class="dt"><thead><tr>${head.map((h, i) => `<th${numCols.includes(i) ? ' class="is-num"' : ''}>${h}</th>`).join('')}</tr></thead><tbody>${rows.map((r) => `<tr>${r.map((c, i) => `<td${numCols.includes(i) ? ' class="is-num"' : ''}>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 const carLink = (m) => `<a href="/xe/${m.slug}">${esc(m.fullName)}</a>`;
 
 // Bảng dữ liệu chèn vào nội dung bằng dòng [[tên]]
@@ -99,10 +99,20 @@ const BLOCKS = {
   'ngan-sach': () => {
     const cars = xe.withPage().filter((m) => m.status === 'dang-ban');
     const bands = [[0, 25e6, 'Dưới 25 triệu'], [25e6, 35e6, '25–35 triệu'], [35e6, 50e6, '35–50 triệu'], [50e6, 70e6, '50–70 triệu'], [70e6, Infinity, 'Trên 70 triệu']];
-    return table(['Giá đề xuất', 'Mẫu xe (giá thấp nhất, ăn xăng)'], bands.map(([lo, hi, label]) => {
+    const COLS = '<colgroup><col><col class="dt-c1"><col class="dt-c2"></colgroup>';
+    const group = ([lo, hi, label]) => {
       const list = cars.filter((m) => m.price.min >= lo && m.price.min < hi).sort((a, b) => a.price.min - b.price.min);
-      return [`<b>${label}</b>`, list.length ? list.map((m) => `${carLink(m)} <small>${formatVND(m.price.min)} · ${formatSo(m.fuel.l100, 2)} L/100 km</small>`).join('<br>') : '–'];
-    }).filter((r) => r[1] !== '–'));
+      if (!list.length) return { n: 0, html: '' };
+      return { n: list.length, html: `<tbody><tr class="dt-grp"><th scope="colgroup" colspan="3">${label}</th></tr>${list.map((m) => `<tr><th scope="row">${carLink(m)}</th><td class="is-num">${formatVND(m.price.min)}</td><td class="is-num">${formatSo(m.fuel.l100, 2)}</td></tr>`).join('')}</tbody>` };
+    };
+    const head = '<thead><tr><th scope="col">Mẫu xe</th><th scope="col" class="is-num">Giá đề xuất từ</th><th scope="col" class="is-num">L/100 km</th></tr></thead>';
+    // Xe trên 50 triệu gập lại cho bảng ngắn; mở ra vẫn chia 50–70 triệu và trên 70 triệu
+    const low = bands.filter((b) => b[1] <= 50e6).map(group);
+    const high = bands.filter((b) => b[0] >= 50e6).map(group);
+    const nHigh = high.reduce((s, g) => s + g.n, 0);
+    const tbl = (body, h = head) => `<div class="table-wrap"><table class="dt dt--fixed">${COLS}${h}${body}</table></div>`;
+    return tbl(low.map((g) => g.html).join(''))
+      + (nHigh ? `<details class="dt-more"><summary>Trên 50 triệu <span>${nHigh} mẫu</span></summary>${tbl(high.map((g) => g.html).join(''))}</details>` : '');
   },
   // Tiền xăng mỗi tháng của xe phổ biến
   'tien-xang': () => {
@@ -133,6 +143,12 @@ function placeBlocks(html) {
     if (!BLOCKS[k]) throw new Error(`content/cum: không có bảng [[${k}]]. Có: ${Object.keys(BLOCKS).join(', ')}`);
     return BLOCKS[k]();
   });
+}
+
+// Đoạn mở đầu (trước mục h2 đầu tiên) đứng trên phần Trả lời nhanh
+function splitIntro(html) {
+  const i = html.indexOf('<h2');
+  return i > 0 ? { intro: html.slice(0, i), html: html.slice(i) } : { intro: '', html };
 }
 
 export function hub(slug) {
@@ -166,7 +182,7 @@ export function hub(slug) {
       ...meta({ title: f(h.title), description, path: h.path, current: h.path, crumbs: [{ name: h.short, path: h.path }], ld }),
       icons: ICONS,
       hub: { h1: f(h.h1), lead: f(h.lead), short: h.short, icon: hubIcon(slug) },
-      hoi, tools, related, posts, html: placeBlocks(html), toc,
+      hoi, tools, related, posts, ...splitIntro(placeBlocks(html)), toc,
       others: cum.all().filter((x) => x.slug !== slug).map((x) => ({ href: x.path, label: x.h1 || x.short, lead: x.lead, icon: hubIcon(x.slug) })),
       updated: formatDate([xe.updated(), ...posts.map((p) => p.date.slice(0, 10))].sort().at(-1)),
     },

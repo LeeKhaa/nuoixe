@@ -1,34 +1,34 @@
-<section class="tb-hero">
-  <div class="container tb-hero__in">
-    <h1>Thi thử bằng lái xe</h1>
-  </div>
-</section>
-<div class="container">
-  {{#groups}}
-  <section class="tb-grp" id="{{id}}" aria-labelledby="tb-{{id}}">
-    <div class="tb-grp__h">
-      <svg class="tb-grp__i" width="44" height="32" viewBox="0 0 44 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{{{icon}}}</svg>
-      <h2 id="tb-{{id}}">{{name}}</h2>
-      <small>Hạng {{list}}</small>
+<div class="container pg tb">
+  <h1 class="pg-h1">Thi thử bằng lái xe</h1>
+  <div class="pg-grid">
+    <div>
+      <div class="table-wrap">
+        <table class="dt tb-t">
+          <thead><tr><th scope="col">Hạng</th><th scope="col">Loại xe</th><th scope="col" class="is-num">Số câu</th><th scope="col" class="is-num">Thời gian</th><th scope="col" class="is-num">Đạt từ</th><th scope="col"><span class="visually-hidden">Thi thử, ôn tập</span></th></tr></thead>
+          {{#groups}}<tbody id="{{id}}">
+            <tr class="dt-grp"><th scope="colgroup" colspan="6"><h2 id="tb-{{id}}">{{name}}</h2></th></tr>
+            {{#cards}}<tr>
+              <th scope="row" class="tb-h">{{h}}</th>
+              <td>{{desc}}</td>
+              <td class="is-num">{{count}}</td>
+              <td class="is-num">{{minutes}} phút</td>
+              <td class="is-num">{{pass}}/{{count}}</td>
+              <td class="tb-act"><a class="btn btn--line" href="{{href}}" aria-label="Thi thử hạng {{h}}">Thi thử</a><a href="{{study}}" aria-label="Ôn tập hạng {{h}}">Ôn tập</a></td>
+            </tr>{{/cards}}
+          </tbody>{{/groups}}
+        </table>
+      </div>
+      <p class="pg-src">Loại xe từng hạng theo Điều 57 Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15. Số chỗ không kể chỗ người lái, khối lượng là khối lượng toàn bộ theo thiết kế.</p>
     </div>
-    <ul class="tb-grid">
-      {{#cards}}
-      <li class="tb-card">
-        <a class="tb-card__main" href="{{href}}" aria-label="Thi thử bằng lái hạng {{h}}">
-          <span class="tb-badge">{{h}}</span>
-          <span class="tb-card__b"><span class="tb-card__d">{{desc}}</span><span class="tb-mini"><b>{{count}}</b> câu · <b>{{minutes}}</b> phút<span class="tb-sep"> · </span><span class="tb-pass">đạt từ <b>{{pass}}/{{count}}</b></span></span></span>
-          <svg class="tb-chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m8 5 5 5-5 5"/></svg>
-        </a>
-        <div class="tb-card__f"><a class="btn btn--primary btn--sm" href="{{href}}" tabindex="-1" aria-hidden="true">Thi thử</a><a class="btn btn--secondary btn--sm" href="{{study}}">Ôn tập</a></div>
-      </li>
-      {{/cards}}
-    </ul>
-  </section>
-  {{/groups}}
-  <div class="tb-note">
-    <div><b>Câu điểm liệt</b>Mỗi đề có 1 câu điểm liệt. Trả lời sai câu này là trượt dù đủ điểm.</div>
-    {{#next}}<div><b>Từ {{next}}</b>Đề thi đổi theo Thông tư 108/2025/TT-BCA. Web sẽ cập nhật khi có số liệu đã đối chiếu.</div>{{/next}}
-    <div><b>Thi khi không có mạng</b>Mở trang thi thử, bấm "Lưu vào máy" để thi được cả khi mất mạng.</div>
+    <aside class="pg-aside tb-notes" aria-label="Lưu ý khi thi">
+      <h2>Câu điểm liệt</h2>
+      <p>Mỗi đề có 1 câu điểm liệt. Trả lời sai câu này là trượt dù đủ điểm.</p>
+      {{#next}}<h2>Từ {{next}}</h2>
+      <p>Đề thi đổi theo Thông tư 108/2025/TT-BCA. Web sẽ cập nhật khi có số liệu đã đối chiếu.</p>{{/next}}
+      <h2>Thi khi không có mạng</h2>
+      <p>Mở trang thi thử, bấm "Lưu vào máy" để thi được cả khi mất mạng.</p>
+      <h2>Xem thêm</h2>
+      <ul class="pg-list"><li><a href="/le-phi-thi-bang-lai">Lệ phí thi bằng lái</a></li><li><a href="/thi-bang-lai-xe-may">Thi bằng lái xe máy</a></li><li><a href="/thi-bang-lai-o-to">Thi bằng lái ô tô</a></li></ul>
+    </aside>
   </div>
-  <p class="tb-src">Loại xe từng hạng theo Điều 57 Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15. Số chỗ không kể chỗ người lái, khối lượng là khối lượng toàn bộ theo thiết kế.</p>
 </div>

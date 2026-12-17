@@ -345,13 +345,6 @@ export function lePhi() {
 // Trang chọn hạng bằng /thi-bang-lai: các hạng chia theo nhóm xe, mỗi hạng có số câu, phút, điểm đạt và link thi thử.
 // Loại xe từng hạng được lái: tóm tắt khoản 1 Điều 57 Luật Trật tự, an toàn giao thông đường bộ 36/2024/QH15
 // (đã đối chiếu nguyên văn). Số chỗ không kể chỗ người lái; khối lượng là khối lượng toàn bộ theo thiết kế.
-const ICON = {
-  moto: '<circle cx="9" cy="23" r="6"/><circle cx="35" cy="23" r="6"/><path d="M9 23h10l6-9h6l4 9M25 14l-3-6h-5M31 14l2-5h4"/>',
-  car: '<path d="M4 22v-5l5-2 5-6h14l6 6 6 2v5h-4M14 22h16M4 22h4"/><circle cx="11" cy="23" r="3.5"/><circle cx="33" cy="23" r="3.5"/>',
-  tai: '<path d="M3 23V7h24v16M27 12h7l6 6v5h-3M3 23h3M14 23h16"/><circle cx="10" cy="23" r="3.5"/><circle cx="33" cy="23" r="3.5"/>',
-  khach: '<path d="M3 23V8a2 2 0 0 1 2-2h32l4 7v10h-3M3 23h4M15 23h14M3 13h37M10 6v7M18 6v7M26 6v7"/><circle cx="11" cy="23" r="3.5"/><circle cx="33" cy="23" r="3.5"/>',
-  mooc: '<path d="M2 22v-5l3-1 3-5h7l3 5v6M18 19h4M22 10h20v12H22zM2 22h2"/><circle cx="7" cy="23" r="3"/><circle cx="29" cy="23" r="3"/><circle cx="36" cy="23" r="3"/>',
-};
 const LOAI = {
   A1: 'Mô tô hai bánh đến 125 cm³ hoặc động cơ điện đến 11 kW', A: 'Mô tô hai bánh trên 125 cm³ hoặc động cơ điện trên 11 kW', B1: 'Mô tô ba bánh',
   B: 'Ô tô chở người đến 8 chỗ (không kể lái xe), ô tô tải đến 3.500 kg', C1: 'Ô tô tải trên 3.500 kg đến 7.500 kg', C: 'Ô tô tải trên 7.500 kg',
@@ -360,11 +353,11 @@ const LOAI = {
   D1E: 'Xe hạng D1 kéo rơ moóc trên 750 kg', D2E: 'Xe hạng D2 kéo rơ moóc trên 750 kg', DE: 'Xe hạng D kéo rơ moóc trên 750 kg, ô tô chở khách nối toa',
 };
 const NHOM = [
-  { id: 'xe-may', name: 'Xe máy, mô tô', icon: 'moto', hangs: ['A1', 'A', 'B1'] },
-  { id: 'o-to-con', name: 'Ô tô con', icon: 'car', hangs: ['B'] },
-  { id: 'xe-tai', name: 'Xe tải', icon: 'tai', hangs: ['C1', 'C'] },
-  { id: 'xe-khach', name: 'Xe khách', icon: 'khach', hangs: ['D1', 'D2', 'D'] },
-  { id: 'keo-ro-mooc', name: 'Kéo rơ moóc', icon: 'mooc', hangs: ['BE', 'C1E', 'CE', 'D1E', 'D2E', 'DE'] },
+  { id: 'xe-may', name: 'Xe máy, mô tô', hangs: ['A1', 'A', 'B1'] },
+  { id: 'o-to-con', name: 'Ô tô con', hangs: ['B'] },
+  { id: 'xe-tai', name: 'Xe tải', hangs: ['C1', 'C'] },
+  { id: 'xe-khach', name: 'Xe khách', hangs: ['D1', 'D2', 'D'] },
+  { id: 'keo-ro-mooc', name: 'Kéo rơ moóc', hangs: ['BE', 'C1E', 'CE', 'D1E', 'D2E', 'DE'] },
 ];
 export function chung() {
   const today = vnToday();
@@ -373,7 +366,7 @@ export function chung() {
     const { rule } = ruleFor(K.D.rules, today);
     for (const h of K.hangs) { const x = forHang(rule, h); info[h] = { h, count: x.count, minutes: x.minutes, pass: x.pass[h], desc: LOAI[h], href: `${K.base}/thi-thu?hang=${h}`, study: K.base }; }
   }
-  const groups = NHOM.map((g) => ({ ...g, icon: ICON[g.icon], list: g.hangs.join(', '), cards: g.hangs.map((h) => info[h]) }));
+  const groups = NHOM.map((g) => ({ ...g, list: g.hangs.join(', '), cards: g.hangs.map((h) => info[h]) }));
   const next = DB.rules.find((r) => r.from && r.from > today);
   return {
     view: 'pages/gplx-chung',
