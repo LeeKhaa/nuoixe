@@ -1252,6 +1252,84 @@
           "quote": "Trị giá trên 15.000.000 đồng đến 40.000.000 đồng"
         }
       ]
+    },
+    {
+      "key": "bh-vay-tu",
+      "value": 1,
+      "unit": "triệu đồng",
+      "note": "Phí bảo hiểm khoản vay mua xe máy trả góp, mức thấp, với khoản vay khoảng 30–40 triệu (Home Credit, bài cập nhật 13/11/2026)",
+      "checked": "2026-12-17",
+      "sources": [
+        {
+          "url": "https://www.homecredit.vn/blog/chi-phi-an-can-biet-khi-tra-gop-xe-may-edu",
+          "quote": "Phí bảo hiểm thường dao động từ 1 triệu - 1,5 triệu đồng với khoản vay khoảng 30 - 40 triệu đồng."
+        }
+      ]
+    },
+    {
+      "key": "bh-vay-den",
+      "value": 1.5,
+      "unit": "triệu đồng",
+      "note": "Phí bảo hiểm khoản vay mua xe máy trả góp, mức cao, với khoản vay khoảng 30–40 triệu (Home Credit, bài cập nhật 13/11/2026)",
+      "checked": "2026-12-17",
+      "sources": [
+        {
+          "url": "https://www.homecredit.vn/blog/chi-phi-an-can-biet-khi-tra-gop-xe-may-edu",
+          "quote": "Phí bảo hiểm thường dao động từ 1 triệu - 1,5 triệu đồng với khoản vay khoảng 30 - 40 triệu đồng."
+        }
+      ]
+    },
+    {
+      "key": "bh-vay-khoan-tu",
+      "value": 30,
+      "unit": "triệu đồng",
+      "note": "Khoản vay mua xe máy (cận dưới) ứng với mức phí bảo hiểm 1–1,5 triệu (Home Credit, bài cập nhật 13/11/2026)",
+      "checked": "2026-12-17",
+      "sources": [
+        {
+          "url": "https://www.homecredit.vn/blog/chi-phi-an-can-biet-khi-tra-gop-xe-may-edu",
+          "quote": "Phí bảo hiểm thường dao động từ 1 triệu - 1,5 triệu đồng với khoản vay khoảng 30 - 40 triệu đồng."
+        }
+      ]
+    },
+    {
+      "key": "bh-vay-khoan-den",
+      "value": 40,
+      "unit": "triệu đồng",
+      "note": "Khoản vay mua xe máy (cận trên) ứng với mức phí bảo hiểm 1–1,5 triệu (Home Credit, bài cập nhật 13/11/2026)",
+      "checked": "2026-12-17",
+      "sources": [
+        {
+          "url": "https://www.homecredit.vn/blog/chi-phi-an-can-biet-khi-tra-gop-xe-may-edu",
+          "quote": "Phí bảo hiểm thường dao động từ 1 triệu - 1,5 triệu đồng với khoản vay khoảng 30 - 40 triệu đồng."
+        }
+      ]
+    },
+    {
+      "key": "gia-tra-gop-chenh-tu",
+      "value": 1,
+      "unit": "triệu đồng",
+      "note": "Giá xe khi mua trả góp có thể cao hơn giá trả thẳng tiền mặt, mức thấp (Home Credit, bài cập nhật 13/11/2026)",
+      "checked": "2026-12-17",
+      "sources": [
+        {
+          "url": "https://www.homecredit.vn/blog/chi-phi-an-can-biet-khi-tra-gop-xe-may-edu",
+          "quote": "giá xe có thể được đẩy lên cao hơn từ 1 - 3 triệu đồng so với khi bạn trả thẳng bằng tiền mặt."
+        }
+      ]
+    },
+    {
+      "key": "gia-tra-gop-chenh-den",
+      "value": 3,
+      "unit": "triệu đồng",
+      "note": "Giá xe khi mua trả góp có thể cao hơn giá trả thẳng tiền mặt, mức cao (Home Credit, bài cập nhật 13/11/2026)",
+      "checked": "2026-12-17",
+      "sources": [
+        {
+          "url": "https://www.homecredit.vn/blog/chi-phi-an-can-biet-khi-tra-gop-xe-may-edu",
+          "quote": "giá xe có thể được đẩy lên cao hơn từ 1 - 3 triệu đồng so với khi bạn trả thẳng bằng tiền mặt."
+        }
+      ]
     }
   ]
 }

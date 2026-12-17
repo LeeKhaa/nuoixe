@@ -13,6 +13,8 @@ faq:
     a: "Không. Ví dụ vay {{vay.so-vay}} trong 12 tháng, 0% và không phí: mỗi tháng trả {{0sach.tra-thang}}, tổng đúng bằng số vay."
   - q: "Bảo hiểm khoản vay có bắt buộc không?"
     a: "Tùy công ty tài chính và từng gói. Hãy hỏi rõ trước khi ký và xem có được bỏ không; nếu bắt buộc, coi nó là một phần chi phí vay."
+  - q: "Trả hết gói trả góp 0% trước hạn có mất phí không?"
+    a: "Tùy công ty tài chính. Home Credit ghi khoản vay 0% được tất toán sớm miễn phí, còn khoản vay có lãi trên 0% phải đóng thêm {{sl.hc-phi-tat-toan}} giá trị khoản vay. Hỏi rõ và xem điều khoản tất toán trong hợp đồng trước khi ký."
   - q: "Trả góp 0% có rẻ hơn vay lãi thường không?"
     a: "Thường là có, kể cả khi kèm phí. Trong ví dụ của bài, gói 0% có phí rẻ hơn vay 1,5%/tháng lãi giảm dần {{0.re-hon-giam}}. Nhưng phải tính đủ phí mới biết chắc."
   - q: "Giá xe khi mua trả góp 0% có cao hơn mua thẳng không?"
@@ -39,6 +41,14 @@ Không phải gói nào cũng có đủ các khoản dưới đây, nhưng đây
 - **Phí hồ sơ**: trả một lần khi làm hợp đồng.
 - **Giá xe trả góp cao hơn giá mua thẳng**: phần chênh này cũng là chi phí vay, chỉ là không gọi tên "lãi".
 - **Phí trả trước hạn**: muốn trả hết sớm có thể mất phí.
+
+### Mỗi khoản thường bao nhiêu?
+
+Công ty tài chính ít khi công bố một bảng phí chung cho gói 0%, nên con số dưới đây là mức họ tự nêu, dùng để biết mình đang được chào giá cao hay thấp:
+
+- **Bảo hiểm khoản vay**: Home Credit viết phí bảo hiểm thường từ **{{sl.bh-vay-tu}} đến {{sl.bh-vay-den}}** với khoản vay khoảng {{sl.bh-vay-khoan-tu}} đến {{sl.bh-vay-khoan-den}} (tra ngày {{sl.bh-vay-tu.ngay}}). Quy ra phần trăm là khoảng 2,5% đến 5% số vay. Ví dụ bên dưới dùng mức 5% để bạn thấy rõ tác động; được chào cao hơn mức này thì nên hỏi lại.
+- **Giá xe khi mua trả góp**: cũng theo Home Credit, giá xe có thể bị đẩy lên **{{sl.gia-tra-gop-chenh-tu}} đến {{sl.gia-tra-gop-chenh-den}}** so với trả thẳng bằng tiền mặt. Khoản chênh này không nằm trong hợp đồng vay nên rất dễ bị bỏ sót.
+- **Phí trả trước hạn**: Home Credit ghi khoản vay lãi 0% được tất toán sớm miễn phí, còn khoản vay có lãi trên 0% phải đóng thêm {{sl.hc-phi-tat-toan}} giá trị khoản vay. Công ty khác có thể tính khác, nên vẫn phải hỏi.
 
 ## Ví dụ: gói 0% có phí với {{ab160.ten}}
 
@@ -84,6 +94,18 @@ Nếu tiền trả mỗi tháng của gói 0% quá sức, kéo dài kỳ hạn �
 - Trễ hạn một kỳ thì phạt thế nào?
 
 Xin tất cả câu trả lời bằng giấy hoặc ghi trong hợp đồng, đừng chỉ nghe tư vấn miệng.
+
+## Cách đọc hợp đồng gói 0% trong 5 phút
+
+Trong hợp đồng, tìm 5 con số dưới đây và đối chiếu với ví dụ {{ab160.ten}} ở trên:
+
+1. **Số tiền vay.** Lấy giá xe trừ tiền trả trước: với ví dụ là {{vay.so-vay}}. Nếu số trên hợp đồng **lớn hơn**, phần chênh thường là phí bảo hiểm hoặc phí hồ sơ đã được cộng vào khoản vay. Khi đó bạn đang trả góp cả tiền phí.
+2. **Lãi suất.** Phải ghi 0%. Xem thêm lãi tính theo tháng hay theo năm, trên dư nợ ban đầu hay dư nợ giảm dần: nếu sau thời gian ưu đãi lãi chuyển sang mức khác thì gói không còn là 0% cho cả kỳ hạn.
+3. **Số tiền trả mỗi kỳ.** Gói 0% không phí thì bằng số vay chia số tháng: {{0sach.tra-thang}} mỗi tháng trong ví dụ. Số trên hợp đồng cao hơn nghĩa là có phí cộng vào từng kỳ (như phí thu hộ, khiến ví dụ lên {{0.tra-thang}}).
+4. **Tổng số tiền phải trả.** Lấy dòng này cộng tiền trả trước, trừ đi giá mua thẳng bằng tiền mặt. Nhớ cộng cả các khoản trả riêng ngoài hợp đồng (bảo hiểm trả tiền mặt lúc ký, phần giá xe bị đẩy lên). Kết quả là tổng chi phí vay của bạn; trong ví dụ là {{0.tong-them}}.
+5. **Điều khoản trả trước hạn và trễ hạn.** Tìm mục tất toán sớm (có mất phí không, tính trên số vay hay dư nợ còn lại) và mục phạt chậm trả. Home Credit ghi phần gốc quá hạn chịu lãi bằng {{sl.hc-phat-goc-qua-han}} lãi suất trong hạn, nên trễ một kỳ của gói có lãi có thể đắt hơn bạn nghĩ.
+
+Có đủ 5 số này thì nhập vào công cụ ở mục dưới để ra lãi suất thật. Hai gói cùng "0%" nhưng khác phí có thể chênh nhau vài triệu đồng.
 
 ## Nên làm gì tiếp
 
