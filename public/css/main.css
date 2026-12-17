@@ -51,12 +51,22 @@
 .hm-main { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: var(--space-7); align-items: start; }
 
 /* Bài mới: chỉ 8 bài mới nhất. Trên: 1 bài lớn (trái) + 4 bài nhỏ (phải); dưới: hàng 3 bài vừa trải hết chiều ngang */
-.hm-news__g { display: grid; grid-template-columns: minmax(0, 3fr) minmax(300px, 2fr); gap: var(--space-6); align-items: start; }
+.hm-news__g { display: grid; grid-template-columns: minmax(0, 3fr) minmax(300px, 2fr); gap: var(--space-6); align-items: stretch; }
 .hm-news h3 a, .hm-side a { color: var(--ink); text-decoration: none; }
 .hm-news h3 a:hover, .hm-side a:hover { text-decoration: underline; text-decoration-color: var(--primary); }
 .hm-lead__img, .hm-pair__img, .hm-side__img { display: block; overflow: hidden; background: var(--surface); border-radius: var(--radius-md); }
 .hm-lead__img picture, .hm-lead__img img, .hm-pair__img picture, .hm-pair__img img, .hm-side__img picture, .hm-side__img img { display: block; width: 100%; height: 100%; object-fit: cover; }
-.hm-lead__img { aspect-ratio: 2 / 1; margin-bottom: var(--space-3); }
+/* Bài lớn: chữ đặt lên chân ảnh, trên dải tối mờ dần */
+/* Máy tính: khung bài lớn cao đúng bằng cột 4 bài nhỏ bên phải, ảnh phủ kín khung */
+.hm-lead { position: relative; min-height: 300px; }
+.hm-lead__img { position: absolute; inset: 0; }
+.hm-lead__cap { position: absolute; inset: auto 0 0 0; padding: 72px var(--space-5) var(--space-4); border-radius: 0 0 var(--radius-md) var(--radius-md); background: linear-gradient(to bottom, transparent, var(--scrim)); pointer-events: none; }
+.hm-lead__cap a { pointer-events: auto; }
+.hm-lead__cap .hm-kick { color: var(--on-scrim-accent); }
+.hm-lead__cap .hm-lead__t { margin: 4px 0 6px; }
+.hm-lead__cap .hm-lead__t a { color: var(--on-scrim); }
+.hm-lead__cap .hm-lead__t a:hover { text-decoration-color: var(--on-scrim); }
+.hm-lead__cap .hm-by, .hm-lead__cap .hm-by b { color: var(--on-scrim-muted); }
 .hm-kick { font-size: 12px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--primary); text-decoration: none; }
 .hm-lead__t { margin: 4px 0 6px; font: 700 24px/31px var(--font-serif); letter-spacing: -.005em; }
 .hm-by { margin: 0; font-size: 13px; color: var(--muted); }
@@ -118,6 +128,8 @@
 }
 @media (max-width: 767px) {
   .hm-news__g { grid-template-columns: minmax(0, 1fr); gap: var(--space-5); }
+  .hm-lead { min-height: 0; }
+  .hm-lead__img { position: static; aspect-ratio: 16 / 9; }
   .hm-side { border-top: 1px solid var(--line); padding-top: var(--space-3); }
 }
 @media (max-width: 599px) {

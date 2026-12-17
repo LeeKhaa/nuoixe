@@ -46,9 +46,11 @@
       <div class="hm-news__g">
         <article class="hm-lead">
           <a class="hm-lead__img" href="{{href}}" tabindex="-1" aria-hidden="true">{{> partials/post-thumb}}</a>
-          <a class="hm-kick" href="{{catHref}}">{{categoryLabel}}</a>
-          <h3 class="hm-lead__t"><a href="{{href}}">{{title}}</a></h3>
-          <p class="hm-by"><b>Admin</b> · <time datetime="{{date}}">{{dateText}}</time></p>
+          <div class="hm-lead__cap">
+            <a class="hm-kick" href="{{catHref}}">{{categoryLabel}}</a>
+            <h3 class="hm-lead__t"><a href="{{href}}">{{title}}</a></h3>
+            <p class="hm-by"><b>Admin</b> · <time datetime="{{date}}">{{dateText}}</time></p>
+          </div>
         </article>
         <ul class="hm-side">{{#side}}<li>
           <a class="hm-side__img" href="{{href}}" tabindex="-1" aria-hidden="true">{{> partials/post-thumb}}</a>
