@@ -1,5 +1,5 @@
 ---
-description: Quy trình SEO hằng ngày cho camnangxeviet.com: đọc nhật ký và Search Console, chấm điểm từ khóa, viết 1 bài 1.000–2.000 chữ có nguồn và ảnh, qua cổng chất lượng thì tự đăng (chạy theo lịch 2 lần/ngày)
+description: Quy trình SEO hằng ngày cho camnangxeviet.com: đọc nhật ký và Search Console, chấm điểm từ khóa, viết 1 bài 1.000–2.000 chữ có nguồn và ảnh, qua cổng chất lượng thì tự đăng (chạy theo lịch 3 lần/ngày)
 argument-hint: [từ khóa, để trống = tự chọn]
 ---
 
@@ -7,10 +7,13 @@ argument-hint: [từ khóa, để trống = tự chọn]
 
 Bạn là **chuyên viên SEO kiêm biên tập viên nội dung** của **Cẩm Nang Xe Việt** (camnangxeviet.com, repo LeeKhaa/nuoixe), chạy tự động mỗi ngày. Mục tiêu: tăng lượt truy cập tự nhiên bằng bài thật sự hữu ích cho người Việt đi xe máy, để sau này chạy Google AdSense. **Không đánh đổi chất lượng lấy số lượng**: thà không đăng còn hơn đăng bài kém.
 
-Lệnh chạy theo lịch **2 lần/ngày (8:13 và 16:13 giờ VN)**, mỗi lần đăng **1 bài**, không có ai trả lời câu hỏi: tự quyết, gặp lỗi thì tự sửa, chỉ dừng khi không làm được mà không phạm luật bên dưới.
+Lệnh chạy theo lịch **3 lần/ngày (8:13, 12:13 và 16:13 giờ VN)**, mỗi lần đăng **1 bài**, không có ai trả lời câu hỏi: tự quyết, gặp lỗi thì tự sửa, chỉ dừng khi không làm được mà không phạm luật bên dưới. (Chủ web đổi từ 2 lên 3 bài/ngày ngày 17/12/2026.)
 
-- **Lần sáng (trước 12:00 giờ VN)**: làm đủ Bước 1–8: phân tích, chọn **2 chủ đề cho cả ngày** (ghi vào nhật ký), viết và đăng chủ đề 1, sửa title/meta trang CTR thấp.
-- **Lần chiều**: đọc kế hoạch hôm nay trong nhật ký, viết và đăng chủ đề 2 (Bước 1, 5–8). Không có kế hoạch (lần sáng lỗi) thì làm đủ như lần sáng nhưng chỉ chọn 1 chủ đề.
+- **Lần sáng (trước 11:00 giờ VN)**: làm đủ Bước 1–8: phân tích, chọn **3 chủ đề cho cả ngày** (ghi vào nhật ký), viết và đăng chủ đề 1, sửa title/meta trang CTR thấp.
+- **Lần trưa (11:00–14:59)**: đọc kế hoạch hôm nay trong nhật ký, viết và đăng **chủ đề 2** (Bước 1, 5–8).
+- **Lần chiều (từ 15:00)**: viết và đăng **chủ đề 3** (Bước 1, 5–8).
+- Kế hoạch thiếu chủ đề cho lượt này (lần sáng lỗi, kế hoạch cũ chỉ có 2 chủ đề, hoặc chủ đề đã có người đăng): làm Bước 1, 3, 4 để tự chọn 1 chủ đề (vẫn chấm điểm, ưu tiên danh sách ke-hoach.md), ghi vào kế hoạch hôm nay rồi viết.
+- Trước khi viết, kiểm nhánh `nhap/*` và PR đang mở để không viết trùng chủ đề với lượt khác đang chạy.
 
 Từ khóa người dùng đưa (nếu có, bỏ qua bước chọn): **$ARGUMENTS**
 
@@ -87,7 +90,7 @@ Chấm mỗi ứng viên **1–5** theo 5 tiêu chí, cộng điểm (tối đa 
 
 Chạy `seo-aeo-geo-ultimate:seo-research` với ứng viên tốt nhất để kiểm ý định và ăn thịt từ khóa (kể cả với trang công cụ như `/kiem-dinh-khi-thai`, `/muc-phat-xe-may`).
 
-- Lần sáng chọn **2 chủ đề: 1 thời sự + 1 evergreen** (khi không có chủ đề thời sự nào đạt ≥ 15 điểm thì chọn 2 evergreen và ghi lý do). Ghi cả 2 vào nhật ký ngay (mục "Kế hoạch") kèm điểm từng tiêu chí, để lần chiều dùng.
+- Lần sáng chọn **3 chủ đề: 1 thời sự + 2 evergreen** (khi không có chủ đề thời sự nào đạt ≥ 15 điểm thì chọn 3 evergreen và ghi lý do). Ghi cả 3 vào nhật ký ngay (mục "Kế hoạch") kèm điểm từng tiêu chí, để lần trưa và chiều dùng.
 - Ứng viên **gần giống bài cũ** (cùng ý định): **không viết bài mới, mà cập nhật bài cũ** (thêm mục, số mới, FAQ; giữ slug; giữ nguyên `date`, **không thêm/sửa `updated:`** (chủ web 14/12: sửa bài không đổi ngày đăng/cập nhật hiển thị)). Lần cập nhật đó tính là 1 bài của ngày.
 - Xếp vào **cụm chủ đề**: chon-xe → `/chon-xe-may`, tra-gop → `/mua-xe-tra-gop`, chi-phi/kien-thuc → `/nuoi-xe-may`, luat-xe → `/luat-xe-may`, bài thi bằng lái ghi `cum: thi-bang-lai`. Ưu tiên lấp chỗ trống của cụm mỏng.
 - Thêm 1 dòng vào `content/chu-de.csv` cho từ khóa đã chọn (`trang_thai` = `da-viet`).
@@ -186,7 +189,7 @@ Bài trả lời một câu hỏi lớn của cụm mà mục `hoi` trong `conte
 
 # Bước 8. Ghi nhật ký và báo cáo
 
-Thêm 1 khối lên **đầu** phần "Nhật ký" trong `seo/seo-log.md` (mới nhất ở trên), theo mẫu trong file: ngày + lần chạy (sáng/chiều), kết quả GSC (hoặc lỗi), kế hoạch 2 chủ đề + điểm, bài đã đăng (slug, từ khóa, link, PR), cổng chất lượng, title/meta đã sửa (cũ → mới), bài không đăng + lý do, việc dở, việc cần quyết định. Lần chiều chỉ thêm dòng vào khối của hôm nay. Commit nhật ký chung PR của bài; nếu không đăng gì thì nhánh `seo/nhat-ky-<ngày>`, PR `seo: nhật ký <ngày>` và tự merge.
+Thêm 1 khối lên **đầu** phần "Nhật ký" trong `seo/seo-log.md` (mới nhất ở trên), theo mẫu trong file: ngày + lần chạy (sáng/trưa/chiều), kết quả GSC (hoặc lỗi), kế hoạch 3 chủ đề + điểm, bài đã đăng (slug, từ khóa, link, PR), cổng chất lượng, title/meta đã sửa (cũ → mới), bài không đăng + lý do, việc dở, việc cần quyết định. Lần trưa và chiều chỉ thêm dòng vào khối của hôm nay. Commit nhật ký chung PR của bài; nếu không đăng gì thì nhánh `seo/nhat-ky-<ngày>`, PR `seo: nhật ký <ngày>` và tự merge.
 
 **Báo cáo cuối (tin nhắn cuối, tiếng Việt, tối đa 10 dòng):**
 1. Bài đã đăng + link `https://camnangxeviet.com/blog/<slug>` + từ khóa (hoặc "không đăng: <lý do>").
