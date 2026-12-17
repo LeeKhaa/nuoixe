@@ -56,7 +56,7 @@ Site mới (Google bắt đầu hiển thị từ 8/12), nên tháng này lo **n
 - Sức khỏe: `npm test` 258/258, build 739 trang đạt. /seo-ky-thuat NHANH: P0 0, P1 0.
 - /dang-bai: 16/12 chiều `mua-xe-may-bao-nhieu-ngay-co-bien-so` (cụm Luật, TT 79/2024), 17/12 sáng `thi-bang-lai-a1-bao-lau-co-bang` (ưu tiên #8, TT 108/2026). Đọc lại: 0 ô số chưa điền, có FAQ, link trụ cột/công cụ đúng, không trùng từ khóa.
 - GSC (Windsor, số vẫn đến 15/12, như phân tích sáng nay): 7 ngày 09–15/12 15 nhấp / 1.858 hiển thị; tuần trước 02–08/12 0 nhấp / 9 hiển thị (site mới, không so được). Hiển thị đi ngang ~300–350/ngày từ 11/12, vị trí TB ~18. Chưa có biến động thật để phản ứng.
-- Đang theo dõi (chưa đủ số, không sửa): /mua-xe-tra-gop và /tra-gop-xe-may cùng lên cho "trả góp xe máy" ở vị trí 56–70 (nếu sau 26/12 vẫn vậy → đưa vào "Việc cần quyết định"); /xe/vision vị trí ~9 chưa có nhấp (sửa title/meta sau 26/12).
+- Cùng ngày, phiên phân tích GSC riêng (PR #69, đã merge) đã: đổi title/description bài `cach-tinh-tien-xang-di-lam` và các trang /xe/* đang bán, tách vai /mua-xe-tra-gop (trụ cột hướng dẫn) với /tra-gop-xe-may (công cụ). Đo lại theo `seo/thu-nghiem.md`; không sửa thêm các trang này trước khi đo.
 - Tăng trưởng: cập nhật bài `tra-gop-0-phan-tram-co-that-khong` (ghi `seo/thu-nghiem.md`).
 - Chiều nay /dang-bai: ưu tiên #7 (phạt nguội xe máy) như đã chọn. Sáng mai: #6 (A1 hay A, chỉ khi có văn bản luật) hoặc #3 (biển số 5 số, chỉ khi có nguồn văn bản).
 

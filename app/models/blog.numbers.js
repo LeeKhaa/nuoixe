@@ -161,6 +161,13 @@ export function numbers() {
   set('xang20k.km', formatSo(lit20k * 50));
   set('xang60.lit', formatSo(60 * 2 / 100, 1));
   set('xang60.tien', formatVND(60 * 2 / 100 * xang.price));
+  // Đi N km hết bao nhiêu tiền xăng (bảng trả lời nhanh): xe ăn 2 L/100 km và 3 xe tiêu biểu theo số hãng
+  const kmCars = { wave: xe.bySlug('wave-alpha-110'), vision: xe.bySlug('vision'), ab160: ab };
+  for (const km of [5, 10, 15, 20, 30, 40, 50, 60, 100]) {
+    set(`xangkm.${km}.lit`, formatSo(km * 2 / 100, 2));
+    set(`xangkm.${km}.tien`, formatVND(km * 2 / 100 * xang.price));
+    for (const [k, m] of Object.entries(kmCars)) set(`xangkm.${km}.${k}`, formatVND(km * m.fuel.l100 / 100 * xang.price));
+  }
   // Mọi mẫu xe có trang: {slug}.ten, .gia, .l100, .xang30, .gop12… (xem CAR_KEYS)
   for (const m of xe.withPage()) {
     const g = (months) => plan({ price: m.price.min, downPct: 30, months, ratePct: 1.5 });

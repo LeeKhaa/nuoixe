@@ -102,6 +102,7 @@ export function detail(slug) {
   const versions = m.versions?.length ? m.versions : null;
   const sources = m.sources.map((s, i, all) => ({ ...s, host: host(s.url), date: formatDate(s.accessed), last: i === all.length - 1 }));
 
+  const nam = xe.updated().slice(0, 4); // năm của bảng giá (ngày cập nhật data/xe.json)
   const jsonLd = [
     { '@context': 'https://schema.org', '@type': 'Product', name: m.fullName, brand: { '@type': 'Brand', name: m.brand }, category: `Xe máy ${m.typeLabel.toLowerCase()}`,
       ...(m.status === 'dang-ban' ? { offers: { '@type': 'AggregateOffer', priceCurrency: 'VND', lowPrice: m.price.min, highPrice: m.price.max, offerCount: versions ? versions.length : 1 } } : {}) },
@@ -112,8 +113,9 @@ export function detail(slug) {
     view: 'pages/xe',
     data: {
       ...meta({
-        title: `${m.fullName}: giá, ăn xăng, chi phí nuôi mỗi tháng`,
-        description: `${m.fullName} giá ${formatTrRange(m.price.min, m.price.max)}, ăn xăng ${formatSo(m.fuel.l100, 2)} L/100 km (≈ ${formatSo(m.kmPerLitre, 1)} km/lít). Tiền xăng mỗi tháng, đổ đầy bình bao nhiêu tiền, ví dụ trả góp.`,
+        // Xe đang bán: title mở đầu "Giá <xe> <năm>" vì người tìm gõ "<xe> 2026 giá bao nhiêu" (GSC 17/12: trang xe vị trí 5–15, 0 nhấp)
+        title: m.status === 'dang-ban' ? `Giá ${m.fullName} ${nam}, ăn xăng, chi phí nuôi tháng` : `${m.fullName}: giá, ăn xăng, chi phí nuôi mỗi tháng`,
+        description: `${m.status === 'dang-ban' ? `Giá ${m.fullName} ${nam}` : `${m.fullName} giá`} ${formatTrRange(m.price.min, m.price.max)}, ăn xăng ${formatSo(m.fuel.l100, 2)} L/100 km (≈ ${formatSo(m.kmPerLitre, 1)} km/lít). Tiền xăng mỗi tháng, đổ đầy bình bao nhiêu tiền, ví dụ trả góp.`,
         path: `/xe/${m.slug}`,
         current: '/xe',
         crumbs: [{ name: 'Xe máy', path: '/xe' }, { name: m.name, path: `/xe/${m.slug}` }],
