@@ -1,0 +1,40 @@
+{
+  "hash": "55a5d991883d",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:37350267",
+      "nguon": "pexels",
+      "moTa": "Motorbikes waiting at an intersection on a busy city road with traffic.",
+      "credit": "Ảnh: Pew Nguyen · Pexels",
+      "artist": "Pew Nguyen",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/busy-urban-intersection-with-motorbikes-in-traffic-37350267/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:7362949",
+      "nguon": "pexels",
+      "moTa": "A delivery rider checks his smartphone while sitting on a motorcycle in the city.",
+      "credit": "Ảnh: RDNE Stock project · Pexels",
+      "artist": "RDNE Stock project",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/delivery-man-smiling-while-looking-at-his-smartphone-7362949/"
+    }
+  ]
+}
