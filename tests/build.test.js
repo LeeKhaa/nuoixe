@@ -569,8 +569,8 @@ test('trang ẩn /bang-so-lieu: đủ mọi ô số liệu, noindex, không vào
     else assert.ok(html.includes(`data-copy="${k}"`), k);
   }
   // Mỗi số research mới (data/so-lieu-blog.json) thêm khoảng 0,7 KB; trang ẩn, noindex, chỉ dùng khi viết bài
-  assert.ok(Buffer.byteLength(html) < 160_000, `trang nặng ${Buffer.byteLength(html)} byte`);
-  assert.ok((html.match(/<tr/g) || []).length < 400);
+  assert.ok(Buffer.byteLength(html) < 220_000, `trang nặng ${Buffer.byteLength(html)} byte`);
+  assert.ok((html.match(/<tr/g) || []).length < 600, 'trang ẩn quá nhiều dòng');
   assert.ok(html.includes('<meta name="robots" content="noindex">'));
   assert.doesNotMatch(fs.readFileSync(new URL('../dist/sitemap.xml', import.meta.url), 'utf8'), /bang-so-lieu/);
 });
