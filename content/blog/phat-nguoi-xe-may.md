@@ -8,12 +8,12 @@ category: luat-xe
 tool: /muc-phat-xe-may
 cars: []
 anh:
-  - tim: "motorbikes waiting at red traffic light intersection Vietnam"
-    alt: "Dòng xe máy dừng chờ đèn đỏ ở ngã tư"
-    chu_thich: "Không chấp hành đèn tín hiệu là lỗi xe máy hay bị camera ghi lại"
-  - tim: "person using smartphone app on motorbike street"
-    alt: "Người cầm điện thoại tra cứu trên phố"
-    chu_thich: "Tra phạt nguội trên ứng dụng VNeTraffic, đăng nhập bằng tài khoản VNeID"
+  - pexels: "37350267"
+    alt: "Ngã tư nhìn từ trên cao, xe máy dừng chờ đèn"
+    chu_thich: "Góc nhìn từ trên cao xuống ngã tư, giống vị trí đặt camera giám sát giao thông"
+  - pexels: "7362949"
+    alt: "Người ngồi trên xe máy đang dừng, xem điện thoại"
+    chu_thich: "Ảnh minh họa: tra phạt nguội trên điện thoại khi xe đã dừng hẳn"
 summary: "Xe máy bị phạt nguội khi camera ghi lại lỗi mà CSGT không dừng xe tại chỗ. Bạn tra theo biển số trên trang của Cục CSGT hoặc ứng dụng VNeTraffic; công an gửi thông báo về chủ xe, và nếu quá {{sl.phat-nguoi-han-giai-quyet}} kể từ ngày gửi mà không đến giải quyết thì xe bị đưa vào trạng thái cảnh báo. Có quyết định xử phạt rồi thì nộp tiền trực tuyến trên Cổng Dịch vụ công quốc gia."
 faq:
   - q: "Phạt nguội xe máy tra ở đâu chính xác nhất?"
@@ -52,7 +52,7 @@ Có hai kênh chính thức, cả hai đều tra theo biển số:
 
 Các trang, ví điện tử hay ứng dụng khác có mục tra phạt nguội thường lấy lại dữ liệu từ các kênh này, nên kết quả có thể chậm hơn. Nếu vừa đi qua chỗ có camera mà tra chưa thấy, hãy tra lại sau vài ngày, vì công an có tới 10 ngày để xác minh rồi mới gửi thông báo.
 
-![Người cầm điện thoại tra cứu trên phố](anh-2)
+![Người ngồi trên xe máy đang dừng, xem điện thoại](anh-2)
 
 Biển số xe máy có cả chữ và số, nhập đúng thứ tự in trên biển, không dấu chấm, không gạch ngang. Tra ra kết quả thì ghi lại **thời gian, địa điểm, lỗi và đơn vị phát hiện**, vì đó là nơi bạn sẽ làm việc nếu không giải quyết được ở nơi cư trú.
 
