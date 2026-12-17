@@ -9,10 +9,12 @@ cum: thi-bang-lai
 tool: /thi-bang-lai-xe-may
 cars: [vision, lead-125, vario-125, air-blade-160, vario-160, sh160i, nmax, exciter-155-vva, winner-r]
 anh:
-  - tim: "scooters parked in a row on a street in Vietnam"
-    alt: "Hàng xe tay ga đỗ bên đường"
-  - tim: "young man riding sport motorcycle on city street Asia"
-    alt: "Người lái xe côn tay trên đường phố"
+  - pexels: "29127886"
+    alt: "Dãy xe máy đỗ dọc phố ở Hà Nội"
+    chu_thich: "Phần lớn xe phổ thông trên phố như Vision, Lead, Wave chỉ cần bằng A1"
+  - pexels: "35426814"
+    alt: "Thanh niên ngồi trên xe côn tay thể thao"
+    chu_thich: "Ảnh minh họa; xe côn tay thể thao trên 125 cc phải có bằng A"
 summary: "Theo Luật Trật tự, an toàn giao thông đường bộ 2024, bằng A1 cấp từ 1/1/2025 chỉ lái được xe mô tô hai bánh đến 125 cc (xe điện đến 11 kW); xe trên mức đó như Air Blade 160, Vario 160, SH160i, NMAX, Exciter 155 phải có bằng A. Bằng A1 cấp trước 2025 vẫn lái được xe dưới {{sl.gplx-a1-cu-cc}} và không bắt buộc đổi."
 faq:
   - q: "Bằng A1 mới có chạy được Air Blade 160, SH160i không?"
@@ -30,7 +32,7 @@ Thi bằng lái A1 hay A phụ thuộc vào xe bạn sẽ đi. **Bằng A1 lái 
 
 Người đã có bằng A1 cấp trước năm 2025 thì khác: bằng cũ **vẫn lái được xe dưới {{sl.gplx-a1-cu-cc}}**, không bắt buộc đổi. Bài này so sánh hai hạng, liệt kê xe phổ biến cần bằng nào và gợi ý nên thi hạng nào.
 
-![Hàng xe tay ga đỗ bên đường](anh-1)
+![Dãy xe máy đỗ dọc phố ở Hà Nội](anh-1)
 
 ## Bằng A1 và bằng A khác nhau thế nào?
 
@@ -63,7 +65,7 @@ Ranh giới là **125 cc**. Xe có chữ 125 trong tên vẫn thuộc hạng A1,
 
 Với xe điện, xem công suất động cơ ghi trong giấy đăng ký hoặc thông số của hãng: đến 11 kW là hạng A1, trên mức đó là hạng A. Xe điện công suất thấp được xếp loại **xe gắn máy** không thuộc hai hạng này; người đủ {{sl.tuoi-xe-gan-may}} được điều khiển xe gắn máy. Khi mua xe điện cho học sinh, hỏi cửa hàng giấy tờ xe ghi là xe gắn máy hay xe mô tô.
 
-![Người lái xe côn tay trên đường phố](anh-2)
+![Thanh niên ngồi trên xe côn tay thể thao](anh-2)
 
 ## Bằng A1 cũ (cấp trước 2025) có lái được xe 150, 160 không?
 
