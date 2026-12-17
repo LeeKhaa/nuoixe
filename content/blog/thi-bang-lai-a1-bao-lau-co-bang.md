@@ -1,8 +1,8 @@
 ---
 title: "Thi bằng lái A1 bao lâu có bằng? Mốc thời gian 2026"
 description: "Thi bằng lái A1 bao lâu có bằng: bằng điện tử lên VNeID trong 2 giờ sau kỳ thi, thẻ PET trả trong ba ngày rưỡi làm việc. Kèm các bước từ học đến thi."
-date: 2026-12-17T08:30
-draft: true
+date: 2026-12-17T08:26
+reviewed: 2026-12-17
 keyword: "thi bằng lái A1 bao lâu có bằng"
 category: kien-thuc
 cum: thi-bang-lai
