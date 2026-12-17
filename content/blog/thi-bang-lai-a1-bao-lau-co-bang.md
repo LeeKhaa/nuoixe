@@ -8,12 +8,12 @@ category: kien-thuc
 cum: thi-bang-lai
 tool: /thi-bang-lai-xe-may
 anh:
-  - tim: "person holding smartphone looking at screen outdoors"
-    alt: "Người cầm điện thoại xem thông tin trên màn hình"
+  - pexels: "5356718"
+    alt: "Cô gái đứng ngoài phố xem điện thoại"
     chu_thich: "Ảnh minh họa; bằng lái điện tử được tích hợp vào tài khoản định danh điện tử VNeID"
-  - tim: "motorcycle riding test course cones"
-    alt: "Người lái xe máy qua bãi tập có cọc"
-    chu_thich: "Ảnh minh họa bãi tập; thi thực hành A1 gồm các bài trên sân sát hạch"
+  - pexels: "27650723"
+    alt: "Sân tập lái có vạch sơn uốn lượn nhìn từ trên cao"
+    chu_thich: "Ảnh minh họa sân tập lái; thi thực hành A1 làm lần lượt bài 1, bài 2 trên sân sát hạch"
 summary: "Theo Thông tư 108/2026/TT-BCA (hiệu lực từ 1/7/2026), người đạt sát hạch A1 được cấp bằng lái điện tử trong 2 giờ kể từ khi kỳ sát hạch kết thúc, còn thẻ PET được in và trả trong ba ngày rưỡi làm việc. Phần mất thời gian nhất là học đủ giờ và chờ lịch thi do cơ sở đào tạo sắp xếp."
 faq:
   - q: "Thi bằng lái A1 xong bao lâu thì có bằng?"
@@ -46,8 +46,6 @@ Hai điểm cần hiểu đúng:
 - **Ngày làm việc không tính thứ Bảy, Chủ nhật và ngày lễ.** Thi xong chiều thứ Năm thì ba ngày rưỡi làm việc rơi vào khoảng giữa tuần sau, chứ không phải Chủ nhật.
 
 Theo Thư Viện Pháp Luật tóm tắt khoản 1 Điều 19 của thông tư, thẻ PET được trả tại Phòng Cảnh sát giao thông, qua cơ sở đào tạo hoặc trung tâm sát hạch, hoặc **gửi qua bưu chính theo yêu cầu của người thi**. Nếu nhà xa nơi thi, đăng ký nhận qua bưu chính giúp khỏi phải quay lại.
-
-![Người cầm điện thoại xem thông tin trên màn hình](anh-1)
 
 ## Có bằng trên VNeID rồi đã được chạy xe chưa?
 
@@ -91,7 +89,7 @@ Mỗi lần trượt là thêm một lần chờ lịch, nên cách nhanh nhất
 
 Phí từng phần và tổng chi phí khi thi lại có ở bài [thi bằng lái A1 bao nhiêu tiền](/blog/thi-bang-lai-a1-bao-nhieu-tien) và trang [lệ phí thi bằng lái](/le-phi-thi-bang-lai).
 
-![Người lái xe máy qua bãi tập có cọc](anh-2)
+![Sân tập lái có vạch sơn uốn lượn nhìn từ trên cao](anh-2)
 
 ## Thi sau 1/3/2027 có lâu hơn không?
 
