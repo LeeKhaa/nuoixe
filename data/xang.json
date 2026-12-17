@@ -1,22 +1,22 @@
 {
   "note": "Cập nhật tự động mỗi ngày bởi scripts/cap-nhat-xang.js (GitHub Actions) từ thông cáo báo chí Petrolimex. Không sửa tay trừ khi tắt cập nhật tự động.",
   "ron95": {
-    "price": 18730,
+    "price": 18040,
     "example": false,
     "product": "Xăng E10 RON 95 Mức 3 (RON 95-III)",
     "region": "Vùng 1",
-    "priceRegion2": 19100,
-    "effective": "2026-12-10T15:00",
+    "priceRegion2": 18400,
+    "effective": "2026-12-17T15:00",
     "source": {
       "name": "Petrolimex",
-      "url": "https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-10-12-2026.html",
-      "accessed": "2026-12-10"
+      "url": "https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-17-12-2026.html",
+      "accessed": "2026-12-17"
     },
     "previous": {
-      "price": 18580,
-      "priceRegion2": 18950,
-      "effective": "2026-12-03T15:00",
-      "url": "https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-03-12-2026.html"
+      "price": 18730,
+      "priceRegion2": 19100,
+      "effective": "2026-12-10T15:00",
+      "url": "https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-10-12-2026.html"
     }
   }
 }
