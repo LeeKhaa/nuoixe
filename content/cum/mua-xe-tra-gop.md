@@ -1,8 +1,8 @@
 ---
-title: "Mua xe máy trả góp: lãi thật, trả trước, kỳ hạn, giá lăn bánh"
+title: "Mua xe máy trả góp cần biết gì: trả trước, kỳ hạn, gói 0%"
 h1: "Cẩm nang mua xe máy trả góp"
 short: "Mua xe trả góp"
-description: "Mua xe máy trả góp cần tính gì: giá lăn bánh, lãi phẳng hay giảm dần, gói 0%, trả trước bao nhiêu, 12 hay 24 tháng. Có bảng số và công cụ tính."
+description: "Kinh nghiệm mua xe máy trả góp trước khi ký: giá lăn bánh, trả trước bao nhiêu, góp 12 hay 24 tháng, gói 0% có thật không, lãi phẳng hay giảm dần."
 lead: "Giá lăn bánh, lãi suất thật, trả trước và kỳ hạn: những con số cần tính trước khi ký hợp đồng trả góp xe máy."
 tools: [/tra-gop-xe-may, /gia-lan-banh]
 related: [/xe, /chi-phi-nuoi-xe]
@@ -24,6 +24,8 @@ hoi:
     link: /gia-lan-banh
 ---
 Mua xe máy trả góp không đắt hay rẻ vì con số "lãi bao nhiêu phần trăm" ghi trên tờ quảng cáo, mà vì **tổng số tiền bạn trả thêm** so với mua thẳng. Trang này gom các phép tính cần làm trước khi ký, theo đúng thứ tự: tính giá lăn bánh, chọn mức trả trước, chọn kỳ hạn, rồi đổi mọi gói về **lãi suất thật/năm** để so.
+
+Chỉ cần biết ngay mỗi tháng trả bao nhiêu? Dùng [công cụ tính trả góp xe máy](/tra-gop-xe-may): nhập giá xe, trả trước, kỳ hạn và lãi suất là ra tiền góp mỗi tháng cùng lãi suất thật.
 
 Ví dụ xuyên suốt: {{ab160.ten}}, giá đề xuất {{ab160.gia}}, trả trước 30% ({{vay.tra-truoc}}), vay {{vay.so-vay}}, lãi giảm dần 1,5%/tháng. Mọi số tính lại tự động khi giá xe đổi.
 

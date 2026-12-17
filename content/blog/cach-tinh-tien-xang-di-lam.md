@@ -1,6 +1,6 @@
 ---
-title: "Cách tính tiền xăng xe máy đi làm mỗi tháng (có bảng)"
-description: "Cách tính tiền xăng xe máy mỗi tháng từ quãng đường, mức ăn xăng và giá xăng, kèm bảng tiền xăng các xe phổ biến khi đi 15, 30, 50 km/ngày."
+title: "Đi 10, 30, 60 km hết bao nhiêu tiền xăng? Cách tính, có bảng"
+description: "Đi 10 km hết khoảng {{xangkm.10.tien}}, 60 km khoảng {{xangkm.60.tien}} tiền xăng (xe ăn 2 L/100 km). Bảng tra theo km cho Wave, Vision, Air Blade, cách tính tiền xăng đi làm."
 date: 2026-12-06T09:04
 reviewed: 2026-12-06
 keyword: "cách tính tiền xăng xe máy"
@@ -27,6 +27,24 @@ anh:
     cat: center
 ---
 **Cách tính tiền xăng xe máy** rất đơn giản: lấy số km đi mỗi tháng nhân với mức ăn xăng của xe, chia 100, rồi nhân với giá xăng. Ví dụ đi làm 25 km/ngày, xe ăn 2 L/100 km, xăng {{xang.gia}}/lít thì mỗi tháng hết khoảng **{{xang25.tien}}**.
+
+## Đi bao nhiêu km hết bao nhiêu tiền xăng? (bảng tra nhanh)
+
+Tính với giá xăng {{xang.gia}}/lít và mức ăn xăng hãng công bố. Cột "xe ăn 2 L/100 km" là mức trung bình của xe tay ga 110–125 cc.
+
+| Quãng đường | Xe ăn 2 L/100 km | {{wave-alpha-110.ten}} | {{vision.ten}} | {{ab160.ten}} |
+|---|---:|---:|---:|---:|
+| 5 km | {{xangkm.5.tien}} | {{xangkm.5.wave}} | {{xangkm.5.vision}} | {{xangkm.5.ab160}} |
+| 10 km | {{xangkm.10.tien}} | {{xangkm.10.wave}} | {{xangkm.10.vision}} | {{xangkm.10.ab160}} |
+| 15 km | {{xangkm.15.tien}} | {{xangkm.15.wave}} | {{xangkm.15.vision}} | {{xangkm.15.ab160}} |
+| 20 km | {{xangkm.20.tien}} | {{xangkm.20.wave}} | {{xangkm.20.vision}} | {{xangkm.20.ab160}} |
+| 30 km | {{xangkm.30.tien}} | {{xangkm.30.wave}} | {{xangkm.30.vision}} | {{xangkm.30.ab160}} |
+| 40 km | {{xangkm.40.tien}} | {{xangkm.40.wave}} | {{xangkm.40.vision}} | {{xangkm.40.ab160}} |
+| 50 km | {{xangkm.50.tien}} | {{xangkm.50.wave}} | {{xangkm.50.vision}} | {{xangkm.50.ab160}} |
+| 60 km | {{xangkm.60.tien}} | {{xangkm.60.wave}} | {{xangkm.60.vision}} | {{xangkm.60.ab160}} |
+| 100 km | {{xangkm.100.tien}} | {{xangkm.100.wave}} | {{xangkm.100.vision}} | {{xangkm.100.ab160}} |
+
+Muốn tính cho quãng đường hoặc xe khác, dùng công thức ngay dưới đây hoặc [công cụ tính chi phí nuôi xe](/chi-phi-nuoi-xe).
 
 ## Công thức tính tiền xăng xe máy
 
