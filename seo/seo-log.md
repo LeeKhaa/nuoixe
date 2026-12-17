@@ -1,6 +1,6 @@
 # Nhật ký SEO hằng ngày — camnangxeviet.com
 
-Lệnh `/dang-bai` (chạy 8:13 và 16:13 giờ VN) đọc file này trước khi làm và ghi thêm sau khi làm. Khối mới nhất ở trên cùng phần "Nhật ký". Báo cáo tuần (thứ Hai) ghi ở `seo/bao-cao-tuan.md` và đo lại các lần sửa title/meta ở bảng bên dưới.
+Lệnh `/dang-bai` (chạy 8:13, 12:13 và 16:13 giờ VN, từ 17/12/2026) đọc file này trước khi làm và ghi thêm sau khi làm. Khối mới nhất ở trên cùng phần "Nhật ký". Báo cáo tuần (thứ Hai) ghi ở `seo/bao-cao-tuan.md` và đo lại các lần sửa title/meta ở bảng bên dưới.
 
 ## Bài đã có (từ khóa chính)
 
@@ -45,8 +45,9 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 <!-- Mẫu khối mỗi ngày (lần chiều thêm dòng vào khối của hôm nay):
 ### YYYY-MM-DD
 - **GSC** (28 ngày vs 28 ngày trước, hoặc 14 vs 14 khi thiếu dữ liệu): tổng nhấp/hiển thị/CTR/vị trí; sắp lên top; CTR thấp; trang tụt; query chưa có bài. Hoặc: "không đọc được — <lỗi>".
-- **Kế hoạch**: (1) thời sự: <từ khóa> — điểm nhu cầu/thời sự/thắng/công cụ/không trùng = N/25; (2) evergreen: <từ khóa> — N/25.
+- **Kế hoạch**: (1) thời sự: <từ khóa> — điểm nhu cầu/thời sự/thắng/công cụ/không trùng = N/25; (2) evergreen: <từ khóa> — N/25; (3) evergreen: <từ khóa> — N/25.
 - **Sáng**: đăng <slug> (từ khóa "<…>", https://camnangxeviet.com/blog/<slug>, PR #N). Cổng chất lượng: 8/8 (góc nhìn mới: …).
+- **Trưa**: đăng <slug> (…).
 - **Chiều**: đăng <slug> (…).
 - **Title/meta đã sửa**: <slug>: "cũ" → "mới" (cũng ghi vào bảng trên).
 - **Bài không đăng**: <từ khóa> — lý do (mục cổng chất lượng trượt sau 2 lần sửa), nhánh nhap/<slug>.
