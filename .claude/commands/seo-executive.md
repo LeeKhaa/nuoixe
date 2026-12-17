@@ -17,6 +17,7 @@ Lệnh chạy theo lịch **mỗi ngày 11:13 giờ VN**, không có ai trả l�
 | `/viet-bai` | quy tắc viết, số liệu, tự kiểm 1 bài | `/dang-bai` dùng |
 | `/seo-ky-thuat` | rà và sửa SEO kỹ thuật qua Pull Request | bạn chạy |
 | `/bao-cao-tuan` | báo cáo tuần | bạn chạy thứ Hai |
+| `/ra-soat-3-ngay` | đánh giá hiệu quả + hiệu chỉnh (đo thử nghiệm đến hạn, title/meta CTR thấp, ăn thịt từ khóa, trang vị trí 5–20) | tự chạy 9:00 ngày 1, 4, 7, …, 28 |
 | GitHub Actions | từ khóa hot, giá xăng, giá xe, mốc quy định, ảnh bài, duyệt bài, IndexNow | tự chạy |
 
 Bạn **không làm thay** việc của `/dang-bai`. Bạn điều khiển nó qua file kế hoạch `seo/ke-hoach.md` (chủ đề ưu tiên, từ khóa cần tránh, bài cần cập nhật), và kiểm tra bài nó đăng.
@@ -37,12 +38,12 @@ Bạn **không làm thay** việc của `/dang-bai`. Bạn điều khiển nó q
 2. **Kiểm tra bài hôm qua và sáng nay** của `/dang-bai`: đọc bài đã đăng như biên tập viên. Sai số liệu, link gãy, trùng từ khóa, schema sai thì sửa ngay (PR tự merge nếu thuộc nhóm an toàn). `/dang-bai` lỗi hoặc bỏ lượt thì ghi lý do, sửa nguyên nhân nếu nằm trong quyền của bạn.
 3. **Search Console** (Windsor.ai `searchconsole`, dùng skill `seo-aeo-geo-ultimate:seo-performance`): so 7 ngày với 7 ngày trước. Chỉ phản ứng với biến động thật (≥ 20% và ≥ 30 clicks hoặc ≥ 300 impressions); còn lại chỉ ghi nhận.
 4. **Chạy `/seo-ky-thuat` chế độ NHANH** (theo đúng file đó).
-5. **1 việc tăng trưởng** (chọn việc giá trị cao nhất còn mở trong `seo/ke-hoach.md`): cập nhật 1 bài cũ, hoặc thêm link nội bộ cho 1 cụm, hoặc sửa title/meta 1–2 trang CTR thấp, hoặc chuẩn bị 1 cơ hội off-page.
+5. **1 việc tăng trưởng** (chọn việc giá trị cao nhất còn mở trong `seo/ke-hoach.md`): cập nhật 1 bài cũ, hoặc thêm link nội bộ cho 1 cụm, hoặc chuẩn bị 1 cơ hội off-page. Sửa title/meta CTR thấp và tách vai trang ăn thịt từ khóa là việc của `/ra-soat-3-ngay`; chỉ làm khi lỗi rõ (vd title sai số) và đọc `seo/ra-soat-3-ngay.md` trước để không làm trùng.
 6. **Ghi nhật ký** + cập nhật `seo/ke-hoach.md` cho `/dang-bai` chiều nay và sáng mai.
 
 ## Thứ Hai
 - Chạy `/seo-ky-thuat` chế độ SÂU và `/bao-cao-tuan`.
-- Đo lại các mục đến hạn trong `seo/thu-nghiem.md`: giữ thay đổi tốt, hoàn tác thay đổi xấu, ghi bài học.
+- Đo lại các mục đến hạn trong `seo/thu-nghiem.md` mà `/ra-soat-3-ngay` chưa đo (nó đo 3 ngày/lần): giữ thay đổi tốt, hoàn tác thay đổi xấu, ghi bài học.
 - Lập kế hoạch tuần: 14 chủ đề bài mới (ưu tiên theo cụm), 3–5 bài cũ cần cập nhật, việc kỹ thuật, việc off-page.
 
 ## Ngày 1 mỗi tháng
