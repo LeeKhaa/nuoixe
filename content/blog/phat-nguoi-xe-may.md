@@ -1,8 +1,8 @@
 ---
 title: "Phạt nguội xe máy: tra cứu ở đâu, nộp phạt thế nào 2026"
 description: "Phạt nguội xe máy: tra trên trang Cục CSGT hoặc VNeTraffic, thông báo gửi về chủ xe, quá {{sl.phat-nguoi-han-giai-quyet}} không đến thì xe bị cảnh báo. Cách nộp, mức phạt."
-date: 2026-12-17T12:17
-draft: true
+date: 2026-12-17T12:26
+reviewed: 2026-12-17
 keyword: "phạt nguội xe máy"
 category: luat-xe
 tool: /muc-phat-xe-may
