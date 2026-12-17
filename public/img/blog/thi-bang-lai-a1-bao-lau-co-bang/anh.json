@@ -1,0 +1,40 @@
+{
+  "hash": "2a49e8798293",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:5356718",
+      "nguon": "pexels",
+      "moTa": "A young woman in a blue sweater using a smartphone outdoors in the city.",
+      "credit": "Ảnh: Roberto Hund · Pexels",
+      "artist": "Roberto Hund",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/woman-in-blue-long-sleeve-shirt-holding-a-cellphone-5356718/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:27650723",
+      "nguon": "pexels",
+      "moTa": "Aerial shot of a parking lot with traffic training markings in Londrina, Brazil.",
+      "credit": "Ảnh: Rodolfo Gaion · Pexels",
+      "artist": "Rodolfo Gaion",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/detran-londrina-pista-27650723/"
+    }
+  ]
+}

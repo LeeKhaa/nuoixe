@@ -21,7 +21,7 @@ faq:
   - q: "Lệ phí cấp bằng lái xe máy năm 2026 là bao nhiêu?"
     a: "Lệ phí cấp giấy phép lái xe là {{sl.gplx-le-phi-cap}} mỗi lần, thấp hơn mức {{sl.gplx-le-phi-cap-cu}} trước đây. Khoản này chỉ nộp khi đã thi đạt."
   - q: "Thi trượt A1 thi lại mất bao nhiêu tiền?"
-    a: "Thi lại phần nào thì nộp phí phần đó: lý thuyết {{sl.gplx-phi-ly-thuyet}}, thực hành {{sl.gplx-phi-thuc-hanh}} mỗi lần. Phần đã đạt được bảo lưu {{sl.gplx-bao-luu}} theo Thông tư 12/2025/TT-BCA."
+    a: "Thi lại phần nào thì nộp phí phần đó: lý thuyết {{sl.gplx-phi-ly-thuyet}}, thực hành {{sl.gplx-phi-thuc-hanh}} mỗi lần. Từ 1/7/2026 theo Thông tư 108/2026/TT-BCA, trượt lý thuyết thì chưa được thi thực hành; lý thuyết đã đạt được bảo lưu {{sl.gplx-bao-luu}}."
   - q: "Có thể tự học để khỏi đóng học phí A1 không?"
     a: "Chỉ phần lý thuyết được tự học. Phần thực hành lái xe hạng A1 phải học tập trung tại cơ sở đào tạo theo Thông tư 14/2025/TT-BXD, nên vẫn có học phí."
   - q: "Đã có bằng ô tô thi A1 có phải thi lý thuyết không?"
@@ -77,14 +77,13 @@ Muốn tiết kiệm, hỏi trước giá ở bệnh viện công cấp quận, 
 
 ## Thi trượt thì tốn thêm bao nhiêu?
 
-Phí sát hạch tính **theo lần thi**, nên trượt phần nào thì thi lại phần đó và nộp phí phần đó. Theo Thông tư 12/2025/TT-BCA về sát hạch lái xe đang áp dụng, thí sinh hạng A1 trượt lý thuyết vẫn được thi tiếp phần thực hành, và phần đã đạt được **bảo lưu {{sl.gplx-bao-luu}}**.
+Phí sát hạch tính **theo lần thi**, nên trượt phần nào thì thi lại phần đó và nộp phí phần đó. Từ 1/7/2026, Thông tư 108/2026/TT-BCA (thay Thông tư 12/2025/TT-BCA) quy định thí sinh A1 thi lần lượt lý thuyết, bài 1, bài 2, và **không đạt phần trước thì không được thi phần sau**; kết quả lý thuyết đã đạt được **bảo lưu {{sl.gplx-bao-luu}}**.
 
 | Tình huống | Phải nộp thêm |
 |---|---|
 | Đạt cả hai phần ngay lần đầu | không, tổng phần nhà nước thu là {{lephi.tong}} |
-| Trượt lý thuyết, đạt thực hành | {{sl.gplx-phi-ly-thuyet}} cho mỗi lần thi lại lý thuyết |
+| Trượt lý thuyết (chưa được thi thực hành) | {{sl.gplx-phi-ly-thuyet}} cho mỗi lần thi lại lý thuyết, cộng {{sl.gplx-phi-thuc-hanh}} khi thi tiếp thực hành |
 | Đạt lý thuyết, trượt thực hành | {{sl.gplx-phi-thuc-hanh}} cho mỗi lần thi lại thực hành |
-| Trượt cả hai | {{sl.gplx-phi-ly-thuyet}} + {{sl.gplx-phi-thuc-hanh}} cho mỗi lần thi lại |
 | Được báo lịch thi mà không đến | mất phí đã nộp, không được hoàn |
 
 Dòng cuối là quy định trong Thông tư 154/2025/TT-BTC: đã được thông báo lịch thi mà không tham dự thì không được hoàn phí. Nếu cơ sở đào tạo thu thêm phí dịch vụ cho lần thi lại, đó là khoản của cơ sở, không phải phí nhà nước.
