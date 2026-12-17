@@ -32,6 +32,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 | 2026-12-15 | lai-suat-mua-xe-may-tra-gop | lãi suất mua xe máy trả góp |
 | 2026-12-16 | thi-bang-lai-a1-bao-nhieu-cau | thi bằng lái A1 bao nhiêu câu |
 | 2026-12-16 | mua-xe-may-bao-nhieu-ngay-co-bien-so | mua xe máy bao nhiêu ngày có biển số |
+| 2026-12-17 | thi-bang-lai-a1-bao-lau-co-bang | thi bằng lái A1 bao lâu có bằng |
 
 ## Title/meta đã sửa (để đo lại sau ≥ 14 ngày)
 
@@ -52,6 +53,16 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 - **Việc dở**: …
 - **Việc cần quyết định**: …
 -->
+
+### 2026-12-17
+- **GSC** (28 ngày, gói trial không đọc được kỳ trước nên không so sánh): 177 dòng, 2 nhấp (vẫn "giá xe air blade 2026 tại hà nội" → /gia-lan-banh/air-blade-160 và "đi 5km hết bao nhiêu tiền xăng" → blog cach-tinh-tien-xang-di-lam). Nhiều hiển thị nhất: "biển báo giao thông camnangxe" (/thi-bang-lai-xe-may/bien-bao 18, vị trí ~7,7), "cẩm nang xe" (trang chủ 13, vị trí 3,8). Cụm trả góp (/mua-xe-tra-gop, /tra-gop-xe-may) nhiều query nhưng vị trí 60–90. Query thi A1 vẫn rơi vào hub/thi thử ở vị trí 34–95. Không trang nào ≥ 50 hiển thị: không có ứng viên sửa CTR, không có trang tụt. Dữ liệu chưa đủ để kết luận.
+- **Ràng buộc hôm nay**: test /bang-so-lieu còn 399/400 dòng `<tr` (việc cần quyết định 16/12 chưa xử lý), nên bài hôm nay **không thêm số sl mới**, chỉ dùng ô có sẵn và số nguyên ≤ 12.
+- **Kế hoạch**: không có tin xe máy mới ≥ 15 điểm trong 7 ngày; chọn theo ưu tiên ke-hoach.md. (1) sáng: "thi bằng lái A1 bao lâu có bằng" (ưu tiên #8, `cum: thi-bang-lai`) — nhu cầu 4 (goiY "thi bằng lái a1 khi nào có", câu hỏi tinhte "thi đậu A1 bao lâu có bằng") / thời sự 4 (TT 108/2026/TT-BCA rút thời hạn cấp bằng từ 1/7/2026, nhiều trang top vẫn ghi 7 ngày/3 ngày của TT 12/2025) / thắng 4 / công cụ 4 (/thi-bang-lai-xe-may/thi-thu) / không trùng 5 = 21/25. (2) chiều: cập nhật bài cũ `tra-gop-0-phan-tram-co-that-khong` (ke-hoach mục "Bài cũ cần cập nhật" #2: cách đọc hợp đồng 0%, phí hồ sơ, bảo hiểm khoản vay, dùng ô 0.* có sẵn, không cần số sl mới). Nếu chủ web đã nới test /bang-so-lieu thì có thể thay bằng ưu tiên #7 "phạt nguội xe máy".
+- **Sáng**: đăng thi-bang-lai-a1-bao-lau-co-bang (từ khóa "thi bằng lái A1 bao lâu có bằng", https://camnangxeviet.com/blog/thi-bang-lai-a1-bao-lau-co-bang). Không thêm số mới; mốc thời gian là số ≤ 12 (2 giờ, 7/3 ngày làm việc, 12/9/3 giờ học, 7/2 ngày làm việc trước kỳ thi), riêng 3,5 ngày làm việc viết bằng chữ "ba ngày rưỡi" vì ô sl hết chỗ (nguồn nêu bằng chữ: khoản 1 Điều 19 TT 108/2026). Nguồn tra 17/12/2026: thuvienphapluat.vn (toàn văn TT 108/2026 + bài 22/07/2026), luatvietnam.vn (7 điểm mới, 07/07/2026), doanhnhan.baophapluat.vn (06/07/2026), nguoiquansat.vn (11/09/2026), thuvienphapluat.vn (TT 17/2026/TT-BXD: A1 12 giờ = 9 LT + 3 TH, 09/05/2026), baochinhphu.vn (12/05/2026), lsvn.vn (Cục CSGT: xuất trình GPLX trên VNeID, 03/08/2025).
+  - Cổng chất lượng: xem thân PR.
+  - Sửa kèm bài cũ thi-bang-lai-a1-bao-nhieu-tien (giữ ngày đăng): câu "trượt lý thuyết vẫn được thi tiếp thực hành" đã sai từ 1/7/2026 (TT 108/2026: không đạt phần trước thì không thi phần sau) → sửa đoạn, FAQ và bảng thi lại (bỏ dòng "trượt lý thuyết, đạt thực hành" và "trượt cả hai").
+  - Việc dở: sau khi bài lên, thêm link từ thi-bang-lai-a1-bao-nhieu-tien (mục thi trượt) sang bài mới bằng PR riêng (link tới bài nháp làm test báo link gãy).
+  - Việc cần quyết định: (nhắc lại 16/12) nới giới hạn `<tr` < 400 của test /bang-so-lieu; đang chặn mọi bài có số mới.
 
 ### 2026-12-16
 - **GSC** (28 ngày, gói trial không đọc được kỳ trước nên không so sánh): 157 dòng, 2 nhấp (vẫn là "giá xe air blade 2026 tại hà nội" → /gia-lan-banh/air-blade-160 và "đi 5km hết bao nhiêu tiền xăng" → blog cach-tinh-tien-xang-di-lam). Nhiều hiển thị nhất: "biển báo giao thông camnangxe" (/thi-bang-lai-xe-may/bien-bao, 18, vị trí ~7,7), "cẩm nang xe" (trang chủ, 10, vị trí 3,9). Query thi bằng lái A1 ("thi bang lai a1", "thi lái xe a1", "thi thử bằng lái xe a1") có hiển thị nhưng trang hub/thi thử ở vị trí 66–102: cụm Thi bằng lái cần thêm bài con. Bài bảo hiểm (12/12) bắt đầu có hiển thị (vị trí 46–85). Không trang nào ≥ 50 hiển thị: không có ứng viên sửa CTR, không có trang tụt. Dữ liệu chưa đủ để kết luận.
