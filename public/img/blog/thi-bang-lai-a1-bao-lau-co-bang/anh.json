@@ -1,5 +1,5 @@
 {
-  "hash": "c235c972e102",
+  "hash": "2a49e8798293",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,30 +11,13 @@
         800,
         1200
       ],
-      "spec": "tim:person holding smartphone looking at screen outdoors:1:",
+      "spec": "pexels:5356718",
       "nguon": "pexels",
-      "query": "person holding smartphone looking at screen outdoors",
-      "chon": 1,
-      "chosen": "pexels:4910124",
-      "ungVien": [
-        "pexels:4910124",
-        "pexels:4910129",
-        "pexels:18530602",
-        "pexels:6831047",
-        "pexels:5356718",
-        "pexels:17733323",
-        "pexels:3639946",
-        "pexels:242427",
-        "pixabay:410324",
-        "pixabay:410311",
-        "pixabay:1281632",
-        "pixabay:1851218"
-      ],
-      "moTa": "Close-up of a person using a smartphone outdoors, focusing on modern technology.",
-      "credit": "Ảnh: Ketut Subiyanto · Pexels",
-      "artist": "Ketut Subiyanto",
+      "moTa": "A young woman in a blue sweater using a smartphone outdoors in the city.",
+      "credit": "Ảnh: Roberto Hund · Pexels",
+      "artist": "Roberto Hund",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/person-in-pink-jacket-looking-at-a-smartphone-4910124/"
+      "source": "https://www.pexels.com/photo/woman-in-blue-long-sleeve-shirt-holding-a-cellphone-5356718/"
     },
     {
       "file": "2.jpg",
@@ -45,30 +28,13 @@
         800,
         1200
       ],
-      "spec": "tim:motorcycle riding test course cones:1:",
+      "spec": "pexels:27650723",
       "nguon": "pexels",
-      "query": "motorcycle riding test course cones",
-      "chon": 1,
-      "chosen": "pexels:30546119",
-      "ungVien": [
-        "pexels:30546119",
-        "pexels:34888554",
-        "pexels:27650723",
-        "pexels:35986122",
-        "pexels:13679788",
-        "pexels:25329297",
-        "pexels:39416497",
-        "pexels:25329299",
-        "pixabay:6128573",
-        "pixabay:6517476",
-        "pixabay:5065426",
-        "pixabay:163340"
-      ],
-      "moTa": "A motorcyclist navigating a traffic cone course in an urban setting, enhancing skills.",
-      "credit": "Ảnh: cnrdmroglu · Pexels",
-      "artist": "cnrdmroglu",
+      "moTa": "Aerial shot of a parking lot with traffic training markings in Londrina, Brazil.",
+      "credit": "Ảnh: Rodolfo Gaion · Pexels",
+      "artist": "Rodolfo Gaion",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/motorcyclist-practicing-on-urban-roadway-course-30546119/"
+      "source": "https://www.pexels.com/photo/detran-londrina-pista-27650723/"
     }
   ]
 }
