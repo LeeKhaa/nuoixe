@@ -1,5 +1,5 @@
 {
-  "hash": "2afea17edea6",
+  "hash": "55a5d991883d",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,25 +11,8 @@
         800,
         1200
       ],
-      "spec": "tim:motorbikes waiting at red traffic light intersection Vietnam:1:",
+      "spec": "pexels:37350267",
       "nguon": "pexels",
-      "query": "motorbikes waiting at red traffic light intersection Vietnam",
-      "chon": 1,
-      "chosen": "pexels:37350267",
-      "ungVien": [
-        "pexels:37350267",
-        "pexels:36660883",
-        "pexels:33125219",
-        "pexels:37985372",
-        "pexels:19957304",
-        "pexels:36913445",
-        "pexels:30726385",
-        "pexels:26806998",
-        "pixabay:599202",
-        "pixabay:6950344",
-        "pixabay:3989110",
-        "pixabay:6564874"
-      ],
       "moTa": "Motorbikes waiting at an intersection on a busy city road with traffic.",
       "credit": "Ảnh: Pew Nguyen · Pexels",
       "artist": "Pew Nguyen",
@@ -45,30 +28,13 @@
         800,
         1200
       ],
-      "spec": "tim:person using smartphone app on motorbike street:1:",
+      "spec": "pexels:7362949",
       "nguon": "pexels",
-      "query": "person using smartphone app on motorbike street",
-      "chon": 1,
-      "chosen": "pexels:5794250",
-      "ungVien": [
-        "pexels:5794250",
-        "pexels:7362955",
-        "pexels:5448160",
-        "pexels:4392882",
-        "pexels:5448155",
-        "pexels:7362949",
-        "pexels:7363052",
-        "pexels:8989465",
-        "pixabay:410324",
-        "pixabay:1842202",
-        "pixabay:763731",
-        "pixabay:1917737"
-      ],
-      "moTa": "Motorcyclist with gloves using smartphone GPS navigation system while riding.",
-      "credit": "Ảnh: Antoni Shkraba · Pexels",
-      "artist": "Antoni Shkraba",
+      "moTa": "A delivery rider checks his smartphone while sitting on a motorcycle in the city.",
+      "credit": "Ảnh: RDNE Stock project · Pexels",
+      "artist": "RDNE Stock project",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/a-biker-using-a-cellphone-for-navigation-5794250/"
+      "source": "https://www.pexels.com/photo/delivery-man-smiling-while-looking-at-his-smartphone-7362949/"
     }
   ]
 }
