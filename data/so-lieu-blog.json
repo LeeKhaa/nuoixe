@@ -1412,6 +1412,97 @@
           "quote": "Điều khiển xe chạy quá tốc độ quy định từ 10 km/h đến 20 km/h;"
         }
       ]
+    },
+    {
+      "key": "gplx-a1-cu-cc",
+      "value": 175,
+      "unit": "cm³",
+      "note": "Bằng A1 cấp trước 1/1/2025: được lái mô tô hai bánh dung tích đến dưới mức này (và khi đổi, cấp lại thành hạng A có điều kiện hạn chế), Luật 36/2024/QH15",
+      "checked": "2026-12-17",
+      "sources": [
+        {
+          "url": "https://hatinh.gov.vn/vi/bai-viet/giay-phep-lai-xe-cap-truoc-112025-thi-duoc-cap-doi-lai-nhu-the-nao",
+          "quote": "điều khiển xe mô tô hai bánh có dung tích xi-lanh đến dưới 175 cm3 hoặc có công suất động cơ điện đến dưới 14 kW"
+        }
+      ]
+    },
+    {
+      "key": "gplx-a1-cu-kw",
+      "value": 14,
+      "unit": "kW",
+      "note": "Bằng A1 cấp trước 1/1/2025: được lái mô tô điện hai bánh công suất đến dưới mức này, Luật 36/2024/QH15",
+      "checked": "2026-12-17",
+      "sources": [
+        {
+          "url": "https://hatinh.gov.vn/vi/bai-viet/giay-phep-lai-xe-cap-truoc-112025-thi-duoc-cap-doi-lai-nhu-the-nao",
+          "quote": "điều khiển xe mô tô hai bánh có dung tích xi-lanh đến dưới 175 cm3 hoặc có công suất động cơ điện đến dưới 14 kW"
+        }
+      ]
+    },
+    {
+      "key": "tuoi-xe-gan-may",
+      "value": 16,
+      "unit": "tuổi",
+      "note": "Tuổi tối thiểu điều khiển xe gắn máy, điểm a khoản 1 Điều 59 Luật TTATGT đường bộ 2024",
+      "checked": "2026-12-17",
+      "sources": [
+        {
+          "url": "https://thuvienphapluat.vn/hoi-dap-phap-luat/16-tuoi-thi-bang-lai-xe-duoc-khong-2026-138106859.html",
+          "quote": "a) Người đủ 16 tuổi trở lên được điều khiển xe gắn máy;"
+        }
+      ]
+    },
+    {
+      "key": "tuoi-gplx-a1-a",
+      "value": 18,
+      "unit": "tuổi",
+      "note": "Tuổi tối thiểu được cấp GPLX hạng A1, A, điểm b khoản 1 Điều 59 Luật TTATGT đường bộ 2024",
+      "checked": "2026-12-17",
+      "sources": [
+        {
+          "url": "https://thuvienphapluat.vn/hoi-dap-phap-luat/16-tuoi-thi-bang-lai-xe-duoc-khong-2026-138106859.html",
+          "quote": "b) Người đủ 18 tuổi trở lên được cấp giấy phép lái xe hạng A1, A, B1, B, C1,"
+        }
+      ]
+    },
+    {
+      "key": "gplx-gio-a",
+      "value": 32,
+      "unit": "giờ",
+      "note": "Tổng thời gian đào tạo tối thiểu hạng A (20 giờ lý thuyết + 12 giờ thực hành), Điều 5 Thông tư 14/2025/TT-BXD sửa bởi Thông tư 17/2026/TT-BXD (văn bản hợp nhất của Bộ Xây dựng)",
+      "checked": "2026-12-17",
+      "sources": [
+        {
+          "url": "https://www.moc.gov.vn/Images/FileVanBan/BXD_27-VBHN-BXD_12062026.pdf",
+          "quote": "Tổng thời gian đào tạo giờ 12 32 44"
+        }
+      ]
+    },
+    {
+      "key": "gplx-gio-a-ly-thuyet",
+      "value": 20,
+      "unit": "giờ",
+      "note": "Số giờ học lý thuyết tối thiểu hạng A, Điều 5 Thông tư 14/2025/TT-BXD sửa bởi Thông tư 17/2026/TT-BXD",
+      "checked": "2026-12-17",
+      "sources": [
+        {
+          "url": "https://www.moc.gov.vn/Images/FileVanBan/BXD_27-VBHN-BXD_12062026.pdf",
+          "quote": "Đào tạo lý thuyết giờ 9 20 36"
+        }
+      ]
+    },
+    {
+      "key": "gplx-a-dat",
+      "value": 23,
+      "unit": "câu",
+      "note": "Điểm đạt lý thuyết hạng A: từ 23/25 điểm (mỗi câu 1 điểm), Thông tư 12/2025/TT-BCA, áp dụng đến hết 28/02/2027",
+      "checked": "2026-12-17",
+      "sources": [
+        {
+          "url": "https://lsvn.vn/nhung-quy-dinh-can-luu-y-khi-thi-ly-thuyet-bang-lai-xe-hang-a-a1-a161035.html",
+          "quote": "từ 23/25 điểm trở lên"
+        }
+      ]
     }
   ]
 }
