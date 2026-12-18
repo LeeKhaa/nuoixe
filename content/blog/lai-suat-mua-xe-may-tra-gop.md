@@ -12,8 +12,8 @@ anh:
     alt: "Dãy xe tay ga mới nhiều màu xếp hàng ngoài trời"
   - pexels: "17594222"
     alt: "Người đạp xe bán hàng rong đi qua ngân hàng MSB"
-  - pexels: "38667351"
-    alt: "Tòa nhà ngân hàng VPBank ở Hà Nội"
+  - pexels: "28319203"
+    alt: "Tòa nhà ngân hàng Vietcombank bên bờ kênh"
   - pexels: "37169034"
     alt: "Phòng giao dịch ngân hàng HDBank trên phố"
 summary: "Lãi suất mua xe máy trả góp ghi trên tờ rơi chỉ là một nửa câu chuyện. Cách tính lãi, phí bảo hiểm khoản vay và phí thu hộ mới quyết định bạn thật sự trả bao nhiêu. Xem cách quy đổi ra lãi thật để so hai gói vay trong vài phút."
@@ -114,7 +114,7 @@ Khi cửa hàng đưa ra hai, ba gói, đừng so con số phần trăm in to tr
 
 Nếu tổng tiền trả góp làm bạn phải cắt bớt chi tiêu thiết yếu, cân nhắc chọn xe rẻ hơn như [Honda Vision](/xe/vision) thay vì vay dài. Tiền góp xe cũng nên tính chung với tiền xăng, bảo hiểm, bảo dưỡng hàng tháng trong [cẩm nang mua xe trả góp](/mua-xe-tra-gop).
 
-![Tòa nhà ngân hàng VPBank ở Hà Nội](anh-3)
+![Tòa nhà ngân hàng Vietcombank bên bờ kênh](anh-3)
 
 ## Nên làm gì tiếp?
 
