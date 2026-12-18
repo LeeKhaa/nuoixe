@@ -1119,7 +1119,7 @@ a.bn-thumb { text-decoration: none; }
 .bn-post .bl-art { max-width: 720px; }
 .bn-art__head { display: flex; flex-direction: column; gap: var(--space-3); }
 .bn-post .bl-art__title { font-size: 34px; line-height: 44px; }
-.bn-art__sapo { margin: 0; font-size: 18px; line-height: 29px; font-weight: 600; color: var(--ink); }
+.bn-art__sapo { margin: 0; font-size: 18px; line-height: 29px; font-weight: 400; color: var(--ink); }
 .bn-post .post__body { font-size: 18px; line-height: 30px; }
 .bn-post .post__body h2 { font-size: 22px; line-height: 30px; }
 .bn-post .post__fig figcaption { font-size: 14px; color: var(--muted); background: var(--surface); padding: 8px 12px; margin: 0; }
