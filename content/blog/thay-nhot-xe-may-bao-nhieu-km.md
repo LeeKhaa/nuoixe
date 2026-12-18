@@ -14,9 +14,8 @@ anh:
   - pexels: "41253516"
     alt: "Tay cầm que thăm dầu kiểm tra mức nhớt động cơ"
     chu_thich: "Rút que thăm để xem mức và màu nhớt"
-  - ai: "mechanic pouring fresh golden engine oil from a plain unlabeled metal jug into the oil filler hole of a scooter engine, small motorbike repair shop in Vietnam, close-up, daylight"
-    seed: 1
-    alt: "Thợ rót nhớt mới vào lỗ đổ dầu của xe tay ga"
+  - pexels: "11890963"
+    alt: "Tay thợ đang bảo dưỡng động cơ xe máy"
 summary: "Thay nhớt sớm thì tốn tiền, thay muộn thì máy mòn mà không hay. Mốc đúng cho xe của bạn đã nằm sẵn trong sách của hãng, chỉ là ít ai mở ra đọc. Xem ngay bảng mốc theo từng dòng xe và những dấu hiệu báo bạn nên thay sớm hơn."
 faq:
   - q: "Xe máy mới mua chạy bao nhiêu km thì thay nhớt lần đầu?"
@@ -92,7 +91,7 @@ Lượng dầu mỗi xe khác nhau, ghi ở mục thông số kỹ thuật cuố
 
 Sách Vision ghi hai mức dầu sau khi xả tùy phiên bản; con số trong bảng là mức lớn hơn. "Sau khi rã máy" là khi sửa lớn, máy khô hoàn toàn; thay nhớt thường chỉ cần mức "sau khi xả".
 
-![Thợ rót nhớt mới vào lỗ đổ dầu của xe tay ga](anh-3)
+![Tay thợ đang bảo dưỡng động cơ xe máy](anh-3)
 
 Điểm quan trọng nhất khi chọn nhớt là **đúng chuẩn cho loại xe**:
 
