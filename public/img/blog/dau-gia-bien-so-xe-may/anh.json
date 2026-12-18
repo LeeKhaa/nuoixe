@@ -1,5 +1,5 @@
 {
-  "hash": "a4b670430a97",
+  "hash": "c127038147c9",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,30 +11,13 @@
         800,
         1200
       ],
-      "spec": "tim:motorbike license plate close up vietnam:1:",
+      "spec": "pexels:35211016",
       "nguon": "pexels",
-      "query": "motorbike license plate close up vietnam",
-      "chon": 1,
-      "chosen": "pexels:11906952",
-      "ungVien": [
-        "pexels:11906952",
-        "pexels:19412931",
-        "pexels:35602520",
-        "pexels:41067372",
-        "pexels:10030491",
-        "pexels:29952041",
-        "pexels:35211016",
-        "pexels:34686835",
-        "pixabay:5843476",
-        "pixabay:7379683",
-        "pixabay:8104131",
-        "pixabay:4559795"
-      ],
-      "moTa": "Close-up of a classic yellow motorcycle parked on a sunny street in Dalat, Vietnam.",
-      "credit": "Ảnh: HIEU NGUYEN · Pexels",
-      "artist": "HIEU NGUYEN",
+      "moTa": "Black and white image showcasing a row of parked motorbikes against a wall.",
+      "credit": "Ảnh: Nguyen Duc Toan · Pexels",
+      "artist": "Nguyen Duc Toan",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/close-up-shot-of-a-yellow-motorbike-11906952/"
+      "source": "https://www.pexels.com/photo/black-and-white-photo-of-parked-motorbikes-35211016/"
     },
     {
       "file": "2.jpg",
@@ -45,25 +28,8 @@
         800,
         1200
       ],
-      "spec": "tim:person bidding online laptop at home:1:",
+      "spec": "pexels:7241619",
       "nguon": "pexels",
-      "query": "person bidding online laptop at home",
-      "chon": 1,
-      "chosen": "pexels:7241619",
-      "ungVien": [
-        "pexels:7241619",
-        "pexels:6633807",
-        "pexels:7621270",
-        "pexels:5704728",
-        "pexels:12498876",
-        "pexels:7821760",
-        "pexels:7455935",
-        "pexels:8788619",
-        "pixabay:4983590",
-        "pixabay:1185626",
-        "pixabay:6795505",
-        "pixabay:1867758"
-      ],
       "moTa": "Crop unrecognizable distance employee surfing internet on netbook while working on project at desk in room",
       "credit": "Ảnh: Eren Li · Pexels",
       "artist": "Eren Li",
