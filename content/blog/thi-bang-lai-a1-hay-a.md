@@ -15,6 +15,8 @@ anh:
   - pexels: "35426814"
     alt: "Thanh niên ngồi trên xe côn tay thể thao"
     chu_thich: "Ảnh minh họa chụp ở nước ngoài; xe côn tay Yamaha R15 có dung tích trên 125 cc nên phải có bằng A"
+  - tim: "honda air blade scooter"
+    alt: "Xe tay ga dung tích lớn đỗ bên đường"
 summary: "Theo Luật Trật tự, an toàn giao thông đường bộ 2024, bằng A1 cấp từ 1/1/2025 chỉ lái được xe mô tô hai bánh đến 125 cc (xe điện đến 11 kW); xe trên mức đó như Air Blade 160, Vario 160, SH160i, NMAX, Exciter 155 phải có bằng A. Bằng A1 cấp trước 2025 vẫn lái được xe dưới {{sl.gplx-a1-cu-cc}} và không bắt buộc đổi."
 faq:
   - q: "Bằng A1 mới có chạy được Air Blade 160, SH160i không?"
@@ -90,6 +92,8 @@ Nên chọn theo chiếc xe bạn định đi trong vài năm tới, không ch�
 - **Chưa chắc, nhưng có ý đổi lên xe 150, 160 sau này**: cân nhắc thi A ngay. Bảng nâng hạng trong Thông tư 14/2025/TT-BXD (bản hợp nhất tháng 6/2026) không có mục nâng từ A1 lên A; hạng A là một khóa đào tạo riêng, nên thi A1 trước rồi thi A sau sẽ phải học và đóng phí sát hạch thêm một lần.
 
 Muốn so tiền nuôi giữa xe 125 cc và xe 160 cc trước khi quyết, dùng [công cụ so sánh xe](/so-sanh-xe): ví dụ Vision giá đề xuất từ {{vision.gia}}, Air Blade 160 từ {{air-blade-160.gia}}, tiền xăng đi 30 km/ngày lần lượt {{vision.xang30}} và {{air-blade-160.xang30}} mỗi tháng.
+
+![Xe tay ga dung tích lớn đỗ bên đường](anh-3)
 
 ## Đi xe trên 125 cc bằng A1 mới bị phạt thế nào?
 

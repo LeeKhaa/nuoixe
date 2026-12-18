@@ -13,6 +13,8 @@ anh:
     chu_thich: "Honda Vision bản bán ở Anh, kiểu dáng khác bản bán ở Việt Nam"
   - commons: "File:2021 Honda Lead 125.jpg"
     alt: "Xe tay ga Honda Lead 125 đời 2021 màu đen yên nâu"
+  - tim: "scooter city traffic"
+    alt: "Xe tay ga đi trong dòng xe trên phố"
 summary: "Trong các dòng xe phổ biến hiện nay, {{vision.ten}} là mẫu xe tay ga tiết kiệm xăng nhất với mức công bố {{vision.l100}} lít/100 km, theo sát phía sau là {{janus-125.ten}} với {{janus-125.l100}} lít/100 km."
 faq:
   - q: "Xe tay ga nào tiết kiệm xăng nhất hiện nay trong phân khúc phổ thông?"
@@ -69,6 +71,8 @@ Với những ai chuộng động cơ mạnh mẽ hơn như [{{vario-160.ten}}](
   - {{vario-160.ten}}: {{vario-160.xang50}}/tháng
 
 Đi càng nhiều, khoảng chênh càng rõ: đi 50 km/ngày, {{vision.ten}} tốn khoảng {{vision.xang50}} mỗi tháng, còn {{vario-160.ten}} tốn khoảng {{vario-160.xang50}}. Bạn có thể sử dụng công cụ tính [chi phí nuôi xe máy](/chi-phi-nuoi-xe) để nhập đúng quãng đường di chuyển của riêng mình và dự tính tổng chi phí gồm cả bảo dưỡng, nhớt máy.
+
+![Xe tay ga đi trong dòng xe trên phố](anh-3)
 
 ## Những điều cần lưu ý khi xem số liệu tiết kiệm xăng
 

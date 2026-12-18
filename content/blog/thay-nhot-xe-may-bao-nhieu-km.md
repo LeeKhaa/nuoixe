@@ -14,6 +14,8 @@ anh:
   - pexels: "41253516"
     alt: "Tay cầm que thăm dầu kiểm tra mức nhớt động cơ"
     chu_thich: "Ảnh minh họa: rút que thăm để xem mức và màu nhớt"
+  - tim: "pouring engine oil motorcycle"
+    alt: "Rót nhớt mới vào lỗ đổ dầu của động cơ"
 summary: "Với xe Honda đang bán ở Việt Nam, sách hướng dẫn sử dụng đặt mốc thay dầu động cơ lần đầu ở khoảng {{sl.nhot-honda-lan-dau}}, sau đó cứ khoảng {{sl.nhot-honda-dinh-ky}} thay một lần. Đi trên {{sl.nhot-honda-km-thang}}, hay chạy dưới mưa, đường bụi hoặc tốc độ cao thì nên thay sớm hơn mốc này."
 faq:
   - q: "Xe máy mới mua chạy bao nhiêu km thì thay nhớt lần đầu?"
@@ -86,6 +88,8 @@ Lượng dầu mỗi xe khác nhau, ghi ở mục thông số kỹ thuật cuố
 | [{{wave-alpha-110.ten}}](/xe/wave-alpha-110) | {{sl.nhot-wave-alpha}} | {{sl.nhot-wave-alpha-ra-may}} | JASO MA, độ nhớt 10W-30 |
 
 Sách Vision ghi hai mức dầu sau khi xả tùy phiên bản; con số trong bảng là mức lớn hơn. "Sau khi rã máy" là khi sửa lớn, máy khô hoàn toàn; thay nhớt thường chỉ cần mức "sau khi xả".
+
+![Rót nhớt mới vào lỗ đổ dầu của động cơ](anh-3)
 
 Điểm quan trọng nhất khi chọn nhớt là **đúng chuẩn cho loại xe**:
 

@@ -10,6 +10,10 @@ cars: [air-blade-160, vision]
 anh:
   - commons: "File:Xe-Air-Blade-Tai-Viet-Nam.jpg"
     alt: "Xe Honda Air Blade màu đen nâu đỗ trước cổng nhà"
+  - tim: "counting cash money hands"
+    alt: "Hai bàn tay đếm xấp tiền mặt"
+  - tim: "new scooters showroom"
+    alt: "Xe tay ga mới xếp hàng trong cửa hàng"
 summary: "Trả trước càng nhiều thì lãi càng ít: mỗi {{tt.trieu}} trả trước thêm bớt được {{tt.lai-moi-trieu12}} tiền lãi nếu vay 12 tháng, lãi giảm dần 1,5%/tháng. Mức 30% đến {{tt50.pct}} giá xe là hợp lý nếu sau khi trả vẫn còn tiền dự phòng."
 faq:
   - q: "Mua xe trả góp không trả trước được không?"
@@ -60,6 +64,8 @@ Nói cách khác, mỗi đồng bạn đưa vào trả trước đang "sinh lờ
 - **Thu nhập không đều** (làm tự do, bán hàng, chạy xe công nghệ). Tiền góp mỗi tháng thấp giúp tháng ít việc vẫn trả được, tránh trễ hạn.
 - **Gói vay lãi cao hoặc nhiều phí.** Khoản vay càng đắt thì càng nên vay ít.
 
+![Hai bàn tay đếm xấp tiền mặt](anh-2)
+
 ## Khi nào nên giữ tiền, trả trước ít hơn?
 
 - **Trả xong là cạn túi.** Xe mới vẫn cần tiền xăng, gửi xe, bảo hiểm bắt buộc {{phi.bao-hiem}}/năm, chưa kể lệ phí trước bạ và biển số lúc đăng ký. Ốm đau, mất việc mà không còn đồng nào thì dễ trễ hạn trả góp, mất thêm phí phạt và ảnh hưởng lịch sử tín dụng.
@@ -68,6 +74,8 @@ Nói cách khác, mỗi đồng bạn đưa vào trả trước đang "sinh lờ
 ## Trả trước 0 đồng có nên không?
 
 Chỉ nên khi thật sự cần xe ngay và chưa có tiền. Lúc đó bạn vay toàn bộ giá xe: với {{ab160.ten}}, vay 12 tháng thì mỗi tháng góp **{{tt0.gop12}}**, tổng lãi **{{tt0.lai12}}**.
+
+![Xe tay ga mới xếp hàng trong cửa hàng](anh-3)
 
 Nếu tiền góp đó quá sức, đừng kéo kỳ hạn ra cho nhẹ tháng mà nên nghĩ tới xe rẻ hơn. Ví dụ [{{vision.ten}}](/xe/vision) giá đề xuất {{vision.gia}}, trả trước 30% ({{vision.tra-truoc}}) và vay 12 tháng thì mỗi tháng góp {{vision.gop12}}, tổng lãi {{vision.gop12-lai}}.
 

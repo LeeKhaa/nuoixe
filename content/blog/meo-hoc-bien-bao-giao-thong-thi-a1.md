@@ -14,6 +14,8 @@ anh:
   - commons: "File:Road sign, Hải Vân Pass, Vietnam (6944549862).jpg"
     alt: "Biển nền xanh báo địa phận Đà Nẵng trên đèo Hải Vân"
     chu_thich: "Biển chữ nhật nền xanh chữ trắng thuộc nhóm biển chỉ dẫn: chỉ báo thông tin, không cấm hay bắt buộc"
+  - tim: "traffic police officer directing traffic"
+    alt: "Cảnh sát giao thông điều khiển xe ở ngã tư"
 summary: "Đừng học thuộc từng câu. Nhìn hình dạng và màu để biết biển thuộc nhóm nào (tròn viền đỏ là cấm, tam giác vàng là nguy hiểm, tròn xanh là hiệu lệnh, vuông xanh là chỉ dẫn), rồi học kỹ các cặp biển dễ nhầm. Phần biển báo có {{sl.gplx-a1-bien-bao}} trong bộ {{sl.gplx-a1-bo-cau}} ôn thi A1, mỗi đề có 8 câu."
 faq:
   - q: "Đề thi lý thuyết A1 có bao nhiêu câu biển báo?"
@@ -102,6 +104,8 @@ Hai câu trong phần quy định chung hỏi về biển báo nhưng không có
 2. Khi cùng một chỗ có **biển cố định** và **biển tạm thời** mang ý nghĩa khác nhau, phải theo **biển tạm thời**.
 
 Cách nhớ: cái gì "mới đặt ra cho tình huống lúc này" thì có hiệu lực cao hơn. Người điều khiển giao thông đứng đó hôm nay, biển tạm thời đặt vì đường đang sửa, nên đều thắng biển cố định.
+
+![Cảnh sát giao thông điều khiển xe ở ngã tư](anh-3)
 
 ## Lộ trình ôn biển báo thi A1 trong 5 buổi
 

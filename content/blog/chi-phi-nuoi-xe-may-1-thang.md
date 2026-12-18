@@ -13,6 +13,8 @@ anh:
   - ai: "close-up of used engine oil draining from the drain bolt under a scooter engine into a black plastic pan, mechanic hand holding a wrench, small motorbike repair shop in Vietnam, daylight, plain unbranded objects"
     alt: "Thợ thay nhớt cho xe tay ga ở tiệm sửa xe"
     chu_thich: "Ảnh minh họa: thay nhớt định kỳ là khoản chi đều đặn"
+  - tim: "motorbike parking lot rows"
+    alt: "Bãi gửi xe máy xếp thành hàng dài"
 summary: "Đi 30 km/ngày, 26 ngày/tháng, {{vision.ten}} tốn khoảng {{vision.nuoi30}} mỗi tháng cho xăng và bảo hiểm bắt buộc. Gửi xe tháng trên phố trong Vành đai I Hà Nội thêm {{sl.gui-xe-thang-hn}}, chưa kể nhớt và bảo dưỡng."
 faq:
   - q: "Nuôi xe máy 1 tháng tốn bao nhiêu là bình thường?"
@@ -65,6 +67,8 @@ Số hãng công bố đo trong điều kiện chuẩn. Đi phố đông, chở 
 ## Tiền gửi xe: phụ thuộc nơi bạn sống
 
 Đây là khoản chênh lệch nhiều nhất giữa người này với người khác. Có người không mất đồng nào vì nhà có chỗ để, chỗ làm có bãi miễn phí. Có người phải gửi cả ở nhà lẫn chỗ làm.
+
+![Bãi gửi xe máy xếp thành hàng dài](anh-3)
 
 Lấy Hà Nội làm ví dụ, theo quyết định của UBND thành phố có hiệu lực từ 15/10/2026, tại các điểm trông giữ trên lòng đường, hè phố do thành phố đầu tư:
 

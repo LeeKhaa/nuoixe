@@ -14,6 +14,8 @@ anh:
   - pexels: "34888554"
     alt: "Người lái xe máy nhỏ qua bãi tập có thùng và lốp"
     chu_thich: "Ảnh minh họa bãi tập lái; sân thi A1 thật có hình số 8, vạch đường thẳng, vạch cản và đường gồ ghề"
+  - tim: "studying traffic signs book"
+    alt: "Người học luật giao thông với sách và bút"
 summary: "Đến hết tháng 2/2027, đề lý thuyết A1 có {{sl.gplx-a1-cau}}, làm trong {{sl.gplx-a1-phut}}, đậu khi đúng từ {{sl.gplx-a1-dat}} và không sai câu điểm liệt. Từ 1/3/2027 theo Thông tư 108/2026/TT-BCA, đề tăng lên {{sl.gplx-2027-cau}}, làm trong {{sl.gplx-2027-phut}}, phải đúng từ {{sl.gplx-2027-dat}}. Thực hành chấm trên thang {{sl.gplx-th-thang}}, đạt từ {{sl.gplx-th-dat}}."
 faq:
   - q: "Thi bằng lái A1 năm 2026 bao nhiêu câu?"
@@ -61,6 +63,8 @@ Theo LuatVietnam, đề {{sl.gplx-a1-cau}} được bốc ngẫu nhiên từ b�
 | Sa hình và xử lý tình huống | 6 |
 
 Mỗi câu tính 1 điểm, mỗi câu có từ 2 đến 4 đáp án. Câu điểm liệt được bốc từ nhóm **{{sl.gplx-a1-liet}}** về tình huống mất an toàn nghiêm trọng; chọn sai câu này là trượt phần lý thuyết dù tổng điểm đủ.
+
+![Người học luật giao thông với sách và bút](anh-3)
 
 Hai nhóm nặng điểm nhất là **quy tắc giao thông** và **biển báo**, cộng lại chiếm hơn nửa đề, nên đây là hai phần nên học trước. Cách nhớ nhanh theo nhóm biển có trong bài [mẹo học biển báo giao thông thi A1](/blog/meo-hoc-bien-bao-giao-thong-thi-a1); muốn luyện riêng thì vào [chương biển báo của bộ đề A1](/thi-bang-lai-xe-may/bien-bao).
 

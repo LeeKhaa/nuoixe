@@ -14,6 +14,8 @@ anh:
   - pexels: "37773433"
     alt: "Đồng hồ xe số Yamaha có kim báo xăng và vạch đỏ"
     chu_thich: "Kim báo xăng chạm vạch đỏ là lúc nên ghé cây xăng"
+  - tim: "scooter fuel tank cap"
+    alt: "Nắp bình xăng xe tay ga đang mở"
 summary: "Bình xăng xe máy phổ thông chứa từ {{wave-alpha-110.binh}} lít (Wave Alpha, Blade, Super Cub) đến {{nmax.binh}} lít (NMAX); Vision {{vision.binh}} lít, Air Blade {{air-blade-125.binh}} lít, Lead {{lead-125.binh}} lít. Với giá xăng {{xang.gia}}/lít, đổ đầy bình Vision từ lúc cạn hết khoảng {{vision.day-binh}}."
 faq:
   - q: "Bình xăng xe Vision bao nhiêu lít, đổ đầy hết bao nhiêu tiền?"
@@ -61,6 +63,8 @@ Giá xăng đổi theo kỳ điều chỉnh, các số tiền trong bài tự c�
 | [{{nmax.ten}}](/xe/nmax) | {{nmax.binh}} | {{nmax.kml}} | {{nmax.day-binh}} |
 
 Trong nhóm tay ga, **Lead và SH160i** có bình lớn nhất của Honda, còn **Air Blade** chỉ có {{air-blade-125.binh}} lít dù là xe 125 đến 160 phân khối. Bình nhỏ không có nghĩa là xe tốn xăng hơn, chỉ là bạn phải ghé cây xăng thường hơn.
+
+![Nắp bình xăng xe tay ga đang mở](anh-3)
 
 ## Dung tích bình xăng xe số
 

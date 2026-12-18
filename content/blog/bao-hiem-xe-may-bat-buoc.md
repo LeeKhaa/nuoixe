@@ -14,6 +14,8 @@ anh:
   - commons: "File:A City Police Traffic Patrol Vehicle.jpg"
     alt: "Xe tuần tra Cảnh sát giao thông trên phố"
     chu_thich: "Khi bị kiểm tra, có thể xuất trình giấy chứng nhận bảo hiểm bản giấy hoặc bản điện tử"
+  - tim: "paying insurance on smartphone"
+    alt: "Người dùng điện thoại thanh toán trực tuyến"
 summary: "Vẫn bắt buộc. Thông tư 158/2026/TT-BTC chỉ bãi bỏ Thông tư 04/2021/TT-BTC (văn bản hướng dẫn cũ) từ 15/12/2026; nghĩa vụ mua nằm ở Luật Kinh doanh bảo hiểm 2022 và Nghị định 67/2023/NĐ-CP. Phí xe từ 50 cc là {{sl.bh-phi-tren-50cc}}/năm chưa VAT ({{phi.bao-hiem}} gồm VAT), không có bị phạt {{sl.phat-khong-bh-tu}} đến {{sl.phat-khong-bh-den}}."
 faq:
   - q: "Từ 15/12/2026 xe máy có còn phải mua bảo hiểm bắt buộc không?"
@@ -102,6 +104,8 @@ Mức phạt các lỗi giấy tờ khác (không có bằng lái, không mang �
 - **Kiểm tra thông tin trên giấy**: biển số, số khung, số máy, thời hạn. Sai biển số thì khi cần bồi thường sẽ rắc rối.
 - **Cảnh giác với giấy bảo hiểm bán quá rẻ** ở lề đường: nếu không do doanh nghiệp được phép phát hành, giấy đó không có giá trị khi bị kiểm tra hay khi xảy ra tai nạn.
 - **Mua bán xe cũ**: khi xe đổi chủ trong thời hạn bảo hiểm, chủ xe cũ có quyền chấm dứt hợp đồng theo Nghị định 67/2023. Người mua nên kiểm tra giấy bảo hiểm còn hạn hay không, cùng lúc với việc [sang tên xe máy cũ](/blog/mua-xe-may-cu-co-nen-sang-ten-khong); tiền trước bạ và lệ phí đăng ký khi sang tên tính sẵn ở trang [phí sang tên xe máy cũ](/phi-sang-ten-xe).
+
+![Người dùng điện thoại thanh toán trực tuyến](anh-3)
 
 ## Nên làm gì tiếp?
 

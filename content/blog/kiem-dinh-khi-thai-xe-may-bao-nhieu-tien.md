@@ -14,6 +14,8 @@ anh:
   - commons: "File:Mekanik motor - motorcycle mechanic.jpg"
     alt: "Thợ tháo lắp động cơ xe máy số trong xưởng"
     chu_thich: "Bảo dưỡng định kỳ giúp xe dễ đạt chuẩn khí thải (ảnh minh hoạ)"
+  - tim: "motorcycle exhaust pipe"
+    alt: "Ống xả xe máy nhìn cận cảnh"
 summary: "Chưa có giá chính thức: đến ngày tra {{sl.kdkt-gia-han.ngay}}, Bộ Xây dựng mới có dự thảo cho cơ sở đăng kiểm tự định giá nhưng không vượt giá tối đa nhà nước quy định, và Quyết định 13/2026/QĐ-TTg yêu cầu địa phương lo nguồn lực để miễn phí lần kiểm định đầu tiên. Hà Nội, TP.HCM bắt đầu từ 01/07/2027."
 faq:
   - q: "Kiểm định khí thải xe máy lần đầu có mất tiền không?"
@@ -88,6 +90,8 @@ Hồ sơ chủ yếu là **giấy tờ về đăng ký xe**. Xe đã cải tạo
 5. Không đạt: cơ sở thông báo cho chủ xe và đưa thông tin vào phần mềm quản lý phương tiện vi phạm. Chủ xe sửa, bảo dưỡng rồi đưa xe đi kiểm lại.
 
 Giấy chứng nhận điện tử là lý do bạn nên kiểm tra trước thông tin đăng ký xe của mình: xe mua lại chưa sang tên sẽ vướng ở bước hồ sơ. Nếu đang dùng xe cũ đứng tên người khác, đọc bài [mua xe máy cũ có nên sang tên không](/blog/mua-xe-may-cu-co-nen-sang-ten-khong) để xử lý trước mốc kiểm định.
+
+![Ống xả xe máy nhìn cận cảnh](anh-3)
 
 ## Không kiểm định khí thải xe máy bị phạt bao nhiêu?
 

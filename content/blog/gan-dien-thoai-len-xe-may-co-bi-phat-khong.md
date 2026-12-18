@@ -14,6 +14,8 @@ anh:
   - commons: "File:Hanoi Traffic (174818911).jpeg"
     alt: "Dòng xe máy và ô tô trên một con phố Hà Nội"
     chu_thich: "Cấm dùng tay cầm điện thoại áp dụng cho mọi người lái xe đang di chuyển trên đường bộ"
+  - tim: "using phone while riding motorbike"
+    alt: "Người lái xe máy cầm điện thoại khi đi đường"
 summary: "Không, nếu điện thoại kẹp chắc trên giá đỡ và bạn chỉ nhìn bản đồ mà không cầm máy. Luật chỉ cấm dùng tay cầm và sử dụng điện thoại khi xe đang chạy; vi phạm bị phạt {{sl.phat-dien-thoai-xm-tu}} đến {{sl.phat-dien-thoai-xm-den}} và trừ 4 điểm bằng lái, gây tai nạn thì {{sl.phat-dien-thoai-tai-nan-tu}} đến {{sl.phat-dien-thoai-tai-nan-den}}."
 faq:
   - q: "Gắn điện thoại lên giá đỡ xe máy để xem Google Maps có bị phạt không?"
@@ -43,6 +45,8 @@ Ranh giới nằm ở bàn tay. Tháo máy khỏi giá để xem cho rõ, cầm 
 ## Trường hợp nào vẫn bị phạt khi dùng điện thoại trên xe máy?
 
 Bảng dưới gom các tình huống hay gặp. Mức tiền và trừ điểm lấy theo Nghị định 168/2024/NĐ-CP, đối chiếu với Cổng hành chính công Nghệ An và LuatVietnam, tra ngày {{sl.phat-dien-thoai-xm-tu.ngay}}.
+
+![Người lái xe máy cầm điện thoại khi đi đường](anh-3)
 
 | Tình huống khi lái xe máy | Có bị phạt không | Mức phạt |
 |---|---|---|

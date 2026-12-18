@@ -25,6 +25,10 @@ anh:
   - commons: "File:Hanoi Vietnam Waiting-at-the-red-lights-01.jpg"
     alt: "Người đi xe máy dừng chờ đèn trên phố Hà Nội"
     cat: center
+  - tim: "fuel pump price display gas station"
+    alt: "Cột bơm xăng hiện giá và số lít"
+  - tim: "scooter commuter morning traffic"
+    alt: "Người đi xe tay ga đi làm buổi sáng"
 ---
 **Cách tính tiền xăng xe máy** rất đơn giản: lấy số km đi mỗi tháng nhân với mức ăn xăng của xe, chia 100, rồi nhân với giá xăng. Ví dụ đi làm 25 km/ngày, xe ăn 2 L/100 km, xăng {{xang.gia}}/lít thì mỗi tháng hết khoảng **{{xang25.tien}}**.
 
@@ -72,6 +76,8 @@ Nếu bạn quen nói "1 lít đi được bao nhiêu km" thì đổi như sau: 
 ## Bước 3: Lấy giá xăng
 
 Giá xăng trong nước được điều chỉnh theo kỳ, và giá vùng 1 (thành phố lớn) khác vùng 2. Bài này dùng giá xăng {{xang.gia}}/lít ({{xang.ghi-chu}}). Giá mới nhất có ở trang [giá xăng hôm nay](/gia-xang).
+
+![Cột bơm xăng hiện giá và số lít](anh-2)
 
 Nếu xe bạn đổ loại xăng rẻ hơn, hãy thay giá đó vào công thức; tiền xăng giảm đúng theo tỉ lệ giá.
 
@@ -143,6 +149,8 @@ Cách chắc nhất là tự đo mức ăn xăng như ở Bước 2, rồi nhậ
 - Tắt máy khi dừng lâu (xe có ngắt động cơ tạm thời thì bật tính năng này).
 - Bảo dưỡng đúng hạn: nhớt, lọc gió, bugi.
 - Gộp các việc vặt vào một chuyến thay vì đi nhiều lần.
+
+![Người đi xe tay ga đi làm buổi sáng](anh-3)
 
 ## Tiền xăng chỉ là một phần tiền nuôi xe
 

@@ -10,6 +10,10 @@ cars: [air-blade-160, vision, lead-125, wave-alpha-110, sh-mode-125]
 anh:
   - commons: "File:Honda dealer, Au Co, West Lake (6923130608).jpg"
     alt: "Xe tay ga trưng bày trước cửa hàng Honda ở Hà Nội"
+  - tim: "calendar planning payments"
+    alt: "Tờ lịch tháng dùng để ghi kỳ trả tiền"
+  - tim: "calculating household budget"
+    alt: "Người ghi chép chi tiêu và bấm máy tính"
 summary: "Trả được thì chọn 12 tháng: cùng khoản vay {{vay.so-vay}}, lãi giảm dần 1,5%/tháng, 24 tháng tốn {{ky24.tong-lai}} tiền lãi, khoảng {{ky.lai-24-gap-12}} so với {{ky12.tong-lai}} của 12 tháng. Chỉ chọn 24 tháng khi tiền góp 12 tháng vượt sức trả mỗi tháng."
 faq:
   - q: "Trả góp 24 tháng có lãi suất cao hơn 12 tháng không?"
@@ -44,6 +48,8 @@ Kéo dài kỳ hạn thì phần "nhẹ" mỗi tháng nhỏ dần, còn phần l
 
 Cả ba kỳ hạn trong bảng đều dùng cùng mức lãi giảm dần 1,5%/tháng, tương đương khoảng **{{giam.lai-that-nam}}/năm**. Lãi suất không đổi, nhưng **thời gian bạn giữ nợ** thì khác.
 
+![Tờ lịch tháng dùng để ghi kỳ trả tiền](anh-2)
+
 Với lãi giảm dần, mỗi tháng bạn trả lãi trên số nợ còn lại. Vay 12 tháng thì nợ gốc giảm nhanh, phần lãi co lại nhanh. Vay 24 tháng thì mỗi tháng trả gốc ít hơn, dư nợ còn cao lâu hơn nên tháng nào cũng phải trả lãi trên số nợ lớn hơn.
 
 Quy về con số dễ nhớ: mỗi **{{tt.trieu}}** vay tốn **{{tt.lai-moi-trieu12}}** tiền lãi nếu trả trong 12 tháng, **{{tt.lai-moi-trieu24}}** nếu 24 tháng và **{{tt.lai-moi-trieu36}}** nếu 36 tháng.
@@ -72,6 +78,8 @@ Xe càng rẻ thì tiền góp 12 tháng càng thấp và khoản lãi chênh gi
 - Vay 24 tháng: khoảng **{{ky24.ra-thang}}** mỗi tháng.
 
 Chưa gồm gửi xe, nhớt và bảo dưỡng. Các khoản đó xem trong bài [chi phí nuôi xe máy 1 tháng](/blog/chi-phi-nuoi-xe-may-1-thang).
+
+![Người ghi chép chi tiêu và bấm máy tính](anh-3)
 
 **Chọn 12 tháng khi:**
 

@@ -21,6 +21,10 @@ anh:
   - commons: "File:Honda winner in anthoi phuquoc.jpg"
     alt: "Xe Honda Winner X màu đỏ bạc đỗ gần biển Phú Quốc"
     cat: center
+  - tim: "sport motorcycle 150cc"
+    alt: "Xe côn tay thể thao đỗ trên phố"
+  - tim: "motorcycle odometer dashboard"
+    alt: "Đồng hồ xe máy hiện số km đã đi"
 ---
 **Winner R ăn xăng {{winner-r.l100}} L/100 km** theo số Honda Việt Nam công bố, tức khoảng {{winner-r.kml}} km mỗi lít. Con số này cao hơn {{winner-x.ten}} đời trước ({{winner-x.l100}} L/100 km) khoảng {{winner.chenh-pct}}, nhưng lý do chính là **hai xe được đo theo hai cách khác nhau**, không phải xe mới tốn xăng hơn chừng đó.
 
@@ -72,6 +76,8 @@ Phần chênh này **chủ yếu đến từ cách đo** chứ không phải t�
 
 {{exciter-155-vva.ten}} và {{winner-x.ten}} cùng cách đo nên so trực tiếp được. {{winner-r.ten}} thì không. Phân tích kỹ hơn hai xe côn tay phổ biến có ở bài [Winner X hay Exciter 155](/blog/winner-x-hay-exciter-155).
 
+![Xe côn tay thể thao đỗ trên phố](anh-2)
+
 ## Cách tự đo mức ăn xăng của xe bạn
 
 Số do chính bạn đo là số chính xác nhất cho cách chạy của bạn. Làm như sau:
@@ -82,6 +88,8 @@ Số do chính bạn đo là số chính xác nhất cho cách chạy của bạ
 4. Mức ăn xăng (L/100 km) = số lít ÷ số km đã đi × 100.
 
 Làm 2 đến 3 lần rồi lấy trung bình để bớt sai số. Nhập con số này vào [công cụ tính chi phí nuôi xe](/chi-phi-nuoi-xe) để ra tiền xăng sát thực tế nhất.
+
+![Đồng hồ xe máy hiện số km đã đi](anh-3)
 
 ## Điều gì làm xe ăn xăng hơn số hãng công bố?
 

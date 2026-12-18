@@ -13,6 +13,8 @@ anh:
     chu_thich: "Xe máy trước một cửa hàng Honda ở Hà Nội"
   - commons: "File:Hanoi street scene- motorbikes (22522817795).jpg"
     alt: "Người đi xe tay ga chờ đèn đỏ ở Hà Nội"
+  - tim: "used motorbikes for sale"
+    alt: "Dãy xe máy cũ bày bán ở cửa hàng"
 summary: "Nên sang tên, và phải làm trong 30 ngày kể từ ngày ký giấy mua bán. Không sang tên, chủ xe cá nhân bị phạt {{sl.phat-khong-sang-ten-tu}} đến {{sl.phat-khong-sang-ten-den}}, trong khi tổng lệ phí sang tên một chiếc {{vision.ten}} đã dùng 3 đến 6 năm chỉ khoảng {{sangten.vision.5nam-tong}}."
 faq:
   - q: "Mua xe máy cũ không sang tên có bị phạt không?"
@@ -85,6 +87,8 @@ Ngoài tiền phạt, để xe đứng tên người khác kéo theo nhiều phi
 - **Khó bán lại**: người mua sau thường đòi xe chính chủ. Nếu chủ cũ đổi số điện thoại, chuyển nhà, bạn rất khó tìm họ để ký giấy.
 - **Rủi ro pháp lý**: xe gây tai nạn hoặc liên quan vụ việc, cơ quan chức năng sẽ xác minh người đứng tên trước. Người bán có thể bị liên lụy, người mua khó chứng minh xe là của mình nếu giấy mua bán viết tay không rõ ràng.
 - **Bảo hiểm và giấy tờ**: mua bảo hiểm, đổi giấy đăng ký khi mất đều cần thông tin chủ xe khớp với giấy tờ.
+
+![Dãy xe máy cũ bày bán ở cửa hàng](anh-3)
 
 ## Mua xe cũ chỉ có giấy viết tay thì làm sao?
 

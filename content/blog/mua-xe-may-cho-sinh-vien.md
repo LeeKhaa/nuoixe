@@ -11,6 +11,10 @@ anh:
   - commons: "File:Honda Wave 125 S 2007.jpg"
     alt: "Xe số Honda Wave màu xanh dương đỗ bên hồ"
     chu_thich: "Honda Wave 125 S bản Thái Lan đời 2007, kiểu dáng khác Wave Alpha bán ở Việt Nam"
+  - tim: "student riding scooter"
+    alt: "Sinh viên đi xe tay ga đến trường"
+  - tim: "motorbike helmet"
+    alt: "Mũ bảo hiểm đặt trên yên xe máy"
 summary: "Khi mua xe máy cho sinh viên, ưu tiên hàng đầu là giá xe và mức tiêu thụ nhiên liệu. Những mẫu xe như {{wave-alpha-110.ten}} có giá từ {{wave-alpha-110.gia}} hoặc {{vision.ten}} từ {{vision.gia}} là lựa chọn phổ biến giúp tối ưu chi phí."
 faq:
   - q: "Sinh viên nên chọn mua xe số hay xe tay ga?"
@@ -27,6 +31,8 @@ Khi chuẩn bị bước vào giảng đường, nhu cầu di chuyển của sin
 *   **Giá mua xe ban đầu:** Đây là khoản tiền lớn nhất cần chuẩn bị. Các mẫu xe số phổ thông thường có mức giá dễ tiếp cận, trong khi các dòng xe tay ga đòi hỏi ngân sách đầu tư ban đầu cao hơn.
 *   **Mức tiêu thụ xăng:** Quãng đường đi học mỗi ngày dao động từ 15 km/ngày đến 30 km/ngày. Chọn một mẫu xe tiết kiệm xăng giúp giảm bớt gánh nặng sinh hoạt phí mỗi tháng.
 *   **Chi phí bảo dưỡng và sửa chữa:** Các dòng xe phổ thông, phụ tùng dễ tìm, giá sửa chữa hợp lý sẽ giúp bạn không phải lo lắng nhiều khi xe gặp trục trặc trên đường.
+
+![Sinh viên đi xe tay ga đến trường](anh-2)
 
 ## So sánh các mẫu xe máy phổ biến dành cho sinh viên
 
@@ -61,6 +67,8 @@ Ngoài xăng và gửi xe, có vài khoản không phát sinh hằng tháng như
 | Sang tên | Không cần, xe đứng tên bạn hoặc gia đình từ đầu | Bắt buộc làm; chủ xe không làm thủ tục bị phạt {{sl.phat-khong-sang-ten-tu}} đến {{sl.phat-khong-sang-ten-den}} |
 
 Chu kỳ kiểm định và mức phí cụ thể tra ở công cụ [kiểm định khí thải xe máy](/kiem-dinh-khi-thai). Nếu định mua xe cũ của anh chị khóa trên cho rẻ, đọc trước bài [mua xe máy cũ có nên sang tên không](/blog/mua-xe-may-cu-co-nen-sang-ten-khong) và tính lệ phí bằng công cụ [phí sang tên xe máy](/phi-sang-ten-xe), vì tiền sang tên có thể làm chiếc xe cũ không còn rẻ như ban đầu.
+
+![Mũ bảo hiểm đặt trên yên xe máy](anh-3)
 
 Với xe mới, cách nhẹ nhất cho sinh viên là mua bảo hiểm một lần cho cả năm, giữ giấy tờ xe (đăng ký, bảo hiểm) trong ví hoặc dùng bản điện tử trên ứng dụng VNeID nếu đã tích hợp, để tránh bị phạt vì quên giấy tờ khi đi đường.
 

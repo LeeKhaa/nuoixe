@@ -21,6 +21,10 @@ anh:
   - commons: "File:Honda Airblade 125 scooters. Cambodia, Sihanoukville.jpg"
     alt: "Xe tay ga Honda Air Blade 125 đời cũ màu đỏ đen"
     cat: center
+  - tim: "calculator money notes"
+    alt: "Máy tính bỏ túi đặt cạnh xấp tiền"
+  - tim: "reading loan contract document"
+    alt: "Người đọc kỹ tờ hợp đồng vay trên bàn"
 ---
 **Lãi phẳng và lãi giảm dần** khác nhau ở chỗ tiền lãi được tính trên số nào: lãi phẳng tính trên **số vay ban đầu** suốt kỳ hạn, còn lãi giảm dần tính trên **số nợ còn lại**. Vì vậy cùng ghi "1,5%/tháng", lãi phẳng có lãi suất thật khoảng {{phang.lai-that-nam}}/năm, gần gấp đôi lãi giảm dần ({{giam.lai-that-nam}}/năm).
 
@@ -85,6 +89,8 @@ Cách đọc: một gói "lãi phẳng 1%/tháng" ({{qd1.k12}}/năm) thật ra �
 
 Tháng đầu hai cách tính ra tiền lãi bằng nhau, nên lúc tư vấn nghe như nhau. Khác biệt nằm ở các tháng sau: với lãi giảm dần, mỗi tháng bạn trả bớt gốc nên tiền lãi nhỏ lại; với lãi phẳng, bạn **vẫn trả lãi cho cả phần gốc đã trả xong**.
 
+![Máy tính bỏ túi đặt cạnh xấp tiền](anh-2)
+
 Tới tháng cuối, bạn chỉ còn nợ một phần nhỏ nhưng vẫn trả lãi như lúc mới vay toàn bộ. Đó là lý do lãi suất thật của lãi phẳng gần gấp đôi con số ghi trên giấy.
 
 ## Cách nhận biết hợp đồng tính lãi phẳng
@@ -92,6 +98,8 @@ Tới tháng cuối, bạn chỉ còn nợ một phần nhỏ nhưng vẫn trả
 - **Xin lịch trả nợ** (bảng từng kỳ). Tiền lãi các kỳ bằng nhau là lãi phẳng; nhỏ dần là lãi giảm dần.
 - Để ý cách nói: "lãi tính trên số tiền vay" hay "lãi cố định mỗi tháng" thường là lãi phẳng. "Lãi tính trên dư nợ còn lại" là lãi giảm dần.
 - Hỏi thẳng lãi suất quy ra theo năm và tính trên dư nợ còn lại; con số này giúp so các gói dễ hơn.
+
+![Người đọc kỹ tờ hợp đồng vay trên bàn](anh-3)
 
 ## Kỳ hạn dài hơn thì trả lãi nhiều hơn
 

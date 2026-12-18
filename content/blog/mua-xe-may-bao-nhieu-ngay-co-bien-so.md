@@ -14,6 +14,8 @@ anh:
   - pexels: "12164175"
     alt: "Xe Vespa màu đen gắn biển số trắng phía sau"
     chu_thich: "Biển số xe máy gắn ở đuôi xe; biển cấp ngay khi hồ sơ hợp lệ"
+  - tim: "documents folder papers desk"
+    alt: "Tập giấy tờ đặt trên bàn làm thủ tục"
 summary: "Theo Thông tư 79/2024/TT-BCA, biển số xe máy mới được cấp ngay sau khi cơ quan đăng ký nhận đủ hồ sơ hợp lệ, còn chứng nhận đăng ký xe cấp trong không quá 2 ngày làm việc. Thời gian chờ thực tế chủ yếu nằm ở khâu kê khai và nộp lệ phí trước bạ trước khi mang xe đi đăng ký."
 faq:
   - q: "Mua xe máy mới bao lâu thì có biển số?"
@@ -71,6 +73,8 @@ Thông tư 79/2024/TT-BCA chia hồ sơ đăng ký lần đầu thành 4 nhóm:
 - **Chứng từ hoàn thành nghĩa vụ tài chính** (Điều 13): chứng từ đã nộp lệ phí trước bạ.
 
 Khi nhận xe, hãy kiểm tra hóa đơn ghi đúng họ tên, số căn cước, số khung, số máy. Thông tin lệch giữa giấy tờ và xe thật thì hồ sơ chưa đạt, bạn phải quay lại cửa hàng xin sửa rồi mới đăng ký được.
+
+![Tập giấy tờ đặt trên bàn làm thủ tục](anh-3)
 
 ## Đăng ký xe máy mới tốn bao nhiêu tiền?
 

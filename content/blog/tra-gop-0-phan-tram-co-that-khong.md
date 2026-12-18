@@ -23,6 +23,10 @@ anh:
   - commons: "File:Motorbikes in Hanoi (22901065530).jpg"
     alt: "Hàng xe máy đỗ dọc bờ Hồ Tây, Hà Nội về đêm"
     cat: center
+  - tim: "contract fine print magnifying glass"
+    alt: "Kính lúp soi dòng chữ nhỏ trong hợp đồng"
+  - tim: "motorcycle dealership showroom"
+    alt: "Khách xem xe trong cửa hàng xe máy"
 ---
 **Trả góp 0%** chỉ có nghĩa là **lãi suất bằng 0**, chưa chắc bạn không mất thêm đồng nào. Nếu gói kèm bảo hiểm khoản vay, phí hồ sơ hay phí thu hộ, bạn vẫn trả nhiều hơn giá xe; quy ra lãi suất thì không còn là 0%. Ví dụ trong bài, gói 0% có phí tương đương lãi suất thật **{{0.lai-that-nam}}/năm**.
 
@@ -49,6 +53,8 @@ Công ty tài chính ít khi công bố một bảng phí chung cho gói 0%, nê
 - **Bảo hiểm khoản vay**: Home Credit viết phí bảo hiểm thường từ **{{sl.bh-vay-tu}} đến {{sl.bh-vay-den}}** với khoản vay khoảng {{sl.bh-vay-khoan-tu}} đến {{sl.bh-vay-khoan-den}} (tra ngày {{sl.bh-vay-tu.ngay}}). Quy ra phần trăm là khoảng 2,5% đến 5% số vay. Ví dụ bên dưới dùng mức 5% để bạn thấy rõ tác động; được chào cao hơn mức này thì nên hỏi lại.
 - **Giá xe khi mua trả góp**: cũng theo Home Credit, giá xe có thể bị đẩy lên **{{sl.gia-tra-gop-chenh-tu}} đến {{sl.gia-tra-gop-chenh-den}}** so với trả thẳng bằng tiền mặt. Khoản chênh này không nằm trong hợp đồng vay nên rất dễ bị bỏ sót.
 - **Phí trả trước hạn**: Home Credit ghi khoản vay lãi 0% được tất toán sớm miễn phí, còn khoản vay có lãi trên 0% phải đóng thêm {{sl.hc-phi-tat-toan}} giá trị khoản vay. Công ty khác có thể tính khác, nên vẫn phải hỏi.
+
+![Kính lúp soi dòng chữ nhỏ trong hợp đồng](anh-2)
 
 ## Ví dụ: gói 0% có phí với {{ab160.ten}}
 
@@ -94,6 +100,8 @@ Nếu tiền trả mỗi tháng của gói 0% quá sức, kéo dài kỳ hạn �
 - Trễ hạn một kỳ thì phạt thế nào?
 
 Xin tất cả câu trả lời bằng giấy hoặc ghi trong hợp đồng, đừng chỉ nghe tư vấn miệng.
+
+![Khách xem xe trong cửa hàng xe máy](anh-3)
 
 ## Cách đọc hợp đồng gói 0% trong 5 phút
 

@@ -14,6 +14,8 @@ anh:
   - pexels: "7362949"
     alt: "Người ngồi trên xe máy đang dừng, xem điện thoại"
     chu_thich: "Ảnh minh họa: tra phạt nguội trên điện thoại khi xe đã dừng hẳn"
+  - tim: "traffic surveillance camera"
+    alt: "Camera giám sát giao thông gắn trên cột"
 summary: "Xe máy bị phạt nguội khi camera ghi lại lỗi mà CSGT không dừng xe tại chỗ. Bạn tra theo biển số trên trang của Cục CSGT hoặc ứng dụng VNeTraffic; công an gửi thông báo về chủ xe, và nếu quá {{sl.phat-nguoi-han-giai-quyet}} kể từ ngày gửi mà không đến giải quyết thì xe bị đưa vào trạng thái cảnh báo. Có quyết định xử phạt rồi thì nộp tiền trực tuyến trên Cổng Dịch vụ công quốc gia."
 faq:
   - q: "Phạt nguội xe máy tra ở đâu chính xác nhất?"
@@ -93,6 +95,8 @@ Camera giao thông và camera AI ở các thành phố lớn thường ghi lại
 | Không đội mũ bảo hiểm hoặc không cài quai đúng quy cách | {{sl.phat-xm-400-tu}} đến {{sl.phat-xm-400-den}} | Không |
 
 Muốn tra đủ các lỗi khác (dừng đỗ sai chỗ, không gương, chở quá số người…) kèm số điểm bị trừ, dùng [công cụ tra mức phạt xe máy](/muc-phat-xe-may). Lỗi dùng điện thoại khi lái cũng có thể bị camera ghi lại, xem [gắn điện thoại lên xe máy có bị phạt không](/blog/gan-dien-thoai-len-xe-may-co-bi-phat-khong).
+
+![Camera giám sát giao thông gắn trên cột](anh-3)
 
 ## Cảnh giác tin nhắn phạt nguội giả
 

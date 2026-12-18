@@ -14,6 +14,8 @@ anh:
   - pexels: "7111490"
     alt: "Tờ giấy ghi chữ Paid, Due cạnh máy tính bỏ túi"
     chu_thich: "Trễ hạn một kỳ là phát sinh lãi phạt, nên ghi sẵn ngày đến hạn mỗi tháng."
+  - tim: "comparing two documents calculator"
+    alt: "Hai tờ giấy tính toán đặt cạnh máy tính"
 summary: "Không có một mức chung: FE Credit công bố từ 0% đến {{sl.fe-lai-xm-max}} tính trên dư nợ ban đầu, Home Credit từ 0% đến {{sl.hc-lai-xm-max}}. Lãi phẳng {{qd1-5.muc}}/tháng nghe nhỏ nhưng quy ra lãi thật khoảng {{qd1-5.k12}}/năm, nên luôn hỏi cách tính lãi và các phí trước khi ký."
 faq:
   - q: "Lãi suất mua xe máy trả góp hiện nay bao nhiêu một tháng?"
@@ -109,6 +111,8 @@ Khi cửa hàng đưa ra hai, ba gói, đừng so con số phần trăm in to tr
 5. **Tự tính lại** bằng [công cụ tính trả góp xe máy](/tra-gop-xe-may): nhập giá xe, tiền trả trước, kỳ hạn và lãi suất để xem tiền góp mỗi tháng và tổng lãi.
 
 Nếu tổng tiền trả góp làm bạn phải cắt bớt chi tiêu thiết yếu, cân nhắc chọn xe rẻ hơn như [Honda Vision](/xe/vision) thay vì vay dài. Tiền góp xe cũng nên tính chung với tiền xăng, bảo hiểm, bảo dưỡng hàng tháng trong [cẩm nang mua xe trả góp](/mua-xe-tra-gop).
+
+![Hai tờ giấy tính toán đặt cạnh máy tính](anh-3)
 
 ## Nên làm gì tiếp?
 

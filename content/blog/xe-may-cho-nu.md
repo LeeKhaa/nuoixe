@@ -13,6 +13,8 @@ anh:
   - commons: "File:Honda Vision 110-002.JPG"
     alt: "Xe tay ga Honda Vision màu trắng đỗ cạnh bãi cỏ"
     chu_thich: "Honda Vision bản bán ở châu Âu, kiểu dáng khác bản bán ở Việt Nam"
+  - tim: "woman riding scooter"
+    alt: "Người phụ nữ chạy thử xe tay ga"
 summary: "Xe máy cho nữ nên chọn xe tay ga nhẹ, yên thấp: {{gear-125-hybrid.ten}} có yên thấp nhất nhóm ({{gear-125-hybrid.yen}}), {{vision.ten}} nhẹ ({{vision.kg}}) và ít tốn xăng ({{vision.xang30}}/tháng khi đi 30 km/ngày), {{janus-125.ten}} rẻ nhất (từ {{janus-125.gia}})."
 faq:
   - q: "Xe máy nào nhẹ nhất cho nữ?"
@@ -97,6 +99,8 @@ Nhiều bạn sinh viên, người mới đi làm chọn trả góp. Với trả
 - **Dắt và dựng chân chống giữa**: làm thử ở cửa hàng, xe nặng quá sẽ rất mệt khi dùng hằng ngày.
 - **Mở cốp thử mũ của bạn**: mũ bảo hiểm cả đầu có thể không vừa cốp nhỏ.
 - **Nhớ số tham khảo**: số hãng công bố đo trong điều kiện chuẩn, tiền xăng thực tế còn tùy cách đi và giá xăng từng kỳ.
+
+![Người phụ nữ chạy thử xe tay ga](anh-3)
 
 ## Nên làm gì tiếp?
 

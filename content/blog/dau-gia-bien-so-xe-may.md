@@ -14,6 +14,8 @@ anh:
   - pexels: "7241619"
     alt: "Hai bàn tay gõ phím máy tính xách tay"
     chu_thich: "Ảnh minh họa: đấu giá biển số diễn ra hoàn toàn trực tuyến"
+  - tim: "motorcycle license plate close up"
+    alt: "Biển số xe máy gắn phía sau xe"
 summary: "Biển số xe máy được đấu giá trực tuyến từ năm 2025 theo Luật Trật tự, an toàn giao thông đường bộ 2024 và Nghị định 156/2024/NĐ-CP. Giá khởi điểm mỗi biển là {{sl.dgbs-xm-khoi-diem}}, tiền đặt trước bằng giá khởi điểm, bước giá {{sl.dgbs-xm-buoc-gia}}; trúng thì nộp đủ tiền trong {{sl.dgbs-nop-tien}} và đăng ký xe trong 12 tháng."
 faq:
   - q: "Giá khởi điểm đấu giá biển số xe máy là bao nhiêu?"
@@ -90,6 +92,8 @@ Vì vậy chỉ trả giá khi đã chắc có tiền và có kế hoạch mua x
 ## Biển số trúng đấu giá có bán lại được không?
 
 **Không bán riêng biển được.** Điều 38 Luật Trật tự, an toàn giao thông đường bộ 2024 cấm chuyển nhượng, trao đổi, tặng cho, để thừa kế biển số trúng đấu giá một cách riêng lẻ. Biển cũng chỉ cấp cho chính người trúng đấu giá (Điều 22 Nghị định 156/2024/NĐ-CP).
+
+![Biển số xe máy gắn phía sau xe](anh-3)
 
 Điều luật cho phép là **chuyển nhượng, tặng cho, để thừa kế chiếc xe đang gắn biển trúng đấu giá**. Nói cách khác, biển đi theo xe. Người mua lại xe làm thủ tục sang tên như xe cũ thông thường; các khoản lệ phí và việc giữ biển khi sang tên có ở bài [mua xe máy cũ có nên sang tên không](/blog/mua-xe-may-cu-co-nen-sang-ten-khong) và công cụ [tính phí sang tên xe máy](/phi-sang-ten-xe).
 

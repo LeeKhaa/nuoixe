@@ -14,6 +14,8 @@ anh:
   - pexels: "27650723"
     alt: "Sân tập lái xe máy có vạch hình số 8 nhìn từ trên cao"
     chu_thich: "Ảnh minh họa một sân tập lái ở nước ngoài; sân sát hạch A1 ở Việt Nam cũng có bài đi hình số 8"
+  - tim: "driver license card"
+    alt: "Thẻ giấy phép lái xe cầm trên tay"
 summary: "Theo Thông tư 108/2026/TT-BCA (hiệu lực từ 1/7/2026), người đạt sát hạch A1 được cấp bằng lái điện tử trong 2 giờ kể từ khi kỳ sát hạch kết thúc, còn thẻ PET được in và trả trong ba ngày rưỡi làm việc. Phần mất thời gian nhất là học đủ giờ và chờ lịch thi do cơ sở đào tạo sắp xếp."
 faq:
   - q: "Thi bằng lái A1 xong bao lâu thì có bằng?"
@@ -50,6 +52,8 @@ Theo Thư Viện Pháp Luật tóm tắt khoản 1 Điều 19 của thông tư, 
 ## Có bằng trên VNeID rồi đã được chạy xe chưa?
 
 Được. Theo thông tin của Cục Cảnh sát giao thông được Luật sư Việt Nam (lsvn.vn) đăng lại, khi điều khiển xe, người lái **có thể xuất trình giấy phép lái xe đã cập nhật trên ứng dụng VNeID**. Nếu ứng dụng chưa hiện bằng, bạn có thể cung cấp số giấy phép để cán bộ tra cứu trên hệ thống.
+
+![Thẻ giấy phép lái xe cầm trên tay](anh-3)
 
 Vì bằng điện tử có gần như ngay sau kỳ thi, bạn không cần chờ thẻ PET mới được đi xe. Tuy vậy, nên làm sẵn hai việc:
 

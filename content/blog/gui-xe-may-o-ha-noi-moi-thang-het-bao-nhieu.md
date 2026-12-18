@@ -10,6 +10,10 @@ cars: [vision, wave-alpha-110]
 anh:
   - commons: "File:Motorbikes at hanoi vietnam.jpg"
     alt: "Hàng dài xe máy gửi trên vỉa hè dưới tán cây ở Hà Nội"
+  - tim: "motorbike parking basement"
+    alt: "Hầm gửi xe máy trong tòa nhà"
+  - tim: "refueling motorbike gas station"
+    alt: "Người đổ xăng cho xe máy ở cây xăng"
 summary: "Gửi xe máy theo tháng tại điểm trông giữ trên lòng đường, hè phố trong Vành đai I Hà Nội là {{sl.gui-xe-thang-hn}}, riêng các phố cần hạn chế xe ở khu lõi là {{sl.gui-xe-thang-hn-loi}}. Cả năm hết {{gx.nam}} đến {{gx.nam-loi}}."
 faq:
   - q: "Giá gửi xe này áp dụng ở bãi chung cư, tòa văn phòng không?"
@@ -41,6 +45,8 @@ Lưu ý phạm vi: bảng giá này dành cho điểm trông giữ xe trên lòn
 
 Cách tính: **số lượt hòa vốn = giá vé tháng ÷ giá một lượt**. Gửi nhiều lượt hơn con số đó thì vé tháng rẻ hơn.
 
+![Hầm gửi xe máy trong tòa nhà](anh-2)
+
 So với gửi lượt cả ngày và đêm ({{sl.gui-xe-luot-hn}}):
 
 - Vé tháng {{sl.gui-xe-thang-hn}}: hòa vốn sau **{{gx.hoa-von}} lượt**.
@@ -55,6 +61,8 @@ Vé tháng thường gắn với một điểm gửi. Mỗi ngày đỗ một n�
 ## Tiền gửi xe so với tiền xăng
 
 Nhiều người tính tiền nuôi xe chỉ nghĩ tới xăng. Thật ra ở Hà Nội, tiền gửi xe tháng có thể ngang hoặc hơn tiền xăng.
+
+![Người đổ xăng cho xe máy ở cây xăng](anh-3)
 
 | Trường hợp | Tiền xăng mỗi tháng | Vé gửi xe tháng |
 |---|---:|---:|

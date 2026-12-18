@@ -14,6 +14,8 @@ anh:
   - commons: "File:2023 Honda CBR150R ABS.jpg"
     alt: "Honda CBR150R ABS đỏ trắng xanh trong cửa hàng"
     chu_thich: "Honda CBR150R ABS đời 2023 tại một cửa hàng ở Thái Lan"
+  - tim: "motorcycle clutch lever hand"
+    alt: "Tay bóp côn trên tay lái xe côn tay"
 summary: "Trong các xe côn tay đang bán có số hãng công bố, Yamaha MT-15 ăn ít xăng nhất (khoảng {{sl.mt15-l100}}), kế đến XS155R ({{sl.xs155r-l100}}) và {{exciter-155-vva.ten}} ({{exciter-155-vva.l100}} lít/100 km). {{cbr150r.ten}} ăn nhiều nhất ({{cbr150r.l100}} lít/100 km)."
 faq:
   - q: "Xe côn tay nào tiết kiệm xăng nhất hiện nay?"
@@ -103,6 +105,8 @@ Số hãng công bố đo trên máy theo kịch bản cố định; chạy ngo�
 - **Thay nhớt và lọc gió đúng hạn** theo sổ bảo dưỡng của hãng.
 
 Muốn biết xe mình ăn xăng thật bao nhiêu, đổ đầy bình, ghi số km, chạy đến lần đổ đầy tiếp theo rồi lấy số lít chia quãng đường. Làm hai, ba lần sẽ ra con số đáng tin hơn số trên giấy.
+
+![Tay bóp côn trên tay lái xe côn tay](anh-3)
 
 ## Nên chọn xe côn tay nào nếu muốn tiết kiệm?
 

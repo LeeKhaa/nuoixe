@@ -14,6 +14,8 @@ anh:
   - commons: "File:Yezdi Roadking 2 two stroke engine closeup. two-wheeler motor macro photo motorcycle Ideal Jawa. India traditional vintage Desi Indian bike. Image photographed India by Etan Doronne.jpg"
     alt: "Động cơ xe máy đời cũ có bộ chế hòa khí lộ ra"
     chu_thich: "Bộ chế hòa khí (bình xăng con) trên một xe máy đời cũ chụp ở Ấn Độ"
+  - tim: "fuel nozzle filling motorbike"
+    alt: "Vòi bơm xăng đang đổ vào bình xe máy"
 summary: "Với hầu hết xe máy đang chạy ở Việt Nam, xăng E10 không gây hại: Honda, Yamaha, Piaggio, SYM xác nhận đa số mẫu xe dùng được mà không cần chỉnh sửa. Nhóm nên giữ xăng E5 là xe Yamaha chế hòa khí sản xuất trước 2017, một số mẫu Suzuki đời cũ và xe quá cũ lâu không bảo dưỡng hệ thống nhiên liệu."
 faq:
   - q: "Xăng E10 có làm hỏng động cơ xe máy không?"
@@ -84,6 +86,8 @@ Bộ Công Thương cũng nhắc: đừng tự mua cồn pha vào xăng ở nhà
 ## Đổ xăng E10 có hao xăng hơn không? Tính ra tiền
 
 Theo giải đáp của Bộ Công Thương, mức tiêu hao của xăng E10 có thể **nhiều hơn xăng khoáng cùng loại khoảng 2 đến 3%**, và cũng có thử nghiệm cho thấy xe đi được xa hơn khi dùng E10. Nói cách khác, chênh lệch nhỏ và không phải xe nào cũng hao hơn.
+
+![Vòi bơm xăng đang đổ vào bình xe máy](anh-3)
 
 Để dễ hình dung, đây là tiền xăng mỗi tháng của hai xe phổ biến khi đi 30 km/ngày, 26 ngày/tháng, theo mức ăn xăng hãng công bố và giá {{xang.gia}}/lít:
 
