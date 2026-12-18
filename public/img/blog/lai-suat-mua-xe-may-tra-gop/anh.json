@@ -1,5 +1,5 @@
 {
-  "hash": "2a3e261a4627",
+  "hash": "fb160ecaae51",
   "cover": "cover.jpg",
   "items": [
     {
@@ -28,9 +28,9 @@
         800,
         1200
       ],
-      "spec": "ai:Vietnamese customer and a bank loan officer discussing a motorbike loan across a desk with blank papers and a calculator in a bright office with plain walls, no signs, no text anywhere:2",
+      "spec": "ai:Close-up of a desk where a Vietnamese loan officer points a pen at a calculator for a customer, a motorbike key and blank papers on the desk, softly blurred plain background, no text anywhere:3",
       "nguon": "ai",
-      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): Vietnamese customer and a bank loan officer discussing a motorbike loan across a desk with blank papers and a calculator in a bright office with plain walls, no signs, no text anywhere",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): Close-up of a desk where a Vietnamese loan officer points a pen at a calculator for a customer, a motorbike key and blank papers on the desk, softly blurred plain background, no text anywhere",
       "credit": "Ảnh minh họa tạo bằng AI",
       "artist": "AI",
       "license": "Ảnh tạo bằng AI",
