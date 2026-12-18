@@ -1,5 +1,5 @@
 {
-  "hash": "c8cab77cb050",
+  "hash": "530f4aba4ac8",
   "cover": "cover.jpg",
   "items": [
     {
@@ -28,13 +28,30 @@
         800,
         1200
       ],
-      "spec": "pexels:41253516",
+      "spec": "tim:Vietnam motorbike oil change:1:",
       "nguon": "pexels",
-      "moTa": "Close-up view of a hand checking engine oil using a dipstick in a garage setting.",
-      "credit": "Ảnh: Erik Mclean · Pexels",
-      "artist": "Erik Mclean",
+      "query": "Vietnam motorbike oil change",
+      "chon": 1,
+      "chosen": "pexels:28219465",
+      "ungVien": [
+        "pexels:28219465",
+        "pexels:29127886",
+        "pexels:14020941",
+        "pexels:39325575",
+        "pexels:32381153",
+        "pexels:28902773",
+        "pexels:37375272",
+        "pexels:34154748",
+        "pixabay:5843476",
+        "pixabay:7379683",
+        "pixabay:8104131",
+        "pixabay:4559795"
+      ],
+      "moTa": "A candid street scene in Ho Chi Minh City showcasing local life with motorbikes and people",
+      "credit": "Ảnh: Hom Nay Chup Gi · Pexels",
+      "artist": "Hom Nay Chup Gi",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/close-up-of-hand-checking-car-engine-oil-41253516/"
+      "source": "https://www.pexels.com/photo/sai-gon-vi-t-nam-2016-saigon-vietnam-2016-28219465/"
     },
     {
       "file": "3.jpg",
@@ -45,13 +62,30 @@
         800,
         1200
       ],
-      "spec": "pexels:11890963",
+      "spec": "tim:Vietnam motorbike repair:1:",
       "nguon": "pexels",
-      "moTa": "Close-up of a mechanic's hands fixing a motorcycle engine outdoors, showcasing expertise in engine repair.",
-      "credit": "Ảnh: Mick Haupt · Pexels",
-      "artist": "Mick Haupt",
+      "query": "Vietnam motorbike repair",
+      "chon": 1,
+      "chosen": "pexels:41067372",
+      "ungVien": [
+        "pexels:41067372",
+        "pexels:37113632",
+        "pexels:12741656",
+        "pexels:18715304",
+        "pexels:12741638",
+        "pexels:34154733",
+        "pexels:12741630",
+        "pexels:37145330",
+        "pixabay:6789287",
+        "pixabay:5843476",
+        "pixabay:407186",
+        "pixabay:7379683"
+      ],
+      "moTa": "Candid street scene of a mechanic working on a motorcycle in Vietnam city street.",
+      "credit": "Ảnh: ORKUN SATICI · Pexels",
+      "artist": "ORKUN SATICI",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/close-up-shot-of-a-person-fixing-an-engine-of-a-motorcycle-11890963/"
+      "source": "https://www.pexels.com/photo/motorcycle-repairs-on-vietnamese-street-41067372/"
     }
   ]
 }

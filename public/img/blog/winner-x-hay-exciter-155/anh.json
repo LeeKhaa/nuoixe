@@ -1,5 +1,5 @@
 {
-  "hash": "6b6302b8aa2a",
+  "hash": "ec66b03f920e",
   "cover": "cover.jpg",
   "items": [
     {
@@ -22,17 +22,35 @@
       "file": "2.jpg",
       "width": 1200,
       "height": 800,
-      "commons": "File:Yamaha Y15ZR V2.jpg",
-      "moTa": "A parked Yamaha Y15ZR V2. Photo taken in Kuala Berang, Terengganu, Malaysia.",
-      "credit": "Ảnh: Jolt737 · CC BY-SA 4.0 · Wikimedia Commons",
-      "artist": "Jolt737",
-      "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Yamaha_Y15ZR_V2.jpg",
       "webp": [
         480,
         800,
         1200
-      ]
+      ],
+      "spec": "tim:Yamaha Exciter:1:",
+      "nguon": "pexels",
+      "query": "Yamaha Exciter",
+      "chon": 1,
+      "chosen": "pexels:28649652",
+      "ungVien": [
+        "pexels:28649652",
+        "pexels:26596578",
+        "pexels:37568147",
+        "pexels:39402608",
+        "pexels:39810263",
+        "pexels:37811562",
+        "pexels:37773389",
+        "pexels:37787492",
+        "pixabay:1560580",
+        "pixabay:833726",
+        "pixabay:4104811",
+        "pixabay:422832"
+      ],
+      "moTa": "Professional motorcyclist racing on a track in Tarlac City, Philippines. Dynamic action and vibrant colors.",
+      "credit": "Ảnh: Harvey Tan Villarino · Pexels",
+      "artist": "Harvey Tan Villarino",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/professional-motorcycle-racer-on-track-in-tarlac-city-28649652/"
     },
     {
       "file": "3.jpg",
@@ -43,13 +61,30 @@
         800,
         1200
       ],
-      "spec": "pexels:29473917",
+      "spec": "tim:Vietnam motorbike fuel:1:",
       "nguon": "pexels",
-      "moTa": "Close-up of refueling a Kawasaki motorcycle at a gas station, with nozzle inserted into the tank.",
-      "credit": "Ảnh: Matthias Polen · Pexels",
-      "artist": "Matthias Polen",
+      "query": "Vietnam motorbike fuel",
+      "chon": 1,
+      "chosen": "pexels:19059918",
+      "ungVien": [
+        "pexels:19059918",
+        "pexels:21930909",
+        "pexels:33046834",
+        "pexels:19708425",
+        "pexels:5254703",
+        "pexels:5594382",
+        "pexels:33455651",
+        "pexels:35022880",
+        "pixabay:5843476",
+        "pixabay:7379683",
+        "pixabay:8104131",
+        "pixabay:4559795"
+      ],
+      "moTa": "Motorcycles at a Petrolimex gas station in Vietnam at night with vibrant lighting.",
+      "credit": "Ảnh: Bui Van Dong · Pexels",
+      "artist": "Bui Van Dong",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/fueling-a-kawasaki-motorcycle-at-gas-station-29473917/"
+      "source": "https://www.pexels.com/photo/gas-station-in-vietnam-at-night-19059918/"
     }
   ]
 }

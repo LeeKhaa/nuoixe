@@ -1,5 +1,5 @@
 {
-  "hash": "2db549ec8c65",
+  "hash": "4d35375fe646",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,13 +11,30 @@
         800,
         1200
       ],
-      "spec": "pexels:5594382",
+      "spec": "tim:Vietnam scooter gas station:1:",
       "nguon": "pexels",
-      "moTa": "A person refuels a scooter with gasoline using a red nozzle, outdoors on a sunny day.",
-      "credit": "Ảnh: cottonbro studio · Pexels",
-      "artist": "cottonbro studio",
+      "query": "Vietnam scooter gas station",
+      "chon": 1,
+      "chosen": "pexels:19708425",
+      "ungVien": [
+        "pexels:19708425",
+        "pexels:33046834",
+        "pexels:19059918",
+        "pexels:33046837",
+        "pexels:21930909",
+        "pexels:10556938",
+        "pexels:17595415",
+        "pexels:35022880",
+        "pixabay:8104131",
+        "pixabay:6753797",
+        "pixabay:5927265",
+        "pixabay:6950344"
+      ],
+      "moTa": "Busy street scene with vehicles and pedestrians at a Petrolimex gas station under daylight.",
+      "credit": "Ảnh: Thái Nguyễn · Pexels",
+      "artist": "Thái Nguyễn",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/a-person-in-white-skirt-filling-up-a-motorcycle-with-gas-5594382/"
+      "source": "https://www.pexels.com/photo/cars-and-people-walking-and-riding-motor-scooters-on-street-19708425/"
     },
     {
       "file": "2.jpg",

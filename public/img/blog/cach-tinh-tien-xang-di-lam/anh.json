@@ -1,5 +1,5 @@
 {
-  "hash": "92a55d18e1c9",
+  "hash": "3d0d8563723f",
   "cover": "cover.jpg",
   "items": [
     {
@@ -28,13 +28,30 @@
         800,
         1200
       ],
-      "spec": "pexels:8266747",
+      "spec": "tim:Vietnam gas station:1:",
       "nguon": "pexels",
-      "moTa": "Close-up of a gas pump display showing price per liter and total volume during a transaction.",
-      "credit": "Ảnh: Erik Mclean · Pexels",
-      "artist": "Erik Mclean",
+      "query": "Vietnam gas station",
+      "chon": 1,
+      "chosen": "pexels:33046834",
+      "ungVien": [
+        "pexels:33046834",
+        "pexels:19059918",
+        "pexels:10567968",
+        "pexels:21930909",
+        "pexels:10556938",
+        "pexels:31996222",
+        "pexels:41276446",
+        "pexels:19708425",
+        "pixabay:1839760",
+        "pixabay:1914310",
+        "pixabay:7908694",
+        "pixabay:9295186"
+      ],
+      "moTa": "Night view of a Petrolimex gas station illuminated by neon lights with people and motorbikes.",
+      "credit": "Ảnh: meomupmofilm · Pexels",
+      "artist": "meomupmofilm",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/display-screen-of-a-gasoline-pump-8266747/"
+      "source": "https://www.pexels.com/photo/petrolimex-gas-station-at-night-with-neon-lights-33046834/"
     },
     {
       "file": "3.jpg",

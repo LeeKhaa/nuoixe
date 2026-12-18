@@ -1,23 +1,40 @@
 {
-  "hash": "445602d4435c",
+  "hash": "c9a4f5544e90",
   "cover": "cover.jpg",
   "items": [
     {
       "file": "1.jpg",
       "width": 1200,
       "height": 800,
-      "commons": "File:Honda Airblade 125 scooters. Cambodia, Sihanoukville.jpg",
-      "cat": "center",
-      "moTa": "Honda Airblade 125 scooters‎. Cambodia, Sihanoukville.",
-      "credit": "Ảnh: Dmitry Makeev · CC BY-SA 4.0 · Wikimedia Commons",
-      "artist": "Dmitry Makeev",
-      "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Honda_Airblade_125_scooters._Cambodia,_Sihanoukville.jpg",
       "webp": [
         480,
         800,
         1200
-      ]
+      ],
+      "spec": "tim:Honda Air Blade:1:",
+      "nguon": "pexels",
+      "query": "Honda Air Blade",
+      "chon": 1,
+      "chosen": "pexels:34884118",
+      "ungVien": [
+        "pexels:34884118",
+        "pexels:5027483",
+        "pexels:4330867",
+        "pexels:12741630",
+        "pexels:10030491",
+        "pexels:5103711",
+        "pexels:40487970",
+        "pexels:25533404",
+        "pixabay:63028",
+        "pixabay:657712",
+        "pixabay:3648832",
+        "pixabay:2986837"
+      ],
+      "moTa": "A vintage Honda motorcycle parked on a wet street at night in Ho Chi Minh City.",
+      "credit": "Ảnh: Flint Huynh · Pexels",
+      "artist": "Flint Huynh",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/classic-honda-motorcycle-at-night-in-ho-chi-minh-city-34884118/"
     },
     {
       "file": "2.jpg",
@@ -28,13 +45,30 @@
         800,
         1200
       ],
-      "spec": "pexels:8297031",
+      "spec": "tim:Vietnamese dong calculator:1:",
       "nguon": "pexels",
-      "moTa": "Close-up of person using a calculator with financial documents in an office.",
-      "credit": "Ảnh: Mikhail Nilov · Pexels",
-      "artist": "Mikhail Nilov",
+      "query": "Vietnamese dong calculator",
+      "chon": 1,
+      "chosen": "pexels:8089862",
+      "ungVien": [
+        "pexels:8089862",
+        "pexels:38765162",
+        "pexels:33145252",
+        "pexels:33555902",
+        "pexels:38765169",
+        "pexels:5196820",
+        "pexels:5942528",
+        "pexels:7054402",
+        "pixabay:3044456",
+        "pixabay:5389441",
+        "pixabay:3213924",
+        "pixabay:385506"
+      ],
+      "moTa": "Hands holding Vietnamese Dong with Halong Bay in the background, a fusion of finance and travel.",
+      "credit": "Ảnh: My Tran · Pexels",
+      "artist": "My Tran",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/person-in-long-sleeve-shirt-holding-a-calculator-8297031/"
+      "source": "https://www.pexels.com/photo/person-holding-a-vietnamese-dong-8089862/"
     },
     {
       "file": "3.jpg",
@@ -45,13 +79,30 @@
         800,
         1200
       ],
-      "spec": "pexels:6801682",
+      "spec": "tim:Vietnam money:1:",
       "nguon": "pexels",
-      "moTa": "Overhead view of a person analyzing financial documents using a calculator for investment planning.",
-      "credit": "Ảnh: Hanna Pad · Pexels",
-      "artist": "Hanna Pad",
+      "query": "Vietnam money",
+      "chon": 1,
+      "chosen": "pexels:41186293",
+      "ungVien": [
+        "pexels:41186293",
+        "pexels:38765162",
+        "pexels:8089862",
+        "pexels:30810542",
+        "pexels:38765152",
+        "pexels:712146",
+        "pexels:36886937",
+        "pexels:35249113",
+        "pixabay:5210086",
+        "pixabay:5106648",
+        "pixabay:9295186",
+        "pixabay:7881948"
+      ],
+      "moTa": "Elderly woman counting money at a traditional Vietnamese market, wearing a conical hat.",
+      "credit": "Ảnh: Felix Schickel · Pexels",
+      "artist": "Felix Schickel",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/calculator-near-documents-6801682/"
+      "source": "https://www.pexels.com/photo/elderly-woman-at-vietnamese-market-counting-money-41186293/"
     }
   ]
 }

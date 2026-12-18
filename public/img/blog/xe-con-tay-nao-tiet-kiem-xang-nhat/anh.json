@@ -1,5 +1,5 @@
 {
-  "hash": "1d322f2f0509",
+  "hash": "cd12626871b5",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,12 +11,30 @@
         800,
         1200
       ],
-      "commons": "File:Yamaha MT 15 Green version.jpg",
-      "moTa": "Yamaha MT 15 Green version from India.",
-      "credit": "Ảnh: Ganesh Mohan T · CC BY-SA 4.0 · Wikimedia Commons",
-      "artist": "Ganesh Mohan T",
-      "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Yamaha_MT_15_Green_version.jpg"
+      "spec": "tim:Yamaha Exciter Vietnam:1:",
+      "nguon": "pexels",
+      "query": "Yamaha Exciter Vietnam",
+      "chon": 1,
+      "chosen": "pexels:28649652",
+      "ungVien": [
+        "pexels:28649652",
+        "pexels:26596578",
+        "pexels:35774329",
+        "pexels:40611561",
+        "pexels:25533404",
+        "pexels:8154274",
+        "pexels:37811562",
+        "pexels:40019158",
+        "pixabay:9295186",
+        "pixabay:10115376",
+        "pixabay:6525356",
+        "pixabay:7247360"
+      ],
+      "moTa": "Professional motorcyclist racing on a track in Tarlac City, Philippines. Dynamic action and vibrant colors.",
+      "credit": "Ảnh: Harvey Tan Villarino · Pexels",
+      "artist": "Harvey Tan Villarino",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/professional-motorcycle-racer-on-track-in-tarlac-city-28649652/"
     },
     {
       "file": "2.jpg",
@@ -27,12 +45,30 @@
         800,
         1200
       ],
-      "commons": "File:2023 Honda CBR150R ABS.jpg",
-      "moTa": "2023 Honda CBR150R ABS in S.P. Hybrid, Khon Kaen, Thailand.",
-      "credit": "Ảnh: Chanokchon · CC BY-SA 4.0 · Wikimedia Commons",
-      "artist": "Chanokchon",
-      "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:2023_Honda_CBR150R_ABS.jpg"
+      "spec": "tim:Vietnam motorcycle showroom:1:",
+      "nguon": "pexels",
+      "query": "Vietnam motorcycle showroom",
+      "chon": 1,
+      "chosen": "pexels:38935130",
+      "ungVien": [
+        "pexels:38935130",
+        "pexels:5622296",
+        "pexels:5622286",
+        "pexels:5622294",
+        "pexels:33667449",
+        "pexels:30396826",
+        "pexels:5622301",
+        "pexels:5622320",
+        "pixabay:6674136",
+        "pixabay:5927265",
+        "pixabay:6950344",
+        "pixabay:6564874"
+      ],
+      "moTa": "Image of vintage motorcycles and scooters in a classic indoor garage setting with retro vibes.",
+      "credit": "Ảnh: Dale  Olivier · Pexels",
+      "artist": "Dale  Olivier",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/vintage-motorcycles-and-scooters-in-classic-garage-38935130/"
     },
     {
       "file": "3.jpg",

@@ -1,5 +1,5 @@
 {
-  "hash": "79943e2ba215",
+  "hash": "3164fe1e7695",
   "cover": "cover.jpg",
   "items": [
     {
@@ -27,13 +27,30 @@
         800,
         1200
       ],
-      "spec": "pixabay:2428560",
-      "nguon": "pixabay",
-      "moTa": "calendar, pay, number, year, date, june, week, plan, meeting, monthly",
-      "credit": "Ảnh: MaeM · Pixabay",
-      "artist": "MaeM",
-      "license": "Giấy phép Pixabay",
-      "source": "https://pixabay.com/photos/calendar-pay-number-year-date-2428560/"
+      "spec": "tim:Vietnam calendar:1:",
+      "nguon": "pexels",
+      "query": "Vietnam calendar",
+      "chon": 1,
+      "chosen": "pexels:6747369",
+      "ungVien": [
+        "pexels:6747369",
+        "pexels:41071060",
+        "pexels:33958382",
+        "pexels:33958384",
+        "pexels:41550567",
+        "pexels:41550562",
+        "pexels:38750850",
+        "pexels:29509454",
+        "pixabay:4915275",
+        "pixabay:9295186",
+        "pixabay:791939",
+        "pixabay:2568755"
+      ],
+      "moTa": "Colorful Tet festival decorations with gift boxes and flowers, capturing the essence of Vietnamese New Year celebration.",
+      "credit": "Ảnh: HONG SON · Pexels",
+      "artist": "HONG SON",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/green-gift-boxes-in-close-up-shot-6747369/"
     },
     {
       "file": "3.jpg",
@@ -44,13 +61,30 @@
         800,
         1200
       ],
-      "spec": "pexels:6964105",
+      "spec": "tim:Vietnamese family money:1:",
       "nguon": "pexels",
-      "moTa": "A couple reviewing household bills and budget using a calculator and laptop at their kitchen table.",
-      "credit": "Ảnh: Mikhail Nilov · Pexels",
-      "artist": "Mikhail Nilov",
+      "query": "Vietnamese family money",
+      "chon": 1,
+      "chosen": "pexels:35848064",
+      "ungVien": [
+        "pexels:35848064",
+        "pexels:38765169",
+        "pexels:30810596",
+        "pexels:41186293",
+        "pexels:6691811",
+        "pexels:30810542",
+        "pexels:38765163",
+        "pexels:38765162",
+        "pixabay:9822301",
+        "pixabay:7881948",
+        "pixabay:941246",
+        "pixabay:8033100"
+      ],
+      "moTa": "Young boy joyfully receives lucky money envelope during Lunar New Year celebration outdoors.",
+      "credit": "Ảnh: Fenn · Pexels",
+      "artist": "Fenn",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/couple-looking-at-their-bills-6964105/"
+      "source": "https://www.pexels.com/photo/child-receiving-lucky-money-during-lunar-new-year-35848064/"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "hash": "18a033b45753",
+  "hash": "586f64083399",
   "cover": "cover.jpg",
   "items": [
     {
@@ -62,13 +62,30 @@
         800,
         1200
       ],
-      "spec": "pexels:4226272",
+      "spec": "tim:Vietnamese woman smartphone:1:",
       "nguon": "pexels",
-      "moTa": "A woman processes a contactless payment using her smartphone at a payment terminal.",
-      "credit": "Ảnh: Anna Shvets · Pexels",
-      "artist": "Anna Shvets",
+      "query": "Vietnamese woman smartphone",
+      "chon": 1,
+      "chosen": "pexels:36618178",
+      "ungVien": [
+        "pexels:36618178",
+        "pexels:37361796",
+        "pexels:9300689",
+        "pexels:20881301",
+        "pexels:36767306",
+        "pexels:16769646",
+        "pexels:20881298",
+        "pexels:36767308",
+        "pixabay:7759276",
+        "pixabay:4998995",
+        "pixabay:1847044",
+        "pixabay:1192032"
+      ],
+      "moTa": "A woman in traditional Vietnamese attire takes a selfie with a smartphone outdoors.",
+      "credit": "Ảnh: Vyvan BÙI VY VÂN · Pexels",
+      "artist": "Vyvan BÙI VY VÂN",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/a-woman-paying-using-her-smartphone-4226272/"
+      "source": "https://www.pexels.com/photo/vietnamese-woman-taking-a-selfie-in-traditional-dress-36618178/"
     }
   ]
 }

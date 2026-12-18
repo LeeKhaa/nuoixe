@@ -1,5 +1,5 @@
 {
-  "hash": "7df3f7187cd7",
+  "hash": "9123308a12b8",
   "cover": "cover.jpg",
   "items": [
     {
@@ -28,13 +28,30 @@
         800,
         1200
       ],
-      "spec": "pexels:7821937",
+      "spec": "tim:Vietnam contract:1:",
       "nguon": "pexels",
-      "moTa": "Magnifying glass focusing on terms and conditions document on wooden surface.",
-      "credit": "Ảnh: RDNE Stock project · Pexels",
-      "artist": "RDNE Stock project",
+      "query": "Vietnam contract",
+      "chon": 1,
+      "chosen": "pexels:38899578",
+      "ungVien": [
+        "pexels:38899578",
+        "pexels:7841410",
+        "pexels:7876001",
+        "pexels:7841836",
+        "pexels:8582748",
+        "pexels:7054510",
+        "pexels:4968573",
+        "pexels:7567600",
+        "pixabay:3196481",
+        "pixabay:3100563",
+        "pixabay:6688945",
+        "pixabay:5710164"
+      ],
+      "moTa": "Aerial shot of a construction site featuring a prominent yellow tower crane amidst multiple buildings under construction.",
+      "credit": "Ảnh: Kushie In Vietnam · Pexels",
+      "artist": "Kushie In Vietnam",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/selective-focus-photo-of-terms-and-conditions-written-on-a-paper-7821937/"
+      "source": "https://www.pexels.com/photo/aerial-view-of-construction-site-with-tower-crane-38899578/"
     },
     {
       "file": "3.jpg",
@@ -45,13 +62,30 @@
         800,
         1200
       ],
-      "spec": "pexels:5622293",
+      "spec": "tim:Honda Vietnam dealer:1:",
       "nguon": "pexels",
-      "moTa": "Two adults discussing motorcycle purchase inside dealership.",
-      "credit": "Ảnh: Gustavo Fring · Pexels",
-      "artist": "Gustavo Fring",
+      "query": "Honda Vietnam dealer",
+      "chon": 1,
+      "chosen": "pexels:34884118",
+      "ungVien": [
+        "pexels:34884118",
+        "pexels:2044869",
+        "pexels:41352630",
+        "pexels:2044868",
+        "pexels:25533404",
+        "pexels:2977435",
+        "pexels:10030491",
+        "pexels:2044873",
+        "pixabay:9295186",
+        "pixabay:10115376",
+        "pixabay:6525356",
+        "pixabay:7247360"
+      ],
+      "moTa": "A vintage Honda motorcycle parked on a wet street at night in Ho Chi Minh City.",
+      "credit": "Ảnh: Flint Huynh · Pexels",
+      "artist": "Flint Huynh",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/customer-talking-to-the-motor-vehicle-dealer-5622293/"
+      "source": "https://www.pexels.com/photo/classic-honda-motorcycle-at-night-in-ho-chi-minh-city-34884118/"
     }
   ]
 }

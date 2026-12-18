@@ -1,5 +1,5 @@
 {
-  "hash": "85dea9ed7aaf",
+  "hash": "f8024bdc9bc7",
   "cover": "cover.jpg",
   "items": [
     {
@@ -27,13 +27,30 @@
         800,
         1200
       ],
-      "spec": "pixabay:3565700",
-      "nguon": "pixabay",
-      "moTa": "don, money, call, finance, cash, investment, property, economy, bank, payment, market, funds, right now, loans, stock, shopping, republic of korea, korean money, calculate",
-      "credit": "Ảnh: HeungSoon · Pixabay",
-      "artist": "HeungSoon",
-      "license": "Giấy phép Pixabay",
-      "source": "https://pixabay.com/photos/don-money-call-finance-cash-3565700/"
+      "spec": "tim:Vietnamese money:1:",
+      "nguon": "pexels",
+      "query": "Vietnamese money",
+      "chon": 1,
+      "chosen": "pexels:41186293",
+      "ungVien": [
+        "pexels:41186293",
+        "pexels:38765162",
+        "pexels:8089862",
+        "pexels:30810542",
+        "pexels:33145252",
+        "pexels:38765152",
+        "pexels:36886937",
+        "pexels:38765169",
+        "pixabay:5210086",
+        "pixabay:3044456",
+        "pixabay:9326351",
+        "pixabay:5106648"
+      ],
+      "moTa": "Elderly woman counting money at a traditional Vietnamese market, wearing a conical hat.",
+      "credit": "Ảnh: Felix Schickel · Pexels",
+      "artist": "Felix Schickel",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/elderly-woman-at-vietnamese-market-counting-money-41186293/"
     },
     {
       "file": "3.jpg",

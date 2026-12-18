@@ -1,22 +1,40 @@
 {
-  "hash": "de745eeec932",
+  "hash": "abd0a3abc8e5",
   "cover": "cover.jpg",
   "items": [
     {
       "file": "1.jpg",
       "width": 1200,
       "height": 800,
-      "commons": "File:Honda Wave 125 S 2007.jpg",
-      "moTa": "Honda Wave 125 S motorcycle (underbone) 2007 model, made in Thailand.",
-      "credit": "Ảnh: Khaosaming · CC BY-SA 3.0 · Wikimedia Commons",
-      "artist": "Khaosaming",
-      "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Honda_Wave_125_S_2007.jpg",
       "webp": [
         480,
         800,
         1200
-      ]
+      ],
+      "spec": "tim:Vietnam student motorbike:1:",
+      "nguon": "pexels",
+      "query": "Vietnam student motorbike",
+      "chon": 1,
+      "chosen": "pexels:34022740",
+      "ungVien": [
+        "pexels:34022740",
+        "pexels:34022704",
+        "pexels:34022739",
+        "pexels:34022745",
+        "pexels:34022738",
+        "pexels:34022698",
+        "pexels:34022703",
+        "pexels:36961706",
+        "pixabay:5843476",
+        "pixabay:7379683",
+        "pixabay:8104131",
+        "pixabay:4559795"
+      ],
+      "moTa": "Laughing Vietnamese students near motorbikes outside a school in Vietnam.",
+      "credit": "Ảnh: KYMCO Việt Nam · Pexels",
+      "artist": "KYMCO Việt Nam",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/vietnamese-students-laughing-near-motorbikes-34022740/"
     },
     {
       "file": "2.jpg",
@@ -27,13 +45,30 @@
         800,
         1200
       ],
-      "spec": "pexels:20860238",
+      "spec": "tim:Vietnamese young man scooter:1:",
       "nguon": "pexels",
-      "moTa": "Focused young man riding a motor scooter through a city street, capturing urban motion and lifestyle.",
-      "credit": "Ảnh: Umit Talha · Pexels",
-      "artist": "Umit Talha",
+      "query": "Vietnamese young man scooter",
+      "chon": 1,
+      "chosen": "pexels:18703299",
+      "ungVien": [
+        "pexels:18703299",
+        "pexels:6426067",
+        "pexels:34261035",
+        "pexels:26510616",
+        "pexels:37098544",
+        "pexels:33470129",
+        "pexels:34022739",
+        "pexels:34022690",
+        "pixabay:7776847",
+        "pixabay:7767517",
+        "pixabay:2194457",
+        "pixabay:4983759"
+      ],
+      "moTa": "Street scene in Vietnam with people, scooters, and urban facade.",
+      "credit": "Ảnh: Hiep Nguyen · Pexels",
+      "artist": "Hiep Nguyen",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/man-riding-motor-scooter-20860238/"
+      "source": "https://www.pexels.com/photo/traditional-city-building-with-wooden-door-in-vietnam-18703299/"
     },
     {
       "file": "3.jpg",

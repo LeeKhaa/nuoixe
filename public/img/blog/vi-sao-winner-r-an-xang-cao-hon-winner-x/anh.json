@@ -1,5 +1,5 @@
 {
-  "hash": "e3badd0d10f9",
+  "hash": "ff2bd1ebe7c4",
   "cover": "cover.jpg",
   "items": [
     {
@@ -28,13 +28,30 @@
         800,
         1200
       ],
-      "spec": "pexels:28728354",
+      "spec": "tim:Vietnam motorcycle race:1:",
       "nguon": "pexels",
-      "moTa": "Motorcyclist leaning into a curve on a racetrack in Tarlac City, Philippines.",
-      "credit": "Ảnh: Harvey Tan Villarino · Pexels",
-      "artist": "Harvey Tan Villarino",
+      "query": "Vietnam motorcycle race",
+      "chon": 1,
+      "chosen": "pexels:31816835",
+      "ungVien": [
+        "pexels:31816835",
+        "pexels:28609616",
+        "pexels:28607762",
+        "pexels:30236227",
+        "pexels:31816827",
+        "pexels:18853035",
+        "pexels:28627978",
+        "pexels:18853038",
+        "pixabay:8548196",
+        "pixabay:438464",
+        "pixabay:8080377",
+        "pixabay:1868996"
+      ],
+      "moTa": "Vibrant motorcycle parade in Hue City featuring riders with flags in a lively street setting.",
+      "credit": "Ảnh: Pham Huynh  Tuan Vy · Pexels",
+      "artist": "Pham Huynh  Tuan Vy",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/motorcyclist-racing-on-curved-track-in-tarlac-28728354/"
+      "source": "https://www.pexels.com/photo/exciting-hue-city-motorcycle-parade-event-31816835/"
     },
     {
       "file": "3.jpg",
@@ -45,13 +62,30 @@
         800,
         1200
       ],
-      "spec": "pexels:12737467",
+      "spec": "tim:Vietnam motorbike speedometer:1:",
       "nguon": "pexels",
-      "moTa": "Close-up of a motorcycle digital display showcasing speed and metrics.",
-      "credit": "Ảnh: Akhil Antony · Pexels",
-      "artist": "Akhil Antony",
+      "query": "Vietnam motorbike speedometer",
+      "chon": 1,
+      "chosen": "pexels:2044869",
+      "ungVien": [
+        "pexels:2044869",
+        "pexels:5991556",
+        "pexels:40475602",
+        "pexels:37787492",
+        "pexels:37811513",
+        "pexels:37773433",
+        "pexels:15893692",
+        "pexels:9582672",
+        "pixabay:5843476",
+        "pixabay:7379683",
+        "pixabay:8104131",
+        "pixabay:4559795"
+      ],
+      "moTa": "Speedometer view from a classic motorcycle on an empty road in Vietnam, focusing on travel and adventure.",
+      "credit": "Ảnh: Loifotos · Pexels",
+      "artist": "Loifotos",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/a-digital-display-on-a-motorcycle-12737467/"
+      "source": "https://www.pexels.com/photo/red-motorcycle-2044869/"
     }
   ]
 }

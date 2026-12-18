@@ -1,5 +1,5 @@
 {
-  "hash": "dbca3dabb19c",
+  "hash": "e0cf861fe32d",
   "cover": "cover.jpg",
   "items": [
     {
@@ -45,13 +45,30 @@
         800,
         1200
       ],
-      "spec": "pexels:6958538",
+      "spec": "tim:Vietnamese student studying:1:",
       "nguon": "pexels",
-      "moTa": "A teenager in a hoodie studying with books and notes on a table, focused on learning indoors.",
-      "credit": "Ảnh: kaboompics · Pexels",
-      "artist": "kaboompics",
+      "query": "Vietnamese student studying",
+      "chon": 1,
+      "chosen": "pexels:35131393",
+      "ungVien": [
+        "pexels:35131393",
+        "pexels:32001506",
+        "pexels:30355854",
+        "pexels:33488298",
+        "pexels:267746",
+        "pexels:10560787",
+        "pexels:35131382",
+        "pexels:32001509",
+        "pixabay:10168363",
+        "pixabay:2557396",
+        "pixabay:3087585",
+        "pixabay:1093758"
+      ],
+      "moTa": "Students engaged in classroom activities in Hanoi, Vietnam.",
+      "credit": "Ảnh: ANH LÊ · Pexels",
+      "artist": "ANH LÊ",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/young-man-in-beige-hoodie-reading-and-studying-at-home-6958538/"
+      "source": "https://www.pexels.com/photo/vietnamese-students-in-classroom-setting-35131393/"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "hash": "ce9c59e78241",
+  "hash": "e45ce17db223",
   "cover": "cover.jpg",
   "items": [
     {
@@ -43,13 +43,30 @@
         800,
         1200
       ],
-      "spec": "pexels:16901207",
+      "spec": "tim:Vietnam traffic police:1:",
       "nguon": "pexels",
-      "moTa": "Traffic officer managing city intersection in Málaga, Spain on a sunny day.",
-      "credit": "Ảnh: Joaquin Carfagna · Pexels",
-      "artist": "Joaquin Carfagna",
+      "query": "Vietnam traffic police",
+      "chon": 1,
+      "chosen": "pexels:28994779",
+      "ungVien": [
+        "pexels:28994779",
+        "pexels:27349702",
+        "pexels:32081868",
+        "pexels:27403219",
+        "pexels:33670373",
+        "pexels:30726383",
+        "pexels:27349704",
+        "pexels:35761236",
+        "pixabay:4968181",
+        "pixabay:1497298",
+        "pixabay:599202",
+        "pixabay:6950344"
+      ],
+      "moTa": "Vietnamese traffic officer checks information on the street. Urban setting with graffiti.",
+      "credit": "Ảnh: Mehrajul Karim · Pexels",
+      "artist": "Mehrajul Karim",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/woman-on-a-pedestrian-crossing-16901207/"
+      "source": "https://www.pexels.com/photo/urban-vietnamese-traffic-officer-in-action-28994779/"
     }
   ]
 }

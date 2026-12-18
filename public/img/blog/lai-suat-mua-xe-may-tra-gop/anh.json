@@ -1,5 +1,5 @@
 {
-  "hash": "beddeaa16950",
+  "hash": "e02f5d264caf",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,13 +11,30 @@
         800,
         1200
       ],
-      "spec": "pexels:8293764",
+      "spec": "tim:Vietnam motorbike shop:1:",
       "nguon": "pexels",
-      "moTa": "Team collaboration on paperwork with calculator and documents on a white table.",
-      "credit": "Ảnh: RDNE Stock project · Pexels",
-      "artist": "RDNE Stock project",
+      "query": "Vietnam motorbike shop",
+      "chon": 1,
+      "chosen": "pexels:34291299",
+      "ungVien": [
+        "pexels:34291299",
+        "pexels:29354033",
+        "pexels:26919112",
+        "pexels:39325575",
+        "pexels:30726379",
+        "pexels:35458043",
+        "pexels:19712906",
+        "pexels:32381153",
+        "pixabay:8104131",
+        "pixabay:6992184",
+        "pixabay:6950324",
+        "pixabay:1161817"
+      ],
+      "moTa": "Asian city street bustling with motorbikes, vibrant red flags, and local shops in warm daylight.",
+      "credit": "Ảnh: Thuan Pham · Pexels",
+      "artist": "Thuan Pham",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/a-person-wearing-wristwatch-filling-up-the-paper-8293764/"
+      "source": "https://www.pexels.com/photo/busy-urban-street-scene-with-motorbikes-and-flags-34291299/"
     },
     {
       "file": "2.jpg",
@@ -28,13 +45,30 @@
         800,
         1200
       ],
-      "spec": "pexels:7111490",
+      "spec": "tim:Vietnamese dong:1:",
       "nguon": "pexels",
-      "moTa": "Top view of financial papers labeled 'Paid' and 'Due' beside a calculator and glasses.",
-      "credit": "Ảnh: Tara Winstead · Pexels",
-      "artist": "Tara Winstead",
+      "query": "Vietnamese dong",
+      "chon": 1,
+      "chosen": "pexels:8089862",
+      "ungVien": [
+        "pexels:8089862",
+        "pexels:38765162",
+        "pexels:33145252",
+        "pexels:38765169",
+        "pexels:41528674",
+        "pexels:31182439",
+        "pexels:41465212",
+        "pexels:39645891",
+        "pixabay:3044456",
+        "pixabay:5106648",
+        "pixabay:4789544",
+        "pixabay:7213866"
+      ],
+      "moTa": "Hands holding Vietnamese Dong with Halong Bay in the background, a fusion of finance and travel.",
+      "credit": "Ảnh: My Tran · Pexels",
+      "artist": "My Tran",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/black-calculator-beside-white-papers-7111490/"
+      "source": "https://www.pexels.com/photo/person-holding-a-vietnamese-dong-8089862/"
     },
     {
       "file": "3.jpg",
@@ -45,13 +79,30 @@
         800,
         1200
       ],
-      "spec": "pexels:6963053",
+      "spec": "tim:Vietnam bank:1:",
       "nguon": "pexels",
-      "moTa": "Two people working together on tax forms using a calculator at a wooden desk.",
-      "credit": "Ảnh: Mikhail Nilov · Pexels",
-      "artist": "Mikhail Nilov",
+      "query": "Vietnam bank",
+      "chon": 1,
+      "chosen": "pexels:37169034",
+      "ungVien": [
+        "pexels:37169034",
+        "pexels:36975261",
+        "pexels:17594222",
+        "pexels:28319203",
+        "pexels:39394266",
+        "pexels:28354066",
+        "pexels:20093198",
+        "pexels:38667351",
+        "pixabay:3679206",
+        "pixabay:7659159",
+        "pixabay:5210086",
+        "pixabay:9295186"
+      ],
+      "moTa": "Street view in Ho Chi Minh City showcasing HD Bank signage and traffic.",
+      "credit": "Ảnh: Valeria Drozdova · Pexels",
+      "artist": "Valeria Drozdova",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/two-people-doing-paperwork-and-computing-taxes-6963053/"
+      "source": "https://www.pexels.com/photo/ho-chi-minh-city-street-scene-with-hd-bank-signage-37169034/"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "hash": "d3b1c263169d",
+  "hash": "f02e227bc9f8",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,13 +11,26 @@
         800,
         1200
       ],
-      "spec": "pexels:5594382",
+      "spec": "tim:Petrolimex:1:",
       "nguon": "pexels",
-      "moTa": "A person refuels a scooter with gasoline using a red nozzle, outdoors on a sunny day.",
-      "credit": "Ảnh: cottonbro studio · Pexels",
-      "artist": "cottonbro studio",
+      "query": "Petrolimex",
+      "chon": 1,
+      "chosen": "pexels:33046834",
+      "ungVien": [
+        "pexels:33046834",
+        "pexels:19092932",
+        "pexels:19708425",
+        "pexels:37848903",
+        "pexels:32357268",
+        "pexels:30067367",
+        "pexels:12203738",
+        "pexels:36842620"
+      ],
+      "moTa": "Night view of a Petrolimex gas station illuminated by neon lights with people and motorbikes.",
+      "credit": "Ảnh: meomupmofilm · Pexels",
+      "artist": "meomupmofilm",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/a-person-in-white-skirt-filling-up-a-motorcycle-with-gas-5594382/"
+      "source": "https://www.pexels.com/photo/petrolimex-gas-station-at-night-with-neon-lights-33046834/"
     },
     {
       "file": "2.jpg",
@@ -45,13 +58,30 @@
         800,
         1200
       ],
-      "spec": "pexels:5027472",
+      "spec": "tim:Vietnam scooter refuel:1:",
       "nguon": "pexels",
-      "moTa": "Detailed close-up of a motorcycle fuel cap with focus on design and style.",
-      "credit": "Ảnh: Maarten van den Heuvel · Pexels",
-      "artist": "Maarten van den Heuvel",
+      "query": "Vietnam scooter refuel",
+      "chon": 1,
+      "chosen": "pexels:5594382",
+      "ungVien": [
+        "pexels:5594382",
+        "pexels:30726385",
+        "pexels:17595415",
+        "pexels:32381153",
+        "pexels:28902773",
+        "pexels:7904738",
+        "pexels:34613628",
+        "pexels:41352630",
+        "pixabay:8104131",
+        "pixabay:6753797",
+        "pixabay:5927265",
+        "pixabay:6950344"
+      ],
+      "moTa": "A person refuels a scooter with gasoline using a red nozzle, outdoors on a sunny day.",
+      "credit": "Ảnh: cottonbro studio · Pexels",
+      "artist": "cottonbro studio",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/close-up-of-a-part-of-a-vehicle-5027472/"
+      "source": "https://www.pexels.com/photo/a-person-in-white-skirt-filling-up-a-motorcycle-with-gas-5594382/"
     }
   ]
 }

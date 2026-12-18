@@ -1,5 +1,5 @@
 {
-  "hash": "191c71462196",
+  "hash": "ad37af983324",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,13 +11,30 @@
         800,
         1200
       ],
-      "spec": "pexels:5356718",
+      "spec": "tim:Vietnamese girl motorbike:1:",
       "nguon": "pexels",
-      "moTa": "A young woman in a blue sweater using a smartphone outdoors in the city.",
-      "credit": "Ảnh: Roberto Hund · Pexels",
-      "artist": "Roberto Hund",
+      "query": "Vietnamese girl motorbike",
+      "chon": 1,
+      "chosen": "pexels:40505778",
+      "ungVien": [
+        "pexels:40505778",
+        "pexels:34022740",
+        "pexels:31829937",
+        "pexels:34022738",
+        "pexels:33470129",
+        "pexels:35628320",
+        "pexels:29896740",
+        "pexels:1368554",
+        "pixabay:5828787",
+        "pixabay:5843476",
+        "pixabay:1822454",
+        "pixabay:1313343"
+      ],
+      "moTa": "Portrait of two young girls sitting together on a motorbike in Ho Chi Minh City, Vietnam.",
+      "credit": "Ảnh: Felix Schickel · Pexels",
+      "artist": "Felix Schickel",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/woman-in-blue-long-sleeve-shirt-holding-a-cellphone-5356718/"
+      "source": "https://www.pexels.com/photo/two-young-girls-in-ho-chi-minh-city-vietnam-40505778/"
     },
     {
       "file": "2.jpg",
@@ -28,13 +45,30 @@
         800,
         1200
       ],
-      "spec": "pexels:27650723",
+      "spec": "tim:Vietnam driving test:1:",
       "nguon": "pexels",
-      "moTa": "Aerial shot of a parking lot with traffic training markings in Londrina, Brazil.",
-      "credit": "Ảnh: Rodolfo Gaion · Pexels",
-      "artist": "Rodolfo Gaion",
+      "query": "Vietnam driving test",
+      "chon": 1,
+      "chosen": "pexels:40895148",
+      "ungVien": [
+        "pexels:40895148",
+        "pexels:40895159",
+        "pexels:28119455",
+        "pexels:41599469",
+        "pexels:28899314",
+        "pexels:40895167",
+        "pexels:19966296",
+        "pexels:27054232",
+        "pixabay:6128573",
+        "pixabay:6517476",
+        "pixabay:5065426",
+        "pixabay:3498584"
+      ],
+      "moTa": "Man in car examining features during a car dealership consultation indoors.",
+      "credit": "Ảnh: Vitaly Gariev · Pexels",
+      "artist": "Vitaly Gariev",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/detran-londrina-pista-27650723/"
+      "source": "https://www.pexels.com/photo/man-sitting-in-a-car-during-dealership-visit-40895148/"
     },
     {
       "file": "3.jpg",

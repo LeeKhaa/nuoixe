@@ -1,5 +1,5 @@
 {
-  "hash": "54fb1f7963d7",
+  "hash": "149cebcd1be1",
   "cover": "cover.jpg",
   "items": [
     {
@@ -28,13 +28,30 @@
         800,
         1200
       ],
-      "spec": "pexels:6749698",
+      "spec": "tim:Vietnam hospital:1:",
       "nguon": "pexels",
-      "moTa": "Optometrist examining a patient's eyes with specialized equipment in a clinic setting.",
-      "credit": "Ảnh: Antoni Shkraba · Pexels",
-      "artist": "Antoni Shkraba",
+      "query": "Vietnam hospital",
+      "chon": 1,
+      "chosen": "pexels:5149543",
+      "ungVien": [
+        "pexels:5149543",
+        "pexels:5273872",
+        "pexels:11504968",
+        "pexels:29000090",
+        "pexels:9505664",
+        "pexels:977338",
+        "pexels:31845774",
+        "pexels:34791160",
+        "pixabay:5906819",
+        "pixabay:3197286",
+        "pixabay:4687556",
+        "pixabay:1332404"
+      ],
+      "moTa": "A beautiful hotel exterior with palm trees and reflective lake, set against a vibrant sky.",
+      "credit": "Ảnh: Thành Đỗ · Pexels",
+      "artist": "Thành Đỗ",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/a-patient-having-eye-examination-6749698/"
+      "source": "https://www.pexels.com/photo/view-of-a-hotel-5149543/"
     },
     {
       "file": "3.jpg",

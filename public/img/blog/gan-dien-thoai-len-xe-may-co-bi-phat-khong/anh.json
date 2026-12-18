@@ -1,5 +1,5 @@
 {
-  "hash": "4829df3743cb",
+  "hash": "b32e418caa9f",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,12 +11,30 @@
         800,
         1200
       ],
-      "commons": "File:Detailed view of a motorcycle dashboard and handlebar with a smartphone mount.jpg",
-      "moTa": "Close up of a motorcycle dashboard with a round display and smartphone holder mounted on the handlebar. Sunlight filters through leaves, creating a vibrant outdoor scene.",
-      "credit": "Ảnh: Shixart1985 · CC BY 2.0 · Wikimedia Commons",
-      "artist": "Shixart1985",
-      "license": "CC BY 2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Detailed_view_of_a_motorcycle_dashboard_and_handlebar_with_a_smartphone_mount.jpg"
+      "spec": "tim:Vietnam motorbike phone:1:",
+      "nguon": "pexels",
+      "query": "Vietnam motorbike phone",
+      "chon": 1,
+      "chosen": "pexels:41550557",
+      "ungVien": [
+        "pexels:41550557",
+        "pexels:29940640",
+        "pexels:31413333",
+        "pexels:35094495",
+        "pexels:37881461",
+        "pexels:38095524",
+        "pexels:28902773",
+        "pexels:14020941",
+        "pixabay:7026048",
+        "pixabay:6950339",
+        "pixabay:5843476",
+        "pixabay:7379683"
+      ],
+      "moTa": "A man leans on a motorcycle while using a phone in bustling Xuan Truong, Da Lat, Vietnam.",
+      "credit": "Ảnh: Thinh Phan Quoc · Pexels",
+      "artist": "Thinh Phan Quoc",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/man-on-motorcycle-in-busy-da-lat-street-scene-41550557/"
     },
     {
       "file": "2.jpg",
@@ -43,13 +61,30 @@
         800,
         1200
       ],
-      "spec": "pexels:5794250",
+      "spec": "tim:Grab driver Vietnam:1:",
       "nguon": "pexels",
-      "moTa": "Motorcyclist with gloves using smartphone GPS navigation system while riding.",
-      "credit": "Ảnh: Antoni Shkraba · Pexels",
-      "artist": "Antoni Shkraba",
+      "query": "Grab driver Vietnam",
+      "chon": 1,
+      "chosen": "pexels:35774329",
+      "ungVien": [
+        "pexels:35774329",
+        "pexels:33837421",
+        "pexels:27863959",
+        "pexels:26806998",
+        "pexels:37375317",
+        "pexels:36115253",
+        "pexels:11167425",
+        "pexels:19927459",
+        "pixabay:1283525",
+        "pixabay:9295186",
+        "pixabay:10115376",
+        "pixabay:6525356"
+      ],
+      "moTa": "A delivery rider on a motorbike taking a break in Dĩ An, Vietnam.",
+      "credit": "Ảnh: Vy Van Bui · Pexels",
+      "artist": "Vy Van Bui",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/a-biker-using-a-cellphone-for-navigation-5794250/"
+      "source": "https://www.pexels.com/photo/motorbike-delivery-rider-in-di-an-vietnam-35774329/"
     }
   ]
 }
