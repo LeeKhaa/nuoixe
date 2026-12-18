@@ -1,5 +1,5 @@
 {
-  "hash": "bb128c33e5c8",
+  "hash": "abab594f3a4c",
   "cover": "cover.jpg",
   "items": [
     {
@@ -28,13 +28,13 @@
         800,
         1200
       ],
-      "spec": "pexels:20062437",
-      "nguon": "pexels",
-      "moTa": "",
-      "credit": "Ảnh: Pexels",
-      "artist": "Pexels",
-      "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/20062437/"
+      "spec": "ai:Close-up of a Vietnamese customer's hands holding a pen and reading a loan contract on a desk, blurred scooter showroom behind:1",
+      "nguon": "ai",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): Close-up of a Vietnamese customer's hands holding a pen and reading a loan contract on a desk, blurred scooter showroom behind",
+      "credit": "Ảnh minh họa tạo bằng AI",
+      "artist": "AI",
+      "license": "Ảnh tạo bằng AI",
+      "source": ""
     },
     {
       "file": "3.jpg",
@@ -62,13 +62,13 @@
         800,
         1200
       ],
-      "spec": "pexels:2830762",
-      "nguon": "pexels",
-      "moTa": "",
-      "credit": "Ảnh: Pexels",
-      "artist": "Pexels",
-      "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/2830762/"
+      "spec": "ai:Young Vietnamese customer talking with a salesperson in a motorbike showroom in Vietnam, rows of new scooters:1",
+      "nguon": "ai",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): Young Vietnamese customer talking with a salesperson in a motorbike showroom in Vietnam, rows of new scooters",
+      "credit": "Ảnh minh họa tạo bằng AI",
+      "artist": "AI",
+      "license": "Ảnh tạo bằng AI",
+      "source": ""
     }
   ]
 }

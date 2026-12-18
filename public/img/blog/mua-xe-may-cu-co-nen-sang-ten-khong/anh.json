@@ -1,5 +1,5 @@
 {
-  "hash": "f2a5c0704fe3",
+  "hash": "861636417350",
   "cover": "cover.jpg",
   "items": [
     {
@@ -22,29 +22,18 @@
       "file": "2.jpg",
       "width": 1200,
       "height": 800,
-      "commons": "File:Hanoi street scene- motorbikes (22522817795).jpg",
-      "query": "Hanoi street motorbikes",
-      "chon": 1,
-      "ungVien": [
-        "File:Hanoi street scene- motorbikes (22522817795).jpg",
-        "File:Motorbikes in Hanoi (22901065530).jpg",
-        "File:Hanoi Vietnam Waiting-at-the-red-lights-02.jpg",
-        "File:Hanoi Vietnam Waiting-at-the-red-lights-01.jpg",
-        "File:Hanoi Traffic (174818911).jpeg",
-        "File:Vietnam - traditional soviet motorbikes.jpg",
-        "File:A motorbike of New Year's Day 01-01-2026 E1.jpg",
-        "File:A motorbike of New Year's Day 01-01-2026 E2.jpg"
-      ],
-      "moTa": "Hanoi street scene: motorbikes",
-      "credit": "Ảnh: Nicolas Lannuzel from Singapore, Singapore · CC BY-SA 2.0 · Wikimedia Commons",
-      "artist": "Nicolas Lannuzel from Singapore, Singapore",
-      "license": "CC BY-SA 2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Hanoi_street_scene-_motorbikes_(22522817795).jpg",
       "webp": [
         480,
         800,
         1200
-      ]
+      ],
+      "spec": "ai:Two Vietnamese men at a table signing used motorbike sale and ownership transfer papers, a used scooter parked outside:1",
+      "nguon": "ai",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): Two Vietnamese men at a table signing used motorbike sale and ownership transfer papers, a used scooter parked outside",
+      "credit": "Ảnh minh họa tạo bằng AI",
+      "artist": "AI",
+      "license": "Ảnh tạo bằng AI",
+      "source": ""
     },
     {
       "file": "3.jpg",
@@ -55,13 +44,13 @@
         800,
         1200
       ],
-      "spec": "pexels:31868582",
-      "nguon": "pexels",
-      "moTa": "",
-      "credit": "Ảnh: Pexels",
-      "artist": "Pexels",
-      "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/31868582/"
+      "spec": "ai:Buyer crouching to inspect the frame number stamped on a used scooter at a roadside used motorbike shop in Vietnam:1",
+      "nguon": "ai",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): Buyer crouching to inspect the frame number stamped on a used scooter at a roadside used motorbike shop in Vietnam",
+      "credit": "Ảnh minh họa tạo bằng AI",
+      "artist": "AI",
+      "license": "Ảnh tạo bằng AI",
+      "source": ""
     },
     {
       "file": "4.jpg",

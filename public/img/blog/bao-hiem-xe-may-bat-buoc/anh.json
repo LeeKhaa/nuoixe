@@ -1,5 +1,5 @@
 {
-  "hash": "6cdf8265d346",
+  "hash": "8553c816ec4e",
   "cover": "cover.jpg",
   "items": [
     {
@@ -51,13 +51,13 @@
         800,
         1200
       ],
-      "spec": "pexels:20881301",
-      "nguon": "pexels",
-      "moTa": "A young woman sits in a cozy Lạng Sơn cafe, engrossed in her smartphone.",
-      "credit": "Ảnh: Chuot  Anhls · Pexels",
-      "artist": "Chuot  Anhls",
-      "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/pretty-brunette-using-smartphone-in-restaurant-20881301/"
+      "spec": "ai:Vietnamese man on a scooter buying motorbike insurance at a small plain roadside sales booth in a Vietnamese street, staff handing him a small card:1",
+      "nguon": "ai",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): Vietnamese man on a scooter buying motorbike insurance at a small plain roadside sales booth in a Vietnamese street, staff handing him a small card",
+      "credit": "Ảnh minh họa tạo bằng AI",
+      "artist": "AI",
+      "license": "Ảnh tạo bằng AI",
+      "source": ""
     },
     {
       "file": "4.jpg",

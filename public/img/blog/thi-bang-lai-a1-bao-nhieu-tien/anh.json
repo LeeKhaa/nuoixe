@@ -1,5 +1,5 @@
 {
-  "hash": "d14af8ebfd0d",
+  "hash": "f65833105787",
   "cover": "cover.jpg",
   "items": [
     {
@@ -62,13 +62,13 @@
         800,
         1200
       ],
-      "spec": "pexels:13470202",
-      "nguon": "pexels",
-      "moTa": "",
-      "credit": "Ảnh: Pexels",
-      "artist": "Pexels",
-      "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/13470202/"
+      "spec": "ai:Disappointed young Vietnamese man sitting on a curb next to a small motorbike outside a driving test yard:1",
+      "nguon": "ai",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): Disappointed young Vietnamese man sitting on a curb next to a small motorbike outside a driving test yard",
+      "credit": "Ảnh minh họa tạo bằng AI",
+      "artist": "AI",
+      "license": "Ảnh tạo bằng AI",
+      "source": ""
     }
   ]
 }

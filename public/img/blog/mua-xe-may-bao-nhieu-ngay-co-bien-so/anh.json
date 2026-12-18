@@ -1,5 +1,5 @@
 {
-  "hash": "62a9eaa42ecf",
+  "hash": "68f1a236ca03",
   "cover": "cover.jpg",
   "items": [
     {
@@ -62,13 +62,13 @@
         800,
         1200
       ],
-      "spec": "pexels:30843465",
-      "nguon": "pexels",
-      "moTa": "",
-      "credit": "Ảnh: Pexels",
-      "artist": "Pexels",
-      "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/30843465/"
+      "spec": "ai:Brand new scooter with an empty license plate holder at the rear, parked in front of a Vietnamese townhouse:1",
+      "nguon": "ai",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): Brand new scooter with an empty license plate holder at the rear, parked in front of a Vietnamese townhouse",
+      "credit": "Ảnh minh họa tạo bằng AI",
+      "artist": "AI",
+      "license": "Ảnh tạo bằng AI",
+      "source": ""
     }
   ]
 }

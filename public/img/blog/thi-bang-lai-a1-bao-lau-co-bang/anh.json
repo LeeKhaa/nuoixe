@@ -1,5 +1,5 @@
 {
-  "hash": "8ecb5e5365a8",
+  "hash": "e171515f3512",
   "cover": "cover.jpg",
   "items": [
     {
@@ -62,13 +62,13 @@
         800,
         1200
       ],
-      "spec": "pexels:34022739",
-      "nguon": "pexels",
-      "moTa": "",
-      "credit": "Ảnh: Pexels",
-      "artist": "Pexels",
-      "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/34022739/"
+      "spec": "ai:Vietnamese learners in helmets listening to an instructor beside small motorbikes on a motorbike driving school practice yard with cones:1",
+      "nguon": "ai",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): Vietnamese learners in helmets listening to an instructor beside small motorbikes on a motorbike driving school practice yard with cones",
+      "credit": "Ảnh minh họa tạo bằng AI",
+      "artist": "AI",
+      "license": "Ảnh tạo bằng AI",
+      "source": ""
     }
   ]
 }

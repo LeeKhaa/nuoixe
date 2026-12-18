@@ -1,5 +1,5 @@
 {
-  "hash": "f1e955fbd970",
+  "hash": "1859694224d2",
   "cover": "cover.jpg",
   "items": [
     {
@@ -28,13 +28,13 @@
         800,
         1200
       ],
-      "spec": "pexels:17594222",
-      "nguon": "pexels",
-      "moTa": "A traditional Vietnamese street vendor passes by a modern bank facade in a vibrant urban setting.",
-      "credit": "Ảnh: Nguyen Huy · Pexels",
-      "artist": "Nguyen Huy",
-      "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/downtown-street-with-a-biker-wearing-a-traditional-hat-and-contemporary-logo-banner-on-a-building-17594222/"
+      "spec": "ai:Vietnamese customer and a bank loan officer discussing a motorbike loan across a desk with papers and a calculator in a bright office:1",
+      "nguon": "ai",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): Vietnamese customer and a bank loan officer discussing a motorbike loan across a desk with papers and a calculator in a bright office",
+      "credit": "Ảnh minh họa tạo bằng AI",
+      "artist": "AI",
+      "license": "Ảnh tạo bằng AI",
+      "source": ""
     },
     {
       "file": "3.jpg",

@@ -1,5 +1,5 @@
 {
-  "hash": "4ec735298f4a",
+  "hash": "4f476ac866c6",
   "cover": "cover.jpg",
   "items": [
     {
@@ -27,13 +27,13 @@
         800,
         1200
       ],
-      "spec": "pexels:41067372",
-      "nguon": "pexels",
-      "moTa": "Candid street scene of a mechanic working on a motorcycle in Vietnam city street.",
-      "credit": "Ảnh: ORKUN SATICI · Pexels",
-      "artist": "ORKUN SATICI",
-      "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/motorcycle-repairs-on-vietnamese-street-41067372/"
+      "spec": "ai:Mechanic in a Vietnamese motorbike workshop measuring exhaust emissions with a handheld gas analyzer probe inserted into a scooter exhaust pipe:1",
+      "nguon": "ai",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): Mechanic in a Vietnamese motorbike workshop measuring exhaust emissions with a handheld gas analyzer probe inserted into a scooter exhaust pipe",
+      "credit": "Ảnh minh họa tạo bằng AI",
+      "artist": "AI",
+      "license": "Ảnh tạo bằng AI",
+      "source": ""
     },
     {
       "file": "3.jpg",

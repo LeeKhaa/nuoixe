@@ -1,5 +1,5 @@
 {
-  "hash": "6632784b6f8d",
+  "hash": "4959642378cd",
   "cover": "cover.jpg",
   "items": [
     {
@@ -45,13 +45,13 @@
         800,
         1200
       ],
-      "spec": "pexels:34022738",
-      "nguon": "pexels",
-      "moTa": "",
-      "credit": "Ảnh: Pexels",
-      "artist": "Pexels",
-      "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/34022738/"
+      "spec": "ai:Vietnamese university student sitting on a scooter checking small vehicle registration papers and an insurance card, campus background:1",
+      "nguon": "ai",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): Vietnamese university student sitting on a scooter checking small vehicle registration papers and an insurance card, campus background",
+      "credit": "Ảnh minh họa tạo bằng AI",
+      "artist": "AI",
+      "license": "Ảnh tạo bằng AI",
+      "source": ""
     },
     {
       "file": "4.jpg",

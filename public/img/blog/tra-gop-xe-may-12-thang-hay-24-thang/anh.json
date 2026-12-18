@@ -1,5 +1,5 @@
 {
-  "hash": "6472230c9a81",
+  "hash": "afe540618db5",
   "cover": "cover.jpg",
   "items": [
     {
@@ -44,13 +44,13 @@
         800,
         1200
       ],
-      "spec": "pexels:36249211",
-      "nguon": "pexels",
-      "moTa": "",
-      "credit": "Ảnh: Pexels",
-      "artist": "Pexels",
-      "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/36249211/"
+      "spec": "ai:Young Vietnamese couple at home reviewing their monthly budget with a calculator and a notebook, motorbike key on the table:1",
+      "nguon": "ai",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): Young Vietnamese couple at home reviewing their monthly budget with a calculator and a notebook, motorbike key on the table",
+      "credit": "Ảnh minh họa tạo bằng AI",
+      "artist": "AI",
+      "license": "Ảnh tạo bằng AI",
+      "source": ""
     },
     {
       "file": "4.jpg",
