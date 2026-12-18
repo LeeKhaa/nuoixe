@@ -5,7 +5,7 @@
       {{#intro}}<div class="post__body cm-guide cm-intro">{{{intro}}}</div>{{/intro}}
       {{#hoi.length}}<section class="cm-sec" aria-labelledby="cm-hoi">
         <h2 id="cm-hoi">Trả lời nhanh</h2>
-        <dl class="cm-qa">{{#hoi}}<div><dt>{{q}}</dt><dd>{{a}} <a href="{{link}}">Đọc thêm</a></dd></div>{{/hoi}}</dl>
+        <dl class="cm-qa">{{#hoi}}<div><dt>{{q}}</dt><dd>{{a}} <a href="{{link}}">Đọc thêm{{#to}}<span class="visually-hidden">: {{to}}</span>{{/to}}</a></dd></div>{{/hoi}}</dl>
       </section>{{/hoi.length}}
 
       <article class="post__body cm-guide">{{{html}}}</article>

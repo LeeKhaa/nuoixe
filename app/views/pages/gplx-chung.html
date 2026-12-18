@@ -22,9 +22,10 @@
     </div>
     <aside class="pg-aside tb-notes" aria-label="Lưu ý khi thi">
       <h2>Câu điểm liệt</h2>
-      <p>Mỗi đề có 1 câu điểm liệt. Trả lời sai câu này là trượt dù đủ điểm.</p>
+      {{#liet.all}}<p>Mỗi đề có 1 câu điểm liệt. Trả lời sai câu này là trượt dù đủ điểm.</p>{{/liet.all}}
+      {{^liet.all}}{{^liet.none}}<p>Hạng {{liet.co}}: mỗi đề có 1 câu điểm liệt, trả lời sai là trượt dù đủ điểm.</p>{{/liet.none}}<p>Hạng {{liet.khong}}: đề theo quy định mới không quy định câu điểm liệt.</p>{{/liet.all}}
       {{#next}}<h2>Từ {{next}}</h2>
-      <p>Đề thi đổi theo Thông tư 108/2025/TT-BCA. Web sẽ cập nhật khi có số liệu đã đối chiếu.</p>{{/next}}
+      <p>Đề thi đổi theo {{law}}.{{#soon}} {{.}}{{/soon}} Các hạng khác web sẽ cập nhật khi có số liệu đã đối chiếu.</p>{{/next}}
       <h2>Thi khi không có mạng</h2>
       <p>Mở trang thi thử, bấm "Lưu vào máy" để thi được cả khi mất mạng.</p>
       <h2>Xem thêm</h2>

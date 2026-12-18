@@ -12,6 +12,7 @@ export const JOBS = [
   { file: 'cap-nhat-xang.yml', at: '09:23' },
   { file: 'cap-nhat-xe.yml', at: '01:41', days: [1] },
   { file: 'cap-nhat-moc.yml', at: '02:13' },
+  { file: 'doi-ngay.yml', at: '17:07' }, // dựng lại web ngày đổi quy định (0:07 giờ VN)
 ];
 
 // Cloudflare gọi mỗi 5 phút. Việc đến hạn: đã quá giờ hẹn từ GRACE (5 phút) đến WINDOW (6 tiếng).

@@ -22,7 +22,8 @@ test('nhắc giờ: quá giờ hẹn 5 phút là đến hạn, quá 6 tiếng th
   assert.deepEqual(files('2026-12-08T01:50:00Z'), ['cap-nhat-xang.yml 00:23']); // thứ Ba: không viết nháp, không giá xe
   assert.deepEqual(files('2026-12-08T06:30:00Z'), ['cap-nhat-moc.yml 02:13']); // xăng 00:23 đã quá 6 tiếng
   assert.deepEqual(files('2026-12-08T02:00:00Z').length, 1);
-  assert.deepEqual(files('2026-12-08T23:00:00Z'), []);
+  assert.deepEqual(files('2026-12-08T23:00:00Z'), ['doi-ngay.yml 17:07']);
+  assert.deepEqual(files('2026-12-08T23:10:00Z'), []); // quá 6 tiếng
   assert.deepEqual(files('2026-12-09T03:00:00Z'), ['cap-nhat-xang.yml 00:23', 'cap-nhat-moc.yml 02:13']);
 });
 

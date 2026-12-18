@@ -320,6 +320,8 @@ html:not(.js) .js-only { display: none !important; }
   font: 600 15px var(--font-sans); box-shadow: var(--shadow-md); cursor: pointer;
 }
 .chat-launcher:hover { background: var(--ink); color: var(--bg); }
+/* Nền tối: panel gần màu nền và bóng đổ gần như không thấy → thêm viền line-strong để nút tách khỏi nền (≥ 3:1) */
+[data-theme="dark"] .chat-launcher { box-shadow: inset 0 0 0 1px var(--line-strong), var(--shadow-md); }
 .chat-launcher svg { width: 22px; height: 22px; }
 
 /* ---------- ChatPanel ---------- */

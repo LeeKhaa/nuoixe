@@ -62,7 +62,7 @@ export function soSanh() {
     data: {
       ...meta({
         title: 'So sánh 2 xe máy: giá lăn bánh, thông số, ăn xăng',
-        description: 'Đặt 2 xe máy Honda, Yamaha cạnh nhau: giá lăn bánh, công suất, mô-men xoắn, phanh ABS, chiều cao yên, khối lượng, cốp, ăn xăng và tổng chi phí sau 1–5 năm. Số theo hãng công bố.',
+        description: 'Đặt 2 xe máy Honda, Yamaha cạnh nhau: giá lăn bánh, công suất, mô-men xoắn, phanh ABS, chiều cao yên, cốp, ăn xăng và tổng chi phí sau 1–5 năm.',
         path: '/so-sanh-xe',
         current: '/so-sanh-xe',
         crumbs: [{ name: 'So sánh 2 xe', path: '/so-sanh-xe' }],

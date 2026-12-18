@@ -116,7 +116,7 @@ export function xeDien() {
     data: {
       ...meta({
         title: 'Xe máy điện hay xe xăng: tiền sạc điện, tiền xăng mỗi tháng',
-        description: 'So tiền sạc xe máy điện ở nhà (giá điện bậc thang EVN từ 01/11/2026) với tiền xăng xe máy Honda, Yamaha mỗi tháng và sau 3 năm. Nhập số kWh trên hóa đơn để tính đúng bậc giá.',
+        description: 'So tiền sạc xe máy điện ở nhà (giá điện bậc thang EVN từ 01/11/2026) với tiền xăng xe máy Honda, Yamaha mỗi tháng và sau 3 năm. Nhập số kWh để tính đúng bậc.',
         path: '/xe-dien-hay-xe-xang',
         current: '/xe-dien-hay-xe-xang',
         crumbs: [{ name: 'Xe điện hay xe xăng', path: '/xe-dien-hay-xe-xang' }],
@@ -163,7 +163,7 @@ export function sangTen() {
     data: {
       ...meta({
         title: 'Phí sang tên xe máy cũ: trước bạ 1%, lệ phí đăng ký',
-        description: 'Tính tiền sang tên xe máy cũ: lệ phí trước bạ lần 2 (1% giá trị còn lại theo số năm đã dùng) và lệ phí cấp đổi đăng ký 35.000 đ hoặc 70.000 đ theo Thông tư 155/2025/TT-BTC.',
+        description: 'Tính tiền sang tên xe máy cũ: lệ phí trước bạ lần 2 (1% giá trị còn lại theo số năm dùng), lệ phí cấp đổi đăng ký 35.000 đ hoặc 70.000 đ theo Thông tư 155/2025.',
         path: '/phi-sang-ten-xe',
         current: '/phi-sang-ten-xe',
         crumbs: [{ name: 'Phí sang tên', path: '/phi-sang-ten-xe' }],
@@ -212,7 +212,7 @@ export function mucPhat() {
     crumb: 'Mức phạt xe máy',
     meta: {
       title: `Mức phạt lỗi xe máy ${site.year}: vượt đèn đỏ, nồng độ cồn, mũ bảo hiểm`,
-      description: `${phat.items.length} lỗi xe máy thường gặp: mức phạt tiền, trừ điểm bằng lái, tước bằng theo Nghị định 168/2024/NĐ-CP (đã gồm sửa đổi của Nghị định 238/2026). Mỗi lỗi ghi rõ điều khoản.`,
+      description: `${phat.items.length} lỗi xe máy thường gặp: mức phạt tiền, trừ điểm, tước bằng lái theo Nghị định 168/2024/NĐ-CP (đã gồm sửa đổi của Nghị định 238/2026). Ghi rõ điều khoản.`,
     },
     page: {
       h1: `Mức phạt lỗi xe máy ${site.year}`,
@@ -232,7 +232,7 @@ export function mucPhatOto() {
     crumb: 'Mức phạt ô tô',
     meta: {
       title: `Mức phạt lỗi ô tô ${site.year}: đủ ${d.items.length} lỗi theo NĐ 168, sửa đổi NĐ 238`,
-      description: `Đủ ${d.items.length} lỗi của người lái ô tô, xe khách, xe tải: mức phạt tiền, trừ điểm bằng lái, tước bằng theo Nghị định 168/2024/NĐ-CP, đã cập nhật sửa đổi của Nghị định 238/2026 (từ 15/8/2026). Mỗi lỗi ghi rõ điểm, khoản, điều.`,
+      description: `Đủ ${d.items.length} lỗi của người lái ô tô, xe khách, xe tải: mức phạt, trừ điểm, tước bằng theo Nghị định 168/2024/NĐ-CP, đã gồm sửa đổi của Nghị định 238/2026.`,
     },
     page: {
       h1: `Mức phạt lỗi ô tô ${site.year}`,

@@ -4,10 +4,10 @@
     <div><dt>Đề thi</dt><dd>{{x.count}} câu</dd></div>
     <div><dt>Thời gian</dt><dd>{{x.minutes}} phút</dd></div>
     <div><dt>Đạt khi đúng</dt><dd>{{x.pass}}/{{x.count}}</dd></div>
-    <div><dt>Câu điểm liệt</dt><dd>{{#liet}}1, sai là trượt{{/liet}}{{^liet}}Không có{{/liet}}</dd></div>
+    <div><dt>Câu điểm liệt</dt><dd>{{#liet}}1, sai là trượt{{/liet}}{{^liet}}Không quy định{{/liet}}</dd></div>
     <div><dt>Bộ đề</dt><dd>{{total}} câu</dd></div>
   </dl>
-  <p class="pg-src gh-scope">Hạng {{h}}: {{scope}}. Số câu, thời gian, điểm đạt theo {{tt12}}{{#until}}, áp dụng đến hết {{until}}{{/until}}.{{#nextNote}} {{nextNote}}{{/nextNote}}</p>
+  <p class="pg-src gh-scope">Hạng {{h}}: {{scope}}. Số câu, thời gian, điểm đạt theo {{law}}{{#until}}, áp dụng đến hết {{until}}{{/until}}.{{#nextNote}} {{nextNote}}{{/nextNote}}{{#provisional}} Số câu từng chương của đề mới chưa được công bố; thi thử tạm chia theo tỉ lệ số câu mỗi chương trong bộ {{total}} câu.{{/provisional}}</p>
   <p class="gh-cta"><a class="btn btn--primary" href="{{k.base}}/thi-thu?hang={{h}}">Thi thử hạng {{h}}</a><a class="btn btn--secondary" href="{{bank}}">Xem {{total}} câu</a></p>
   {{#pending}}<div class="alert alert--warning gh-alert"><p>Từ {{fromDate}} đề thi{{#known}} gồm {{count}} câu, {{minutes}} phút{{/known}}. Đề thi thử sẽ chuyển sang cấu trúc mới khi bộ đề mới được ban hành.</p></div>{{/pending}}
   {{#car}}<div class="alert alert--info gh-alert"><p>Từ 01/07/2026 <b>không còn thi mô phỏng tình huống giao thông</b> trên máy tính. Thi lý thuyết, rồi sa hình 11 bài liên hoàn và lái xe trên đường.</p></div>{{/car}}

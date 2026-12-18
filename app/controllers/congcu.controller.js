@@ -51,7 +51,7 @@ export function giaLanBanh() {
     data: {
       ...meta({
         title: 'Giá lăn bánh xe máy: trước bạ, biển số, bảo hiểm',
-        description: 'Tính giá lăn bánh xe máy Honda, Yamaha theo từng phiên bản: giá đề xuất + lệ phí trước bạ 2% + biển số (Hà Nội, TP.HCM hoặc tỉnh khác) + bảo hiểm bắt buộc. Biểu phí có nguồn.',
+        description: 'Tính giá lăn bánh xe máy Honda, Yamaha từng phiên bản: giá đề xuất + lệ phí trước bạ 2% + biển số (Hà Nội, TP.HCM, tỉnh khác) + bảo hiểm bắt buộc.',
         path: '/gia-lan-banh',
         current: '/gia-lan-banh',
         crumbs: [{ name: 'Giá lăn bánh', path: '/gia-lan-banh' }],
@@ -156,7 +156,7 @@ export function khiThai(today = vnToday()) {
     data: {
       ...meta({
         title: 'Xe máy có phải kiểm định khí thải không, từ khi nào?',
-        description: 'Chọn nơi xe chạy, loại xe và năm sản xuất: biết ngày bắt đầu kiểm định khí thải, mức khí thải áp dụng và hạn cuối theo Quyết định 13/2026/QĐ-TTg. Hà Nội, TP.HCM từ 01/07/2027.',
+        description: 'Chọn nơi xe chạy, loại xe, năm sản xuất để biết ngày kiểm định khí thải, mức áp dụng, hạn cuối theo Quyết định 13/2026/QĐ-TTg. Hà Nội, TP.HCM từ 01/07/2027.',
         path: '/kiem-dinh-khi-thai',
         current: '/kiem-dinh-khi-thai',
         crumbs: [{ name: 'Kiểm định khí thải', path: '/kiem-dinh-khi-thai' }],

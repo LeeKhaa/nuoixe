@@ -161,7 +161,9 @@ export function hub(slug) {
   const tools = h.tools.map((href) => ({ href, ...TOOL_INFO[href] }));
   for (const t of tools) if (!t.title) throw new Error(`${file}: công cụ ${t.href} chưa có tên trong TOOL_INFO`);
   const related = (h.related || []).map((href) => ({ href, ...(TOOL_INFO[href] || {}) }));
-  const hoi = h.hoi.map((q) => ({ q: f(q.q), a: f(q.a), link: q.link }));
+  // Tên trang đích của link "Đọc thêm": đọc cho trình đọc màn hình và máy tìm kiếm (chữ hiện vẫn ngắn)
+  const linkTitle = (l) => blog.all().find((p) => `/blog/${p.slug}` === l)?.title || TOOL_INFO[l]?.title || '';
+  const hoi = h.hoi.map((q) => ({ q: f(q.q), a: f(q.a), link: q.link, to: linkTitle(q.link) }));
   const url = `${site.url}${h.path}`;
   const description = f(h.description);
   const ld = [{

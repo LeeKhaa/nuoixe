@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { ruleFor, makeExam, grade, rng, verdict } from '../app/models/gplx.model.js';
+import { ruleFor, makeExam, grade, rng, verdict, describe } from '../app/models/gplx.model.js';
 
 const D = JSON.parse(fs.readFileSync(new URL('../data/thi-bang-lai.json', import.meta.url), 'utf8'));
 const byId = Object.fromEntries(D.questions.map((q) => [q.id, q]));
@@ -29,6 +29,54 @@ test('quy tắc đề theo ngày: đến 28/02/2027 đề 25 câu; từ 01/03/20
   assert.deepEqual(a.rule.pass, { A1: 21, A: 23 });
   const b = ruleFor(D.rules, '2027-03-01');
   assert.equal(b.rule.count, 25); assert.equal(b.pending.count, 40); assert.equal(b.pending.pass.A1, 36);
+  assert.equal(ruleFor(D.rules, '2027-02-28', D.questions).rule.id, 'tt12');
+});
+
+test('từ 01/03/2027 (Thông tư 108): A1, A thi đề 40 câu, 27 phút, đạt 36, không điểm liệt; chương chia theo tỉ lệ bộ 250 câu', () => {
+  const { rule, pending } = ruleFor(D.rules, '2027-03-01', D.questions);
+  assert.equal(pending, null);
+  assert.deepEqual([rule.id, rule.count, rule.minutes, rule.pass.A1, rule.pass.A, rule.liet, rule.provisional], ['tt108', 40, 27, 36, 36, false, true]);
+  // 100, 10, 15, 90, 35 câu / 250 × 40 = 16; 1,6; 2,4; 14,4; 5,6 → số dư lớn nhất được làm tròn lên
+  assert.deepEqual(rule.structure, [{ group: 'quy-dinh', n: 16 }, { group: 'van-hoa', n: 2 }, { group: 'ky-thuat', n: 2 }, { group: 'bien-bao', n: 14 }, { group: 'sa-hinh', n: 6 }]);
+  let lietSeen = 0;
+  for (let s = 1; s <= 30; s++) {
+    const ids = makeExam(D.questions, rule, rng(s));
+    assert.equal(new Set(ids).size, 40);
+    const cnt = (g) => ids.filter((id) => byId[id].group === g).length;
+    assert.deepEqual(['quy-dinh', 'van-hoa', 'ky-thuat', 'bien-bao', 'sa-hinh'].map(cnt), [16, 2, 2, 14, 6]);
+    lietSeen += ids.filter((id) => byId[id].liet).length;
+  }
+  assert.ok(lietSeen > 0, 'câu điểm liệt cũ vẫn được bốc như câu thường');
+  // Chấm: sai câu từng là điểm liệt không còn trượt ngay; cần 36/40
+  const ids = makeExam(D.questions, rule, rng(3));
+  const right = Object.fromEntries(ids.map((id) => [id, byId[id].ans]));
+  const wrong4 = { ...right }; for (const id of ids.slice(0, 4)) wrong4[id] = (byId[id].ans % byId[id].opts.length) + 1;
+  const g = grade(ids, wrong4, byId, rule, 'A1');
+  assert.deepEqual([g.correct, g.passed, g.lietWrong, g.liet], [36, true, false, false]);
+  assert.equal(verdict(g), 'Đúng 36/40 câu.');
+  delete wrong4[ids[5]];
+  assert.equal(grade(ids, wrong4, byId, rule, 'A').passed, false);
+  // Chữ trên trang thi thử
+  const t = describe(rule, ['A1', 'A'], 'A1', Object.fromEntries(D.groups.map((x) => [x.id, x.short])), 250);
+  assert.equal(t.head, 'Đề 40 câu · 27 phút');
+  assert.equal(t.info, 'Hạng A1 đạt khi đúng từ 36/40 câu. Hạng A đạt khi đúng từ 36/40 câu. Đề mới không quy định câu điểm liệt.');
+  assert.match(t.struct, /^Số câu từng chương của đề mới chưa được công bố\. Đề thi thử tạm bốc 16 /);
+  assert.equal(t.since, 'Theo quy định áp dụng từ 01/03/2027');
+});
+
+test('từ 01/03/2027: ô tô, mô tô B1 chưa đủ số liệu mọi hạng → vẫn đề cũ, báo chờ', () => {
+  for (const f of ['thi-bang-lai-b.json', 'thi-bang-lai-b1.json']) {
+    const X = JSON.parse(fs.readFileSync(new URL(`../data/${f}`, import.meta.url), 'utf8'));
+    const { rule, pending } = ruleFor(X.rules, '2027-03-01', X.questions);
+    assert.equal(rule.id, 'tt12', f); assert.equal(pending.id, 'tt108', f); assert.equal(rule.liet, true, f);
+  }
+});
+
+test('dựng lại web ngày đổi quy định: có ngày 01/03/2027 và ngày của mốc quy định', async () => {
+  const { switchDates } = await import('../scripts/doi-ngay.js');
+  const d = switchDates();
+  assert.ok(d.includes('2027-03-01'));
+  assert.ok(d.every((x) => /^\d{4}-\d{2}-\d{2}$/.test(x)));
 });
 
 test('bốc đề: 25 câu không trùng, đúng 1 câu điểm liệt và đúng số câu mỗi nhóm', () => {

@@ -1,0 +1,32 @@
+# Web là trang tĩnh: chữ phụ thuộc ngày (đề thi bằng lái đổi quy định 01/03/2027, mốc quy định "Sắp tới" → "Đã áp dụng")
+# chỉ đổi khi web được dựng lại. Mỗi đêm 0:07 giờ Việt Nam: hôm nay là ngày đổi thì ghi data/ngay-doi.json
+# và đẩy lên → Cloudflare dựng lại web. Ngày thường không ghi gì.
+name: Dựng lại web ngày đổi quy định
+on:
+  schedule:
+    - cron: '7 17 * * *' # 0:07 sáng giờ Việt Nam
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: doi-ngay
+jobs:
+  doi-ngay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+      - name: Hôm nay có phải ngày đổi?
+        run: node scripts/doi-ngay.js
+      - name: Kiểm tra và đẩy lên
+        run: |
+          if git diff --quiet -- data/ngay-doi.json && [ -z "$(git status --porcelain -- data/ngay-doi.json)" ]; then echo "Không có gì đổi"; exit 0; fi
+          npm ci --no-audit --no-fund
+          npm test
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/ngay-doi.json
+          git commit -m "Dựng lại web: tới ngày đổi quy định $(TZ=Asia/Ho_Chi_Minh date +%d/%m/%Y)"
+          for i in 1 2 3 4; do git pull --rebase -q origin main && git push origin HEAD:main && break; [ "$i" = 4 ] && exit 1; sleep $((i * 15)); done

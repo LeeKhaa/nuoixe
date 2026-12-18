@@ -907,3 +907,23 @@ test('điện thoại: CSS riêng chỉ nạp ở màn ≤ 899px, menu ☰ khóa
   // Ôn tập theo hạng: nút thi thử và xem bộ câu ngay dưới số liệu đề
   assert.match(read('/thi-bang-lai-xe-may/index.html'), /<p class="gh-cta"><a class="btn btn--primary" href="\/thi-bang-lai-xe-may\/thi-thu\?hang=A1">Thi thử hạng A1<\/a><a class="btn btn--secondary" href="\/thi-bang-lai-xe-may\/250-cau">Xem 250 câu<\/a><\/p>/);
 });
+
+test('SEO: mô tả trang (trừ bài blog) dài 120–160 ký tự; link chính sách bảo mật ghi rõ tên, không "chi tiết"', () => {
+  const bad = [];
+  const walk = (dir) => {
+    for (const f of fs.readdirSync(new URL(`../dist${dir}`, import.meta.url), { withFileTypes: true })) {
+      if (f.isDirectory()) { if (`${dir}/${f.name}` !== '/blog') walk(`${dir}/${f.name}`); continue; }
+      if (f.name !== 'index.html') continue;
+      const s = read(`${dir}/index.html`);
+      if (/<meta name="robots" content="[^"]*noindex/.test(s)) continue;
+      const d = s.match(/<meta name="description" content="([^"]*)"/)?.[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'");
+      if (d == null) continue;
+      const n = [...d].length;
+      if (n < 120 || n > 160) bad.push(`${dir || '/'} (${n})`);
+    }
+  };
+  walk('');
+  assert.deepEqual(bad.slice(0, 10), [], `${bad.length} trang`);
+  assert.doesNotMatch(read('/index.html'), /href="\/chinh-sach-bao-mat[^"]*">chi tiết</);
+  assert.match(read('/index.html'), /href="\/chinh-sach-bao-mat#tro-ly">chính sách bảo mật</);
+});

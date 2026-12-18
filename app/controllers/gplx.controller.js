@@ -9,15 +9,14 @@ import DB1 from '../../data/thi-bang-lai-b1.json' with { type: 'json' };
 import MEO from '../../data/gplx-meo.json' with { type: 'json' };
 import GT from '../../data/gplx-giai-thich.json' with { type: 'json' };
 import FEE from '../../data/le-phi-thi-bang-lai.json' with { type: 'json' };
-import { ruleFor, forHang } from '../models/gplx.model.js';
+import { ruleFor, forHang, describe } from '../models/gplx.model.js';
 import { vnToday } from '../models/moc.model.js';
-import { meta, formatDate } from './shared.js';
+import { meta, formatDate, clip, fitDesc } from './shared.js';
 import * as blog from '../models/blog.model.js';
 import * as cum from '../models/cum.model.js';
 
 const json = (o) => JSON.stringify(o).replace(/</g, '\\u003c');
 // Mô tả trang ≤ 160 ký tự (Google cắt phần dư), cắt ở ranh giới từ
-const clip = (t, n = 160) => (t.length <= n ? t : `${t.slice(0, n - 1).replace(/\s+\S*$/, '')}…`);
 const HOME = '/thi-bang-lai-xe-may'; // trang gốc của các câu trùng (bộ 250 câu xe máy)
 export const LANDING = '/thi-bang-lai'; // mục "Thi bằng lái" trên thanh menu: trang chọn hạng bằng
 
@@ -77,7 +76,7 @@ const KINDS_NAV = NAV_ORDER.map((key) => KIND_CFG.find((K) => K.key === key)).ma
 // Bảng mọi hạng bằng (dùng để đối chiếu trong test): số câu, phút, điểm đạt theo quy định đang áp dụng (Thông tư 12/2025, Công văn 2262)
 export function allHangs(today = vnToday()) {
   return NAV_ORDER.map((key) => KIND_CFG.find((K) => K.key === key)).map((K) => {
-    const { rule } = ruleFor(K.D.rules, today);
+    const { rule } = ruleFor(K.D.rules, today, K.D.questions);
     return {
       key: K.key, label: K.key === 'o-to' ? 'Ô tô' : K.key === 'b1' ? 'Mô tô' : 'Xe máy', bank: K.D.questions.length, href: K.base,
       rows: K.hangs.map((h) => { const x = forHang(rule, h); return { h, count: x.count, minutes: x.minutes, pass: x.pass[h], href: `${K.base}/thi-thu?hang=${h}` }; }),
@@ -121,25 +120,21 @@ function makeKind(K) {
 
   function rulesView() {
     const today = vnToday();
-    const { rule, pending } = ruleFor(D.rules, today);
+    const { rule, pending } = ruleFor(D.rules, today, D.questions);
     const next = D.rules.find((r) => r.from && r.from > today);
-    // Quy tắc sắp tới: có số liệu (known) hay mới biết ngày áp dụng
+    // Quy tắc sắp tới: có số liệu (known) hay mới biết ngày áp dụng; switches: thi thử tự chuyển sang quy tắc đó đúng ngày
     const dated = (r) => (r ? { ...r, fromDate: formatDate(r.from), known: r.count != null, passN: r.pass ? Object.values(r.pass)[0] : null } : null);
+    const d = describe(rule, K.hangs, K.hangs[0], groupShort, total, pending);
     return {
       now: { ...rule, untilDate: rule.until ? formatDate(rule.until) : '', passList: K.hangs.map((h) => ({ h, n: rule.pass[h], count: forHang(rule, h).count })) },
       // Nhiều hạng khác số câu (ô tô): bảng từng hạng
       table: K.hangs.length > 2 ? K.hangs.map((h) => { const x = forHang(rule, h); return { h, count: x.count, minutes: x.minutes, pass: x.pass[h], href: `${BASE}/thi-thu?hang=${h}` }; }) : null,
-      next: dated(next), pending: dated(pending),
+      next: next && { ...dated(next), switches: ruleFor(D.rules, next.from, D.questions).rule.id === next.id }, pending: dated(pending),
       // Ô tô: số câu, phút khác nhau theo hạng → ghi khoảng; số liệu từ 01/03/2027 mới có của hạng B
       range: K.hangs.length > 2 ? (() => { const xs = K.hangs.map((h) => forHang(rule, h)); const span = (f) => { const v = xs.map(f); return Math.min(...v) === Math.max(...v) ? `${v[0]}` : `${Math.min(...v)}–${Math.max(...v)}`; }; return { count: span((x) => x.count), minutes: span((x) => x.minutes) }; })() : null,
       nextHang: K.hangs.length > 2 && next?.pass ? Object.keys(next.pass).join(', ') : '',
-      // Trang thi thử nhiều hạng: chữ dựng sẵn đúng như gplx-thi.js ghi cho hạng đầu, để trang không xê dịch khi mở
-      first: K.hangs.length > 2 ? (() => { const h = K.hangs[0], x = forHang(rule, h); return {
-        head: `Hạng ${h}: Đề ${x.count} câu · ${x.minutes} phút · 1 câu điểm liệt`,
-        info: `Hạng ${h} đạt khi đúng từ ${x.pass[h]}/${x.count} câu. Sai câu điểm liệt là không đạt.`,
-        struct: x.structure.map((s) => `${s.n} ${s.group === 'liet' ? 'điểm liệt' : [].concat(s.group).map((g) => groupShort[g].toLowerCase()).join(' hoặc ')}`).join(', '),
-      }; })() : null,
-      structureText: rule.structure.map((s) => `${s.n} ${s.group === 'liet' ? 'điểm liệt' : [].concat(s.group).map((g) => groupShort[g].toLowerCase()).join(' hoặc ')}`).join(', '),
+      // Chữ mô tả đề của hạng đầu, đúng như gplx-thi.js ghi lại khi mở trang
+      text: d, structureText: d.parts, provisional: !!rule.provisional,
     };
   }
 
@@ -159,13 +154,13 @@ function makeKind(K) {
   // Trang ôn tập một hạng: thông tin đề của hạng, học theo chương, tiến độ, thi thử. Danh sách đủ câu ở trang bộ đề.
   function hub(h = K.hangs[0]) {
     const r = rulesView();
-    const { rule } = ruleFor(D.rules, vnToday());
+    const { rule } = ruleFor(D.rules, vnToday(), D.questions);
     const x = forHang(rule, h);
     const path = hangPath(K, h);
     const nx = r.next;
     // Quy định sắp áp dụng: có số liệu cho hạng này thì ghi rõ, không thì chỉ báo ngày đổi
     const nextNote = !nx ? '' : nx.known && nx.pass?.[h] != null
-      ? `Từ ${nx.fromDate}: đề ${nx.count} câu, ${nx.minutes} phút, đúng từ ${nx.pass[h]}/${nx.count} câu, không quy định câu điểm liệt.`
+      ? `Từ ${nx.fromDate}: đề ${nx.count} câu, ${nx.minutes} phút, đúng từ ${nx.pass[h]}/${nx.count} câu, không quy định câu điểm liệt.${nx.switches ? ' Thi thử trên web tự chuyển sang đề mới từ ngày này.' : ''}`
       : `Từ ${nx.fromDate} đề thi đổi theo quy định mới; số liệu hạng ${h} sẽ cập nhật khi đã đối chiếu văn bản.`;
     const first = h === K.hangs[0];
     return {
@@ -173,12 +168,12 @@ function makeKind(K) {
       data: {
         ...meta({
           title: `Thi bằng lái ${K.noun} hạng ${h} ${site.year}: ôn ${total} câu, thi thử`,
-          description: `Ôn thi lý thuyết bằng lái hạng ${h}: đề ${x.count} câu, ${x.minutes} phút, đúng từ ${x.pass[h]}/${x.count} câu, có câu điểm liệt. Học ${total} câu theo chương, thi thử như thật.`,
+          description: `Ôn thi lý thuyết bằng lái hạng ${h}: đề ${x.count} câu, ${x.minutes} phút, đúng từ ${x.pass[h]}/${x.count} câu${rule.liet ? ', có câu điểm liệt' : ''}. Học ${total} câu theo chương, thi thử như thật.`,
           path, current: LANDING, crumbs: first ? crumbs() : crumbs({ name: `Hạng ${h}`, path }),
         }),
         toolOnly: !first, // hạng phụ: noindex, follow (cùng bộ câu với hạng đầu)
         k: k(), h, x: { count: x.count, minutes: x.minutes, pass: x.pass[h] }, liet: !!rule.liet,
-        scope: LOAI[h], until: r.now.untilDate, tt12: D.sources.tt12.name, nextNote, pending: r.pending, car: K.key === 'o-to',
+        scope: LOAI[h], until: r.now.untilDate, law: (D.sources[rule.id] || D.sources.tt12).name, provisional: !!rule.provisional, nextNote, pending: r.pending, car: K.key === 'o-to',
         chapters: CHAPTERS, total, bank: bankPath(K), src: src(), extra: moreLinks(),
         others: ALL_HANGS().filter((o) => o.h !== h), sameBank: K.hangs.length > 1 ? K.hangs.filter((o) => o !== h).join(', ') : '',
         luatHub: cum.bySlug('luat-xe-may') && { href: cum.bySlug('luat-xe-may').path, title: cum.bySlug('luat-xe-may').h1 },
@@ -198,7 +193,10 @@ function makeKind(K) {
       data: {
         ...meta({
           title: `${total} câu hỏi thi bằng lái ${K.bankName} có đáp án`,
-          description: `Đủ ${total} câu hỏi thi lý thuyết bằng lái ${K.bankName} (hạng ${K.hangs.join(', ')}) chia theo chương, có đáp án. Tìm câu theo chữ hoặc số câu, lọc câu điểm liệt, câu có hình.`,
+          description: [
+            `Đủ ${total} câu hỏi thi lý thuyết bằng lái ${K.bankName} (hạng ${K.hangs.join(', ')}) chia theo chương, có đáp án. Tìm câu theo chữ hoặc số câu, lọc câu điểm liệt, câu có hình.`,
+            `Đủ ${total} câu hỏi thi lý thuyết bằng lái ${K.bankName}, ${K.hangs.length} hạng, chia theo chương, có đáp án. Tìm câu theo chữ hoặc số câu, lọc câu điểm liệt, câu có hình.`,
+          ].find((t) => [...t].length <= 160) || clip(`Đủ ${total} câu hỏi thi lý thuyết bằng lái ${K.bankName} chia theo chương, có đáp án. Tìm câu theo chữ hoặc số câu, lọc câu điểm liệt, câu có hình.`),
           path, current: LANDING, crumbs: crumbs({ name: `${total} câu`, path }),
         }),
         k: k(), total, groups, lietCount: D.questions.filter((q) => q.liet).length,
@@ -234,7 +232,9 @@ function makeKind(K) {
           title: `Thi thử bằng lái ${K.all || K.name} online như thi thật`,
           description: r.table
             ? `Chọn hạng B, C1, C, D1, D2, D, BE, C1E, CE, D1E, D2E, DE: đề ngẫu nhiên đúng số câu, cấu trúc và đồng hồ của hạng đó, chấm đạt hay không đạt như thi thật.`
-            : `Đề ngẫu nhiên ${r.now.count} câu đúng cấu trúc đề thi thật (${r.structureText}), đồng hồ ${r.now.minutes} phút, chấm đạt hay không đạt như thi thật.`,
+            : r.provisional
+              ? `Đề ngẫu nhiên ${r.now.count} câu theo quy định mới, đồng hồ ${r.now.minutes} phút, đạt khi đúng từ ${Object.values(r.now.pass)[0]}/${r.now.count} câu, chấm đạt hay không đạt như thi thật.`
+              : fitDesc(`Thi thử bằng lái ${K.all || K.name}: đề ngẫu nhiên ${r.now.count} câu đúng cấu trúc đề thật${r.now.liet ? ', có câu điểm liệt' : ''}, đồng hồ ${r.now.minutes} phút, chấm đạt hay không đạt như thi thật.`, ['Thi được cả khi mất mạng.']),
           path: `${BASE}/thi-thu`, current: LANDING, crumbs: crumbs({ name: 'Thi thử', path: `${BASE}/thi-thu` }),
         }),
         k: k(), r, src: src(), off: offline(),
@@ -251,7 +251,9 @@ function makeKind(K) {
         ...meta({
           // ≤ 60 ký tự: tên chương dài (Văn hóa giao thông, Cấu tạo, sửa chữa) thì bỏ đuôi "có đáp án"
           title: [`${c.short}: ${c.count} câu thi bằng lái ${K.name} có đáp án`, `${c.short}: ${c.count} câu thi bằng lái ${K.name}`].find((t) => t.length <= 60) || `${c.short}: ${c.count} câu thi bằng lái ${K.name}`,
-          description: `${c.count} câu ${c.label.toLowerCase()} trong đề thi bằng lái ${K.name}. Bấm chọn để biết đúng sai ngay.`,
+          description: fitDesc(`${c.count} câu ${c.label.toLowerCase().replace(/^câu /, '')} trong đề thi bằng lái ${K.name}. Bấm chọn để biết đúng sai ngay.`, [
+            'Có đáp án, lưu câu đã làm trên máy để ôn lại câu sai.', `Học tiếp các chương khác trong bộ ${total} câu.`,
+          ]),
           path: c.href, current: LANDING, crumbs: crumbs({ name: c.short, path: c.href }),
         }),
         k: k(), c, chapters: CHAPTERS.map((x) => ({ ...x, on: x.slug === slug })),
@@ -281,7 +283,9 @@ function makeKind(K) {
       data: {
         ...meta({
           title: head + clip(q.q, 60 - head.length),
-          description: clip(`Câu ${id} thi bằng lái ${K.short}: ${q.q} Đáp án đúng: ${q.ans}. ${q.opts[q.ans - 1]}`),
+          description: fitDesc(`Câu ${id} thi bằng lái ${K.short}: ${q.q} Đáp án đúng: ${q.ans}. ${q.opts[q.ans - 1]}`, [
+            `Chương ${ch.short.toLowerCase()}.`, explain(q) && 'Có giải thích đáp án.', RELATED[id].length && 'Kèm câu hỏi liên quan để ôn cùng.', `Ôn đủ ${total} câu và thi thử miễn phí.`,
+          ]),
           path: c.href, current: LANDING, crumbs: crumbs({ name: `Câu ${id}`, path: c.href }),
           canonical: dupOf(id) || undefined,
         }),
@@ -400,11 +404,21 @@ export function chung() {
   const today = vnToday();
   const info = {};
   for (const K of KIND_CFG) {
-    const { rule } = ruleFor(K.D.rules, today);
+    const { rule } = ruleFor(K.D.rules, today, K.D.questions);
     for (const h of K.hangs) { const x = forHang(rule, h); info[h] = { h, count: x.count, minutes: x.minutes, pass: x.pass[h], desc: LOAI[h], href: `${K.base}/thi-thu?hang=${h}`, study: hangPath(K, h) }; }
   }
   const groups = NHOM.map((g) => ({ ...g, list: g.hangs.join(', '), cards: g.hangs.map((h) => info[h]) }));
   const next = DB.rules.find((r) => r.from && r.from > today);
+  // Câu điểm liệt theo quy định đang áp dụng của từng loại bằng; đề sắp đổi mà thi thử tự chuyển đúng ngày
+  const lietOf = (K) => !!ruleFor(K.D.rules, today, K.D.questions).rule.liet;
+  const KS = NAV_ORDER.map((key) => KIND_CFG.find((K) => K.key === key));
+  const noLiet = KS.filter((K) => !lietOf(K)).flatMap((K) => K.hangs);
+  const coLiet = KS.filter(lietOf).flatMap((K) => K.hangs);
+  const soon = KS.map((K) => {
+    const nx = K.D.rules.find((r) => r.from && r.from > today);
+    if (!nx || ruleFor(K.D.rules, nx.from, K.D.questions).rule.id !== nx.id) return null;
+    return `Hạng ${K.hangs.join(', ')}: ${nx.count} câu, ${nx.minutes} phút, đúng từ ${Object.values(nx.pass)[0]}/${nx.count} câu, không quy định câu điểm liệt. Thi thử tự chuyển sang đề mới từ ngày này.`;
+  }).filter(Boolean);
   return {
     view: 'pages/gplx-chung',
     data: {
@@ -413,7 +427,8 @@ export function chung() {
         description: 'Thi thử lý thuyết bằng lái 15 hạng: xe máy A1, A, mô tô B1, ô tô B, xe tải C1, C, xe khách D1, D2, D và kéo rơ moóc. Đề như thi thật, có đáp án.',
         path: LANDING, current: LANDING, crumbs: [{ name: 'Thi bằng lái', path: LANDING }],
       }),
-      groups, next: next ? formatDate(next.from) : '',
+      groups, next: next ? formatDate(next.from) : '', law: DB.sources.tt108.name, soon,
+      liet: { all: !noLiet.length, none: !coLiet.length, co: coLiet.join(', '), khong: noLiet.join(', ') },
     },
   };
 }

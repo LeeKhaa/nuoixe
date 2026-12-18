@@ -1,12 +1,13 @@
 // Thi thử bằng lái (xe máy A1, A hoặc ô tô B): bốc đề đúng cấu trúc, đếm giờ, chấm khi nộp bài (giống phần mềm thi thật).
-import { ruleFor, forHang, makeExam, grade, verdict } from './models/gplx.model.js';
+import { ruleFor, forHang, makeExam, grade, verdict, describe } from './models/gplx.model.js';
 import { addExam, mark, seen, addSeen, resetSeen } from './gplx-store.js';
 import { offlineCard } from './thi-offline.js';
 
 const D = JSON.parse(document.getElementById('gx-data').textContent);
 const byId = Object.fromEntries(D.questions.map((q) => [q.id, q]));
 const today = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10);
-const { rule: base } = ruleFor(D.rules, today);
+// Quy tắc theo ngày trên máy người dùng: trang dựng trước ngày đổi quy định vẫn thi đúng đề mới
+const { rule: base, pending } = ruleFor(D.rules, today, D.questions);
 let rule = base;
 const $ = (id) => document.getElementById(id);
 const intro = $('gx-intro'), exam = $('gx-exam'), result = $('gx-result'), h1 = $('gx-h1');
@@ -22,12 +23,11 @@ let ids = [], answers = {}, cur = 0, endAt = 0, startAt = 0, timer = 0;
 const chips = intro.querySelector('[data-group="hang"]');
 function setHang(v) {
   hang = v; rule = forHang(base, v);
-  // Số câu, phút, điểm đạt đổi theo hạng
-  if (D.hangs.length > 2) {
-    r(intro, 'hang-head').textContent = `Hạng ${v}: Đề ${rule.count} câu · ${rule.minutes} phút · 1 câu điểm liệt`;
-    r(intro, 'hang-info').textContent = `Hạng ${v} đạt khi đúng từ ${rule.pass[v]}/${rule.count} câu. Sai câu điểm liệt là không đạt.`;
-    r(intro, 'hang-struct').textContent = rule.structure.map((s) => `${s.n} ${s.group === 'liet' ? 'điểm liệt' : [].concat(s.group).map((g) => D.groups[g].toLowerCase()).join(' hoặc ')}`).join(', ');
-  }
+  // Số câu, phút, điểm đạt đổi theo hạng (và theo ngày). Chữ giống hệt chữ dựng sẵn thì không ghi lại.
+  const t = describe(base, D.hangs, v, D.groups, D.questions.length, pending);
+  for (const k of ['since', 'head', 'info', 'struct']) { const e = r(intro, `hang-${k}`); if (e && e.textContent !== t[k]) e.textContent = t[k]; }
+  // Báo đề sắp đổi: đã tới ngày thì thôi
+  for (const a of intro.querySelectorAll('[data-from]')) if (today >= a.dataset.from) a.hidden = true;
   for (const x of chips.querySelectorAll('.chip')) x.setAttribute('aria-pressed', String(x.dataset.v === v)); }
 setHang(hang);
 chips.addEventListener('click', (e) => { const c = e.target.closest('.chip'); if (c) setHang(c.dataset.v); });
@@ -112,7 +112,7 @@ function submit(auto = false) {
   h1.textContent = `Kết quả: ${g.passed ? 'Đạt' : 'Không đạt'}`;
   const v = r(result, 'verdict');
   v.className = `alert ${g.passed ? 'alert--success' : 'alert--danger'}`;
-  v.querySelector('p').textContent = `${auto ? 'Hết giờ, máy tự nộp bài. ' : ''}${verdict(g)} Hạng ${hang} đạt khi đúng từ ${g.need}/${g.total} câu và không sai câu điểm liệt.`;
+  v.querySelector('p').textContent = `${auto ? 'Hết giờ, máy tự nộp bài. ' : ''}${verdict(g)} Hạng ${hang} đạt khi đúng từ ${g.need}/${g.total} câu${g.liet ? ' và không sai câu điểm liệt' : ''}.`;
   r(result, 'score').textContent = `${g.correct}/${g.total}`;
   r(result, 'spent').textContent = `Thời gian làm: ${Math.floor(spent / 60000)} phút ${Math.round((spent % 60000) / 1000)} giây`;
   r(result, 'wrong-h').textContent = g.wrong.length ? `${g.wrong.length} câu sai` : 'Không sai câu nào';
@@ -122,7 +122,7 @@ function submit(auto = false) {
     const art = el('article', 'gx-card is-done');
     const p = el('p', 'gx-q'); const s = el('small');
     const a = el('a', null, `Câu ${id}`); a.href = D.hrefs?.[id] || `${D.base}/cau-${id}`; s.append(a, ` · ${D.groups[q.group]}`);
-    if (q.liet) s.append(' ', el('span', 'badge badge--danger', 'Điểm liệt'));
+    if (q.liet && rule.liet) s.append(' ', el('span', 'badge badge--danger', 'Điểm liệt'));
     p.append(s, q.q); art.append(p);
     if (q.img) art.append(img(q));
     const ol = el('ol', 'gx-opts');

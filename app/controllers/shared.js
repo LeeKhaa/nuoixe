@@ -8,6 +8,21 @@ import * as cum from '../models/cum.model.js';
 // 2026-12-05 → 05/12/2026
 export const formatDate = (iso) => iso.split('-').reverse().join('/');
 
+// Cắt chữ dài ở ranh giới từ, thêm dấu …
+export const clip = (t, n = 160) => ([...t].length <= n ? t : `${[...t].slice(0, n - 1).join('').replace(/\s+\S*$/, '')}…`);
+
+// Mô tả trang (meta description) dài 120–160 ký tự: câu chính quá ngắn thì nối thêm lần lượt các câu phụ
+// (đều là thông tin có thật trên trang) miễn không quá max; câu chính quá dài thì cắt.
+export function fitDesc(main, extras = [], min = 120, max = 160) {
+  const len = (t) => [...t].length;
+  let t = main;
+  for (const e of extras) {
+    if (len(t) >= min) break;
+    if (e && len(`${t} ${e}`) <= max) t = `${t} ${e}`;
+  }
+  return clip(t, max);
+}
+
 // Menu chính: "Công cụ" (thả xuống trên máy tính, danh sách trong menu ☰ điện thoại) + các mục riêng.
 // Cùng danh sách dùng cho chân trang.
 export const MENU = [

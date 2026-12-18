@@ -3,13 +3,14 @@
 
   <section class="gx-intro" id="gx-intro">
     <div class="gx-rule gx-rule--one"><div>
-      <small>Theo quy định đang áp dụng{{#r.now.untilDate}} đến {{r.now.untilDate}}{{/r.now.untilDate}}</small>
-      <b data-r="hang-head">{{#r.first}}{{head}}{{/r.first}}{{^r.first}}Đề {{r.now.count}} câu · {{r.now.minutes}} phút · 1 câu điểm liệt{{/r.first}}</b>
-      <ul><li data-r="hang-info">{{#r.first}}{{info}}{{/r.first}}{{^r.first}}{{#r.now.passList}}Hạng {{h}} đạt khi đúng từ {{n}}/{{count}} câu. {{/r.now.passList}}Sai câu điểm liệt là không đạt.{{/r.first}}</li>
-      <li>Đề ngẫu nhiên đúng cấu trúc đề thật: <span data-r="hang-struct">{{#r.first}}{{struct}}{{/r.first}}{{^r.first}}{{r.structureText}}{{/r.first}}</span>.</li>
+      <small data-r="hang-since">{{r.text.since}}</small>
+      <b data-r="hang-head">{{r.text.head}}</b>
+      <ul><li data-r="hang-info">{{r.text.info}}</li>
+      <li data-r="hang-struct">{{r.text.struct}}</li>
       <li>Giống thi thật: chưa biết đúng sai cho tới khi nộp bài. Hết giờ máy tự nộp.</li></ul>
     </div></div>
     {{#r.pending}}<div class="alert alert--warning gx-pending"><p>Từ {{fromDate}} đề thi{{#known}} gồm {{count}} câu, {{minutes}} phút{{/known}}. Đề thi thử sẽ chuyển sang cấu trúc mới khi bộ đề mới được ban hành.</p></div>{{/r.pending}}
+    {{#r.next.switches}}<div class="alert alert--info gx-pending" data-from="{{r.next.from}}"><p>Từ {{r.next.fromDate}} đề thi đổi theo {{src.tt108.name}}: {{r.next.count}} câu, {{r.next.minutes}} phút, đạt từ {{r.next.passN}}/{{r.next.count}} câu, không quy định câu điểm liệt. Thi thử tự chuyển sang đề mới từ ngày này.</p></div>{{/r.next.switches}}
     <div class="gx-go">
       <div class="chips" data-group="hang" aria-label="Hạng bằng"{{^k.multi}} hidden{{/k.multi}}>{{#k.hangs}}<button class="chip" type="button" data-v="{{h}}" aria-pressed="{{#on}}true{{/on}}{{^on}}false{{/on}}">Hạng {{h}}</button>{{/k.hangs}}</div>
       <button class="btn btn--primary btn--lg" type="button" id="gx-start">Bắt đầu thi</button>
