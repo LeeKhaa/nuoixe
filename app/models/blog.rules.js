@@ -216,7 +216,12 @@ export function checkPost(post, { paths, carSlugs }) {
   else if (desc.length < dMin || desc.length > dMax) e.push(`Mô tả dài ${desc.length} ký tự, cần từ ${dMin} đến ${dMax} ký tự.`);
   if (/<h1[ >]/.test(post.html)) e.push('Trong bài không dùng tiêu đề cấp 1 (#). Dùng ## cho mục lớn, ### cho mục nhỏ.');
   if (!/<h2[ >]/.test(post.html)) e.push('Bài cần ít nhất 1 mục lớn (dòng bắt đầu bằng ##).');
-  if (post.body !== undefined) e.push(...checkImageLayout(post.body));
+  if (post.body !== undefined) {
+    e.push(...checkImageLayout(post.body));
+    // Chủ web 18/12, bắt buộc: bài có ảnh thì đủ 4 ảnh = 1 thumbnail + 3 ảnh trong bài
+    const inBody = (String(post.body).match(/^!\[[^\]]*\]\(anh-\d+\)/gm) || []).length;
+    if (post.images?.length && (post.images.length !== 4 || inBody !== 3)) e.push(`Bài cần đúng 4 ảnh: 1 thumbnail + 3 ảnh trong bài (đang có ${post.images.length} ảnh, ${inBody} ảnh trong bài).`);
+  }
   const alts = [post.images?.[0]?.alt, ...[...String(post.html).matchAll(/<img [^>]*alt="([^"]*)"/g)].map((m) => m[1].replace(/&quot;/g, '"').replace(/&amp;/g, '&'))].filter((a) => a !== undefined);
   for (const a of new Set(alts)) { const x = checkAlt(a); if (x) e.push(x); }
   if (post.imagesMissing) e.push('Bài có ảnh (anh:) nhưng chưa tải ảnh: chạy workflow "Ảnh bài viết" cho bài này rồi build lại.');

@@ -25,10 +25,12 @@ anh:
   - commons: "File:Hanoi Vietnam Waiting-at-the-red-lights-01.jpg"
     alt: "Người đi xe máy dừng chờ đèn trên phố Hà Nội"
     cat: center
-  - pexels: "8266747"
-    alt: "Màn hình cột bơm hiện giá mỗi lít và số lít"
+  - pexels: "19708425"
+    alt: "Cây xăng Petrolimex bên phố đông xe qua lại"
   - pexels: "19927459"
     alt: "Dòng xe máy đi làm trên phố TP.HCM"
+  - pexels: "28515992"
+    alt: "Dòng xe máy đi làm qua một ngã tư ở TP.HCM"
 ---
 ## Đi bao nhiêu km hết bao nhiêu tiền xăng? (bảng tra nhanh)
 
@@ -60,6 +62,8 @@ Bạn cần đúng 3 con số: quãng đường, mức ăn xăng của xe và gi
 
 Km mỗi tháng = km mỗi ngày (tính **cả đi và về**) × số ngày đi.
 
+![Dòng xe máy đi làm qua một ngã tư ở TP.HCM](anh-4)
+
 - Đi làm từ thứ Hai tới thứ Bảy thì lấy 26 ngày. Nghỉ cả thứ Bảy thì số ngày ít hơn, hãy đếm theo lịch làm việc thật của bạn.
 - Nhớ cộng quãng đi thêm: đưa đón con, đi chợ, về quê cuối tuần. Phần này hay bị quên và làm tiền xăng thực tế cao hơn dự tính.
 - Không biết quãng đường? Mở bản đồ trên điện thoại, nhập điểm đi và điểm đến để xem số km.
@@ -77,7 +81,7 @@ Nếu bạn quen nói "1 lít đi được bao nhiêu km" thì đổi như sau: 
 
 Giá xăng trong nước được điều chỉnh theo kỳ, và giá vùng 1 (thành phố lớn) khác vùng 2. Bài này dùng giá xăng {{xang.gia}}/lít ({{xang.ghi-chu}}). Giá mới nhất có ở trang [giá xăng hôm nay](/gia-xang).
 
-![Màn hình cột bơm hiện giá mỗi lít và số lít](anh-2)
+![Cây xăng Petrolimex bên phố đông xe qua lại](anh-2)
 
 Nếu xe bạn đổ loại xăng rẻ hơn, hãy thay giá đó vào công thức; tiền xăng giảm đúng theo tỉ lệ giá.
 

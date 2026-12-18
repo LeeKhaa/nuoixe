@@ -8,13 +8,15 @@ category: chon-xe
 tool: /chi-phi-nuoi-xe
 cars: [vision, lead-125, air-blade-125, vario-160, janus-125]
 anh:
-  - commons: "File:Honda Vision scooter.jpg"
-    alt: "Xe tay ga Honda Vision màu đen đỗ trước cánh cửa đỏ"
-    chu_thich: "Honda Vision bản bán ở Anh, kiểu dáng khác bản bán ở Việt Nam"
-  - commons: "File:2021 Honda Lead 125.jpg"
+  - pexels: "25533404"
+    alt: "Người đàn ông dừng xe tay ga màu đỏ bên đường"
+  - tim: "Honda Lead"
+    nguon: commons
     alt: "Xe tay ga Honda Lead 125 đời 2021 màu đen yên nâu"
   - pixabay: "6950344"
     alt: "Dòng xe tay ga chạy trên phố Nha Trang"
+  - pexels: "30726385"
+    alt: "Người đi xe tay ga dừng chờ đèn ở ngã tư"
 summary: "Giá xăng lên xuống mỗi kỳ, chọn xe tay ga tiết kiệm xăng nhất là cách bớt tiền lâu dài. Mẫu nào đứng đầu theo số hãng công bố, mỗi tháng chênh bao nhiêu theo quãng đường bạn đi? Xem bảng so sánh và những điều cần lưu ý khi đọc số liệu."
 faq:
   - q: "Xe tay ga nào tiết kiệm xăng nhất hiện nay trong phân khúc phổ thông?"
@@ -25,6 +27,8 @@ faq:
 ## Bảng so sánh mức tiêu hao nhiên liệu giữa các dòng xe ga
 
 Nếu bạn đang tìm kiếm mẫu **xe tay ga tiết kiệm xăng nhất** để phục vụ việc đi làm, đi học hàng ngày, mức tiêu thụ nhiên liệu chắc chắn là yếu tố được đặt lên bàn cân đầu tiên. Hiện tại, [{{vision.ten}}](/xe/vision) đang dẫn đầu nhóm xe phổ thông với thông số công bố chỉ {{vision.l100}} lít/100 km, theo sát là [{{janus-125.ten}}](/xe/janus-125) với {{janus-125.l100}} lít/100 km. Việc nắm rõ tiền xăng từng mẫu xe sẽ giúp bạn dự toán chi phí nuôi xe chính xác trước khi xuống tiền mua xe.
+
+![Người đi xe tay ga dừng chờ đèn ở ngã tư](anh-4)
 
 Mức tiêu hao xăng công bố là cơ sở tiêu chuẩn để người mua so sánh mức độ ăn xăng giữa các dòng xe trên cùng một điều kiện thử nghiệm. Dưới đây là bảng đối chiếu thông số và tiền xăng tạm tính với giá xăng {{xang.gia}}/lít:
 
@@ -49,7 +53,7 @@ Trong nhóm xe ga tầm trung phục vụ gia đình hoặc nam giới, [{{air-b
 
 Với những ai chuộng động cơ mạnh mẽ hơn như [{{vario-160.ten}}](/xe/vario-160), mức tiêu thụ nhiên liệu công bố là {{vario-160.l100}} lít/100 km, vẫn ở mức hợp lý với một xe dung tích lớn hơn chạy trong phố.
 
-![Xe tay ga Honda Lead 125](anh-2)
+![Xe tay ga Honda Lead 125 đời 2021 màu đen yên nâu](anh-2)
 
 ## Tiền xăng hàng tháng chênh lệch thế nào theo nhu cầu đi lại?
 

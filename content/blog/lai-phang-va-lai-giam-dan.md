@@ -18,13 +18,14 @@ faq:
   - q: "Lãi phẳng có lúc nào lợi hơn không?"
     a: "Chỉ khi con số lãi phẳng thấp hơn hẳn. Lãi phẳng 1,5%/tháng tương đương khoảng {{phang.lai-that-thang}}/tháng lãi giảm dần, nên muốn so thì phải quy về cùng một kiểu."
 anh:
-  - commons: "File:Honda Airblade 125 scooters. Cambodia, Sihanoukville.jpg"
-    alt: "Xe tay ga Honda Air Blade 125 đời cũ màu đỏ đen"
-    cat: center
-  - pexels: "8297031"
-    alt: "Người bấm máy tính bên tập giấy tờ tài chính"
-  - pexels: "6801682"
+  - pexels: "38765162"
+    alt: "Xấp tiền polymer Việt Nam đồng xếp hình quạt"
+  - pexels: "8089862"
+    alt: "Tay cầm tờ tiền 200.000 đồng Việt Nam"
+  - tim: "Vietnamese signing document"
     alt: "Người đọc giấy tờ vay, bên cạnh máy tính"
+  - pexels: "28319203"
+    alt: "Tòa nhà ngân hàng Vietcombank bên đường phố"
 ---
 ## Lãi phẳng và lãi giảm dần khác nhau thế nào?
 
@@ -74,6 +75,8 @@ Tiền lãi tháng cuối chỉ còn {{lich.t12.lai}}, vì lúc đó bạn chỉ
 
 Chênh nhau **{{chenh.phang-giam}}** tiền lãi chỉ vì cách tính. Lãi phẳng 1,5%/tháng tương đương lãi giảm dần khoảng **{{phang.lai-that-thang}}/tháng**.
 
+![Tòa nhà ngân hàng Vietcombank bên đường phố](anh-4)
+
 ## Bảng quy đổi lãi phẳng sang lãi suất thật
 
 Nhân viên tư vấn thường báo lãi theo tháng. Bảng sau quy các mức hay gặp ra lãi suất thật mỗi năm (tính trên dư nợ còn lại, kỳ hạn 12 tháng, khoản vay ví dụ ở trên), để bạn so với lãi vay tiêu dùng ngân hàng hoặc thẻ tín dụng:
@@ -91,7 +94,7 @@ Cách đọc: một gói "lãi phẳng 1%/tháng" ({{qd1.k12}}/năm) thật ra �
 
 Tháng đầu hai cách tính ra tiền lãi bằng nhau, nên lúc tư vấn nghe như nhau. Khác biệt nằm ở các tháng sau: với lãi giảm dần, mỗi tháng bạn trả bớt gốc nên tiền lãi nhỏ lại; với lãi phẳng, bạn **vẫn trả lãi cho cả phần gốc đã trả xong**.
 
-![Người bấm máy tính bên tập giấy tờ tài chính](anh-2)
+![Tay cầm tờ tiền 200.000 đồng Việt Nam](anh-2)
 
 Tới tháng cuối, bạn chỉ còn nợ một phần nhỏ nhưng vẫn trả lãi như lúc mới vay toàn bộ. Đó là lý do lãi suất thật của lãi phẳng gần gấp đôi con số ghi trên giấy.
 

@@ -8,14 +8,15 @@ category: kien-thuc
 tool: /gia-xang
 cars: [vision, wave-alpha-110, air-blade-125, sirius]
 anh:
-  - pexels: "5594382"
-    alt: "Người cầm vòi bơm đổ xăng vào bình xe tay ga"
-    chu_thich: "Đổ xăng cho xe tay ga tại cây xăng"
+  - pexels: "33046834"
+    alt: "Cây xăng Petrolimex sáng đèn, xe máy vào đổ xăng"
   - pexels: "37773433"
     alt: "Đồng hồ xe số Yamaha có kim báo xăng và vạch đỏ"
     chu_thich: "Kim báo xăng chạm vạch đỏ là lúc nên ghé cây xăng"
-  - pexels: "5027472"
-    alt: "Nắp bình xăng trên thân xe máy"
+  - pexels: "32381153"
+    alt: "Dãy xe tay ga đỗ trước một quán cà phê"
+  - pexels: "32644933"
+    alt: "Xe số màu đen đỗ bên đường vắng"
 summary: "Đổ đầy bình hết bao nhiêu tiền, chạy được bao xa, kim chạm vạch đỏ thì còn bao nhiêu xăng? Bảng dung tích bình xăng xe máy dưới đây gom đủ hơn 30 mẫu Honda, Yamaha theo sách hướng dẫn của hãng, để bạn không còn phải đoán."
 faq:
   - q: "Bình xăng xe Vision bao nhiêu lít, đổ đầy hết bao nhiêu tiền?"
@@ -64,7 +65,7 @@ Giá xăng đổi theo kỳ điều chỉnh, các số tiền trong bài tự c�
 
 Trong nhóm tay ga, **Lead và SH160i** có bình lớn nhất của Honda, còn **Air Blade** chỉ có {{air-blade-125.binh}} lít dù là xe 125 đến 160 phân khối. Bình nhỏ không có nghĩa là xe tốn xăng hơn, chỉ là bạn phải ghé cây xăng thường hơn.
 
-![Nắp bình xăng trên thân xe máy](anh-3)
+![Dãy xe tay ga đỗ trước một quán cà phê](anh-3)
 
 ## Dung tích bình xăng xe số
 
@@ -82,6 +83,8 @@ Trong nhóm tay ga, **Lead và SH160i** có bình lớn nhất của Honda, còn
 | [{{jupiter-finn.ten}}](/xe/jupiter-finn) | {{jupiter-finn.binh}} | {{jupiter-finn.kml}} | {{jupiter-finn.day-binh}} |
 
 Xe số có bình nhỏ nhất, nhưng nhìn chung cũng ăn ít xăng nhất (cột km/lít cao), nên quãng đường của một bình đầy không thua xe tay ga nhiều như chênh lệch dung tích.
+
+![Xe số màu đen đỗ bên đường vắng](anh-4)
 
 ## Dung tích bình xăng xe côn tay
 

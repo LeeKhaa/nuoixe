@@ -132,7 +132,7 @@ Mục nào trượt thì sửa rồi kiểm lại. **Sửa 2 lần vẫn trượ
 
 **Ảnh bắt buộc, bố cục theo chủ web (18/12):**
 - **Ảnh 1 = thumbnail**, đúng từ khóa/chủ đề bài; chỉ dùng ở danh sách blog, bài liên quan, ảnh chia sẻ link (cover.jpg). **Không hiện trong trang bài, không chèn `![…](anh-1)`.**
-- **Ảnh trong bài 2–3 (tối đa 3)**, khác thumbnail, **mỗi ảnh trong nội dung một mục `##`** (không đặt ở đầu bài, không trước mục `##` đầu tiên), **mỗi mục `##` tối đa 1 ảnh**. Chọn những mục cần hình để hiểu nhất (thao tác, bộ phận xe, biển báo, giấy tờ, cảnh giao thông).
+- **Bắt buộc đúng 3 ảnh trong bài + 1 thumbnail = 4** (build chặn); **ảnh chụp ở Việt Nam**, không lấy ảnh nước ngoài (soi biển số, chữ, tiền, cây xăng; lưới ứng viên có tên tác giả), đúng nội dung mục đang minh họa, khác thumbnail, **mỗi ảnh trong nội dung một mục `##`** (không đặt ở đầu bài, không trước mục `##` đầu tiên), **mỗi mục `##` tối đa 1 ảnh**. Chọn những mục cần hình để hiểu nhất (thao tác, bộ phận xe, biển báo, giấy tờ, cảnh giao thông).
 - Ảnh phải **thật sự đúng nội dung đoạn nó minh họa** (chủ web 14/12: ảnh Commons cũ, không sát nội dung là không đạt).
 - Alt tả đúng cái thấy trong ảnh, **không mở đầu bằng "Ảnh minh họa"**. Mạng của phiên không vào được các kho ảnh, nên workflow **"Ảnh bài viết"** (chạy khi đẩy nhánh `nhap/*`) tìm, tải hoặc tạo ảnh. **Không lấy ảnh Google Images bất kỳ** (bản quyền, rủi ro DMCA/AdSense).
 

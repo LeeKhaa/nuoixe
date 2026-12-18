@@ -8,15 +8,14 @@ category: kien-thuc
 cum: thi-bang-lai
 tool: /thi-bang-lai-xe-may
 anh:
-  - pexels: "5356718"
-    alt: "Cô gái đứng ngoài phố xem điện thoại"
-    chu_thich: "Bằng lái điện tử được tích hợp vào tài khoản định danh điện tử VNeID"
-  - pexels: "27650723"
+  - pexels: "34022704"
+    alt: "Nữ sinh mặc đồng phục ngồi trên xe tay ga"
+  - tim: "sát hạch lái xe"
     alt: "Sân tập lái xe máy có vạch hình số 8 nhìn từ trên cao"
-    chu_thich: "Một sân tập lái ở nước ngoài; sân sát hạch A1 ở Việt Nam cũng có bài đi hình số 8"
-  - ai: "young Vietnamese woman sitting on a parked scooter looking down at her smartphone, phone screen facing her and not visible, quiet street in Vietnam, morning light"
-    seed: 1
+  - tim: "Vietnamese girl smartphone"
     alt: "Cô gái ngồi trên xe tay ga xem điện thoại"
+  - pexels: "34022739"
+    alt: "Ba bạn trẻ đứng cạnh xe máy trước cổng trường"
 summary: "Thi xong rồi mà chưa cầm bằng trên tay, đã được chạy xe chưa? Thi bằng lái A1 bao lâu có bằng đã ngắn hơn trước rất nhiều, nhưng khâu mất thời gian nhất lại nằm ở chỗ khác. Xem lộ trình từng mốc để biết khi nào bạn thật sự có bằng."
 faq:
   - q: "Thi bằng lái A1 xong bao lâu thì có bằng?"
@@ -77,6 +76,8 @@ Câu hỏi "bao lâu có bằng" thường bao gồm cả thời gian học và 
 | Cấp bằng | điện tử 2 giờ, thẻ PET ba ngày rưỡi làm việc | khoản 1 Điều 19 Thông tư 108/2026/TT-BCA |
 
 Từ 1/7/2026, chương trình A1 được chỉnh theo hướng **giảm 1 giờ lý thuyết, tăng 1 giờ thực hành** (Báo Chính phủ, 12/05/2026), tổng vẫn 12 giờ. Người học phải **tham dự đủ thời gian** của chương trình mới được xét hoàn thành khóa, nên không thể "học dồn" để thi sớm hơn quy định.
+
+![Ba bạn trẻ đứng cạnh xe máy trước cổng trường](anh-4)
 
 Mốc khó đoán nhất là **ngày thi**. Quy định chỉ nói hồ sơ phải gửi trước kỳ sát hạch ít nhất 7 ngày làm việc; còn kỳ sát hạch rơi vào ngày nào thì do cơ sở đào tạo đăng ký và Phòng Cảnh sát giao thông tỉnh, thành sắp xếp. Vì vậy, khi đăng ký học, hãy hỏi thẳng: "Khóa này dự kiến thi ngày nào, nếu lỡ thì kỳ sau là khi nào?". Đây là câu trả lời quyết định bạn có bằng sớm hay muộn, nhiều hơn mọi mốc trong thông tư.
 

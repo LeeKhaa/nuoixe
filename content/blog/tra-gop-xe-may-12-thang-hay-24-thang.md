@@ -10,10 +10,12 @@ cars: [air-blade-160, vision, lead-125, wave-alpha-110, sh-mode-125]
 anh:
   - commons: "File:Honda dealer, Au Co, West Lake (6923130608).jpg"
     alt: "Xe tay ga trưng bày trước cửa hàng Honda ở Hà Nội"
-  - pixabay: "2428560"
-    alt: "Tờ lịch có một ngày được khoanh đỏ"
-  - pexels: "6964105"
+  - pixabay: "4915275"
+    alt: "Tờ lịch bloc ngày Chủ nhật treo trên tường"
+  - tim: "Vietnamese family"
     alt: "Hai vợ chồng xem hóa đơn và bấm máy tính"
+  - pexels: "41186293"
+    alt: "Cụ bà đội nón lá ngồi đếm tiền ở chợ"
 summary: "Trả góp xe máy 12 tháng hay 24 tháng? Kỳ hạn dài làm tiền góp nhẹ đi trông thấy, nhưng ít ai cộng thử tổng tiền lãi phải trả thêm. Xem bảng so sánh 12, 24 và 36 tháng tính sẵn, cùng cách chọn kỳ hạn hợp với thu nhập của bạn."
 faq:
   - q: "Trả góp 24 tháng có lãi suất cao hơn 12 tháng không?"
@@ -28,6 +30,8 @@ faq:
 ## 12, 24 và 36 tháng chênh nhau bao nhiêu?
 
 Trả góp xe máy 12 tháng hay 24 tháng phụ thuộc vào việc bạn trả nổi bao nhiêu mỗi tháng. Nguyên tắc chung: **trả được thì chọn 12 tháng**. Kỳ hạn 24 tháng làm tiền góp mỗi tháng nhẹ gần một nửa, nhưng tổng lãi tăng khoảng **{{ky.lai-24-gap-12}}**.
+
+![Cụ bà đội nón lá ngồi đếm tiền ở chợ](anh-4)
 
 Ví dụ trong bài: {{ab160.ten}} giá hãng đề xuất {{ab160.gia}}, trả trước 30% ({{vay.tra-truoc}}), vay {{vay.so-vay}}, lãi giảm dần 1,5%/tháng. Đây là gói minh họa, không phải gói của cửa hàng hay công ty tài chính nào.
 
@@ -48,7 +52,7 @@ Kéo dài kỳ hạn thì phần "nhẹ" mỗi tháng nhỏ dần, còn phần l
 
 Cả ba kỳ hạn trong bảng đều dùng cùng mức lãi giảm dần 1,5%/tháng, tương đương khoảng **{{giam.lai-that-nam}}/năm**. Lãi suất không đổi, nhưng **thời gian bạn giữ nợ** thì khác.
 
-![Tờ lịch có một ngày được khoanh đỏ](anh-2)
+![Tờ lịch bloc ngày Chủ nhật treo trên tường](anh-2)
 
 Với lãi giảm dần, mỗi tháng bạn trả lãi trên số nợ còn lại. Vay 12 tháng thì nợ gốc giảm nhanh, phần lãi co lại nhanh. Vay 24 tháng thì mỗi tháng trả gốc ít hơn, dư nợ còn cao lâu hơn nên tháng nào cũng phải trả lãi trên số nợ lớn hơn.
 

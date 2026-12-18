@@ -22,15 +22,15 @@ export function imageSourceErrors(a, n) {
   if (k === 'ai' && v.length < 20) return [`ảnh ${n}: ai: cần lời tả cảnh cụ thể (tiếng Anh, ≥ 20 ký tự)`];
   return [];
 }
-// Ảnh (chủ web 18/12): ảnh 1 = thumbnail đúng từ khóa, không hiện trong bài; trong thân bài 2–3 ảnh, mỗi ảnh
+// Ảnh (chủ web 18/12, bắt buộc): đúng 4 ảnh = 1 thumbnail đúng từ khóa (không hiện trong bài) + 3 ảnh trong bài, mỗi ảnh
 // chèn đúng 1 lần bằng ![mô tả](anh-N) trong một mục ## cần minh họa, mỗi mục ## tối đa 1 ảnh, không trùng thumbnail.
 // Bài tải ảnh tay ở /admin không bắt đủ số.
-export const IMG = { min: 3, max: 4, alt: [15, 125] };
+export const IMG = { min: 4, max: 4, alt: [15, 125] };
 export function checkImages(front, body) {
   const e = [];
   const anh = Array.isArray(front.anh) ? front.anh : [];
   const own = anh.some((a) => a?.tai_len);
-  if (!own && anh.length < IMG.min) e.push(`cần ${IMG.min}–${IMG.max} ảnh trong phần đầu (anh:): ảnh 1 là thumbnail, thêm 2–3 ảnh, mỗi ảnh trong một mục ## cần minh họa (đang có ${anh.length})`);
+  if (!own && anh.length < IMG.min) e.push(`cần đúng ${IMG.max} ảnh trong phần đầu (anh:): ảnh 1 là thumbnail, thêm 3 ảnh chụp ở Việt Nam đúng nội dung, mỗi ảnh trong một mục ## cần minh họa (đang có ${anh.length})`);
   if (anh.length > IMG.max) e.push(`tối đa ${IMG.max} ảnh (1 thumbnail + ${IMG.max - 1} ảnh trong bài)`);
   anh.forEach((a, i) => {
     if (a?.tai_len) { if (!/^tai-[a-z0-9]+\.jpg$/.test(String(a.tai_len))) e.push(`ảnh ${i + 1}: tai_len phải là tên tệp tải lên từ trang quản trị (tai-….jpg)`); }
