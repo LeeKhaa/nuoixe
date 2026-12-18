@@ -1663,6 +1663,109 @@
           "quote": "325.335 biển ô tô và 422.880 biển xe máy"
         }
       ]
+    },
+    {
+      "key": "nhot-honda-lan-dau",
+      "value": 1000,
+      "unit": "km",
+      "note": "Mốc thay dầu động cơ lần đầu của xe Honda (đèn báo thay dầu Lead 125, Air Blade 125/160), theo sách hướng dẫn sử dụng",
+      "checked": "2026-12-18",
+      "sources": [
+        {
+          "url": "https://cdn.honda.com.vn/motorbike-manual/November2025/a1ImE0kmkoA3Vj3r5eVr.pdf",
+          "quote": "Đèn báo thay dầu sáng lần đầu tiên khi xe chạy được khoảng 1.000 km (600 dặm),"
+        },
+        {
+          "url": "https://cdn.honda.com.vn/motorbike-manual/November2025/yGA1ooMcYBDaX4NEkfnH.pdf",
+          "quote": "Khi quãng đường đã đi đạt khoảng 1.000 km:"
+        }
+      ]
+    },
+    {
+      "key": "nhot-honda-dinh-ky",
+      "value": 6000,
+      "unit": "km",
+      "note": "Chu kỳ thay dầu động cơ định kỳ của xe Honda sau lần đầu (đèn báo thay dầu Lead 125, Air Blade), theo sách hướng dẫn sử dụng",
+      "checked": "2026-12-18",
+      "sources": [
+        {
+          "url": "https://cdn.honda.com.vn/motorbike-manual/November2025/a1ImE0kmkoA3Vj3r5eVr.pdf",
+          "quote": "và mỗi 6.000 km (4.000 dặm) sau khi cài đặt lại đèn báo."
+        },
+        {
+          "url": "https://cdn.honda.com.vn/motorbike-manual/November2025/yGA1ooMcYBDaX4NEkfnH.pdf",
+          "quote": "Khi quãng đường đã đi đạt khoảng mỗi 6.000 km sau lần đặt lại đầu tiên:"
+        },
+        {
+          "url": "https://cafef.vn/di-xe-may-bao-lau-thi-phai-bao-duong-thay-daucau-tra-loi-tu-cac-hang-honda-yamaha-vinfast-18826081022420016.chn",
+          "quote": "sau 1.000 km đầu tiên, sau đó khoảng 6.000 km/lần"
+        }
+      ]
+    },
+    {
+      "key": "nhot-honda-km-thang",
+      "value": 1000,
+      "unit": "km/tháng",
+      "note": "Ngưỡng quãng đường mỗi tháng mà Honda khuyên rút ngắn chu kỳ thay dầu (CafeF tổng hợp khuyến cáo hãng, 11/08/2026)",
+      "checked": "2026-12-18",
+      "sources": [
+        {
+          "url": "https://cafef.vn/di-xe-may-bao-lau-thi-phai-bao-duong-thay-daucau-tra-loi-tu-cac-hang-honda-yamaha-vinfast-18826081022420016.chn",
+          "quote": "trên 1.000 km/tháng"
+        }
+      ]
+    },
+    {
+      "key": "nhot-vision",
+      "value": 0.7,
+      "unit": "lít",
+      "note": "Lượng dầu động cơ đổ lại sau khi xả, Honda Vision (sách ghi 0,65 L và 0,7 L tùy phiên bản), theo sách hướng dẫn sử dụng",
+      "checked": "2026-12-18",
+      "sources": [
+        {
+          "url": "https://cdn.honda.com.vn/motorbike-manual/December2025/FgO9EU07CB768QM5Adl7.pdf",
+          "quote": "Sau khi xả: 0,65 L (0.69 US qt, 0.57 Imp qt) và 0,7 L (0.7 US qt, 0.6 Imp qt)"
+        }
+      ]
+    },
+    {
+      "key": "nhot-vision-ra-may",
+      "value": 0.8,
+      "unit": "lít",
+      "note": "Lượng dầu động cơ sau khi rã máy, Honda Vision, theo sách hướng dẫn sử dụng",
+      "checked": "2026-12-18",
+      "sources": [
+        {
+          "url": "https://cdn.honda.com.vn/motorbike-manual/December2025/FgO9EU07CB768QM5Adl7.pdf",
+          "quote": "Sau khi rã máy: 0,8 L (0.8 US qt, 0.7 Imp qt)"
+        }
+      ]
+    },
+    {
+      "key": "nhot-wave-alpha",
+      "value": 0.8,
+      "unit": "lít",
+      "note": "Lượng dầu động cơ đổ lại sau khi xả, Honda Wave Alpha 110, theo sách hướng dẫn sử dụng",
+      "checked": "2026-12-18",
+      "sources": [
+        {
+          "url": "https://cdn.honda.com.vn/motorbike-manual/September2025/PIcp8XLSxQmsi5X5Twsy.pdf",
+          "quote": "Sau khi xả 0,8 L (0.8 US qt, 0.7 Imp qt)"
+        }
+      ]
+    },
+    {
+      "key": "nhot-wave-alpha-ra-may",
+      "value": 1,
+      "unit": "lít",
+      "note": "Lượng dầu động cơ sau khi rã máy, Honda Wave Alpha 110, theo sách hướng dẫn sử dụng",
+      "checked": "2026-12-18",
+      "sources": [
+        {
+          "url": "https://cdn.honda.com.vn/motorbike-manual/September2025/PIcp8XLSxQmsi5X5Twsy.pdf",
+          "quote": "Sau khi rã máy 1,0 L (1.1 US qt, 0.9 Imp qt)"
+        }
+      ]
     }
   ]
 }
