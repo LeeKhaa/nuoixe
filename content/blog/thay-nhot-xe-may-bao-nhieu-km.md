@@ -11,9 +11,9 @@ anh:
   - pexels: "12741656"
     alt: "Thợ bảo dưỡng xe tay ga đặt trên bàn nâng"
     chu_thich: "Ảnh minh họa: thay dầu động cơ theo mốc km trong sách hướng dẫn"
-  - tim: "motorcycle oil change"
-    alt: "Nhớt cũ chảy ra khay hứng dưới xe máy"
-    chu_thich: "Ảnh minh họa: xả nhớt cũ trước khi đổ nhớt mới"
+  - pexels: "41253516"
+    alt: "Tay cầm que thăm dầu kiểm tra mức nhớt động cơ"
+    chu_thich: "Ảnh minh họa: rút que thăm để xem mức và màu nhớt"
 summary: "Với xe Honda đang bán ở Việt Nam, sách hướng dẫn sử dụng đặt mốc thay dầu động cơ lần đầu ở khoảng {{sl.nhot-honda-lan-dau}}, sau đó cứ khoảng {{sl.nhot-honda-dinh-ky}} thay một lần. Đi trên {{sl.nhot-honda-km-thang}}, hay chạy dưới mưa, đường bụi hoặc tốc độ cao thì nên thay sớm hơn mốc này."
 faq:
   - q: "Xe máy mới mua chạy bao nhiêu km thì thay nhớt lần đầu?"
@@ -58,6 +58,8 @@ Mốc trong sách là cho điều kiện đi bình thường. Sách hướng d�
 
 Ngoài ra, theo khuyến cáo của Honda mà CafeF tổng hợp, xe chạy **trên {{sl.nhot-honda-km-thang}}** nên rút ngắn chu kỳ thay dầu.
 
+![Tay cầm que thăm dầu kiểm tra mức nhớt động cơ](anh-2)
+
 Một vài dấu hiệu nên kiểm tra nhớt ngay, không cần chờ đèn báo: que thăm nhớt chỉ dưới vạch thấp nhất, nhớt đen đặc, máy kêu to hơn bình thường. Sách Vision ghi rõ dầu cũ hoặc bẩn cần được thay càng sớm càng tốt.
 
 ## Đi mỗi ngày bao nhiêu km thì bao lâu thay nhớt một lần?
@@ -75,8 +77,6 @@ Người đi ít thì mốc km đến rất chậm. Lịch bảo dưỡng trong 
 Muốn biết chính xác với xe và quãng đường của mình, cộng dồn số km trên đồng hồ: lấy số km lúc thay gần nhất cộng thêm {{sl.nhot-honda-dinh-ky}} là ra mốc lần sau. Ghi số đó lên miếng dán nhỏ trong cốp xe là cách đơn giản nhất để không quên.
 
 ## Mỗi lần thay cần bao nhiêu nhớt, loại nào?
-
-![Nhớt cũ chảy ra khay hứng dưới xe máy](anh-2)
 
 Lượng dầu mỗi xe khác nhau, ghi ở mục thông số kỹ thuật cuối sách hướng dẫn:
 
