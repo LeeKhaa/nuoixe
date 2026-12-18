@@ -1,5 +1,5 @@
 {
-  "hash": "b9252cde3bda",
+  "hash": "c8cab77cb050",
   "cover": "cover.jpg",
   "items": [
     {
@@ -45,13 +45,13 @@
         800,
         1200
       ],
-      "spec": "ai:mechanic pouring fresh golden engine oil from a plain unlabeled metal jug into the oil filler hole of a scooter engine, small motorbike repair shop in Vietnam, close-up, daylight:1",
-      "nguon": "ai",
-      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): mechanic pouring fresh golden engine oil from a plain unlabeled metal jug into the oil filler hole of a scooter engine, small motorbike repair shop in Vietnam, close-up, daylight",
-      "credit": "Ảnh minh họa tạo bằng AI",
-      "artist": "AI",
-      "license": "Ảnh tạo bằng AI",
-      "source": ""
+      "spec": "pexels:11890963",
+      "nguon": "pexels",
+      "moTa": "Close-up of a mechanic's hands fixing a motorcycle engine outdoors, showcasing expertise in engine repair.",
+      "credit": "Ảnh: Mick Haupt · Pexels",
+      "artist": "Mick Haupt",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/close-up-shot-of-a-person-fixing-an-engine-of-a-motorcycle-11890963/"
     }
   ]
 }
