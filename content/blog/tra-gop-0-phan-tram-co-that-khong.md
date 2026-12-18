@@ -23,11 +23,10 @@ anh:
   - commons: "File:Motorbikes in Hanoi (22901065530).jpg"
     alt: "Hàng xe máy đỗ dọc bờ Hồ Tây, Hà Nội về đêm"
     cat: center
-  - tim: "Vietnamese woman reading"
-    alt: "Kính lúp soi phần điều khoản của hợp đồng"
-  - tim: "Honda Vietnam"
-    nguon: commons
-    alt: "Khách hỏi nhân viên bán hàng bên dãy xe máy"
+  - pexels: "20062437"
+    alt: "Cô gái ngồi đọc kỹ tờ báo trước sạp hàng"
+  - pexels: "33267420"
+    alt: "Dãy xe tay ga mới nhiều màu bày bán ngoài trời"
   - pexels: "2830762"
     alt: "Xe Honda Super Cub màu đỏ dựng trên vỉa hè"
 ---
@@ -57,7 +56,7 @@ Công ty tài chính ít khi công bố một bảng phí chung cho gói 0%, nê
 - **Giá xe khi mua trả góp**: cũng theo Home Credit, giá xe có thể bị đẩy lên **{{sl.gia-tra-gop-chenh-tu}} đến {{sl.gia-tra-gop-chenh-den}}** so với trả thẳng bằng tiền mặt. Khoản chênh này không nằm trong hợp đồng vay nên rất dễ bị bỏ sót.
 - **Phí trả trước hạn**: Home Credit ghi khoản vay lãi 0% được tất toán sớm miễn phí, còn khoản vay có lãi trên 0% phải đóng thêm {{sl.hc-phi-tat-toan}} giá trị khoản vay. Công ty khác có thể tính khác, nên vẫn phải hỏi.
 
-![Kính lúp soi phần điều khoản của hợp đồng](anh-2)
+![Cô gái ngồi đọc kỹ tờ báo trước sạp hàng](anh-2)
 
 ## Ví dụ: gói 0% có phí với {{ab160.ten}}
 
@@ -106,7 +105,7 @@ Nếu tiền trả mỗi tháng của gói 0% quá sức, kéo dài kỳ hạn �
 
 Xin tất cả câu trả lời bằng giấy hoặc ghi trong hợp đồng, đừng chỉ nghe tư vấn miệng.
 
-![Khách hỏi nhân viên bán hàng bên dãy xe máy](anh-3)
+![Dãy xe tay ga mới nhiều màu bày bán ngoài trời](anh-3)
 
 ## Cách đọc hợp đồng gói 0% trong 5 phút
 

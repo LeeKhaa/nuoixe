@@ -8,12 +8,10 @@ category: chon-xe
 tool: /so-sanh-xe
 cars: [exciter-155-vva, yzf-r15, winner-r, cbr150r, winner-x]
 anh:
-  - tim: "Yamaha Exciter"
-    nguon: commons
-    alt: "Yamaha MT-15 xanh rêu mâm vàng đỗ trước đại lý"
-  - tim: "Honda Winner X"
-    nguon: commons
-    alt: "Honda CBR150R ABS đỏ trắng xanh trong cửa hàng"
+  - pexels: "9153151"
+    alt: "Xe côn tay đỗ ở ngã tư vắng tại Phan Thiết"
+  - pexels: "37773389"
+    alt: "Đầu xe côn tay Yamaha Exciter màu vàng"
   - pexels: "39256444"
     alt: "Hai tay người lái đặt trên tay lái xe côn tay"
   - pexels: "3716667"
@@ -48,7 +46,7 @@ Số liệu là mức tiêu thụ nhiên liệu hãng công bố (Honda Việt N
 
 Yamaha Exciter 150 (giá đề xuất từ {{sl.exciter150-gia}}) vẫn được bán; Yamaha công bố Exciter 150 ăn xăng ít hơn Exciter 155 một chút (chỉ chênh ở chữ số thập phân thứ hai), nên hai xe gần như ngang nhau. Suzuki Raider và Satria là hai xe côn tay quen thuộc khác, nhưng trang sản phẩm của Suzuki Việt Nam không ghi mức tiêu thụ nhiên liệu, nên bài không xếp hạng hai xe này thay vì đoán số.
 
-![Honda CBR150R ABS đỏ trắng xanh trong cửa hàng](anh-2)
+![Đầu xe côn tay Yamaha Exciter màu vàng](anh-2)
 
 ## Vì sao MT-15 ăn ít xăng hơn R15 dù cùng máy?
 

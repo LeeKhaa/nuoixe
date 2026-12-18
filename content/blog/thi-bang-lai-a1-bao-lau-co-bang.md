@@ -10,10 +10,10 @@ tool: /thi-bang-lai-xe-may
 anh:
   - pexels: "34022704"
     alt: "Nữ sinh mặc đồng phục ngồi trên xe tay ga"
-  - tim: "sát hạch lái xe"
-    alt: "Sân tập lái xe máy có vạch hình số 8 nhìn từ trên cao"
-  - tim: "Vietnamese girl smartphone"
-    alt: "Cô gái ngồi trên xe tay ga xem điện thoại"
+  - pexels: "37354091"
+    alt: "Cô gái ngồi ôn bài trong lớp học"
+  - pexels: "37578570"
+    alt: "Cô gái ngồi quán cà phê ở Đà Nẵng xem điện thoại"
   - pexels: "34022739"
     alt: "Ba bạn trẻ đứng cạnh xe máy trước cổng trường"
 summary: "Thi xong rồi mà chưa cầm bằng trên tay, đã được chạy xe chưa? Thi bằng lái A1 bao lâu có bằng đã ngắn hơn trước rất nhiều, nhưng khâu mất thời gian nhất lại nằm ở chỗ khác. Xem lộ trình từng mốc để biết khi nào bạn thật sự có bằng."
@@ -53,7 +53,7 @@ Theo Thư Viện Pháp Luật tóm tắt khoản 1 Điều 19 của thông tư, 
 
 Được. Theo thông tin của Cục Cảnh sát giao thông được Luật sư Việt Nam (lsvn.vn) đăng lại, khi điều khiển xe, người lái **có thể xuất trình giấy phép lái xe đã cập nhật trên ứng dụng VNeID**. Nếu ứng dụng chưa hiện bằng, bạn có thể cung cấp số giấy phép để cán bộ tra cứu trên hệ thống.
 
-![Cô gái ngồi trên xe tay ga xem điện thoại](anh-3)
+![Cô gái ngồi quán cà phê ở Đà Nẵng xem điện thoại](anh-3)
 
 Vì bằng điện tử có gần như ngay sau kỳ thi, bạn không cần chờ thẻ PET mới được đi xe. Tuy vậy, nên làm sẵn hai việc:
 
@@ -95,7 +95,7 @@ Mỗi lần trượt là thêm một lần chờ lịch, nên cách nhanh nhất
 
 Phí từng phần và tổng chi phí khi thi lại có ở bài [thi bằng lái A1 bao nhiêu tiền](/blog/thi-bang-lai-a1-bao-nhieu-tien) và trang [lệ phí thi bằng lái](/le-phi-thi-bang-lai).
 
-![Sân tập lái xe máy có vạch hình số 8 nhìn từ trên cao](anh-2)
+![Cô gái ngồi ôn bài trong lớp học](anh-2)
 
 ## Thi sau 1/3/2027 có lâu hơn không?
 

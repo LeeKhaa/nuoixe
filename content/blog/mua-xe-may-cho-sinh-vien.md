@@ -12,8 +12,8 @@ anh:
     alt: "Học sinh đứng cạnh xe máy trước cổng trường"
   - pexels: "34022703"
     alt: "Nam sinh ngồi đọc sách cạnh chiếc xe tay ga"
-  - tim: "Vietnamese student motorbike"
-    alt: "Hai người đội mũ bảo hiểm đi xe máy trên phố"
+  - pexels: "34022738"
+    alt: "Học sinh mặc áo dài đứng cạnh xe máy trước cổng trường"
   - pexels: "34022690"
     alt: "Hai thanh niên dừng xe tay ga trò chuyện trên phố"
 summary: "Mua xe máy cho sinh viên, giá xe chỉ là bước đầu. Tiền xăng, gửi xe, giấy tờ và cả khoản góp nếu mua trả góp mới quyết định ví tiền sinh viên có thở được hay không. Xem bảng so sánh và các khoản hay bị quên trước khi đi xem xe."
@@ -69,7 +69,7 @@ Ngoài xăng và gửi xe, có vài khoản không phát sinh hằng tháng như
 
 Chu kỳ kiểm định và mức phí cụ thể tra ở công cụ [kiểm định khí thải xe máy](/kiem-dinh-khi-thai). Nếu định mua xe cũ của anh chị khóa trên cho rẻ, đọc trước bài [mua xe máy cũ có nên sang tên không](/blog/mua-xe-may-cu-co-nen-sang-ten-khong) và tính lệ phí bằng công cụ [phí sang tên xe máy](/phi-sang-ten-xe), vì tiền sang tên có thể làm chiếc xe cũ không còn rẻ như ban đầu.
 
-![Hai người đội mũ bảo hiểm đi xe máy trên phố](anh-3)
+![Học sinh mặc áo dài đứng cạnh xe máy trước cổng trường](anh-3)
 
 Với xe mới, cách nhẹ nhất cho sinh viên là mua bảo hiểm một lần cho cả năm, giữ giấy tờ xe (đăng ký, bảo hiểm) trong ví hoặc dùng bản điện tử trên ứng dụng VNeID nếu đã tích hợp, để tránh bị phạt vì quên giấy tờ khi đi đường.
 

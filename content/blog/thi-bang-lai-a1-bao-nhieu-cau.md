@@ -11,8 +11,8 @@ anh:
   - pexels: "35571660"
     alt: "Phòng máy tính nhiều người ngồi làm bài trên máy"
     chu_thich: "Phần lý thuyết A1 làm trắc nghiệm trên máy tính tại nơi sát hạch"
-  - tim: "driving test Vietnam motorbike"
-    alt: "Người lái xe máy nhỏ qua bãi tập có thùng và lốp"
+  - pexels: "35246236"
+    alt: "Hai người đi xe máy trên đường phố Kon Tum"
   - pexels: "30355854"
     alt: "Nữ sinh ngồi trong lớp học, cầm tài liệu ôn tập"
   - pexels: "5530488"
@@ -100,7 +100,7 @@ Thực hành A1 hiện có **4 hình**, thí sinh đi liền theo đúng thứ t
 
 Từ thang {{sl.gplx-th-thang}} và mức đạt {{sl.gplx-th-dat}}, thí sinh có thể mắc tối đa 4 lỗi bị trừ điểm. Lỗi thứ năm là trượt.
 
-![Người lái xe máy nhỏ qua bãi tập có thùng và lốp](anh-2)
+![Hai người đi xe máy trên đường phố Kon Tum](anh-2)
 
 ### Thực hành từ 1/3/2027 và từ 1/1/2028
 
