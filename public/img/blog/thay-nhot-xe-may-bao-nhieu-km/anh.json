@@ -1,5 +1,5 @@
 {
-  "hash": "93e382b7400b",
+  "hash": "a4330213949a",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,30 +11,13 @@
         800,
         1200
       ],
-      "spec": "tim:mechanic changing scooter engine oil:1:",
+      "spec": "pexels:12741656",
       "nguon": "pexels",
-      "query": "mechanic changing scooter engine oil",
-      "chon": 1,
-      "chosen": "pexels:10490611",
-      "ungVien": [
-        "pexels:10490611",
-        "pexels:13065691",
-        "pexels:13065690",
-        "pexels:8985459",
-        "pexels:3807329",
-        "pexels:12741656",
-        "pexels:8985606",
-        "pexels:8478233",
-        "pixabay:1868726",
-        "pixabay:3691962",
-        "pixabay:3691963",
-        "pixabay:3964367"
-      ],
-      "moTa": "Mechanic in gloves inspecting car engine in a well-lit garage setting.",
-      "credit": "Ảnh: Fatih Erden · Pexels",
-      "artist": "Fatih Erden",
+      "moTa": "Mechanic performing maintenance on a scooter in an indoor repair shop setting.",
+      "credit": "Ảnh: Quang Nguyen Vinh · Pexels",
+      "artist": "Quang Nguyen Vinh",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/mechanic-working-with-car-engine-10490611/"
+      "source": "https://www.pexels.com/photo/a-mechanic-checking-the-gray-motorcycle-12741656/"
     },
     {
       "file": "2.jpg",
@@ -45,30 +28,30 @@
         800,
         1200
       ],
-      "spec": "tim:motorcycle oil drain pan:1:",
+      "spec": "tim:motorcycle oil change:1:",
       "nguon": "pexels",
-      "query": "motorcycle oil drain pan",
+      "query": "motorcycle oil change",
       "chon": 1,
-      "chosen": "pexels:36875804",
+      "chosen": "pexels:11890963",
       "ungVien": [
-        "pexels:36875804",
         "pexels:11890963",
-        "pexels:5803539",
-        "pexels:5110087",
-        "pexels:40399446",
-        "pexels:12495475",
-        "pexels:8550634",
-        "pexels:34196329",
-        "pixabay:8295778",
+        "pexels:36875804",
+        "pexels:13065691",
+        "pexels:41253516",
+        "pexels:13065697",
+        "pexels:3806255",
+        "pexels:40994036",
+        "pexels:13065696",
         "pixabay:1433506",
-        "pixabay:3678303",
-        "pixabay:4108085"
+        "pixabay:4108085",
+        "pixabay:1612308",
+        "pixabay:2357980"
       ],
-      "moTa": "A young mechanic in black repairs a motorcycle on a dusty street.",
-      "credit": "Ảnh: Darkside Photography · Pexels",
-      "artist": "Darkside Photography",
+      "moTa": "Close-up of a mechanic's hands fixing a motorcycle engine outdoors, showcasing expertise in engine repair.",
+      "credit": "Ảnh: Mick Haupt · Pexels",
+      "artist": "Mick Haupt",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/young-mechanic-repairing-motorcycle-outdoors-36875804/"
+      "source": "https://www.pexels.com/photo/close-up-shot-of-a-person-fixing-an-engine-of-a-motorcycle-11890963/"
     }
   ]
 }
