@@ -75,11 +75,15 @@ body.has-result-bar { padding-bottom: calc(76px + env(safe-area-inset-bottom)); 
 .bn-tabs > *, .gx-chaps > *, .gb-row .chip { flex: none; white-space: nowrap; }
 .bn-tabs a { min-height: 40px; }
 
-/* ---------- Bảng trong bài viết: cột đầu đứng yên khi cuộn ngang ---------- */
-.post__body .table-wrap { margin-inline: calc(var(--m-gutter) * -1); padding-inline: var(--m-gutter); overscroll-behavior-x: contain; }
-.post__body .table th, .post__body .table td { white-space: nowrap; }
-.post__body .table :is(th, td):first-child { position: sticky; left: 0; z-index: 1; min-width: 7.5em; max-width: 9.5em; white-space: normal; background: var(--bg); box-shadow: 1px 0 0 var(--line); }
+/* ---------- Bảng trong bài viết: tràn sát mép màn hình, cột đầu đứng yên khi cuộn ngang ---------- */
+.post__body .table-wrap { margin-inline: calc(var(--m-gutter) * -1); overscroll-behavior-x: contain; }
 .post__body .table { font-size: 15px; }
+.post__body .table th, .post__body .table td { white-space: nowrap; }
+.post__body .table :is(th, td):last-child { padding-right: var(--m-gutter); }
+.post__body .table :is(th, td):first-child {
+  position: sticky; left: 0; z-index: 1; padding-left: var(--m-gutter);
+  min-width: 7.5em; max-width: 10.5em; white-space: normal; background: var(--bg); box-shadow: 1px 0 0 var(--line);
+}
 
 /* Danh sách dài: trình duyệt bỏ qua vẽ phần chưa cuộn tới (nhẹ máy, cuộn mượt) */
 /* (bỏ qua vài mục đầu: chúng nằm trong màn hình đầu tiên, ước lượng sai chiều cao sẽ làm nhảy bố cục) */
