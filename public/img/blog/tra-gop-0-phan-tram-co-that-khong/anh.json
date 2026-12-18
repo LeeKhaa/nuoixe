@@ -1,5 +1,5 @@
 {
-  "hash": "633b4210b5ce",
+  "hash": "7df3f7187cd7",
   "cover": "cover.jpg",
   "items": [
     {
@@ -18,6 +18,40 @@
         800,
         1200
       ]
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:7821937",
+      "nguon": "pexels",
+      "moTa": "Magnifying glass focusing on terms and conditions document on wooden surface.",
+      "credit": "Ảnh: RDNE Stock project · Pexels",
+      "artist": "RDNE Stock project",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/selective-focus-photo-of-terms-and-conditions-written-on-a-paper-7821937/"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:5622293",
+      "nguon": "pexels",
+      "moTa": "Two adults discussing motorcycle purchase inside dealership.",
+      "credit": "Ảnh: Gustavo Fring · Pexels",
+      "artist": "Gustavo Fring",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/customer-talking-to-the-motor-vehicle-dealer-5622293/"
     }
   ]
 }

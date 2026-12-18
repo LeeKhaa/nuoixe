@@ -1,5 +1,5 @@
 {
-  "hash": "0c93968a7178",
+  "hash": "b9252cde3bda",
   "cover": "cover.jpg",
   "items": [
     {
@@ -35,6 +35,23 @@
       "artist": "Erik Mclean",
       "license": "Giấy phép Pexels",
       "source": "https://www.pexels.com/photo/close-up-of-hand-checking-car-engine-oil-41253516/"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "ai:mechanic pouring fresh golden engine oil from a plain unlabeled metal jug into the oil filler hole of a scooter engine, small motorbike repair shop in Vietnam, close-up, daylight:1",
+      "nguon": "ai",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): mechanic pouring fresh golden engine oil from a plain unlabeled metal jug into the oil filler hole of a scooter engine, small motorbike repair shop in Vietnam, close-up, daylight",
+      "credit": "Ảnh minh họa tạo bằng AI",
+      "artist": "AI",
+      "license": "Ảnh tạo bằng AI",
+      "source": ""
     }
   ]
 }

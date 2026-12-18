@@ -1,5 +1,5 @@
 {
-  "hash": "858747f7b86b",
+  "hash": "ce9c59e78241",
   "cover": "cover.jpg",
   "items": [
     {
@@ -33,6 +33,23 @@
       "artist": "David McKelvey from Brisbane, Australia",
       "license": "CC BY 2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Road_sign,_H%E1%BA%A3i_V%C3%A2n_Pass,_Vietnam_(6944549862).jpg"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:16901207",
+      "nguon": "pexels",
+      "moTa": "Traffic officer managing city intersection in Málaga, Spain on a sunny day.",
+      "credit": "Ảnh: Joaquin Carfagna · Pexels",
+      "artist": "Joaquin Carfagna",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/woman-on-a-pedestrian-crossing-16901207/"
     }
   ]
 }

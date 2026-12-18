@@ -1,5 +1,5 @@
 {
-  "hash": "df49475b74ac",
+  "hash": "dbca3dabb19c",
   "cover": "cover.jpg",
   "items": [
     {
@@ -35,6 +35,23 @@
       "artist": "David Ramsamy",
       "license": "Giấy phép Pexels",
       "source": "https://www.pexels.com/photo/urban-motorcycle-training-course-in-action-34888554/"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:6958538",
+      "nguon": "pexels",
+      "moTa": "A teenager in a hoodie studying with books and notes on a table, focused on learning indoors.",
+      "credit": "Ảnh: kaboompics · Pexels",
+      "artist": "kaboompics",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/young-man-in-beige-hoodie-reading-and-studying-at-home-6958538/"
     }
   ]
 }

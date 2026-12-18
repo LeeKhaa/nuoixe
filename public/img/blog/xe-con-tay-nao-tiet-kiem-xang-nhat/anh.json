@@ -1,5 +1,5 @@
 {
-  "hash": "1386eed59f00",
+  "hash": "1d322f2f0509",
   "cover": "cover.jpg",
   "items": [
     {
@@ -33,6 +33,23 @@
       "artist": "Chanokchon",
       "license": "CC BY-SA 4.0",
       "source": "https://commons.wikimedia.org/wiki/File:2023_Honda_CBR150R_ABS.jpg"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:39256444",
+      "nguon": "pexels",
+      "moTa": "Close-up of a motorcycle handlebar with rider's hands. Outdoors scene.",
+      "credit": "Ảnh: 🇻🇳🇻🇳Nguyễn Tiến Thịnh 🇻🇳🇻🇳 · Pexels",
+      "artist": "🇻🇳🇻🇳Nguyễn Tiến Thịnh 🇻🇳🇻🇳",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/motorcycle-handlebar-with-rider-s-hands-close-up-39256444/"
     }
   ]
 }

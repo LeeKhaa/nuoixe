@@ -1,5 +1,5 @@
 {
-  "hash": "699459aa0685",
+  "hash": "362fbd1a66a6",
   "cover": "cover.jpg",
   "items": [
     {
@@ -45,6 +45,23 @@
         800,
         1200
       ]
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:5622291",
+      "nguon": "pexels",
+      "moTa": "Two men at a motorcycle dealership discussing a motorbike purchase.",
+      "credit": "Ảnh: Gustavo Fring · Pexels",
+      "artist": "Gustavo Fring",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/customer-riding-his-brand-new-motorcycle-5622291/"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "hash": "e0a3e65d1c99",
+  "hash": "54fb1f7963d7",
   "cover": "cover.jpg",
   "items": [
     {
@@ -35,6 +35,23 @@
       "artist": "Antoni Shkraba",
       "license": "Giấy phép Pexels",
       "source": "https://www.pexels.com/photo/a-patient-having-eye-examination-6749698/"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pixabay:3044456",
+      "nguon": "pixabay",
+      "moTa": "computer, money, vietnam",
+      "credit": "Ảnh: 6437364 · Pixabay",
+      "artist": "6437364",
+      "license": "Giấy phép Pixabay",
+      "source": "https://pixabay.com/photos/computer-money-vietnam-3044456/"
     }
   ]
 }

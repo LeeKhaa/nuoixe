@@ -1,5 +1,5 @@
 {
-  "hash": "2cadf1cb4afb",
+  "hash": "18a033b45753",
   "cover": "cover.jpg",
   "items": [
     {
@@ -52,6 +52,23 @@
       "artist": "Police Motorcade",
       "license": "CC BY-SA 4.0",
       "source": "https://commons.wikimedia.org/wiki/File:A_City_Police_Traffic_Patrol_Vehicle.jpg"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:4226272",
+      "nguon": "pexels",
+      "moTa": "A woman processes a contactless payment using her smartphone at a payment terminal.",
+      "credit": "Ảnh: Anna Shvets · Pexels",
+      "artist": "Anna Shvets",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/a-woman-paying-using-her-smartphone-4226272/"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "hash": "c127038147c9",
+  "hash": "3ffa34a93342",
   "cover": "cover.jpg",
   "items": [
     {
@@ -35,6 +35,23 @@
       "artist": "Eren Li",
       "license": "Giấy phép Pexels",
       "source": "https://www.pexels.com/photo/crop-remote-worker-typing-on-laptop-in-house-7241619/"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:12174028",
+      "nguon": "pexels",
+      "moTa": "Detailed view of a motorcycle's tail light and license plate in an outdoor setting.",
+      "credit": "Ảnh: Chikkku Thekkekara · Pexels",
+      "artist": "Chikkku Thekkekara",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/plate-number-on-a-vehicle-12174028/"
     }
   ]
 }

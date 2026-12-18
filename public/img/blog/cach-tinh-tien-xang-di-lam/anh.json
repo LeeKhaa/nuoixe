@@ -1,5 +1,5 @@
 {
-  "hash": "459f722a2823",
+  "hash": "92a55d18e1c9",
   "cover": "cover.jpg",
   "items": [
     {
@@ -18,6 +18,40 @@
         800,
         1200
       ]
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:8266747",
+      "nguon": "pexels",
+      "moTa": "Close-up of a gas pump display showing price per liter and total volume during a transaction.",
+      "credit": "Ảnh: Erik Mclean · Pexels",
+      "artist": "Erik Mclean",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/display-screen-of-a-gasoline-pump-8266747/"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:19927459",
+      "nguon": "pexels",
+      "moTa": "Scooters and cars crowding a bustling street in Ho Chi Minh City, Vietnam.",
+      "credit": "Ảnh: XT7 Core · Pexels",
+      "artist": "XT7 Core",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/scooters-and-cars-during-rush-hour-19927459/"
     }
   ]
 }

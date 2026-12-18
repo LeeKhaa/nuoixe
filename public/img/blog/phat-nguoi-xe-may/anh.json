@@ -1,5 +1,5 @@
 {
-  "hash": "55a5d991883d",
+  "hash": "fc2973813ad9",
   "cover": "cover.jpg",
   "items": [
     {
@@ -35,6 +35,23 @@
       "artist": "RDNE Stock project",
       "license": "Giấy phép Pexels",
       "source": "https://www.pexels.com/photo/delivery-man-smiling-while-looking-at-his-smartphone-7362949/"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:30546990",
+      "nguon": "pexels",
+      "moTa": "A security camera monitoring activity on a bustling city street with multiple cars in the background.",
+      "credit": "Ảnh: tommy picone · Pexels",
+      "artist": "tommy picone",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/close-up-of-security-camera-overlooking-busy-street-30546990/"
     }
   ]
 }

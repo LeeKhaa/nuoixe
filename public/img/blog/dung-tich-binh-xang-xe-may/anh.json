@@ -1,5 +1,5 @@
 {
-  "hash": "f1e0c6fd6871",
+  "hash": "d3b1c263169d",
   "cover": "cover.jpg",
   "items": [
     {
@@ -35,6 +35,23 @@
       "artist": "Long Canon",
       "license": "Giấy phép Pexels",
       "source": "https://www.pexels.com/photo/close-up-of-a-red-motorcycle-speedometer-37773433/"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:5027472",
+      "nguon": "pexels",
+      "moTa": "Detailed close-up of a motorcycle fuel cap with focus on design and style.",
+      "credit": "Ảnh: Maarten van den Heuvel · Pexels",
+      "artist": "Maarten van den Heuvel",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/close-up-of-a-part-of-a-vehicle-5027472/"
     }
   ]
 }

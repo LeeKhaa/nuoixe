@@ -1,5 +1,5 @@
 {
-  "hash": "2a49e8798293",
+  "hash": "191c71462196",
   "cover": "cover.jpg",
   "items": [
     {
@@ -35,6 +35,23 @@
       "artist": "Rodolfo Gaion",
       "license": "Giấy phép Pexels",
       "source": "https://www.pexels.com/photo/detran-londrina-pista-27650723/"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "ai:young Vietnamese woman sitting on a parked scooter looking down at her smartphone, phone screen facing her and not visible, quiet street in Vietnam, morning light:1",
+      "nguon": "ai",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): young Vietnamese woman sitting on a parked scooter looking down at her smartphone, phone screen facing her and not visible, quiet street in Vietnam, morning light",
+      "credit": "Ảnh minh họa tạo bằng AI",
+      "artist": "AI",
+      "license": "Ảnh tạo bằng AI",
+      "source": ""
     }
   ]
 }

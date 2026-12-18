@@ -1,5 +1,5 @@
 {
-  "hash": "c99a49482fc2",
+  "hash": "03a1cf784811",
   "cover": "cover.jpg",
   "items": [
     {
@@ -45,6 +45,23 @@
       "artist": "madmalaysia",
       "license": "CC BY-SA 4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Mekanik_motor_-_motorcycle_mechanic.jpg"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:5803398",
+      "nguon": "pexels",
+      "moTa": "Detailed close-up of a dirt bike's exhaust and engine, showcasing metallic components and design.",
+      "credit": "Ảnh: cottonbro studio · Pexels",
+      "artist": "cottonbro studio",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/close-up-photo-of-an-exhaust-pipe-of-a-motorbike-5803398/"
     }
   ]
 }

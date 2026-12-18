@@ -1,5 +1,5 @@
 {
-  "hash": "ed6aaad93545",
+  "hash": "4829df3743cb",
   "cover": "cover.jpg",
   "items": [
     {
@@ -33,6 +33,23 @@
       "artist": "Benjamin Arnold",
       "license": "CC BY 3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Hanoi_Traffic_(174818911).jpeg"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:5794250",
+      "nguon": "pexels",
+      "moTa": "Motorcyclist with gloves using smartphone GPS navigation system while riding.",
+      "credit": "Ảnh: Antoni Shkraba · Pexels",
+      "artist": "Antoni Shkraba",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/a-biker-using-a-cellphone-for-navigation-5794250/"
     }
   ]
 }

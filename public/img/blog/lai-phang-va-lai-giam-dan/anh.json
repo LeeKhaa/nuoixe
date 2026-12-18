@@ -1,5 +1,5 @@
 {
-  "hash": "2514bf059fe6",
+  "hash": "445602d4435c",
   "cover": "cover.jpg",
   "items": [
     {
@@ -18,6 +18,40 @@
         800,
         1200
       ]
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:8297031",
+      "nguon": "pexels",
+      "moTa": "Close-up of person using a calculator with financial documents in an office.",
+      "credit": "Ảnh: Mikhail Nilov · Pexels",
+      "artist": "Mikhail Nilov",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/person-in-long-sleeve-shirt-holding-a-calculator-8297031/"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:6801682",
+      "nguon": "pexels",
+      "moTa": "Overhead view of a person analyzing financial documents using a calculator for investment planning.",
+      "credit": "Ảnh: Hanna Pad · Pexels",
+      "artist": "Hanna Pad",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/calculator-near-documents-6801682/"
     }
   ]
 }

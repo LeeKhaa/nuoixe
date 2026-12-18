@@ -1,5 +1,5 @@
 {
-  "hash": "0d9e73f42afa",
+  "hash": "6b6302b8aa2a",
   "cover": "cover.jpg",
   "items": [
     {
@@ -33,6 +33,23 @@
         800,
         1200
       ]
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:29473917",
+      "nguon": "pexels",
+      "moTa": "Close-up of refueling a Kawasaki motorcycle at a gas station, with nozzle inserted into the tank.",
+      "credit": "Ảnh: Matthias Polen · Pexels",
+      "artist": "Matthias Polen",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/fueling-a-kawasaki-motorcycle-at-gas-station-29473917/"
     }
   ]
 }

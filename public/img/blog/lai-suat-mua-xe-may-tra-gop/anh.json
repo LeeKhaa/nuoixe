@@ -1,5 +1,5 @@
 {
-  "hash": "afc8fff8d02f",
+  "hash": "beddeaa16950",
   "cover": "cover.jpg",
   "items": [
     {
@@ -35,6 +35,23 @@
       "artist": "Tara Winstead",
       "license": "Giấy phép Pexels",
       "source": "https://www.pexels.com/photo/black-calculator-beside-white-papers-7111490/"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:6963053",
+      "nguon": "pexels",
+      "moTa": "Two people working together on tax forms using a calculator at a wooden desk.",
+      "credit": "Ảnh: Mikhail Nilov · Pexels",
+      "artist": "Mikhail Nilov",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/two-people-doing-paperwork-and-computing-taxes-6963053/"
     }
   ]
 }

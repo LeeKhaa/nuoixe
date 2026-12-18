@@ -1,5 +1,5 @@
 {
-  "hash": "b3522751d010",
+  "hash": "dbd27cb252bd",
   "cover": "cover.jpg",
   "items": [
     {
@@ -33,6 +33,23 @@
         800,
         1200
       ]
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pixabay:6950344",
+      "nguon": "pixabay",
+      "moTa": "street, city life, vietnam, nha trang, traffic",
+      "credit": "Ảnh: harveyzoka · Pixabay",
+      "artist": "harveyzoka",
+      "license": "Giấy phép Pixabay",
+      "source": "https://pixabay.com/photos/street-city-life-vietnam-nha-trang-6950344/"
     }
   ]
 }
