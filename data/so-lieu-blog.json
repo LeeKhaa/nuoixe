@@ -1766,6 +1766,19 @@
           "quote": "Sau khi rã máy 1,0 L (1.1 US qt, 0.9 Imp qt)"
         }
       ]
+    },
+    {
+      "key": "tcvn-kl-xang",
+      "value": 90,
+      "unit": "%",
+      "note": "Khối lượng bản thân xe mô tô theo TCVN 7362:2003 (ISO 6726): thùng nhiên liệu đổ tới ít nhất 90% dung tích theo quy định của nhà sản xuất",
+      "checked": "2026-12-18",
+      "sources": [
+        {
+          "url": "https://hethongphapluat.com/tieu-chuan-viet-nam-tcvn-7362-2003-iso-6726-1988.html",
+          "quote": "thùng nhiên liệu được đổ tới ít nhất là 90% dung tích theo quy định của nhà sản xuất;"
+        }
+      ]
     }
   ]
 }
