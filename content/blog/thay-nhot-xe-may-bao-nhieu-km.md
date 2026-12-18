@@ -8,10 +8,10 @@ category: kien-thuc
 tool: /chi-phi-nuoi-xe
 cars: [vision, lead-125, air-blade-160, wave-alpha-110]
 anh:
-  - tim: "mechanic changing scooter engine oil"
-    alt: "Thợ thay nhớt cho xe tay ga"
+  - pexels: "12741656"
+    alt: "Thợ bảo dưỡng xe tay ga đặt trên bàn nâng"
     chu_thich: "Ảnh minh họa: thay dầu động cơ theo mốc km trong sách hướng dẫn"
-  - tim: "motorcycle oil drain pan"
+  - tim: "motorcycle oil change"
     alt: "Nhớt cũ chảy ra khay hứng dưới xe máy"
     chu_thich: "Ảnh minh họa: xả nhớt cũ trước khi đổ nhớt mới"
 summary: "Với xe Honda đang bán ở Việt Nam, sách hướng dẫn sử dụng đặt mốc thay dầu động cơ lần đầu ở khoảng {{sl.nhot-honda-lan-dau}}, sau đó cứ khoảng {{sl.nhot-honda-dinh-ky}} thay một lần. Đi trên {{sl.nhot-honda-km-thang}}, hay chạy dưới mưa, đường bụi hoặc tốc độ cao thì nên thay sớm hơn mốc này."
