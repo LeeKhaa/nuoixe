@@ -1,8 +1,8 @@
 ---
 title: "Thay nhớt xe máy bao nhiêu km một lần? Mốc theo sách hãng"
 description: "Thay nhớt xe máy bao nhiêu km: xe Honda thay lần đầu ở {{sl.nhot-honda-lan-dau}}, sau đó mỗi {{sl.nhot-honda-dinh-ky}}. Khi nào phải thay sớm, nhớt láp, chọn đúng loại nhớt cho xe."
-date: 2026-12-18T12:17
-draft: true
+date: 2026-12-18T12:29
+reviewed: 2026-12-18
 keyword: "thay nhớt xe máy bao nhiêu km"
 category: kien-thuc
 tool: /chi-phi-nuoi-xe
