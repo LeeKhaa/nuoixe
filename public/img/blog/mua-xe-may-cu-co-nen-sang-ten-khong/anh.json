@@ -1,5 +1,5 @@
 {
-  "hash": "861636417350",
+  "hash": "914a4e29bd36",
   "cover": "cover.jpg",
   "items": [
     {
@@ -44,9 +44,9 @@
         800,
         1200
       ],
-      "spec": "ai:Buyer crouching to inspect the frame number stamped on a used scooter at a roadside used motorbike shop in Vietnam:1",
+      "spec": "ai:Side view of a Vietnamese man crouching beside a used scooter, pointing a flashlight at the metal frame near the engine to check the frame number, used motorbike shop in Vietnam, no license plates visible, no text anywhere:2",
       "nguon": "ai",
-      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): Buyer crouching to inspect the frame number stamped on a used scooter at a roadside used motorbike shop in Vietnam",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): Side view of a Vietnamese man crouching beside a used scooter, pointing a flashlight at the metal frame near the engine to check the frame number, used motorbike shop in Vietnam, no license plates visible, no text anywhere",
       "credit": "Ảnh minh họa tạo bằng AI",
       "artist": "AI",
       "license": "Ảnh tạo bằng AI",

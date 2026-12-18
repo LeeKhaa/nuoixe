@@ -1,5 +1,5 @@
 {
-  "hash": "8553c816ec4e",
+  "hash": "98418295de21",
   "cover": "cover.jpg",
   "items": [
     {
@@ -51,9 +51,9 @@
         800,
         1200
       ],
-      "spec": "ai:Vietnamese man on a scooter buying motorbike insurance at a small plain roadside sales booth in a Vietnamese street, staff handing him a small card:1",
+      "spec": "ai:Vietnamese man sitting on his scooter receiving a small blank insurance card from a smiling agent at a plain table on a Vietnamese street sidewalk, no signboards, no text anywhere:2",
       "nguon": "ai",
-      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): Vietnamese man on a scooter buying motorbike insurance at a small plain roadside sales booth in a Vietnamese street, staff handing him a small card",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): Vietnamese man sitting on his scooter receiving a small blank insurance card from a smiling agent at a plain table on a Vietnamese street sidewalk, no signboards, no text anywhere",
       "credit": "Ảnh minh họa tạo bằng AI",
       "artist": "AI",
       "license": "Ảnh tạo bằng AI",
