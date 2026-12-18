@@ -21,9 +21,9 @@ anh:
   - commons: "File:Honda winner in anthoi phuquoc.jpg"
     alt: "Xe Honda Winner X màu đỏ bạc đỗ gần biển Phú Quốc"
     cat: center
-  - pexels: "28728354"
+  - tim: "Vietnam motorcycle race"
     alt: "Xe côn tay dáng thể thao vào cua trên đường đua"
-  - pexels: "12737467"
+  - tim: "Vietnam motorbike speedometer"
     alt: "Màn hình đồng hồ điện tử của xe côn tay"
 ---
 ## Winner R ăn xăng bao nhiêu theo hãng công bố?

@@ -11,10 +11,9 @@ anh:
   - pexels: "37350267"
     alt: "Ngã tư nhìn từ trên cao, xe máy dừng chờ đèn"
     chu_thich: "Góc nhìn từ trên cao xuống ngã tư, giống vị trí đặt camera giám sát giao thông"
-  - pexels: "7362949"
+  - tim: "Vietnam motorbike rider smartphone"
     alt: "Người ngồi trên xe máy đang dừng, xem điện thoại"
-    chu_thich: "Tra phạt nguội trên điện thoại khi xe đã dừng hẳn"
-  - pexels: "30546990"
+  - tim: "Vietnam traffic camera"
     alt: "Camera giám sát gắn trên cột nhìn xuống làn xe"
 summary: "Bị camera ghi lỗi mà không hề biết, tới lúc bán xe mới phát hiện còn \"nợ\" phạt. Phạt nguội xe máy tra ở đâu, xử lý thế nào? Xem cách tra biển số của bạn trong một phút và cách nhận ra tin nhắn phạt nguội giả đang lừa nhiều người."
 faq:

@@ -13,7 +13,7 @@ anh:
     chu_thich: "Xe máy trước một cửa hàng Honda ở Hà Nội"
   - commons: "File:Hanoi street scene- motorbikes (22522817795).jpg"
     alt: "Người đi xe tay ga chờ đèn đỏ ở Hà Nội"
-  - pexels: "5622291"
+  - tim: "Vietnam used motorbike"
     alt: "Người mua và người bán trao đổi bên dãy xe máy"
 summary: "Mua xe máy cũ có nên sang tên không, hay để nguyên tên chủ cũ cho đỡ thủ tục? Nhiều người chọn cách sau cho tới khi bị phạt hoặc dính rắc rối từ chiếc xe. Tiền sang tên thật ra rẻ hơn bạn tưởng, xem bảng phí từng mẫu xe và các rủi ro ngay dưới đây."
 faq:

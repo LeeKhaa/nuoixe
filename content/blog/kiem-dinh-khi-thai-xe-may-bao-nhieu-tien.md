@@ -11,10 +11,9 @@ anh:
   - commons: "File:Roundabout at Nguyen Hue - Le Loi intersection, Saigon.jpg"
     alt: "Xe máy và taxi ở vòng xoay Nguyễn Huệ, TP.HCM"
     chu_thich: "TP.HCM cùng Hà Nội là nơi bắt đầu kiểm định khí thải xe máy từ 01/07/2027"
-  - commons: "File:Mekanik motor - motorcycle mechanic.jpg"
+  - tim: "Vietnam motorbike mechanic"
     alt: "Thợ tháo lắp động cơ xe máy số trong xưởng"
-    chu_thich: "Bảo dưỡng định kỳ giúp xe dễ đạt chuẩn khí thải (ảnh minh hoạ)"
-  - pexels: "5803398"
+  - tim: "Vietnam motorbike repair shop"
     alt: "Ống xả và động cơ xe máy nhìn cận cảnh"
 summary: "Xe máy sắp phải đi kiểm định khí thải và ai cũng hỏi: kiểm định khí thải xe máy bao nhiêu tiền? Có điều đã chắc chắn, có điều vẫn chờ văn bản, và lịch của bạn tùy nơi đăng ký xe. Xem ngay để chuẩn bị đúng lúc, không mất tiền oan."
 faq:

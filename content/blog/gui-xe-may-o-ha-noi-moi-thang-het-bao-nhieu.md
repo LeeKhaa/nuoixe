@@ -12,7 +12,7 @@ anh:
     alt: "Hàng dài xe máy gửi trên vỉa hè dưới tán cây ở Hà Nội"
   - pexels: "11292415"
     alt: "Dãy xe máy nhiều màu đỗ sát nhau bên lề phố"
-  - pixabay: "2709398"
+  - tim: "Hanoi gas station motorbike"
     alt: "Đổ xăng vào bình xe tay ga"
 summary: "Ở Hà Nội, tiền gửi xe có thể ngang tiền xăng mà nhiều người quên cộng vào ngân sách. Gửi xe máy ở Hà Nội mỗi tháng hết bao nhiêu, vé tháng hay vé lượt có lợi hơn? Xem bảng giá mới và vài mẹo bớt tiền trước khi trả vé tháng tới."
 faq:

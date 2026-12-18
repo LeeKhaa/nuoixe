@@ -11,10 +11,9 @@ anh:
   - commons: "File:Saigon Petro gas station in Vietnam.jpg"
     alt: "Cây xăng Saigon Petro với các cột bơm bên đường"
     chu_thich: "Một cây xăng ở Việt Nam"
-  - commons: "File:Yezdi Roadking 2 two stroke engine closeup. two-wheeler motor macro photo motorcycle Ideal Jawa. India traditional vintage Desi Indian bike. Image photographed India by Etan Doronne.jpg"
+  - tim: "Vietnam old motorbike engine"
     alt: "Động cơ xe máy đời cũ có bộ chế hòa khí lộ ra"
-    chu_thich: "Bộ chế hòa khí (bình xăng con) trên một xe máy đời cũ chụp ở Ấn Độ"
-  - pexels: "12377481"
+  - tim: "Vietnam petrol pump"
     alt: "Tay cầm vòi bơm xăng ở cột bơm"
 summary: "Từ khi xăng E10 thay xăng E5 ở cây xăng, nhiều người lo xe hỏng máy, hao xăng. Vậy xăng E10 có hại xe máy không, hãng xe nói gì và xe nào thật sự nên cẩn thận? Xem ba bước tự kiểm xe của bạn và số tiền tốn thêm mỗi tháng."
 faq:

@@ -10,9 +10,9 @@ cars: [air-blade-160, vision, lead-125, wave-alpha-110, sh-mode-125]
 anh:
   - commons: "File:Honda dealer, Au Co, West Lake (6923130608).jpg"
     alt: "Xe tay ga trưng bày trước cửa hàng Honda ở Hà Nội"
-  - pixabay: "2428560"
+  - tim: "Vietnam calendar"
     alt: "Tờ lịch có một ngày được khoanh đỏ"
-  - pexels: "6964105"
+  - tim: "Vietnamese family money"
     alt: "Hai vợ chồng xem hóa đơn và bấm máy tính"
 summary: "Trả góp xe máy 12 tháng hay 24 tháng? Kỳ hạn dài làm tiền góp nhẹ đi trông thấy, nhưng ít ai cộng thử tổng tiền lãi phải trả thêm. Xem bảng so sánh 12, 24 và 36 tháng tính sẵn, cùng cách chọn kỳ hạn hợp với thu nhập của bạn."
 faq:

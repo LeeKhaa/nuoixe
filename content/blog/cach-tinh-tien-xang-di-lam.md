@@ -25,7 +25,7 @@ anh:
   - commons: "File:Hanoi Vietnam Waiting-at-the-red-lights-01.jpg"
     alt: "Người đi xe máy dừng chờ đèn trên phố Hà Nội"
     cat: center
-  - pexels: "8266747"
+  - tim: "Vietnam gas station"
     alt: "Màn hình cột bơm hiện giá mỗi lít và số lít"
   - pexels: "19927459"
     alt: "Dòng xe máy đi làm trên phố TP.HCM"

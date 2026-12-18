@@ -8,13 +8,12 @@ category: kien-thuc
 tool: /gia-xang
 cars: [vision, wave-alpha-110, air-blade-125, sirius]
 anh:
-  - pexels: "5594382"
+  - tim: "Petrolimex"
     alt: "Người cầm vòi bơm đổ xăng vào bình xe tay ga"
-    chu_thich: "Đổ xăng cho xe tay ga tại cây xăng"
   - pexels: "37773433"
     alt: "Đồng hồ xe số Yamaha có kim báo xăng và vạch đỏ"
     chu_thich: "Kim báo xăng chạm vạch đỏ là lúc nên ghé cây xăng"
-  - pexels: "5027472"
+  - tim: "Vietnam scooter refuel"
     alt: "Nắp bình xăng trên thân xe máy"
 summary: "Đổ đầy bình hết bao nhiêu tiền, chạy được bao xa, kim chạm vạch đỏ thì còn bao nhiêu xăng? Bảng dung tích bình xăng xe máy dưới đây gom đủ hơn 30 mẫu Honda, Yamaha theo sách hướng dẫn của hãng, để bạn không còn phải đoán."
 faq:

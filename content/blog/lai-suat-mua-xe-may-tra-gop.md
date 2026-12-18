@@ -8,13 +8,11 @@ category: tra-gop
 tool: /tra-gop-xe-may
 cars: [air-blade-160, vision]
 anh:
-  - pexels: "8293764"
+  - tim: "Vietnam motorbike shop"
     alt: "Hai người ký hợp đồng, bên cạnh có máy tính bỏ túi"
-    chu_thich: "Lãi suất, cách tính lãi và biểu phí phải ghi trên hợp đồng trước khi ký."
-  - pexels: "7111490"
+  - tim: "Vietnamese dong"
     alt: "Tờ giấy ghi chữ Paid, Due cạnh máy tính bỏ túi"
-    chu_thich: "Trễ hạn một kỳ là phát sinh lãi phạt, nên ghi sẵn ngày đến hạn mỗi tháng."
-  - pexels: "6963053"
+  - tim: "Vietnam bank"
     alt: "Hai người cùng xem giấy tờ và bấm máy tính"
 summary: "Lãi suất mua xe máy trả góp ghi trên tờ rơi chỉ là một nửa câu chuyện. Cách tính lãi, phí bảo hiểm khoản vay và phí thu hộ mới quyết định bạn thật sự trả bao nhiêu. Xem cách quy đổi ra lãi thật để so hai gói vay trong vài phút."
 faq:

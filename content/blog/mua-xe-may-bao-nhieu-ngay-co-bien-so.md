@@ -14,7 +14,7 @@ anh:
   - pexels: "12164175"
     alt: "Xe Vespa màu đen gắn biển số trắng phía sau"
     chu_thich: "Biển số xe máy gắn ở đuôi xe; biển cấp ngay khi hồ sơ hợp lệ"
-  - pexels: "10347152"
+  - tim: "Vietnam license plate"
     alt: "Bìa hồ sơ và giấy tờ trên bàn làm việc"
 summary: "Vừa nhận xe mới mà chưa có biển, chạy ra đường có bị phạt không? Mua xe máy bao nhiêu ngày có biển số, thời gian chờ thật ra không nằm ở khâu bạn nghĩ. Xem từng bước, giấy tờ cần mang và mẹo để có biển ngay trong một buổi."
 faq:

@@ -10,9 +10,8 @@ cars: [vision, gear-125-hybrid, janus-125, latte, lead-125, sh-mode-125, wave-al
 anh:
   - commons: "File:Woman on motor-scooter in Vietnam.jpg"
     alt: "Cô gái đi xe tay ga cổ màu vàng trên đường phố Việt Nam"
-  - commons: "File:Honda Vision 110-002.JPG"
+  - tim: "Honda Vision Vietnam"
     alt: "Xe tay ga Honda Vision màu trắng đỗ cạnh bãi cỏ"
-    chu_thich: "Honda Vision bản bán ở châu Âu, kiểu dáng khác bản bán ở Việt Nam"
   - pexels: "944009"
     alt: "Phụ nữ đi xe tay ga màu cam trên phố Việt Nam"
 summary: "Chọn xe máy cho nữ, đẹp thôi chưa đủ: xe quá nặng hay yên quá cao sẽ khiến bạn mệt mỗi lần dắt xe, chống chân giữa phố đông. Xem bảng so sánh bảy mẫu phổ biến theo cân nặng, chiều cao yên, giá và tiền xăng để chọn chiếc vừa với mình."

@@ -8,12 +8,10 @@ category: chon-xe
 tool: /so-sanh-xe
 cars: [exciter-155-vva, yzf-r15, winner-r, cbr150r, winner-x]
 anh:
-  - commons: "File:Yamaha MT 15 Green version.jpg"
+  - tim: "Yamaha Exciter Vietnam"
     alt: "Yamaha MT-15 xanh rêu mâm vàng đỗ trước đại lý"
-    chu_thich: "Yamaha MT-15 bản bán ở Ấn Độ, chụp trước một đại lý Yamaha"
-  - commons: "File:2023 Honda CBR150R ABS.jpg"
+  - tim: "Vietnam motorcycle showroom"
     alt: "Honda CBR150R ABS đỏ trắng xanh trong cửa hàng"
-    chu_thich: "Honda CBR150R ABS đời 2023 tại một cửa hàng ở Thái Lan"
   - pexels: "39256444"
     alt: "Hai tay người lái đặt trên tay lái xe côn tay"
 summary: "Mê côn tay nhưng ngại tiền xăng? Xe côn tay nào tiết kiệm xăng nhất có thể làm bạn bất ngờ, và khoảng chênh tiền xăng giữa các xe nhỏ hơn nhiều so với chênh giá mua. Xem bảng xếp hạng và cách chạy côn tay đỡ tốn xăng."

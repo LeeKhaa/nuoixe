@@ -8,10 +8,9 @@ category: chon-xe
 tool: /chi-phi-nuoi-xe
 cars: []
 anh:
-  - commons: "File:Honda Wave 125 S 2007.jpg"
+  - tim: "Vietnam student motorbike"
     alt: "Xe số Honda Wave màu xanh dương đỗ bên hồ"
-    chu_thich: "Honda Wave 125 S bản Thái Lan đời 2007, kiểu dáng khác Wave Alpha bán ở Việt Nam"
-  - pexels: "20860238"
+  - tim: "Vietnamese young man scooter"
     alt: "Thanh niên đi xe tay ga trên phố"
   - pexels: "11292442"
     alt: "Hai người đội mũ bảo hiểm đi xe máy trên phố"

@@ -23,9 +23,9 @@ anh:
   - commons: "File:Motorbikes in Hanoi (22901065530).jpg"
     alt: "Hàng xe máy đỗ dọc bờ Hồ Tây, Hà Nội về đêm"
     cat: center
-  - pexels: "7821937"
+  - tim: "Vietnam contract"
     alt: "Kính lúp soi phần điều khoản của hợp đồng"
-  - pexels: "5622293"
+  - tim: "Honda Vietnam dealer"
     alt: "Khách hỏi nhân viên bán hàng bên dãy xe máy"
 ---
 ## Trả góp 0% là gì?

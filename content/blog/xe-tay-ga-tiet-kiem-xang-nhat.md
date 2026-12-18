@@ -8,10 +8,9 @@ category: chon-xe
 tool: /chi-phi-nuoi-xe
 cars: [vision, lead-125, air-blade-125, vario-160, janus-125]
 anh:
-  - commons: "File:Honda Vision scooter.jpg"
+  - tim: "Vietnam scooter"
     alt: "Xe tay ga Honda Vision màu đen đỗ trước cánh cửa đỏ"
-    chu_thich: "Honda Vision bản bán ở Anh, kiểu dáng khác bản bán ở Việt Nam"
-  - commons: "File:2021 Honda Lead 125.jpg"
+  - tim: "Honda Lead"
     alt: "Xe tay ga Honda Lead 125 đời 2021 màu đen yên nâu"
   - pixabay: "6950344"
     alt: "Dòng xe tay ga chạy trên phố Nha Trang"

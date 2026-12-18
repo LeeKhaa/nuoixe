@@ -11,10 +11,9 @@ anh:
   - pexels: "12741656"
     alt: "Thợ bảo dưỡng xe tay ga đặt trên bàn nâng"
     chu_thich: "Thay dầu động cơ theo mốc km trong sách hướng dẫn"
-  - pexels: "41253516"
+  - tim: "Vietnam motorbike oil change"
     alt: "Tay cầm que thăm dầu kiểm tra mức nhớt động cơ"
-    chu_thich: "Rút que thăm để xem mức và màu nhớt"
-  - pexels: "11890963"
+  - tim: "Vietnam motorbike repair"
     alt: "Tay thợ đang bảo dưỡng động cơ xe máy"
 summary: "Thay nhớt xe máy bao nhiêu km mỗi lần, mỗi tiệm nói một kiểu. Thay sớm thì tốn tiền, thay muộn thì máy mòn mà không hay. Mốc đúng đã nằm sẵn trong sách của hãng, xem ngay bảng mốc theo từng dòng xe và những dấu hiệu báo bạn nên thay sớm hơn."
 faq:

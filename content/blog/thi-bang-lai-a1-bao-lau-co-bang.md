@@ -8,12 +8,10 @@ category: kien-thuc
 cum: thi-bang-lai
 tool: /thi-bang-lai-xe-may
 anh:
-  - pexels: "5356718"
+  - tim: "Vietnamese girl motorbike"
     alt: "Cô gái đứng ngoài phố xem điện thoại"
-    chu_thich: "Bằng lái điện tử được tích hợp vào tài khoản định danh điện tử VNeID"
-  - pexels: "27650723"
+  - tim: "Vietnam driving test"
     alt: "Sân tập lái xe máy có vạch hình số 8 nhìn từ trên cao"
-    chu_thich: "Một sân tập lái ở nước ngoài; sân sát hạch A1 ở Việt Nam cũng có bài đi hình số 8"
   - ai: "young Vietnamese woman sitting on a parked scooter looking down at her smartphone, phone screen facing her and not visible, quiet street in Vietnam, morning light"
     seed: 1
     alt: "Cô gái ngồi trên xe tay ga xem điện thoại"

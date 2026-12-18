@@ -8,13 +8,12 @@ category: luat-xe
 tool: /muc-phat-xe-may
 cars: [vision, wave-alpha-110]
 anh:
-  - commons: "File:Detailed view of a motorcycle dashboard and handlebar with a smartphone mount.jpg"
+  - tim: "Vietnam motorbike phone"
     alt: "Điện thoại kẹp trên giá đỡ gắn ở tay lái xe máy"
-    chu_thich: "Điện thoại kẹp cố định trên giá đỡ, người lái không phải cầm máy khi xe chạy"
   - commons: "File:Hanoi Traffic (174818911).jpeg"
     alt: "Dòng xe máy và ô tô trên một con phố Hà Nội"
     chu_thich: "Cấm dùng tay cầm điện thoại áp dụng cho mọi người lái xe đang di chuyển trên đường bộ"
-  - pexels: "5794250"
+  - tim: "Grab driver Vietnam"
     alt: "Tay đeo găng cầm điện thoại xem bản đồ trên xe"
 summary: "Gắn điện thoại lên xe máy có bị phạt không khi bạn chỉ xem Google Maps? Ranh giới giữa \"được phép\" và \"bị phạt nặng, trừ điểm bằng\" nằm ở một chi tiết rất nhỏ mà nhiều người hiểu sai. Đọc tiếp để biết bạn đang đứng ở phía nào."
 faq:

@@ -14,7 +14,7 @@ anh:
   - commons: "File:A City Police Traffic Patrol Vehicle.jpg"
     alt: "Xe tuần tra Cảnh sát giao thông trên phố"
     chu_thich: "Khi bị kiểm tra, có thể xuất trình giấy chứng nhận bảo hiểm bản giấy hoặc bản điện tử"
-  - pexels: "4226272"
+  - tim: "Vietnamese woman smartphone"
     alt: "Người dùng điện thoại thanh toán qua máy quẹt thẻ"
 summary: "Tin \"bỏ bảo hiểm xe máy bắt buộc từ 15/12\" lan khắp mạng khiến nhiều người định thôi không mua. Trước khi làm vậy, hãy xem văn bản nào thực sự bị bãi bỏ, giá đúng là bao nhiêu và lúc nào bảo hiểm từ chối trả tiền, vì hiểu sai một dòng là có thể vừa bị phạt vừa tự gánh tiền tai nạn."
 faq:

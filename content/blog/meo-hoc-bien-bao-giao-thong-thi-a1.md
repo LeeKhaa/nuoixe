@@ -14,7 +14,7 @@ anh:
   - commons: "File:Road sign, Hải Vân Pass, Vietnam (6944549862).jpg"
     alt: "Biển nền xanh báo địa phận Đà Nẵng trên đèo Hải Vân"
     chu_thich: "Biển chữ nhật nền xanh chữ trắng thuộc nhóm biển chỉ dẫn: chỉ báo thông tin, không cấm hay bắt buộc"
-  - pexels: "16901207"
+  - tim: "Vietnam traffic police"
     alt: "Người điều khiển giao thông đứng giữa ngã tư"
 summary: "Phần biển báo khiến nhiều người trượt bằng A1 dù đã học thuộc gần hết bộ đề. Mẹo học biển báo giao thông thi A1 nhanh hơn là nhìn hình và màu để đoán nhóm biển. Đọc bốn mẹo dưới đây cùng lộ trình ôn 5 buổi để vào phòng thi tự tin hơn."
 faq:

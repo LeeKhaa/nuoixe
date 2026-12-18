@@ -18,12 +18,11 @@ faq:
   - q: "Lãi phẳng có lúc nào lợi hơn không?"
     a: "Chỉ khi con số lãi phẳng thấp hơn hẳn. Lãi phẳng 1,5%/tháng tương đương khoảng {{phang.lai-that-thang}}/tháng lãi giảm dần, nên muốn so thì phải quy về cùng một kiểu."
 anh:
-  - commons: "File:Honda Airblade 125 scooters. Cambodia, Sihanoukville.jpg"
+  - tim: "Honda Air Blade"
     alt: "Xe tay ga Honda Air Blade 125 đời cũ màu đỏ đen"
-    cat: center
-  - pexels: "8297031"
+  - tim: "Vietnamese dong calculator"
     alt: "Người bấm máy tính bên tập giấy tờ tài chính"
-  - pexels: "6801682"
+  - tim: "Vietnam money"
     alt: "Người đọc giấy tờ vay, bên cạnh máy tính"
 ---
 ## Lãi phẳng và lãi giảm dần khác nhau thế nào?

@@ -8,7 +8,7 @@ category: chi-phi
 tool: /chi-phi-nuoi-xe
 cars: [vision, wave-alpha-110, air-blade-160]
 anh:
-  - pexels: "5594382"
+  - tim: "Vietnam scooter gas station"
     alt: "Người phụ nữ đổ xăng vào bình xăng xe tay ga"
   - ai: "close-up of used engine oil draining from the drain bolt under a scooter engine into a black plastic pan, mechanic hand holding a wrench, small motorbike repair shop in Vietnam, daylight, plain unbranded objects"
     alt: "Thợ thay nhớt cho xe tay ga ở tiệm sửa xe"

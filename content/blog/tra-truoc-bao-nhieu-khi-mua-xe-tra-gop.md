@@ -10,7 +10,7 @@ cars: [air-blade-160, vision]
 anh:
   - commons: "File:Xe-Air-Blade-Tai-Viet-Nam.jpg"
     alt: "Xe Honda Air Blade màu đen nâu đỗ trước cổng nhà"
-  - pixabay: "3565700"
+  - tim: "Vietnamese money"
     alt: "Tay bấm máy tính, tay cầm xấp tiền đồng"
   - pexels: "33267420"
     alt: "Dãy xe tay ga nhiều màu xếp hàng trưng bày"

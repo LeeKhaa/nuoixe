@@ -14,7 +14,7 @@ anh:
   - pexels: "34888554"
     alt: "Người lái xe máy nhỏ qua bãi tập có thùng và lốp"
     chu_thich: "Bãi tập lái; sân thi A1 thật có hình số 8, vạch đường thẳng, vạch cản và đường gồ ghề"
-  - pexels: "6958538"
+  - tim: "Vietnamese student studying"
     alt: "Người trẻ ngồi học bài với sách và vở ghi"
 summary: "Đề thi A1 sắp đổi và nhiều người đang phân vân nên thi ngay hay chờ. Thi bằng lái A1 bao nhiêu câu, làm bao lâu, được sai mấy câu ở đề cũ và đề mới? Xem bảng so sánh để chọn thời điểm thi có lợi nhất cho bạn."
 faq:

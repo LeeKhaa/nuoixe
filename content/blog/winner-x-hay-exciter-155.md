@@ -10,10 +10,9 @@ cars: [winner-x, exciter-155-vva, winner-r]
 anh:
   - commons: "File:Honda winner in anthoi phuquoc.jpg"
     alt: "Xe Honda Winner X màu đỏ bạc đỗ gần biển Phú Quốc"
-  - commons: "File:Yamaha Y15ZR V2.jpg"
+  - tim: "Yamaha Exciter"
     alt: "Xe côn tay Yamaha Y15ZR màu xanh"
-    chu_thich: "Yamaha Y15ZR bản Malaysia, tương ứng Exciter 150 đời trước, không phải Exciter 155 VVA"
-  - pexels: "29473917"
+  - tim: "Vietnam motorbike fuel"
     alt: "Vòi bơm đổ xăng vào bình xe côn tay"
 summary: "Winner X hay Exciter 155 là cuộc so kè quen thuộc của dân mê côn tay, nhưng tình hình đã khác: một trong hai xe không còn bán mới. Xem bảng so từng khoản tiền, từ giá mua, xăng, góp đến phí sang tên, để chọn đúng xe cho mình."
 faq:
