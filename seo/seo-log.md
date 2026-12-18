@@ -41,6 +41,10 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 
 | Ngày sửa | Trang | Title cũ → mới | Description cũ → mới | Lúc sửa (vị trí / hiển thị / CTR) | Đo lại (ngày, kết quả) |
 |---|---|---|---|---|---|
+| 2026-12-18 | /blog/bao-hiem-xe-may-bat-buoc | "Bảo hiểm xe máy bắt buộc 2026: còn phải mua, giá bao nhiêu?" → "Bảo hiểm xe máy có bắt buộc không? Giá, mức phạt 2026" | mở đầu "Bảo hiểm xe máy 2026 có bắt buộc không? Có, …" | query "bảo hiểm xe máy có bắt buộc không (2026)", "có bắt buộc mua bảo hiểm xe máy", "bh xe máy bắt buộc": vt 49–85, ~20 hiển thị, 0 nhấp | 2027-01-01 |
+| 2026-12-18 | /blog/tra-truoc-bao-nhieu-khi-mua-xe-tra-gop | "Trả trước bao nhiêu khi mua xe trả góp thì lợi nhất?" → "Mua xe trả góp trả trước bao nhiêu phần trăm là lợi nhất?" | mở đầu "Vay mua xe máy trả trước bao nhiêu phần trăm" | query "vay mua xe trả trước bao nhiêu phần trăm": vt 87, 7 hiển thị | 2027-01-01 |
+| 2026-12-18 | /blog/mua-xe-may-cu-co-nen-sang-ten-khong | "Mua xe máy cũ có nên sang tên không? Phí, hạn và rủi ro" → "Mua xe máy cũ có cần sang tên đổi chủ không? Phí 2026" | giữ | query "mua xe máy cũ có cần sang tên đổi chủ không": vt 29, 1 hiển thị | 2027-01-01 |
+| 2026-12-18 | /blog/thi-bang-lai-a1-bao-nhieu-tien | "Thi bằng lái A1 bao nhiêu tiền? Đủ các khoản năm 2026" → "Thi bằng lái xe máy A1 bao nhiêu tiền? Đủ các khoản 2026" | mở đầu "Thi bằng lái xe máy A1 bao nhiêu tiền" | query "thi bằng lái xe máy bao nhiêu tiền 2026": vt 68, 1 hiển thị; gợi ý Google "thi bằng lái xe máy giá bao nhiêu" | 2027-01-01 |
 | 2026-12-14 | /blog/lai-phang-va-lai-giam-dan | giữ | "…Cách tính, ví dụ trả góp {{ab160.ten}} và cách nhận biết." (159 ký tự) → "…Cách tính, lịch trả nợ, bảng quy đổi dễ hiểu." (≤ 155) | 0 hiển thị có query | 2026-12-28 |
 
 ## Nhật ký

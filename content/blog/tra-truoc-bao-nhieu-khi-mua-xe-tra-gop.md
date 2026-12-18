@@ -1,6 +1,6 @@
 ---
-title: "Trả trước bao nhiêu khi mua xe trả góp thì lợi nhất?"
-description: "Trả trước bao nhiêu khi mua xe trả góp: so 5 mức từ {{tt0.pct}} tới {{tt50.pct}} với {{ab160.ten}}, xem tiền góp mỗi tháng, tổng lãi và mức hợp túi tiền."
+title: "Mua xe trả góp trả trước bao nhiêu phần trăm là lợi nhất?"
+description: "Vay mua xe máy trả trước bao nhiêu phần trăm: so 5 mức từ {{tt0.pct}} tới {{tt50.pct}} với {{ab160.ten}}, xem tiền góp mỗi tháng, tổng lãi và mức hợp túi tiền."
 date: 2026-12-07T11:36
 reviewed: 2026-12-07
 keyword: "trả trước bao nhiêu khi mua xe trả góp"

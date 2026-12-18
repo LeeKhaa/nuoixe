@@ -1,5 +1,5 @@
 ---
-title: "Mua xe máy cũ có nên sang tên không? Phí, hạn và rủi ro"
+title: "Mua xe máy cũ có cần sang tên đổi chủ không? Phí 2026"
 description: "Mua xe máy cũ có nên sang tên không? Có: phạt tới {{sl.phat-khong-sang-ten-den}} nếu không làm, còn phí sang tên chỉ {{sangten.vision.5nam-tong}} với Vision 5 năm tuổi."
 date: 2026-12-11T11:06
 reviewed: 2026-12-11
