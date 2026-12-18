@@ -97,11 +97,11 @@ function uploaded(slug) {
 // Lưới ứng viên của một từ tìm: số thứ tự (= chon:), nguồn và khóa để ghim (pexels: 123 …). Chỉ để Claude xem, không lên web.
 async function sheet(page, slug, n, q, all) {
   fs.mkdirSync(SHEETS, { recursive: true });
-  const cells = all.map((c, k) => `<figure><img src="${esc(c.url)}"><figcaption><b>${k + 1}</b> ${esc(c.key.slice(0, 60))}<br>${esc((c.moTa || '').slice(0, 70))}</figcaption></figure>`).join('');
+  const cells = all.map((c, k) => `<figure><img src="${esc(c.url)}"><figcaption><b>${k + 1}</b> ${esc(c.key.slice(0, 40))} · ${esc((c.artist || '').slice(0, 24))}<br>${esc((c.moTa || '').slice(0, 90))}</figcaption></figure>`).join('');
   await page.setViewportSize({ width: 1600, height: 900 });
   fs.writeFileSync(TMP, `<!DOCTYPE html><html><head><meta charset="utf-8"><style>*{margin:0}body{font:14px sans-serif;padding:8px;width:1584px}
 h1{font-size:18px;margin:4px}main{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
-figcaption{padding:2px 4px;height:36px;overflow:hidden}b{background:#c2410c;color:#fff;padding:0 6px}</style></head>
+figcaption{padding:2px 4px;height:54px;overflow:hidden}b{background:#c2410c;color:#fff;padding:0 6px}</style></head>
 <body><h1>${esc(slug)} · ảnh ${n} · tim: "${esc(q)}"</h1><main>${cells}</main></body></html>`);
   await page.goto(`file://${TMP}`);
   await page.waitForLoadState('networkidle').catch(() => {});
