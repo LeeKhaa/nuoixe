@@ -30,7 +30,7 @@ faq:
 ---
 Thi bằng lái A1 hay A phụ thuộc vào xe bạn sẽ đi. **Bằng A1 lái được xe mô tô hai bánh đến 125 cc (xe điện đến 11 kW)**, đủ cho Vision, Lead 125, Vario 125, Wave hay Future. **Xe trên 125 cc như Air Blade 160, Vario 160, SH160i, NMAX, Exciter 155 phải có bằng A**, theo Điều 57 Luật Trật tự, an toàn giao thông đường bộ 2024 (hiệu lực từ 1/1/2025).
 
-Người đã có bằng A1 cấp trước năm 2025 thì khác: bằng cũ **vẫn lái được xe dưới {{sl.gplx-a1-cu-cc}}**, không bắt buộc đổi. Bài này so sánh hai hạng, liệt kê xe phổ biến cần bằng nào và gợi ý nên thi hạng nào.
+Người đã có bằng A1 cấp trước năm 2025 thì khác: bằng cũ **vẫn lái được xe dưới {{sl.gplx-a1-cu-cc}}**, không bắt buộc đổi. Bài này so sánh hai hạng, liệt kê xe phổ biến cần bằng nào và gợi ý nên thi hạng nào. Toàn bộ quy trình học, thi, lệ phí và bộ đề có ở trang [thi bằng lái xe máy](/thi-bang-lai-xe-may).
 
 ![Dãy xe máy đỗ dọc phố ở Hà Nội](anh-1)
 
