@@ -1,19 +1,17 @@
-<div class="container tool-page" data-gx-store="{{k.store}}">
-  <div class="tool-page__head">
-    <h1 class="t-h2">{{c.label}}</h1>
-    <p class="gx-lead">{{c.count}} câu dùng cho thi bằng lái hạng {{k.short}}. Bấm chọn một ý để biết đúng sai ngay; tiến độ lưu trên máy của bạn. <span data-r="done"></span></p>
-  </div>
+<div class="container pg gx5" data-gx-store="{{k.store}}">
+  <h1 class="pg-h1">{{c.label}}</h1>
   <nav class="chips gx-chaps" aria-label="Chương">{{#chapters}}<a class="chip" href="{{href}}"{{#on}} aria-current="page"{{/on}}>{{short}} ({{count}})</a>{{/chapters}}</nav>
   <div class="gx-layout">
     <div class="gx-list" id="gx-list">{{#cards}}{{> partials/gx-card}}{{/cards}}</div>
     <aside class="gx-aside" aria-labelledby="gx-aside-h">
       <div class="gx-start">
         <h2 id="gx-aside-h">{{c.short}}: {{c.count}} câu</h2>
-        <p class="gx-small" data-r="side-done">Bấm số để tới câu đó.</p>
+        <p class="gx-small">{{c.count}} câu dùng cho thi bằng lái hạng {{k.short}}.</p>
+        <p class="gx-small" data-r="side-done">Bấm chọn một ý để biết đúng sai ngay. Bấm số để tới câu đó.</p>
         <nav class="gx-grid gx-jump" aria-label="Tới câu">{{#cards}}<a href="#c{{id}}" data-id="{{id}}" title="Câu {{id}}">{{id}}</a>{{/cards}}</nav>
         <p class="gx-legend gx-legend--row"><span><i class="gx-dot is-ok"></i>Đúng</span><span><i class="gx-dot is-bad"></i>Sai</span><span><i class="gx-dot"></i>Chưa làm</span></p>
         <a class="btn btn--primary btn--block" href="{{k.base}}/thi-thu">Thi thử đề ngẫu nhiên</a>
-        <a class="btn btn--secondary btn--block" href="{{k.base}}">Về trang thi bằng lái {{k.short}}</a>
+        <a class="gx-back" href="{{k.base}}">Ôn tập hạng {{k.first}}</a>
       </div>
     </aside>
   </div>

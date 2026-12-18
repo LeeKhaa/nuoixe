@@ -1,8 +1,5 @@
-<div class="container tool-page" data-gx-store="{{k.store}}">
-  <div class="tool-page__head gx-head">
-    <h1 class="t-h2">{{h1}}</h1>
-    {{> partials/gx-kinds}}
-  </div>
+<div class="container pg gx5" data-gx-store="{{k.store}}">
+  <h1 class="pg-h1">{{h1}}</h1>
   <nav class="chips gx-chaps" id="gx-modes" aria-label="Chế độ ôn">{{#modes}}<button class="chip" type="button" data-v="{{v}}" aria-pressed="{{#on}}true{{/on}}{{^on}}false{{/on}}">{{label}} <span data-r="n"></span></button>{{/modes}}</nav>
   <div class="gx-layout">
     <div>
@@ -16,8 +13,8 @@
         <h2 id="gx-aside-h">Lượt ôn này</h2>
         <p class="gx-score gx-score--sm" data-r="score">0 đúng · 0 sai</p>
         <p class="gx-small">Phím 1–4 chọn ý, Enter sang câu tiếp. Kết quả lưu trên máy của bạn: câu sai làm đúng lại sẽ rời danh sách câu sai.</p>
-        <a class="btn btn--secondary btn--block" href="{{k.base}}/meo-nho">Mẹo nhớ nhanh</a>
-        <a class="btn btn--secondary btn--block" href="{{k.base}}/thi-thu">Thi thử đề ngẫu nhiên</a>
+        <a class="btn btn--primary btn--block" href="{{k.base}}/thi-thu">Thi thử đề ngẫu nhiên</a>
+        <ul class="pg-list"><li><a href="{{k.base}}/meo-nho">Mẹo nhớ nhanh</a></li><li><a href="{{k.base}}">Ôn tập hạng {{k.first}}</a></li></ul>
       </div>
     </aside>
   </div>

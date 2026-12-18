@@ -13,7 +13,7 @@ function count(d) {
   for (const a of jump) { const v = d.hoc[a.dataset.id]; a.classList.toggle('is-ok', v === 1); a.classList.toggle('is-bad', v === 0); }
   const n = cards.filter((c) => c.dataset.id in d.hoc).length;
   const right = cards.filter((c) => d.hoc[c.dataset.id] === 1).length;
-  doneEl.textContent = n ? `Đã làm ${n}/${cards.length} câu, đúng ${right}.` : '';
+  if (doneEl) doneEl.textContent = n ? `Đã làm ${n}/${cards.length} câu, đúng ${right}.` : '';
   if (n) sideDone.textContent = `Đã làm ${n}/${cards.length} · đúng ${right} · sai ${n - right}`;
 }
 function show(card, v) {

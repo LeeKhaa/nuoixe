@@ -1,8 +1,5 @@
-<div class="container tool-page gx-page" data-gx-store="{{k.store}}">
-  <div class="tool-page__head">
-    <h1 class="t-h2" id="gx-h1" tabindex="-1">Thi thử bằng lái {{k.name}}</h1>
-    {{> partials/gx-kinds}}
-  </div>
+<div class="container pg gx5 gx-page" data-gx-store="{{k.store}}">
+  <h1 class="pg-h1" id="gx-h1" tabindex="-1">Thi thử bằng lái {{k.name}}</h1>
 
   <section class="gx-intro" id="gx-intro">
     <div class="gx-rule gx-rule--one"><div>
@@ -43,7 +40,7 @@
       <section class="tk-card" aria-labelledby="gx-wrong-h"><div class="tk-card__h"><h2 id="gx-wrong-h" data-r="wrong-h"></h2></div><div class="gx-review" data-r="review"></div></section>
     </div>
     <aside class="gx-start"><h2>Điểm</h2><div class="gx-score" data-r="score"></div><p class="gx-small" data-r="spent"></p>
-      <div class="gx-again"><button class="btn btn--secondary" type="button" data-r="retry">Thi lại</button><button class="btn btn--primary" type="button" data-r="again">Thi đề khác</button></div><a class="btn btn--secondary btn--block" href="{{k.base}}">Học theo chương</a></aside>
+      <div class="gx-again"><button class="btn btn--secondary" type="button" data-r="retry">Thi lại</button><button class="btn btn--primary" type="button" data-r="again">Thi đề khác</button></div><a class="gx-back" href="{{k.base}}">Học theo chương</a></aside>
   </section>
   {{> partials/gx-src}}
 </div>

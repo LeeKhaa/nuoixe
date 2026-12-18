@@ -1,7 +1,5 @@
-<div class="container tool-page gx-one">
-  <div class="tool-page__head">
-    <h1 class="t-h2">Câu {{c.id}} bộ câu hỏi thi bằng lái {{k.name}}</h1>
-  </div>
+<div class="container pg gx5 gx-one">
+  <h1 class="pg-h1">Câu {{c.id}} bộ câu hỏi thi bằng lái {{k.name}}</h1>
   <div class="gx-layout"><div class="gx-list">
   {{#c}}<article class="gx-card is-done" id="c{{id}}">
     <p class="gx-q"><small>{{group}}{{#liet}} <span class="badge badge--danger">Điểm liệt</span>{{/liet}}</small>{{q}}</p>
@@ -34,7 +32,7 @@
     <h2>Chương {{short}}</h2>
     <p class="gx-small">{{count}} câu trong đề thi hạng {{k.short}}. Câu này là câu {{pos}}/{{count}} của chương.</p>
     <a class="btn btn--primary btn--block" href="{{k.base}}/thi-thu">Thi thử đề ngẫu nhiên</a>
-    <a class="btn btn--secondary btn--block" href="{{href}}#c{{cur}}">Học cả chương {{short}}</a>
+    <a class="gx-back" href="{{href}}#c{{cur}}">Học cả chương {{short}}</a>
   </div>{{/chapter}}</aside></div>
   {{> partials/gx-src}}
 </div>
