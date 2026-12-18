@@ -16,6 +16,8 @@ anh:
     chu_thich: "Honda CBR150R ABS đời 2023 tại một cửa hàng ở Thái Lan"
   - pexels: "39256444"
     alt: "Hai tay người lái đặt trên tay lái xe côn tay"
+  - tim: "Vietnam motorbikes street"
+    alt: "Xe tay ga, xe số và xe côn tay trên phố"
 summary: "Mê côn tay nhưng ngại tiền xăng? Xe côn tay nào tiết kiệm xăng nhất có thể làm bạn bất ngờ, và khoảng chênh tiền xăng giữa các xe nhỏ hơn nhiều so với chênh giá mua. Xem bảng xếp hạng và cách chạy côn tay đỡ tốn xăng."
 faq:
   - q: "Xe côn tay nào tiết kiệm xăng nhất hiện nay?"
@@ -93,6 +95,8 @@ Nhiều người nghĩ xe côn tay luôn "uống xăng". Số hãng công bố c
 | Côn tay | [{{exciter-155-vva.ten}}](/xe/exciter-155-vva) | {{exciter-155-vva.l100}} | {{exciter-155-vva.xang30}} |
 
 {{exciter-155-vva.ten}} ăn xăng ngang một chiếc tay ga 125 cc như {{air-blade-125.ten}}, dù máy lớn hơn. Xe số vẫn là nhóm tiết kiệm nhất. Nếu tiền xăng là ưu tiên số một, xem thêm bài [xe tay ga tiết kiệm xăng nhất](/blog/xe-tay-ga-tiet-kiem-xang-nhat) và [cẩm nang chọn xe máy](/chon-xe-may) để so cả ba kiểu xe.
+
+![Xe tay ga, xe số và xe côn tay trên phố](anh-4)
 
 ## Cách chạy xe côn tay đỡ tốn xăng
 

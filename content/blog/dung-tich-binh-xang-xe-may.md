@@ -16,6 +16,8 @@ anh:
     chu_thich: "Kim báo xăng chạm vạch đỏ là lúc nên ghé cây xăng"
   - pexels: "5027472"
     alt: "Nắp bình xăng trên thân xe máy"
+  - tim: "Honda Wave"
+    alt: "Xe số Honda Wave đỗ bên đường"
 summary: "Đổ đầy bình hết bao nhiêu tiền, chạy được bao xa, kim chạm vạch đỏ thì còn bao nhiêu xăng? Bảng dung tích bình xăng xe máy dưới đây gom đủ hơn 30 mẫu Honda, Yamaha theo sách hướng dẫn của hãng, để bạn không còn phải đoán."
 faq:
   - q: "Bình xăng xe Vision bao nhiêu lít, đổ đầy hết bao nhiêu tiền?"
@@ -82,6 +84,8 @@ Trong nhóm tay ga, **Lead và SH160i** có bình lớn nhất của Honda, còn
 | [{{jupiter-finn.ten}}](/xe/jupiter-finn) | {{jupiter-finn.binh}} | {{jupiter-finn.kml}} | {{jupiter-finn.day-binh}} |
 
 Xe số có bình nhỏ nhất, nhưng nhìn chung cũng ăn ít xăng nhất (cột km/lít cao), nên quãng đường của một bình đầy không thua xe tay ga nhiều như chênh lệch dung tích.
+
+![Xe số Honda Wave đỗ bên đường](anh-4)
 
 ## Dung tích bình xăng xe côn tay
 

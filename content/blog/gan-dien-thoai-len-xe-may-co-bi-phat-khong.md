@@ -16,6 +16,8 @@ anh:
     chu_thich: "Cấm dùng tay cầm điện thoại áp dụng cho mọi người lái xe đang di chuyển trên đường bộ"
   - pexels: "5794250"
     alt: "Tay đeo găng cầm điện thoại xem bản đồ trên xe"
+  - tim: "motorbike phone holder"
+    alt: "Điện thoại gắn trên giá đỡ ở tay lái xe máy"
 summary: "Gắn điện thoại lên xe máy có bị phạt không khi bạn chỉ xem Google Maps? Ranh giới giữa \"được phép\" và \"bị phạt nặng, trừ điểm bằng\" nằm ở một chi tiết rất nhỏ mà nhiều người hiểu sai. Đọc tiếp để biết bạn đang đứng ở phía nào."
 faq:
   - q: "Gắn điện thoại lên giá đỡ xe máy để xem Google Maps có bị phạt không?"
@@ -103,6 +105,8 @@ Không bị phạt chưa có nghĩa là an toàn. Mấy việc nên làm:
 6. **Không đeo tai nghe** để nghe chỉ đường, vì đó là lỗi riêng theo Nghị định 168.
 
 Thêm một lưu ý cho người mới học lái: câu hỏi về hành vi bị cấm khi lái xe có trong đề lý thuyết, xem [mẹo học biển báo thi A1](/blog/meo-hoc-bien-bao-giao-thong-thi-a1) và luyện đề ở trang [thi thử bằng lái xe máy A1](/thi-bang-lai-xe-may/thi-thu) (đề ngẫu nhiên, chấm điểm như thi thật).
+
+![Điện thoại gắn trên giá đỡ ở tay lái xe máy](anh-4)
 
 ## Nên làm gì tiếp?
 

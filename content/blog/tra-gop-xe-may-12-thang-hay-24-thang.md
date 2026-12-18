@@ -14,6 +14,8 @@ anh:
     alt: "Tờ lịch có một ngày được khoanh đỏ"
   - pexels: "6964105"
     alt: "Hai vợ chồng xem hóa đơn và bấm máy tính"
+  - tim: "Vietnamese money"
+    alt: "Xấp tiền Việt Nam đồng trên bàn"
 summary: "Trả góp xe máy 12 tháng hay 24 tháng? Kỳ hạn dài làm tiền góp nhẹ đi trông thấy, nhưng ít ai cộng thử tổng tiền lãi phải trả thêm. Xem bảng so sánh 12, 24 và 36 tháng tính sẵn, cùng cách chọn kỳ hạn hợp với thu nhập của bạn."
 faq:
   - q: "Trả góp 24 tháng có lãi suất cao hơn 12 tháng không?"
@@ -28,6 +30,8 @@ faq:
 ## 12, 24 và 36 tháng chênh nhau bao nhiêu?
 
 Trả góp xe máy 12 tháng hay 24 tháng phụ thuộc vào việc bạn trả nổi bao nhiêu mỗi tháng. Nguyên tắc chung: **trả được thì chọn 12 tháng**. Kỳ hạn 24 tháng làm tiền góp mỗi tháng nhẹ gần một nửa, nhưng tổng lãi tăng khoảng **{{ky.lai-24-gap-12}}**.
+
+![Xấp tiền Việt Nam đồng trên bàn](anh-4)
 
 Ví dụ trong bài: {{ab160.ten}} giá hãng đề xuất {{ab160.gia}}, trả trước 30% ({{vay.tra-truoc}}), vay {{vay.so-vay}}, lãi giảm dần 1,5%/tháng. Đây là gói minh họa, không phải gói của cửa hàng hay công ty tài chính nào.
 

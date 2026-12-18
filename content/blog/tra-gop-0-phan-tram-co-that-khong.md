@@ -27,6 +27,8 @@ anh:
     alt: "Kính lúp soi phần điều khoản của hợp đồng"
   - pexels: "5622293"
     alt: "Khách hỏi nhân viên bán hàng bên dãy xe máy"
+  - tim: "Vietnam Honda store"
+    alt: "Cửa hàng xe máy Honda bên đường"
 ---
 ## Trả góp 0% là gì?
 
@@ -82,6 +84,8 @@ Cùng vay {{vay.so-vay}} trong 12 tháng:
 | Lãi suất thật mỗi năm | {{tt0.pct}} | {{0.lai-that-nam}} | {{giam.lai-that-nam}} |
 
 Gói 0% có phí vẫn rẻ hơn vay 1,5%/tháng lãi giảm dần tới **{{0.re-hon-giam}}**. Nghĩa là 0% có phí không hẳn là xấu, chỉ là bạn cần biết con số thật để so cho đúng. Còn gói vay **lãi phẳng** thì đắt hơn nhiều, xem bài [lãi phẳng và lãi giảm dần](/blog/lai-phang-va-lai-giam-dan).
+
+![Cửa hàng xe máy Honda bên đường](anh-4)
 
 ## Khi nào nên chọn gói 0%?
 

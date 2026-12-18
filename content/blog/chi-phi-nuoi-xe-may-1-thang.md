@@ -15,6 +15,8 @@ anh:
     chu_thich: "Thay nhớt định kỳ là khoản chi đều đặn"
   - pexels: "27457260"
     alt: "Bãi gửi xe máy có mái che trong thành phố"
+  - tim: "Vietnam gas station motorbike"
+    alt: "Xe máy xếp hàng đổ xăng ở cây xăng"
 summary: "Tiền xăng chỉ là phần bạn nhìn thấy. Chi phí nuôi xe máy 1 tháng còn có gửi xe, thay nhớt, bảo hiểm, cộng dồn có khi ngang một khoản góp nhỏ. Xem bảng tách từng khoản dưới đây để biết chiếc xe của bạn thật sự \"ăn\" bao nhiêu và khoản nào cắt được ngay."
 faq:
   - q: "Nuôi xe máy 1 tháng tốn bao nhiêu là bình thường?"
@@ -61,6 +63,8 @@ Bảng dưới tính với giá xăng {{xang.gia}}/lít ({{xang.ghi-chu}}), 26 n
 | [{{air-blade-160.ten}}](/xe/air-blade-160) | {{air-blade-160.l100}} | {{air-blade-160.xang15}} | {{air-blade-160.xang30}} | {{air-blade-160.xang50}} |
 
 Số hãng công bố đo trong điều kiện chuẩn. Đi phố đông, chở nặng, lốp non hơi thì thực tế tốn hơn. Giá xăng cũng đổi theo kỳ điều chỉnh, nên con số trên tự cập nhật theo giá mới nhất (xem [giá xăng hôm nay](/gia-xang) và lịch sử điều chỉnh). Muốn hiểu kỹ cách tính, xem bài [cách tính tiền xăng đi làm mỗi tháng](/blog/cach-tinh-tien-xang-di-lam).
+
+![Xe máy xếp hàng đổ xăng ở cây xăng](anh-4)
 
 ## Tiền gửi xe: phụ thuộc nơi bạn sống
 

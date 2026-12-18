@@ -16,6 +16,8 @@ anh:
     chu_thich: "Bãi tập lái; sân thi A1 thật có hình số 8, vạch đường thẳng, vạch cản và đường gồ ghề"
   - pexels: "6958538"
     alt: "Người trẻ ngồi học bài với sách và vở ghi"
+  - tim: "Vietnam computer room exam"
+    alt: "Phòng thi lý thuyết với dãy máy tính"
 summary: "Đề thi A1 sắp đổi và nhiều người đang phân vân nên thi ngay hay chờ. Thi bằng lái A1 bao nhiêu câu, làm bao lâu, được sai mấy câu ở đề cũ và đề mới? Xem bảng so sánh để chọn thời điểm thi có lợi nhất cho bạn."
 faq:
   - q: "Thi bằng lái A1 năm 2026 bao nhiêu câu?"
@@ -76,6 +78,8 @@ Có hai cách trượt phần lý thuyết:
 2. **Sai câu điểm liệt.** Theo Thông tư 12/2025/TT-BCA, chỉ cần sai câu này là không đạt, kể cả khi đúng hết những câu khác.
 
 Về câu điểm liệt từ 1/3/2027: Tiền Phong, Người Quan Sát và Thư Viện Pháp Luật khi tóm tắt Thông tư 108/2026/TT-BCA đều chỉ nêu số câu, thời gian và điểm đạt, **không nói câu điểm liệt còn hay bỏ**. Chúng tôi chưa đọc được nguyên văn phụ lục ở điểm này nên không khẳng định. Cách an toàn nhất là vẫn học kỹ nhóm tình huống nguy hiểm, vì đây là kiến thức lái xe thật chứ không chỉ để thi.
+
+![Phòng thi lý thuyết với dãy máy tính](anh-4)
 
 Người dân tộc thiểu số không biết đọc, viết tiếng Việt được thi lý thuyết trên giấy. Từ 1/3/2027, đề trên giấy có **{{sl.gplx-2027-giay-cau}}**, làm trong **{{sl.gplx-2027-giay-phut}}**, đạt khi đúng từ **{{sl.gplx-2027-giay-dat}}**.
 

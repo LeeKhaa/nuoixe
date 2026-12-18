@@ -25,6 +25,8 @@ anh:
     alt: "Người bấm máy tính bên tập giấy tờ tài chính"
   - pexels: "6801682"
     alt: "Người đọc giấy tờ vay, bên cạnh máy tính"
+  - tim: "Vietnam dong banknotes"
+    alt: "Tiền Việt Nam đồng nhiều mệnh giá"
 ---
 ## Lãi phẳng và lãi giảm dần khác nhau thế nào?
 
@@ -73,6 +75,8 @@ Tiền lãi tháng cuối chỉ còn {{lich.t12.lai}}, vì lúc đó bạn chỉ
 | Lãi suất thật mỗi năm | {{phang.lai-that-nam}} | {{giam.lai-that-nam}} |
 
 Chênh nhau **{{chenh.phang-giam}}** tiền lãi chỉ vì cách tính. Lãi phẳng 1,5%/tháng tương đương lãi giảm dần khoảng **{{phang.lai-that-thang}}/tháng**.
+
+![Tiền Việt Nam đồng nhiều mệnh giá](anh-4)
 
 ## Bảng quy đổi lãi phẳng sang lãi suất thật
 

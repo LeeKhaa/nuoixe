@@ -16,6 +16,8 @@ anh:
     chu_thich: "Đấu giá biển số diễn ra hoàn toàn trực tuyến"
   - pexels: "12174028"
     alt: "Biển số gắn dưới đèn hậu xe máy"
+  - tim: "Vietnam motorbike license plate"
+    alt: "Biển số xe máy Việt Nam nhìn cận cảnh"
 summary: "Một biển số đẹp có thể là món quà tự thưởng, nhưng cũng có thể khiến bạn mất trắng tiền đặt trước chỉ vì lỡ một mốc thời hạn. Trước khi tham gia đấu giá biển số xe máy, xem các khoản phải nộp, từng bước trả giá và những điều luật cấm làm."
 faq:
   - q: "Giá khởi điểm đấu giá biển số xe máy là bao nhiêu?"
@@ -32,6 +34,8 @@ faq:
 ## Đấu giá biển số xe máy tốn bao nhiêu tiền?
 
 Đấu giá biển số xe máy là cách để chọn trước một biển số đẹp thay vì bấm ngẫu nhiên khi đăng ký xe. **Mỗi biển có giá khởi điểm {{sl.dgbs-xm-khoi-diem}}, tiền đặt trước bằng đúng giá khởi điểm, mỗi lần trả giá tăng ít nhất {{sl.dgbs-xm-buoc-gia}}**, theo Nghị định 156/2024/NĐ-CP. Trúng thì phải **nộp đủ tiền trong {{sl.dgbs-nop-tien}}** và **đăng ký xe gắn biển đó trong 12 tháng**, nếu không sẽ mất cả tiền lẫn biển.
+
+![Biển số xe máy Việt Nam nhìn cận cảnh](anh-4)
 
 Việc đấu giá biển xe máy được phép từ ngày 1/1/2025, khi Luật Trật tự, an toàn giao thông đường bộ 2024 có hiệu lực. Đến cuối năm 2026 các phiên đã diễn ra đều đặn: Bộ Công an thông báo phiên trực tuyến ngày 4/12 và 7/12/2026 do Công ty Đấu giá hợp danh Việt Nam (VPA) tổ chức.
 

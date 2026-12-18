@@ -15,6 +15,8 @@ anh:
     chu_thich: "Yamaha Y15ZR bản Malaysia, tương ứng Exciter 150 đời trước, không phải Exciter 155 VVA"
   - pexels: "29473917"
     alt: "Vòi bơm đổ xăng vào bình xe côn tay"
+  - tim: "Honda Winner X"
+    alt: "Xe côn tay Honda Winner X nhìn nghiêng"
 summary: "Winner X hay Exciter 155 là cuộc so kè quen thuộc của dân mê côn tay, nhưng tình hình đã khác: một trong hai xe không còn bán mới. Xem bảng so từng khoản tiền, từ giá mua, xăng, góp đến phí sang tên, để chọn đúng xe cho mình."
 faq:
   - q: "Winner X hay Exciter 155 tốn ít tiền xăng hơn khi đi lại hàng ngày?"
@@ -44,6 +46,8 @@ Số liệu giá và mức ăn xăng lấy từ hãng và báo chí, ngày tra {
 | {{exciter-155-vva.ten}} | đang bán | {{exciter-155-vva.gia}} | {{exciter-155-vva.gia-cao}} |
 
 Giá Winner X là giá đề xuất của bản nâng cấp gần nhất lúc xe còn bán. Xe cũ ngoài thị trường bán theo tình trạng từng chiếc, nên chỉ dùng con số này để so mức sàn khi xe mới. Winner R kế thừa gần như nguyên mức giá đó, còn Exciter 155 VVA có dải giá rộng hơn vì nhiều phiên bản, từ bản tiêu chuẩn tới các bản giới hạn có ABS.
+
+![Xe côn tay Honda Winner X nhìn nghiêng](anh-4)
 
 Giá đề xuất chưa gồm lệ phí trước bạ, biển số và bảo hiểm. Số tiền thật mang theo khi nhận xe mới có ở trang [giá lăn bánh Exciter 155 VVA](/gia-lan-banh/exciter-155-vva) và [giá lăn bánh Winner R](/gia-lan-banh/winner-r).
 

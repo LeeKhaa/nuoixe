@@ -16,6 +16,8 @@ anh:
     chu_thich: "Rút que thăm để xem mức và màu nhớt"
   - pexels: "11890963"
     alt: "Tay thợ đang bảo dưỡng động cơ xe máy"
+  - tim: "motorbike oil change"
+    alt: "Thợ thay nhớt xe máy ở tiệm sửa xe"
 summary: "Thay nhớt xe máy bao nhiêu km mỗi lần, mỗi tiệm nói một kiểu. Thay sớm thì tốn tiền, thay muộn thì máy mòn mà không hay. Mốc đúng đã nằm sẵn trong sách của hãng, xem ngay bảng mốc theo từng dòng xe và những dấu hiệu báo bạn nên thay sớm hơn."
 faq:
   - q: "Xe máy mới mua chạy bao nhiêu km thì thay nhớt lần đầu?"
@@ -32,6 +34,8 @@ faq:
 ## Thay nhớt xe máy bao nhiêu km theo khuyến cáo của hãng?
 
 Thay nhớt xe máy bao nhiêu km là theo mốc trong sách hướng dẫn của chính chiếc xe. **Với các xe Honda như Lead 125, Air Blade 125/160, mốc thay dầu động cơ lần đầu là khoảng {{sl.nhot-honda-lan-dau}}, sau đó cứ khoảng {{sl.nhot-honda-dinh-ky}} thay một lần.** Đi trên {{sl.nhot-honda-km-thang}}, hay chạy dưới mưa, đường bụi hoặc tốc độ cao thì nên thay sớm hơn mốc đó.
+
+![Thợ thay nhớt xe máy ở tiệm sửa xe](anh-4)
 
 Các mốc trong bài lấy từ sách hướng dẫn sử dụng do Honda Việt Nam đăng trên trang của hãng, tra ngày {{sl.nhot-honda-dinh-ky.ngay}}. Xe hãng khác có lịch riêng, nên bảng dưới đây là để hiểu cách tính, còn con số đúng cho xe của bạn vẫn là con số trong sổ bảo hành.
 

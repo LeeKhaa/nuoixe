@@ -15,6 +15,8 @@ anh:
     chu_thich: "Honda Vision bản bán ở châu Âu, kiểu dáng khác bản bán ở Việt Nam"
   - pexels: "944009"
     alt: "Phụ nữ đi xe tay ga màu cam trên phố Việt Nam"
+  - tim: "Vietnamese woman scooter"
+    alt: "Cô gái đi xe tay ga trên phố"
 summary: "Chọn xe máy cho nữ, đẹp thôi chưa đủ: xe quá nặng hay yên quá cao sẽ khiến bạn mệt mỗi lần dắt xe, chống chân giữa phố đông. Xem bảng so sánh bảy mẫu phổ biến theo cân nặng, chiều cao yên, giá và tiền xăng để chọn chiếc vừa với mình."
 faq:
   - q: "Xe máy nào nhẹ nhất cho nữ?"
@@ -29,6 +31,8 @@ faq:
 ## Xe máy cho nữ cần những tiêu chí gì?
 
 Chọn **xe máy cho nữ**, ba thứ quan trọng nhất là xe nhẹ để dắt và dựng chân chống, yên thấp để chống chân vững, và tiền mua cùng tiền xăng vừa túi. Theo số hãng công bố, [{{gear-125-hybrid.ten}}](/xe/gear-125-hybrid) có yên thấp nhất nhóm tay ga phổ biến ({{gear-125-hybrid.yen}}), [{{vision.ten}}](/xe/vision) nhẹ và ít tốn xăng, còn [{{janus-125.ten}}](/xe/janus-125) có giá dễ chịu nhất, từ {{janus-125.gia}}.
+
+![Cô gái đi xe tay ga trên phố](anh-4)
 
 Không có xe "dành riêng cho nữ", chỉ có xe hợp với vóc dáng và nhu cầu của bạn. Bốn tiêu chí nên xem theo thứ tự:
 

@@ -14,6 +14,8 @@ anh:
     alt: "Dãy xe máy nhiều màu đỗ sát nhau bên lề phố"
   - pixabay: "2709398"
     alt: "Đổ xăng vào bình xe tay ga"
+  - tim: "Hanoi motorbike parking"
+    alt: "Bãi giữ xe máy trên vỉa hè Hà Nội"
 summary: "Ở Hà Nội, tiền gửi xe có thể ngang tiền xăng mà nhiều người quên cộng vào ngân sách. Gửi xe máy ở Hà Nội mỗi tháng hết bao nhiêu, vé tháng hay vé lượt có lợi hơn? Xem bảng giá mới và vài mẹo bớt tiền trước khi trả vé tháng tới."
 faq:
   - q: "Giá gửi xe này áp dụng ở bãi chung cư, tòa văn phòng không?"
@@ -28,6 +30,8 @@ faq:
 ## Bảng giá gửi xe máy trên lòng đường, hè phố Hà Nội
 
 Gửi xe máy ở Hà Nội mỗi tháng hết bao nhiêu tùy nơi bạn gửi. Tại điểm trông giữ trên lòng đường, hè phố trong Vành đai I, vé tháng là **{{sl.gui-xe-thang-hn}}**, riêng các phố cần hạn chế xe ở khu lõi là **{{sl.gui-xe-thang-hn-loi}}**. Bãi trong chung cư, tòa văn phòng hay trung tâm thương mại có giá riêng.
+
+![Bãi giữ xe máy trên vỉa hè Hà Nội](anh-4)
 
 Giá theo quyết định về giá trông giữ xe của UBND TP Hà Nội, áp dụng từ 15/10/2026, tra ngày {{sl.gui-xe-thang-hn.ngay}} qua báo Pháp Luật và Tiền Phong.
 

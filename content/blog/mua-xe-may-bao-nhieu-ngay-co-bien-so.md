@@ -16,6 +16,8 @@ anh:
     chu_thich: "Biển số xe máy gắn ở đuôi xe; biển cấp ngay khi hồ sơ hợp lệ"
   - pexels: "10347152"
     alt: "Bìa hồ sơ và giấy tờ trên bàn làm việc"
+  - tim: "new motorbike Vietnam"
+    alt: "Xe máy mới trong cửa hàng chờ giao"
 summary: "Vừa nhận xe mới mà chưa có biển, chạy ra đường có bị phạt không? Mua xe máy bao nhiêu ngày có biển số, thời gian chờ thật ra không nằm ở khâu bạn nghĩ. Xem từng bước, giấy tờ cần mang và mẹo để có biển ngay trong một buổi."
 faq:
   - q: "Mua xe máy mới bao lâu thì có biển số?"
@@ -98,6 +100,8 @@ Muốn biết tổng tiền phải trả cho chiếc xe định mua, dùng [côn
 ## Xe máy mới chưa có biển số có được chạy không?
 
 Không nên chạy ra đường. Theo khoản 3 Điều 14 Nghị định 168/2024/NĐ-CP, điều khiển xe máy **không gắn biển số bị phạt 4 đến 6 triệu đồng và trừ 6 điểm bằng lái**. Xe mới chưa đăng ký cũng chưa có chứng nhận đăng ký xe, nên còn có thể bị phạt thêm lỗi không có giấy đăng ký (điểm a khoản 2 cùng điều, trừ thêm 2 điểm). Mức phạt cụ thể của lỗi này có ở trang [mức phạt lỗi xe máy](/muc-phat-xe-may).
+
+![Xe máy mới trong cửa hàng chờ giao](anh-4)
 
 Ngoại lệ là xe đã **đăng ký tạm thời**: trong thời hạn, tuyến đường và phạm vi ghi trên chứng nhận đăng ký tạm thời, xe được lưu thông mà không bị phạt. Ngoài trường hợp đó, xe mới nên được chở về hoặc đăng ký xong mới chạy.
 

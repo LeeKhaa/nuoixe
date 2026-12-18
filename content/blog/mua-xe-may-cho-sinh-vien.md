@@ -15,6 +15,8 @@ anh:
     alt: "Thanh niên đi xe tay ga trên phố"
   - pexels: "11292442"
     alt: "Hai người đội mũ bảo hiểm đi xe máy trên phố"
+  - tim: "Vietnam students motorbike"
+    alt: "Sinh viên đi xe máy trên đường phố"
 summary: "Mua xe máy cho sinh viên, giá xe chỉ là bước đầu. Tiền xăng, gửi xe, giấy tờ và cả khoản góp nếu mua trả góp mới quyết định ví tiền sinh viên có thở được hay không. Xem bảng so sánh và các khoản hay bị quên trước khi đi xem xe."
 faq:
   - q: "Sinh viên nên chọn mua xe số hay xe tay ga?"
@@ -44,6 +46,8 @@ Tùy vào nhu cầu sử dụng cốp chứa đồ hay ưu tiên độ bền b�
 | [{{vision.ten}}](/xe/vision) | {{vision.gia}} | {{vision.l100}} L/100 km | {{vision.xang30}} | {{vision.nuoi30}} |
 
 Dòng xe số như [Honda Wave Alpha 110](/xe/wave-alpha-110) hay [Yamaha Sirius FI](/xe/sirius-fi) có mức giá ban đầu rất vừa vặn với túi tiền sinh viên. Trong khi đó, nếu cần sàn để chân sạch sẽ khi trời mưa và cốp xe rộng để chứa laptop hay tài liệu học tập, các lựa chọn như [Honda Vision](/xe/vision) hoặc [Yamaha Janus 125](/xe/janus-125) lại đem lại sự tiện lợi vượt trội. Muốn xem kỹ mẫu ga nào ăn ít xăng nhất, đọc thêm bài [xe tay ga tiết kiệm xăng nhất](/blog/xe-tay-ga-tiet-kiem-xang-nhat); nữ sinh dáng nhỏ có thể xem [7 mẫu xe máy cho nữ nhẹ, yên thấp](/blog/xe-may-cho-nu), hoặc đặt hai mẫu cạnh nhau bằng công cụ [so sánh xe máy](/so-sanh-xe).
+
+![Sinh viên đi xe máy trên đường phố](anh-4)
 
 ## Ước tính chi phí nuôi xe hàng tháng của sinh viên
 

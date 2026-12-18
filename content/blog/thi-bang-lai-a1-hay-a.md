@@ -17,6 +17,8 @@ anh:
     chu_thich: "Chụp ở nước ngoài; xe côn tay Yamaha R15 có dung tích trên 125 cc nên phải có bằng A"
   - pexels: "41352630"
     alt: "Xe số đỗ bên công viên ở TP.HCM"
+  - tim: "Vietnam motorcycle 150cc"
+    alt: "Xe máy phân khối lớn đỗ trên phố"
 summary: "Thi nhầm hạng, bạn có thể bị phạt ngay khi chạy chiếc xe vừa mua. Thi bằng lái A1 hay A giờ khó chọn hơn, vì ranh giới đã đổi từ năm 2025 và nhiều mẫu xe ga quen thuộc nằm ở phía bên kia. Xem xe của bạn cần bằng gì trước khi đăng ký học."
 faq:
   - q: "Bằng A1 mới có chạy được Air Blade 160, SH160i không?"
@@ -33,6 +35,8 @@ faq:
 ## Bằng A1 và bằng A khác nhau thế nào?
 
 Thi bằng lái A1 hay A phụ thuộc vào xe bạn sẽ đi. **Bằng A1 lái được xe mô tô hai bánh đến 125 cc (xe điện đến 11 kW)**, đủ cho Vision, Lead 125, Vario 125, Wave hay Future. **Xe trên 125 cc như Air Blade 160, Vario 160, SH160i, NMAX, Exciter 155 phải có bằng A**, theo Điều 57 Luật Trật tự, an toàn giao thông đường bộ 2024 (hiệu lực từ 1/1/2025).
+
+![Xe máy phân khối lớn đỗ trên phố](anh-4)
 
 Người đã có bằng A1 cấp trước năm 2025 thì khác: bằng cũ **vẫn lái được xe dưới {{sl.gplx-a1-cu-cc}}**, không bắt buộc đổi.
 

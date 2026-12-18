@@ -16,6 +16,8 @@ anh:
     chu_thich: "Bảo dưỡng định kỳ giúp xe dễ đạt chuẩn khí thải (ảnh minh hoạ)"
   - pexels: "5803398"
     alt: "Ống xả và động cơ xe máy nhìn cận cảnh"
+  - tim: "Vietnam motorbike service"
+    alt: "Xe máy đang được kiểm tra trong trạm dịch vụ"
 summary: "Xe máy sắp phải đi kiểm định khí thải và ai cũng hỏi: kiểm định khí thải xe máy bao nhiêu tiền? Có điều đã chắc chắn, có điều vẫn chờ văn bản, và lịch của bạn tùy nơi đăng ký xe. Xem ngay để chuẩn bị đúng lúc, không mất tiền oan."
 faq:
   - q: "Kiểm định khí thải xe máy lần đầu có mất tiền không?"
@@ -71,6 +73,8 @@ Xe trên 5 năm tuổi và mọi lần kiểm định định kỳ thì **phải
 ## Kiểm định khí thải xe máy ở đâu?
 
 Theo Điều 14 Thông tư 30/2026/TT-BXD, chủ xe được **chọn bất kỳ cơ sở đăng kiểm nào trên cả nước**, nộp hồ sơ trực tuyến, trực tiếp hoặc qua bưu chính. Bạn không bị buộc phải kiểm ở tỉnh nơi đăng ký xe.
+
+![Xe máy đang được kiểm tra trong trạm dịch vụ](anh-4)
 
 Hai thành phố lớn đang chuẩn bị mạng lưới như sau:
 

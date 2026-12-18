@@ -16,6 +16,8 @@ anh:
     chu_thich: "Biển chữ nhật nền xanh chữ trắng thuộc nhóm biển chỉ dẫn: chỉ báo thông tin, không cấm hay bắt buộc"
   - pexels: "16901207"
     alt: "Người điều khiển giao thông đứng giữa ngã tư"
+  - tim: "Vietnam road sign"
+    alt: "Biển báo giao thông bên đường ở Việt Nam"
 summary: "Phần biển báo khiến nhiều người trượt bằng A1 dù đã học thuộc gần hết bộ đề. Mẹo học biển báo giao thông thi A1 nhanh hơn là nhìn hình và màu để đoán nhóm biển. Đọc bốn mẹo dưới đây cùng lộ trình ôn 5 buổi để vào phòng thi tự tin hơn."
 faq:
   - q: "Đề thi lý thuyết A1 có bao nhiêu câu biển báo?"
@@ -84,6 +86,8 @@ Biển phụ đặt dưới biển cấm bóp còi ghi khoảng cách là **chi�
 ## Mẹo 3: Học kỹ các cặp biển dễ nhầm
 
 Phần lớn câu sai ở phần biển báo đến từ vài cặp biển trông gần giống nhau. Học riêng từng cặp, đặt cạnh nhau, sẽ nhớ lâu hơn học lần lượt từng câu.
+
+![Biển báo giao thông bên đường ở Việt Nam](anh-4)
 
 | Cặp biển | Cách phân biệt nhanh |
 |---|---|

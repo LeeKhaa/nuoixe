@@ -29,6 +29,8 @@ anh:
     alt: "Màn hình cột bơm hiện giá mỗi lít và số lít"
   - pexels: "19927459"
     alt: "Dòng xe máy đi làm trên phố TP.HCM"
+  - tim: "Saigon traffic"
+    alt: "Dòng xe máy đi làm buổi sáng trên phố"
 ---
 ## Đi bao nhiêu km hết bao nhiêu tiền xăng? (bảng tra nhanh)
 
@@ -59,6 +61,8 @@ Bạn cần đúng 3 con số: quãng đường, mức ăn xăng của xe và gi
 ## Bước 1: Tính số km đi mỗi tháng
 
 Km mỗi tháng = km mỗi ngày (tính **cả đi và về**) × số ngày đi.
+
+![Dòng xe máy đi làm buổi sáng trên phố](anh-4)
 
 - Đi làm từ thứ Hai tới thứ Bảy thì lấy 26 ngày. Nghỉ cả thứ Bảy thì số ngày ít hơn, hãy đếm theo lịch làm việc thật của bạn.
 - Nhớ cộng quãng đi thêm: đưa đón con, đi chợ, về quê cuối tuần. Phần này hay bị quên và làm tiền xăng thực tế cao hơn dự tính.

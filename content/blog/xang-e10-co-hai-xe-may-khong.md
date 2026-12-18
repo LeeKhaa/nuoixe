@@ -16,6 +16,8 @@ anh:
     chu_thich: "Bộ chế hòa khí (bình xăng con) trên một xe máy đời cũ chụp ở Ấn Độ"
   - pexels: "12377481"
     alt: "Tay cầm vòi bơm xăng ở cột bơm"
+  - tim: "Petrolimex"
+    alt: "Cột bơm xăng ở cây xăng Việt Nam"
 summary: "Từ khi xăng E10 thay xăng E5 ở cây xăng, nhiều người lo xe hỏng máy, hao xăng. Vậy xăng E10 có hại xe máy không, hãng xe nói gì và xe nào thật sự nên cẩn thận? Xem ba bước tự kiểm xe của bạn và số tiền tốn thêm mỗi tháng."
 faq:
   - q: "Xăng E10 có làm hỏng động cơ xe máy không?"
@@ -36,6 +38,8 @@ Với **hầu hết xe máy đang chạy ở Việt Nam thì không**: Honda, Ya
 ## Xăng E10 là gì, khác xăng E5 ở đâu?
 
 Xăng E10 là xăng khoáng pha thêm cồn sinh học (ethanol). Theo giải đáp của Bộ Công Thương, tỷ lệ ethanol theo khối lượng trong xăng E10 là từ 8 đến 10%, còn xăng E5 pha ít ethanol hơn. Từ ngày 1/6/2026, theo Thông tư 50/2025/TT-BCT, xăng E10 được bán trên toàn quốc thay cho xăng khoáng; xăng E5 vẫn được bán song song đến hết năm 2030.
+
+![Cột bơm xăng ở cây xăng Việt Nam](anh-4)
 
 Các công cụ trên site tính tiền xăng theo giá xăng E10 của Petrolimex, hiện là **{{xang.gia}}/lít** ({{xang.ghi-chu}}). Xem các kỳ điều chỉnh ở trang [giá xăng hôm nay](/gia-xang).
 

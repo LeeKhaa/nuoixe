@@ -16,6 +16,8 @@ anh:
     chu_thich: "Tra phạt nguội trên điện thoại khi xe đã dừng hẳn"
   - pexels: "30546990"
     alt: "Camera giám sát gắn trên cột nhìn xuống làn xe"
+  - tim: "Vietnam traffic light motorbike"
+    alt: "Xe máy dừng chờ đèn đỏ ở ngã tư"
 summary: "Bị camera ghi lỗi mà không hề biết, tới lúc bán xe mới phát hiện còn \"nợ\" phạt. Phạt nguội xe máy tra ở đâu, xử lý thế nào? Xem cách tra biển số của bạn trong một phút và cách nhận ra tin nhắn phạt nguội giả đang lừa nhiều người."
 faq:
   - q: "Phạt nguội xe máy tra ở đâu chính xác nhất?"
@@ -32,6 +34,8 @@ faq:
 ## Phạt nguội xe máy là gì, căn cứ nào?
 
 Phạt nguội xe máy là khi camera ghi lại lỗi của bạn mà CSGT không dừng xe tại chỗ. **Tra cứu theo biển số trên trang của Cục Cảnh sát giao thông hoặc ứng dụng VNeTraffic**; công an gửi thông báo về chủ xe, và **quá {{sl.phat-nguoi-han-giai-quyet}} kể từ ngày gửi mà không đến giải quyết thì xe bị đưa vào trạng thái cảnh báo**. Khi đã có quyết định xử phạt, bạn nộp tiền trực tuyến trên Cổng Dịch vụ công quốc gia.
+
+![Xe máy dừng chờ đèn đỏ ở ngã tư](anh-4)
 
 Mức tiền phạt nguội giống hệt phạt tại chỗ, tính theo Nghị định 168/2024/NĐ-CP.
 

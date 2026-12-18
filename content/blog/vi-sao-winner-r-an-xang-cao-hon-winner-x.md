@@ -25,6 +25,8 @@ anh:
     alt: "Xe côn tay dáng thể thao vào cua trên đường đua"
   - pexels: "12737467"
     alt: "Màn hình đồng hồ điện tử của xe côn tay"
+  - tim: "Honda Winner"
+    alt: "Xe côn tay Honda Winner đỗ trên đường"
 ---
 ## Winner R ăn xăng bao nhiêu theo hãng công bố?
 
@@ -45,6 +47,8 @@ Thông số và giá từng xe có trên trang [Honda Winner R](/xe/winner-r) v�
 ## Vì sao số ăn xăng của Winner R cao hơn Winner X?
 
 Mức ăn xăng của {{winner-x.ten}} được công bố theo cách đo cũ. Với {{winner-r.ten}}, Honda Việt Nam công bố theo cách đo mới (UDC). Đổi cách đo thì con số đổi theo, dù chiếc xe chạy ngoài đường không khác nhiều.
+
+![Xe côn tay Honda Winner đỗ trên đường](anh-4)
 
 Honda cho biết mức tiêu thụ thực tế của xe mới không chênh nhiều so với đời trước.
 

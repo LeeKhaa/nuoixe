@@ -15,6 +15,8 @@ anh:
     alt: "Xe tay ga Honda Lead 125 đời 2021 màu đen yên nâu"
   - pixabay: "6950344"
     alt: "Dòng xe tay ga chạy trên phố Nha Trang"
+  - tim: "Vietnam scooter fuel"
+    alt: "Xe tay ga dừng đổ xăng ở cây xăng"
 summary: "Giá xăng lên xuống mỗi kỳ, chọn xe tay ga tiết kiệm xăng nhất là cách bớt tiền lâu dài. Mẫu nào đứng đầu theo số hãng công bố, mỗi tháng chênh bao nhiêu theo quãng đường bạn đi? Xem bảng so sánh và những điều cần lưu ý khi đọc số liệu."
 faq:
   - q: "Xe tay ga nào tiết kiệm xăng nhất hiện nay trong phân khúc phổ thông?"
@@ -25,6 +27,8 @@ faq:
 ## Bảng so sánh mức tiêu hao nhiên liệu giữa các dòng xe ga
 
 Nếu bạn đang tìm kiếm mẫu **xe tay ga tiết kiệm xăng nhất** để phục vụ việc đi làm, đi học hàng ngày, mức tiêu thụ nhiên liệu chắc chắn là yếu tố được đặt lên bàn cân đầu tiên. Hiện tại, [{{vision.ten}}](/xe/vision) đang dẫn đầu nhóm xe phổ thông với thông số công bố chỉ {{vision.l100}} lít/100 km, theo sát là [{{janus-125.ten}}](/xe/janus-125) với {{janus-125.l100}} lít/100 km. Việc nắm rõ tiền xăng từng mẫu xe sẽ giúp bạn dự toán chi phí nuôi xe chính xác trước khi xuống tiền mua xe.
+
+![Xe tay ga dừng đổ xăng ở cây xăng](anh-4)
 
 Mức tiêu hao xăng công bố là cơ sở tiêu chuẩn để người mua so sánh mức độ ăn xăng giữa các dòng xe trên cùng một điều kiện thử nghiệm. Dưới đây là bảng đối chiếu thông số và tiền xăng tạm tính với giá xăng {{xang.gia}}/lít:
 

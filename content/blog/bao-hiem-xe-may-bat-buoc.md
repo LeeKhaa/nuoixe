@@ -16,6 +16,8 @@ anh:
     chu_thich: "Khi bị kiểm tra, có thể xuất trình giấy chứng nhận bảo hiểm bản giấy hoặc bản điện tử"
   - pexels: "4226272"
     alt: "Người dùng điện thoại thanh toán qua máy quẹt thẻ"
+  - tim: "Vietnam police motorbike"
+    alt: "Cảnh sát giao thông kiểm tra người đi xe máy"
 summary: "Tin \"bỏ bảo hiểm xe máy bắt buộc từ 15/12\" lan khắp mạng khiến nhiều người định thôi không mua. Trước khi làm vậy, hãy xem văn bản nào thực sự bị bãi bỏ, giá đúng là bao nhiêu và lúc nào bảo hiểm từ chối trả tiền, vì hiểu sai một dòng là có thể vừa bị phạt vừa tự gánh tiền tai nạn."
 faq:
   - q: "Từ 15/12/2026 xe máy có còn phải mua bảo hiểm bắt buộc không?"
@@ -90,6 +92,8 @@ Hai trường hợp đầu cho thấy giấy chứng nhận bảo hiểm chỉ c
 ## Không có bảo hiểm xe máy bị phạt bao nhiêu?
 
 Theo **điểm b khoản 2 Điều 18 Nghị định 168/2024/NĐ-CP**, người điều khiển xe mô tô, xe gắn máy không có giấy chứng nhận bảo hiểm bắt buộc trách nhiệm dân sự còn hiệu lực bị phạt **{{sl.phat-khong-bh-tu}} đến {{sl.phat-khong-bh-den}}**.
+
+![Cảnh sát giao thông kiểm tra người đi xe máy](anh-4)
 
 So với phí: chỉ riêng mức phạt thấp nhất đã gấp hơn 3 lần tiền bảo hiểm cả năm ({{phi.bao-hiem}}). Chưa kể nếu gây tai nạn mà không có bảo hiểm, bạn phải tự chi trả toàn bộ thiệt hại cho người bị nạn.
 
