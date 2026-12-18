@@ -47,9 +47,9 @@ export function picture(img, { sizes, attrs = '' }) {
 }
 // Cột bài rộng tối đa 720px (màn ≥ 1100px), dưới đó gần full màn hình trừ lề 2 × 16px
 export const POST_SIZES = '(min-width: 1100px) 720px, calc(100vw - 32px)';
-// Dưới ảnh chỉ có chú thích; công tác giả/giấy phép gom về 1 dòng "Nguồn ảnh" cuối bài (photoCredits), vẫn đúng giấy phép CC
+// Dưới ảnh luôn có chú thích (chủ web 18/12): chu_thich nếu có, không thì dùng alt. Công tác giả/giấy phép gom về 1 dòng "Nguồn ảnh" cuối bài (photoCredits), vẫn đúng giấy phép CC
 export function figure(img, { hero = false } = {}) {
-  const cap = escAttr(img.caption);
+  const cap = escAttr(img.caption || img.alt);
   const load = hero ? 'fetchpriority="high"' : 'loading="lazy"';
   return `<figure class="post__fig${hero ? ' post__fig--hero' : ''}">${picture(img, { sizes: POST_SIZES, attrs: `${load} decoding="async"` })}${cap ? `<figcaption>${cap}</figcaption>` : ''}</figure>`;
 }
