@@ -42,11 +42,11 @@ Xe tay ga Honda đời mới có **đèn báo thay dầu** trên đồng hồ. S
 | Thay dầu truyền động cuối (nhớt láp, xe tay ga) | 2 năm một lần | lịch bảo dưỡng Honda Vision |
 | Đi nhiều | trên {{sl.nhot-honda-km-thang}} thì rút ngắn chu kỳ | CafeF tổng hợp khuyến cáo của Honda, 8/2026 |
 
-Mốc lần đầu ngắn hơn hẳn vì máy mới còn trong giai đoạn chạy rà, dầu nhanh bẩn hơn. Sau lần đó, chu kỳ dài ra và ổn định.
+Mốc lần đầu ngắn hơn vì xe mới đang trong giai đoạn chạy rà máy. Sau lần đó, các lần thay cách nhau đều theo mốc định kỳ.
 
 Đèn báo thay dầu **đếm theo quãng đường, không tự biết nhớt đã thay hay chưa**. Sau khi thay, phải cài lại đèn (nhờ thợ làm luôn); quên cài thì đèn vẫn sáng dù nhớt đã mới. Sách Air Blade cũng cho phép đặt khoảng cách báo ngắn hơn mốc mặc định, hợp với người đi nhiều trong điều kiện xấu.
 
-Xe Yamaha và các hãng khác công bố mốc riêng trong sổ bảo hành, có hãng đặt chu kỳ ngắn hơn Honda. Đừng lấy mốc của xe này áp cho xe khác.
+Xe Yamaha và các hãng khác công bố mốc riêng trong sổ bảo hành; theo tổng hợp của CafeF, Yamaha đặt chu kỳ ngắn hơn Honda. Đừng lấy mốc của xe này áp cho xe khác.
 
 ## Khi nào nên thay nhớt sớm hơn mốc km?
 
