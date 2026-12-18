@@ -1,5 +1,5 @@
 {
-  "hash": "92a55d18e1c9",
+  "hash": "7effb2e52749",
   "cover": "cover.jpg",
   "items": [
     {
@@ -28,13 +28,13 @@
         800,
         1200
       ],
-      "spec": "pexels:8266747",
+      "spec": "pexels:19708425",
       "nguon": "pexels",
-      "moTa": "Close-up of a gas pump display showing price per liter and total volume during a transaction.",
-      "credit": "Ảnh: Erik Mclean · Pexels",
-      "artist": "Erik Mclean",
+      "moTa": "Busy street scene with vehicles and pedestrians at a Petrolimex gas station under daylight.",
+      "credit": "Ảnh: Thái Nguyễn · Pexels",
+      "artist": "Thái Nguyễn",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/display-screen-of-a-gasoline-pump-8266747/"
+      "source": "https://www.pexels.com/photo/cars-and-people-walking-and-riding-motor-scooters-on-street-19708425/"
     },
     {
       "file": "3.jpg",
@@ -52,6 +52,23 @@
       "artist": "XT7 Core",
       "license": "Giấy phép Pexels",
       "source": "https://www.pexels.com/photo/scooters-and-cars-during-rush-hour-19927459/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:28515992",
+      "nguon": "pexels",
+      "moTa": "Motorbike traffic at an intersection in Ho Chi Minh City, Vietnam, showcasing urban life.",
+      "credit": "Ảnh: Luan Nguyen Luca · Pexels",
+      "artist": "Luan Nguyen Luca",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/busy-street-scene-in-ho-chi-minh-city-vietnam-28515992/"
     }
   ]
 }

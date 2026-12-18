@@ -1,5 +1,5 @@
 {
-  "hash": "2db549ec8c65",
+  "hash": "31735003acb9",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,13 +11,13 @@
         800,
         1200
       ],
-      "spec": "pexels:5594382",
+      "spec": "pexels:35022880",
       "nguon": "pexels",
-      "moTa": "A person refuels a scooter with gasoline using a red nozzle, outdoors on a sunny day.",
-      "credit": "Ảnh: cottonbro studio · Pexels",
-      "artist": "cottonbro studio",
+      "moTa": "Aerial view of a gas station with people fueling motorcycles at night.",
+      "credit": "Ảnh: Pham Huynh  Tuan Vy · Pexels",
+      "artist": "Pham Huynh  Tuan Vy",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/a-person-in-white-skirt-filling-up-a-motorcycle-with-gas-5594382/"
+      "source": "https://www.pexels.com/photo/nighttime-gas-station-with-motorcyclists-35022880/"
     },
     {
       "file": "2.jpg",
@@ -28,13 +28,13 @@
         800,
         1200
       ],
-      "spec": "ai:close-up of used engine oil draining from the drain bolt under a scooter engine into a black plastic pan, mechanic hand holding a wrench, small motorbike repair shop in Vietnam, daylight, plain unbranded objects:1",
-      "nguon": "ai",
-      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): close-up of used engine oil draining from the drain bolt under a scooter engine into a black plastic pan, mechanic hand holding a wrench, small motorbike repair shop in Vietnam, daylight, plain unbranded objects",
-      "credit": "Ảnh minh họa tạo bằng AI",
-      "artist": "AI",
-      "license": "Ảnh tạo bằng AI",
-      "source": ""
+      "spec": "pixabay:6789287",
+      "nguon": "pixabay",
+      "moTa": "vietnam, city, nightlife, urban, street, motorbikes, motorcycles",
+      "credit": "Ảnh: KevinLeung78 · Pixabay",
+      "artist": "KevinLeung78",
+      "license": "Giấy phép Pixabay",
+      "source": "https://pixabay.com/photos/vietnam-city-nightlife-urban-6789287/"
     },
     {
       "file": "3.jpg",
@@ -52,6 +52,23 @@
       "artist": "Hoài  Nam",
       "license": "Giấy phép Pexels",
       "source": "https://www.pexels.com/photo/a-row-of-motorcycles-parked-in-a-row-27457260/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:21930909",
+      "nguon": "pexels",
+      "moTa": "A bustling day at Saigon Petro gas station in urban Vietnam, showcasing city life.",
+      "credit": "Ảnh: Nguyễn Hoàng Văn · Pexels",
+      "artist": "Nguyễn Hoàng Văn",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/a-saigon-petro-gas-station-in-a-city-21930909/"
     }
   ]
 }

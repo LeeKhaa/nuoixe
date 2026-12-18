@@ -1,5 +1,5 @@
 {
-  "hash": "191c71462196",
+  "hash": "8ecb5e5365a8",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,13 +11,13 @@
         800,
         1200
       ],
-      "spec": "pexels:5356718",
+      "spec": "pexels:34022704",
       "nguon": "pexels",
-      "moTa": "A young woman in a blue sweater using a smartphone outdoors in the city.",
-      "credit": "Ảnh: Roberto Hund · Pexels",
-      "artist": "Roberto Hund",
+      "moTa": "",
+      "credit": "Ảnh: Pexels",
+      "artist": "Pexels",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/woman-in-blue-long-sleeve-shirt-holding-a-cellphone-5356718/"
+      "source": "https://www.pexels.com/photo/34022704/"
     },
     {
       "file": "2.jpg",
@@ -28,13 +28,13 @@
         800,
         1200
       ],
-      "spec": "pexels:27650723",
+      "spec": "pexels:37354091",
       "nguon": "pexels",
-      "moTa": "Aerial shot of a parking lot with traffic training markings in Londrina, Brazil.",
-      "credit": "Ảnh: Rodolfo Gaion · Pexels",
-      "artist": "Rodolfo Gaion",
+      "moTa": "",
+      "credit": "Ảnh: Pexels",
+      "artist": "Pexels",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/detran-londrina-pista-27650723/"
+      "source": "https://www.pexels.com/photo/37354091/"
     },
     {
       "file": "3.jpg",
@@ -45,13 +45,30 @@
         800,
         1200
       ],
-      "spec": "ai:young Vietnamese woman sitting on a parked scooter looking down at her smartphone, phone screen facing her and not visible, quiet street in Vietnam, morning light:1",
-      "nguon": "ai",
-      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): young Vietnamese woman sitting on a parked scooter looking down at her smartphone, phone screen facing her and not visible, quiet street in Vietnam, morning light",
-      "credit": "Ảnh minh họa tạo bằng AI",
-      "artist": "AI",
-      "license": "Ảnh tạo bằng AI",
-      "source": ""
+      "spec": "pexels:37578570",
+      "nguon": "pexels",
+      "moTa": "",
+      "credit": "Ảnh: Pexels",
+      "artist": "Pexels",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/37578570/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:34022739",
+      "nguon": "pexels",
+      "moTa": "",
+      "credit": "Ảnh: Pexels",
+      "artist": "Pexels",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/34022739/"
     }
   ]
 }

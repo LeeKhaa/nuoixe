@@ -1,5 +1,5 @@
 {
-  "hash": "03a1cf784811",
+  "hash": "4ec735298f4a",
   "cover": "cover.jpg",
   "items": [
     {
@@ -27,24 +27,13 @@
         800,
         1200
       ],
-      "commons": "File:Mekanik motor - motorcycle mechanic.jpg",
-      "query": "motorcycle mechanic",
-      "chon": 1,
-      "ungVien": [
-        "File:Mekanik motor - motorcycle mechanic.jpg",
-        "File:Mechanic fixing suspension problems.jpg",
-        "File:Mechanic at work 2.jpg",
-        "File:Local mechanic workshop in Epe Nigeria.jpg",
-        "File:2015-05-01 a mechanic riding motorcycle on street in Tainan.jpg",
-        "File:Mechanic with gadget.jpg",
-        "File:US Army 52574 Spc. Robert J. Algee, a mechanic from Senatobia, Miss., checks for leaks and other deficiencies during a quality assurance and quality check of an MRAP Sept. 30. Algee serves with B Company, 2nd Batt.jpg",
-        "File:Local Mechanic Repairing a Motorcycle Rubber with Traditional Fire.jpg"
-      ],
-      "moTa": "This is an image of a motorcycle mechanic doing his works in the workshop. It is a free photo for anyone can take it, visit my website Cakap Pomen Motor",
-      "credit": "Ảnh: madmalaysia · CC BY-SA 4.0 · Wikimedia Commons",
-      "artist": "madmalaysia",
-      "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Mekanik_motor_-_motorcycle_mechanic.jpg"
+      "spec": "pexels:41067372",
+      "nguon": "pexels",
+      "moTa": "Candid street scene of a mechanic working on a motorcycle in Vietnam city street.",
+      "credit": "Ảnh: ORKUN SATICI · Pexels",
+      "artist": "ORKUN SATICI",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/motorcycle-repairs-on-vietnamese-street-41067372/"
     },
     {
       "file": "3.jpg",
@@ -55,13 +44,30 @@
         800,
         1200
       ],
-      "spec": "pexels:5803398",
+      "spec": "pexels:12741630",
       "nguon": "pexels",
-      "moTa": "Detailed close-up of a dirt bike's exhaust and engine, showcasing metallic components and design.",
-      "credit": "Ảnh: cottonbro studio · Pexels",
-      "artist": "cottonbro studio",
+      "moTa": "Mechanics wearing uniforms work on motorcycles inside a Honda service center.",
+      "credit": "Ảnh: Quang Nguyen Vinh · Pexels",
+      "artist": "Quang Nguyen Vinh",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/close-up-photo-of-an-exhaust-pipe-of-a-motorbike-5803398/"
+      "source": "https://www.pexels.com/photo/honda-mechanics-at-work-12741630/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:27349702",
+      "nguon": "pexels",
+      "moTa": "A traffic officer wearing a uniform and mask managing vehicles on a busy urban street.",
+      "credit": "Ảnh: Nguyễn Đại Phát · Pexels",
+      "artist": "Nguyễn Đại Phát",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/a-man-in-uniform-standing-on-the-side-of-the-road-27349702/"
     }
   ]
 }
