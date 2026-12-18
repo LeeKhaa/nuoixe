@@ -202,34 +202,35 @@ test('ảnh: tải lên ghi bài + anh.json + JPEG + WebP trong 1 commit; xoá �
   const slug = 'xe-may-cho-nu';
   const old = fileText(`content/blog/${slug}.md`);
   const n0 = parseYaml(splitPost(old).front).anh.length;
-  const r = await call('image', { method: 'POST', body: { slug, alt: 'Xe tay ga dựng trước cửa nhà phố', chu_thich: 'Ảnh minh hoạ', credit: 'Ảnh: Cẩm Nang Xe Việt', image: { jpg: JPG, webp: { 480: WEBP, 800: 'khong-phai-webp' } } } });
+
+  // Bài đã đủ 4 ảnh (tối đa): xoá ảnh 2 trước, dòng ![…](anh-2) mất, ảnh sau lùi số
+  const r0 = await call('image/remove', { method: 'POST', body: { slug, n: 2, sha: await gitSha(old) } });
+  assert.equal(r0.status, 200, JSON.stringify(r0.data));
+  const md0 = fileText(`content/blog/${slug}.md`);
+  assert.equal(parseYaml(splitPost(md0).front).anh.length, n0 - 1);
+  assert.equal(splitPost(md0).body, dropImageRef(splitPost(old).body, 2));
+  assert.equal(JSON.parse(fileText(`public/img/blog/${slug}/anh.json`)).items.length, n0 - 1);
+  assert.equal((await call('image/remove', { method: 'POST', body: { slug, n: 1, sha: 'cu' } })).status, 409);
+
+  // Tải ảnh mới vào chỗ trống
+  const r = await call('image', { method: 'POST', body: { slug, alt: 'Xe tay ga dựng trước cửa nhà phố', chu_thich: 'Xe tay ga trước nhà', credit: 'Ảnh: Cẩm Nang Xe Việt', image: { jpg: JPG, webp: { 480: WEBP, 800: 'khong-phai-webp' } } } });
   assert.equal(r.status, 200, JSON.stringify(r.data));
   const md = fileText(`content/blog/${slug}.md`);
   assert.equal(r.data.sha, await gitSha(md), 'sha trả về đúng sha git của bài');
   const front = parseYaml(splitPost(md).front);
-  const entry = front.anh[n0];
+  const entry = front.anh[n0 - 1];
   assert.match(entry.tai_len, /^tai-[0-9a-f]{8}\.jpg$/);
-  assert.equal(splitPost(md).body, splitPost(old).body, 'nội dung bài giữ nguyên');
+  assert.equal(splitPost(md).body, splitPost(md0).body, 'nội dung bài giữ nguyên');
   const man = JSON.parse(fileText(`public/img/blog/${slug}/anh.json`));
-  const item = man.items[n0];
+  const item = man.items[n0 - 1];
   assert.deepEqual({ file: item.file, w: item.width, webp: item.webp, tai: item.tai_len }, { file: entry.tai_len, w: 1200, webp: [480], tai: true });
   assert.ok(fileText(`public/img/blog/${slug}/${item.file}`) !== null);
   assert.ok(treeOf('main').has(`public/img/blog/${slug}/${item.file.replace('.jpg', '-480.webp')}`));
   assert.ok(!treeOf('main').has(`public/img/blog/${slug}/${item.file.replace('.jpg', '-800.webp')}`));
   assert.deepEqual(checkImages(front, splitPost(md).body).filter((e) => /tai_len|commons/.test(e)), []);
   assert.deepEqual(analyse(md, slug, { ...M, images: { ...M.images, [slug]: man } }, { strict: true }).errors, []);
-
-  // Xoá ảnh 2: dòng ![…](anh-2) mất, ảnh sau lùi số
-  const r2 = await call('image/remove', { method: 'POST', body: { slug, n: 2, sha: r.data.sha } });
-  assert.equal(r2.status, 200, JSON.stringify(r2.data));
-  const md2 = fileText(`content/blog/${slug}.md`);
-  assert.equal(parseYaml(splitPost(md2).front).anh.length, n0);
-  assert.equal(splitPost(md2).body, dropImageRef(splitPost(old).body, 2));
-  const man2 = JSON.parse(fileText(`public/img/blog/${slug}/anh.json`));
-  assert.equal(man2.items.length, n0);
-  assert.equal(man2.items[n0 - 1].file, item.file);
-  assert.ok(!treeOf('main').has(`public/img/blog/${slug}/2.jpg`));
-  assert.equal((await call('image/remove', { method: 'POST', body: { slug, n: 1, sha: 'cu' } })).status, 409);
+  // Đủ 4 ảnh thì không cho tải thêm
+  assert.equal((await call('image', { method: 'POST', body: { slug, alt: 'Xe tay ga dựng trước cửa nhà phố', credit: 'Ảnh: Cẩm Nang Xe Việt', image: { jpg: JPG } } })).status, 422);
 });
 
 test('ảnh: bài ghi ảnh mà chưa có tệp (Wikimedia chưa tải) thì không cho thêm', async () => {
