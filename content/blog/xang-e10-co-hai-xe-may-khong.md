@@ -12,11 +12,11 @@ anh:
     alt: "Cây xăng Saigon Petro với các cột bơm bên đường"
     chu_thich: "Một cây xăng ở Việt Nam"
   - pexels: "6468231"
-    alt: "Xe Honda Cub đời cũ dựng sát bức tường ở Hà Nội"
+    alt: "Xe Honda Cub đời cũ, cần xem có hợp xăng E10 không"
   - pexels: "41276446"
-    alt: "Cây xăng nổi trên sông với các cột bơm xăng"
+    alt: "Cây xăng nổi trên sông, đổ E10 có hao xăng hơn không"
   - pexels: "33046834"
-    alt: "Cây xăng Petrolimex sáng đèn về đêm"
+    alt: "Cây xăng Petrolimex về đêm, nơi bán xăng E10 và E5"
 summary: "Từ khi xăng E10 thay xăng E5 ở cây xăng, nhiều người lo xe hỏng máy, hao xăng. Vậy xăng E10 có hại xe máy không, hãng xe nói gì và xe nào thật sự nên cẩn thận? Xem ba bước tự kiểm xe của bạn và số tiền tốn thêm mỗi tháng."
 faq:
   - q: "Xăng E10 có làm hỏng động cơ xe máy không?"
@@ -38,7 +38,7 @@ Với **hầu hết xe máy đang chạy ở Việt Nam thì không**: Honda, Ya
 
 Xăng E10 là xăng khoáng pha thêm cồn sinh học (ethanol). Theo giải đáp của Bộ Công Thương, tỷ lệ ethanol theo khối lượng trong xăng E10 là từ 8 đến 10%, còn xăng E5 pha ít ethanol hơn. Từ ngày 1/6/2026, theo Thông tư 50/2025/TT-BCT, xăng E10 được bán trên toàn quốc thay cho xăng khoáng; xăng E5 vẫn được bán song song đến hết năm 2030.
 
-![Cây xăng Petrolimex sáng đèn về đêm](anh-4)
+![Cây xăng Petrolimex về đêm, nơi bán xăng E10 và E5](anh-4)
 
 Các công cụ trên site tính tiền xăng theo giá xăng E10 của Petrolimex, hiện là **{{xang.gia}}/lít** ({{xang.ghi-chu}}). Xem các kỳ điều chỉnh ở trang [giá xăng hôm nay](/gia-xang).
 
@@ -63,7 +63,7 @@ Với Suzuki, danh sách xe chưa được xác nhận là theo trang của hãn
 
 Như vậy, các xe phổ biến nhất trên site như [{{vision.ten}}](/xe/vision), [{{wave-alpha-110.ten}}](/xe/wave-alpha-110) hay các xe Yamaha phun xăng điện tử đều thuộc nhóm dùng được E10.
 
-![Xe Honda Cub đời cũ dựng sát bức tường ở Hà Nội](anh-2)
+![Xe Honda Cub đời cũ, cần xem có hợp xăng E10 không](anh-2)
 
 ## Cách tự kiểm xe của bạn trong 3 bước
 
@@ -90,7 +90,7 @@ Bộ Công Thương cũng nhắc: đừng tự mua cồn pha vào xăng ở nhà
 
 Theo giải đáp của Bộ Công Thương, mức tiêu hao của xăng E10 có thể **nhiều hơn xăng khoáng cùng loại khoảng 2 đến 3%**, và cũng có thử nghiệm cho thấy xe đi được xa hơn khi dùng E10. Nói cách khác, chênh lệch nhỏ và không phải xe nào cũng hao hơn.
 
-![Cây xăng nổi trên sông với các cột bơm xăng](anh-3)
+![Cây xăng nổi trên sông, đổ E10 có hao xăng hơn không](anh-3)
 
 Để dễ hình dung, đây là tiền xăng mỗi tháng của hai xe phổ biến khi đi 30 km/ngày, 26 ngày/tháng, theo mức ăn xăng hãng công bố và giá {{xang.gia}}/lít:
 

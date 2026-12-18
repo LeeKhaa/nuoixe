@@ -9,14 +9,13 @@ tool: /gia-xang
 cars: [vision, wave-alpha-110, air-blade-125, sirius]
 anh:
   - pexels: "33046834"
-    alt: "Cây xăng Petrolimex sáng đèn, xe máy vào đổ xăng"
+    alt: "Xe máy vào cây xăng Petrolimex đổ đầy bình"
   - pexels: "37773433"
-    alt: "Đồng hồ xe số Yamaha có kim báo xăng và vạch đỏ"
-    chu_thich: "Kim báo xăng chạm vạch đỏ là lúc nên ghé cây xăng"
+    alt: "Đồng hồ xe số Yamaha có vạch đỏ báo sắp hết xăng"
   - pexels: "32381153"
-    alt: "Dãy xe tay ga đỗ trước một quán cà phê"
+    alt: "Dãy xe tay ga, mỗi mẫu có dung tích bình xăng khác nhau"
   - pexels: "32644933"
-    alt: "Xe số màu đen đỗ bên đường vắng"
+    alt: "Xe số màu đen bên đường, xem dung tích bình xăng xe số"
 summary: "Đổ đầy bình hết bao nhiêu tiền, chạy được bao xa, kim chạm vạch đỏ thì còn bao nhiêu xăng? Bảng dung tích bình xăng xe máy dưới đây gom đủ hơn 30 mẫu Honda, Yamaha theo sách hướng dẫn của hãng, để bạn không còn phải đoán."
 faq:
   - q: "Bình xăng xe Vision bao nhiêu lít, đổ đầy hết bao nhiêu tiền?"
@@ -65,7 +64,7 @@ Giá xăng đổi theo kỳ điều chỉnh, các số tiền trong bài tự c�
 
 Trong nhóm tay ga, **Lead và SH160i** có bình lớn nhất của Honda, còn **Air Blade** chỉ có {{air-blade-125.binh}} lít dù là xe 125 đến 160 phân khối. Bình nhỏ không có nghĩa là xe tốn xăng hơn, chỉ là bạn phải ghé cây xăng thường hơn.
 
-![Dãy xe tay ga đỗ trước một quán cà phê](anh-3)
+![Dãy xe tay ga, mỗi mẫu có dung tích bình xăng khác nhau](anh-3)
 
 ## Dung tích bình xăng xe số
 
@@ -84,7 +83,7 @@ Trong nhóm tay ga, **Lead và SH160i** có bình lớn nhất của Honda, còn
 
 Xe số có bình nhỏ nhất, nhưng nhìn chung cũng ăn ít xăng nhất (cột km/lít cao), nên quãng đường của một bình đầy không thua xe tay ga nhiều như chênh lệch dung tích.
 
-![Xe số màu đen đỗ bên đường vắng](anh-4)
+![Xe số màu đen bên đường, xem dung tích bình xăng xe số](anh-4)
 
 ## Dung tích bình xăng xe côn tay
 
@@ -129,7 +128,7 @@ Sách hướng dẫn sử dụng của Honda Việt Nam ghi rõ lượng xăng c
 
 Số tra trong sách hướng dẫn sử dụng đăng trên trang Honda Việt Nam, ngày {{sl.du-tru-vision.ngay}}. Yamaha chưa có số tương tự trong nguồn đã tra nên không đưa vào bảng.
 
-![Đồng hồ xe số Yamaha có kim báo xăng và vạch đỏ](anh-2)
+![Đồng hồ xe số Yamaha có vạch đỏ báo sắp hết xăng](anh-2)
 
 Điểm đáng chú ý là **Air Blade**: khi vạch E bắt đầu nhấp nháy, bình chỉ còn chưa tới một lít, ít hơn Lead ở cùng mốc báo. Nếu bạn đi Air Blade và thấy vạch E nhấp nháy, nên ghé cây xăng gần nhất thay vì cố đi tiếp.
 

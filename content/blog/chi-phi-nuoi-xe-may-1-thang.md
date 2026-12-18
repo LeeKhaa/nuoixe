@@ -9,13 +9,13 @@ tool: /chi-phi-nuoi-xe
 cars: [vision, wave-alpha-110, air-blade-160]
 anh:
   - pexels: "35022880"
-    alt: "Người dân đổ xăng cho xe máy ở cây xăng buổi tối"
+    alt: "Đổ xăng xe máy, khoản chi đều đặn khi nuôi xe"
   - pixabay: "6789287"
-    alt: "Thợ sửa xe máy làm việc ban đêm bên vỉa hè"
+    alt: "Thợ vỉa hè thay nhớt, bảo dưỡng xe máy cho khách"
   - pexels: "27457260"
-    alt: "Bãi gửi xe máy có mái che trong thành phố"
+    alt: "Bãi gửi xe máy có mái che, tiền gửi tính theo tháng"
   - pexels: "21930909"
-    alt: "Cây xăng Saigon Petro bên con phố đông người"
+    alt: "Cây xăng Saigon Petro, tiền xăng là khoản nuôi xe lớn nhất"
 summary: "Tiền xăng chỉ là phần bạn nhìn thấy. Chi phí nuôi xe máy 1 tháng còn có gửi xe, thay nhớt, bảo hiểm, cộng dồn có khi ngang một khoản góp nhỏ. Xem bảng tách từng khoản dưới đây để biết chiếc xe của bạn thật sự \"ăn\" bao nhiêu và khoản nào cắt được ngay."
 faq:
   - q: "Nuôi xe máy 1 tháng tốn bao nhiêu là bình thường?"
@@ -63,13 +63,13 @@ Bảng dưới tính với giá xăng {{xang.gia}}/lít ({{xang.ghi-chu}}), 26 n
 
 Số hãng công bố đo trong điều kiện chuẩn. Đi phố đông, chở nặng, lốp non hơi thì thực tế tốn hơn. Giá xăng cũng đổi theo kỳ điều chỉnh, nên con số trên tự cập nhật theo giá mới nhất (xem [giá xăng hôm nay](/gia-xang) và lịch sử điều chỉnh). Muốn hiểu kỹ cách tính, xem bài [cách tính tiền xăng đi làm mỗi tháng](/blog/cach-tinh-tien-xang-di-lam).
 
-![Cây xăng Saigon Petro bên con phố đông người](anh-4)
+![Cây xăng Saigon Petro, tiền xăng là khoản nuôi xe lớn nhất](anh-4)
 
 ## Tiền gửi xe: phụ thuộc nơi bạn sống
 
 Đây là khoản chênh lệch nhiều nhất giữa người này với người khác. Có người không mất đồng nào vì nhà có chỗ để, chỗ làm có bãi miễn phí. Có người phải gửi cả ở nhà lẫn chỗ làm.
 
-![Bãi gửi xe máy có mái che trong thành phố](anh-3)
+![Bãi gửi xe máy có mái che, tiền gửi tính theo tháng](anh-3)
 
 Lấy Hà Nội làm ví dụ, theo quyết định của UBND thành phố có hiệu lực từ 15/10/2026, tại các điểm trông giữ trên lòng đường, hè phố do thành phố đầu tư:
 
@@ -87,7 +87,7 @@ Bảo hiểm tự nguyện (vật chất xe, người ngồi trên xe) là tùy 
 
 ## Thay nhớt và bảo dưỡng
 
-![Thợ sửa xe máy làm việc ban đêm bên vỉa hè](anh-2)
+![Thợ vỉa hè thay nhớt, bảo dưỡng xe máy cho khách](anh-2)
 
 Nhớt thay theo số km, nên quy ra tháng như sau:
 

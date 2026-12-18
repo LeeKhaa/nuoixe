@@ -9,13 +9,14 @@ tool: /tra-gop-xe-may
 cars: [air-blade-160, vision]
 anh:
   - pexels: "33267442"
-    alt: "Dãy xe tay ga mới nhiều màu xếp hàng ngoài trời"
-  - pexels: "17594222"
-    alt: "Người đạp xe bán hàng rong đi qua ngân hàng MSB"
+    alt: "Dãy xe tay ga mới bày bán, mua trả góp tính lãi suất"
+  - ai: "Vietnamese customer and a bank loan officer discussing a motorbike loan across a desk with papers and a calculator in a bright office"
+    alt: "Khách và nhân viên tín dụng bàn khoản vay mua xe máy"
+    seed: 1
   - pexels: "28319203"
-    alt: "Tòa nhà ngân hàng Vietcombank bên bờ kênh"
+    alt: "Ngân hàng Vietcombank bên kênh, so gói vay trước khi ký"
   - pexels: "37169034"
-    alt: "Phòng giao dịch ngân hàng HDBank trên phố"
+    alt: "Phòng giao dịch HDBank, nơi so lãi với công ty tài chính"
 summary: "Lãi suất mua xe máy trả góp ghi trên tờ rơi chỉ là một nửa câu chuyện. Cách tính lãi, phí bảo hiểm khoản vay và phí thu hộ mới quyết định bạn thật sự trả bao nhiêu. Xem cách quy đổi ra lãi thật để so hai gói vay trong vài phút."
 faq:
   - q: "Lãi suất mua xe máy trả góp hiện nay bao nhiêu một tháng?"
@@ -51,7 +52,7 @@ Hai điểm cần nhớ từ bảng này:
 
 Các con số này là mức công bố, có thể đổi theo từng thời kỳ. Trước khi ký, hãy hỏi nhân viên mức lãi áp cho đúng hồ sơ của bạn và xem lại trên hợp đồng.
 
-![Phòng giao dịch ngân hàng HDBank trên phố](anh-4)
+![Phòng giao dịch HDBank, nơi so lãi với công ty tài chính](anh-4)
 
 
 ## Lãi phẳng và lãi giảm dần: vì sao cùng con số mà tiền lãi khác xa?
@@ -86,7 +87,7 @@ Lãi suất chỉ là một phần. Các khoản sau đây không gọi là "lã
 - **Phạt trễ hạn.** Theo trang hỏi đáp của Home Credit, phần gốc quá hạn chịu lãi bằng **{{sl.hc-phat-goc-qua-han}} lãi suất trong hạn**, phần lãi quá hạn chịu 10%. Trễ vài kỳ là tiền phạt cộng dồn nhanh.
 - **Giá xe khi mua trả góp.** Nếu cửa hàng báo giá trả góp cao hơn giá trả thẳng, phần chênh đó cũng là chi phí vay.
 
-![Người đạp xe bán hàng rong đi qua ngân hàng MSB](anh-2)
+![Khách và nhân viên tín dụng bàn khoản vay mua xe máy](anh-2)
 
 Gói "0%" có kèm bảo hiểm và phí thu hộ vẫn có lãi suất thật lớn hơn 0. Ví dụ cụ thể trong bài [trả góp 0% có thật không](/blog/tra-gop-0-phan-tram-co-that-khong): gói 0% kèm bảo hiểm khoản vay và phí thu hộ quy ra khoảng **{{0.lai-that-nam}}/năm**.
 
@@ -114,7 +115,7 @@ Khi cửa hàng đưa ra hai, ba gói, đừng so con số phần trăm in to tr
 
 Nếu tổng tiền trả góp làm bạn phải cắt bớt chi tiêu thiết yếu, cân nhắc chọn xe rẻ hơn như [Honda Vision](/xe/vision) thay vì vay dài. Tiền góp xe cũng nên tính chung với tiền xăng, bảo hiểm, bảo dưỡng hàng tháng trong [cẩm nang mua xe trả góp](/mua-xe-tra-gop).
 
-![Tòa nhà ngân hàng Vietcombank bên bờ kênh](anh-3)
+![Ngân hàng Vietcombank bên kênh, so gói vay trước khi ký](anh-3)
 
 ## Nên làm gì tiếp?
 

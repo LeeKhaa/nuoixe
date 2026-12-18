@@ -11,11 +11,11 @@ anh:
   - pexels: "9153151"
     alt: "Xe côn tay đỗ ở ngã tư vắng tại Phan Thiết"
   - pexels: "37773389"
-    alt: "Đầu xe côn tay Yamaha Exciter màu vàng"
+    alt: "Đầu xe côn tay Yamaha Exciter màu vàng, mẫu đang bán"
   - pexels: "39256444"
-    alt: "Hai tay người lái đặt trên tay lái xe côn tay"
+    alt: "Hai tay trên tay lái côn tay, ôm côn nhẹ cho đỡ xăng"
   - pexels: "3716667"
-    alt: "Xe tay ga, xe số và xe côn tay chạy trên phố TP.HCM"
+    alt: "Xe tay ga, xe số và côn tay chạy cùng phố TP.HCM"
 summary: "Mê côn tay nhưng ngại tiền xăng? Xe côn tay nào tiết kiệm xăng nhất có thể làm bạn bất ngờ, và khoảng chênh tiền xăng giữa các xe nhỏ hơn nhiều so với chênh giá mua. Xem bảng xếp hạng và cách chạy côn tay đỡ tốn xăng."
 faq:
   - q: "Xe côn tay nào tiết kiệm xăng nhất hiện nay?"
@@ -46,7 +46,7 @@ Số liệu là mức tiêu thụ nhiên liệu hãng công bố (Honda Việt N
 
 Yamaha Exciter 150 (giá đề xuất từ {{sl.exciter150-gia}}) vẫn được bán; Yamaha công bố Exciter 150 ăn xăng ít hơn Exciter 155 một chút (chỉ chênh ở chữ số thập phân thứ hai), nên hai xe gần như ngang nhau. Suzuki Raider và Satria là hai xe côn tay quen thuộc khác, nhưng trang sản phẩm của Suzuki Việt Nam không ghi mức tiêu thụ nhiên liệu, nên bài không xếp hạng hai xe này thay vì đoán số.
 
-![Đầu xe côn tay Yamaha Exciter màu vàng](anh-2)
+![Đầu xe côn tay Yamaha Exciter màu vàng, mẫu đang bán](anh-2)
 
 ## Vì sao MT-15 ăn ít xăng hơn R15 dù cùng máy?
 
@@ -94,7 +94,7 @@ Nhiều người nghĩ xe côn tay luôn "uống xăng". Số hãng công bố c
 
 {{exciter-155-vva.ten}} ăn xăng ngang một chiếc tay ga 125 cc như {{air-blade-125.ten}}, dù máy lớn hơn. Xe số vẫn là nhóm tiết kiệm nhất. Nếu tiền xăng là ưu tiên số một, xem thêm bài [xe tay ga tiết kiệm xăng nhất](/blog/xe-tay-ga-tiet-kiem-xang-nhat) và [cẩm nang chọn xe máy](/chon-xe-may) để so cả ba kiểu xe.
 
-![Xe tay ga, xe số và xe côn tay chạy trên phố TP.HCM](anh-4)
+![Xe tay ga, xe số và côn tay chạy cùng phố TP.HCM](anh-4)
 
 ## Cách chạy xe côn tay đỡ tốn xăng
 
@@ -108,7 +108,7 @@ Số hãng công bố đo trên máy theo kịch bản cố định; chạy ngo�
 
 Muốn biết xe mình ăn xăng thật bao nhiêu, đổ đầy bình, ghi số km, chạy đến lần đổ đầy tiếp theo rồi lấy số lít chia quãng đường. Làm hai, ba lần sẽ ra con số đáng tin hơn số trên giấy.
 
-![Hai tay người lái đặt trên tay lái xe côn tay](anh-3)
+![Hai tay trên tay lái côn tay, ôm côn nhẹ cho đỡ xăng](anh-3)
 
 ## Nên chọn xe côn tay nào nếu muốn tiết kiệm?
 

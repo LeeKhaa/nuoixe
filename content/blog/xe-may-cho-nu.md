@@ -9,13 +9,13 @@ tool: /so-sanh-xe
 cars: [vision, gear-125-hybrid, janus-125, latte, lead-125, sh-mode-125, wave-alpha-110]
 anh:
   - commons: "File:Woman on motor-scooter in Vietnam.jpg"
-    alt: "Cô gái đi xe tay ga cổ màu vàng trên đường phố Việt Nam"
+    alt: "Cô gái đi xe tay ga cổ màu vàng trên phố Việt Nam"
   - pexels: "18703299"
-    alt: "Cô gái chạy xe tay ga màu cam trên phố"
+    alt: "Cô gái chạy xe tay ga màu cam, chọn xe theo nhu cầu"
   - pexels: "944009"
-    alt: "Phụ nữ đi xe tay ga màu cam trên phố Việt Nam"
+    alt: "Phụ nữ đi xe tay ga trên phố, thử xe trước khi mua"
   - pexels: "12174384"
-    alt: "Cô gái mặc áo dài đi xe máy trên đường"
+    alt: "Cô gái áo dài đi xe máy, cần xe yên thấp, dễ dắt"
 summary: "Chọn xe máy cho nữ, đẹp thôi chưa đủ: xe quá nặng hay yên quá cao sẽ khiến bạn mệt mỗi lần dắt xe, chống chân giữa phố đông. Xem bảng so sánh bảy mẫu phổ biến theo cân nặng, chiều cao yên, giá và tiền xăng để chọn chiếc vừa với mình."
 faq:
   - q: "Xe máy nào nhẹ nhất cho nữ?"
@@ -31,7 +31,7 @@ faq:
 
 Chọn **xe máy cho nữ**, ba thứ quan trọng nhất là xe nhẹ để dắt và dựng chân chống, yên thấp để chống chân vững, và tiền mua cùng tiền xăng vừa túi. Theo số hãng công bố, [{{gear-125-hybrid.ten}}](/xe/gear-125-hybrid) có yên thấp nhất nhóm tay ga phổ biến ({{gear-125-hybrid.yen}}), [{{vision.ten}}](/xe/vision) nhẹ và ít tốn xăng, còn [{{janus-125.ten}}](/xe/janus-125) có giá dễ chịu nhất, từ {{janus-125.gia}}.
 
-![Cô gái mặc áo dài đi xe máy trên đường](anh-4)
+![Cô gái áo dài đi xe máy, cần xe yên thấp, dễ dắt](anh-4)
 
 Không có xe "dành riêng cho nữ", chỉ có xe hợp với vóc dáng và nhu cầu của bạn. Bốn tiêu chí nên xem theo thứ tự:
 
@@ -66,7 +66,7 @@ Giá đề xuất chưa gồm lệ phí trước bạ, biển số và bảo hi�
 
 [{{vision.ten}}](/xe/vision) nặng **{{vision.kg}}**, yên {{vision.yen}}, ăn {{vision.l100}} lít/100 km. Bình xăng {{vision.binh}} lít, đổ đầy hết khoảng {{vision.day-binh}}. Vision là mẫu tay ga quen thuộc, dễ tìm phụ tùng và tiệm sửa, bán lại cũng dễ.
 
-![Cô gái chạy xe tay ga màu cam trên phố](anh-2)
+![Cô gái chạy xe tay ga màu cam, chọn xe theo nhu cầu](anh-2)
 
 ### Ngân sách thấp nhất cho xe tay ga: Yamaha Janus
 
@@ -103,7 +103,7 @@ Nhiều bạn sinh viên, người mới đi làm chọn trả góp. Với trả
 - **Mở cốp thử mũ của bạn**: mũ bảo hiểm cả đầu có thể không vừa cốp nhỏ.
 - **Nhớ số tham khảo**: số hãng công bố đo trong điều kiện chuẩn, tiền xăng thực tế còn tùy cách đi và giá xăng từng kỳ.
 
-![Phụ nữ đi xe tay ga màu cam trên phố Việt Nam](anh-3)
+![Phụ nữ đi xe tay ga trên phố, thử xe trước khi mua](anh-3)
 
 ## Nên làm gì tiếp?
 

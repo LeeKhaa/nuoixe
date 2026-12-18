@@ -22,11 +22,11 @@ anh:
     alt: "Xe Honda Winner X màu đỏ bạc đỗ gần biển Phú Quốc"
     cat: center
   - pexels: "37811513"
-    alt: "Tay lái và đồng hồ của xe côn tay Yamaha Exciter"
+    alt: "Tay lái và đồng hồ xe côn tay Yamaha Exciter"
   - pexels: "37787492"
-    alt: "Đồng hồ tốc độ và kim báo xăng của xe máy"
+    alt: "Đồng hồ tốc độ, kim xăng dùng khi tự đo mức ăn xăng"
   - pexels: "37811585"
-    alt: "Cận cảnh động cơ xe máy Honda màu xanh"
+    alt: "Động cơ xe máy Honda, cách đo ăn xăng mỗi bản khác nhau"
 ---
 ## Winner R ăn xăng bao nhiêu theo hãng công bố?
 
@@ -48,7 +48,7 @@ Thông số và giá từng xe có trên trang [Honda Winner R](/xe/winner-r) v�
 
 Mức ăn xăng của {{winner-x.ten}} được công bố theo cách đo cũ. Với {{winner-r.ten}}, Honda Việt Nam công bố theo cách đo mới (UDC). Đổi cách đo thì con số đổi theo, dù chiếc xe chạy ngoài đường không khác nhiều.
 
-![Cận cảnh động cơ xe máy Honda màu xanh](anh-4)
+![Động cơ xe máy Honda, cách đo ăn xăng mỗi bản khác nhau](anh-4)
 
 Honda cho biết mức tiêu thụ thực tế của xe mới không chênh nhiều so với đời trước.
 
@@ -80,7 +80,7 @@ Phần chênh này **chủ yếu đến từ cách đo** chứ không phải t�
 
 {{exciter-155-vva.ten}} và {{winner-x.ten}} cùng cách đo nên so trực tiếp được. {{winner-r.ten}} thì không. Phân tích kỹ hơn hai xe côn tay phổ biến có ở bài [Winner X hay Exciter 155](/blog/winner-x-hay-exciter-155).
 
-![Tay lái và đồng hồ của xe côn tay Yamaha Exciter](anh-2)
+![Tay lái và đồng hồ xe côn tay Yamaha Exciter](anh-2)
 
 ## Cách tự đo mức ăn xăng của xe bạn
 
@@ -93,7 +93,7 @@ Số do chính bạn đo là số chính xác nhất cho cách chạy của bạ
 
 Làm 2 đến 3 lần rồi lấy trung bình để bớt sai số. Nhập con số này vào [công cụ tính chi phí nuôi xe](/chi-phi-nuoi-xe) để ra tiền xăng sát thực tế nhất.
 
-![Đồng hồ tốc độ và kim báo xăng của xe máy](anh-3)
+![Đồng hồ tốc độ, kim xăng dùng khi tự đo mức ăn xăng](anh-3)
 
 ## Điều gì làm xe ăn xăng hơn số hãng công bố?
 

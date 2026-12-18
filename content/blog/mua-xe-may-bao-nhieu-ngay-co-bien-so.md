@@ -9,15 +9,15 @@ tool: /gia-lan-banh
 cars: [vision, wave-alpha-110, air-blade-160]
 anh:
   - pexels: "33267418"
-    alt: "Hàng xe tay ga mới nhiều màu xếp cạnh nhau"
+    alt: "Xe tay ga mới bày bán, mua xong mới đăng ký biển số"
     chu_thich: "Xe máy mới tại cửa hàng"
   - pexels: "12164175"
-    alt: "Xe Vespa màu đen gắn biển số trắng phía sau"
-    chu_thich: "Biển số xe máy gắn ở đuôi xe; biển cấp ngay khi hồ sơ hợp lệ"
+    alt: "Xe Vespa đã gắn biển số trắng sau khi đăng ký xe"
   - pexels: "12746747"
-    alt: "Xe tay ga gắn biển số dừng chờ ở ngã tư"
-  - pexels: "30843465"
-    alt: "Người đi xe máy trên con phố treo đèn lồng"
+    alt: "Xe tay ga đã có biển số dừng chờ đèn ở ngã tư"
+  - ai: "Brand new scooter with an empty license plate holder at the rear, parked in front of a Vietnamese townhouse"
+    alt: "Xe tay ga mới chưa gắn biển số đỗ trước nhà"
+    seed: 1
 summary: "Vừa nhận xe mới mà chưa có biển, chạy ra đường có bị phạt không? Mua xe máy bao nhiêu ngày có biển số, thời gian chờ thật ra không nằm ở khâu bạn nghĩ. Xem từng bước, giấy tờ cần mang và mẹo để có biển ngay trong một buổi."
 faq:
   - q: "Mua xe máy mới bao lâu thì có biển số?"
@@ -37,7 +37,7 @@ faq:
 
 Nói cách khác, thời gian chờ không nằm ở khâu cấp biển mà ở khâu chuẩn bị: lấy đủ giấy tờ từ cửa hàng, nộp lệ phí trước bạ, kê khai đăng ký.
 
-![Xe tay ga gắn biển số dừng chờ ở ngã tư](anh-3)
+![Xe tay ga đã có biển số dừng chờ đèn ở ngã tư](anh-3)
 
 Thông tư 79/2024/TT-BCA (hiệu lực từ 1/1/2025) quy định thời hạn giải quyết đăng ký xe. Hai văn bản sửa đổi sau đó là Thông tư 51/2025/TT-BCA và Thông tư 37/2026/TT-BCA không sửa điều về thời hạn này. Với xe máy mới:
 
@@ -63,7 +63,7 @@ Xe máy đăng ký tại **công an cấp xã** nơi bạn cư trú. Theo Thông
 
 Từ 8/6/2026, Thông tư 37/2026/TT-BCA cho phép chọn nhận kết quả qua Cổng dịch vụ công, qua bưu chính hoặc nhận trực tiếp. Dữ liệu chứng nhận đăng ký xe điện tử được tích hợp trên ứng dụng VNeID và VNeTraffic, nên bạn có thể xuất trình bản điện tử khi cần.
 
-![Xe Vespa màu đen gắn biển số trắng phía sau](anh-2)
+![Xe Vespa đã gắn biển số trắng sau khi đăng ký xe](anh-2)
 
 Biển số hiện nay là **biển số định danh**, gắn với người chủ chứ không gắn với chiếc xe. Khi bạn bán xe và làm thủ tục thu hồi, biển số được giữ lại cho bạn 5 năm để gắn sang xe khác.
 
@@ -101,7 +101,7 @@ Muốn biết tổng tiền phải trả cho chiếc xe định mua, dùng [côn
 
 Không nên chạy ra đường. Theo khoản 3 Điều 14 Nghị định 168/2024/NĐ-CP, điều khiển xe máy **không gắn biển số bị phạt 4 đến 6 triệu đồng và trừ 6 điểm bằng lái**. Xe mới chưa đăng ký cũng chưa có chứng nhận đăng ký xe, nên còn có thể bị phạt thêm lỗi không có giấy đăng ký (điểm a khoản 2 cùng điều, trừ thêm 2 điểm). Mức phạt cụ thể của lỗi này có ở trang [mức phạt lỗi xe máy](/muc-phat-xe-may).
 
-![Người đi xe máy trên con phố treo đèn lồng](anh-4)
+![Xe tay ga mới chưa gắn biển số đỗ trước nhà](anh-4)
 
 Ngoại lệ là xe đã **đăng ký tạm thời**: trong thời hạn, tuyến đường và phạm vi ghi trên chứng nhận đăng ký tạm thời, xe được lưu thông mà không bị phạt. Ngoài trường hợp đó, xe mới nên được chở về hoặc đăng ký xong mới chạy.
 

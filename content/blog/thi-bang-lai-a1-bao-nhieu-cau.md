@@ -9,14 +9,16 @@ cum: thi-bang-lai
 tool: /thi-bang-lai-xe-may
 anh:
   - pexels: "35571660"
-    alt: "Phòng máy tính nhiều người ngồi làm bài trên máy"
+    alt: "Phòng máy tính, người dự thi làm bài lý thuyết A1"
     chu_thich: "Phần lý thuyết A1 làm trắc nghiệm trên máy tính tại nơi sát hạch"
-  - pexels: "35246236"
-    alt: "Hai người đi xe máy trên đường phố Kon Tum"
-  - pexels: "30355854"
-    alt: "Nữ sinh ngồi trong lớp học, cầm tài liệu ôn tập"
+  - ai: "A Vietnamese learner wearing a helmet riding a small motorbike slowly along a white painted figure-eight track on an asphalt motorbike driving test yard in Vietnam, low traffic cones, wide shot"
+    alt: "Học viên chạy xe máy qua vòng số 8 trên sân sát hạch"
+    seed: 1
+  - ai: "Young Vietnamese woman studying for a motorbike license theory test on a laptop at a desk at home, a motorbike helmet on the desk beside her"
+    alt: "Cô gái ôn đề lý thuyết A1 trên laptop, mũ bảo hiểm cạnh bên"
+    seed: 1
   - pexels: "5530488"
-    alt: "Nữ sinh ngồi trước máy tính trong phòng máy"
+    alt: "Nữ sinh làm bài trên máy tính, sai quá số câu là trượt"
 summary: "Đề thi A1 sắp đổi và nhiều người đang phân vân nên thi ngay hay chờ. Thi bằng lái A1 bao nhiêu câu, làm bao lâu, được sai mấy câu ở đề cũ và đề mới? Xem bảng so sánh để chọn thời điểm thi có lợi nhất cho bạn."
 faq:
   - q: "Thi bằng lái A1 năm 2026 bao nhiêu câu?"
@@ -65,7 +67,7 @@ Theo LuatVietnam, đề {{sl.gplx-a1-cau}} được bốc ngẫu nhiên từ b�
 
 Mỗi câu tính 1 điểm, mỗi câu có từ 2 đến 4 đáp án. Câu điểm liệt được bốc từ nhóm **{{sl.gplx-a1-liet}}** về tình huống mất an toàn nghiêm trọng; chọn sai câu này là trượt phần lý thuyết dù tổng điểm đủ.
 
-![Nữ sinh ngồi trong lớp học, cầm tài liệu ôn tập](anh-3)
+![Cô gái ôn đề lý thuyết A1 trên laptop, mũ bảo hiểm cạnh bên](anh-3)
 
 Hai nhóm nặng điểm nhất là **quy tắc giao thông** và **biển báo**, cộng lại chiếm hơn nửa đề, nên đây là hai phần nên học trước. Cách nhớ nhanh theo nhóm biển có trong bài [mẹo học biển báo giao thông thi A1](/blog/meo-hoc-bien-bao-giao-thong-thi-a1); muốn luyện riêng thì vào [chương biển báo của bộ đề A1](/thi-bang-lai-xe-may/bien-bao).
 
@@ -78,7 +80,7 @@ Có hai cách trượt phần lý thuyết:
 
 Về câu điểm liệt từ 1/3/2027: Tiền Phong, Người Quan Sát và Thư Viện Pháp Luật khi tóm tắt Thông tư 108/2026/TT-BCA đều chỉ nêu số câu, thời gian và điểm đạt, **không nói câu điểm liệt còn hay bỏ**. Chúng tôi chưa đọc được nguyên văn phụ lục ở điểm này nên không khẳng định. Cách an toàn nhất là vẫn học kỹ nhóm tình huống nguy hiểm, vì đây là kiến thức lái xe thật chứ không chỉ để thi.
 
-![Nữ sinh ngồi trước máy tính trong phòng máy](anh-4)
+![Nữ sinh làm bài trên máy tính, sai quá số câu là trượt](anh-4)
 
 Người dân tộc thiểu số không biết đọc, viết tiếng Việt được thi lý thuyết trên giấy. Từ 1/3/2027, đề trên giấy có **{{sl.gplx-2027-giay-cau}}**, làm trong **{{sl.gplx-2027-giay-phut}}**, đạt khi đúng từ **{{sl.gplx-2027-giay-dat}}**.
 
@@ -100,7 +102,7 @@ Thực hành A1 hiện có **4 hình**, thí sinh đi liền theo đúng thứ t
 
 Từ thang {{sl.gplx-th-thang}} và mức đạt {{sl.gplx-th-dat}}, thí sinh có thể mắc tối đa 4 lỗi bị trừ điểm. Lỗi thứ năm là trượt.
 
-![Hai người đi xe máy trên đường phố Kon Tum](anh-2)
+![Học viên chạy xe máy qua vòng số 8 trên sân sát hạch](anh-2)
 
 ### Thực hành từ 1/3/2027 và từ 1/1/2028
 

@@ -12,11 +12,11 @@ anh:
     alt: "Hàng xe máy đỗ sát nhau, lộ rõ biển số phía sau"
     chu_thich: "Ảnh đen trắng: dãy xe máy gắn biển số Việt Nam"
   - pexels: "40324144"
-    alt: "Chàng trai dùng máy tính xách tay trong quán cà phê"
+    alt: "Chàng trai dùng laptop, đăng ký đấu giá biển số online"
   - pexels: "12174028"
-    alt: "Biển số gắn dưới đèn hậu xe máy"
+    alt: "Biển số dưới đèn hậu, biển trúng đấu giá gắn theo xe"
   - pexels: "29913988"
-    alt: "Biển số sau đuôi các xe máy đang chạy trên đường"
+    alt: "Biển số các xe máy trên đường, biển đẹp đáng giá hơn"
 summary: "Một biển số đẹp có thể là món quà tự thưởng, nhưng cũng có thể khiến bạn mất trắng tiền đặt trước chỉ vì lỡ một mốc thời hạn. Trước khi tham gia đấu giá biển số xe máy, xem các khoản phải nộp, từng bước trả giá và những điều luật cấm làm."
 faq:
   - q: "Giá khởi điểm đấu giá biển số xe máy là bao nhiêu?"
@@ -34,7 +34,7 @@ faq:
 
 Đấu giá biển số xe máy là cách để chọn trước một biển số đẹp thay vì bấm ngẫu nhiên khi đăng ký xe. **Mỗi biển có giá khởi điểm {{sl.dgbs-xm-khoi-diem}}, tiền đặt trước bằng đúng giá khởi điểm, mỗi lần trả giá tăng ít nhất {{sl.dgbs-xm-buoc-gia}}**, theo Nghị định 156/2024/NĐ-CP. Trúng thì phải **nộp đủ tiền trong {{sl.dgbs-nop-tien}}** và **đăng ký xe gắn biển đó trong 12 tháng**, nếu không sẽ mất cả tiền lẫn biển.
 
-![Biển số sau đuôi các xe máy đang chạy trên đường](anh-4)
+![Biển số các xe máy trên đường, biển đẹp đáng giá hơn](anh-4)
 
 Việc đấu giá biển xe máy được phép từ ngày 1/1/2025, khi Luật Trật tự, an toàn giao thông đường bộ 2024 có hiệu lực. Đến cuối năm 2026 các phiên đã diễn ra đều đặn: Bộ Công an thông báo phiên trực tuyến ngày 4/12 và 7/12/2026 do Công ty Đấu giá hợp danh Việt Nam (VPA) tổ chức.
 
@@ -64,7 +64,7 @@ Lưu ý tiền trúng đấu giá là khoản **cộng thêm** vào chi phí mua
 5. **Nhận thông báo kết quả bằng văn bản điện tử** và nộp đủ số tiền còn lại trong {{sl.dgbs-nop-tien}} kể từ ngày có thông báo.
 6. **Nhận quyết định xác nhận biển số trúng đấu giá**, sau đó mang xe đi đăng ký.
 
-![Chàng trai dùng máy tính xách tay trong quán cà phê](anh-2)
+![Chàng trai dùng laptop, đăng ký đấu giá biển số online](anh-2)
 
 Một mẹo nhỏ: biển số đấu giá gắn với tỉnh, thành phố nơi biển được cấp. Trước khi đăng ký, xem kỹ ký hiệu tỉnh trên biển có phải nơi bạn sẽ đăng ký xe không. Sau đợt sắp xếp tỉnh năm 2025, một tỉnh mới có thể dùng nhiều mã biển cũ.
 
@@ -96,7 +96,7 @@ Vì vậy chỉ trả giá khi đã chắc có tiền và có kế hoạch mua x
 
 **Không bán riêng biển được.** Điều 38 Luật Trật tự, an toàn giao thông đường bộ 2024 cấm chuyển nhượng, trao đổi, tặng cho, để thừa kế biển số trúng đấu giá một cách riêng lẻ. Biển cũng chỉ cấp cho chính người trúng đấu giá (Điều 22 Nghị định 156/2024/NĐ-CP).
 
-![Biển số gắn dưới đèn hậu xe máy](anh-3)
+![Biển số dưới đèn hậu, biển trúng đấu giá gắn theo xe](anh-3)
 
 Điều luật cho phép là **chuyển nhượng, tặng cho, để thừa kế chiếc xe đang gắn biển trúng đấu giá**. Nói cách khác, biển đi theo xe. Người mua lại xe làm thủ tục sang tên như xe cũ thông thường; các khoản lệ phí và việc giữ biển khi sang tên có ở bài [mua xe máy cũ có nên sang tên không](/blog/mua-xe-may-cu-co-nen-sang-ten-khong) và công cụ [tính phí sang tên xe máy](/phi-sang-ten-xe).
 

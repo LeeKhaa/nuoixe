@@ -9,16 +9,13 @@ tool: /so-sanh-xe
 cars: [vario-160, lead-125, grande, wave-alpha-110, future-125-fi, sh-mode-125, vision]
 anh:
   - pexels: "32381153"
-    alt: "Xe tay ga nhiều màu đỗ trước một quán cà phê"
+    alt: "Xe tay ga nhiều màu đỗ trước quán, mỗi xe nặng khác nhau"
   - pexels: "14776498"
-    alt: "Xe máy đỗ kín vỉa hè một con phố đông ở Hà Nội"
-    chu_thich: "Xe tay ga và xe số đỗ sát nhau, mỗi lần dắt ra vào là thấy rõ xe nặng hay nhẹ"
+    alt: "Xe máy đỗ kín vỉa hè, dắt ra vào thấy rõ xe nặng nhẹ"
   - pexels: "35022880"
-    alt: "Người đi xe máy đổ xăng tại cây xăng lúc tối"
-    chu_thich: "Khối lượng bản thân đã tính xe gần đầy bình xăng"
+    alt: "Đổ xăng ở cây xăng, xăng làm xe nặng thêm khi cân"
   - pexels: "15983054"
-    alt: "Hẻm nhỏ hai bên đỗ kín xe máy"
-    chu_thich: "Hẻm chật, phải dắt xe ra vào hằng ngày là lúc cân nặng của xe đáng kể nhất"
+    alt: "Hẻm nhỏ đỗ kín xe máy, xe nhẹ dễ dắt ra vào hơn"
 summary: "Xe máy bao nhiêu kg là câu nhiều người chỉ nghĩ tới khi phải dắt xe lên dốc hầm gửi xe hay dựng chân chống giữa mỗi sáng. Con số hãng ghi cũng không giống nhau: chỗ ghi khối lượng bản thân, chỗ ghi trọng lượng ướt. Xem bảng gần ba chục mẫu đang bán và cách đọc để so cho đúng."
 faq:
   - q: "Vario 160 bao nhiêu kg?"
@@ -62,7 +59,7 @@ Nhóm tay ga chênh nhau nhiều nhất. Các mẫu 125 cc của Yamaha như Jan
 | [{{sh160i.ten}}](/xe/sh160i) | {{sh160i.kg}} | Khối lượng bản thân |
 | [{{nmax.ten}}](/xe/nmax) | {{nmax.kg}} | Trọng lượng |
 
-![Xe máy đỗ kín vỉa hè một con phố đông ở Hà Nội](anh-2)
+![Xe máy đỗ kín vỉa hè, dắt ra vào thấy rõ xe nặng nhẹ](anh-2)
 
 Một chỗ hay bị hỏi nhầm: **Air Blade 125** chưa có trong bảng vì trang của Honda Việt Nam gộp chung hai bản 125 và 160, và site chưa có số riêng cho bản 125, nên bài không đoán. Con số {{air-blade-160.kg}} ở trên là của [{{air-blade-160.ten}}](/xe/air-blade-160).
 
@@ -100,7 +97,7 @@ Muốn đặt hai xe cạnh nhau cả cân nặng lẫn giá lăn bánh, tiền 
 
 Nói cách khác, con số Honda ghi gần với chiếc xe bạn dắt ra khỏi nhà sau khi đổ đầy bình, chứ không phải chiếc xe để trần trong kho.
 
-![Người đi xe máy đổ xăng tại cây xăng lúc tối](anh-3)
+![Đổ xăng ở cây xăng, xăng làm xe nặng thêm khi cân](anh-3)
 
 Yamaha Việt Nam thì ghi hai kiểu: "trọng lượng ướt" (Grande, Latte, Freego, Sirius, Exciter, R15…) và "trọng lượng" (Janus, NMAX, NVX, Lexi, GEAR 125). Trang sản phẩm không giải thích con số gồm những gì, nên bài không suy ra thay hãng.
 
@@ -117,7 +114,7 @@ Cân nặng của xe chủ yếu ảnh hưởng tới những lúc bạn phải 
 - **Dựng chân chống giữa** mỗi ngày, nhất là người dáng nhỏ.
 - **Chống chân khi dừng đèn đỏ** trên đường dốc hoặc đường đông phải nhích từng chút.
 
-![Hẻm nhỏ hai bên đỗ kín xe máy](anh-4)
+![Hẻm nhỏ đỗ kín xe máy, xe nhẹ dễ dắt ra vào hơn](anh-4)
 
 Nếu những việc này làm bạn ngại, nhóm xe từ {{freego.kg}} trở xuống trong bảng tay ga, hoặc xe số, sẽ dễ chịu hơn. Người cần xe nhẹ kèm yên thấp có thể xem thêm bài [xe máy cho nữ](/blog/xe-may-cho-nu), bài có bảng chiều cao yên từng xe.
 

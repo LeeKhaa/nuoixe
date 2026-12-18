@@ -9,14 +9,15 @@ tool: /muc-phat-xe-may
 cars: [vision, wave-alpha-110]
 anh:
   - commons: "File:Kim Ma motorbike traffic HN.jpg"
-    alt: "Dòng xe máy chờ qua giao lộ ở Hà Nội buổi tối"
+    alt: "Dòng xe máy ở Hà Nội, xe nào cũng cần bảo hiểm bắt buộc"
     chu_thich: "Mọi xe máy lưu thông ở Việt Nam đều phải có bảo hiểm TNDS bắt buộc còn hạn (ảnh Hà Nội)"
   - pexels: "27349704"
-    alt: "Cảnh sát giao thông đứng làm nhiệm vụ cạnh dòng xe"
-  - pexels: "20881301"
-    alt: "Cô gái ngồi quán cà phê xem điện thoại"
+    alt: "Cảnh sát giao thông bên dòng xe, nơi hay xảy ra va chạm"
+  - ai: "Vietnamese man on a scooter buying motorbike insurance at a small plain roadside sales booth in a Vietnamese street, staff handing him a small card"
+    alt: "Người mua bảo hiểm xe máy tại quầy bán bên đường"
+    seed: 1
   - pexels: "28994779"
-    alt: "Cảnh sát giao thông tra thông tin trên đường phố"
+    alt: "Cảnh sát giao thông tra giấy tờ, gồm bảo hiểm xe máy"
 summary: "Tin \"bỏ bảo hiểm xe máy bắt buộc từ 15/12\" lan khắp mạng khiến nhiều người định thôi không mua. Trước khi làm vậy, hãy xem văn bản nào thực sự bị bãi bỏ, giá đúng là bao nhiêu và lúc nào bảo hiểm từ chối trả tiền, vì hiểu sai một dòng là có thể vừa bị phạt vừa tự gánh tiền tai nạn."
 faq:
   - q: "Từ 15/12/2026 xe máy có còn phải mua bảo hiểm bắt buộc không?"
@@ -86,13 +87,13 @@ Nghị định 67/2023/NĐ-CP liệt kê các trường hợp công ty bảo hi�
 
 Hai trường hợp đầu cho thấy giấy chứng nhận bảo hiểm chỉ có giá trị khi bạn lái xe đúng luật. Nếu chưa có bằng, xem [lệ phí thi bằng lái](/le-phi-thi-bang-lai) và ôn ở trang [thi thử bằng lái xe máy](/thi-bang-lai-xe-may).
 
-![Cảnh sát giao thông đứng làm nhiệm vụ cạnh dòng xe](anh-2)
+![Cảnh sát giao thông bên dòng xe, nơi hay xảy ra va chạm](anh-2)
 
 ## Không có bảo hiểm xe máy bị phạt bao nhiêu?
 
 Theo **điểm b khoản 2 Điều 18 Nghị định 168/2024/NĐ-CP**, người điều khiển xe mô tô, xe gắn máy không có giấy chứng nhận bảo hiểm bắt buộc trách nhiệm dân sự còn hiệu lực bị phạt **{{sl.phat-khong-bh-tu}} đến {{sl.phat-khong-bh-den}}**.
 
-![Cảnh sát giao thông tra thông tin trên đường phố](anh-4)
+![Cảnh sát giao thông tra giấy tờ, gồm bảo hiểm xe máy](anh-4)
 
 So với phí: chỉ riêng mức phạt thấp nhất đã gấp hơn 3 lần tiền bảo hiểm cả năm ({{phi.bao-hiem}}). Chưa kể nếu gây tai nạn mà không có bảo hiểm, bạn phải tự chi trả toàn bộ thiệt hại cho người bị nạn.
 
@@ -106,7 +107,7 @@ Mức phạt các lỗi giấy tờ khác (không có bằng lái, không mang �
 - **Cảnh giác với giấy bảo hiểm bán quá rẻ** ở lề đường: nếu không do doanh nghiệp được phép phát hành, giấy đó không có giá trị khi bị kiểm tra hay khi xảy ra tai nạn.
 - **Mua bán xe cũ**: khi xe đổi chủ trong thời hạn bảo hiểm, chủ xe cũ có quyền chấm dứt hợp đồng theo Nghị định 67/2023. Người mua nên kiểm tra giấy bảo hiểm còn hạn hay không, cùng lúc với việc [sang tên xe máy cũ](/blog/mua-xe-may-cu-co-nen-sang-ten-khong); tiền trước bạ và lệ phí đăng ký khi sang tên tính sẵn ở trang [phí sang tên xe máy cũ](/phi-sang-ten-xe).
 
-![Cô gái ngồi quán cà phê xem điện thoại](anh-3)
+![Người mua bảo hiểm xe máy tại quầy bán bên đường](anh-3)
 
 ## Nên làm gì tiếp?
 

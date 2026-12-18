@@ -11,11 +11,11 @@ anh:
   - commons: "File:Honda winner in anthoi phuquoc.jpg"
     alt: "Xe Honda Winner X màu đỏ bạc đỗ gần biển Phú Quốc"
   - pexels: "37811562"
-    alt: "Cận cảnh động cơ và cần số xe côn tay Yamaha"
+    alt: "Động cơ và cần số xe côn tay Yamaha, chọn theo nhu cầu"
   - pexels: "19092932"
-    alt: "Khách đổ xăng ở cây xăng Petrolimex buổi tối"
+    alt: "Đổ xăng ở Petrolimex, so tiền xăng Winner X và Exciter"
   - pexels: "37773389"
-    alt: "Đầu xe Yamaha Exciter màu vàng nhìn cận cảnh"
+    alt: "Đầu xe Yamaha Exciter màu vàng, so giá bán đề xuất"
 summary: "Winner X hay Exciter 155 là cuộc so kè quen thuộc của dân mê côn tay, nhưng tình hình đã khác: một trong hai xe không còn bán mới. Xem bảng so từng khoản tiền, từ giá mua, xăng, góp đến phí sang tên, để chọn đúng xe cho mình."
 faq:
   - q: "Winner X hay Exciter 155 tốn ít tiền xăng hơn khi đi lại hàng ngày?"
@@ -46,7 +46,7 @@ Số liệu giá và mức ăn xăng lấy từ hãng và báo chí, ngày tra {
 
 Giá Winner X là giá đề xuất của bản nâng cấp gần nhất lúc xe còn bán. Xe cũ ngoài thị trường bán theo tình trạng từng chiếc, nên chỉ dùng con số này để so mức sàn khi xe mới. Winner R kế thừa gần như nguyên mức giá đó, còn Exciter 155 VVA có dải giá rộng hơn vì nhiều phiên bản, từ bản tiêu chuẩn tới các bản giới hạn có ABS.
 
-![Đầu xe Yamaha Exciter màu vàng nhìn cận cảnh](anh-4)
+![Đầu xe Yamaha Exciter màu vàng, so giá bán đề xuất](anh-4)
 
 Giá đề xuất chưa gồm lệ phí trước bạ, biển số và bảo hiểm. Số tiền thật mang theo khi nhận xe mới có ở trang [giá lăn bánh Exciter 155 VVA](/gia-lan-banh/exciter-155-vva) và [giá lăn bánh Winner R](/gia-lan-banh/winner-r).
 
@@ -68,7 +68,7 @@ Bảng tiền xăng mỗi tháng theo quãng đường (26 ngày/tháng, giá x�
 
 Chi phí cơ bản gồm tiền xăng 30 km/ngày cộng bảo hiểm bắt buộc {{phi.bao-hiem}}/năm, tức {{phi.bao-hiem-thang}}/tháng. Chênh lệch tiền xăng giữa hai xe mỗi tháng không lớn; khoản chênh đáng kể hơn nằm ở giá mua.
 
-![Khách đổ xăng ở cây xăng Petrolimex buổi tối](anh-3)
+![Đổ xăng ở Petrolimex, so tiền xăng Winner X và Exciter](anh-3)
 
 **Còn Winner R?** Honda công bố {{winner-r.ten}} ăn {{winner-r.l100}} lít/100 km, cao hơn Winner X trên giấy. Lý do chính là Winner R đo theo chu trình mới, gần điều kiện chạy phố hơn, còn Winner X và Exciter 155 đo theo cách cũ, nên không so thẳng ba con số với nhau được. Phần này giải thích kỹ trong bài [vì sao Winner R ăn xăng cao hơn Winner X](/blog/vi-sao-winner-r-an-xang-cao-hon-winner-x). Muốn tính theo quãng đường của chính bạn, dùng công cụ [tính chi phí nuôi xe](/chi-phi-nuoi-xe).
 
@@ -117,7 +117,7 @@ Winner X bán từ 2019 nên phần lớn xe cũ trên thị trường rơi vào
 
 ## Nên chọn xe nào theo nhu cầu?
 
-![Cận cảnh động cơ và cần số xe côn tay Yamaha](anh-2)
+![Động cơ và cần số xe côn tay Yamaha, chọn theo nhu cầu](anh-2)
 
 - **Muốn rẻ nhất và chấp nhận xe cũ**: {{winner-x.ten}} có giá sàn thấp và mức ăn xăng công bố thấp nhất trong ba xe. Kiểm tra kỹ giấy tờ, số khung số máy và cộng phí sang tên vào ngân sách.
 - **Muốn xe Honda mới**: {{winner-r.ten}} có giá gần như Winner X cũ, được bảo hành chính hãng và mua trả góp được.

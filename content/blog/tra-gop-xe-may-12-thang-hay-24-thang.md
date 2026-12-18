@@ -9,13 +9,14 @@ tool: /tra-gop-xe-may
 cars: [air-blade-160, vision, lead-125, wave-alpha-110, sh-mode-125]
 anh:
   - commons: "File:Honda dealer, Au Co, West Lake (6923130608).jpg"
-    alt: "Xe tay ga trưng bày trước cửa hàng Honda ở Hà Nội"
+    alt: "Xe tay ga trưng bày ở cửa hàng Honda Hà Nội"
   - pexels: "8089862"
-    alt: "Tay cầm tờ tiền polymer Việt Nam trước vịnh Hạ Long"
-  - pexels: "36249211"
-    alt: "Gia đình đứng trước cửa nhà ngày Tết"
+    alt: "Tay cầm tờ tiền polymer, vay càng dài trả lãi càng nhiều"
+  - ai: "Young Vietnamese couple at home reviewing their monthly budget with a calculator and a notebook, motorbike key on the table"
+    alt: "Cặp vợ chồng tính ngân sách hằng tháng trước khi vay"
+    seed: 1
   - pexels: "41186293"
-    alt: "Cụ bà đội nón lá ngồi đếm tiền ở chợ"
+    alt: "Cụ bà đếm tiền ở chợ, tính chênh lệch giữa các kỳ hạn"
 summary: "Trả góp xe máy 12 tháng hay 24 tháng? Kỳ hạn dài làm tiền góp nhẹ đi trông thấy, nhưng ít ai cộng thử tổng tiền lãi phải trả thêm. Xem bảng so sánh 12, 24 và 36 tháng tính sẵn, cùng cách chọn kỳ hạn hợp với thu nhập của bạn."
 faq:
   - q: "Trả góp 24 tháng có lãi suất cao hơn 12 tháng không?"
@@ -31,7 +32,7 @@ faq:
 
 Trả góp xe máy 12 tháng hay 24 tháng phụ thuộc vào việc bạn trả nổi bao nhiêu mỗi tháng. Nguyên tắc chung: **trả được thì chọn 12 tháng**. Kỳ hạn 24 tháng làm tiền góp mỗi tháng nhẹ gần một nửa, nhưng tổng lãi tăng khoảng **{{ky.lai-24-gap-12}}**.
 
-![Cụ bà đội nón lá ngồi đếm tiền ở chợ](anh-4)
+![Cụ bà đếm tiền ở chợ, tính chênh lệch giữa các kỳ hạn](anh-4)
 
 Ví dụ trong bài: {{ab160.ten}} giá hãng đề xuất {{ab160.gia}}, trả trước 30% ({{vay.tra-truoc}}), vay {{vay.so-vay}}, lãi giảm dần 1,5%/tháng. Đây là gói minh họa, không phải gói của cửa hàng hay công ty tài chính nào.
 
@@ -52,7 +53,7 @@ Kéo dài kỳ hạn thì phần "nhẹ" mỗi tháng nhỏ dần, còn phần l
 
 Cả ba kỳ hạn trong bảng đều dùng cùng mức lãi giảm dần 1,5%/tháng, tương đương khoảng **{{giam.lai-that-nam}}/năm**. Lãi suất không đổi, nhưng **thời gian bạn giữ nợ** thì khác.
 
-![Tay cầm tờ tiền polymer Việt Nam trước vịnh Hạ Long](anh-2)
+![Tay cầm tờ tiền polymer, vay càng dài trả lãi càng nhiều](anh-2)
 
 Với lãi giảm dần, mỗi tháng bạn trả lãi trên số nợ còn lại. Vay 12 tháng thì nợ gốc giảm nhanh, phần lãi co lại nhanh. Vay 24 tháng thì mỗi tháng trả gốc ít hơn, dư nợ còn cao lâu hơn nên tháng nào cũng phải trả lãi trên số nợ lớn hơn.
 
@@ -83,7 +84,7 @@ Xe càng rẻ thì tiền góp 12 tháng càng thấp và khoản lãi chênh gi
 
 Chưa gồm gửi xe, nhớt và bảo dưỡng. Các khoản đó xem trong bài [chi phí nuôi xe máy 1 tháng](/blog/chi-phi-nuoi-xe-may-1-thang).
 
-![Gia đình đứng trước cửa nhà ngày Tết](anh-3)
+![Cặp vợ chồng tính ngân sách hằng tháng trước khi vay](anh-3)
 
 **Chọn 12 tháng khi:**
 

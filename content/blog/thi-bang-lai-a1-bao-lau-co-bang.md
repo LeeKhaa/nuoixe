@@ -9,13 +9,14 @@ cum: thi-bang-lai
 tool: /thi-bang-lai-xe-may
 anh:
   - pexels: "34022704"
-    alt: "Nữ sinh mặc đồng phục ngồi trên xe tay ga"
+    alt: "Nữ sinh ngồi trên xe tay ga, chờ có bằng A1 để chạy"
   - pexels: "37354091"
-    alt: "Cô gái ngồi ôn bài trong lớp học"
+    alt: "Cô gái ôn bài trong lớp, thi trượt phải học thi lại"
   - pexels: "37578570"
-    alt: "Cô gái ngồi quán cà phê ở Đà Nẵng xem điện thoại"
-  - pexels: "34022739"
-    alt: "Ba bạn trẻ đứng cạnh xe máy trước cổng trường"
+    alt: "Cô gái xem điện thoại, bằng A1 hiện trên ứng dụng VNeID"
+  - ai: "Vietnamese learners in helmets listening to an instructor beside small motorbikes on a motorbike driving school practice yard with cones"
+    alt: "Học viên nghe thầy hướng dẫn trên sân tập lái xe máy"
+    seed: 1
 summary: "Thi xong rồi mà chưa cầm bằng trên tay, đã được chạy xe chưa? Thi bằng lái A1 bao lâu có bằng đã ngắn hơn trước rất nhiều, nhưng khâu mất thời gian nhất lại nằm ở chỗ khác. Xem lộ trình từng mốc để biết khi nào bạn thật sự có bằng."
 faq:
   - q: "Thi bằng lái A1 xong bao lâu thì có bằng?"
@@ -53,7 +54,7 @@ Theo Thư Viện Pháp Luật tóm tắt khoản 1 Điều 19 của thông tư, 
 
 Được. Theo thông tin của Cục Cảnh sát giao thông được Luật sư Việt Nam (lsvn.vn) đăng lại, khi điều khiển xe, người lái **có thể xuất trình giấy phép lái xe đã cập nhật trên ứng dụng VNeID**. Nếu ứng dụng chưa hiện bằng, bạn có thể cung cấp số giấy phép để cán bộ tra cứu trên hệ thống.
 
-![Cô gái ngồi quán cà phê ở Đà Nẵng xem điện thoại](anh-3)
+![Cô gái xem điện thoại, bằng A1 hiện trên ứng dụng VNeID](anh-3)
 
 Vì bằng điện tử có gần như ngay sau kỳ thi, bạn không cần chờ thẻ PET mới được đi xe. Tuy vậy, nên làm sẵn hai việc:
 
@@ -77,7 +78,7 @@ Câu hỏi "bao lâu có bằng" thường bao gồm cả thời gian học và 
 
 Từ 1/7/2026, chương trình A1 được chỉnh theo hướng **giảm 1 giờ lý thuyết, tăng 1 giờ thực hành** (Báo Chính phủ, 12/05/2026), tổng vẫn 12 giờ. Người học phải **tham dự đủ thời gian** của chương trình mới được xét hoàn thành khóa, nên không thể "học dồn" để thi sớm hơn quy định.
 
-![Ba bạn trẻ đứng cạnh xe máy trước cổng trường](anh-4)
+![Học viên nghe thầy hướng dẫn trên sân tập lái xe máy](anh-4)
 
 Mốc khó đoán nhất là **ngày thi**. Quy định chỉ nói hồ sơ phải gửi trước kỳ sát hạch ít nhất 7 ngày làm việc; còn kỳ sát hạch rơi vào ngày nào thì do cơ sở đào tạo đăng ký và Phòng Cảnh sát giao thông tỉnh, thành sắp xếp. Vì vậy, khi đăng ký học, hãy hỏi thẳng: "Khóa này dự kiến thi ngày nào, nếu lỡ thì kỳ sau là khi nào?". Đây là câu trả lời quyết định bạn có bằng sớm hay muộn, nhiều hơn mọi mốc trong thông tư.
 
@@ -95,7 +96,7 @@ Mỗi lần trượt là thêm một lần chờ lịch, nên cách nhanh nhất
 
 Phí từng phần và tổng chi phí khi thi lại có ở bài [thi bằng lái A1 bao nhiêu tiền](/blog/thi-bang-lai-a1-bao-nhieu-tien) và trang [lệ phí thi bằng lái](/le-phi-thi-bang-lai).
 
-![Cô gái ngồi ôn bài trong lớp học](anh-2)
+![Cô gái ôn bài trong lớp, thi trượt phải học thi lại](anh-2)
 
 ## Thi sau 1/3/2027 có lâu hơn không?
 

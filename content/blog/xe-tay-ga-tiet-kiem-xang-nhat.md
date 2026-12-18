@@ -11,11 +11,11 @@ anh:
   - pexels: "25533404"
     alt: "Người đàn ông dừng xe tay ga màu đỏ bên đường"
   - pexels: "33267420"
-    alt: "Dãy xe tay ga nhiều màu bày ngoài trời"
+    alt: "Dãy xe tay ga mới, các mẫu ăn xăng ít đáng cân nhắc"
   - pixabay: "6950344"
-    alt: "Dòng xe tay ga chạy trên phố Nha Trang"
+    alt: "Dòng xe tay ga ở Nha Trang, đi nhiều thì tiền xăng chênh"
   - pexels: "30726385"
-    alt: "Người đi xe tay ga dừng chờ đèn ở ngã tư"
+    alt: "Xe tay ga chờ đèn ở ngã tư, so mức ăn xăng các dòng ga"
 summary: "Giá xăng lên xuống mỗi kỳ, chọn xe tay ga tiết kiệm xăng nhất là cách bớt tiền lâu dài. Mẫu nào đứng đầu theo số hãng công bố, mỗi tháng chênh bao nhiêu theo quãng đường bạn đi? Xem bảng so sánh và những điều cần lưu ý khi đọc số liệu."
 faq:
   - q: "Xe tay ga nào tiết kiệm xăng nhất hiện nay trong phân khúc phổ thông?"
@@ -27,7 +27,7 @@ faq:
 
 Nếu bạn đang tìm kiếm mẫu **xe tay ga tiết kiệm xăng nhất** để phục vụ việc đi làm, đi học hàng ngày, mức tiêu thụ nhiên liệu chắc chắn là yếu tố được đặt lên bàn cân đầu tiên. Hiện tại, [{{vision.ten}}](/xe/vision) đang dẫn đầu nhóm xe phổ thông với thông số công bố chỉ {{vision.l100}} lít/100 km, theo sát là [{{janus-125.ten}}](/xe/janus-125) với {{janus-125.l100}} lít/100 km. Việc nắm rõ tiền xăng từng mẫu xe sẽ giúp bạn dự toán chi phí nuôi xe chính xác trước khi xuống tiền mua xe.
 
-![Người đi xe tay ga dừng chờ đèn ở ngã tư](anh-4)
+![Xe tay ga chờ đèn ở ngã tư, so mức ăn xăng các dòng ga](anh-4)
 
 Mức tiêu hao xăng công bố là cơ sở tiêu chuẩn để người mua so sánh mức độ ăn xăng giữa các dòng xe trên cùng một điều kiện thử nghiệm. Dưới đây là bảng đối chiếu thông số và tiền xăng tạm tính với giá xăng {{xang.gia}}/lít:
 
@@ -52,7 +52,7 @@ Trong nhóm xe ga tầm trung phục vụ gia đình hoặc nam giới, [{{air-b
 
 Với những ai chuộng động cơ mạnh mẽ hơn như [{{vario-160.ten}}](/xe/vario-160), mức tiêu thụ nhiên liệu công bố là {{vario-160.l100}} lít/100 km, vẫn ở mức hợp lý với một xe dung tích lớn hơn chạy trong phố.
 
-![Dãy xe tay ga nhiều màu bày ngoài trời](anh-2)
+![Dãy xe tay ga mới, các mẫu ăn xăng ít đáng cân nhắc](anh-2)
 
 ## Tiền xăng hàng tháng chênh lệch thế nào theo nhu cầu đi lại?
 
@@ -75,7 +75,7 @@ Với những ai chuộng động cơ mạnh mẽ hơn như [{{vario-160.ten}}](
 
 Đi càng nhiều, khoảng chênh càng rõ: đi 50 km/ngày, {{vision.ten}} tốn khoảng {{vision.xang50}} mỗi tháng, còn {{vario-160.ten}} tốn khoảng {{vario-160.xang50}}. Bạn có thể sử dụng công cụ tính [chi phí nuôi xe máy](/chi-phi-nuoi-xe) để nhập đúng quãng đường di chuyển của riêng mình và dự tính tổng chi phí gồm cả bảo dưỡng, nhớt máy.
 
-![Dòng xe tay ga chạy trên phố Nha Trang](anh-3)
+![Dòng xe tay ga ở Nha Trang, đi nhiều thì tiền xăng chênh](anh-3)
 
 ## Những điều cần lưu ý khi xem số liệu tiết kiệm xăng
 

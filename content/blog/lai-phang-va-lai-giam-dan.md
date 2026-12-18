@@ -19,13 +19,13 @@ faq:
     a: "Chỉ khi con số lãi phẳng thấp hơn hẳn. Lãi phẳng 1,5%/tháng tương đương khoảng {{phang.lai-that-thang}}/tháng lãi giảm dần, nên muốn so thì phải quy về cùng một kiểu."
 anh:
   - pexels: "38765162"
-    alt: "Xấp tiền polymer Việt Nam đồng xếp hình quạt"
+    alt: "Xấp tiền Việt Nam xếp hình quạt, so lãi phẳng, giảm dần"
   - pexels: "8089862"
-    alt: "Tay cầm tờ tiền 200.000 đồng Việt Nam"
+    alt: "Tay cầm tờ tiền polymer, lãi phẳng nghe rẻ mà đắt"
   - pexels: "32834464"
-    alt: "Người đàn ông ký giấy tờ vay tiền bên bàn"
+    alt: "Người đàn ông ký hợp đồng vay, cần đọc kỹ cách tính lãi"
   - pexels: "28319203"
-    alt: "Tòa nhà ngân hàng Vietcombank bên đường phố"
+    alt: "Tòa nhà ngân hàng Vietcombank, nơi vay theo lãi giảm dần"
 ---
 ## Lãi phẳng và lãi giảm dần khác nhau thế nào?
 
@@ -75,7 +75,7 @@ Tiền lãi tháng cuối chỉ còn {{lich.t12.lai}}, vì lúc đó bạn chỉ
 
 Chênh nhau **{{chenh.phang-giam}}** tiền lãi chỉ vì cách tính. Lãi phẳng 1,5%/tháng tương đương lãi giảm dần khoảng **{{phang.lai-that-thang}}/tháng**.
 
-![Tòa nhà ngân hàng Vietcombank bên đường phố](anh-4)
+![Tòa nhà ngân hàng Vietcombank, nơi vay theo lãi giảm dần](anh-4)
 
 ## Bảng quy đổi lãi phẳng sang lãi suất thật
 
@@ -94,7 +94,7 @@ Cách đọc: một gói "lãi phẳng 1%/tháng" ({{qd1.k12}}/năm) thật ra �
 
 Tháng đầu hai cách tính ra tiền lãi bằng nhau, nên lúc tư vấn nghe như nhau. Khác biệt nằm ở các tháng sau: với lãi giảm dần, mỗi tháng bạn trả bớt gốc nên tiền lãi nhỏ lại; với lãi phẳng, bạn **vẫn trả lãi cho cả phần gốc đã trả xong**.
 
-![Tay cầm tờ tiền 200.000 đồng Việt Nam](anh-2)
+![Tay cầm tờ tiền polymer, lãi phẳng nghe rẻ mà đắt](anh-2)
 
 Tới tháng cuối, bạn chỉ còn nợ một phần nhỏ nhưng vẫn trả lãi như lúc mới vay toàn bộ. Đó là lý do lãi suất thật của lãi phẳng gần gấp đôi con số ghi trên giấy.
 
@@ -104,7 +104,7 @@ Tới tháng cuối, bạn chỉ còn nợ một phần nhỏ nhưng vẫn trả
 - Để ý cách nói: "lãi tính trên số tiền vay" hay "lãi cố định mỗi tháng" thường là lãi phẳng. "Lãi tính trên dư nợ còn lại" là lãi giảm dần.
 - Hỏi thẳng lãi suất quy ra theo năm và tính trên dư nợ còn lại; con số này giúp so các gói dễ hơn.
 
-![Người đàn ông ký giấy tờ vay tiền bên bàn](anh-3)
+![Người đàn ông ký hợp đồng vay, cần đọc kỹ cách tính lãi](anh-3)
 
 ## Kỳ hạn dài hơn thì trả lãi nhiều hơn
 

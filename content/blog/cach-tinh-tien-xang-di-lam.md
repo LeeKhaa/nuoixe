@@ -23,14 +23,14 @@ faq:
     a: "Tiền xăng tỉ lệ thuận với giá xăng: giá xăng tăng bao nhiêu phần trăm thì tiền xăng tăng đúng bấy nhiêu phần trăm, nếu quãng đường và xe không đổi."
 anh:
   - commons: "File:Hanoi Vietnam Waiting-at-the-red-lights-01.jpg"
-    alt: "Người đi xe máy dừng chờ đèn trên phố Hà Nội"
+    alt: "Người đi xe máy chờ đèn trên đường đi làm ở Hà Nội"
     cat: center
   - pexels: "19708425"
-    alt: "Cây xăng Petrolimex bên phố đông xe qua lại"
+    alt: "Cây xăng Petrolimex, nơi xem giá xăng để tính tiền"
   - pexels: "19927459"
-    alt: "Dòng xe máy đi làm trên phố TP.HCM"
+    alt: "Dòng xe đi làm giờ cao điểm, chạy đều đỡ tốn xăng"
   - pexels: "28515992"
-    alt: "Dòng xe máy đi làm qua một ngã tư ở TP.HCM"
+    alt: "Xe máy qua ngã tư TP.HCM trên quãng đường đi làm"
 ---
 ## Đi bao nhiêu km hết bao nhiêu tiền xăng? (bảng tra nhanh)
 
@@ -62,7 +62,7 @@ Bạn cần đúng 3 con số: quãng đường, mức ăn xăng của xe và gi
 
 Km mỗi tháng = km mỗi ngày (tính **cả đi và về**) × số ngày đi.
 
-![Dòng xe máy đi làm qua một ngã tư ở TP.HCM](anh-4)
+![Xe máy qua ngã tư TP.HCM trên quãng đường đi làm](anh-4)
 
 - Đi làm từ thứ Hai tới thứ Bảy thì lấy 26 ngày. Nghỉ cả thứ Bảy thì số ngày ít hơn, hãy đếm theo lịch làm việc thật của bạn.
 - Nhớ cộng quãng đi thêm: đưa đón con, đi chợ, về quê cuối tuần. Phần này hay bị quên và làm tiền xăng thực tế cao hơn dự tính.
@@ -81,7 +81,7 @@ Nếu bạn quen nói "1 lít đi được bao nhiêu km" thì đổi như sau: 
 
 Giá xăng trong nước được điều chỉnh theo kỳ, và giá vùng 1 (thành phố lớn) khác vùng 2. Bài này dùng giá xăng {{xang.gia}}/lít ({{xang.ghi-chu}}). Giá mới nhất có ở trang [giá xăng hôm nay](/gia-xang).
 
-![Cây xăng Petrolimex bên phố đông xe qua lại](anh-2)
+![Cây xăng Petrolimex, nơi xem giá xăng để tính tiền](anh-2)
 
 Nếu xe bạn đổ loại xăng rẻ hơn, hãy thay giá đó vào công thức; tiền xăng giảm đúng theo tỉ lệ giá.
 
@@ -154,7 +154,7 @@ Cách chắc nhất là tự đo mức ăn xăng như ở Bước 2, rồi nhậ
 - Bảo dưỡng đúng hạn: nhớt, lọc gió, bugi.
 - Gộp các việc vặt vào một chuyến thay vì đi nhiều lần.
 
-![Dòng xe máy đi làm trên phố TP.HCM](anh-3)
+![Dòng xe đi làm giờ cao điểm, chạy đều đỡ tốn xăng](anh-3)
 
 ## Tiền xăng chỉ là một phần tiền nuôi xe
 

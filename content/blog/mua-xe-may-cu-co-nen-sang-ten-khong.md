@@ -11,12 +11,14 @@ anh:
   - commons: "File:Honda dealer, Au Co, West Lake (6923130608).jpg"
     alt: "Xe Honda Wave màu đỏ trước cửa hàng Honda"
     chu_thich: "Xe máy trước một cửa hàng Honda ở Hà Nội"
-  - commons: "File:Hanoi street scene- motorbikes (22522817795).jpg"
-    alt: "Người đi xe tay ga chờ đèn đỏ ở Hà Nội"
-  - pexels: "31868582"
-    alt: "Hai người đi xe tay ga qua khu chợ phố cổ"
+  - ai: "Two Vietnamese men at a table signing used motorbike sale and ownership transfer papers, a used scooter parked outside"
+    alt: "Người mua và người bán làm giấy tờ sang tên xe máy"
+    seed: 1
+  - ai: "Buyer crouching to inspect the frame number stamped on a used scooter at a roadside used motorbike shop in Vietnam"
+    alt: "Người mua soi số khung xe tay ga cũ trước khi trả tiền"
+    seed: 1
   - pexels: "27349707"
-    alt: "Cảnh sát giao thông làm nhiệm vụ giữa dòng xe máy"
+    alt: "Cảnh sát giao thông giữa dòng xe, kiểm tra giấy tờ xe"
 summary: "Mua xe máy cũ có nên sang tên không, hay để nguyên tên chủ cũ cho đỡ thủ tục? Nhiều người chọn cách sau cho tới khi bị phạt hoặc dính rắc rối từ chiếc xe. Tiền sang tên thật ra rẻ hơn bạn tưởng, xem bảng phí từng mẫu xe và các rủi ro ngay dưới đây."
 faq:
   - q: "Mua xe máy cũ không sang tên có bị phạt không?"
@@ -42,7 +44,7 @@ Từ 01/01/2025, lỗi không làm thủ tục đăng ký khi thay đổi chủ 
 
 Mức này áp dụng khi cơ quan chức năng phát hiện xe đã đổi chủ mà người mua không làm thủ tục trong thời hạn. Lỗi này **không trừ điểm bằng lái**, nhưng sau khi nộp phạt bạn vẫn phải làm thủ tục sang tên như bình thường. Nghĩa là trốn sang tên không tiết kiệm được gì, chỉ tốn thêm tiền phạt. Số tham khảo theo văn bản, tra ngày {{sl.phat-khong-sang-ten-tu.ngay}}.
 
-![Cảnh sát giao thông làm nhiệm vụ giữa dòng xe máy](anh-4)
+![Cảnh sát giao thông giữa dòng xe, kiểm tra giấy tờ xe](anh-4)
 
 Lưu ý: người đi xe không chính chủ (mượn xe người thân, bạn bè) không bị phạt lỗi này. Lỗi chỉ đặt ra khi xe đã thực sự đổi chủ qua mua bán, cho tặng mà người nhận không đăng ký.
 
@@ -83,7 +85,7 @@ Tỷ lệ chất lượng còn lại theo Thông tư 13/2022/TT-BTC:
 
 Như bảng cho thấy, phí sang tên xe máy cũ chỉ bằng phần rất nhỏ so với giá mua xe. Số trên là tham khảo: giá trong bảng giá của Bộ Tài chính có thể lệch một chút so với giá đề xuất của hãng, và chưa gồm phí công chứng hợp đồng mua bán. Muốn tính đúng xe của bạn, nhập dòng xe và số năm đã dùng ở [công cụ tính phí sang tên xe máy](/phi-sang-ten-xe).
 
-![Người đi xe tay ga dừng chờ đèn đỏ trên phố Hà Nội](anh-2)
+![Người mua và người bán làm giấy tờ sang tên xe máy](anh-2)
 
 ## Rủi ro khi mua xe máy cũ mà không sang tên
 
@@ -94,7 +96,7 @@ Ngoài tiền phạt, để xe đứng tên người khác kéo theo nhiều phi
 - **Rủi ro pháp lý**: xe gây tai nạn hoặc liên quan vụ việc, cơ quan chức năng sẽ xác minh người đứng tên trước. Người bán có thể bị liên lụy, người mua khó chứng minh xe là của mình nếu giấy mua bán viết tay không rõ ràng.
 - **Bảo hiểm và giấy tờ**: mua bảo hiểm, đổi giấy đăng ký khi mất đều cần thông tin chủ xe khớp với giấy tờ.
 
-![Hai người đi xe tay ga qua khu chợ phố cổ](anh-3)
+![Người mua soi số khung xe tay ga cũ trước khi trả tiền](anh-3)
 
 ## Mua xe cũ chỉ có giấy viết tay thì làm sao?
 

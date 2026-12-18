@@ -12,12 +12,11 @@ anh:
     alt: "Biển cấm quay đầu xe ở ngã tư Trường Chinh, Hà Nội"
     chu_thich: "Biển cấm quay đầu: hình tròn viền đỏ, gạch chéo đỏ, thuộc nhóm biển báo cấm (ảnh Hà Nội)"
   - commons: "File:Road sign, Hải Vân Pass, Vietnam (6944549862).jpg"
-    alt: "Biển nền xanh báo địa phận Đà Nẵng trên đèo Hải Vân"
-    chu_thich: "Biển chữ nhật nền xanh chữ trắng thuộc nhóm biển chỉ dẫn: chỉ báo thông tin, không cấm hay bắt buộc"
+    alt: "Biển nền xanh địa phận Đà Nẵng thuộc nhóm biển chỉ dẫn"
   - pexels: "32081868"
-    alt: "Cảnh sát giao thông điều khiển xe trên phố Hà Nội"
+    alt: "Cảnh sát giao thông điều khiển xe, hiệu lệnh cao nhất"
   - pexels: "38430318"
-    alt: "Biển cấm và biển chỉ hướng trên phố đông xe máy"
+    alt: "Biển cấm và biển chỉ hướng cạnh nhau, dễ nhầm khi thi"
 summary: "Phần biển báo khiến nhiều người trượt bằng A1 dù đã học thuộc gần hết bộ đề. Mẹo học biển báo giao thông thi A1 nhanh hơn là nhìn hình và màu để đoán nhóm biển. Đọc bốn mẹo dưới đây cùng lộ trình ôn 5 buổi để vào phòng thi tự tin hơn."
 faq:
   - q: "Đề thi lý thuyết A1 có bao nhiêu câu biển báo?"
@@ -63,7 +62,7 @@ Một câu trong bộ đề hỏi thẳng "có bao nhiêu nhóm biển báo hi�
 | Biển chỉ dẫn | Vuông hoặc chữ nhật, nền xanh | Thông tin, hướng đi, nơi chốn | Vuông xanh là "biết thêm" |
 | Biển phụ | Vuông hoặc chữ nhật, nền trắng, viền đen | Bổ sung cho biển chính | Đi kèm, đứng dưới biển khác |
 
-![Biển nền xanh báo địa phận Đà Nẵng trên đèo Hải Vân](anh-2)
+![Biển nền xanh địa phận Đà Nẵng thuộc nhóm biển chỉ dẫn](anh-2)
 
 Có một ngoại lệ đáng nhớ: biển **STOP (Dừng lại)** nền đỏ chữ trắng thuộc nhóm **hiệu lệnh**, và gặp biển này thì **mọi xe, kể cả xe ưu tiên**, đều phải dừng. Bộ đề có hẳn một câu hỏi "khi gặp biển nào xe ưu tiên theo luật định vẫn phải dừng lại", đáp án là biển STOP.
 
@@ -87,7 +86,7 @@ Biển phụ đặt dưới biển cấm bóp còi ghi khoảng cách là **chi�
 
 Phần lớn câu sai ở phần biển báo đến từ vài cặp biển trông gần giống nhau. Học riêng từng cặp, đặt cạnh nhau, sẽ nhớ lâu hơn học lần lượt từng câu.
 
-![Biển cấm và biển chỉ hướng trên phố đông xe máy](anh-4)
+![Biển cấm và biển chỉ hướng cạnh nhau, dễ nhầm khi thi](anh-4)
 
 | Cặp biển | Cách phân biệt nhanh |
 |---|---|
@@ -111,7 +110,7 @@ Hai câu trong phần quy định chung hỏi về biển báo nhưng không có
 
 Cách nhớ: cái gì "mới đặt ra cho tình huống lúc này" thì có hiệu lực cao hơn. Người điều khiển giao thông đứng đó hôm nay, biển tạm thời đặt vì đường đang sửa, nên đều thắng biển cố định.
 
-![Cảnh sát giao thông điều khiển xe trên phố Hà Nội](anh-3)
+![Cảnh sát giao thông điều khiển xe, hiệu lệnh cao nhất](anh-3)
 
 ## Lộ trình ôn biển báo thi A1 trong 5 buổi
 

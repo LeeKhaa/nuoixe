@@ -11,12 +11,11 @@ anh:
   - pexels: "37881461"
     alt: "Người đi xe máy ở Hà Nội cầm điện thoại khi chờ đèn"
   - commons: "File:Hanoi Traffic (174818911).jpeg"
-    alt: "Dòng xe máy và ô tô trên một con phố Hà Nội"
-    chu_thich: "Cấm dùng tay cầm điện thoại áp dụng cho mọi người lái xe đang di chuyển trên đường bộ"
+    alt: "Phố Hà Nội đông xe, lỗi dùng điện thoại bị trừ điểm"
   - pexels: "41550557"
-    alt: "Người đàn ông ngồi trên xe máy, cúi xem điện thoại"
+    alt: "Người ngồi trên xe máy cúi xem điện thoại cầm tay"
   - pexels: "26806998"
-    alt: "Tài xế xe ôm công nghệ dừng chờ ở ngã tư"
+    alt: "Tài xế xe ôm công nghệ gắn điện thoại chờ ở ngã tư"
 summary: "Gắn điện thoại lên xe máy có bị phạt không khi bạn chỉ xem Google Maps? Ranh giới giữa \"được phép\" và \"bị phạt nặng, trừ điểm bằng\" nằm ở một chi tiết rất nhỏ mà nhiều người hiểu sai. Đọc tiếp để biết bạn đang đứng ở phía nào."
 faq:
   - q: "Gắn điện thoại lên giá đỡ xe máy để xem Google Maps có bị phạt không?"
@@ -47,7 +46,7 @@ Ranh giới nằm ở bàn tay. Tháo máy khỏi giá để xem cho rõ, cầm 
 
 Bảng dưới gom các tình huống hay gặp. Mức tiền và trừ điểm lấy theo Nghị định 168/2024/NĐ-CP, đối chiếu với Cổng hành chính công Nghệ An và LuatVietnam, tra ngày {{sl.phat-dien-thoai-xm-tu.ngay}}.
 
-![Người đàn ông ngồi trên xe máy, cúi xem điện thoại](anh-3)
+![Người ngồi trên xe máy cúi xem điện thoại cầm tay](anh-3)
 
 | Tình huống khi lái xe máy | Có bị phạt không | Mức phạt |
 |---|---|---|
@@ -90,7 +89,7 @@ Từ năm 2025, mỗi giấy phép lái xe có **12 điểm** (Điều 58 Luật
 
 Điểm còn lại xem được trong ứng dụng VNeID. Muốn hiểu bức tranh luật lệ chung cho người đi xe máy (giấy tờ phải mang, bảo hiểm, khí thải, trừ điểm), đọc [cẩm nang luật xe máy](/luat-xe-may).
 
-![Dòng xe máy và ô tô trên một con phố Hà Nội](anh-2)
+![Phố Hà Nội đông xe, lỗi dùng điện thoại bị trừ điểm](anh-2)
 
 ## Gắn điện thoại lên xe máy thế nào cho an toàn?
 
@@ -105,7 +104,7 @@ Không bị phạt chưa có nghĩa là an toàn. Mấy việc nên làm:
 
 Thêm một lưu ý cho người mới học lái: câu hỏi về hành vi bị cấm khi lái xe có trong đề lý thuyết, xem [mẹo học biển báo thi A1](/blog/meo-hoc-bien-bao-giao-thong-thi-a1) và luyện đề ở trang [thi thử bằng lái xe máy A1](/thi-bang-lai-xe-may/thi-thu) (đề ngẫu nhiên, chấm điểm như thi thật).
 
-![Tài xế xe ôm công nghệ dừng chờ ở ngã tư](anh-4)
+![Tài xế xe ôm công nghệ gắn điện thoại chờ ở ngã tư](anh-4)
 
 ## Nên làm gì tiếp?
 

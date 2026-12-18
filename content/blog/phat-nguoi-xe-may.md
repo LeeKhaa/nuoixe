@@ -9,14 +9,14 @@ tool: /muc-phat-xe-may
 cars: []
 anh:
   - pexels: "37350267"
-    alt: "Ngã tư nhìn từ trên cao, xe máy dừng chờ đèn"
+    alt: "Ngã tư nhìn từ trên cao, như góc camera phạt nguội"
     chu_thich: "Góc nhìn từ trên cao xuống ngã tư, giống vị trí đặt camera giám sát giao thông"
   - pexels: "35094495"
-    alt: "Tài xế xe ôm công nghệ ngồi quán xem điện thoại"
+    alt: "Tài xế xe ôm xem điện thoại, tra cứu phạt nguội online"
   - pexels: "37047436"
-    alt: "Dòng xe máy dừng chờ đèn tại một ngã tư"
+    alt: "Dòng xe máy dừng chờ đèn, vượt đèn đỏ hay bị phạt nguội"
   - pexels: "39014977"
-    alt: "Dòng xe máy qua ngã tư có biển cấm ở Hà Nội"
+    alt: "Xe máy qua ngã tư có biển cấm, nơi camera ghi lỗi"
 summary: "Bị camera ghi lỗi mà không hề biết, tới lúc bán xe mới phát hiện còn \"nợ\" phạt. Phạt nguội xe máy tra ở đâu, xử lý thế nào? Xem cách tra biển số của bạn trong một phút và cách nhận ra tin nhắn phạt nguội giả đang lừa nhiều người."
 faq:
   - q: "Phạt nguội xe máy tra ở đâu chính xác nhất?"
@@ -34,7 +34,7 @@ faq:
 
 Phạt nguội xe máy là khi camera ghi lại lỗi của bạn mà CSGT không dừng xe tại chỗ. **Tra cứu theo biển số trên trang của Cục Cảnh sát giao thông hoặc ứng dụng VNeTraffic**; công an gửi thông báo về chủ xe, và **quá {{sl.phat-nguoi-han-giai-quyet}} kể từ ngày gửi mà không đến giải quyết thì xe bị đưa vào trạng thái cảnh báo**. Khi đã có quyết định xử phạt, bạn nộp tiền trực tuyến trên Cổng Dịch vụ công quốc gia.
 
-![Dòng xe máy qua ngã tư có biển cấm ở Hà Nội](anh-4)
+![Xe máy qua ngã tư có biển cấm, nơi camera ghi lỗi](anh-4)
 
 Mức tiền phạt nguội giống hệt phạt tại chỗ, tính theo Nghị định 168/2024/NĐ-CP.
 
@@ -57,7 +57,7 @@ Có hai kênh chính thức, cả hai đều tra theo biển số:
 
 Các trang, ví điện tử hay ứng dụng khác có mục tra phạt nguội thường lấy lại dữ liệu từ các kênh này, nên kết quả có thể chậm hơn. Nếu vừa đi qua chỗ có camera mà tra chưa thấy, hãy tra lại sau vài ngày, vì công an có tới 10 ngày để xác minh rồi mới gửi thông báo.
 
-![Tài xế xe ôm công nghệ ngồi quán xem điện thoại](anh-2)
+![Tài xế xe ôm xem điện thoại, tra cứu phạt nguội online](anh-2)
 
 Biển số xe máy có cả chữ và số, nhập đúng thứ tự in trên biển, không dấu chấm, không gạch ngang. Tra ra kết quả thì ghi lại **thời gian, địa điểm, lỗi và đơn vị phát hiện**, vì đó là nơi bạn sẽ làm việc nếu không giải quyết được ở nơi cư trú.
 
@@ -99,7 +99,7 @@ Camera giao thông và camera AI ở các thành phố lớn thường ghi lại
 
 Muốn tra đủ các lỗi khác (dừng đỗ sai chỗ, không gương, chở quá số người…) kèm số điểm bị trừ, dùng [công cụ tra mức phạt xe máy](/muc-phat-xe-may). Lỗi dùng điện thoại khi lái cũng có thể bị camera ghi lại, xem [gắn điện thoại lên xe máy có bị phạt không](/blog/gan-dien-thoai-len-xe-may-co-bi-phat-khong).
 
-![Dòng xe máy dừng chờ đèn tại một ngã tư](anh-3)
+![Dòng xe máy dừng chờ đèn, vượt đèn đỏ hay bị phạt nguội](anh-3)
 
 ## Cảnh giác tin nhắn phạt nguội giả
 
