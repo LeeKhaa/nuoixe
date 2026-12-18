@@ -1503,6 +1503,166 @@
           "quote": "từ 23/25 điểm trở lên"
         }
       ]
+    },
+    {
+      "key": "dgbs-xm-khoi-diem",
+      "value": 5,
+      "unit": "triệu đồng",
+      "note": "Giá khởi điểm một biển số xe mô tô, xe gắn máy đưa ra đấu giá (khoản 2 Điều 6 Nghị định 156/2024/NĐ-CP); tiền đặt trước bằng giá khởi điểm (khoản 1 Điều 7)",
+      "checked": "2026-12-18",
+      "sources": [
+        {
+          "url": "https://hethongphapluat.com/nghi-dinh-156-2024-nd-cp-nam-2024-quy-dinh-ve-dau-gia-bien-so-xe/chuong-1",
+          "quote": "Giá khởi điểm của một biển số xe mô tô, xe gắn máy đưa ra đấu giá là 5 (năm) triệu đồng"
+        },
+        {
+          "url": "https://nhandan.vn/dau-gia-748215-bien-so-xe-trong-thang-11-post1001982.html",
+          "quote": "giá khởi điểm biển số mô-tô, xe gắn máy là 5 triệu đồng"
+        }
+      ]
+    },
+    {
+      "key": "dgbs-oto-khoi-diem",
+      "value": 40,
+      "unit": "triệu đồng",
+      "note": "Giá khởi điểm một biển số xe ô tô đưa ra đấu giá (Nghị định 156/2024/NĐ-CP)",
+      "checked": "2026-12-18",
+      "sources": [
+        {
+          "url": "https://nhandan.vn/dau-gia-748215-bien-so-xe-trong-thang-11-post1001982.html",
+          "quote": "mức giá khởi điểm của một biển số ô-tô đưa ra đấu giá là 40 triệu đồng"
+        }
+      ]
+    },
+    {
+      "key": "dgbs-xm-ho-so",
+      "value": 50,
+      "unit": "nghìn đồng",
+      "note": "Tiền bán hồ sơ tham gia đấu giá một biển số xe mô tô, xe gắn máy (khoản 1 Điều 8 Nghị định 156/2024/NĐ-CP)",
+      "checked": "2026-12-18",
+      "sources": [
+        {
+          "url": "https://hethongphapluat.com/nghi-dinh-156-2024-nd-cp-nam-2024-quy-dinh-ve-dau-gia-bien-so-xe/chuong-1",
+          "quote": "50 (năm mươi) nghìn đồng trên một biển số xe mô tô, xe gắn máy"
+        }
+      ]
+    },
+    {
+      "key": "dgbs-xm-buoc-gia",
+      "value": 500,
+      "unit": "nghìn đồng",
+      "note": "Bước giá khi đấu giá biển số xe mô tô, xe gắn máy (khoản 2 Điều 7 Nghị định 156/2024/NĐ-CP)",
+      "checked": "2026-12-18",
+      "sources": [
+        {
+          "url": "https://hethongphapluat.com/nghi-dinh-156-2024-nd-cp-nam-2024-quy-dinh-ve-dau-gia-bien-so-xe/chuong-1",
+          "quote": "đối với đấu giá biển số xe mô tô, xe gắn máy là 500 (năm trăm) nghìn đồng"
+        }
+      ]
+    },
+    {
+      "key": "dgbs-oto-buoc-gia",
+      "value": 5,
+      "unit": "triệu đồng",
+      "note": "Bước giá khi đấu giá biển số xe ô tô (khoản 2 Điều 7 Nghị định 156/2024/NĐ-CP)",
+      "checked": "2026-12-18",
+      "sources": [
+        {
+          "url": "https://hethongphapluat.com/nghi-dinh-156-2024-nd-cp-nam-2024-quy-dinh-ve-dau-gia-bien-so-xe/chuong-1",
+          "quote": "Bước giá đối với đấu giá biển số xe ô tô là 5 (năm) triệu đồng"
+        }
+      ]
+    },
+    {
+      "key": "dgbs-niem-yet",
+      "value": 30,
+      "unit": "ngày",
+      "note": "Danh sách biển số được niêm yết ít nhất 30 ngày trước ngày tổ chức phiên đấu giá (khoản 3 Điều 13 Nghị định 156/2024/NĐ-CP)",
+      "checked": "2026-12-18",
+      "sources": [
+        {
+          "url": "https://hethongphapluat.com/nghi-dinh-156-2024-nd-cp-nam-2024-quy-dinh-ve-dau-gia-bien-so-xe/chuong-2",
+          "quote": "ít nhất 30 ngày trước ngày tổ chức phiên đấu giá"
+        }
+      ]
+    },
+    {
+      "key": "dgbs-nop-tien",
+      "value": 30,
+      "unit": "ngày",
+      "note": "Thời hạn nộp đủ tiền trúng đấu giá, tính từ ngày có văn bản điện tử Thông báo kết quả trúng đấu giá (Điều 19 Nghị định 156/2024/NĐ-CP)",
+      "checked": "2026-12-18",
+      "sources": [
+        {
+          "url": "https://hethongphapluat.com/nghi-dinh-156-2024-nd-cp-nam-2024-quy-dinh-ve-dau-gia-bien-so-xe/chuong-2",
+          "quote": "Trong thời hạn 30 ngày kể từ ngày có văn bản điện tử Thông báo kết quả trúng đấu giá"
+        }
+      ]
+    },
+    {
+      "key": "dgbs-2026-thu",
+      "value": 4300,
+      "unit": "tỷ đồng",
+      "note": "Tiền thu từ đấu giá biển số xe năm 2026 (tính đến đầu tháng 11/2026), nộp ngân sách",
+      "checked": "2026-12-18",
+      "sources": [
+        {
+          "url": "https://baoxaydung.vn/nam-2026-dau-gia-bien-so-xe-thu-4300-ty-dong-bien-trung-dau-gia-cao-nhat-hon-6-ty-dong-192261109152006456.htm",
+          "quote": "Qua đó thu về 4.300 tỷ đồng nộp ngân sách nhà nước."
+        }
+      ]
+    },
+    {
+      "key": "dgbs-2026-xm-trung",
+      "value": 100000,
+      "unit": "biển",
+      "note": "Số biển số mô tô, xe gắn máy đấu giá thành công năm 2026 (tính đến đầu tháng 11/2026)",
+      "checked": "2026-12-18",
+      "sources": [
+        {
+          "url": "https://baoxaydung.vn/nam-2026-dau-gia-bien-so-xe-thu-4300-ty-dong-bien-trung-dau-gia-cao-nhat-hon-6-ty-dong-192261109152006456.htm",
+          "quote": "Số này gồm hơn 50.000 biển số ô tô và 100.000 biển số mô tô, xe gắn máy."
+        }
+      ]
+    },
+    {
+      "key": "dgbs-2026-xm-cao-nhat",
+      "value": 1598,
+      "unit": "triệu đồng",
+      "note": "Biển xe máy trúng đấu giá cao nhất năm 2026 (65AB-999.99): 1,598 tỷ đồng = 1.598 triệu đồng",
+      "checked": "2026-12-18",
+      "sources": [
+        {
+          "url": "https://baoxaydung.vn/nam-2026-dau-gia-bien-so-xe-thu-4300-ty-dong-bien-trung-dau-gia-cao-nhat-hon-6-ty-dong-192261109152006456.htm",
+          "quote": "65AB-999.99 trúng đấu giá 1,598 tỷ đồng"
+        }
+      ]
+    },
+    {
+      "key": "dgbs-t11-tong",
+      "value": 748215,
+      "unit": "biển",
+      "note": "Tổng số biển số đưa ra đấu giá đợt tháng 11/2026",
+      "checked": "2026-12-18",
+      "sources": [
+        {
+          "url": "https://nhandan.vn/dau-gia-748215-bien-so-xe-trong-thang-11-post1001982.html",
+          "quote": "Dự kiến sẽ có 748.215 biển số xe được đưa ra đấu giá"
+        }
+      ]
+    },
+    {
+      "key": "dgbs-t11-xm",
+      "value": 422880,
+      "unit": "biển",
+      "note": "Số biển số xe máy trong đợt đấu giá tháng 11/2026",
+      "checked": "2026-12-18",
+      "sources": [
+        {
+          "url": "https://nhandan.vn/dau-gia-748215-bien-so-xe-trong-thang-11-post1001982.html",
+          "quote": "325.335 biển ô tô và 422.880 biển xe máy"
+        }
+      ]
     }
   ]
 }
