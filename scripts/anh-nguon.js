@@ -67,7 +67,14 @@ const pexelsHeaders = () => {
   return { authorization: env('PEXELS_API_KEY') };
 };
 export async function pexelsPhoto(id, fetchFn = fetch) {
-  return fromPexels(await getJson(`https://api.pexels.com/v1/photos/${encodeURIComponent(id)}`, pexelsHeaders(), fetchFn));
+  try {
+    return fromPexels(await getJson(`https://api.pexels.com/v1/photos/${encodeURIComponent(id)}`, pexelsHeaders(), fetchFn));
+  } catch (e) {
+    // API hết lượt trong giờ (429): ảnh đã ghim thì tải thẳng từ CDN của Pexels, ghi công chung "Pexels"
+    if (!/ 429$/.test(e.message) || !/^\d+$/.test(String(id))) throw e;
+    return { nguon: 'pexels', key: `pexels:${id}`, pexels: String(id), url: `https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=1600`,
+      credit: 'Ảnh: Pexels', artist: 'Pexels', license: 'Giấy phép Pexels', source: `https://www.pexels.com/photo/${id}/`, moTa: '' };
+  }
 }
 export async function pexelsSearch(q, fetchFn = fetch) {
   const u = new URL('https://api.pexels.com/v1/search');
