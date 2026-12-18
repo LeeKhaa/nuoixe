@@ -7,7 +7,7 @@ keyword: "trả góp 0%"
 category: tra-gop
 tool: /tra-gop-xe-may
 cars: [air-blade-160]
-summary: "Chỉ thật sự 0% khi không có khoản phí nào. Ví dụ gói 0% kèm bảo hiểm khoản vay 5% và phí thu hộ mỗi kỳ: bạn trả thêm {{0.tong-them}}, tương đương lãi suất thật {{0.lai-that-nam}}/năm."
+summary: "\"Trả góp 0%\" nghe như mua xe không mất thêm đồng nào, nhưng hợp đồng có thể giấu các khoản phí khiến tổng tiền tăng đáng kể. Xem ví dụ tính sẵn, danh sách câu hỏi nên hỏi cửa hàng và cách đọc hợp đồng trong năm phút trước khi ký."
 faq:
   - q: "Gói 0% không có phí nào thì có mất thêm tiền không?"
     a: "Không. Ví dụ vay {{vay.so-vay}} trong 12 tháng, 0% và không phí: mỗi tháng trả {{0sach.tra-thang}}, tổng đúng bằng số vay."
@@ -23,14 +23,16 @@ anh:
   - commons: "File:Motorbikes in Hanoi (22901065530).jpg"
     alt: "Hàng xe máy đỗ dọc bờ Hồ Tây, Hà Nội về đêm"
     cat: center
-  - tim: "contract fine print magnifying glass"
-    alt: "Kính lúp soi dòng chữ nhỏ trong hợp đồng"
-  - tim: "motorcycle dealership showroom"
-    alt: "Khách xem xe trong cửa hàng xe máy"
+  - pexels: "7821937"
+    alt: "Kính lúp soi phần điều khoản của hợp đồng"
+  - pexels: "5622293"
+    alt: "Khách hỏi nhân viên bán hàng bên dãy xe máy"
 ---
-**Trả góp 0%** chỉ có nghĩa là **lãi suất bằng 0**, chưa chắc bạn không mất thêm đồng nào. Nếu gói kèm bảo hiểm khoản vay, phí hồ sơ hay phí thu hộ, bạn vẫn trả nhiều hơn giá xe; quy ra lãi suất thì không còn là 0%. Ví dụ trong bài, gói 0% có phí tương đương lãi suất thật **{{0.lai-that-nam}}/năm**.
+Trả góp 0% là chương trình bạn gặp ở gần như mọi cửa hàng xe máy, nhất là dịp cuối năm. Gói này có thể rất có lợi, hoặc đắt hơn vay thường, tùy vào những gì đi kèm.
 
 ## Trả góp 0% là gì?
+
+**Trả góp 0%** chỉ có nghĩa là **lãi suất bằng 0**, chưa chắc bạn không mất thêm đồng nào. Nếu gói kèm bảo hiểm khoản vay, phí hồ sơ hay phí thu hộ, bạn vẫn trả nhiều hơn giá xe; quy ra lãi suất thì không còn là 0%. Ví dụ trong bài, gói 0% có phí tương đương lãi suất thật **{{0.lai-that-nam}}/năm**.
 
 Đây là gói vay mua xe mà công ty tài chính (hoặc cửa hàng phối hợp với công ty tài chính) **không tính lãi trên số tiền vay**. Bạn trả trước một phần, phần còn lại chia đều theo số tháng.
 
@@ -54,7 +56,7 @@ Công ty tài chính ít khi công bố một bảng phí chung cho gói 0%, nê
 - **Giá xe khi mua trả góp**: cũng theo Home Credit, giá xe có thể bị đẩy lên **{{sl.gia-tra-gop-chenh-tu}} đến {{sl.gia-tra-gop-chenh-den}}** so với trả thẳng bằng tiền mặt. Khoản chênh này không nằm trong hợp đồng vay nên rất dễ bị bỏ sót.
 - **Phí trả trước hạn**: Home Credit ghi khoản vay lãi 0% được tất toán sớm miễn phí, còn khoản vay có lãi trên 0% phải đóng thêm {{sl.hc-phi-tat-toan}} giá trị khoản vay. Công ty khác có thể tính khác, nên vẫn phải hỏi.
 
-![Kính lúp soi dòng chữ nhỏ trong hợp đồng](anh-2)
+![Kính lúp soi phần điều khoản của hợp đồng](anh-2)
 
 ## Ví dụ: gói 0% có phí với {{ab160.ten}}
 
@@ -101,7 +103,7 @@ Nếu tiền trả mỗi tháng của gói 0% quá sức, kéo dài kỳ hạn �
 
 Xin tất cả câu trả lời bằng giấy hoặc ghi trong hợp đồng, đừng chỉ nghe tư vấn miệng.
 
-![Khách xem xe trong cửa hàng xe máy](anh-3)
+![Khách hỏi nhân viên bán hàng bên dãy xe máy](anh-3)
 
 ## Cách đọc hợp đồng gói 0% trong 5 phút
 

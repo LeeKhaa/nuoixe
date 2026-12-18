@@ -10,13 +10,14 @@ cars: [vision, lead-125, air-blade-160, wave-alpha-110]
 anh:
   - pexels: "12741656"
     alt: "Thợ bảo dưỡng xe tay ga đặt trên bàn nâng"
-    chu_thich: "Ảnh minh họa: thay dầu động cơ theo mốc km trong sách hướng dẫn"
+    chu_thich: "Thay dầu động cơ theo mốc km trong sách hướng dẫn"
   - pexels: "41253516"
     alt: "Tay cầm que thăm dầu kiểm tra mức nhớt động cơ"
-    chu_thich: "Ảnh minh họa: rút que thăm để xem mức và màu nhớt"
-  - tim: "pouring engine oil motorcycle"
-    alt: "Rót nhớt mới vào lỗ đổ dầu của động cơ"
-summary: "Với xe Honda đang bán ở Việt Nam, sách hướng dẫn sử dụng đặt mốc thay dầu động cơ lần đầu ở khoảng {{sl.nhot-honda-lan-dau}}, sau đó cứ khoảng {{sl.nhot-honda-dinh-ky}} thay một lần. Đi trên {{sl.nhot-honda-km-thang}}, hay chạy dưới mưa, đường bụi hoặc tốc độ cao thì nên thay sớm hơn mốc này."
+    chu_thich: "Rút que thăm để xem mức và màu nhớt"
+  - ai: "mechanic pouring fresh golden engine oil from a plain unlabeled metal jug into the oil filler hole of a scooter engine, small motorbike repair shop in Vietnam, close-up, daylight"
+    seed: 1
+    alt: "Thợ rót nhớt mới vào lỗ đổ dầu của xe tay ga"
+summary: "Thay nhớt sớm thì tốn tiền, thay muộn thì máy mòn mà không hay. Mốc đúng cho xe của bạn đã nằm sẵn trong sách của hãng, chỉ là ít ai mở ra đọc. Xem ngay bảng mốc theo từng dòng xe và những dấu hiệu báo bạn nên thay sớm hơn."
 faq:
   - q: "Xe máy mới mua chạy bao nhiêu km thì thay nhớt lần đầu?"
     a: "Với Lead 125, Air Blade 125/160, đèn báo thay dầu sáng lần đầu khi xe chạy được khoảng {{sl.nhot-honda-lan-dau}}, theo sách hướng dẫn sử dụng của Honda Việt Nam. Xe hãng khác xem đúng mốc trong sổ bảo hành của xe."
@@ -29,11 +30,13 @@ faq:
   - q: "Thay nhớt xe máy hết bao nhiêu tiền?"
     a: "Tùy loại nhớt và nơi thay, nên hỏi giá trước tại cửa hàng. Xe tay ga cỡ Vision chỉ cần khoảng {{sl.nhot-vision}} nhớt mỗi lần, nên một chai nhỏ là đủ; tiền nhớt cả năm thì nhân giá mỗi lần với số lần thay."
 ---
-Thay nhớt xe máy bao nhiêu km là theo mốc trong sách hướng dẫn của chính chiếc xe. **Với các xe Honda như Lead 125, Air Blade 125/160, mốc thay dầu động cơ lần đầu là khoảng {{sl.nhot-honda-lan-dau}}, sau đó cứ khoảng {{sl.nhot-honda-dinh-ky}} thay một lần.** Đi trên {{sl.nhot-honda-km-thang}}, hay chạy dưới mưa, đường bụi hoặc tốc độ cao thì nên thay sớm hơn mốc đó.
+Thay nhớt xe máy bao nhiêu km mỗi lần, mỗi tiệm sửa xe trả lời một kiểu: có nơi bảo một nghìn, có nơi bảo vài nghìn cây số. Con số đáng tin nhất là con số chính hãng xe ghi trong sách hướng dẫn đi kèm xe.
 
 Các mốc trong bài lấy từ sách hướng dẫn sử dụng do Honda Việt Nam đăng trên trang của hãng, tra ngày {{sl.nhot-honda-dinh-ky.ngay}}. Xe hãng khác có lịch riêng, nên bảng dưới đây là để hiểu cách tính, còn con số đúng cho xe của bạn vẫn là con số trong sổ bảo hành.
 
 ## Thay nhớt xe máy bao nhiêu km theo khuyến cáo của hãng?
+
+Thay nhớt xe máy bao nhiêu km là theo mốc trong sách hướng dẫn của chính chiếc xe. **Với các xe Honda như Lead 125, Air Blade 125/160, mốc thay dầu động cơ lần đầu là khoảng {{sl.nhot-honda-lan-dau}}, sau đó cứ khoảng {{sl.nhot-honda-dinh-ky}} thay một lần.** Đi trên {{sl.nhot-honda-km-thang}}, hay chạy dưới mưa, đường bụi hoặc tốc độ cao thì nên thay sớm hơn mốc đó.
 
 Xe tay ga Honda đời mới có **đèn báo thay dầu** trên đồng hồ. Sách hướng dẫn Lead 125 ghi đèn này sáng lần đầu khi xe chạy được khoảng {{sl.nhot-honda-lan-dau}}, và sáng lại sau mỗi khoảng {{sl.nhot-honda-dinh-ky}} kể từ khi cài đặt lại. Sách Air Blade 125/160 ghi cùng hai mốc đó.
 
@@ -89,7 +92,7 @@ Lượng dầu mỗi xe khác nhau, ghi ở mục thông số kỹ thuật cuố
 
 Sách Vision ghi hai mức dầu sau khi xả tùy phiên bản; con số trong bảng là mức lớn hơn. "Sau khi rã máy" là khi sửa lớn, máy khô hoàn toàn; thay nhớt thường chỉ cần mức "sau khi xả".
 
-![Rót nhớt mới vào lỗ đổ dầu của động cơ](anh-3)
+![Thợ rót nhớt mới vào lỗ đổ dầu của xe tay ga](anh-3)
 
 Điểm quan trọng nhất khi chọn nhớt là **đúng chuẩn cho loại xe**:
 

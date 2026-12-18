@@ -14,9 +14,9 @@ anh:
   - pexels: "37773433"
     alt: "Đồng hồ xe số Yamaha có kim báo xăng và vạch đỏ"
     chu_thich: "Kim báo xăng chạm vạch đỏ là lúc nên ghé cây xăng"
-  - tim: "scooter fuel tank cap"
-    alt: "Nắp bình xăng xe tay ga đang mở"
-summary: "Bình xăng xe máy phổ thông chứa từ {{wave-alpha-110.binh}} lít (Wave Alpha, Blade, Super Cub) đến {{nmax.binh}} lít (NMAX); Vision {{vision.binh}} lít, Air Blade {{air-blade-125.binh}} lít, Lead {{lead-125.binh}} lít. Với giá xăng {{xang.gia}}/lít, đổ đầy bình Vision từ lúc cạn hết khoảng {{vision.day-binh}}."
+  - pexels: "5027472"
+    alt: "Nắp bình xăng trên thân xe máy"
+summary: "Đổ đầy bình hết bao nhiêu tiền, chạy được bao xa và khi kim chạm vạch đỏ thì còn bao nhiêu xăng để tới cây gần nhất? Bảng dưới gom đủ cho hơn 30 mẫu xe Honda, Yamaha, lấy từ sách hướng dẫn của hãng, để bạn không còn phải đoán."
 faq:
   - q: "Bình xăng xe Vision bao nhiêu lít, đổ đầy hết bao nhiêu tiền?"
     a: "Honda Vision có bình xăng {{vision.binh}} lít theo thông số của hãng. Với giá xăng {{xang.gia}}/lít ({{xang.ghi-chu}}), đổ đầy từ lúc bình cạn hết khoảng {{vision.day-binh}}."
@@ -29,9 +29,13 @@ faq:
   - q: "Sao đổ đầy bình thực tế ít tiền hơn bảng?"
     a: "Vì bảng tính như bình cạn hẳn. Thực tế người ta thường đổ khi kim còn ở vạch E hoặc vạch đỏ, lúc đó trong bình vẫn còn khoảng một lít xăng."
 ---
-**Dung tích bình xăng xe máy** đang bán chính hãng ở Việt Nam nằm trong khoảng **{{wave-alpha-110.binh}} lít** (Wave Alpha, Blade, Super Cub C125) đến **{{nmax.binh}} lít** (Yamaha NMAX), riêng hai mẫu xe thể thao CBR150R và R15 có bình lớn hơn hẳn. Xe tay ga phổ biến như Vision chứa **{{vision.binh}} lít**, Air Blade **{{air-blade-125.binh}} lít**, Lead **{{lead-125.binh}} lít**; đổ đầy bình từ lúc cạn tốn từ **{{wave-alpha-110.day-binh}}** đến khoảng **{{nmax.day-binh}}** với giá xăng hiện tại.
+Dung tích bình xăng xe máy là thông số ít người hỏi khi mua xe, nhưng lại quyết định bạn ghé cây xăng bao nhiêu lần mỗi tuần và có bị "chết máy giữa đường" hay không.
 
 Bài dưới đây gom dung tích bình của hơn 30 mẫu xe Honda, Yamaha đang có trên site, kèm tiền đổ đầy, số km mỗi lít, và lượng xăng còn lại khi đồng hồ báo vạch E theo sách hướng dẫn của hãng.
+
+## Bình xăng xe máy chứa được bao nhiêu lít?
+
+**Dung tích bình xăng xe máy** đang bán chính hãng ở Việt Nam nằm trong khoảng **{{wave-alpha-110.binh}} lít** (Wave Alpha, Blade, Super Cub C125) đến **{{nmax.binh}} lít** (Yamaha NMAX), riêng hai mẫu xe thể thao CBR150R và R15 có bình lớn hơn hẳn. Xe tay ga phổ biến như Vision chứa **{{vision.binh}} lít**, Air Blade **{{air-blade-125.binh}} lít**, Lead **{{lead-125.binh}} lít**; đổ đầy bình từ lúc cạn tốn từ **{{wave-alpha-110.day-binh}}** đến khoảng **{{nmax.day-binh}}** với giá xăng hiện tại.
 
 ## Cách đọc bảng dung tích bình xăng
 
@@ -64,7 +68,7 @@ Giá xăng đổi theo kỳ điều chỉnh, các số tiền trong bài tự c�
 
 Trong nhóm tay ga, **Lead và SH160i** có bình lớn nhất của Honda, còn **Air Blade** chỉ có {{air-blade-125.binh}} lít dù là xe 125 đến 160 phân khối. Bình nhỏ không có nghĩa là xe tốn xăng hơn, chỉ là bạn phải ghé cây xăng thường hơn.
 
-![Nắp bình xăng xe tay ga đang mở](anh-3)
+![Nắp bình xăng trên thân xe máy](anh-3)
 
 ## Dung tích bình xăng xe số
 

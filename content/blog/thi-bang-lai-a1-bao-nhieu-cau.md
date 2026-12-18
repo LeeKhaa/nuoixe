@@ -10,13 +10,13 @@ tool: /thi-bang-lai-xe-may
 anh:
   - pexels: "35571660"
     alt: "Phòng máy tính nhiều người ngồi làm bài trên máy"
-    chu_thich: "Ảnh minh họa; phần lý thuyết A1 làm trắc nghiệm trên máy tính tại nơi sát hạch"
+    chu_thich: "Phần lý thuyết A1 làm trắc nghiệm trên máy tính tại nơi sát hạch"
   - pexels: "34888554"
     alt: "Người lái xe máy nhỏ qua bãi tập có thùng và lốp"
-    chu_thich: "Ảnh minh họa bãi tập lái; sân thi A1 thật có hình số 8, vạch đường thẳng, vạch cản và đường gồ ghề"
-  - tim: "studying traffic signs book"
-    alt: "Người học luật giao thông với sách và bút"
-summary: "Đến hết tháng 2/2027, đề lý thuyết A1 có {{sl.gplx-a1-cau}}, làm trong {{sl.gplx-a1-phut}}, đậu khi đúng từ {{sl.gplx-a1-dat}} và không sai câu điểm liệt. Từ 1/3/2027 theo Thông tư 108/2026/TT-BCA, đề tăng lên {{sl.gplx-2027-cau}}, làm trong {{sl.gplx-2027-phut}}, phải đúng từ {{sl.gplx-2027-dat}}. Thực hành chấm trên thang {{sl.gplx-th-thang}}, đạt từ {{sl.gplx-th-dat}}."
+    chu_thich: "Bãi tập lái; sân thi A1 thật có hình số 8, vạch đường thẳng, vạch cản và đường gồ ghề"
+  - pexels: "6958538"
+    alt: "Người trẻ ngồi học bài với sách và vở ghi"
+summary: "Đề thi A1 sắp đổi và nhiều người đang phân vân nên thi ngay hay chờ. Số câu, thời gian làm bài và số câu được sai giữa đề cũ và đề mới khác nhau thế nào? Xem bảng so sánh để chọn thời điểm thi có lợi nhất cho bạn."
 faq:
   - q: "Thi bằng lái A1 năm 2026 bao nhiêu câu?"
     a: "Đề lý thuyết A1 hiện có {{sl.gplx-a1-cau}}, làm trong {{sl.gplx-a1-phut}}, trong đó có 1 câu điểm liệt, theo Thông tư 12/2025/TT-BCA áp dụng đến hết tháng 2/2027."
@@ -29,11 +29,13 @@ faq:
   - q: "Nên thi A1 trước hay sau 1/3/2027?"
     a: "Nếu đã sẵn sàng, thi trước 1/3/2027 sẽ gặp đề ngắn hơn ({{sl.gplx-a1-cau}} thay vì {{sl.gplx-2027-cau}}). Thi sau mốc đó thì đề dài hơn nhưng số câu được sai vẫn là 4, nên điều quan trọng nhất vẫn là ôn đều."
 ---
-Thi bằng lái A1 bao nhiêu câu tùy bạn thi trước hay sau ngày 1/3/2027. **Đến hết tháng 2/2027, đề lý thuyết có {{sl.gplx-a1-cau}}, làm trong {{sl.gplx-a1-phut}}, đậu khi đúng từ {{sl.gplx-a1-dat}}** và không sai câu điểm liệt. **Từ 1/3/2027, đề tăng lên {{sl.gplx-2027-cau}}, làm trong {{sl.gplx-2027-phut}}, phải đúng từ {{sl.gplx-2027-dat}}** theo Thông tư 108/2026/TT-BCA.
-
-Phần thực hành vẫn chấm trên thang **{{sl.gplx-th-thang}}**, đạt từ **{{sl.gplx-th-dat}}**. Bài này gom đủ số câu, số điểm, cách tính điểm và các lỗi hay làm trượt của cả hai phần, theo quy định hiện hành và quy định mới.
+Thi bằng lái A1 bao nhiêu câu là câu hỏi đầu tiên khi bắt đầu ôn thi, và năm nay câu trả lời phụ thuộc vào ngày bạn vào phòng thi, vì Bộ Công an vừa ban hành quy định sát hạch mới. Bài này gom đủ số câu, số điểm, cách tính điểm và các lỗi hay làm trượt của cả hai phần, theo quy định hiện hành và quy định mới.
 
 ## Thi bằng lái A1 bao nhiêu câu: bảng so sánh hiện hành và từ 1/3/2027
+
+Thi bằng lái A1 bao nhiêu câu tùy bạn thi trước hay sau ngày 1/3/2027. **Đến hết tháng 2/2027, đề lý thuyết có {{sl.gplx-a1-cau}}, làm trong {{sl.gplx-a1-phut}}, đậu khi đúng từ {{sl.gplx-a1-dat}}** và không sai câu điểm liệt. **Từ 1/3/2027, đề tăng lên {{sl.gplx-2027-cau}}, làm trong {{sl.gplx-2027-phut}}, phải đúng từ {{sl.gplx-2027-dat}}** theo Thông tư 108/2026/TT-BCA.
+
+Phần thực hành vẫn chấm trên thang **{{sl.gplx-th-thang}}**, đạt từ **{{sl.gplx-th-dat}}**.
 
 Thông tư 108/2026/TT-BCA của Bộ Công an được ban hành cuối tháng 6/2026, có hiệu lực từ 1/7/2026 và thay Thông tư 12/2025/TT-BCA. Tuy vậy, nội dung sát hạch lý thuyết và thực hành trong hình **chỉ áp dụng từ 1/3/2027**; trước mốc đó, đề thi vẫn theo quy định cũ.
 
@@ -64,7 +66,7 @@ Theo LuatVietnam, đề {{sl.gplx-a1-cau}} được bốc ngẫu nhiên từ b�
 
 Mỗi câu tính 1 điểm, mỗi câu có từ 2 đến 4 đáp án. Câu điểm liệt được bốc từ nhóm **{{sl.gplx-a1-liet}}** về tình huống mất an toàn nghiêm trọng; chọn sai câu này là trượt phần lý thuyết dù tổng điểm đủ.
 
-![Người học luật giao thông với sách và bút](anh-3)
+![Người trẻ ngồi học bài với sách và vở ghi](anh-3)
 
 Hai nhóm nặng điểm nhất là **quy tắc giao thông** và **biển báo**, cộng lại chiếm hơn nửa đề, nên đây là hai phần nên học trước. Cách nhớ nhanh theo nhóm biển có trong bài [mẹo học biển báo giao thông thi A1](/blog/meo-hoc-bien-bao-giao-thong-thi-a1); muốn luyện riêng thì vào [chương biển báo của bộ đề A1](/thi-bang-lai-xe-may/bien-bao).
 

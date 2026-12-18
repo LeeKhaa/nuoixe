@@ -10,11 +10,11 @@ cars: [air-blade-160, vision]
 anh:
   - commons: "File:Xe-Air-Blade-Tai-Viet-Nam.jpg"
     alt: "Xe Honda Air Blade màu đen nâu đỗ trước cổng nhà"
-  - tim: "counting cash money hands"
-    alt: "Hai bàn tay đếm xấp tiền mặt"
-  - tim: "new scooters showroom"
-    alt: "Xe tay ga mới xếp hàng trong cửa hàng"
-summary: "Trả trước càng nhiều thì lãi càng ít: mỗi {{tt.trieu}} trả trước thêm bớt được {{tt.lai-moi-trieu12}} tiền lãi nếu vay 12 tháng, lãi giảm dần 1,5%/tháng. Mức 30% đến {{tt50.pct}} giá xe là hợp lý nếu sau khi trả vẫn còn tiền dự phòng."
+  - pixabay: "3565700"
+    alt: "Tay bấm máy tính, tay cầm xấp tiền đồng"
+  - pexels: "33267420"
+    alt: "Dãy xe tay ga nhiều màu xếp hàng trưng bày"
+summary: "Trả trước ít thì giữ được tiền mặt, trả trước nhiều thì bớt lãi, nhưng mức nào mới hợp lý cho bạn? Bảng đặt năm mức trả trước cạnh nhau, cùng một xe, cùng lãi suất, sẽ cho bạn thấy ngay mỗi triệu bỏ thêm tiết kiệm được bao nhiêu."
 faq:
   - q: "Mua xe trả góp không trả trước được không?"
     a: "Có gói cho trả trước 0 đồng, nhưng bạn vay cả giá xe nên tiền góp và tiền lãi cao nhất. Với {{ab160.ten}}, vay 12 tháng lãi giảm dần 1,5%/tháng, trả trước 0 đồng tốn {{tt0.lai12}} tiền lãi, nhiều hơn {{tt.them-lai-30-0-12}} so với trả trước 30%."
@@ -25,11 +25,13 @@ faq:
   - q: "Có nên vay kỳ hạn dài để trả trước nhiều hơn không?"
     a: "Kỳ hạn dài làm tiền lãi tăng nhanh. Mỗi {{tt.trieu}} vay giảm dần 1,5%/tháng tốn {{tt.lai-moi-trieu12}} lãi trong 12 tháng nhưng {{tt.lai-moi-trieu24}} trong 24 tháng."
 ---
-Trả trước bao nhiêu khi mua xe trả góp phụ thuộc vào số tiền bạn có, nhưng nguyên tắc rất đơn giản: **trả trước càng nhiều thì vay càng ít, tiền góp mỗi tháng và tổng lãi càng thấp**. Với lãi giảm dần 1,5%/tháng, mỗi {{tt.trieu}} trả trước thêm giúp bớt **{{tt.lai-moi-trieu12}}** tiền lãi nếu vay 12 tháng. Mức hợp lý cho đa số người là từ 30% đến {{tt50.pct}} giá xe, miễn là trả xong vẫn còn tiền dự phòng.
+Trả trước bao nhiêu khi mua xe trả góp là quyết định đầu tiên khi ký hợp đồng vay, và cũng là quyết định ảnh hưởng nhiều nhất tới tổng tiền lãi bạn phải trả.
 
 Ví dụ trong bài: {{ab160.ten}} giá hãng đề xuất {{ab160.gia}}, vay lãi giảm dần 1,5%/tháng. Đây là gói minh họa, không phải gói của cửa hàng hay công ty tài chính nào.
 
 ## Trả trước nhiều hay ít khác nhau bao nhiêu?
+
+Trả trước bao nhiêu khi mua xe trả góp phụ thuộc vào số tiền bạn có, nhưng nguyên tắc rất đơn giản: **trả trước càng nhiều thì vay càng ít, tiền góp mỗi tháng và tổng lãi càng thấp**. Với lãi giảm dần 1,5%/tháng, mỗi {{tt.trieu}} trả trước thêm giúp bớt **{{tt.lai-moi-trieu12}}** tiền lãi nếu vay 12 tháng. Mức hợp lý cho đa số người là từ 30% đến {{tt50.pct}} giá xe, miễn là trả xong vẫn còn tiền dự phòng.
 
 Bảng dưới đặt 5 mức trả trước cạnh nhau, cùng một xe, cùng lãi suất:
 
@@ -64,7 +66,7 @@ Nói cách khác, mỗi đồng bạn đưa vào trả trước đang "sinh lờ
 - **Thu nhập không đều** (làm tự do, bán hàng, chạy xe công nghệ). Tiền góp mỗi tháng thấp giúp tháng ít việc vẫn trả được, tránh trễ hạn.
 - **Gói vay lãi cao hoặc nhiều phí.** Khoản vay càng đắt thì càng nên vay ít.
 
-![Hai bàn tay đếm xấp tiền mặt](anh-2)
+![Tay bấm máy tính, tay cầm xấp tiền đồng](anh-2)
 
 ## Khi nào nên giữ tiền, trả trước ít hơn?
 
@@ -75,7 +77,7 @@ Nói cách khác, mỗi đồng bạn đưa vào trả trước đang "sinh lờ
 
 Chỉ nên khi thật sự cần xe ngay và chưa có tiền. Lúc đó bạn vay toàn bộ giá xe: với {{ab160.ten}}, vay 12 tháng thì mỗi tháng góp **{{tt0.gop12}}**, tổng lãi **{{tt0.lai12}}**.
 
-![Xe tay ga mới xếp hàng trong cửa hàng](anh-3)
+![Dãy xe tay ga nhiều màu xếp hàng trưng bày](anh-3)
 
 Nếu tiền góp đó quá sức, đừng kéo kỳ hạn ra cho nhẹ tháng mà nên nghĩ tới xe rẻ hơn. Ví dụ [{{vision.ten}}](/xe/vision) giá đề xuất {{vision.gia}}, trả trước 30% ({{vision.tra-truoc}}) và vay 12 tháng thì mỗi tháng góp {{vision.gop12}}, tổng lãi {{vision.gop12-lai}}.
 

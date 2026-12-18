@@ -10,13 +10,13 @@ cars: [vision, wave-alpha-110, air-blade-160]
 anh:
   - pexels: "33267418"
     alt: "Hàng xe tay ga mới nhiều màu xếp cạnh nhau"
-    chu_thich: "Ảnh minh họa xe máy mới tại cửa hàng"
+    chu_thich: "Xe máy mới tại cửa hàng"
   - pexels: "12164175"
     alt: "Xe Vespa màu đen gắn biển số trắng phía sau"
     chu_thich: "Biển số xe máy gắn ở đuôi xe; biển cấp ngay khi hồ sơ hợp lệ"
-  - tim: "documents folder papers desk"
-    alt: "Tập giấy tờ đặt trên bàn làm thủ tục"
-summary: "Theo Thông tư 79/2024/TT-BCA, biển số xe máy mới được cấp ngay sau khi cơ quan đăng ký nhận đủ hồ sơ hợp lệ, còn chứng nhận đăng ký xe cấp trong không quá 2 ngày làm việc. Thời gian chờ thực tế chủ yếu nằm ở khâu kê khai và nộp lệ phí trước bạ trước khi mang xe đi đăng ký."
+  - pexels: "10347152"
+    alt: "Bìa hồ sơ và giấy tờ trên bàn làm việc"
+summary: "Vừa nhận xe mới mà chưa có biển, chạy ra đường có bị phạt không, phải chờ bao lâu? Thời gian chờ thật ra không nằm ở khâu bạn nghĩ. Xem từng bước, giấy tờ cần mang và mẹo để có biển ngay trong một buổi."
 faq:
   - q: "Mua xe máy mới bao lâu thì có biển số?"
     a: "Biển số được cấp ngay khi cơ quan đăng ký nhận đủ hồ sơ hợp lệ và kiểm tra xe xong, theo khoản 1 Điều 7 Thông tư 79/2024/TT-BCA. Chứng nhận đăng ký xe cấp trong không quá 2 ngày làm việc."
@@ -29,11 +29,13 @@ faq:
   - q: "Nhận giấy đăng ký xe máy bằng cách nào?"
     a: "Từ 8/6/2026, theo Thông tư 37/2026/TT-BCA, bạn chọn nhận qua Cổng dịch vụ công, qua bưu chính hoặc nhận trực tiếp. Dữ liệu chứng nhận đăng ký điện tử cũng có trên VNeID và VNeTraffic."
 ---
-Mua xe máy bao nhiêu ngày có biển số? **Biển số được cấp ngay trong lần bạn mang xe đi đăng ký**, khi cơ quan đăng ký đã nhận đủ hồ sơ hợp lệ. **Chứng nhận đăng ký xe (cà vẹt) cấp trong không quá 2 ngày làm việc**, theo khoản 1 Điều 7 Thông tư 79/2024/TT-BCA của Bộ Công an.
-
-Nói cách khác, thời gian chờ không nằm ở khâu cấp biển mà ở khâu chuẩn bị: lấy đủ giấy tờ từ cửa hàng, nộp lệ phí trước bạ, kê khai đăng ký. Bài này đi qua từng bước, lệ phí phải nộp năm 2026 và rủi ro khi chạy xe mới lúc chưa có biển.
+Mua xe máy bao nhiêu ngày có biển số là câu hỏi của gần như ai vừa xuống tiền mua xe mới, nhất là khi cần đi làm ngay hôm sau. Bài này đi qua từng bước, lệ phí phải nộp năm 2026 và rủi ro khi chạy xe mới lúc chưa có biển.
 
 ## Mua xe máy bao nhiêu ngày có biển số theo quy định?
+
+**Biển số được cấp ngay trong lần bạn mang xe đi đăng ký**, khi cơ quan đăng ký đã nhận đủ hồ sơ hợp lệ. **Chứng nhận đăng ký xe (cà vẹt) cấp trong không quá 2 ngày làm việc**, theo khoản 1 Điều 7 Thông tư 79/2024/TT-BCA của Bộ Công an.
+
+Nói cách khác, thời gian chờ không nằm ở khâu cấp biển mà ở khâu chuẩn bị: lấy đủ giấy tờ từ cửa hàng, nộp lệ phí trước bạ, kê khai đăng ký.
 
 Thông tư 79/2024/TT-BCA (hiệu lực từ 1/1/2025) quy định thời hạn giải quyết đăng ký xe. Hai văn bản sửa đổi sau đó là Thông tư 51/2025/TT-BCA và Thông tư 37/2026/TT-BCA không sửa điều về thời hạn này. Với xe máy mới:
 
@@ -74,7 +76,7 @@ Thông tư 79/2024/TT-BCA chia hồ sơ đăng ký lần đầu thành 4 nhóm:
 
 Khi nhận xe, hãy kiểm tra hóa đơn ghi đúng họ tên, số căn cước, số khung, số máy. Thông tin lệch giữa giấy tờ và xe thật thì hồ sơ chưa đạt, bạn phải quay lại cửa hàng xin sửa rồi mới đăng ký được.
 
-![Tập giấy tờ đặt trên bàn làm thủ tục](anh-3)
+![Bìa hồ sơ và giấy tờ trên bàn làm việc](anh-3)
 
 ## Đăng ký xe máy mới tốn bao nhiêu tiền?
 

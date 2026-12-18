@@ -14,9 +14,9 @@ anh:
   - commons: "File:Mekanik motor - motorcycle mechanic.jpg"
     alt: "Thợ tháo lắp động cơ xe máy số trong xưởng"
     chu_thich: "Bảo dưỡng định kỳ giúp xe dễ đạt chuẩn khí thải (ảnh minh hoạ)"
-  - tim: "motorcycle exhaust pipe"
-    alt: "Ống xả xe máy nhìn cận cảnh"
-summary: "Chưa có giá chính thức: đến ngày tra {{sl.kdkt-gia-han.ngay}}, Bộ Xây dựng mới có dự thảo cho cơ sở đăng kiểm tự định giá nhưng không vượt giá tối đa nhà nước quy định, và Quyết định 13/2026/QĐ-TTg yêu cầu địa phương lo nguồn lực để miễn phí lần kiểm định đầu tiên. Hà Nội, TP.HCM bắt đầu từ 01/07/2027."
+  - pexels: "5803398"
+    alt: "Ống xả và động cơ xe máy nhìn cận cảnh"
+summary: "Xe máy sắp phải đi kiểm định khí thải và câu đầu tiên ai cũng hỏi là tốn bao nhiêu tiền. Có những điều đã chắc chắn, có điều vẫn đang chờ văn bản, và lịch kiểm định của bạn phụ thuộc vào nơi đăng ký xe. Xem ngay để chuẩn bị đúng lúc, không mất tiền oan."
 faq:
   - q: "Kiểm định khí thải xe máy lần đầu có mất tiền không?"
     a: "Quyết định 13/2026/QĐ-TTg giao UBND tỉnh, thành có giải pháp huy động, bố trí nguồn lực để miễn phí kiểm định khí thải lần đầu. Cách làm cụ thể do từng địa phương công bố, nên theo dõi thông báo của Sở Xây dựng nơi đăng ký xe."
@@ -27,9 +27,11 @@ faq:
   - q: "Kiểm định khí thải xe máy bao lâu một lần?"
     a: "Theo Phụ lục V Thông tư 30/2026/TT-BXD: xe sản xuất đến 5 năm có chu kỳ đầu {{sl.kdkt-lan-dau-xe-moi}} tính từ ngày xuất xưởng; xe đến 12 năm kiểm định {{sl.kdkt-chu-ky-den-12-nam}} một lần; xe trên 12 năm kiểm định {{sl.kdkt-chu-ky-tren-12-nam}} một lần."
 ---
-Kiểm định khí thải xe máy bao nhiêu tiền? **Hiện chưa có giá chính thức**: đến ngày tra {{sl.kdkt-gia-han.ngay}}, Bộ Xây dựng mới đưa ra dự thảo cho cơ sở đăng kiểm tự định giá nhưng không được vượt giá tối đa do nhà nước quy định, còn Quyết định 13/2026/QĐ-TTg yêu cầu các tỉnh, thành lo nguồn lực để **miễn phí lần kiểm định đầu tiên**. Việc kiểm định bắt buộc bắt đầu ở Hà Nội và TP.HCM từ **01/07/2027**, nên người đi xe còn thời gian chuẩn bị. Dưới đây là những gì đã có văn bản: khi nào phải làm, bao lâu một lần, làm ở đâu, mang gì và không làm thì bị phạt bao nhiêu.
+Kiểm định khí thải xe máy bao nhiêu tiền là thắc mắc chung của hàng triệu chủ xe khi lộ trình bắt buộc kiểm định đến gần. Tin trên mạng thì nhiều, nhưng không phải con số nào cũng có văn bản đứng sau.
 
 ## Kiểm định khí thải xe máy bao nhiêu tiền?
+
+**Hiện chưa có giá chính thức**: đến ngày tra {{sl.kdkt-gia-han.ngay}}, Bộ Xây dựng mới đưa ra dự thảo cho cơ sở đăng kiểm tự định giá nhưng không được vượt giá tối đa do nhà nước quy định, còn Quyết định 13/2026/QĐ-TTg yêu cầu các tỉnh, thành lo nguồn lực để **miễn phí lần kiểm định đầu tiên**. Việc kiểm định bắt buộc bắt đầu ở Hà Nội và TP.HCM từ **01/07/2027**, nên người đi xe còn thời gian chuẩn bị. Dưới đây là những gì đã có văn bản: khi nào phải làm, bao lâu một lần, làm ở đâu, mang gì và không làm thì bị phạt bao nhiêu.
 
 Có ba điều đã rõ về chi phí, và một điều chưa rõ.
 
@@ -91,7 +93,7 @@ Hồ sơ chủ yếu là **giấy tờ về đăng ký xe**. Xe đã cải tạo
 
 Giấy chứng nhận điện tử là lý do bạn nên kiểm tra trước thông tin đăng ký xe của mình: xe mua lại chưa sang tên sẽ vướng ở bước hồ sơ. Nếu đang dùng xe cũ đứng tên người khác, đọc bài [mua xe máy cũ có nên sang tên không](/blog/mua-xe-may-cu-co-nen-sang-ten-khong) để xử lý trước mốc kiểm định.
 
-![Ống xả xe máy nhìn cận cảnh](anh-3)
+![Ống xả và động cơ xe máy nhìn cận cảnh](anh-3)
 
 ## Không kiểm định khí thải xe máy bị phạt bao nhiêu?
 

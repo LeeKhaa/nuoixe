@@ -14,9 +14,9 @@ anh:
   - commons: "File:Road sign, Hải Vân Pass, Vietnam (6944549862).jpg"
     alt: "Biển nền xanh báo địa phận Đà Nẵng trên đèo Hải Vân"
     chu_thich: "Biển chữ nhật nền xanh chữ trắng thuộc nhóm biển chỉ dẫn: chỉ báo thông tin, không cấm hay bắt buộc"
-  - tim: "traffic police officer directing traffic"
-    alt: "Cảnh sát giao thông điều khiển xe ở ngã tư"
-summary: "Đừng học thuộc từng câu. Nhìn hình dạng và màu để biết biển thuộc nhóm nào (tròn viền đỏ là cấm, tam giác vàng là nguy hiểm, tròn xanh là hiệu lệnh, vuông xanh là chỉ dẫn), rồi học kỹ các cặp biển dễ nhầm. Phần biển báo có {{sl.gplx-a1-bien-bao}} trong bộ {{sl.gplx-a1-bo-cau}} ôn thi A1, mỗi đề có 8 câu."
+  - pexels: "16901207"
+    alt: "Người điều khiển giao thông đứng giữa ngã tư"
+summary: "Phần biển báo khiến nhiều người trượt bằng A1 dù đã học thuộc gần hết bộ đề. Có cách học nhanh hơn: chỉ cần nhìn hình và màu là đoán được nhóm biển. Đọc bốn mẹo dưới đây và lộ trình 5 buổi để vào phòng thi tự tin hơn."
 faq:
   - q: "Đề thi lý thuyết A1 có bao nhiêu câu biển báo?"
     a: "Đề hiện hành có 25 câu, trong đó 8 câu về báo hiệu đường bộ, lấy từ {{sl.gplx-a1-bien-bao}} biển báo trong bộ {{sl.gplx-a1-bo-cau}} dành cho hạng A1, A."
@@ -27,9 +27,13 @@ faq:
   - q: "Từ năm 2027 thi lý thuyết A1 có gì thay đổi?"
     a: "Từ 1/3/2027 theo Thông tư 108/2026/TT-BCA, đề lý thuyết A1, A tăng lên {{sl.gplx-2027-cau}}, làm trong {{sl.gplx-2027-phut}}, đạt khi đúng từ {{sl.gplx-2027-dat}}. Cách học biển báo theo nhóm vẫn dùng được."
 ---
-Mẹo học biển báo giao thông thi A1 hiệu quả nhất là **đừng học thuộc từng câu**, mà nhìn **hình dạng và màu** để biết biển thuộc nhóm nào trước, rồi mới học kỹ những **cặp biển trông gần giống nhau**. Phần biển báo chiếm **{{sl.gplx-a1-bien-bao}}** trong bộ **{{sl.gplx-a1-bo-cau}}** ôn thi A1, và mỗi đề có **8 câu** biển báo, nhiều ngang phần quy định chung. Học đúng cách, phần này thành phần dễ lấy điểm nhất.
+Mẹo học biển báo giao thông thi A1 là thứ nhiều người tìm khi còn vài ngày nữa là thi, vì hàng trăm biển trông na ná nhau rất khó nhớ nếu học thuộc từng câu.
 
 Bài dưới đây gom các mẹo rút ra từ chính đáp án của bộ câu hỏi Cục Cảnh sát giao thông, kèm lộ trình ôn 5 buổi. Cách tra cứu và thi thử nằm ở mục [ôn thi bằng lái xe máy A1, A](/thi-bang-lai-xe-may) của site.
+
+## Mẹo học biển báo giao thông thi A1 nhanh nhất là gì?
+
+Mẹo học biển báo giao thông thi A1 hiệu quả nhất là **đừng học thuộc từng câu**, mà nhìn **hình dạng và màu** để biết biển thuộc nhóm nào trước, rồi mới học kỹ những **cặp biển trông gần giống nhau**. Phần biển báo chiếm **{{sl.gplx-a1-bien-bao}}** trong bộ **{{sl.gplx-a1-bo-cau}}** ôn thi A1, và mỗi đề có **8 câu** biển báo, nhiều ngang phần quy định chung. Học đúng cách, phần này thành phần dễ lấy điểm nhất.
 
 ## Biển báo chiếm bao nhiêu câu trong đề thi A1?
 
@@ -105,7 +109,7 @@ Hai câu trong phần quy định chung hỏi về biển báo nhưng không có
 
 Cách nhớ: cái gì "mới đặt ra cho tình huống lúc này" thì có hiệu lực cao hơn. Người điều khiển giao thông đứng đó hôm nay, biển tạm thời đặt vì đường đang sửa, nên đều thắng biển cố định.
 
-![Cảnh sát giao thông điều khiển xe ở ngã tư](anh-3)
+![Người điều khiển giao thông đứng giữa ngã tư](anh-3)
 
 ## Lộ trình ôn biển báo thi A1 trong 5 buổi
 

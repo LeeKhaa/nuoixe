@@ -14,9 +14,9 @@ anh:
   - pexels: "7111490"
     alt: "Tờ giấy ghi chữ Paid, Due cạnh máy tính bỏ túi"
     chu_thich: "Trễ hạn một kỳ là phát sinh lãi phạt, nên ghi sẵn ngày đến hạn mỗi tháng."
-  - tim: "comparing two documents calculator"
-    alt: "Hai tờ giấy tính toán đặt cạnh máy tính"
-summary: "Không có một mức chung: FE Credit công bố từ 0% đến {{sl.fe-lai-xm-max}} tính trên dư nợ ban đầu, Home Credit từ 0% đến {{sl.hc-lai-xm-max}}. Lãi phẳng {{qd1-5.muc}}/tháng nghe nhỏ nhưng quy ra lãi thật khoảng {{qd1-5.k12}}/năm, nên luôn hỏi cách tính lãi và các phí trước khi ký."
+  - pexels: "6963053"
+    alt: "Hai người cùng xem giấy tờ và bấm máy tính"
+summary: "Lãi suất trả góp ghi trên tờ rơi chỉ là một nửa câu chuyện. Cách tính lãi, phí bảo hiểm khoản vay và phí thu hộ mỗi kỳ mới quyết định bạn thật sự trả bao nhiêu. Xem cách quy đổi ra lãi thật để so hai gói vay trong vài phút."
 faq:
   - q: "Lãi suất mua xe máy trả góp hiện nay bao nhiêu một tháng?"
     a: "Tùy hồ sơ và gói vay. FE Credit công bố từ 0% đến {{sl.fe-lai-xm-max}} tính trên dư nợ ban đầu; Home Credit nêu khoảng từ 0% đến {{sl.hc-lai-xm-max}} (tra ngày {{sl.fe-lai-xm-max.ngay}})."
@@ -29,9 +29,11 @@ faq:
   - q: "Bao nhiêu tuổi thì vay mua xe máy trả góp được?"
     a: "Home Credit nhận từ {{sl.hc-tuoi-tu}}, FE Credit từ {{sl.fe-tuoi-tu}}, cả hai tới {{sl.vay-xm-tuoi-den}}. Hạn mức tối đa đều là {{sl.vay-xm-toi-da}}."
 ---
-**Lãi suất mua xe máy trả góp** năm 2026 không có một mức chung cho mọi người: FE Credit công bố từ 0% đến **{{sl.fe-lai-xm-max}}** tính trên dư nợ ban đầu, Home Credit nêu từ 0% đến **{{sl.hc-lai-xm-max}}**. Mức bạn nhận phụ thuộc hồ sơ, mẫu xe, số tiền trả trước và kỳ hạn. Con số quan trọng hơn là **lãi suất thật** sau khi tính đúng cách và cộng các khoản phí, phần dưới đây chỉ cách đọc.
+Lãi suất mua xe máy trả góp là con số người mua hỏi đầu tiên, nhưng lại dễ hiểu sai nhất: cùng một mức phần trăm mỗi tháng có thể là hai khoản vay đắt rẻ rất khác nhau.
 
 ## Lãi suất trả góp xe máy của các công ty tài chính năm 2026
+
+**Lãi suất mua xe máy trả góp** năm 2026 không có một mức chung cho mọi người: FE Credit công bố từ 0% đến **{{sl.fe-lai-xm-max}}** tính trên dư nợ ban đầu, Home Credit nêu từ 0% đến **{{sl.hc-lai-xm-max}}**. Mức bạn nhận phụ thuộc hồ sơ, mẫu xe, số tiền trả trước và kỳ hạn. Con số quan trọng hơn là **lãi suất thật** sau khi tính đúng cách và cộng các khoản phí, phần dưới đây chỉ cách đọc.
 
 Mua xe máy trả góp ở cửa hàng, khoản vay thường do một công ty tài chính cho vay, không phải cửa hàng. Dưới đây là con số mà chính các công ty công bố trên trang của họ, tra ngày {{sl.fe-lai-xm-max.ngay}}:
 
@@ -112,7 +114,7 @@ Khi cửa hàng đưa ra hai, ba gói, đừng so con số phần trăm in to tr
 
 Nếu tổng tiền trả góp làm bạn phải cắt bớt chi tiêu thiết yếu, cân nhắc chọn xe rẻ hơn như [Honda Vision](/xe/vision) thay vì vay dài. Tiền góp xe cũng nên tính chung với tiền xăng, bảo hiểm, bảo dưỡng hàng tháng trong [cẩm nang mua xe trả góp](/mua-xe-tra-gop).
 
-![Hai tờ giấy tính toán đặt cạnh máy tính](anh-3)
+![Hai người cùng xem giấy tờ và bấm máy tính](anh-3)
 
 ## Nên làm gì tiếp?
 

@@ -7,7 +7,7 @@ keyword: "winner r ăn xăng"
 category: chon-xe
 tool: /xe
 cars: [winner-r, winner-x, exciter-155-vva]
-summary: "Theo Honda, Winner R ăn {{winner-r.l100}} L/100 km (khoảng {{winner-r.kml}} km/lít), Winner X ăn {{winner-x.l100}} L/100 km. Winner R đo theo cách mới (UDC), Winner X đo theo cách cũ, nên chênh {{winner.chenh-l100}} L/100 km trên giấy không có nghĩa xe mới tốn xăng hơn chừng đó."
+summary: "Winner R ra mắt với mức ăn xăng công bố cao hơn Winner X khiến nhiều người lo xe mới \"uống xăng\" hơn. Thật ra có một chi tiết trong cách đo mà ít bài nói tới. Xem phân tích con số và cách tự đo mức ăn xăng thật của xe bạn."
 faq:
   - q: "Winner R có tốn xăng hơn Winner X không?"
     a: "Không so được bằng số hãng công bố, vì hai xe đo theo hai cách khác nhau. Honda cho biết mức tiêu thụ thực tế không chênh nhiều."
@@ -21,14 +21,16 @@ anh:
   - commons: "File:Honda winner in anthoi phuquoc.jpg"
     alt: "Xe Honda Winner X màu đỏ bạc đỗ gần biển Phú Quốc"
     cat: center
-  - tim: "sport motorcycle 150cc"
-    alt: "Xe côn tay thể thao đỗ trên phố"
-  - tim: "motorcycle odometer dashboard"
-    alt: "Đồng hồ xe máy hiện số km đã đi"
+  - pexels: "28728354"
+    alt: "Xe côn tay dáng thể thao vào cua trên đường đua"
+  - pexels: "12737467"
+    alt: "Màn hình đồng hồ điện tử của xe côn tay"
 ---
-**Winner R ăn xăng {{winner-r.l100}} L/100 km** theo số Honda Việt Nam công bố, tức khoảng {{winner-r.kml}} km mỗi lít. Con số này cao hơn {{winner-x.ten}} đời trước ({{winner-x.l100}} L/100 km) khoảng {{winner.chenh-pct}}, nhưng lý do chính là **hai xe được đo theo hai cách khác nhau**, không phải xe mới tốn xăng hơn chừng đó.
+Winner R ăn xăng bao nhiêu là câu hỏi nhiều người đặt ra khi Honda thay Winner X bằng mẫu mới, vì con số trên trang của hãng trông cao hơn hẳn đời trước.
 
 ## Winner R ăn xăng bao nhiêu theo hãng công bố?
+
+**Winner R ăn xăng {{winner-r.l100}} L/100 km** theo số Honda Việt Nam công bố, tức khoảng {{winner-r.kml}} km mỗi lít. Con số này cao hơn {{winner-x.ten}} đời trước ({{winner-x.l100}} L/100 km) khoảng {{winner.chenh-pct}}, nhưng lý do chính là **hai xe được đo theo hai cách khác nhau**, không phải xe mới tốn xăng hơn chừng đó.
 
 Bảng dưới đặt hai đời Winner cạnh nhau. Tiền xăng tính cho 26 ngày mỗi tháng, giá xăng {{xang.gia}}/lít ({{xang.ghi-chu}}).
 
@@ -76,7 +78,7 @@ Phần chênh này **chủ yếu đến từ cách đo** chứ không phải t�
 
 {{exciter-155-vva.ten}} và {{winner-x.ten}} cùng cách đo nên so trực tiếp được. {{winner-r.ten}} thì không. Phân tích kỹ hơn hai xe côn tay phổ biến có ở bài [Winner X hay Exciter 155](/blog/winner-x-hay-exciter-155).
 
-![Xe côn tay thể thao đỗ trên phố](anh-2)
+![Xe côn tay dáng thể thao vào cua trên đường đua](anh-2)
 
 ## Cách tự đo mức ăn xăng của xe bạn
 
@@ -89,7 +91,7 @@ Số do chính bạn đo là số chính xác nhất cho cách chạy của bạ
 
 Làm 2 đến 3 lần rồi lấy trung bình để bớt sai số. Nhập con số này vào [công cụ tính chi phí nuôi xe](/chi-phi-nuoi-xe) để ra tiền xăng sát thực tế nhất.
 
-![Đồng hồ xe máy hiện số km đã đi](anh-3)
+![Màn hình đồng hồ điện tử của xe côn tay](anh-3)
 
 ## Điều gì làm xe ăn xăng hơn số hãng công bố?
 

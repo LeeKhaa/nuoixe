@@ -13,10 +13,10 @@ anh:
     chu_thich: "Góc nhìn từ trên cao xuống ngã tư, giống vị trí đặt camera giám sát giao thông"
   - pexels: "7362949"
     alt: "Người ngồi trên xe máy đang dừng, xem điện thoại"
-    chu_thich: "Ảnh minh họa: tra phạt nguội trên điện thoại khi xe đã dừng hẳn"
-  - tim: "traffic surveillance camera"
-    alt: "Camera giám sát giao thông gắn trên cột"
-summary: "Xe máy bị phạt nguội khi camera ghi lại lỗi mà CSGT không dừng xe tại chỗ. Bạn tra theo biển số trên trang của Cục CSGT hoặc ứng dụng VNeTraffic; công an gửi thông báo về chủ xe, và nếu quá {{sl.phat-nguoi-han-giai-quyet}} kể từ ngày gửi mà không đến giải quyết thì xe bị đưa vào trạng thái cảnh báo. Có quyết định xử phạt rồi thì nộp tiền trực tuyến trên Cổng Dịch vụ công quốc gia."
+    chu_thich: "Tra phạt nguội trên điện thoại khi xe đã dừng hẳn"
+  - pexels: "30546990"
+    alt: "Camera giám sát gắn trên cột nhìn xuống làn xe"
+summary: "Bị camera ghi lỗi mà không hề biết, tới lúc đi đăng kiểm hay bán xe mới phát hiện còn \"nợ\" phạt. Xem cách tra biển số của bạn trong một phút, quy trình xử lý và cách nhận ra tin nhắn phạt nguội giả đang lừa nhiều người."
 faq:
   - q: "Phạt nguội xe máy tra ở đâu chính xác nhất?"
     a: "Tra trên trang thông tin điện tử của Cục Cảnh sát giao thông (mục tra cứu phương tiện vi phạm qua hình ảnh) hoặc ứng dụng VNeTraffic của Bộ Công an, đăng nhập bằng tài khoản VNeID. Các trang và ứng dụng khác chỉ lấy lại dữ liệu này."
@@ -29,11 +29,13 @@ faq:
   - q: "Nhận tin nhắn đòi nộp phạt nguội kèm đường link có phải thật không?"
     a: "Nhiều khả năng là lừa đảo. Cục CSGT đã cảnh báo các tin nhắn giả danh Bộ Công an kèm đường link, dọa tăng mức phạt nếu nộp chậm; khuyến cáo là không bấm link, không cung cấp thông tin cá nhân và chỉ tra trên kênh chính thức."
 ---
-Phạt nguội xe máy là khi camera ghi lại lỗi của bạn mà CSGT không dừng xe tại chỗ. **Tra cứu theo biển số trên trang của Cục Cảnh sát giao thông hoặc ứng dụng VNeTraffic**; công an gửi thông báo về chủ xe, và **quá {{sl.phat-nguoi-han-giai-quyet}} kể từ ngày gửi mà không đến giải quyết thì xe bị đưa vào trạng thái cảnh báo**. Khi đã có quyết định xử phạt, bạn nộp tiền trực tuyến trên Cổng Dịch vụ công quốc gia.
+Phạt nguội xe máy ngày càng phổ biến khi camera giao thông được lắp ở nhiều ngã tư, và người đi xe máy thường chỉ biết mình bị phạt khi đã quá hạn.
 
 Mức tiền phạt nguội giống hệt phạt tại chỗ, tính theo Nghị định 168/2024/NĐ-CP. Bài này đi qua cách tra, quy trình theo Thông tư 73/2024/TT-BCA, cách nộp và các lỗi xe máy hay bị camera ghi lại.
 
 ## Phạt nguội xe máy là gì, căn cứ nào?
+
+Phạt nguội xe máy là khi camera ghi lại lỗi của bạn mà CSGT không dừng xe tại chỗ. **Tra cứu theo biển số trên trang của Cục Cảnh sát giao thông hoặc ứng dụng VNeTraffic**; công an gửi thông báo về chủ xe, và **quá {{sl.phat-nguoi-han-giai-quyet}} kể từ ngày gửi mà không đến giải quyết thì xe bị đưa vào trạng thái cảnh báo**. Khi đã có quyết định xử phạt, bạn nộp tiền trực tuyến trên Cổng Dịch vụ công quốc gia.
 
 "Phạt nguội" là cách gọi quen của việc xử lý vi phạm **phát hiện qua phương tiện, thiết bị kỹ thuật** (camera giám sát, camera AI, máy đo tốc độ) khi không dừng được xe. Quy trình hiện nay dựa trên:
 
@@ -96,7 +98,7 @@ Camera giao thông và camera AI ở các thành phố lớn thường ghi lại
 
 Muốn tra đủ các lỗi khác (dừng đỗ sai chỗ, không gương, chở quá số người…) kèm số điểm bị trừ, dùng [công cụ tra mức phạt xe máy](/muc-phat-xe-may). Lỗi dùng điện thoại khi lái cũng có thể bị camera ghi lại, xem [gắn điện thoại lên xe máy có bị phạt không](/blog/gan-dien-thoai-len-xe-may-co-bi-phat-khong).
 
-![Camera giám sát giao thông gắn trên cột](anh-3)
+![Camera giám sát gắn trên cột nhìn xuống làn xe](anh-3)
 
 ## Cảnh giác tin nhắn phạt nguội giả
 

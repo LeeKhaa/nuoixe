@@ -13,18 +13,20 @@ anh:
     chu_thich: "Honda Vision bản bán ở Anh, kiểu dáng khác bản bán ở Việt Nam"
   - commons: "File:2021 Honda Lead 125.jpg"
     alt: "Xe tay ga Honda Lead 125 đời 2021 màu đen yên nâu"
-  - tim: "scooter city traffic"
-    alt: "Xe tay ga đi trong dòng xe trên phố"
-summary: "Trong các dòng xe phổ biến hiện nay, {{vision.ten}} là mẫu xe tay ga tiết kiệm xăng nhất với mức công bố {{vision.l100}} lít/100 km, theo sát phía sau là {{janus-125.ten}} với {{janus-125.l100}} lít/100 km."
+  - pixabay: "6950344"
+    alt: "Dòng xe tay ga chạy trên phố Nha Trang"
+summary: "Giá xăng lên xuống mỗi kỳ, chọn xe tay ga ăn ít xăng là cách tiết kiệm lâu dài nhất. Mẫu nào đứng đầu theo số hãng công bố, mỗi tháng chênh bao nhiêu tiền theo quãng đường bạn đi? Xem bảng so sánh và những điều cần lưu ý khi đọc số liệu."
 faq:
   - q: "Xe tay ga nào tiết kiệm xăng nhất hiện nay trong phân khúc phổ thông?"
     a: "Dựa trên số liệu công bố từ hãng, {{vision.ten}} giữ vị trí dẫn đầu với mức tiêu hao {{vision.l100}} lít/100 km, tương đương {{vision.kml}} km mỗi lít xăng."
   - q: "Đi lại 30 km mỗi ngày thì tiền xăng xe ga tốn bao nhiêu một tháng?"
     a: "Với quãng đường 30 km/ngày và đi 26 ngày/tháng, tiền xăng dao động từ {{vision.xang30}}/tháng trên {{vision.ten}} cho đến {{vario-160.xang30}}/tháng trên {{vario-160.ten}} theo giá xăng tính toán {{xang.gia}}/lít."
 ---
-Nếu bạn đang tìm kiếm mẫu **xe tay ga tiết kiệm xăng nhất** để phục vụ việc đi làm, đi học hàng ngày, mức tiêu thụ nhiên liệu chắc chắn là yếu tố được đặt lên bàn cân đầu tiên. Hiện tại, [{{vision.ten}}](/xe/vision) đang dẫn đầu nhóm xe phổ thông với thông số công bố chỉ {{vision.l100}} lít/100 km, theo sát là [{{janus-125.ten}}](/xe/janus-125) với {{janus-125.l100}} lít/100 km. Việc nắm rõ tiền xăng từng mẫu xe sẽ giúp bạn dự toán chi phí nuôi xe chính xác trước khi xuống tiền mua xe.
+Xe tay ga tiết kiệm xăng nhất là tiêu chí hàng đầu của nhiều người mua xe để đi làm, đi học mỗi ngày, nhất là khi giá xăng thay đổi theo từng kỳ.
 
 ## Bảng so sánh mức tiêu hao nhiên liệu giữa các dòng xe ga
+
+Nếu bạn đang tìm kiếm mẫu **xe tay ga tiết kiệm xăng nhất** để phục vụ việc đi làm, đi học hàng ngày, mức tiêu thụ nhiên liệu chắc chắn là yếu tố được đặt lên bàn cân đầu tiên. Hiện tại, [{{vision.ten}}](/xe/vision) đang dẫn đầu nhóm xe phổ thông với thông số công bố chỉ {{vision.l100}} lít/100 km, theo sát là [{{janus-125.ten}}](/xe/janus-125) với {{janus-125.l100}} lít/100 km. Việc nắm rõ tiền xăng từng mẫu xe sẽ giúp bạn dự toán chi phí nuôi xe chính xác trước khi xuống tiền mua xe.
 
 Mức tiêu hao xăng công bố là cơ sở tiêu chuẩn để người mua so sánh mức độ ăn xăng giữa các dòng xe trên cùng một điều kiện thử nghiệm. Dưới đây là bảng đối chiếu thông số và tiền xăng tạm tính với giá xăng {{xang.gia}}/lít:
 
@@ -72,7 +74,7 @@ Với những ai chuộng động cơ mạnh mẽ hơn như [{{vario-160.ten}}](
 
 Đi càng nhiều, khoảng chênh càng rõ: đi 50 km/ngày, {{vision.ten}} tốn khoảng {{vision.xang50}} mỗi tháng, còn {{vario-160.ten}} tốn khoảng {{vario-160.xang50}}. Bạn có thể sử dụng công cụ tính [chi phí nuôi xe máy](/chi-phi-nuoi-xe) để nhập đúng quãng đường di chuyển của riêng mình và dự tính tổng chi phí gồm cả bảo dưỡng, nhớt máy.
 
-![Xe tay ga đi trong dòng xe trên phố](anh-3)
+![Dòng xe tay ga chạy trên phố Nha Trang](anh-3)
 
 ## Những điều cần lưu ý khi xem số liệu tiết kiệm xăng
 

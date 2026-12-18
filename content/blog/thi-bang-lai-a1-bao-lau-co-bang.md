@@ -10,13 +10,14 @@ tool: /thi-bang-lai-xe-may
 anh:
   - pexels: "5356718"
     alt: "Cô gái đứng ngoài phố xem điện thoại"
-    chu_thich: "Ảnh minh họa; bằng lái điện tử được tích hợp vào tài khoản định danh điện tử VNeID"
+    chu_thich: "Bằng lái điện tử được tích hợp vào tài khoản định danh điện tử VNeID"
   - pexels: "27650723"
     alt: "Sân tập lái xe máy có vạch hình số 8 nhìn từ trên cao"
-    chu_thich: "Ảnh minh họa một sân tập lái ở nước ngoài; sân sát hạch A1 ở Việt Nam cũng có bài đi hình số 8"
-  - tim: "driver license card"
-    alt: "Thẻ giấy phép lái xe cầm trên tay"
-summary: "Theo Thông tư 108/2026/TT-BCA (hiệu lực từ 1/7/2026), người đạt sát hạch A1 được cấp bằng lái điện tử trong 2 giờ kể từ khi kỳ sát hạch kết thúc, còn thẻ PET được in và trả trong ba ngày rưỡi làm việc. Phần mất thời gian nhất là học đủ giờ và chờ lịch thi do cơ sở đào tạo sắp xếp."
+    chu_thich: "Một sân tập lái ở nước ngoài; sân sát hạch A1 ở Việt Nam cũng có bài đi hình số 8"
+  - ai: "young Vietnamese woman sitting on a parked scooter looking down at her smartphone, phone screen facing her and not visible, quiet street in Vietnam, morning light"
+    seed: 1
+    alt: "Cô gái ngồi trên xe tay ga xem điện thoại"
+summary: "Thi xong rồi mà chưa cầm bằng trên tay, đã được chạy xe chưa? Quy định mới làm thời gian chờ ngắn hơn rất nhiều so với trước, nhưng khâu mất thời gian nhất lại nằm ở chỗ khác. Xem lộ trình từng mốc để biết khi nào bạn thật sự có bằng."
 faq:
   - q: "Thi bằng lái A1 xong bao lâu thì có bằng?"
     a: "Từ 1/7/2026, bằng lái điện tử được cấp và tích hợp vào hệ thống trong 2 giờ kể từ khi kỳ sát hạch kết thúc; thẻ PET được in và trả trong ba ngày rưỡi làm việc, theo khoản 1 Điều 19 Thông tư 108/2026/TT-BCA."
@@ -29,11 +30,13 @@ faq:
   - q: "Học A1 bao lâu thì được thi?"
     a: "Chương trình A1 tối thiểu 12 giờ (9 giờ lý thuyết, 3 giờ thực hành) theo Thông tư 17/2026/TT-BXD; phải học đủ mới được xét hoàn thành khóa. Ngày thi cụ thể do cơ sở đào tạo và Phòng Cảnh sát giao thông sắp lịch."
 ---
-Thi bằng lái A1 bao lâu có bằng? Từ ngày 1/7/2026, **bằng lái điện tử được cấp và tích hợp vào hệ thống dữ liệu trong 2 giờ kể từ khi kỳ sát hạch kết thúc**, còn **thẻ PET được in và trả trong ba ngày rưỡi làm việc**, theo khoản 1 Điều 19 Thông tư 108/2026/TT-BCA. Nói cách khác, thi đạt buổi sáng thì thường ngay trong ngày đã thấy bằng trên VNeID.
+Thi bằng lái A1 bao lâu có bằng là điều ai cũng muốn biết trước, nhất là khi cần bằng để đi làm hay đi học xa. Từ giữa năm 2026, quy định về thời hạn cấp bằng đã thay đổi đáng kể.
 
 Phần tốn thời gian nhất không nằm ở khâu cấp bằng mà ở trước đó: khám sức khỏe, học đủ giờ, chờ cơ sở đào tạo xếp lịch thi, và thi lại nếu trượt. Bài này đi qua từng mốc, mốc nào có quy định cứng, mốc nào tùy nơi.
 
 ## Thi xong bao lâu có bằng A1?
+
+Từ ngày 1/7/2026, **bằng lái điện tử được cấp và tích hợp vào hệ thống dữ liệu trong 2 giờ kể từ khi kỳ sát hạch kết thúc**, còn **thẻ PET được in và trả trong ba ngày rưỡi làm việc**, theo khoản 1 Điều 19 Thông tư 108/2026/TT-BCA. Nói cách khác, thi đạt buổi sáng thì thường ngay trong ngày đã thấy bằng trên VNeID.
 
 Thông tư 108/2026/TT-BCA của Bộ Công an được ban hành cuối tháng 6/2026, có hiệu lực từ 1/7/2026 và thay Thông tư 12/2025/TT-BCA. Thông tư mới rút ngắn mạnh thời hạn cấp bằng sau sát hạch:
 
@@ -53,7 +56,7 @@ Theo Thư Viện Pháp Luật tóm tắt khoản 1 Điều 19 của thông tư, 
 
 Được. Theo thông tin của Cục Cảnh sát giao thông được Luật sư Việt Nam (lsvn.vn) đăng lại, khi điều khiển xe, người lái **có thể xuất trình giấy phép lái xe đã cập nhật trên ứng dụng VNeID**. Nếu ứng dụng chưa hiện bằng, bạn có thể cung cấp số giấy phép để cán bộ tra cứu trên hệ thống.
 
-![Thẻ giấy phép lái xe cầm trên tay](anh-3)
+![Cô gái ngồi trên xe tay ga xem điện thoại](anh-3)
 
 Vì bằng điện tử có gần như ngay sau kỳ thi, bạn không cần chờ thẻ PET mới được đi xe. Tuy vậy, nên làm sẵn hai việc:
 

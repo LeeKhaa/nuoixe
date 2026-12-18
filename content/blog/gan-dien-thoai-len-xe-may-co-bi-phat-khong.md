@@ -14,9 +14,9 @@ anh:
   - commons: "File:Hanoi Traffic (174818911).jpeg"
     alt: "Dòng xe máy và ô tô trên một con phố Hà Nội"
     chu_thich: "Cấm dùng tay cầm điện thoại áp dụng cho mọi người lái xe đang di chuyển trên đường bộ"
-  - tim: "using phone while riding motorbike"
-    alt: "Người lái xe máy cầm điện thoại khi đi đường"
-summary: "Không, nếu điện thoại kẹp chắc trên giá đỡ và bạn chỉ nhìn bản đồ mà không cầm máy. Luật chỉ cấm dùng tay cầm và sử dụng điện thoại khi xe đang chạy; vi phạm bị phạt {{sl.phat-dien-thoai-xm-tu}} đến {{sl.phat-dien-thoai-xm-den}} và trừ 4 điểm bằng lái, gây tai nạn thì {{sl.phat-dien-thoai-tai-nan-tu}} đến {{sl.phat-dien-thoai-tai-nan-den}}."
+  - pexels: "5794250"
+    alt: "Tay đeo găng cầm điện thoại xem bản đồ trên xe"
+summary: "Gắn điện thoại xem Google Maps khi chạy xe, nhiều người vẫn lo bị thổi phạt mà không biết luật nói gì. Ranh giới giữa \"được phép\" và \"bị phạt nặng, trừ điểm bằng\" nằm ở một chi tiết rất nhỏ, đọc tiếp để biết bạn đang đứng ở phía nào."
 faq:
   - q: "Gắn điện thoại lên giá đỡ xe máy để xem Google Maps có bị phạt không?"
     a: "Không có quy định nào phạt việc gắn điện thoại lên giá đỡ. Khoản 6 Điều 9 Luật Trật tự, an toàn giao thông đường bộ 2024 chỉ cấm dùng tay cầm và sử dụng điện thoại khi xe đang di chuyển, nên chỉ nhìn bản đồ trên giá đỡ không thuộc lỗi này."
@@ -27,13 +27,15 @@ faq:
   - q: "Đeo tai nghe nghe Google Maps chỉ đường khi đi xe máy có bị phạt không?"
     a: "Có thể bị phạt. Người lái xe máy dùng thiết bị âm thanh, trừ thiết bị trợ thính, bị phạt {{sl.phat-dien-thoai-xm-tu}} đến {{sl.phat-dien-thoai-xm-den}} theo cùng điểm đ khoản 4 Điều 7 Nghị định 168/2024/NĐ-CP."
 ---
-Gắn điện thoại lên xe máy có bị phạt không? **Không**, nếu máy kẹp chắc trên giá đỡ và bạn chỉ nhìn bản đồ, không cầm nó lên khi xe đang chạy. Luật chỉ cấm **dùng tay cầm và sử dụng** điện thoại khi lái; vi phạm bị phạt **{{sl.phat-dien-thoai-xm-tu}} đến {{sl.phat-dien-thoai-xm-den}}** và **trừ 4 điểm** giấy phép lái xe, nếu gây tai nạn thì **{{sl.phat-dien-thoai-tai-nan-tu}} đến {{sl.phat-dien-thoai-tai-nan-den}}** và trừ 10 điểm.
+Gắn điện thoại lên xe máy có bị phạt không là câu hỏi của rất nhiều shipper, tài xế công nghệ và cả người chỉ cần bản đồ để tìm đường.
 
 Câu hỏi này lại nổi lên đầu tháng 12/2026 khi nhiều báo đăng bài "gắn điện thoại xem Maps bị phạt". Bài dưới đây tách rõ chỗ luật cấm, chỗ luật không nói tới và những tình huống hay bị hiểu sai, kèm căn cứ từng mức phạt.
 
 ## Gắn điện thoại lên xe máy có bị phạt không?
 
-Không, nếu chỉ gắn và nhìn. Có hai văn bản cần đọc:
+**Không**, nếu máy kẹp chắc trên giá đỡ và bạn chỉ nhìn bản đồ, không cầm nó lên khi xe đang chạy. Luật chỉ cấm **dùng tay cầm và sử dụng** điện thoại khi lái; vi phạm bị phạt **{{sl.phat-dien-thoai-xm-tu}} đến {{sl.phat-dien-thoai-xm-den}}** và **trừ 4 điểm** giấy phép lái xe, nếu gây tai nạn thì **{{sl.phat-dien-thoai-tai-nan-tu}} đến {{sl.phat-dien-thoai-tai-nan-den}}** và trừ 10 điểm.
+
+Có hai văn bản cần đọc:
 
 - **Luật Trật tự, an toàn giao thông đường bộ 2024** (Luật 36/2024/QH15), khoản 6 Điều 9 liệt kê hành vi bị cấm: dùng tay cầm và sử dụng điện thoại hoặc thiết bị điện tử khác khi điều khiển phương tiện tham gia giao thông đang di chuyển trên đường bộ.
 - **Nghị định 168/2024/NĐ-CP**, điểm đ khoản 4 Điều 7 đặt mức phạt cho người lái xe máy có hành vi đó.
@@ -46,7 +48,7 @@ Ranh giới nằm ở bàn tay. Tháo máy khỏi giá để xem cho rõ, cầm 
 
 Bảng dưới gom các tình huống hay gặp. Mức tiền và trừ điểm lấy theo Nghị định 168/2024/NĐ-CP, đối chiếu với Cổng hành chính công Nghệ An và LuatVietnam, tra ngày {{sl.phat-dien-thoai-xm-tu.ngay}}.
 
-![Người lái xe máy cầm điện thoại khi đi đường](anh-3)
+![Tay đeo găng cầm điện thoại xem bản đồ trên xe](anh-3)
 
 | Tình huống khi lái xe máy | Có bị phạt không | Mức phạt |
 |---|---|---|

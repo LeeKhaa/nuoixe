@@ -14,9 +14,9 @@ anh:
   - commons: "File:2023 Honda CBR150R ABS.jpg"
     alt: "Honda CBR150R ABS đỏ trắng xanh trong cửa hàng"
     chu_thich: "Honda CBR150R ABS đời 2023 tại một cửa hàng ở Thái Lan"
-  - tim: "motorcycle clutch lever hand"
-    alt: "Tay bóp côn trên tay lái xe côn tay"
-summary: "Trong các xe côn tay đang bán có số hãng công bố, Yamaha MT-15 ăn ít xăng nhất (khoảng {{sl.mt15-l100}}), kế đến XS155R ({{sl.xs155r-l100}}) và {{exciter-155-vva.ten}} ({{exciter-155-vva.l100}} lít/100 km). {{cbr150r.ten}} ăn nhiều nhất ({{cbr150r.l100}} lít/100 km)."
+  - pexels: "39256444"
+    alt: "Hai tay người lái đặt trên tay lái xe côn tay"
+summary: "Mê côn tay nhưng ngại tiền xăng? Mẫu ăn ít xăng nhất trong nhóm có thể làm bạn bất ngờ, và khoảng chênh tiền xăng giữa các xe nhỏ hơn nhiều so với khoảng chênh giá mua. Xem bảng xếp hạng và cách chạy côn tay đỡ tốn xăng."
 faq:
   - q: "Xe côn tay nào tiết kiệm xăng nhất hiện nay?"
     a: "Theo số Yamaha Việt Nam công bố, MT-15 ăn khoảng {{sl.mt15-l100}}, thấp nhất trong các xe côn tay đang bán có số hãng. Trong nhóm giá dưới 50 triệu, Exciter 150 và {{exciter-155-vva.ten}} ({{exciter-155-vva.l100}} lít/100 km) có số công bố thấp nhất."
@@ -27,11 +27,13 @@ faq:
   - q: "Đi 30 km mỗi ngày, xe côn tay tốn bao nhiêu tiền xăng một tháng?"
     a: "Với giá xăng {{xang.gia}}/lít và 26 ngày/tháng: {{exciter-155-vva.ten}} khoảng {{exciter-155-vva.xang30}}, {{yzf-r15.ten}} khoảng {{yzf-r15.xang30}}, {{cbr150r.ten}} khoảng {{cbr150r.xang30}}."
 ---
-**Xe côn tay nào tiết kiệm xăng nhất?** Theo số hãng công bố, **Yamaha MT-15 đứng đầu với khoảng {{sl.mt15-l100}}**, theo sau là XS155R ({{sl.xs155r-l100}}) và [{{exciter-155-vva.ten}}](/xe/exciter-155-vva) ({{exciter-155-vva.l100}} lít/100 km). Trong nhóm giá dưới 50 triệu, Exciter 150 và Exciter 155 có số công bố thấp nhất, gần như bằng nhau; còn [{{cbr150r.ten}}](/xe/cbr150r) đứng cuối với {{cbr150r.l100}} lít/100 km.
+Xe côn tay nào tiết kiệm xăng nhất là câu hỏi hay gặp của người thích kiểu xe thể thao nhưng vẫn dùng xe đi làm mỗi ngày.
 
 Khoảng cách tiền xăng giữa các xe côn tay phổ thông nhỏ hơn nhiều so với khoảng cách giá mua. Các bảng dưới giúp bạn thấy rõ con số trước khi chọn xe.
 
 ## Bảng mức ăn xăng các xe côn tay đang bán
+
+Theo số hãng công bố, **Yamaha MT-15 đứng đầu với khoảng {{sl.mt15-l100}}**, theo sau là XS155R ({{sl.xs155r-l100}}) và [{{exciter-155-vva.ten}}](/xe/exciter-155-vva) ({{exciter-155-vva.l100}} lít/100 km). Trong nhóm giá dưới 50 triệu, Exciter 150 và Exciter 155 có số công bố thấp nhất, gần như bằng nhau; còn [{{cbr150r.ten}}](/xe/cbr150r) đứng cuối với {{cbr150r.l100}} lít/100 km.
 
 Số liệu là mức tiêu thụ nhiên liệu hãng công bố (Honda Việt Nam, Yamaha Motor Việt Nam), tra ngày {{ngay-du-lieu}} và {{sl.mt15-l100.ngay}}. Xếp từ ít xăng đến nhiều xăng.
 
@@ -106,7 +108,7 @@ Số hãng công bố đo trên máy theo kịch bản cố định; chạy ngo�
 
 Muốn biết xe mình ăn xăng thật bao nhiêu, đổ đầy bình, ghi số km, chạy đến lần đổ đầy tiếp theo rồi lấy số lít chia quãng đường. Làm hai, ba lần sẽ ra con số đáng tin hơn số trên giấy.
 
-![Tay bóp côn trên tay lái xe côn tay](anh-3)
+![Hai tay người lái đặt trên tay lái xe côn tay](anh-3)
 
 ## Nên chọn xe côn tay nào nếu muốn tiết kiệm?
 

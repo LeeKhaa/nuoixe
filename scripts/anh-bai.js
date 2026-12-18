@@ -113,7 +113,17 @@ export async function processPost(slug, front, page) {
   const dir = new URL(`${slug}/`, OUT);
   // Giữ ảnh tải lên từ trang quản trị (tệp tai-*.jpg + bản WebP), xoá phần còn lại rồi làm lại
   const kept = uploaded(slug);
-  const keep = new Set(kept.flatMap((m) => [m.file, ...(m.webp || []).map((w) => webpName(m.file, w))]));
+  // Ảnh cũ cùng vị trí, cùng nguồn và tệp còn đủ: giữ nguyên, không tải lại (đỡ gọi Commons, tránh bị trả 429 khi chạy nhiều bài)
+  const manFile = new URL('anh.json', dir);
+  const oldItems = fs.existsSync(manFile) ? JSON.parse(fs.readFileSync(manFile, 'utf8')).items || [] : [];
+  const reuse = (a, i) => {
+    const m = oldItems[i];
+    if (a.tai_len || !m?.file || !same(a, m)) return null;
+    const files = [m.file, ...(m.webp || []).map((w) => webpName(m.file, w))];
+    return files.every((f) => fs.existsSync(new URL(f, dir))) ? m : null;
+  };
+  const reused = anh.map(reuse);
+  const keep = new Set([...kept, ...reused.filter(Boolean)].flatMap((m) => [m.file, ...(m.webp || []).map((w) => webpName(m.file, w))]));
   if (fs.existsSync(dir)) for (const f of fs.readdirSync(dir)) if (!keep.has(f)) fs.rmSync(new URL(f, dir), { recursive: true, force: true });
   fs.mkdirSync(dir, { recursive: true });
   const items = [];
@@ -125,6 +135,13 @@ export async function processPost(slug, front, page) {
       if (!first) first = { src: `data:image/jpeg;base64,${fs.readFileSync(new URL(m.file, dir)).toString('base64')}`, pos: 'center' };
       items.push(m);
       console.log(`  ${m.file} (ảnh tải lên, giữ nguyên)`);
+      continue;
+    }
+    if (reused[i]) {
+      const m = reused[i];
+      if (!first) first = { src: `data:image/jpeg;base64,${fs.readFileSync(new URL(m.file, dir)).toString('base64')}`, pos: ['top', 'bottom'].includes(a.cat) ? a.cat : 'center' };
+      items.push(m);
+      console.log(`  ${m.file} (giữ ảnh đã tải)`);
       continue;
     }
     const { img, all } = await resolve(a, { log: console.log });

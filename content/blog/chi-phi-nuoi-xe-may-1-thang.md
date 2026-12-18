@@ -12,10 +12,10 @@ anh:
     alt: "Người phụ nữ đổ xăng vào bình xăng xe tay ga"
   - ai: "close-up of used engine oil draining from the drain bolt under a scooter engine into a black plastic pan, mechanic hand holding a wrench, small motorbike repair shop in Vietnam, daylight, plain unbranded objects"
     alt: "Thợ thay nhớt cho xe tay ga ở tiệm sửa xe"
-    chu_thich: "Ảnh minh họa: thay nhớt định kỳ là khoản chi đều đặn"
-  - tim: "motorbike parking lot rows"
-    alt: "Bãi gửi xe máy xếp thành hàng dài"
-summary: "Đi 30 km/ngày, 26 ngày/tháng, {{vision.ten}} tốn khoảng {{vision.nuoi30}} mỗi tháng cho xăng và bảo hiểm bắt buộc. Gửi xe tháng trên phố trong Vành đai I Hà Nội thêm {{sl.gui-xe-thang-hn}}, chưa kể nhớt và bảo dưỡng."
+    chu_thich: "Thay nhớt định kỳ là khoản chi đều đặn"
+  - pexels: "27457260"
+    alt: "Bãi gửi xe máy có mái che trong thành phố"
+summary: "Tiền xăng chỉ là phần bạn nhìn thấy. Gửi xe, thay nhớt, bảo hiểm cộng dồn mỗi tháng có khi ngang một khoản góp nhỏ mà ít ai tính trước. Xem bảng tách từng khoản dưới đây để biết chiếc xe của bạn thật sự \"ăn\" bao nhiêu và khoản nào cắt được ngay."
 faq:
   - q: "Nuôi xe máy 1 tháng tốn bao nhiêu là bình thường?"
     a: "Phần lớn là tiền xăng. Đi 30 km/ngày, xe số như {{wave-alpha-110.ten}} hết khoảng {{wave-alpha-110.xang30}} tiền xăng, xe tay ga như {{air-blade-160.ten}} khoảng {{air-blade-160.xang30}}. Cộng thêm gửi xe, nhớt và bảo dưỡng tùy nơi bạn sống và cách đi."
@@ -26,11 +26,13 @@ faq:
   - q: "Bao lâu thì phải thay nhớt xe máy?"
     a: "Mỗi mẫu xe có lịch riêng trong sổ bảo hành và hướng dẫn sử dụng của hãng. Hãy theo đúng số km ghi trong sổ, đi nhiều trong phố kẹt xe thì nên thay sớm hơn."
 ---
-Chi phí nuôi xe máy 1 tháng chủ yếu là tiền xăng, sau đó là gửi xe, nhớt, bảo dưỡng và bảo hiểm. Đi 30 km/ngày, một chiếc {{vision.ten}} tốn khoảng **{{vision.nuoi30}}** mỗi tháng cho xăng và bảo hiểm bắt buộc; nếu phải gửi xe tháng trên phố Hà Nội thì cộng thêm khoảng {{sl.gui-xe-thang-hn}}.
+Chi phí nuôi xe máy 1 tháng là câu hỏi nên trả lời trước khi chọn mua xe, không phải sau. Mỗi người đi một quãng khác nhau, gửi xe ở chỗ khác nhau, nên con số của hàng xóm chưa chắc đúng với bạn.
 
 Bài này tách từng khoản, chỉ ra khoản nào cố định, khoản nào phụ thuộc cách bạn đi, để bạn tự ước tính cho xe của mình.
 
 ## Chi phí nuôi xe máy gồm những khoản nào?
+
+Chi phí nuôi xe máy 1 tháng chủ yếu là tiền xăng, sau đó là gửi xe, nhớt, bảo dưỡng và bảo hiểm. Đi 30 km/ngày, một chiếc {{vision.ten}} tốn khoảng **{{vision.nuoi30}}** mỗi tháng cho xăng và bảo hiểm bắt buộc; nếu phải gửi xe tháng trên phố Hà Nội thì cộng thêm khoảng {{sl.gui-xe-thang-hn}}.
 
 Có thể chia làm hai nhóm:
 
@@ -68,7 +70,7 @@ Số hãng công bố đo trong điều kiện chuẩn. Đi phố đông, chở 
 
 Đây là khoản chênh lệch nhiều nhất giữa người này với người khác. Có người không mất đồng nào vì nhà có chỗ để, chỗ làm có bãi miễn phí. Có người phải gửi cả ở nhà lẫn chỗ làm.
 
-![Bãi gửi xe máy xếp thành hàng dài](anh-3)
+![Bãi gửi xe máy có mái che trong thành phố](anh-3)
 
 Lấy Hà Nội làm ví dụ, theo quyết định của UBND thành phố có hiệu lực từ 15/10/2026, tại các điểm trông giữ trên lòng đường, hè phố do thành phố đầu tư:
 

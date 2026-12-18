@@ -13,9 +13,9 @@ anh:
   - commons: "File:Yamaha Y15ZR V2.jpg"
     alt: "Xe côn tay Yamaha Y15ZR màu xanh"
     chu_thich: "Yamaha Y15ZR bản Malaysia, tương ứng Exciter 150 đời trước, không phải Exciter 155 VVA"
-  - tim: "refueling motorcycle"
-    alt: "Đổ xăng vào bình xe côn tay"
-summary: "Xét về tiền, {{winner-x.ten}} rẻ hơn {{exciter-155-vva.ten}}: giá đề xuất lúc còn bán từ {{winner-x.gia}} và ăn {{winner-x.l100}} lít/100 km. Nhưng Winner X đã ngừng bán, Honda thay bằng {{winner-r.ten}}; mua mới thì thực tế là chọn giữa Exciter 155 và Winner R, còn Winner X chỉ còn xe cũ."
+  - pexels: "29473917"
+    alt: "Vòi bơm đổ xăng vào bình xe côn tay"
+summary: "Winner X hay Exciter 155 là cuộc so kè quen thuộc của dân mê côn tay, nhưng tình hình đã khác: một trong hai xe không còn bán mới. Xem bảng so từng khoản tiền, từ giá mua, xăng, góp đến phí sang tên, để chọn đúng xe cho mình."
 faq:
   - q: "Winner X hay Exciter 155 tốn ít tiền xăng hơn khi đi lại hàng ngày?"
     a: "Theo số liệu công bố từ hãng, {{winner-x.ten}} tiết kiệm xăng hơn với {{winner-x.l100}} lít/100 km so với {{exciter-155-vva.l100}} lít/100 km của {{exciter-155-vva.ten}}."
@@ -63,7 +63,7 @@ Bảng tiền xăng mỗi tháng theo quãng đường (26 ngày/tháng, giá x�
 
 Chi phí cơ bản gồm tiền xăng 30 km/ngày cộng bảo hiểm bắt buộc {{phi.bao-hiem}}/năm, tức {{phi.bao-hiem-thang}}/tháng. Chênh lệch tiền xăng giữa hai xe mỗi tháng không lớn; khoản chênh đáng kể hơn nằm ở giá mua.
 
-![Đổ xăng vào bình xe côn tay](anh-3)
+![Vòi bơm đổ xăng vào bình xe côn tay](anh-3)
 
 **Còn Winner R?** Honda công bố {{winner-r.ten}} ăn {{winner-r.l100}} lít/100 km, cao hơn Winner X trên giấy. Lý do chính là Winner R đo theo chu trình mới, gần điều kiện chạy phố hơn, còn Winner X và Exciter 155 đo theo cách cũ, nên không so thẳng ba con số với nhau được. Phần này giải thích kỹ trong bài [vì sao Winner R ăn xăng cao hơn Winner X](/blog/vi-sao-winner-r-an-xang-cao-hon-winner-x). Muốn tính theo quãng đường của chính bạn, dùng công cụ [tính chi phí nuôi xe](/chi-phi-nuoi-xe).
 
