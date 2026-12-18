@@ -1,5 +1,5 @@
 {
-  "hash": "dbca3dabb19c",
+  "hash": "aafda8e01b9d",
   "cover": "cover.jpg",
   "items": [
     {
@@ -28,13 +28,13 @@
         800,
         1200
       ],
-      "spec": "pexels:34888554",
+      "spec": "pexels:35246236",
       "nguon": "pexels",
-      "moTa": "Motorcyclist navigating a strategic urban training course with cones and barriers.",
-      "credit": "Ảnh: David Ramsamy · Pexels",
-      "artist": "David Ramsamy",
+      "moTa": "",
+      "credit": "Ảnh: Pexels",
+      "artist": "Pexels",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/urban-motorcycle-training-course-in-action-34888554/"
+      "source": "https://www.pexels.com/photo/35246236/"
     },
     {
       "file": "3.jpg",
@@ -45,13 +45,30 @@
         800,
         1200
       ],
-      "spec": "pexels:6958538",
+      "spec": "pexels:30355854",
       "nguon": "pexels",
-      "moTa": "A teenager in a hoodie studying with books and notes on a table, focused on learning indoors.",
-      "credit": "Ảnh: kaboompics · Pexels",
-      "artist": "kaboompics",
+      "moTa": "",
+      "credit": "Ảnh: Pexels",
+      "artist": "Pexels",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/young-man-in-beige-hoodie-reading-and-studying-at-home-6958538/"
+      "source": "https://www.pexels.com/photo/30355854/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:5530488",
+      "nguon": "pexels",
+      "moTa": "",
+      "credit": "Ảnh: Pexels",
+      "artist": "Pexels",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/5530488/"
     }
   ]
 }

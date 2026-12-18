@@ -1,5 +1,5 @@
 {
-  "hash": "18a033b45753",
+  "hash": "6cdf8265d346",
   "cover": "cover.jpg",
   "items": [
     {
@@ -34,24 +34,13 @@
         800,
         1200
       ],
-      "commons": "File:A City Police Traffic Patrol Vehicle.jpg",
-      "query": "Vietnam traffic police",
-      "chon": 1,
-      "ungVien": [
-        "File:A City Police Traffic Patrol Vehicle.jpg",
-        "File:Vietnam Police motorcycle 2007.jpg",
-        "File:Vietnamese Traffic Police CSGT Suzuki Police Car.jpg",
-        "File:Police motorcycle, Ho Chi Minh (LRM 20230826 171335).jpg",
-        "File:Traffic police in Tay Ho in 2015.jpg",
-        "File:Traffic police.jpg",
-        "File:Vietnam 1999.Hanoi.Rue et motocyclette (27).jpg",
-        "File:An officers at the crossroad in Vietnam (39305865424).jpg"
-      ],
-      "moTa": "A City Police Traffic Patrol Vehicle",
-      "credit": "Ảnh: Police Motorcade · CC BY-SA 4.0 · Wikimedia Commons",
-      "artist": "Police Motorcade",
-      "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:A_City_Police_Traffic_Patrol_Vehicle.jpg"
+      "spec": "pexels:27349704",
+      "nguon": "pexels",
+      "moTa": "Traffic officer managing road with vehicles in an urban outdoor setting.",
+      "credit": "Ảnh: Nguyễn Đại Phát · Pexels",
+      "artist": "Nguyễn Đại Phát",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/a-police-officer-stands-on-the-side-of-the-road-27349704/"
     },
     {
       "file": "3.jpg",
@@ -62,13 +51,30 @@
         800,
         1200
       ],
-      "spec": "pexels:4226272",
+      "spec": "pexels:20881301",
       "nguon": "pexels",
-      "moTa": "A woman processes a contactless payment using her smartphone at a payment terminal.",
-      "credit": "Ảnh: Anna Shvets · Pexels",
-      "artist": "Anna Shvets",
+      "moTa": "A young woman sits in a cozy Lạng Sơn cafe, engrossed in her smartphone.",
+      "credit": "Ảnh: Chuot  Anhls · Pexels",
+      "artist": "Chuot  Anhls",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/a-woman-paying-using-her-smartphone-4226272/"
+      "source": "https://www.pexels.com/photo/pretty-brunette-using-smartphone-in-restaurant-20881301/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:28994779",
+      "nguon": "pexels",
+      "moTa": "Vietnamese traffic officer checks information on the street. Urban setting with graffiti.",
+      "credit": "Ảnh: Mehrajul Karim · Pexels",
+      "artist": "Mehrajul Karim",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/urban-vietnamese-traffic-officer-in-action-28994779/"
     }
   ]
 }

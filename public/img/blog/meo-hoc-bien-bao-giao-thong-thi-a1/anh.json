@@ -1,5 +1,5 @@
 {
-  "hash": "ce9c59e78241",
+  "hash": "873731c22d5f",
   "cover": "cover.jpg",
   "items": [
     {
@@ -43,13 +43,30 @@
         800,
         1200
       ],
-      "spec": "pexels:16901207",
+      "spec": "pexels:32081868",
       "nguon": "pexels",
-      "moTa": "Traffic officer managing city intersection in Málaga, Spain on a sunny day.",
-      "credit": "Ảnh: Joaquin Carfagna · Pexels",
-      "artist": "Joaquin Carfagna",
+      "moTa": "",
+      "credit": "Ảnh: Pexels",
+      "artist": "Pexels",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/woman-on-a-pedestrian-crossing-16901207/"
+      "source": "https://www.pexels.com/photo/32081868/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:38430318",
+      "nguon": "pexels",
+      "moTa": "",
+      "credit": "Ảnh: Pexels",
+      "artist": "Pexels",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/38430318/"
     }
   ]
 }

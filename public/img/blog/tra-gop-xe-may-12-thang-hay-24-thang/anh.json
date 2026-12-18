@@ -1,5 +1,5 @@
 {
-  "hash": "79943e2ba215",
+  "hash": "6472230c9a81",
   "cover": "cover.jpg",
   "items": [
     {
@@ -27,13 +27,13 @@
         800,
         1200
       ],
-      "spec": "pixabay:2428560",
-      "nguon": "pixabay",
-      "moTa": "calendar, pay, number, year, date, june, week, plan, meeting, monthly",
-      "credit": "Ảnh: MaeM · Pixabay",
-      "artist": "MaeM",
-      "license": "Giấy phép Pixabay",
-      "source": "https://pixabay.com/photos/calendar-pay-number-year-date-2428560/"
+      "spec": "pexels:8089862",
+      "nguon": "pexels",
+      "moTa": "",
+      "credit": "Ảnh: Pexels",
+      "artist": "Pexels",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/8089862/"
     },
     {
       "file": "3.jpg",
@@ -44,13 +44,30 @@
         800,
         1200
       ],
-      "spec": "pexels:6964105",
+      "spec": "pexels:36249211",
       "nguon": "pexels",
-      "moTa": "A couple reviewing household bills and budget using a calculator and laptop at their kitchen table.",
-      "credit": "Ảnh: Mikhail Nilov · Pexels",
-      "artist": "Mikhail Nilov",
+      "moTa": "",
+      "credit": "Ảnh: Pexels",
+      "artist": "Pexels",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/couple-looking-at-their-bills-6964105/"
+      "source": "https://www.pexels.com/photo/36249211/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:41186293",
+      "nguon": "pexels",
+      "moTa": "",
+      "credit": "Ảnh: Pexels",
+      "artist": "Pexels",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/41186293/"
     }
   ]
 }

@@ -1,23 +1,23 @@
 {
-  "hash": "445602d4435c",
+  "hash": "d83142769dee",
   "cover": "cover.jpg",
   "items": [
     {
       "file": "1.jpg",
       "width": 1200,
       "height": 800,
-      "commons": "File:Honda Airblade 125 scooters. Cambodia, Sihanoukville.jpg",
-      "cat": "center",
-      "moTa": "Honda Airblade 125 scooters‎. Cambodia, Sihanoukville.",
-      "credit": "Ảnh: Dmitry Makeev · CC BY-SA 4.0 · Wikimedia Commons",
-      "artist": "Dmitry Makeev",
-      "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Honda_Airblade_125_scooters._Cambodia,_Sihanoukville.jpg",
       "webp": [
         480,
         800,
         1200
-      ]
+      ],
+      "spec": "pexels:38765162",
+      "nguon": "pexels",
+      "moTa": "Close-up of gold rings on Vietnamese banknotes, symbolizing wealth and prosperity.",
+      "credit": "Ảnh: Phẩm Bùi · Pexels",
+      "artist": "Phẩm Bùi",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/vietnamese-gold-rings-on-currency-display-38765162/"
     },
     {
       "file": "2.jpg",
@@ -28,13 +28,13 @@
         800,
         1200
       ],
-      "spec": "pexels:8297031",
+      "spec": "pexels:8089862",
       "nguon": "pexels",
-      "moTa": "Close-up of person using a calculator with financial documents in an office.",
-      "credit": "Ảnh: Mikhail Nilov · Pexels",
-      "artist": "Mikhail Nilov",
+      "moTa": "Hands holding Vietnamese Dong with Halong Bay in the background, a fusion of finance and travel.",
+      "credit": "Ảnh: My Tran · Pexels",
+      "artist": "My Tran",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/person-in-long-sleeve-shirt-holding-a-calculator-8297031/"
+      "source": "https://www.pexels.com/photo/person-holding-a-vietnamese-dong-8089862/"
     },
     {
       "file": "3.jpg",
@@ -45,13 +45,30 @@
         800,
         1200
       ],
-      "spec": "pexels:6801682",
+      "spec": "pexels:32834464",
       "nguon": "pexels",
-      "moTa": "Overhead view of a person analyzing financial documents using a calculator for investment planning.",
-      "credit": "Ảnh: Hanna Pad · Pexels",
-      "artist": "Hanna Pad",
+      "moTa": "Three men involved in a financial transaction, with one signing documents indoors.",
+      "credit": "Ảnh: HONG SON · Pexels",
+      "artist": "HONG SON",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/calculator-near-documents-6801682/"
+      "source": "https://www.pexels.com/photo/men-engaged-in-a-financial-transaction-indoors-32834464/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:28319203",
+      "nguon": "pexels",
+      "moTa": "Street scene featuring Vietcombank building along a riverside in urban Ho Chi Minh City, Vietnam.",
+      "credit": "Ảnh: Nguyễn Hoàng Văn · Pexels",
+      "artist": "Nguyễn Hoàng Văn",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/a-city-with-tall-buildings-and-a-river-28319203/"
     }
   ]
 }

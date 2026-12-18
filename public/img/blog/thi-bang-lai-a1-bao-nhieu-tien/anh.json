@@ -1,5 +1,5 @@
 {
-  "hash": "54fb1f7963d7",
+  "hash": "d14af8ebfd0d",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,13 +11,13 @@
         800,
         1200
       ],
-      "spec": "pexels:34888554",
+      "spec": "pexels:34022740",
       "nguon": "pexels",
-      "moTa": "Motorcyclist navigating a strategic urban training course with cones and barriers.",
-      "credit": "Ảnh: David Ramsamy · Pexels",
-      "artist": "David Ramsamy",
+      "moTa": "",
+      "credit": "Ảnh: Pexels",
+      "artist": "Pexels",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/urban-motorcycle-training-course-in-action-34888554/"
+      "source": "https://www.pexels.com/photo/34022740/"
     },
     {
       "file": "2.jpg",
@@ -28,13 +28,13 @@
         800,
         1200
       ],
-      "spec": "pexels:6749698",
-      "nguon": "pexels",
-      "moTa": "Optometrist examining a patient's eyes with specialized equipment in a clinic setting.",
-      "credit": "Ảnh: Antoni Shkraba · Pexels",
-      "artist": "Antoni Shkraba",
-      "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/a-patient-having-eye-examination-6749698/"
+      "spec": "pixabay:5906819",
+      "nguon": "pixabay",
+      "moTa": "blood test, doctor, patient, medical, healthcare, face mask, clinic, general blood test, institute of hematology",
+      "credit": "Ảnh: vienhuyethoc · Pixabay",
+      "artist": "vienhuyethoc",
+      "license": "Giấy phép Pixabay",
+      "source": "https://pixabay.com/photos/blood-test-doctor-patient-medical-5906819/"
     },
     {
       "file": "3.jpg",
@@ -52,6 +52,23 @@
       "artist": "6437364",
       "license": "Giấy phép Pixabay",
       "source": "https://pixabay.com/photos/computer-money-vietnam-3044456/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:13470202",
+      "nguon": "pexels",
+      "moTa": "",
+      "credit": "Ảnh: Pexels",
+      "artist": "Pexels",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/13470202/"
     }
   ]
 }

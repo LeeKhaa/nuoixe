@@ -1,5 +1,5 @@
 {
-  "hash": "3ffa34a93342",
+  "hash": "ebc58a9a383f",
   "cover": "cover.jpg",
   "items": [
     {
@@ -28,13 +28,13 @@
         800,
         1200
       ],
-      "spec": "pexels:7241619",
+      "spec": "pexels:40324144",
       "nguon": "pexels",
-      "moTa": "Crop unrecognizable distance employee surfing internet on netbook while working on project at desk in room",
-      "credit": "Ảnh: Eren Li · Pexels",
-      "artist": "Eren Li",
+      "moTa": "A young adult using a laptop in a cozy Vietnamese cafe, showcasing a relaxed atmosphere and work-life balance.",
+      "credit": "Ảnh: nhavantuonglai · Pexels",
+      "artist": "nhavantuonglai",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/crop-remote-worker-typing-on-laptop-in-house-7241619/"
+      "source": "https://www.pexels.com/photo/young-adult-working-on-laptop-in-vietnamese-cafe-40324144/"
     },
     {
       "file": "3.jpg",
@@ -52,6 +52,23 @@
       "artist": "Chikkku Thekkekara",
       "license": "Giấy phép Pexels",
       "source": "https://www.pexels.com/photo/plate-number-on-a-vehicle-12174028/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:29913988",
+      "nguon": "pexels",
+      "moTa": "Motorbikes and traffic on a busy Vietnamese road, showcasing local transportation culture.",
+      "credit": "Ảnh: Kushie In Vietnam · Pexels",
+      "artist": "Kushie In Vietnam",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/busy-street-in-vietnam-with-motorbikes-and-traffic-29913988/"
     }
   ]
 }

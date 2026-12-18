@@ -1,5 +1,5 @@
 {
-  "hash": "85dea9ed7aaf",
+  "hash": "621e676ce5fa",
   "cover": "cover.jpg",
   "items": [
     {
@@ -27,13 +27,13 @@
         800,
         1200
       ],
-      "spec": "pixabay:3565700",
+      "spec": "pixabay:3044456",
       "nguon": "pixabay",
-      "moTa": "don, money, call, finance, cash, investment, property, economy, bank, payment, market, funds, right now, loans, stock, shopping, republic of korea, korean money, calculate",
-      "credit": "Ảnh: HeungSoon · Pixabay",
-      "artist": "HeungSoon",
+      "moTa": "computer, money, vietnam",
+      "credit": "Ảnh: 6437364 · Pixabay",
+      "artist": "6437364",
       "license": "Giấy phép Pixabay",
-      "source": "https://pixabay.com/photos/don-money-call-finance-cash-3565700/"
+      "source": "https://pixabay.com/photos/computer-money-vietnam-3044456/"
     },
     {
       "file": "3.jpg",
@@ -51,6 +51,23 @@
       "artist": "Sóc Năng Động",
       "license": "Giấy phép Pexels",
       "source": "https://www.pexels.com/photo/vibrant-colorful-scooters-lined-up-outdoors-33267420/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:29354033",
+      "nguon": "pexels",
+      "moTa": "",
+      "credit": "Ảnh: Pexels",
+      "artist": "Pexels",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/29354033/"
     }
   ]
 }

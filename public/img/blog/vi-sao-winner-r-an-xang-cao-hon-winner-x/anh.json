@@ -1,5 +1,5 @@
 {
-  "hash": "e3badd0d10f9",
+  "hash": "b253b14ec754",
   "cover": "cover.jpg",
   "items": [
     {
@@ -28,13 +28,13 @@
         800,
         1200
       ],
-      "spec": "pexels:28728354",
+      "spec": "pexels:37811513",
       "nguon": "pexels",
-      "moTa": "Motorcyclist leaning into a curve on a racetrack in Tarlac City, Philippines.",
-      "credit": "Ảnh: Harvey Tan Villarino · Pexels",
-      "artist": "Harvey Tan Villarino",
+      "moTa": "",
+      "credit": "Ảnh: Pexels",
+      "artist": "Pexels",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/motorcyclist-racing-on-curved-track-in-tarlac-28728354/"
+      "source": "https://www.pexels.com/photo/37811513/"
     },
     {
       "file": "3.jpg",
@@ -45,13 +45,30 @@
         800,
         1200
       ],
-      "spec": "pexels:12737467",
+      "spec": "pexels:37787492",
       "nguon": "pexels",
-      "moTa": "Close-up of a motorcycle digital display showcasing speed and metrics.",
-      "credit": "Ảnh: Akhil Antony · Pexels",
-      "artist": "Akhil Antony",
+      "moTa": "",
+      "credit": "Ảnh: Pexels",
+      "artist": "Pexels",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/a-digital-display-on-a-motorcycle-12737467/"
+      "source": "https://www.pexels.com/photo/37787492/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:37811585",
+      "nguon": "pexels",
+      "moTa": "",
+      "credit": "Ảnh: Pexels",
+      "artist": "Pexels",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/37811585/"
     }
   ]
 }

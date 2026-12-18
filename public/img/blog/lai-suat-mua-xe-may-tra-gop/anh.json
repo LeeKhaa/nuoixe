@@ -1,5 +1,5 @@
 {
-  "hash": "beddeaa16950",
+  "hash": "f1e955fbd970",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,13 +11,13 @@
         800,
         1200
       ],
-      "spec": "pexels:8293764",
+      "spec": "pexels:33267442",
       "nguon": "pexels",
-      "moTa": "Team collaboration on paperwork with calculator and documents on a white table.",
-      "credit": "Ảnh: RDNE Stock project · Pexels",
-      "artist": "RDNE Stock project",
+      "moTa": "Vibrant lineup of scooters displayed outdoors, showcasing diverse colors and styles.",
+      "credit": "Ảnh: Sóc Năng Động · Pexels",
+      "artist": "Sóc Năng Động",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/a-person-wearing-wristwatch-filling-up-the-paper-8293764/"
+      "source": "https://www.pexels.com/photo/colorful-row-of-scooters-in-urban-market-display-33267442/"
     },
     {
       "file": "2.jpg",
@@ -28,13 +28,13 @@
         800,
         1200
       ],
-      "spec": "pexels:7111490",
+      "spec": "pexels:17594222",
       "nguon": "pexels",
-      "moTa": "Top view of financial papers labeled 'Paid' and 'Due' beside a calculator and glasses.",
-      "credit": "Ảnh: Tara Winstead · Pexels",
-      "artist": "Tara Winstead",
+      "moTa": "A traditional Vietnamese street vendor passes by a modern bank facade in a vibrant urban setting.",
+      "credit": "Ảnh: Nguyen Huy · Pexels",
+      "artist": "Nguyen Huy",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/black-calculator-beside-white-papers-7111490/"
+      "source": "https://www.pexels.com/photo/downtown-street-with-a-biker-wearing-a-traditional-hat-and-contemporary-logo-banner-on-a-building-17594222/"
     },
     {
       "file": "3.jpg",
@@ -45,13 +45,30 @@
         800,
         1200
       ],
-      "spec": "pexels:6963053",
+      "spec": "pexels:28319203",
       "nguon": "pexels",
-      "moTa": "Two people working together on tax forms using a calculator at a wooden desk.",
-      "credit": "Ảnh: Mikhail Nilov · Pexels",
-      "artist": "Mikhail Nilov",
+      "moTa": "Street scene featuring Vietcombank building along a riverside in urban Ho Chi Minh City, Vietnam.",
+      "credit": "Ảnh: Nguyễn Hoàng Văn · Pexels",
+      "artist": "Nguyễn Hoàng Văn",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/two-people-doing-paperwork-and-computing-taxes-6963053/"
+      "source": "https://www.pexels.com/photo/a-city-with-tall-buildings-and-a-river-28319203/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:37169034",
+      "nguon": "pexels",
+      "moTa": "Street view in Ho Chi Minh City showcasing HD Bank signage and traffic.",
+      "credit": "Ảnh: Valeria Drozdova · Pexels",
+      "artist": "Valeria Drozdova",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/ho-chi-minh-city-street-scene-with-hd-bank-signage-37169034/"
     }
   ]
 }
