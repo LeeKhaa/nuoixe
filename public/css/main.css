@@ -1612,3 +1612,15 @@ a.bn-thumb { text-decoration: none; }
 .tool-page .gx-start h2 { margin: 0; font-size: 16px; line-height: 24px; }
 .tool-page .gx-start .pg-list { margin: 0; }
 .xe-page .xe-card { border: 0; border-top: 1px solid var(--ink); border-radius: 0; padding: var(--space-4) 0 0; background: none; box-shadow: none; }
+/* Mức phạt: cột cố định giống nhau ở xe máy và ô tô, cột Lỗi rộng nhất (yêu cầu chủ web 18/12/2026) */
+@media (min-width: 768px) {
+  .mp-table { table-layout: fixed; width: 100%; }
+  .mp-table tbody th { width: auto; min-width: 0; }
+  .mp-c-tien { width: 196px; }
+  .mp-c-diem { width: 120px; }
+  .mp-c-them { width: 196px; }
+  .mp-c-cc { width: 160px; }
+  .mp-extra .badge { display: block; white-space: normal; }
+  .mp-extra .badge + .badge { margin: 2px 0 0; }
+}
+@media (min-width: 768px) { .mp-table td.is-num, .mp-table th.is-num { padding-right: var(--space-4); } }

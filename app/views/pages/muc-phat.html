@@ -14,7 +14,7 @@
 
     <section class="tk-card" aria-labelledby="mp-title">
       <div class="tk-card__h"><h2 id="mp-title"><span data-r="count" aria-live="polite">{{count}}</span> {{countLabel}}</h2><span class="t-small muted">{{countSub}}</span></div>
-      <div class="table-wrap"><table class="table mp-table">
+      <div class="table-wrap"><table class="table mp-table"><colgroup><col><col class="mp-c-tien"><col class="mp-c-diem"><col class="mp-c-them"><col class="mp-c-cc"></colgroup>
         <thead><tr><th scope="col">Lỗi</th><th scope="col" class="is-num">Phạt tiền</th><th scope="col" class="is-num">Trừ điểm bằng</th><th scope="col">Phạt thêm</th><th scope="col">Căn cứ (NĐ 168)</th></tr></thead>
         <tbody>{{#items}}<tr data-i>
           <th scope="row">{{name}}{{#nd238}} <span class="mp-tag">Sửa theo NĐ 238</span>{{/nd238}}{{#from}} <span class="mp-tag mp-tag--soon">Áp dụng từ {{from}}</span>{{/from}}{{#note}}<span class="mp-note">{{note}}</span>{{/note}}</th>
