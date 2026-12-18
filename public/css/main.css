@@ -1624,3 +1624,9 @@ a.bn-thumb { text-decoration: none; }
   .mp-extra .badge + .badge { margin: 2px 0 0; }
 }
 @media (min-width: 768px) { .mp-table td.is-num, .mp-table th.is-num { padding-right: var(--space-4); } }
+/* Khung chung 1200px: hàng chuyên mục blog nằm trên một dòng, ô tìm nhỏ lại (yêu cầu chủ web 18/12/2026) */
+@media (min-width: 900px) {
+  .bn-tabs { flex-wrap: nowrap; gap: 2px; }
+  .bn-tabs a { white-space: nowrap; padding: 6px 10px; }
+  .bn-head .bl-search { width: 200px; flex: none; }
+}
