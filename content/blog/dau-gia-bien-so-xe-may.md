@@ -1,8 +1,8 @@
 ---
 title: "Đấu giá biển số xe máy 2026: giá khởi điểm, cách tham gia"
 description: "Đấu giá biển số xe máy: giá khởi điểm {{sl.dgbs-xm-khoi-diem}}, bước giá {{sl.dgbs-xm-buoc-gia}}. Các bước đăng ký, hạn nộp tiền, hạn đăng ký xe và rủi ro mất cọc."
-date: 2026-12-18T08:40
-draft: true
+date: 2026-12-18T08:23
+reviewed: 2026-12-18
 keyword: "đấu giá biển số xe máy"
 category: luat-xe
 tool: /gia-lan-banh
