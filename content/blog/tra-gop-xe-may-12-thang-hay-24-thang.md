@@ -11,7 +11,7 @@ anh:
   - commons: "File:Honda dealer, Au Co, West Lake (6923130608).jpg"
     alt: "Xe tay ga trưng bày trước cửa hàng Honda ở Hà Nội"
   - pexels: "8089862"
-    alt: "Tay cầm tờ tiền 200.000 đồng Việt Nam"
+    alt: "Tay cầm tờ tiền polymer Việt Nam trước vịnh Hạ Long"
   - pexels: "36249211"
     alt: "Gia đình đứng trước cửa nhà ngày Tết"
   - pexels: "41186293"
@@ -52,7 +52,7 @@ Kéo dài kỳ hạn thì phần "nhẹ" mỗi tháng nhỏ dần, còn phần l
 
 Cả ba kỳ hạn trong bảng đều dùng cùng mức lãi giảm dần 1,5%/tháng, tương đương khoảng **{{giam.lai-that-nam}}/năm**. Lãi suất không đổi, nhưng **thời gian bạn giữ nợ** thì khác.
 
-![Tay cầm tờ tiền 200.000 đồng Việt Nam](anh-2)
+![Tay cầm tờ tiền polymer Việt Nam trước vịnh Hạ Long](anh-2)
 
 Với lãi giảm dần, mỗi tháng bạn trả lãi trên số nợ còn lại. Vay 12 tháng thì nợ gốc giảm nhanh, phần lãi co lại nhanh. Vay 24 tháng thì mỗi tháng trả gốc ít hơn, dư nợ còn cao lâu hơn nên tháng nào cũng phải trả lãi trên số nợ lớn hơn.
 
