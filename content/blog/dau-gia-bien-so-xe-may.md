@@ -8,11 +8,11 @@ category: luat-xe
 tool: /gia-lan-banh
 cars: []
 anh:
-  - tim: "motorbike license plate close up vietnam"
-    alt: "Biển số trắng gắn ở đuôi xe máy"
-    chu_thich: "Ảnh minh họa biển số xe máy"
-  - tim: "person bidding online laptop at home"
-    alt: "Người dùng máy tính xách tay ở nhà"
+  - pexels: "35211016"
+    alt: "Hàng xe máy đỗ sát nhau, lộ rõ biển số phía sau"
+    chu_thich: "Ảnh đen trắng: dãy xe máy gắn biển số Việt Nam"
+  - pexels: "7241619"
+    alt: "Hai bàn tay gõ phím máy tính xách tay"
     chu_thich: "Ảnh minh họa: đấu giá biển số diễn ra hoàn toàn trực tuyến"
 summary: "Biển số xe máy được đấu giá trực tuyến từ năm 2025 theo Luật Trật tự, an toàn giao thông đường bộ 2024 và Nghị định 156/2024/NĐ-CP. Giá khởi điểm mỗi biển là {{sl.dgbs-xm-khoi-diem}}, tiền đặt trước bằng giá khởi điểm, bước giá {{sl.dgbs-xm-buoc-gia}}; trúng thì nộp đủ tiền trong {{sl.dgbs-nop-tien}} và đăng ký xe trong 12 tháng."
 faq:
@@ -59,7 +59,7 @@ Lưu ý tiền trúng đấu giá là khoản **cộng thêm** vào chi phí mua
 5. **Nhận thông báo kết quả bằng văn bản điện tử** và nộp đủ số tiền còn lại trong {{sl.dgbs-nop-tien}} kể từ ngày có thông báo.
 6. **Nhận quyết định xác nhận biển số trúng đấu giá**, sau đó mang xe đi đăng ký.
 
-![Người dùng máy tính xách tay ở nhà](anh-2)
+![Hai bàn tay gõ phím máy tính xách tay](anh-2)
 
 Một mẹo nhỏ: biển số đấu giá gắn với tỉnh, thành phố nơi biển được cấp. Trước khi đăng ký, xem kỹ ký hiệu tỉnh trên biển có phải nơi bạn sẽ đăng ký xe không. Sau đợt sắp xếp tỉnh năm 2025, một tỉnh mới có thể dùng nhiều mã biển cũ.
 
