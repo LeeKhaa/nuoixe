@@ -351,7 +351,6 @@ html:not(.js) .js-only { display: none !important; }
 .chat-panel__form { display: flex; gap: var(--space-2); padding: var(--space-3) var(--space-4); border-top: 1px solid var(--line); }
 .chat-panel__input { flex: 1; min-width: 0; min-height: var(--control-h); padding: 0 var(--space-4); border: 1px solid var(--line-strong); border-radius: var(--radius-md); background: var(--raised); color: var(--ink); font: 400 15px var(--font-sans); }
 .chat-panel__input:focus-visible { outline: none; border-color: var(--primary); box-shadow: 0 0 0 1px var(--primary); }
-.chat-panel__foot { margin: 0; padding: 0 var(--space-4) var(--space-3); font-size: 13px; line-height: 16px; color: var(--muted); }
 .chat-panel--inline { position: static; width: 100%; height: auto; }
 @media (max-width: 599px) { .chat-panel { inset: 0; width: auto; height: auto; border-radius: 0; border: 0; } }
 
