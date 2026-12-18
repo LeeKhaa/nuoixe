@@ -51,7 +51,7 @@ Báo ngắn cho người dùng: từ khóa chính, ý định tìm kiếm, dàn 
 **Phần đầu (frontmatter)**
 - `title`: 30–60 ký tự, chứa nguyên từ khóa chính, đặt từ khóa ở đầu nếu tự nhiên. Có lợi ích hoặc con số cụ thể khi được ("bao nhiêu", "nên chọn", "cách tính").
 - `description`: 140–155 ký tự **sau khi điền số**, chứa từ khóa, nói rõ người đọc nhận được gì.
-- `summary` = **sapo** (đoạn in đậm dưới tiêu đề, chủ web 18/12): 2–3 câu, 140–320 ký tự. **Không trả lời thẳng**, không ô số, không in đậm. Chạm đúng điều người đọc đang băn khoăn (tình huống, nỗi lo, cái giá của việc làm sai), hé lộ thứ bài sẽ cho họ mà nơi khác không có, rồi **kết bằng một lời mời đọc tiếp đủ hấp dẫn** (CTA). Không giật tít, không hứa điều bài không có.
+- `summary` = **sapo** (đoạn dưới tiêu đề, chữ thường không in đậm, chủ web 18/12): 2–3 câu, 140–320 ký tự. **Không trả lời thẳng**, không ô số, không in đậm. Chạm đúng điều người đọc đang băn khoăn (tình huống, nỗi lo, cái giá của việc làm sai), hé lộ thứ bài sẽ cho họ mà nơi khác không có, rồi **kết bằng một lời mời đọc tiếp đủ hấp dẫn** (CTA). Không giật tít, không hứa điều bài không có.
   - Ví dụ (thay nhớt): "Thay nhớt sớm thì tốn tiền, thay muộn thì máy mòn mà không hay. Mốc đúng cho xe của bạn đã nằm sẵn trong sách của hãng, chỉ là ít ai mở ra đọc. Xem ngay bảng mốc theo từng dòng xe và ba dấu hiệu báo bạn nên thay sớm hơn."
   - Sai: "Xe Honda thay nhớt lần đầu ở 1.000 km, sau đó mỗi 4.000 km." (trả lời thẳng, đó là việc của mục `##` đầu tiên).
 - `faq`: 3–5 câu người dùng thật sự hỏi (lấy từ bước 1), mỗi câu trả lời 1–3 câu, không lặp lại thân bài.
