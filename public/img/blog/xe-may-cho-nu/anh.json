@@ -1,5 +1,5 @@
 {
-  "hash": "bcc5a36783bc",
+  "hash": "d42f58172639",
   "cover": "cover.jpg",
   "items": [
     {
@@ -33,6 +33,23 @@
         800,
         1200
       ]
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:944009",
+      "nguon": "pexels",
+      "moTa": "Colorful city street scene with people riding a scooter and local vendors setup.",
+      "credit": "Ảnh: Min An · Pexels",
+      "artist": "Min An",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/man-wearing-grey-shirt-riding-on-orange-motor-scooter-at-daytime-944009/"
     }
   ]
 }
