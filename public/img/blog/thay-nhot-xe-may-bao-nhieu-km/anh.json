@@ -1,0 +1,40 @@
+{
+  "hash": "0c93968a7178",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:12741656",
+      "nguon": "pexels",
+      "moTa": "Mechanic performing maintenance on a scooter in an indoor repair shop setting.",
+      "credit": "Ảnh: Quang Nguyen Vinh · Pexels",
+      "artist": "Quang Nguyen Vinh",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/a-mechanic-checking-the-gray-motorcycle-12741656/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:41253516",
+      "nguon": "pexels",
+      "moTa": "Close-up view of a hand checking engine oil using a dipstick in a garage setting.",
+      "credit": "Ảnh: Erik Mclean · Pexels",
+      "artist": "Erik Mclean",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/close-up-of-hand-checking-car-engine-oil-41253516/"
+    }
+  ]
+}
