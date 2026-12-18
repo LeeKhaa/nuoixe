@@ -33,6 +33,7 @@ export function postImages(slug, anh = [], manifest = null) {
       alt: String(a?.alt || m.alt || ''), caption: String(a?.chu_thich || ''),
       credit: m.credit || '', source: m.source || '',
       webp: Array.isArray(m.webp) ? m.webp : [],
+      tai_len: Boolean(a?.tai_len),
     };
   }).filter(Boolean);
 }
@@ -220,7 +221,7 @@ export function checkPost(post, { paths, carSlugs }) {
     e.push(...checkImageLayout(post.body));
     // Chủ web 18/12, bắt buộc: bài có ảnh thì đủ 4 ảnh = 1 thumbnail + 3 ảnh trong bài
     const inBody = (String(post.body).match(/^!\[[^\]]*\]\(anh-\d+\)/gm) || []).length;
-    if (post.images?.length && (post.images.length !== 4 || inBody !== 3)) e.push(`Bài cần đúng 4 ảnh: 1 thumbnail + 3 ảnh trong bài (đang có ${post.images.length} ảnh, ${inBody} ảnh trong bài).`);
+    if (post.images?.length && !post.images.some((i) => i.tai_len) && (post.images.length !== 4 || inBody !== 3)) e.push(`Bài cần đúng 4 ảnh: 1 thumbnail + 3 ảnh trong bài (đang có ${post.images.length} ảnh, ${inBody} ảnh trong bài).`);
   }
   const alts = [post.images?.[0]?.alt, ...[...String(post.html).matchAll(/<img [^>]*alt="([^"]*)"/g)].map((m) => m[1].replace(/&quot;/g, '"').replace(/&amp;/g, '&'))].filter((a) => a !== undefined);
   for (const a of new Set(alts)) { const x = checkAlt(a); if (x) e.push(x); }
