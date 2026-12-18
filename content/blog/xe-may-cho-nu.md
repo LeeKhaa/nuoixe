@@ -15,7 +15,7 @@ anh:
     chu_thich: "Honda Vision bản bán ở châu Âu, kiểu dáng khác bản bán ở Việt Nam"
   - pexels: "944009"
     alt: "Phụ nữ đi xe tay ga màu cam trên phố Việt Nam"
-summary: "Xe đẹp thôi chưa đủ: xe quá nặng hay yên quá cao sẽ khiến bạn mệt mỗi lần dắt xe hay chống chân giữa phố đông. Xem bảng so sánh bảy mẫu xe phổ biến theo cân nặng, chiều cao yên, giá và tiền xăng để chọn chiếc thật sự vừa với mình."
+summary: "Chọn xe máy cho nữ, đẹp thôi chưa đủ: xe quá nặng hay yên quá cao sẽ khiến bạn mệt mỗi lần dắt xe, chống chân giữa phố đông. Xem bảng so sánh bảy mẫu phổ biến theo cân nặng, chiều cao yên, giá và tiền xăng để chọn chiếc vừa với mình."
 faq:
   - q: "Xe máy nào nhẹ nhất cho nữ?"
     a: "Trong các xe tay ga phổ biến, {{gear-125-hybrid.ten}} ({{gear-125-hybrid.kg}}) và {{vision.ten}} ({{vision.kg}}) nhẹ nhất theo số hãng công bố. Xe số {{wave-alpha-110.ten}} cũng chỉ {{wave-alpha-110.kg}}."
@@ -26,8 +26,6 @@ faq:
   - q: "Xe tay ga cho nữ nào ít tốn xăng nhất?"
     a: "{{gear-125-hybrid.ten}} ăn {{gear-125-hybrid.l100}} lít/100 km và {{vision.ten}} {{vision.l100}} lít/100 km theo số hãng công bố, tiết kiệm nhất nhóm tay ga trong bài."
 ---
-Chọn xe máy cho nữ không chỉ là chuyện màu sắc hay kiểu dáng. Vóc dáng, quãng đường đi mỗi ngày và ngân sách mới là thứ quyết định chiếc xe có dễ dùng hay không.
-
 ## Xe máy cho nữ cần những tiêu chí gì?
 
 Chọn **xe máy cho nữ**, ba thứ quan trọng nhất là xe nhẹ để dắt và dựng chân chống, yên thấp để chống chân vững, và tiền mua cùng tiền xăng vừa túi. Theo số hãng công bố, [{{gear-125-hybrid.ten}}](/xe/gear-125-hybrid) có yên thấp nhất nhóm tay ga phổ biến ({{gear-125-hybrid.yen}}), [{{vision.ten}}](/xe/vision) nhẹ và ít tốn xăng, còn [{{janus-125.ten}}](/xe/janus-125) có giá dễ chịu nhất, từ {{janus-125.gia}}.

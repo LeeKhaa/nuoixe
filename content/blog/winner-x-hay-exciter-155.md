@@ -26,12 +26,14 @@ faq:
   - q: "Đi Winner X hay Exciter 155 cần bằng lái gì?"
     a: "Cả hai xe đều trên 125 cc nên bằng A1 cấp từ 1/1/2025 không đủ, phải có bằng hạng A. Người có bằng A1 cấp trước năm 2025 vẫn được lái xe dưới {{sl.gplx-a1-cu-cc}}, tức đi được cả hai xe."
 ---
-Khi cân nhắc mua **winner x hay exciter 155**, điều đầu tiên cần biết là **Honda Winner X đã ngừng bán**: Honda Việt Nam bán mẫu này từ 2019 đến 2025, rồi thay bằng [{{winner-r.ten}}](/xe/winner-r) từ tháng 9/2025 (theo VnExpress và trang sản phẩm của Honda). Vì vậy câu hỏi thật hiện nay có hai dạng:
+## Winner X hay Exciter 155: còn mua mới được xe nào?
+
+Điều đầu tiên cần biết là **Honda Winner X đã ngừng bán**: Honda Việt Nam bán mẫu này từ 2019 đến 2025, rồi thay bằng [{{winner-r.ten}}](/xe/winner-r) từ tháng 9/2025 (theo VnExpress và trang sản phẩm của Honda). Vì vậy câu hỏi thật hiện nay có hai dạng:
 
 - **Mua xe mới**: chọn giữa [{{exciter-155-vva.ten}}](/xe/exciter-155-vva) (đang bán) và {{winner-r.ten}}, bản kế nhiệm của Winner X.
 - **Mua xe cũ hoặc xe tồn ở đại lý**: so [{{winner-x.ten}}](/xe/winner-x) với Exciter 155.
 
-Bài này so cả ba xe theo từng khoản tiền: giá mua, tiền xăng, tiền góp, phí sang tên nếu mua lại, kèm thông số ảnh hưởng tới việc đi hằng ngày. Số liệu giá và mức ăn xăng lấy từ hãng và báo chí, ngày tra {{ngay-du-lieu}}.
+Số liệu giá và mức ăn xăng lấy từ hãng và báo chí, ngày tra {{ngay-du-lieu}}.
 
 ## So sánh giá bán đề xuất
 

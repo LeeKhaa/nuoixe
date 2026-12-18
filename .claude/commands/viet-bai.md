@@ -57,7 +57,7 @@ Báo ngắn cho người dùng: từ khóa chính, ý định tìm kiếm, dàn 
 - `faq`: 3–5 câu người dùng thật sự hỏi (lấy từ bước 1), mỗi câu trả lời 1–3 câu, không lặp lại thân bài.
 
 **Thân bài** (1.000–2.000 chữ, viết đủ ý thì dừng, không độn chữ)
-- Đoạn mở đầu (trước mục `##` đầu tiên) 2–4 câu: chứa nguyên từ khóa chính, **dẫn vào vấn đề, chưa đưa đáp án**: vì sao câu hỏi này quan trọng, hay nhầm ở đâu, bài dựa trên nguồn nào. Không chào hỏi, không "Trong bài viết này…".
+- **Bố cục chuẩn (chủ web 18/12): sapo rồi tới mục `##` ngay.** Thân bài bắt đầu thẳng bằng dòng `## …`, không có đoạn mở bài nào chen giữa sapo và mục `##` đầu (build và kiem-bai báo lỗi). Sapo phải chứa nguyên từ khóa chính. Ghi chú nguồn ("Số trong bài lấy từ…") đặt trong mục `##` đầu, sau đoạn trả lời.
 - **Mục `##` đầu tiên** là câu hỏi chính (chứa từ khóa) và **câu đầu tiên ngay dưới nó trả lời thẳng**, in đậm kết luận/con số (đây là chỗ Google và trợ lý AI lấy đoạn trích).
 - Ít nhất 3 mục `##`, có thể thêm `###`. Tiêu đề mục là câu người đọc hay hỏi hoặc chứa từ khóa phụ. Không dùng `#`.
 - **Insight**: mỗi bài có ít nhất 1 điều người đọc khó tự biết (bảng tính theo xe, so sánh cụ thể, chỗ hay hiểu sai, bẫy chi phí, mẹo từ văn bản gốc), viết thành mục riêng hoặc khối in đậm, có nguồn.
@@ -91,9 +91,7 @@ faq:
   - q: "…"
     a: "…"
 ---
-Đoạn mở đầu…
-
-## …
+## … (mục đầu: câu đầu trả lời thẳng)
 ```
 
 Không ghi `reviewed`. Chỉ người dùng duyệt mới được thêm.

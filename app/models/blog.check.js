@@ -86,8 +86,7 @@ export function checkDraft(raw, { keyword = '', existing = [], nums = numbers(),
   const has = (text) => kw.every((w) => words(text).includes(w));
   if (kw.length) {
     if (!has(title)) e.push(`title phải chứa từ khóa "${keyword}"`);
-    const first = body.split(/\n\s*\n/).find((p) => p.trim() && !p.startsWith('#')) || '';
-    if (!has(first)) e.push(`đoạn mở đầu phải chứa từ khóa "${keyword}"`);
+    if (!has(String(front.summary || ''))) e.push(`sapo (summary) phải chứa từ khóa "${keyword}"`);
   }
   if (/^# /m.test(body)) e.push('không dùng tiêu đề cấp 1 (#) trong bài, chỉ dùng ## và ###');
   const h2 = (body.match(/^## /gm) || []).length;

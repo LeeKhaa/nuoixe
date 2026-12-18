@@ -7,7 +7,7 @@ keyword: "winner r ăn xăng"
 category: chon-xe
 tool: /xe
 cars: [winner-r, winner-x, exciter-155-vva]
-summary: "Winner R ra mắt với mức ăn xăng công bố cao hơn Winner X khiến nhiều người lo xe mới \"uống xăng\" hơn. Thật ra có một chi tiết trong cách đo mà ít bài nói tới. Xem phân tích con số và cách tự đo mức ăn xăng thật của xe bạn."
+summary: "Winner R ăn xăng cao hơn Winner X trên giấy khiến nhiều người lo xe mới \"uống xăng\" hơn. Thật ra có một chi tiết trong cách đo mà ít bài nói tới. Xem phân tích con số và cách tự đo mức ăn xăng thật của xe bạn."
 faq:
   - q: "Winner R có tốn xăng hơn Winner X không?"
     a: "Không so được bằng số hãng công bố, vì hai xe đo theo hai cách khác nhau. Honda cho biết mức tiêu thụ thực tế không chênh nhiều."
@@ -26,8 +26,6 @@ anh:
   - pexels: "12737467"
     alt: "Màn hình đồng hồ điện tử của xe côn tay"
 ---
-Winner R ăn xăng bao nhiêu là câu hỏi nhiều người đặt ra khi Honda thay Winner X bằng mẫu mới, vì con số trên trang của hãng trông cao hơn hẳn đời trước.
-
 ## Winner R ăn xăng bao nhiêu theo hãng công bố?
 
 **Winner R ăn xăng {{winner-r.l100}} L/100 km** theo số Honda Việt Nam công bố, tức khoảng {{winner-r.kml}} km mỗi lít. Con số này cao hơn {{winner-x.ten}} đời trước ({{winner-x.l100}} L/100 km) khoảng {{winner.chenh-pct}}, nhưng lý do chính là **hai xe được đo theo hai cách khác nhau**, không phải xe mới tốn xăng hơn chừng đó.

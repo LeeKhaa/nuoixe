@@ -14,7 +14,7 @@ anh:
     alt: "Tay bấm máy tính, tay cầm xấp tiền đồng"
   - pexels: "33267420"
     alt: "Dãy xe tay ga nhiều màu xếp hàng trưng bày"
-summary: "Trả trước ít thì giữ được tiền mặt, trả trước nhiều thì bớt lãi, nhưng mức nào mới hợp lý cho bạn? Bảng đặt năm mức trả trước cạnh nhau, cùng một xe, cùng lãi suất, sẽ cho bạn thấy ngay mỗi triệu bỏ thêm tiết kiệm được bao nhiêu."
+summary: "Trả trước bao nhiêu khi mua xe trả góp là hợp lý? Trả ít thì giữ được tiền mặt, trả nhiều thì bớt lãi. Bảng đặt năm mức trả trước cạnh nhau, cùng một xe, cùng lãi suất, cho bạn thấy ngay mỗi triệu bỏ thêm tiết kiệm được bao nhiêu."
 faq:
   - q: "Mua xe trả góp không trả trước được không?"
     a: "Có gói cho trả trước 0 đồng, nhưng bạn vay cả giá xe nên tiền góp và tiền lãi cao nhất. Với {{ab160.ten}}, vay 12 tháng lãi giảm dần 1,5%/tháng, trả trước 0 đồng tốn {{tt0.lai12}} tiền lãi, nhiều hơn {{tt.them-lai-30-0-12}} so với trả trước 30%."
@@ -25,13 +25,11 @@ faq:
   - q: "Có nên vay kỳ hạn dài để trả trước nhiều hơn không?"
     a: "Kỳ hạn dài làm tiền lãi tăng nhanh. Mỗi {{tt.trieu}} vay giảm dần 1,5%/tháng tốn {{tt.lai-moi-trieu12}} lãi trong 12 tháng nhưng {{tt.lai-moi-trieu24}} trong 24 tháng."
 ---
-Trả trước bao nhiêu khi mua xe trả góp là quyết định đầu tiên khi ký hợp đồng vay, và cũng là quyết định ảnh hưởng nhiều nhất tới tổng tiền lãi bạn phải trả.
-
-Ví dụ trong bài: {{ab160.ten}} giá hãng đề xuất {{ab160.gia}}, vay lãi giảm dần 1,5%/tháng. Đây là gói minh họa, không phải gói của cửa hàng hay công ty tài chính nào.
-
 ## Trả trước nhiều hay ít khác nhau bao nhiêu?
 
 Trả trước bao nhiêu khi mua xe trả góp phụ thuộc vào số tiền bạn có, nhưng nguyên tắc rất đơn giản: **trả trước càng nhiều thì vay càng ít, tiền góp mỗi tháng và tổng lãi càng thấp**. Với lãi giảm dần 1,5%/tháng, mỗi {{tt.trieu}} trả trước thêm giúp bớt **{{tt.lai-moi-trieu12}}** tiền lãi nếu vay 12 tháng. Mức hợp lý cho đa số người là từ 30% đến {{tt50.pct}} giá xe, miễn là trả xong vẫn còn tiền dự phòng.
+
+Ví dụ trong bài: {{ab160.ten}} giá hãng đề xuất {{ab160.gia}}, vay lãi giảm dần 1,5%/tháng. Đây là gói minh họa, không phải gói của cửa hàng hay công ty tài chính nào.
 
 Bảng dưới đặt 5 mức trả trước cạnh nhau, cùng một xe, cùng lãi suất:
 

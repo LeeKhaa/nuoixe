@@ -7,7 +7,7 @@ keyword: "cách tính tiền xăng xe máy"
 category: chi-phi
 tool: /chi-phi-nuoi-xe
 cars: [air-blade-160, wave-alpha-110, vision]
-summary: "Mỗi lần đổ xăng chỉ vài chục nghìn nên ít ai cộng lại, cho tới cuối tháng mới giật mình. Chỉ cần ba con số bạn đã có sẵn là biết chính xác tiền xăng đi làm của mình, kèm bảng tra nhanh theo quãng đường và mấy thói quen nhỏ giúp bớt tiền mỗi tháng."
+summary: "Mỗi lần đổ xăng chỉ vài chục nghìn nên ít ai cộng lại, tới cuối tháng mới giật mình. Cách tính tiền xăng xe máy chỉ cần ba con số bạn đã có sẵn. Xem ngay bảng tra nhanh theo quãng đường, ví dụ tính sẵn và mấy thói quen nhỏ giúp bớt tiền xăng mỗi tháng."
 faq:
   - q: "1 lít xăng xe máy đi được bao nhiêu km?"
     a: "Lấy 100 chia cho mức ăn xăng. Ví dụ {{ab160.ten}} ăn {{ab160.l100}} L/100 km thì đi được khoảng {{ab160.kml}} km mỗi lít, theo số hãng công bố."
@@ -30,8 +30,6 @@ anh:
   - pexels: "19927459"
     alt: "Dòng xe máy đi làm trên phố TP.HCM"
 ---
-Cách tính tiền xăng xe máy không cần đến công thức phức tạp hay ứng dụng riêng: chỉ cần biết mình đi bao xa, xe ăn bao nhiêu và giá xăng kỳ này. Cái khó là lấy đúng ba con số đó, vì mức ăn xăng hãng công bố và giá xăng mỗi kỳ đều có điểm cần đọc kỹ.
-
 ## Đi bao nhiêu km hết bao nhiêu tiền xăng? (bảng tra nhanh)
 
 **Cách tính tiền xăng xe máy** rất đơn giản: lấy số km đi mỗi tháng nhân với mức ăn xăng của xe, chia 100, rồi nhân với giá xăng. Ví dụ đi làm 25 km/ngày, xe ăn 2 L/100 km, xăng {{xang.gia}}/lít thì mỗi tháng hết khoảng **{{xang25.tien}}**.

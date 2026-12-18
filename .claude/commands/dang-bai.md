@@ -37,7 +37,7 @@ Chủ site yêu cầu dùng bộ skill **SEO-AEO-GEO Ultimate** (`seo-aeo-geo-ul
 | 2 | `seo-aeo-geo-ultimate:seo-performance` | đọc số Search Console đúng cách, không coi biến động nhỏ là xu hướng |
 | 3–4 | `seo-aeo-geo-ultimate:seo-research` | ý định tìm kiếm, cụm từ khóa, câu hỏi phụ, kiểm ăn thịt từ khóa, chốt 1 trang đích |
 | 5 | `seo-aeo-geo-ultimate:seo-content` | brief theo người đọc, rồi rà bản nháp như biên tập viên |
-| 6 | `seo-aeo-geo-ultimate:seo-aeo` | đoạn mở đầu, mục `##`, FAQ trả lời thẳng, đủ, có căn cứ |
+| 6 | `seo-aeo-geo-ultimate:seo-aeo` | sapo, mục `##` đầu, FAQ trả lời thẳng, đủ, có căn cứ |
 | 6 | `seo-aeo-geo-ultimate:seo-geo` | tên xe, văn bản luật, số liệu nhất quán và truy được nguồn |
 | 7 (ảnh) | `seo-aeo-geo-ultimate:seo-images` | alt, chú thích, ảnh chia sẻ link |
 | 7 (trước merge) | `seo-aeo-geo-ultimate:seo-schema` | JSON-LD BlogPosting/FAQPage/BreadcrumbList khớp nội dung hiển thị |
@@ -99,7 +99,7 @@ Chạy `seo-aeo-geo-ultimate:seo-research` với ứng viên tốt nhất để 
 
 Lập brief bằng `seo-aeo-geo-ultimate:seo-content`, rồi viết theo `viet-bai.md` (tạo file `draft: true`). Chuẩn bắt buộc:
 
-- **Sapo (`summary`) không trả lời thẳng**: 2–3 câu chạm đúng băn khoăn của người đọc, kết bằng lời mời đọc tiếp (CTA) hấp dẫn, không giật tít. Đoạn mở đầu trước mục `##` đầu tiên chứa từ khóa, dẫn vào vấn đề, chưa đưa đáp án. **Câu đầu tiên dưới mục `##` đầu tiên trả lời thẳng** câu hỏi chính (đoạn trích cho Google/AI). Chi tiết và ví dụ: `viet-bai.md` Bước 3.
+- **Sapo (`summary`) không trả lời thẳng**: 2–3 câu chạm đúng băn khoăn của người đọc, kết bằng lời mời đọc tiếp (CTA) hấp dẫn, không giật tít. Sapo chứa nguyên từ khóa. **Sapo xong là tới mục `##` ngay**, không đoạn mở bài nào chen giữa (build chặn). **Câu đầu tiên dưới mục `##` đầu tiên trả lời thẳng** câu hỏi chính (đoạn trích cho Google/AI). Chi tiết và ví dụ: `viet-bai.md` Bước 3.
 - **Insight cho người đọc**: ít nhất 1 điều top 3 Google chưa nói rõ (bảng tính theo xe, chỗ hay hiểu sai, bẫy chi phí, điều khoản ít ai đọc), có nguồn.
 - **1.000–2.000 chữ**, viết đủ ý thì dừng, không độn. 1 H1 (là `title`, trong bài chỉ dùng `##`/`###`), ít nhất 3 mục `##`.
 - **Bảng** khi so sánh hoặc liệt kê số (giá, mức phạt, chi phí theo quãng đường…).

@@ -16,7 +16,7 @@ anh:
     chu_thich: "Đấu giá biển số diễn ra hoàn toàn trực tuyến"
   - pexels: "12174028"
     alt: "Biển số gắn dưới đèn hậu xe máy"
-summary: "Một biển số đẹp có thể là món quà tự thưởng, nhưng cũng có thể khiến bạn mất trắng tiền đặt trước chỉ vì lỡ một mốc thời hạn. Xem trước các khoản phải nộp, từng bước trả giá và những điều luật cấm làm, để bấm nút đấu giá mà không có bất ngờ."
+summary: "Một biển số đẹp có thể là món quà tự thưởng, nhưng cũng có thể khiến bạn mất trắng tiền đặt trước chỉ vì lỡ một mốc thời hạn. Trước khi tham gia đấu giá biển số xe máy, xem các khoản phải nộp, từng bước trả giá và những điều luật cấm làm."
 faq:
   - q: "Giá khởi điểm đấu giá biển số xe máy là bao nhiêu?"
     a: "Mỗi biển số xe mô tô, xe gắn máy có giá khởi điểm {{sl.dgbs-xm-khoi-diem}} theo khoản 2 Điều 6 Nghị định 156/2024/NĐ-CP. Tiền đặt trước bằng giá khởi điểm, tiền hồ sơ {{sl.dgbs-xm-ho-so}} mỗi biển."
@@ -29,13 +29,11 @@ faq:
   - q: "Ai được tham gia đấu giá biển số xe máy?"
     a: "Tổ chức, cá nhân Việt Nam có nhu cầu đăng ký xe, theo Điều 3 Nghị định 156/2024/NĐ-CP. Bạn đăng ký tài khoản trên trang đấu giá trực tuyến, nộp tiền hồ sơ và tiền đặt trước trước hạn."
 ---
-Đấu giá biển số xe máy giờ đã thành chuyện quen ở nhiều tỉnh thành, nhưng quy định đi kèm thì chặt hơn nhiều người nghĩ: có hạn nộp tiền, hạn đăng ký xe và cả việc không được bán lại biển.
-
-Việc đấu giá biển xe máy được phép từ ngày 1/1/2025, khi Luật Trật tự, an toàn giao thông đường bộ 2024 có hiệu lực. Đến cuối năm 2026 các phiên đã diễn ra đều đặn: Bộ Công an thông báo phiên trực tuyến ngày 4/12 và 7/12/2026 do Công ty Đấu giá hợp danh Việt Nam (VPA) tổ chức. Bài này gom các con số và mốc thời hạn bạn phải biết trước khi bấm trả giá.
-
 ## Đấu giá biển số xe máy tốn bao nhiêu tiền?
 
 Đấu giá biển số xe máy là cách để chọn trước một biển số đẹp thay vì bấm ngẫu nhiên khi đăng ký xe. **Mỗi biển có giá khởi điểm {{sl.dgbs-xm-khoi-diem}}, tiền đặt trước bằng đúng giá khởi điểm, mỗi lần trả giá tăng ít nhất {{sl.dgbs-xm-buoc-gia}}**, theo Nghị định 156/2024/NĐ-CP. Trúng thì phải **nộp đủ tiền trong {{sl.dgbs-nop-tien}}** và **đăng ký xe gắn biển đó trong 12 tháng**, nếu không sẽ mất cả tiền lẫn biển.
+
+Việc đấu giá biển xe máy được phép từ ngày 1/1/2025, khi Luật Trật tự, an toàn giao thông đường bộ 2024 có hiệu lực. Đến cuối năm 2026 các phiên đã diễn ra đều đặn: Bộ Công an thông báo phiên trực tuyến ngày 4/12 và 7/12/2026 do Công ty Đấu giá hợp danh Việt Nam (VPA) tổ chức.
 
 Các khoản tiền khi tham gia đấu giá một biển số được quy định thẳng trong Nghị định 156/2024/NĐ-CP (tra ngày {{sl.dgbs-xm-khoi-diem.ngay}}). Đặt cạnh biển ô tô để thấy chênh lệch:
 

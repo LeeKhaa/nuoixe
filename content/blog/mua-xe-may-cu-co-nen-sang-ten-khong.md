@@ -15,7 +15,7 @@ anh:
     alt: "Người đi xe tay ga chờ đèn đỏ ở Hà Nội"
   - pexels: "5622291"
     alt: "Người mua và người bán trao đổi bên dãy xe máy"
-summary: "Mua xe cũ xong để nguyên tên chủ cũ cho đỡ thủ tục, nhiều người nghĩ vậy cho tới khi bị phạt hoặc dính rắc rối từ chiếc xe. Tiền sang tên thực ra rẻ hơn bạn tưởng. Xem bảng phí cho từng mẫu xe và những rủi ro khi để xe đứng tên người khác."
+summary: "Mua xe máy cũ có nên sang tên không, hay để nguyên tên chủ cũ cho đỡ thủ tục? Nhiều người chọn cách sau cho tới khi bị phạt hoặc dính rắc rối từ chiếc xe. Tiền sang tên thật ra rẻ hơn bạn tưởng, xem bảng phí từng mẫu xe và các rủi ro ngay dưới đây."
 faq:
   - q: "Mua xe máy cũ không sang tên có bị phạt không?"
     a: "Có. Theo điểm a khoản 3 Điều 32 Nghị định 168/2024/NĐ-CP, cá nhân là chủ xe máy không làm thủ tục đăng ký khi thay đổi chủ xe bị phạt từ {{sl.phat-khong-sang-ten-tu}} đến {{sl.phat-khong-sang-ten-den}}."
@@ -26,8 +26,6 @@ faq:
   - q: "Không sang tên thì người bán có bị liên lụy không?"
     a: "Có thể. Khi xe vẫn đứng tên người bán, thông báo phạt nguội hay việc xác minh khi xe gây tai nạn sẽ tìm tới người đứng tên trước. Vì vậy người bán nên làm thủ tục thu hồi ngay sau khi giao xe."
 ---
-Mua xe máy cũ có nên sang tên không là băn khoăn của rất nhiều người mua lại xe từ người quen hay cửa hàng xe cũ, vì thủ tục nghe có vẻ phiền và tốn kém. Bài này tính cụ thể phí cho từng mẫu xe phổ biến, nói rõ hạn 30 ngày và những rủi ro khi để xe đứng tên người khác.
-
 ## Mua xe máy cũ có nên sang tên không?
 
 **Nên, và gần như bắt buộc**: không sang tên, chủ xe cá nhân có thể bị phạt từ {{sl.phat-khong-sang-ten-tu}} đến {{sl.phat-khong-sang-ten-den}}, trong khi lệ phí sang tên một chiếc [{{vision.ten}}](/xe/vision) đã dùng 3 đến 6 năm chỉ khoảng **{{sangten.vision.5nam-tong}}**.

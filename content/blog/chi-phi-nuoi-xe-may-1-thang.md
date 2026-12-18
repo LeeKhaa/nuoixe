@@ -15,7 +15,7 @@ anh:
     chu_thich: "Thay nhớt định kỳ là khoản chi đều đặn"
   - pexels: "27457260"
     alt: "Bãi gửi xe máy có mái che trong thành phố"
-summary: "Tiền xăng chỉ là phần bạn nhìn thấy. Gửi xe, thay nhớt, bảo hiểm cộng dồn mỗi tháng có khi ngang một khoản góp nhỏ mà ít ai tính trước. Xem bảng tách từng khoản dưới đây để biết chiếc xe của bạn thật sự \"ăn\" bao nhiêu và khoản nào cắt được ngay."
+summary: "Tiền xăng chỉ là phần bạn nhìn thấy. Chi phí nuôi xe máy 1 tháng còn có gửi xe, thay nhớt, bảo hiểm, cộng dồn có khi ngang một khoản góp nhỏ. Xem bảng tách từng khoản dưới đây để biết chiếc xe của bạn thật sự \"ăn\" bao nhiêu và khoản nào cắt được ngay."
 faq:
   - q: "Nuôi xe máy 1 tháng tốn bao nhiêu là bình thường?"
     a: "Phần lớn là tiền xăng. Đi 30 km/ngày, xe số như {{wave-alpha-110.ten}} hết khoảng {{wave-alpha-110.xang30}} tiền xăng, xe tay ga như {{air-blade-160.ten}} khoảng {{air-blade-160.xang30}}. Cộng thêm gửi xe, nhớt và bảo dưỡng tùy nơi bạn sống và cách đi."
@@ -26,10 +26,6 @@ faq:
   - q: "Bao lâu thì phải thay nhớt xe máy?"
     a: "Mỗi mẫu xe có lịch riêng trong sổ bảo hành và hướng dẫn sử dụng của hãng. Hãy theo đúng số km ghi trong sổ, đi nhiều trong phố kẹt xe thì nên thay sớm hơn."
 ---
-Chi phí nuôi xe máy 1 tháng là câu hỏi nên trả lời trước khi chọn mua xe, không phải sau. Mỗi người đi một quãng khác nhau, gửi xe ở chỗ khác nhau, nên con số của hàng xóm chưa chắc đúng với bạn.
-
-Bài này tách từng khoản, chỉ ra khoản nào cố định, khoản nào phụ thuộc cách bạn đi, để bạn tự ước tính cho xe của mình.
-
 ## Chi phí nuôi xe máy gồm những khoản nào?
 
 Chi phí nuôi xe máy 1 tháng chủ yếu là tiền xăng, sau đó là gửi xe, nhớt, bảo dưỡng và bảo hiểm. Đi 30 km/ngày, một chiếc {{vision.ten}} tốn khoảng **{{vision.nuoi30}}** mỗi tháng cho xăng và bảo hiểm bắt buộc; nếu phải gửi xe tháng trên phố Hà Nội thì cộng thêm khoảng {{sl.gui-xe-thang-hn}}.

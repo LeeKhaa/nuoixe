@@ -22,6 +22,8 @@ test('bắt số AI tự viết, khóa lạ, link ngoài, thiếu từ khóa, tr
   const paths = new Set(['/thi-bang-lai-xe-may/bien-bao']);
   assert.ok(!checkDraft(draft({ extra: ' [biển báo](/thi-bang-lai-xe-may/bien-bao)' }), { keyword: 'vision hay lead', existing, nums, paths }).some((m) => m.includes('link không hợp lệ')));
   has(checkDraft(draft({ extra: ' [chương lạ](/thi-bang-lai-xe-may/khong-co)' }), { keyword: 'vision hay lead', existing, nums, paths }), 'link không hợp lệ');
+  has(checkDraft(draft().replace('summary: "Vision hay Lead ', 'summary: "'), { keyword: 'vision hay lead', existing, nums }), 'sapo (summary) phải chứa');
+  has(checkDraft(draft().replace('## Giá mua', 'Đoạn mở bài chen giữa sapo và mục đầu.\n\n## Giá mua'), { keyword: 'vision hay lead', existing, nums }), 'trước mục ## đầu tiên');
   has(checkDraft(draft({ title: 'Nên mua xe tay ga nào cho người đi làm phố?' }), { keyword: 'vision hay lead', existing, nums }), 'title phải chứa');
   has(checkDraft(draft({ title: 'Lãi phẳng và lãi giảm dần: gói nào rẻ hơn với vision hay lead?' }), { keyword: 'vision hay lead', existing, nums }), 'quá giống');
   has(checkDraft(draft({ extra: ' Hai xe chênh nhau vài triệu đồng.' }), { keyword: 'vision hay lead', existing, nums }), 'bằng chữ');
@@ -33,7 +35,7 @@ test('bắt số AI tự viết, khóa lạ, link ngoài, thiếu từ khóa, tr
   has(checkDraft(noImg, { keyword: 'vision hay lead', existing, nums }), 'thumbnail');
   // Bố cục ảnh (chủ web 18/12): thumbnail không vào bài, ảnh chỉ trong mục ##, mỗi mục 1 ảnh, alt không "Ảnh minh họa"
   has(checkDraft(draft().replace('(anh-3)', '(anh-1)'), { keyword: 'vision hay lead', existing, nums }), 'thumbnail');
-  has(checkDraft(draft().replace('## Giá mua\n\n![Honda Vision màu trắng trong cửa hàng xe](anh-2)\n', '![Honda Vision màu trắng trong cửa hàng xe](anh-2)\n\n## Giá mua\n'), { keyword: 'vision hay lead', existing, nums }), 'trước mục ##');
+  has(checkDraft(draft().replace('![Honda Vision màu trắng trong cửa hàng xe](anh-2)\n', '').replace('## Giá mua', '![Honda Vision màu trắng trong cửa hàng xe](anh-2)\n\n## Giá mua'), { keyword: 'vision hay lead', existing, nums }), 'trước mục ##');
   has(checkDraft(draft({ extra: '\n\n![Honda Vision màu trắng trong cửa hàng xe](anh-2)' }), { keyword: 'vision hay lead', existing, nums }), 'tối đa 1 ảnh');
   has(checkDraft(draft().replace('alt: "Honda Vision màu đỏ đỗ bên lề đường phố"', 'alt: "Ảnh minh họa Honda Vision màu đỏ"'), { keyword: 'vision hay lead', existing, nums }), 'Ảnh minh họa');
   has(checkDraft(draft().replace(/^summary: .*$/m, 'summary: "Vision rẻ hơn: từ {{vision.gia}}, tiền xăng khoảng {{vision.xang30}} mỗi tháng khi đi 30 km mỗi ngày, Lead rộng cốp hơn và êm hơn."'), { keyword: 'vision hay lead', existing, nums }), 'sapo');

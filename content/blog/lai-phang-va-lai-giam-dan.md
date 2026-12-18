@@ -7,7 +7,7 @@ keyword: "lãi phẳng và lãi giảm dần"
 category: tra-gop
 tool: /tra-gop-xe-may
 cars: [air-blade-160]
-summary: "Hai gói trả góp cùng ghi \"1,5% mỗi tháng\" nhưng một gói có thể khiến bạn trả lãi gần gấp đôi gói kia. Bí mật nằm ở cách tính lãi mà nhân viên tư vấn ít khi nói rõ. Xem ví dụ tính sẵn và cách nhận ra hợp đồng lãi phẳng trước khi đặt bút ký."
+summary: "Hai gói trả góp cùng ghi \"1,5% mỗi tháng\" nhưng một gói có thể bắt bạn trả lãi gần gấp đôi gói kia. Khác biệt nằm ở lãi phẳng và lãi giảm dần, điều nhân viên tư vấn ít khi nói rõ. Xem ví dụ tính sẵn và cách nhận ra hợp đồng lãi phẳng trước khi ký."
 faq:
   - q: "Lãi phẳng 1,5%/tháng bằng lãi giảm dần bao nhiêu?"
     a: "Với kỳ hạn 12 tháng, khoảng {{phang.lai-that-thang}}/tháng, tức khoảng {{phang.lai-that-nam}}/năm."
@@ -26,13 +26,11 @@ anh:
   - pexels: "6801682"
     alt: "Người đọc giấy tờ vay, bên cạnh máy tính"
 ---
-Lãi phẳng và lãi giảm dần là hai cách tính lãi bạn sẽ gặp khi mua xe máy trả góp, và hai cách này cho ra số tiền lãi rất khác nhau dù con số lãi suất ghi trên giấy giống hệt.
-
-Ví dụ trong bài: {{ab160.ten}} giá đề xuất {{ab160.gia}}, trả trước 30% ({{vay.tra-truoc}}), vay {{vay.so-vay}} trong 12 tháng.
-
 ## Lãi phẳng và lãi giảm dần khác nhau thế nào?
 
 **Lãi phẳng và lãi giảm dần** khác nhau ở chỗ tiền lãi được tính trên số nào: lãi phẳng tính trên **số vay ban đầu** suốt kỳ hạn, còn lãi giảm dần tính trên **số nợ còn lại**. Vì vậy cùng ghi "1,5%/tháng", lãi phẳng có lãi suất thật khoảng {{phang.lai-that-nam}}/năm, gần gấp đôi lãi giảm dần ({{giam.lai-that-nam}}/năm).
+
+Ví dụ trong bài: {{ab160.ten}} giá đề xuất {{ab160.gia}}, trả trước 30% ({{vay.tra-truoc}}), vay {{vay.so-vay}} trong 12 tháng.
 
 ## Lãi phẳng tính thế nào?
 

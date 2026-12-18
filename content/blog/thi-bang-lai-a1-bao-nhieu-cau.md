@@ -16,7 +16,7 @@ anh:
     chu_thich: "Bãi tập lái; sân thi A1 thật có hình số 8, vạch đường thẳng, vạch cản và đường gồ ghề"
   - pexels: "6958538"
     alt: "Người trẻ ngồi học bài với sách và vở ghi"
-summary: "Đề thi A1 sắp đổi và nhiều người đang phân vân nên thi ngay hay chờ. Số câu, thời gian làm bài và số câu được sai giữa đề cũ và đề mới khác nhau thế nào? Xem bảng so sánh để chọn thời điểm thi có lợi nhất cho bạn."
+summary: "Đề thi A1 sắp đổi và nhiều người đang phân vân nên thi ngay hay chờ. Thi bằng lái A1 bao nhiêu câu, làm bao lâu, được sai mấy câu ở đề cũ và đề mới? Xem bảng so sánh để chọn thời điểm thi có lợi nhất cho bạn."
 faq:
   - q: "Thi bằng lái A1 năm 2026 bao nhiêu câu?"
     a: "Đề lý thuyết A1 hiện có {{sl.gplx-a1-cau}}, làm trong {{sl.gplx-a1-phut}}, trong đó có 1 câu điểm liệt, theo Thông tư 12/2025/TT-BCA áp dụng đến hết tháng 2/2027."
@@ -29,8 +29,6 @@ faq:
   - q: "Nên thi A1 trước hay sau 1/3/2027?"
     a: "Nếu đã sẵn sàng, thi trước 1/3/2027 sẽ gặp đề ngắn hơn ({{sl.gplx-a1-cau}} thay vì {{sl.gplx-2027-cau}}). Thi sau mốc đó thì đề dài hơn nhưng số câu được sai vẫn là 4, nên điều quan trọng nhất vẫn là ôn đều."
 ---
-Thi bằng lái A1 bao nhiêu câu là câu hỏi đầu tiên khi bắt đầu ôn thi, và năm nay câu trả lời phụ thuộc vào ngày bạn vào phòng thi, vì Bộ Công an vừa ban hành quy định sát hạch mới. Bài này gom đủ số câu, số điểm, cách tính điểm và các lỗi hay làm trượt của cả hai phần, theo quy định hiện hành và quy định mới.
-
 ## Thi bằng lái A1 bao nhiêu câu: bảng so sánh hiện hành và từ 1/3/2027
 
 Thi bằng lái A1 bao nhiêu câu tùy bạn thi trước hay sau ngày 1/3/2027. **Đến hết tháng 2/2027, đề lý thuyết có {{sl.gplx-a1-cau}}, làm trong {{sl.gplx-a1-phut}}, đậu khi đúng từ {{sl.gplx-a1-dat}}** và không sai câu điểm liệt. **Từ 1/3/2027, đề tăng lên {{sl.gplx-2027-cau}}, làm trong {{sl.gplx-2027-phut}}, phải đúng từ {{sl.gplx-2027-dat}}** theo Thông tư 108/2026/TT-BCA.

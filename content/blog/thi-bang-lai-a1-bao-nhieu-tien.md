@@ -16,7 +16,7 @@ anh:
     chu_thich: "Khám mắt là một phần của khám sức khỏe lái xe; giá khám tùy nơi"
   - pixabay: "3044456"
     alt: "Máy tính bỏ túi đặt trên các tờ tiền đồng"
-summary: "Chi phí thi bằng A1 không chỉ là lệ phí nhà nước thu. Học phí, khám sức khỏe và tiền thi lại nếu trượt mới là phần làm tổng tiền chênh nhau nhiều. Xem từng khoản, khoản nào bắt buộc, khoản nào bớt được, trước khi đóng tiền cho trung tâm."
+summary: "Thi bằng lái A1 bao nhiêu tiền không chỉ là lệ phí nhà nước thu. Học phí, khám sức khỏe và tiền thi lại nếu trượt mới làm tổng tiền chênh nhau nhiều. Xem từng khoản, khoản nào bắt buộc, khoản nào bớt được, trước khi đóng tiền cho trung tâm."
 faq:
   - q: "Thi bằng lái A1 năm 2026 phí sát hạch bao nhiêu?"
     a: "Theo Thông tư 154/2025/TT-BTC áp dụng từ 1/1/2026, phí sát hạch lý thuyết là {{sl.gplx-phi-ly-thuyet}} và thực hành là {{sl.gplx-phi-thuc-hanh}} mỗi lần, áp dụng thống nhất cả nước."
@@ -29,13 +29,11 @@ faq:
   - q: "Đã có bằng ô tô thi A1 có phải thi lý thuyết không?"
     a: "Không. Người có bằng lái ô tô còn hiệu lực được miễn phần lý thuyết khi thi A1, nên bớt được khoản phí sát hạch lý thuyết."
 ---
-Thi bằng lái A1 bao nhiêu tiền là thắc mắc của mọi người sắp đi học lái, vì mỗi trung tâm báo một giá trọn gói khác nhau và khó biết trong đó có gì.
-
-Bài này tách từng khoản, chỉ ra khoản nào bắt buộc, khoản nào bớt được, và thi trượt thì tốn thêm bao nhiêu. Bảng lệ phí cập nhật theo văn bản mới nhất nằm ở trang [lệ phí thi bằng lái](/le-phi-thi-bang-lai) của site.
-
 ## Thi bằng lái A1 gồm những khoản tiền nào?
 
 Thi bằng lái A1 bao nhiêu tiền gồm hai phần. **Phần nhà nước thu là cố định cả nước**: phí sát hạch lý thuyết **{{sl.gplx-phi-ly-thuyet}}**, thực hành **{{sl.gplx-phi-thuc-hanh}}** mỗi lần thi, và lệ phí cấp bằng **{{sl.gplx-le-phi-cap}}** khi đạt, cộng lại **{{lephi.tong}}** nếu thi đạt ngay lần đầu. **Phần còn lại tùy nơi**: học phí ở cơ sở đào tạo và tiền khám sức khỏe, thường là khoản lớn hơn.
+
+Bảng lệ phí cập nhật theo văn bản mới nhất nằm ở trang [lệ phí thi bằng lái](/le-phi-thi-bang-lai) của site.
 
 Một người thi bằng A1 lần đầu sẽ trả năm khoản sau. Ba khoản đầu do Bộ Tài chính quy định trong Thông tư 154/2025/TT-BTC (hiệu lực từ 1/1/2026, thay Thông tư 37/2023/TT-BTC), áp dụng như nhau ở mọi tỉnh thành.
 

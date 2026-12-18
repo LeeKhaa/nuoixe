@@ -194,6 +194,9 @@ export function checkImageLayout(md) {
   const e = [];
   const text = String(md).replace(/```[\s\S]*?```/g, '');
   const firstH2 = text.search(/^## /m);
+  // Chuẩn bài (chủ web 18/12): sapo (summary) rồi tới mục ## ngay, không có đoạn nào chen giữa
+  if (firstH2 > 0 && text.slice(0, firstH2).replace(/^!\[[^\]]*\]\([^)]*\)\s*$/gm, '').trim())
+    e.push('Có đoạn văn trước mục ## đầu tiên: bài bắt đầu thẳng bằng mục ##, phần dẫn dắt để ở sapo (summary).');
   for (const m of text.matchAll(/^!\[[^\]]*\]\(anh-(\d+)\)/gm)) {
     if (m[1] === '1') e.push('Ảnh 1 là thumbnail, không chèn vào bài: dùng ảnh khác (anh-2, anh-3…) trong thân bài.');
     else if (firstH2 < 0 || m.index < firstH2) e.push(`Ảnh anh-${m[1]} đứng trước mục ## đầu tiên: ảnh chỉ đặt trong nội dung các mục ##.`);

@@ -17,7 +17,7 @@ anh:
   - ai: "young Vietnamese woman sitting on a parked scooter looking down at her smartphone, phone screen facing her and not visible, quiet street in Vietnam, morning light"
     seed: 1
     alt: "Cô gái ngồi trên xe tay ga xem điện thoại"
-summary: "Thi xong rồi mà chưa cầm bằng trên tay, đã được chạy xe chưa? Quy định mới làm thời gian chờ ngắn hơn rất nhiều so với trước, nhưng khâu mất thời gian nhất lại nằm ở chỗ khác. Xem lộ trình từng mốc để biết khi nào bạn thật sự có bằng."
+summary: "Thi xong rồi mà chưa cầm bằng trên tay, đã được chạy xe chưa? Thi bằng lái A1 bao lâu có bằng đã ngắn hơn trước rất nhiều, nhưng khâu mất thời gian nhất lại nằm ở chỗ khác. Xem lộ trình từng mốc để biết khi nào bạn thật sự có bằng."
 faq:
   - q: "Thi bằng lái A1 xong bao lâu thì có bằng?"
     a: "Từ 1/7/2026, bằng lái điện tử được cấp và tích hợp vào hệ thống trong 2 giờ kể từ khi kỳ sát hạch kết thúc; thẻ PET được in và trả trong ba ngày rưỡi làm việc, theo khoản 1 Điều 19 Thông tư 108/2026/TT-BCA."
@@ -30,13 +30,11 @@ faq:
   - q: "Học A1 bao lâu thì được thi?"
     a: "Chương trình A1 tối thiểu 12 giờ (9 giờ lý thuyết, 3 giờ thực hành) theo Thông tư 17/2026/TT-BXD; phải học đủ mới được xét hoàn thành khóa. Ngày thi cụ thể do cơ sở đào tạo và Phòng Cảnh sát giao thông sắp lịch."
 ---
-Thi bằng lái A1 bao lâu có bằng là điều ai cũng muốn biết trước, nhất là khi cần bằng để đi làm hay đi học xa. Từ giữa năm 2026, quy định về thời hạn cấp bằng đã thay đổi đáng kể.
-
-Phần tốn thời gian nhất không nằm ở khâu cấp bằng mà ở trước đó: khám sức khỏe, học đủ giờ, chờ cơ sở đào tạo xếp lịch thi, và thi lại nếu trượt. Bài này đi qua từng mốc, mốc nào có quy định cứng, mốc nào tùy nơi.
-
 ## Thi xong bao lâu có bằng A1?
 
 Từ ngày 1/7/2026, **bằng lái điện tử được cấp và tích hợp vào hệ thống dữ liệu trong 2 giờ kể từ khi kỳ sát hạch kết thúc**, còn **thẻ PET được in và trả trong ba ngày rưỡi làm việc**, theo khoản 1 Điều 19 Thông tư 108/2026/TT-BCA. Nói cách khác, thi đạt buổi sáng thì thường ngay trong ngày đã thấy bằng trên VNeID.
+
+Phần tốn thời gian nhất không nằm ở khâu cấp bằng mà ở trước đó: khám sức khỏe, học đủ giờ, chờ cơ sở đào tạo xếp lịch thi, và thi lại nếu trượt.
 
 Thông tư 108/2026/TT-BCA của Bộ Công an được ban hành cuối tháng 6/2026, có hiệu lực từ 1/7/2026 và thay Thông tư 12/2025/TT-BCA. Thông tư mới rút ngắn mạnh thời hạn cấp bằng sau sát hạch:
 

@@ -16,7 +16,7 @@ anh:
     chu_thich: "Bộ chế hòa khí (bình xăng con) trên một xe máy đời cũ chụp ở Ấn Độ"
   - pexels: "12377481"
     alt: "Tay cầm vòi bơm xăng ở cột bơm"
-summary: "Từ khi xăng E10 thay cho xăng E5 ở cây xăng, nhiều người lo xe mình bị hỏng máy, hao xăng. Hãng xe nói gì, xe nào thật sự nên cẩn thận và mỗi tháng tốn thêm bao nhiêu tiền? Xem ba bước tự kiểm xe của bạn ngay dưới đây."
+summary: "Từ khi xăng E10 thay xăng E5 ở cây xăng, nhiều người lo xe hỏng máy, hao xăng. Vậy xăng E10 có hại xe máy không, hãng xe nói gì và xe nào thật sự nên cẩn thận? Xem ba bước tự kiểm xe của bạn và số tiền tốn thêm mỗi tháng."
 faq:
   - q: "Xăng E10 có làm hỏng động cơ xe máy không?"
     a: "Bộ Công Thương cho biết chưa ghi nhận bằng chứng E10 làm hỏng động cơ. Honda Việt Nam khẳng định xe của hãng dùng được nhiên liệu có ethanol không quá 10%, đúng mức của xăng E10."
@@ -29,10 +29,6 @@ faq:
   - q: "Xăng E5 còn bán đến khi nào?"
     a: "Theo lộ trình của Bộ Công Thương, xăng E5 vẫn được pha chế và bán đến hết năm 2030, nên xe chưa hợp E10 vẫn có xăng để đổ."
 ---
-Xăng E10 có hại xe máy không là câu hỏi nóng từ khi loại xăng này được bán rộng rãi trên cả nước, kèm nhiều lời đồn trên mạng về hỏng bơm xăng, khó nổ máy.
-
-Bài dưới đây gom lại hãng nào nói gì, cách tự kiểm xe của bạn, E10 có làm hao xăng hơn không và tính ra tiền mỗi tháng là bao nhiêu.
-
 ## Xăng E10 có hại xe máy không?
 
 Với **hầu hết xe máy đang chạy ở Việt Nam thì không**: Honda, Yamaha, Piaggio và SYM đều xác nhận phần lớn mẫu xe của họ dùng được xăng E10 mà không cần thay đổi kỹ thuật, và Bộ Công Thương cho biết chưa ghi nhận bằng chứng E10 làm hỏng động cơ. Nhóm cần cẩn thận là **xe Yamaha chế hòa khí sản xuất trước 2017, một số mẫu Suzuki đời cũ và xe quá cũ** lâu không bảo dưỡng; nhóm này nên tiếp tục đổ xăng E5.

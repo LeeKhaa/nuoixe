@@ -15,15 +15,13 @@ anh:
     alt: "Thanh niên đi xe tay ga trên phố"
   - pexels: "11292442"
     alt: "Hai người đội mũ bảo hiểm đi xe máy trên phố"
-summary: "Chọn xe cho những năm đại học, giá mua chỉ là bước đầu. Tiền xăng, gửi xe, giấy tờ và cả khoản góp nếu mua trả góp mới quyết định ví tiền sinh viên có thở được hay không. Xem bảng so sánh và các khoản hay bị quên trước khi đi xem xe."
+summary: "Mua xe máy cho sinh viên, giá xe chỉ là bước đầu. Tiền xăng, gửi xe, giấy tờ và cả khoản góp nếu mua trả góp mới quyết định ví tiền sinh viên có thở được hay không. Xem bảng so sánh và các khoản hay bị quên trước khi đi xem xe."
 faq:
   - q: "Sinh viên nên chọn mua xe số hay xe tay ga?"
     a: "Xe số có giá bán rẻ hơn, dễ bảo dưỡng và sửa chữa tiết kiệm. Xe tay ga có cốp rộng tiện để balo, áo mưa và đồ dùng học tập nhưng chi phí mua ban đầu và tiền bảo dưỡng thường nhỉnh hơn."
   - q: "Chi phí tiền xăng đi học mỗi tháng của sinh viên khoảng bao nhiêu?"
     a: "Nếu di chuyển trung bình 30 km/ngày trong 26 ngày/tháng, tiền xăng của xe số như Wave Alpha khoảng {{wave-alpha-110.xang30}}, trong khi xe tay ga như Vision tốn khoảng {{vision.xang30}} mỗi tháng theo giá xăng hiện hành."
 ---
-Việc **mua xe máy cho sinh viên** đòi hỏi sự tính toán cẩn thận giữa ngân sách sẵn có và chi phí sử dụng lâu dài trong suốt những năm đại học. Một chiếc xe phù hợp không chỉ cần bền bỉ, dễ vận hành mà còn phải có mức tiêu hao nhiên liệu thấp để giảm bớt áp lực tiền sinh hoạt.
-
 ## Các tiêu chí quan trọng khi mua xe máy cho sinh viên
 
 Khi chuẩn bị bước vào giảng đường, nhu cầu di chuyển của sinh viên tăng lên đáng kể với lịch học tập, hoạt động ngoại khóa và làm thêm. Để chọn được chiếc xe ưng ý, bạn nên cân nhắc 3 yếu tố cốt lõi:

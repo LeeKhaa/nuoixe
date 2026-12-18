@@ -17,7 +17,7 @@ anh:
     chu_thich: "Chụp ở nước ngoài; xe côn tay Yamaha R15 có dung tích trên 125 cc nên phải có bằng A"
   - pexels: "41352630"
     alt: "Xe số đỗ bên công viên ở TP.HCM"
-summary: "Thi nhầm hạng bằng, bạn có thể bị phạt ngay khi chạy chiếc xe mình vừa mua. Ranh giới giữa A1 và A đã đổi từ năm 2025 và nhiều mẫu xe ga quen thuộc đã nằm ở phía bên kia. Xem xe của bạn cần bằng gì trước khi đăng ký học."
+summary: "Thi nhầm hạng, bạn có thể bị phạt ngay khi chạy chiếc xe vừa mua. Thi bằng lái A1 hay A giờ khó chọn hơn, vì ranh giới đã đổi từ năm 2025 và nhiều mẫu xe ga quen thuộc nằm ở phía bên kia. Xem xe của bạn cần bằng gì trước khi đăng ký học."
 faq:
   - q: "Bằng A1 mới có chạy được Air Blade 160, SH160i không?"
     a: "Không. Bằng A1 cấp từ 1/1/2025 chỉ cho xe đến 125 cc hoặc xe điện đến 11 kW; Air Blade 160, Vario 160, SH160i, NMAX, Exciter 155, Winner R đều trên 125 cc nên phải có bằng A."
@@ -30,8 +30,6 @@ faq:
   - q: "Bao nhiêu tuổi được thi bằng A1, A?"
     a: "Đủ {{sl.tuoi-gplx-a1-a}} trở lên, theo khoản 1 Điều 59 Luật Trật tự, an toàn giao thông đường bộ 2024. Từ đủ {{sl.tuoi-xe-gan-may}} chỉ được điều khiển xe gắn máy."
 ---
-Thi bằng lái A1 hay A là lựa chọn khó hơn trước, vì Luật Trật tự, an toàn giao thông đường bộ 2024 đã chia lại hai hạng bằng xe máy theo dung tích xe. Bài này so sánh hai hạng, liệt kê xe phổ biến cần bằng nào và gợi ý nên thi hạng nào. Toàn bộ quy trình học, thi, lệ phí và bộ đề có ở trang [thi bằng lái xe máy](/thi-bang-lai-xe-may).
-
 ## Bằng A1 và bằng A khác nhau thế nào?
 
 Thi bằng lái A1 hay A phụ thuộc vào xe bạn sẽ đi. **Bằng A1 lái được xe mô tô hai bánh đến 125 cc (xe điện đến 11 kW)**, đủ cho Vision, Lead 125, Vario 125, Wave hay Future. **Xe trên 125 cc như Air Blade 160, Vario 160, SH160i, NMAX, Exciter 155 phải có bằng A**, theo Điều 57 Luật Trật tự, an toàn giao thông đường bộ 2024 (hiệu lực từ 1/1/2025).

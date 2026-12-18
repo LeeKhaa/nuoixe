@@ -28,8 +28,6 @@ anh:
   - pexels: "5622293"
     alt: "Khách hỏi nhân viên bán hàng bên dãy xe máy"
 ---
-Trả góp 0% là chương trình bạn gặp ở gần như mọi cửa hàng xe máy, nhất là dịp cuối năm. Gói này có thể rất có lợi, hoặc đắt hơn vay thường, tùy vào những gì đi kèm.
-
 ## Trả góp 0% là gì?
 
 **Trả góp 0%** chỉ có nghĩa là **lãi suất bằng 0**, chưa chắc bạn không mất thêm đồng nào. Nếu gói kèm bảo hiểm khoản vay, phí hồ sơ hay phí thu hộ, bạn vẫn trả nhiều hơn giá xe; quy ra lãi suất thì không còn là 0%. Ví dụ trong bài, gói 0% có phí tương đương lãi suất thật **{{0.lai-that-nam}}/năm**.

@@ -14,7 +14,7 @@ anh:
     alt: "Tờ lịch có một ngày được khoanh đỏ"
   - pexels: "6964105"
     alt: "Hai vợ chồng xem hóa đơn và bấm máy tính"
-summary: "Kỳ hạn dài làm tiền góp mỗi tháng nhẹ đi trông thấy, nhưng ít ai cộng thử tổng tiền lãi phải trả thêm. Xem bảng so sánh 12, 24 và 36 tháng tính sẵn, cùng cách chọn kỳ hạn hợp với thu nhập của bạn."
+summary: "Trả góp xe máy 12 tháng hay 24 tháng? Kỳ hạn dài làm tiền góp nhẹ đi trông thấy, nhưng ít ai cộng thử tổng tiền lãi phải trả thêm. Xem bảng so sánh 12, 24 và 36 tháng tính sẵn, cùng cách chọn kỳ hạn hợp với thu nhập của bạn."
 faq:
   - q: "Trả góp 24 tháng có lãi suất cao hơn 12 tháng không?"
     a: "Tùy gói vay, nên hỏi lãi suất áp dụng cho từng kỳ hạn. Kể cả khi lãi suất như nhau, vay 24 tháng vẫn tốn nhiều tiền lãi hơn vì bạn giữ nợ lâu hơn."
@@ -25,13 +25,11 @@ faq:
   - q: "Mỗi triệu vay thêm 12 tháng tốn bao nhiêu lãi?"
     a: "Lãi giảm dần 1,5%/tháng: mỗi {{tt.trieu}} vay tốn {{tt.lai-moi-trieu12}} tiền lãi trong 12 tháng, {{tt.lai-moi-trieu24}} trong 24 tháng và {{tt.lai-moi-trieu36}} trong 36 tháng."
 ---
-Trả góp xe máy 12 tháng hay 24 tháng là câu hỏi nhân viên bán hàng nào cũng sẽ hỏi bạn, và câu trả lời nhanh nhất thường là "chọn gói góp ít mỗi tháng". Đó chưa chắc là lựa chọn rẻ nhất.
-
-Ví dụ trong bài: {{ab160.ten}} giá hãng đề xuất {{ab160.gia}}, trả trước 30% ({{vay.tra-truoc}}), vay {{vay.so-vay}}, lãi giảm dần 1,5%/tháng. Đây là gói minh họa, không phải gói của cửa hàng hay công ty tài chính nào.
-
 ## 12, 24 và 36 tháng chênh nhau bao nhiêu?
 
 Trả góp xe máy 12 tháng hay 24 tháng phụ thuộc vào việc bạn trả nổi bao nhiêu mỗi tháng. Nguyên tắc chung: **trả được thì chọn 12 tháng**. Kỳ hạn 24 tháng làm tiền góp mỗi tháng nhẹ gần một nửa, nhưng tổng lãi tăng khoảng **{{ky.lai-24-gap-12}}**.
+
+Ví dụ trong bài: {{ab160.ten}} giá hãng đề xuất {{ab160.gia}}, trả trước 30% ({{vay.tra-truoc}}), vay {{vay.so-vay}}, lãi giảm dần 1,5%/tháng. Đây là gói minh họa, không phải gói của cửa hàng hay công ty tài chính nào.
 
 | Kỳ hạn | Góp mỗi tháng | Tổng tiền lãi | Tổng tiền bỏ ra (gồm trả trước) |
 |---|---:|---:|---:|

@@ -16,7 +16,7 @@ anh:
     chu_thich: "Khi bị kiểm tra, có thể xuất trình giấy chứng nhận bảo hiểm bản giấy hoặc bản điện tử"
   - pexels: "4226272"
     alt: "Người dùng điện thoại thanh toán qua máy quẹt thẻ"
-summary: "Tin \"bỏ bảo hiểm xe máy từ 15/12\" lan khắp mạng khiến nhiều người định thôi không mua nữa. Trước khi làm vậy, hãy xem văn bản nào thực sự bị bãi bỏ, giá đúng là bao nhiêu và lúc nào bảo hiểm từ chối trả tiền, vì hiểu sai một dòng là có thể vừa bị phạt vừa tự gánh tiền tai nạn."
+summary: "Tin \"bỏ bảo hiểm xe máy bắt buộc từ 15/12\" lan khắp mạng khiến nhiều người định thôi không mua. Trước khi làm vậy, hãy xem văn bản nào thực sự bị bãi bỏ, giá đúng là bao nhiêu và lúc nào bảo hiểm từ chối trả tiền, vì hiểu sai một dòng là có thể vừa bị phạt vừa tự gánh tiền tai nạn."
 faq:
   - q: "Từ 15/12/2026 xe máy có còn phải mua bảo hiểm bắt buộc không?"
     a: "Còn. Ngày 15/12/2026 chỉ là ngày Thông tư 158/2026/TT-BTC bãi bỏ Thông tư 04/2021/TT-BTC, văn bản hướng dẫn một nghị định đã hết hiệu lực. Nghĩa vụ mua bảo hiểm của chủ xe vẫn quy định ở Điều 8 Luật Kinh doanh bảo hiểm 2022 và Điều 4 Nghị định 67/2023/NĐ-CP."
@@ -29,10 +29,6 @@ faq:
   - q: "Bảo hiểm xe máy bắt buộc có trả tiền sửa xe của mình không?"
     a: "Không. Bảo hiểm bắt buộc trả cho thiệt hại bạn gây ra cho người khác (bên thứ ba). Muốn được bồi thường cho xe của mình hay người ngồi trên xe, bạn phải mua thêm bảo hiểm tự nguyện."
 ---
-Bảo hiểm xe máy bắt buộc là tờ giấy nhỏ ít ai để ý, cho tới khi bị CSGT kiểm tra hoặc va chạm trên đường. Giữa tháng 12/2026, một thông tư mới của Bộ Tài chính có hiệu lực và nhiều người đọc nhầm thành "không cần mua nữa".
-
-Bài này tóm tắt những gì đã có văn bản: cái gì thực sự bị bãi bỏ, giá từng loại xe, bảo hiểm trả tới đâu, trường hợp nào bị từ chối bồi thường và cách mua cho đúng.
-
 ## Bảo hiểm xe máy bắt buộc có bị bỏ từ 15/12/2026 không?
 
 Bảo hiểm xe máy bắt buộc **vẫn phải mua** sau ngày 15/12/2026. Thông tin "bỏ bảo hiểm xe máy" lan truyền tuần này bắt nguồn từ việc Bộ Tài chính bãi bỏ một thông tư hướng dẫn cũ, còn nghĩa vụ mua vẫn nằm trong luật và nghị định đang có hiệu lực. Giá không đổi: **{{sl.bh-phi-tren-50cc}} một năm chưa VAT** cho xe từ 50 cc, tức **{{phi.bao-hiem}}** bạn thực trả. Không có giấy chứng nhận còn hạn khi bị kiểm tra vẫn bị phạt **{{sl.phat-khong-bh-tu}} đến {{sl.phat-khong-bh-den}}**.

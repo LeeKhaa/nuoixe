@@ -44,7 +44,7 @@ Dùng skill `seo-aeo-geo-ultimate:seo-performance` để đọc số đúng các
 **b. Làm mới theo Search Console**: chọn tối đa **2** trang từ mục 2.3 (ưu tiên hiển thị cao nhất), bỏ trang đã làm mới trong 21 ngày qua (xem `seo/bao-cao-tuan.md`). Không có ứng viên đạt ngưỡng thì **không sửa gì**, chỉ báo cáo; không sửa cho có.
 
 - **Bài blog** (`content/blog/<slug>.md`): dựa trên các query thật trang đó đang có hiển thị:
-  - thêm/viết lại đoạn trả lời thẳng cho query đó (đoạn mở đầu, một mục `##`, hoặc một câu FAQ), đưa cụm từ của query vào `title`/`description`/H2 nếu tự nhiên;
+  - thêm/viết lại đoạn trả lời thẳng cho query đó (sapo, câu đầu một mục `##`, hoặc một câu FAQ; không thêm đoạn văn trước mục `##` đầu), đưa cụm từ của query vào `title`/`description`/H2 nếu tự nhiên;
   - cập nhật số đã cũ (dùng ô `{{khóa}}`, xem `node scripts/kiem-bai.js --khoa`), thêm link nội bộ từ 1–2 bài liên quan tới trang này;
   - Không đổi `slug`; giữ nguyên `date`, **không thêm/sửa `updated:`** (chủ web 14/12: sửa bài không đổi ngày đăng/cập nhật hiển thị). Ngày sửa chỉ ghi trong nhật ký `seo/`.
   - Kiểm bằng `seo-aeo-geo-ultimate:seo-content` (rà biên tập) và `seo-aeo-geo-ultimate:seo-aeo` (trả lời thẳng query chưa).
