@@ -13,7 +13,7 @@ anh:
   - pexels: "8089862"
     alt: "Tay cầm tờ tiền polymer, vay càng dài trả lãi càng nhiều"
   - ai: "Young Vietnamese couple at home reviewing their monthly budget with a calculator and a notebook, motorbike key on the table"
-    alt: "Cặp vợ chồng tính ngân sách hằng tháng trước khi vay"
+    alt: "Hai người xem sổ, tính ngân sách hằng tháng trước khi vay"
     seed: 1
   - pexels: "41186293"
     alt: "Cụ bà đếm tiền ở chợ, tính chênh lệch giữa các kỳ hạn"
@@ -84,7 +84,7 @@ Xe càng rẻ thì tiền góp 12 tháng càng thấp và khoản lãi chênh gi
 
 Chưa gồm gửi xe, nhớt và bảo dưỡng. Các khoản đó xem trong bài [chi phí nuôi xe máy 1 tháng](/blog/chi-phi-nuoi-xe-may-1-thang).
 
-![Cặp vợ chồng tính ngân sách hằng tháng trước khi vay](anh-3)
+![Hai người xem sổ, tính ngân sách hằng tháng trước khi vay](anh-3)
 
 **Chọn 12 tháng khi:**
 

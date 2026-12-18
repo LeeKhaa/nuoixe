@@ -14,9 +14,9 @@ anh:
     alt: "Bác sĩ lấy máu khám sức khỏe cho người thi bằng lái"
   - pixabay: "3044456"
     alt: "Máy tính bỏ túi trên tiền đồng, cộng các khoản phí thi A1"
-  - ai: "Disappointed young Vietnamese man sitting on a curb next to a small motorbike outside a driving test yard"
+  - ai: "Disappointed young Vietnamese man sitting on a curb with his head down next to a small motorbike, plain wall background, no signboards, no license plate visible, no text anywhere"
     alt: "Thanh niên buồn ngồi cạnh xe máy sau khi thi trượt"
-    seed: 1
+    seed: 2
 summary: "Thi bằng lái A1 bao nhiêu tiền không chỉ là lệ phí nhà nước thu. Học phí, khám sức khỏe và tiền thi lại nếu trượt mới làm tổng tiền chênh nhau nhiều. Xem từng khoản, khoản nào bắt buộc, khoản nào bớt được, trước khi đóng tiền cho trung tâm."
 faq:
   - q: "Thi bằng lái A1 năm 2026 phí sát hạch bao nhiêu?"

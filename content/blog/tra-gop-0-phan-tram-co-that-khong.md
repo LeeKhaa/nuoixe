@@ -58,7 +58,7 @@ Công ty tài chính ít khi công bố một bảng phí chung cho gói 0%, nê
 - **Giá xe khi mua trả góp**: cũng theo Home Credit, giá xe có thể bị đẩy lên **{{sl.gia-tra-gop-chenh-tu}} đến {{sl.gia-tra-gop-chenh-den}}** so với trả thẳng bằng tiền mặt. Khoản chênh này không nằm trong hợp đồng vay nên rất dễ bị bỏ sót.
 - **Phí trả trước hạn**: Home Credit ghi khoản vay lãi 0% được tất toán sớm miễn phí, còn khoản vay có lãi trên 0% phải đóng thêm {{sl.hc-phi-tat-toan}} giá trị khoản vay. Công ty khác có thể tính khác, nên vẫn phải hỏi.
 
-![Khách đọc kỹ hợp đồng trả góp tại cửa hàng xe máy](anh-2)
+![Khách cầm bút ký hợp đồng trả góp, cần đọc kỹ các khoản phí](anh-2)
 
 ## Ví dụ: gói 0% có phí với {{ab160.ten}}
 

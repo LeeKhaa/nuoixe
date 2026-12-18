@@ -10,9 +10,9 @@ cars: [air-blade-160, vision]
 anh:
   - pexels: "33267442"
     alt: "Dãy xe tay ga mới bày bán, mua trả góp tính lãi suất"
-  - ai: "Vietnamese customer and a bank loan officer discussing a motorbike loan across a desk with papers and a calculator in a bright office"
+  - ai: "Vietnamese customer and a bank loan officer discussing a motorbike loan across a desk with blank papers and a calculator in a bright office with plain walls, no signs, no text anywhere"
     alt: "Khách và nhân viên tín dụng bàn khoản vay mua xe máy"
-    seed: 1
+    seed: 2
   - pexels: "28319203"
     alt: "Ngân hàng Vietcombank bên kênh, so gói vay trước khi ký"
   - pexels: "37169034"

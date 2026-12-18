@@ -13,9 +13,9 @@ anh:
     chu_thich: "Mọi xe máy lưu thông ở Việt Nam đều phải có bảo hiểm TNDS bắt buộc còn hạn (ảnh Hà Nội)"
   - pexels: "27349704"
     alt: "Cảnh sát giao thông bên dòng xe, nơi hay xảy ra va chạm"
-  - ai: "Vietnamese man on a scooter buying motorbike insurance at a small plain roadside sales booth in a Vietnamese street, staff handing him a small card"
+  - ai: "Vietnamese man sitting on his scooter receiving a small blank insurance card from a smiling agent at a plain table on a Vietnamese street sidewalk, no signboards, no text anywhere"
     alt: "Người mua bảo hiểm xe máy tại quầy bán bên đường"
-    seed: 1
+    seed: 2
   - pexels: "28994779"
     alt: "Cảnh sát giao thông tra giấy tờ, gồm bảo hiểm xe máy"
 summary: "Tin \"bỏ bảo hiểm xe máy bắt buộc từ 15/12\" lan khắp mạng khiến nhiều người định thôi không mua. Trước khi làm vậy, hãy xem văn bản nào thực sự bị bãi bỏ, giá đúng là bao nhiêu và lúc nào bảo hiểm từ chối trả tiền, vì hiểu sai một dòng là có thể vừa bị phạt vừa tự gánh tiền tai nạn."

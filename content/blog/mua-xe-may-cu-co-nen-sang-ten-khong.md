@@ -14,9 +14,9 @@ anh:
   - ai: "Two Vietnamese men at a table signing used motorbike sale and ownership transfer papers, a used scooter parked outside"
     alt: "Người mua và người bán làm giấy tờ sang tên xe máy"
     seed: 1
-  - ai: "Buyer crouching to inspect the frame number stamped on a used scooter at a roadside used motorbike shop in Vietnam"
+  - ai: "Side view of a Vietnamese man crouching beside a used scooter, pointing a flashlight at the metal frame near the engine to check the frame number, used motorbike shop in Vietnam, no license plates visible, no text anywhere"
     alt: "Người mua soi số khung xe tay ga cũ trước khi trả tiền"
-    seed: 1
+    seed: 2
   - pexels: "27349707"
     alt: "Cảnh sát giao thông giữa dòng xe, kiểm tra giấy tờ xe"
 summary: "Mua xe máy cũ có nên sang tên không, hay để nguyên tên chủ cũ cho đỡ thủ tục? Nhiều người chọn cách sau cho tới khi bị phạt hoặc dính rắc rối từ chiếc xe. Tiền sang tên thật ra rẻ hơn bạn tưởng, xem bảng phí từng mẫu xe và các rủi ro ngay dưới đây."
