@@ -1585,3 +1585,30 @@ a.bn-thumb { text-decoration: none; }
 @media (max-width: 899px) {
   .gx5 .gx-layout, .gx5 .gx-hero:not([hidden]) { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* GĐ5 – 12 trang công cụ, tra cứu: tiêu đề pg-h1, bỏ hộp viền tk-card (thay bằng kẻ trên), số tổng phẳng */
+.tool-page > .pg-h1, .tool-page .mp-head .pg-h1 { margin: 0 0 var(--space-6); }
+.tool-page .mp-head { display: flex; justify-content: space-between; align-items: flex-start; gap: var(--space-4); }
+.tool-page .tk-card { border: 0; border-top: 1px solid var(--ink); border-radius: 0; background: none; overflow: visible; }
+.tool-page .tk-card__h { padding: var(--space-3) 0; border-bottom: 1px solid var(--line); }
+.tool-page .tk-card__h h2 { font-size: 19px; line-height: 28px; font-weight: 600; }
+.tool-page .tk-big { padding: var(--space-4) 0; }
+.tool-page .tk-big strong { font-size: 40px; line-height: 48px; }
+.tool-page .tk-card .table th:first-child, .tool-page .tk-card .table td:first-child { padding-left: 0; }
+.tool-page .tk-card .table th:last-child, .tool-page .tk-card .table td:last-child { padding-right: 0; }
+.tool-page .tk-card > :not(.tk-card__h):not(.table-wrap):not(.tk-big):not(table) { padding-left: 0; padding-right: 0; }
+.tool-page form.tk-card { border-top: 0; }
+.tool-page .table-wrap { border: 0; border-radius: 0; }
+.lp-sum { border-top: 1px solid var(--ink); border-bottom: 1px solid var(--line); gap: 0; margin-bottom: var(--space-2); }
+.lp-sum__item { border: 0; border-radius: 0; padding: var(--space-3) var(--space-6) var(--space-3) 0; }
+.lp-sum__item + .lp-sum__item { border-left: 1px solid var(--line); padding-left: var(--space-6); }
+.lp-note { margin-bottom: var(--space-6) !important; max-width: calc(100% - 320px - var(--space-6)); }
+.tool-page .lbx-ans { border-left-width: 2px; }
+@media (max-width: 899px) { .lp-note { max-width: none; } .lp-sum__item + .lp-sum__item { padding-left: var(--space-4); } }
+/* Câu có hình: hình ở trên, các ý trả lời bên dưới, mỗi ý một hàng đủ rộng (yêu cầu chủ web 18/12/2026) */
+.gx-body.has-img { display: flex; flex-direction: column; align-items: stretch; gap: var(--space-3); }
+.gx-body.has-img .gx-img { max-width: min(100%, 560px); }
+.tool-page .gx-start { border: 0; border-radius: 0; padding: 0; background: none; box-shadow: none; display: flex; flex-direction: column; gap: var(--space-3); }
+.tool-page .gx-start h2 { margin: 0; font-size: 16px; line-height: 24px; }
+.tool-page .gx-start .pg-list { margin: 0; }
+.xe-page .xe-card { border: 0; border-top: 1px solid var(--ink); border-radius: 0; padding: var(--space-4) 0 0; background: none; box-shadow: none; }

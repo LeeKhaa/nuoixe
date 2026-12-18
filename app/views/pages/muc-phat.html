@@ -1,10 +1,7 @@
 <div class="container tool-page">
-  <div class="tool-page__head">
-    <div class="mp-head">
-      <h1 class="t-h2">{{h1}}</h1>
+  <div class="mp-head">
+      <h1 class="pg-h1">{{h1}}</h1>
       <nav class="mp-veh" aria-label="Loại phương tiện">{{#tabs}}<a href="{{href}}"{{#on}} aria-current="page"{{/on}}>{{label}}</a>{{/tabs}}</nav>
-    </div>
-    <p class="mp-lead">{{lead}}</p>
   </div>
 
   <div class="tk-col">
@@ -28,6 +25,7 @@
         </tr>{{/items}}</tbody>
       </table></div>
       <p class="mp-empty" data-r="empty" hidden>Không thấy lỗi nào khớp. Thử từ khác, ví dụ {{emptyHint}}.</p>
+      <p class="pg-src">{{lead}}</p>
       <details class="tk-note">
         <summary>Nguồn · Lưu ý</summary>
         <ul>

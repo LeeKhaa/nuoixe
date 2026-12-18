@@ -1,13 +1,11 @@
 <div class="container tool-page">
-  <div class="tool-page__head">
-    <h1 class="t-h2">Lệ phí thi bằng lái xe máy, ô tô {{site.year}}</h1>
-    <p class="gx-lead">Gồm phí sát hạch nộp khi thi và lệ phí cấp bằng khi đạt. Mức thu áp dụng thống nhất cả nước từ {{fs.effectiveDate}}.</p>
-  </div>
+  <h1 class="pg-h1">Lệ phí thi bằng lái xe máy, ô tô {{site.year}}</h1>
 
   <div class="lp-sum">
     <div class="lp-sum__item"><small>Xe máy A1, A · thi đạt 1 lần</small><b>{{motoTotal}}</b><span>Lý thuyết + thực hành + cấp bằng</span></div>
     <div class="lp-sum__item"><small>Ô tô hạng B · thi đạt 1 lần</small><b>{{otoTotal}}</b><span>Lý thuyết + sa hình + đường trường + cấp bằng</span></div>
   </div>
+  <p class="pg-src lp-note">Gồm phí sát hạch nộp khi thi và lệ phí cấp bằng khi đạt. Mức thu áp dụng thống nhất cả nước từ {{fs.effectiveDate}}.</p>
 
   <div class="gx-layout">
     <div class="lp-tables">
@@ -39,7 +37,7 @@
       <div class="gx-start">
         <h2 id="gx-aside-h">Ôn thi cho chắc</h2>
         <p class="gx-small">Thi trượt là mất thêm phí. Thi thử đến khi đạt đều rồi hãy đi thi.</p>
-        {{#kinds}}<a class="btn btn--secondary btn--block" href="{{href}}">{{label}}</a>{{/kinds}}
+        <ul class="pg-list">{{#kinds}}<li><a href="{{href}}">{{label}}</a></li>{{/kinds}}</ul>
       </div>
     </aside>
   </div>
