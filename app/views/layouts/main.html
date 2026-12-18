@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <script>if({{{oldHostsJson}}}.includes(location.hostname))location.replace("{{site.url}}"+location.pathname+location.search+location.hash)</script>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>{{pageTitle}}</title>
   <meta name="description" content="{{description}}">
   {{#noindex}}<meta name="robots" content="noindex">{{/noindex}}
@@ -54,6 +54,7 @@
   <link rel="stylesheet" href="/css/tokens.css">
   <link rel="stylesheet" href="/css/components.css">
   <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="/css/mobile.css" media="(max-width: 899px)">
   <script src="/js/nuoixe.js" defer></script>
 </head>
 <body>

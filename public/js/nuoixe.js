@@ -151,20 +151,51 @@
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && btn.getAttribute('aria-expanded') === 'true') { set(false); btn.focus(); } });
 })();
 
-/* Menu trên điện thoại: nút ☰ mở/đóng danh sách trang */
+/* Menu trên điện thoại: nút ☰ mở tấm phủ toàn màn hình.
+   Khi mở: khóa cuộn trang, phần còn lại của trang không bấm/tab tới được (inert),
+   Tab chỉ đi vòng trong menu và nút đóng; Esc, chọn 1 mục hoặc xoay ngang ra màn rộng thì đóng. */
 (function () {
   var btn = document.querySelector('.site-header__menu');
   var nav = document.getElementById('site-nav');
   if (!btn || !nav) return;
+  var root = document.documentElement;
+  var behind = [document.getElementById('noi-dung'), document.querySelector('.site-footer'), document.querySelector('.skip-link')];
+  var wide = window.matchMedia('(min-width: 900px)');
+  function isOpen() { return nav.classList.contains('is-open'); }
   function set(open) {
+    if (open === isOpen()) return;
     nav.classList.toggle('is-open', open);
+    root.classList.toggle('nav-open', open);
     btn.setAttribute('aria-expanded', open ? 'true' : 'false');
     btn.setAttribute('aria-label', open ? 'Đóng menu' : 'Mở menu');
+    behind.forEach(function (el) { if (el) el.inert = open; });
+    if (open) nav.scrollTop = 0;
   }
-  btn.addEventListener('click', function () { set(btn.getAttribute('aria-expanded') !== 'true'); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && nav.classList.contains('is-open')) { set(false); btn.focus(); } });
-  document.addEventListener('click', function (e) { if (nav.classList.contains('is-open') && !nav.contains(e.target) && !btn.contains(e.target)) set(false); });
-  addEventListener('resize', function () { if (innerWidth > 899) set(false); });
+  btn.addEventListener('click', function () { set(!isOpen()); });
+  nav.addEventListener('click', function (e) { if (e.target.closest('a')) set(false); });
+  document.addEventListener('keydown', function (e) {
+    if (!isOpen()) return;
+    if (e.key === 'Escape') { set(false); btn.focus(); return; }
+    if (e.key !== 'Tab') return;
+    var items = [btn].concat(Array.prototype.filter.call(nav.querySelectorAll('a, button'), function (el) { return el.offsetParent !== null; }));
+    var first = items[0], last = items[items.length - 1];
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  });
+  // Quay lại trang bằng nút Back (bfcache) thì menu phải đóng
+  addEventListener('pageshow', function () { set(false); });
+  (wide.addEventListener ? wide.addEventListener.bind(wide, 'change') : wide.addListener.bind(wide))(function (e) { if (e.matches) set(false); });
+})();
+
+/* Hàng lọc cuộn ngang trên điện thoại: đưa mục đang chọn vào tầm nhìn (không cuộn cả trang) */
+(function () {
+  if (!window.matchMedia('(max-width: 899px)').matches) return;
+  document.querySelectorAll('.bn-tabs [aria-current="page"], .gx-chaps [aria-current="page"]').forEach(function (el) {
+    var row = el.parentNode;
+    var delta = el.getBoundingClientRect().left - row.getBoundingClientRect().left;
+    var left = row.scrollLeft + delta - (row.clientWidth - el.offsetWidth) / 2;
+    if (left > 0) row.scrollLeft = left;
+  });
 })();
 
 // Điện thoại: khung "thêm" (như Chi phí khác) đóng sẵn, trừ khi đã có số người dùng nhập

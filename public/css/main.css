@@ -1473,6 +1473,7 @@ a.bn-thumb { text-decoration: none; }
 .gs-q:hover { border-color: var(--ink); }
 .gs-q:focus { outline: none; border-color: var(--ink); box-shadow: 0 0 0 1px var(--ink); }
 .gh-find .btn { min-height: 44px; padding: 0 20px; }
+.gh-cta { display: none; }
 .gh-side { display: flex; flex-direction: column; gap: var(--space-6); }
 .gh-side section, .gh-side nav { margin: 0; }
 .gh-num { margin: 0 0 6px !important; font-size: 15px !important; }

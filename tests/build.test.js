@@ -107,8 +107,10 @@ test('tokens.css sinh từ design/tokens.json, có theme sáng và tối', () =>
 });
 
 test('CSS trang chỉ dùng biến, không viết mã màu trực tiếp', () => {
-  const css = fs.readFileSync(new URL('../public/css/main.css', import.meta.url), 'utf8');
-  assert.doesNotMatch(css, /#[0-9a-f]{3,8}\b/i);
+  for (const f of ['main.css', 'mobile.css']) {
+    const css = fs.readFileSync(new URL(`../public/css/${f}`, import.meta.url), 'utf8');
+    assert.doesNotMatch(css, /#[0-9a-f]{3,8}\b/i, f);
+  }
 });
 
 // ---------- GĐ2: trang Chi phí nuôi xe ----------
@@ -889,4 +891,19 @@ test('bài viết: người viết Admin, không ảnh/hộp tác giả, không 
   assert.match(html, /<p class="bn-by"><b>Admin<\/b> · <time/);
   assert.doesNotMatch(html, /Số liệu trong bài lấy từ đâu|class="bn-src"/);
   assert.doesNotMatch(html, /Về tác giả|Kiểm tra số liệu|Báo sai số liệu/);
+});
+
+// ---------- Giao diện điện thoại ----------
+test('điện thoại: CSS riêng chỉ nạp ở màn ≤ 899px, menu ☰ khóa nền, ô nhập không làm iOS phóng to', () => {
+  const home = read('/index.html');
+  assert.match(home, /<link rel="stylesheet" href="\/css\/mobile\.css\?v=[^"]+" media="\(max-width: 899px\)">/);
+  assert.match(home, /viewport-fit=cover/);
+  const css = read('/css/mobile.css');
+  assert.match(css, /\.site-nav\.is-open \{[^}]*position: fixed/);
+  assert.match(css, /\.bl-search input[^{]*\{ font-size: 16px; \}/);
+  const js = read('/js/nuoixe.js');
+  assert.match(js, /el\.inert = open/, 'nền trang bị khóa khi mở menu');
+  assert.match(js, /e\.key === 'Escape'/);
+  // Ôn tập theo hạng: nút thi thử và xem bộ câu ngay dưới số liệu đề
+  assert.match(read('/thi-bang-lai-xe-may/index.html'), /<p class="gh-cta"><a class="btn btn--primary" href="\/thi-bang-lai-xe-may\/thi-thu\?hang=A1">Thi thử hạng A1<\/a><a class="btn btn--secondary" href="\/thi-bang-lai-xe-may\/250-cau">Xem 250 câu<\/a><\/p>/);
 });

@@ -124,6 +124,16 @@ function postPage() {
   const syncColl = () => colls.forEach((d) => { d.open = wide.matches; });
   syncColl();
   wide.addEventListener('change', syncColl);
+  // Điện thoại: mục lục chuyển vào bài, ngay dưới phần mở đầu (cột phải bị ẩn ở mobile.css)
+  const narrow = window.matchMedia('(max-width: 899px)');
+  const toc = document.querySelector('.bl-rail > .bl-coll');
+  const head = art.querySelector('.bn-art__head');
+  if (toc && head) {
+    const rail = toc.parentNode;
+    const placeToc = () => { if (narrow.matches) head.after(toc); else rail.prepend(toc); };
+    placeToc();
+    narrow.addEventListener('change', placeToc);
+  }
 
   const bar = document.getElementById('bl-bar');
   const links = [...document.querySelectorAll('.bl-toc a')];
