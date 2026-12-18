@@ -71,7 +71,7 @@ export function ogImage(path) {
 // Google cắt tiêu đề quá ~65 ký tự: chỉ thêm " – tên site" khi còn chỗ (tên site Google đã hiện riêng nhờ dữ liệu WebSite)
 export const TITLE_MAX = 60; // Google cắt title dài hơn ~60 ký tự: quá thì bỏ đuôi tên web
 export function pageTitle(title) {
-  if (!title) return `${site.name} – ${site.tagline}`;
+  if (!title) return `${site.name} – Chi phí nuôi xe máy, trả góp, so sánh xe`; // trang chủ, ≤ 60 ký tự
   const full = `${title} – ${site.name}`;
   return full.length <= TITLE_MAX ? full : title;
 }

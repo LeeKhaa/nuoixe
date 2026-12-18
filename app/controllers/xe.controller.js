@@ -4,7 +4,7 @@ import * as xe from '../models/xe.model.js';
 import { monthly } from '../models/chiphi.model.js';
 import { plan } from '../models/tragop.model.js';
 import { formatSo, formatVND, formatTr, formatTrRange } from '../models/so.js';
-import { meta, formatDate } from './shared.js';
+import { meta, formatDate, TITLE_MAX } from './shared.js';
 import { power, torque, trunk } from '../models/sosanh.model.js';
 import { rollOn } from '../models/lanbanh.model.js';
 import fees from '../../data/phi-lan-banh.json' with { type: 'json' };
@@ -114,7 +114,7 @@ export function detail(slug) {
     data: {
       ...meta({
         // Xe đang bán: title mở đầu "Giá <xe> <năm>" vì người tìm gõ "<xe> 2026 giá bao nhiêu" (GSC 17/12: trang xe vị trí 5–15, 0 nhấp)
-        title: m.status === 'dang-ban' ? `Giá ${m.fullName} ${nam}, ăn xăng, chi phí nuôi tháng` : `${m.fullName}: giá, ăn xăng, chi phí nuôi mỗi tháng`,
+        title: m.status === 'dang-ban' ? [`Giá ${m.fullName} ${nam}, ăn xăng, chi phí nuôi tháng`, `Giá ${m.fullName} ${nam}, ăn xăng`].find((t) => t.length <= TITLE_MAX) || `Giá ${m.fullName} ${nam}` : `${m.fullName}: giá, ăn xăng, chi phí nuôi mỗi tháng`,
         description: `${m.status === 'dang-ban' ? `Giá ${m.fullName} ${nam}` : `${m.fullName} giá`} ${formatTrRange(m.price.min, m.price.max)}, ăn xăng ${formatSo(m.fuel.l100, 2)} L/100 km (≈ ${formatSo(m.kmPerLitre, 1)} km/lít). Tiền xăng mỗi tháng, đổ đầy bình bao nhiêu tiền, ví dụ trả góp.`,
         path: `/xe/${m.slug}`,
         current: '/xe',

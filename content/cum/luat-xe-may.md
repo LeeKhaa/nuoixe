@@ -1,5 +1,5 @@
 ---
-title: "Luật xe máy {{nam}}: giấy tờ, bằng lái, mức phạt, sang tên, khí thải"
+title: "Luật xe máy {{nam}}: giấy tờ, bằng lái, mức phạt, sang tên"
 h1: "Cẩm nang luật và giấy tờ xe máy"
 short: "Luật xe máy"
 description: "Đi xe máy cần giấy tờ gì, thi bằng A1 hay A, mức phạt lỗi hay gặp, hạn sang tên xe cũ và lộ trình kiểm định khí thải. Mỗi mục ghi rõ văn bản."

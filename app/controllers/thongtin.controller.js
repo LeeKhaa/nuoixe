@@ -211,7 +211,7 @@ export function mucPhat() {
   return phatPage('xe-may', {
     crumb: 'Mức phạt xe máy',
     meta: {
-      title: `Mức phạt lỗi xe máy ${site.year}: vượt đèn đỏ, nồng độ cồn, mũ bảo hiểm`,
+      title: `Mức phạt xe máy ${site.year}: vượt đèn đỏ, nồng độ cồn, mũ bảo hiểm`,
       description: `${phat.items.length} lỗi xe máy thường gặp: mức phạt tiền, trừ điểm, tước bằng lái theo Nghị định 168/2024/NĐ-CP (đã gồm sửa đổi của Nghị định 238/2026). Ghi rõ điều khoản.`,
     },
     page: {
@@ -231,7 +231,7 @@ export function mucPhatOto() {
   return phatPage('o-to', {
     crumb: 'Mức phạt ô tô',
     meta: {
-      title: `Mức phạt lỗi ô tô ${site.year}: đủ ${d.items.length} lỗi theo NĐ 168, sửa đổi NĐ 238`,
+      title: `Mức phạt lỗi ô tô ${site.year}: ${d.items.length} lỗi theo NĐ 168, sửa đổi NĐ 238`,
       description: `Đủ ${d.items.length} lỗi của người lái ô tô, xe khách, xe tải: mức phạt, trừ điểm, tước bằng theo Nghị định 168/2024/NĐ-CP, đã gồm sửa đổi của Nghị định 238/2026.`,
     },
     page: {

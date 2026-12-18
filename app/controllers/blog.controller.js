@@ -228,7 +228,7 @@ export function soLieu() {
   return {
     view: 'pages/bang-so-lieu',
     data: {
-      ...meta({ title: 'Bảng ô số liệu cho bài viết', description: 'Danh sách ô số liệu dùng khi viết bài blog Cẩm Nang Xe Việt.', path: '/bang-so-lieu' }),
+      ...meta({ title: 'Bảng ô số liệu cho bài viết', description: 'Danh sách ô số liệu dùng khi viết bài blog Cẩm Nang Xe Việt: gõ ô vào bài, web tự điền số mới nhất mỗi lần đăng; bấm Chép để lấy ô và xem số hiện tại.', path: '/bang-so-lieu' }),
       noindex: true,
       count: Object.keys(n).length,
       groups,
