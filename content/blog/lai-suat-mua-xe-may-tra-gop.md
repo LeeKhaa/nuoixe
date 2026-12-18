@@ -10,9 +10,9 @@ cars: [air-blade-160, vision]
 anh:
   - pexels: "33267442"
     alt: "Dãy xe tay ga mới bày bán, mua trả góp tính lãi suất"
-  - ai: "Vietnamese customer and a bank loan officer discussing a motorbike loan across a desk with blank papers and a calculator in a bright office with plain walls, no signs, no text anywhere"
-    alt: "Khách và nhân viên tín dụng bàn khoản vay mua xe máy"
-    seed: 2
+  - ai: "Close-up of a desk where a Vietnamese loan officer points a pen at a calculator for a customer, a motorbike key and blank papers on the desk, softly blurred plain background, no text anywhere"
+    alt: "Nhân viên tín dụng bấm máy tính lãi vay mua xe cho khách"
+    seed: 3
   - pexels: "28319203"
     alt: "Ngân hàng Vietcombank bên kênh, so gói vay trước khi ký"
   - pexels: "37169034"
@@ -87,7 +87,7 @@ Lãi suất chỉ là một phần. Các khoản sau đây không gọi là "lã
 - **Phạt trễ hạn.** Theo trang hỏi đáp của Home Credit, phần gốc quá hạn chịu lãi bằng **{{sl.hc-phat-goc-qua-han}} lãi suất trong hạn**, phần lãi quá hạn chịu 10%. Trễ vài kỳ là tiền phạt cộng dồn nhanh.
 - **Giá xe khi mua trả góp.** Nếu cửa hàng báo giá trả góp cao hơn giá trả thẳng, phần chênh đó cũng là chi phí vay.
 
-![Khách và nhân viên tín dụng bàn khoản vay mua xe máy](anh-2)
+![Nhân viên tín dụng bấm máy tính lãi vay mua xe cho khách](anh-2)
 
 Gói "0%" có kèm bảo hiểm và phí thu hộ vẫn có lãi suất thật lớn hơn 0. Ví dụ cụ thể trong bài [trả góp 0% có thật không](/blog/tra-gop-0-phan-tram-co-that-khong): gói 0% kèm bảo hiểm khoản vay và phí thu hộ quy ra khoảng **{{0.lai-that-nam}}/năm**.
 
