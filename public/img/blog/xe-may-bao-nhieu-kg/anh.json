@@ -1,5 +1,5 @@
 {
-  "hash": "d3766369aa8c",
+  "hash": "9f66f850223f",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,30 +11,13 @@
         800,
         1200
       ],
-      "spec": "tim:parked motorbikes row Vietnam street:1:",
+      "spec": "pexels:32381153",
       "nguon": "pexels",
-      "query": "parked motorbikes row Vietnam street",
-      "chon": 1,
-      "chosen": "pexels:29127886",
-      "ungVien": [
-        "pexels:29127886",
-        "pexels:33267582",
-        "pexels:35211016",
-        "pexels:15983054",
-        "pexels:32381153",
-        "pexels:14152623",
-        "pexels:16750771",
-        "pexels:33267420",
-        "pixabay:5843476",
-        "pixabay:7379683",
-        "pixabay:8104131",
-        "pixabay:4176310"
-      ],
-      "moTa": "A street view in Hanoi with parked motorbikes next to a vibrant, red building adorned with flags.",
-      "credit": "Ảnh: Q. Hưng Phạm · Pexels",
-      "artist": "Q. Hưng Phạm",
+      "moTa": "Urban street view featuring vibrant scooters, cafe decor, and Vietnam flags on a textured wall.",
+      "credit": "Ảnh: Nguyen Ngoc Tien · Pexels",
+      "artist": "Nguyen Ngoc Tien",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/motorbikes-parked-outside-red-building-in-hanoi-29127886/"
+      "source": "https://www.pexels.com/photo/street-scene-with-colorful-scooters-and-cafe-decor-32381153/"
     },
     {
       "file": "2.jpg",
@@ -45,25 +28,8 @@
         800,
         1200
       ],
-      "spec": "tim:scooters parked Hanoi sidewalk:1:",
+      "spec": "pexels:14776498",
       "nguon": "pexels",
-      "query": "scooters parked Hanoi sidewalk",
-      "chon": 1,
-      "chosen": "pexels:14776498",
-      "ungVien": [
-        "pexels:14776498",
-        "pexels:29127886",
-        "pexels:33527907",
-        "pexels:38095517",
-        "pexels:34305030",
-        "pexels:32381153",
-        "pexels:34744705",
-        "pexels:33267582",
-        "pixabay:6958508",
-        "pixabay:517227",
-        "pixabay:6753797",
-        "pixabay:8068217"
-      ],
       "moTa": "Busy city street scene with parked scooters and market stalls, depicting urban life.",
       "credit": "Ảnh: Quang Nguyen Vinh · Pexels",
       "artist": "Quang Nguyen Vinh",
@@ -79,25 +45,8 @@
         800,
         1200
       ],
-      "spec": "tim:motorbike refuel gas station Vietnam:1:",
+      "spec": "pexels:35022880",
       "nguon": "pexels",
-      "query": "motorbike refuel gas station Vietnam",
-      "chon": 1,
-      "chosen": "pexels:35022880",
-      "ungVien": [
-        "pexels:35022880",
-        "pexels:5594382",
-        "pexels:19059918",
-        "pexels:36853485",
-        "pexels:33046834",
-        "pexels:18696158",
-        "pexels:21930909",
-        "pexels:14024410",
-        "pixabay:1839760",
-        "pixabay:5843476",
-        "pixabay:6999638",
-        "pixabay:7379683"
-      ],
       "moTa": "Aerial view of a gas station with people fueling motorcycles at night.",
       "credit": "Ảnh: Pham Huynh  Tuan Vy · Pexels",
       "artist": "Pham Huynh  Tuan Vy",
@@ -113,30 +62,13 @@
         800,
         1200
       ],
-      "spec": "tim:man pushing motorbike Vietnam street:1:",
+      "spec": "pexels:15983054",
       "nguon": "pexels",
-      "query": "man pushing motorbike Vietnam street",
-      "chon": 1,
-      "chosen": "pexels:34523671",
-      "ungVien": [
-        "pexels:34523671",
-        "pexels:37857975",
-        "pexels:6426067",
-        "pexels:28902773",
-        "pexels:36176525",
-        "pexels:28123730",
-        "pexels:36713996",
-        "pexels:920242",
-        "pixabay:5843476",
-        "pixabay:7379683",
-        "pixabay:8104131",
-        "pixabay:4176310"
-      ],
-      "moTa": "A street vendor with a conical hat pushes a cart in a busy urban street, capturing local life.",
-      "credit": "Ảnh: Pragyan Bezbaruah · Pexels",
-      "artist": "Pragyan Bezbaruah",
+      "moTa": "A narrow urban alleyway lined with parked scooters on both sides, creating a bustling city atmosphere.",
+      "credit": "Ảnh: Jimmy Liao · Pexels",
+      "artist": "Jimmy Liao",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/street-vendor-pushing-cart-in-urban-scene-34523671/"
+      "source": "https://www.pexels.com/photo/scooters-parked-on-narrow-street-15983054/"
     }
   ]
 }
