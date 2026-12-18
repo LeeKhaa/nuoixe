@@ -106,6 +106,32 @@ async function flowExam(ctx, base, problems) {
   await pg.close();
 }
 
+// Menu ☰ trên điện thoại khi đã cuộn giữa bài: đầu trang (nút ✕) vẫn ở trên cùng, bấm ✕ đóng được, giữ chỗ đang đọc
+async function flowMenu(browser, base, problems) {
+  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
+  await ctx.route((u) => !u.href.startsWith(base), (r) => r.abort());
+  const pg = await ctx.newPage();
+  try {
+    // bài dài nhất (trang bài viết, không phải trang chủ đề) để chắc chắn cuộn được tới giữa bài
+    const post = fs.readdirSync(path.join(DIST, 'blog'), { withFileTypes: true })
+      .filter((d) => d.isDirectory() && fs.existsSync(path.join(DIST, 'blog', d.name, 'index.html')))
+      .map((d) => ({ n: d.name, html: fs.readFileSync(path.join(DIST, 'blog', d.name, 'index.html'), 'utf8') }))
+      .filter((d) => d.html.includes('class="bl-art"'))
+      .sort((a, b) => b.html.length - a.html.length)[0].n;
+    await pg.goto(`${base}/blog/${post}`);
+    await pg.evaluate(() => window.scrollTo(0, 2000));
+    const y = await pg.evaluate(() => window.scrollY);
+    await pg.tap('.site-header__menu');
+    const top = await pg.evaluate(() => document.querySelector('.site-header__menu').getBoundingClientRect().top);
+    if (top < 0 || top > 60) throw new Error(`nút ✕ nằm ở ${Math.round(top)}px, không thấy trên màn hình`);
+    await pg.tap('.site-header__menu', { timeout: 3000 });
+    const after = await pg.evaluate(() => ({ open: document.getElementById('site-nav').classList.contains('is-open'), y: window.scrollY }));
+    if (after.open) throw new Error('bấm ✕ không đóng menu');
+    if (Math.abs(after.y - y) > 2) throw new Error(`đóng menu làm trang nhảy từ ${y} về ${after.y}`);
+  } catch (e) { problems.push(`Luồng menu điện thoại: ${e.message.split('\n')[0]}`); }
+  await ctx.close();
+}
+
 // Thi khi mất mạng: lưu vào máy, tắt mạng, mở lại trang thi thử
 async function flowOffline(browser, base, problems) {
   const ctx = await browser.newContext({ viewport: { width: 390, height: 844 } });
@@ -141,13 +167,14 @@ export async function main() {
     await ctx.close();
   }
   await flowOffline(browser, base, problems);
+  await flowMenu(browser, base, problems);
   for (const l of links) {
     const p = l.split(/[?#]/)[0];
     if (!p || p.startsWith('/api/') || p.startsWith('/cdn-cgi/')) continue;
     if (!resolveFile(p) && !redirects.has(p.replace(/\/+$/, ''))) problems.push(`Link hỏng: ${p}`);
   }
   await browser.close(); server.close();
-  console.log(`Đã kiểm ${pages.length} trang (điện thoại + máy tính), ${links.size} link nội bộ, 2 luồng, trong ${Math.round((Date.now() - t) / 1000)} giây.`);
+  console.log(`Đã kiểm ${pages.length} trang (điện thoại + máy tính), ${links.size} link nội bộ, 3 luồng, trong ${Math.round((Date.now() - t) / 1000)} giây.`);
   if (problems.length) { console.log(`\n${problems.length} lỗi:\n- ${[...new Set(problems)].join('\n- ')}`); process.exitCode = 1; } else console.log('Không có lỗi.');
 }
 

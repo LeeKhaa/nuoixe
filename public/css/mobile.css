@@ -20,7 +20,9 @@ a:active, button:active, summary:active, .chip:active { opacity: .72; }
 /* ---------- Đầu trang + menu ☰ dạng tấm phủ toàn màn hình ---------- */
 .site-header { padding-top: env(safe-area-inset-top); }
 .site-header__menu { margin-right: calc(var(--space-2) * -1); }
-html.nav-open, html.nav-open body { overflow: hidden; }
+/* Khóa cuộn chỉ đặt trên <html> (đi thẳng lên khung nhìn). Đặt cả trên <body> sẽ biến body thành
+   khung cuộn riêng: đầu trang "dính" bám theo body (đang ở vị trí 0) nên trôi mất khỏi màn hình khi đã cuộn xuống. */
+html.nav-open { overflow: hidden; }
 html.nav-open .chat-launcher, html.nav-open .result-bar { visibility: hidden; }
 .site-nav.is-open {
   position: fixed; inset: calc(var(--header-h) + env(safe-area-inset-top)) 0 0; z-index: var(--z-header);
