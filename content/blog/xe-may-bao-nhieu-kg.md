@@ -9,12 +9,12 @@ tool: /so-sanh-xe
 cars: [vario-160, lead-125, grande, wave-alpha-110, future-125-fi, sh-mode-125, vision]
 anh:
   - pexels: "32381153"
-    alt: "Xe tay ga nhiều màu đỗ trước quán cà phê ở Hà Nội"
+    alt: "Xe tay ga nhiều màu đỗ trước một quán cà phê"
   - pexels: "14776498"
     alt: "Xe máy đỗ kín vỉa hè một con phố đông ở Hà Nội"
     chu_thich: "Xe tay ga và xe số đỗ sát nhau, mỗi lần dắt ra vào là thấy rõ xe nặng hay nhẹ"
   - pexels: "35022880"
-    alt: "Người đi xe máy đổ xăng tại cây xăng ban đêm"
+    alt: "Người đi xe máy đổ xăng tại cây xăng lúc tối"
     chu_thich: "Khối lượng bản thân đã tính xe gần đầy bình xăng"
   - pexels: "15983054"
     alt: "Hẻm nhỏ hai bên đỗ kín xe máy"
@@ -34,7 +34,7 @@ faq:
 ---
 ## Xe máy bao nhiêu kg?
 
-Xe máy bao nhiêu kg tùy loại: **xe số phổ thông nặng khoảng {{wave-alpha-110.kg}} đến {{future-125-fi.kg}}, xe tay ga từ {{gear-125-hybrid.kg}} ({{gear-125-hybrid.ten}}) đến {{nmax.kg}} ({{nmax.ten}}), còn xe côn tay nặng nhất, từ {{exciter-155-vva.kg}} đến {{cbr150r.kg}}.** Các mẫu hay được hỏi: {{vario-160.ten}} {{vario-160.kg}}, {{lead-125.ten}} {{lead-125.kg}}, {{grande.ten}} {{grande.kg}}, {{wave-alpha-110.ten}} {{wave-alpha-110.kg}}, {{future-125-fi.ten}} {{future-125-fi.kg}}.
+Xe máy bao nhiêu kg tùy loại: **xe số phổ thông nặng khoảng {{wave-alpha-110.kg}} đến {{future-125-fi.kg}}, xe tay ga từ {{gear-125-hybrid.kg}} ({{gear-125-hybrid.ten}}) đến {{nmax.kg}} ({{nmax.ten}}), còn xe côn tay nhìn chung nặng nhất, từ {{exciter-155-vva.kg}} đến {{cbr150r.kg}}.** Các mẫu hay được hỏi: {{vario-160.ten}} {{vario-160.kg}}, {{lead-125.ten}} {{lead-125.kg}}, {{grande.ten}} {{grande.kg}}, {{wave-alpha-110.ten}} {{wave-alpha-110.kg}}, {{future-125-fi.ten}} {{future-125-fi.kg}}.
 
 Số trong bài lấy từ trang sản phẩm của Honda Việt Nam và Yamaha Việt Nam, tra ngày {{ngay-du-lieu}}. Hãng có thể đổi số khi ra phiên bản mới, nên trước khi mua hãy xem lại trang của đúng phiên bản bạn chọn. Xe cùng tên bán ở nước khác có thể khác trang bị, nên đừng lấy số của trang nước ngoài để so.
 
@@ -42,7 +42,7 @@ Ba bảng dưới đây xếp xe từ nhẹ đến nặng trong từng nhóm. C�
 
 ## Xe tay ga bao nhiêu kg?
 
-Nhóm tay ga chênh nhau nhiều nhất. Xe 110–125 cc của Yamaha như Janus, Grande, Latte nhẹ ngang xe số, còn nhóm 155–160 cc như NVX, SH160i, NMAX nặng hơn hẳn.
+Nhóm tay ga chênh nhau nhiều nhất. Các mẫu 125 cc của Yamaha như Janus, Grande, Latte nhẹ ngang xe số, còn nhóm trên 150 cc như NVX, SH160i, NMAX nặng hơn hẳn.
 
 | Mẫu xe tay ga | Khối lượng | Hãng ghi là |
 |---|---|---|
@@ -83,7 +83,7 @@ Xe số là nhóm nhẹ và đều nhất: phần lớn nằm quanh {{wave-alpha
 | [{{super-cub-c125.ten}}](/xe/super-cub-c125) | {{super-cub-c125.kg}} | Khối lượng bản thân |
 | [{{ct125.ten}}](/xe/ct125) | {{ct125.kg}} | Khối lượng bản thân |
 
-Xe côn tay nặng nhất trong ba nhóm. Hai mẫu thể thao dáng sport là YZF-R15 và CBR150R nặng hơn Exciter và Winner R.
+Xe côn tay nhìn chung nặng nhất trong ba nhóm. Hai mẫu dáng thể thao là YZF-R15 và CBR150R nặng hơn Exciter và Winner R.
 
 | Mẫu xe côn tay | Khối lượng | Hãng ghi là |
 |---|---|---|
@@ -96,11 +96,11 @@ Muốn đặt hai xe cạnh nhau cả cân nặng lẫn giá lăn bánh, tiền 
 
 ## Khối lượng bản thân và trọng lượng ướt khác nhau thế nào?
 
-**Khối lượng bản thân là cân nặng của xe đã gần đầy bình xăng, không phải xe rỗng.** Quy chuẩn kỹ thuật quốc gia về xe mô tô, xe gắn máy ban hành kèm Thông tư 48/2024/TT-BGTVT (hiệu lực từ đầu năm 2025) dẫn các thuật ngữ về khối lượng sang tiêu chuẩn quốc gia về khối lượng mô tô hai bánh (TCVN, tương đương tiêu chuẩn quốc tế ISO). Theo tiêu chuẩn đó, khối lượng bản thân bằng khối lượng khô của xe cộng thêm nhiên liệu, với **thùng nhiên liệu đổ tới ít nhất {{sl.tcvn-kl-xang}} dung tích** theo quy định của nhà sản xuất, cùng các trang bị đi kèm như túi dụng cụ (tra ngày {{sl.tcvn-kl-xang.ngay}}). Khối lượng khô thì không tính xăng nhưng đã tính dầu động cơ và các chất lỏng khác.
+**Khối lượng bản thân là cân nặng của xe đã gần đầy bình xăng, không phải xe rỗng.** Quy chuẩn kỹ thuật quốc gia về xe mô tô, xe gắn máy ban hành kèm Thông tư 48/2024/TT-BGTVT (hiệu lực từ đầu năm 2025) dẫn các thuật ngữ về khối lượng sang tiêu chuẩn quốc gia về khối lượng mô tô hai bánh (TCVN, tương đương tiêu chuẩn quốc tế ISO). Theo tiêu chuẩn đó, khối lượng bản thân bằng khối lượng khô của xe cộng thêm nhiên liệu, với **thùng nhiên liệu đổ tới ít nhất {{sl.tcvn-kl-xang}} dung tích** theo quy định của nhà sản xuất, cùng các trang bị đi kèm như túi dụng cụ (tra ngày {{sl.tcvn-kl-xang.ngay}}).
 
 Nói cách khác, con số Honda ghi gần với chiếc xe bạn dắt ra khỏi nhà sau khi đổ đầy bình, chứ không phải chiếc xe để trần trong kho.
 
-![Người đi xe máy đổ xăng tại cây xăng ban đêm](anh-3)
+![Người đi xe máy đổ xăng tại cây xăng lúc tối](anh-3)
 
 Yamaha Việt Nam thì ghi hai kiểu: "trọng lượng ướt" (Grande, Latte, Freego, Sirius, Exciter, R15…) và "trọng lượng" (Janus, NMAX, NVX, Lexi, GEAR 125). Trang sản phẩm không giải thích con số gồm những gì, nên bài không suy ra thay hãng.
 
@@ -119,7 +119,7 @@ Cân nặng của xe chủ yếu ảnh hưởng tới những lúc bạn phải 
 
 ![Hẻm nhỏ hai bên đỗ kín xe máy](anh-4)
 
-Nếu những việc này làm bạn ngại, nhóm xe dưới {{freego.kg}} trong bảng tay ga, hoặc xe số, sẽ dễ chịu hơn. Người cần xe nhẹ kèm yên thấp có thể xem thêm bài [xe máy cho nữ](/blog/xe-may-cho-nu), bài có bảng chiều cao yên từng xe.
+Nếu những việc này làm bạn ngại, nhóm xe từ {{freego.kg}} trở xuống trong bảng tay ga, hoặc xe số, sẽ dễ chịu hơn. Người cần xe nhẹ kèm yên thấp có thể xem thêm bài [xe máy cho nữ](/blog/xe-may-cho-nu), bài có bảng chiều cao yên từng xe.
 
 Một hiểu lầm hay gặp: **xe nặng không có nghĩa là phải thi bằng A.** Hạng bằng lái tính theo dung tích xi lanh (hoặc công suất với xe điện), không tính theo cân nặng. Chi tiết xem bài [thi bằng lái A1 hay A](/blog/thi-bang-lai-a1-hay-a).
 
