@@ -1,5 +1,5 @@
 {
-  "hash": "a4330213949a",
+  "hash": "0c93968a7178",
   "cover": "cover.jpg",
   "items": [
     {
@@ -28,30 +28,13 @@
         800,
         1200
       ],
-      "spec": "tim:motorcycle oil change:1:",
+      "spec": "pexels:41253516",
       "nguon": "pexels",
-      "query": "motorcycle oil change",
-      "chon": 1,
-      "chosen": "pexels:11890963",
-      "ungVien": [
-        "pexels:11890963",
-        "pexels:36875804",
-        "pexels:13065691",
-        "pexels:41253516",
-        "pexels:13065697",
-        "pexels:3806255",
-        "pexels:40994036",
-        "pexels:13065696",
-        "pixabay:1433506",
-        "pixabay:4108085",
-        "pixabay:1612308",
-        "pixabay:2357980"
-      ],
-      "moTa": "Close-up of a mechanic's hands fixing a motorcycle engine outdoors, showcasing expertise in engine repair.",
-      "credit": "Ảnh: Mick Haupt · Pexels",
-      "artist": "Mick Haupt",
+      "moTa": "Close-up view of a hand checking engine oil using a dipstick in a garage setting.",
+      "credit": "Ảnh: Erik Mclean · Pexels",
+      "artist": "Erik Mclean",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/close-up-shot-of-a-person-fixing-an-engine-of-a-motorcycle-11890963/"
+      "source": "https://www.pexels.com/photo/close-up-of-hand-checking-car-engine-oil-41253516/"
     }
   ]
 }
