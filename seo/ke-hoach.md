@@ -28,6 +28,7 @@ Site mới (Google bắt đầu hiển thị từ 8/12), nên tháng này lo **n
 | 5 | dung tích bình xăng / đổ đầy bình bao nhiêu tiền (Wave, Sirius, Vision) | Nuôi xe máy | /gia-xang, /xe/* | GSC: "dung tích bình xăng xe wave/sirius", "xe vision đổ đầy bình xăng bao nhiêu tiền" vị trí 6–10 trên trang /xe/*. Một bài bảng tổng hợp, không viết từng xe. |
 | 6 | thi bằng lái A1 hay A (hạng mới theo Luật TTATGT 2024) | Thi bằng lái | /thi-bang-lai-xe-may, /le-phi-thi-bang-lai | goiY "thi bằng lái a1 hay a", "a1 hay a2" (16/12). Chỉ viết khi có văn bản luật (điều khoản hạng A1/A, dung tích, công suất xe điện); kiểm trùng với bài A1 đã có. |
 | 7 | phạt nguội xe máy: tra ở đâu, nộp thế nào | Luật xe máy | /muc-phat-xe-may | goiY "phạt nguội xe máy như thế nào / bao nhiêu tiền" (16/12). Không lặp bài sang tên (chỉ link). Nguồn: cổng CSGT/Bộ Công an, ngày tra. |
+| 9 | xe máy bao nhiêu kg: bảng khối lượng các mẫu phổ biến (Vario 160, Lead, Grande, Wave Alpha, Future 125…) | Chọn xe | /so-sanh-xe, /xe/* | goiY 18/12: "vario 160 bao nhiêu kg" 20, "honda lead bao nhiêu kg" 19, "yamaha grande bao nhiêu kg" 19, "wave alpha bao nhiêu ký" 19, "future 125 bao nhiêu kg" 16. Một bài bảng tổng hợp dùng ô `{xe}.kg` (29 xe có số hãng), ghi rõ trọng lượng ướt hay khối lượng bản thân; không viết từng xe. |
 | 8 | thi bằng lái A1 bao lâu thì có bằng | Thi bằng lái | /thi-bang-lai-xe-may/thi-thu | goiY "thi bằng lái a1 khi nào có" (16/12). Cần nguồn thời hạn cấp bằng theo thông tư hiện hành. |
 
 **Tránh**: như tuần trước (sang tên, xe cho nữ, màu xe, xem ngày, trọng lượng đơn lẻ) + "xăng E10" (đã có bài 14/12) + "xe côn tay tiết kiệm xăng" (13/12) + "thi bằng lái A1 bao nhiêu tiền" (14/12) + "dung tích bình xăng / đổ đầy bình" (15/12) + "lãi suất trả góp" (15/12) + "thi A1 bao nhiêu câu / bao nhiêu điểm đậu" (16/12).
@@ -35,7 +36,8 @@ Site mới (Google bắt đầu hiển thị từ 8/12), nên tháng này lo **n
 **Bài cũ cần cập nhật** (tính là 1 bài của ngày, giữ slug, giữ `date`, không ghi `updated:`):
 1. ~~`lai-phang-va-lai-giam-dan`~~, ~~`mua-xe-may-cho-sinh-vien`~~ — xong 14/12 (báo cáo tuần). Không sửa lại trước 28/12.
 2. ~~`tra-gop-0-phan-tram-co-that-khong`~~ — xong 17/12 (/seo-executive: mức phí bảo hiểm, chênh giá trả góp, phí tất toán có nguồn Home Credit + mục đọc hợp đồng 5 dòng). Không sửa lại trước 31/12.
-3. `winner-x-hay-exciter-155` (863 chữ), `gui-xe-may-o-ha-noi-moi-thang-het-bao-nhieu` (873 chữ) — bổ sung thật, có nguồn.
+3. ~~`winner-x-hay-exciter-155`~~ — xong 18/12 (Winner X ngừng bán, thêm Winner R, thông số, bằng lái, phí sang tên xe cũ). Không sửa lại trước 08/01.
+4. `gui-xe-may-o-ha-noi-moi-thang-het-bao-nhieu` — đang lên (89 hiển thị, vt 6,3 tuần 10–16/12, 2 nhấp): KHÔNG sửa nội dung lớn lúc này; để `/ra-soat-3-ngay` theo dõi.
 
 ## Việc của /seo-executive (việc tăng trưởng, mỗi ngày 1 việc)
 
@@ -48,9 +50,17 @@ Site mới (Google bắt đầu hiển thị từ 8/12), nên tháng này lo **n
 - [x] 15/12: rà công cụ nhận ít link ngữ cảnh: /xe-dien-hay-xe-xang (3) và /phi-sang-ten-xe (4) ít nhất → thêm link từ `xang-e10-co-hai-xe-may-khong`, `dung-tich-binh-xang-xe-may`, `bao-hiem-xe-may-bat-buoc`. Lần sau: /muc-phat-xe-may (5), /thi-bang-lai-xe-may/thi-thu (5).
 - [x] 16/12: link ngữ cảnh tới /thi-bang-lai-xe-may/thi-thu (từ bài gắn điện thoại, thay link chung tới trang thi) và /muc-phat-xe-may (từ bài sang tên xe cũ), nay 7/7. Lần sau: bài `bao-hiem-xe-may-bat-buoc` có anchor "thi thử bằng lái xe máy" nhưng trỏ /thi-bang-lai-xe-may → đổi sang /thi-thu sau khi đo xong thử nghiệm 15/12 (29/12).
 - [x] 17/12: cập nhật bài cũ `tra-gop-0-phan-tram-co-that-khong` (~830 → ~1.350 chữ, 6 ô `sl.*` mới có nguồn Home Credit; ghi `seo/thu-nghiem.md`).
+- [x] 18/12: /dang-bai đã đăng #7 (phạt nguội, 17/12 trưa), #6 (A1 hay A, 17/12 chiều), đấu giá biển số (18/12 sáng). Thêm link về trụ cột /thi-bang-lai-xe-may cho bài A1 hay A. Cập nhật bài cũ `winner-x-hay-exciter-155` (ghi `seo/thu-nghiem.md`).
 - [ ] Off-page: tìm 1–3 câu hỏi diễn đàn/báo về tiền xăng, trả góp mà công cụ trả lời trực tiếp; soạn sẵn cho chủ web
 
 ## Nhật ký điều hành (mới nhất ở trên)
+
+### 2026-12-18 (thứ Sáu, ngày thường)
+- Sức khỏe: `npm test` 258/258, build 745 trang đạt. /seo-ky-thuat NHANH: P0 0, P1 0.
+- /dang-bai (nay 3 lượt/ngày 8:13, 12:13, 16:13): 17/12 trưa `phat-nguoi-xe-may` (#7), 17/12 chiều `thi-bang-lai-a1-hay-a` (#6), 18/12 sáng `dau-gia-bien-so-xe-may`. Đọc lại: kiem-bai đạt, 0 ô số chưa điền. Bài A1 hay A chưa link về trụ cột /thi-bang-lai-xe-may → đã thêm.
+- GSC (Windsor, số đến 16/12): 7 ngày 10–16/12 **16 nhấp / 2.096 hiển thị**; 7 ngày 03–09/12 2 nhấp / 82 hiển thị (site mới, không so được). Hiển thị đi ngang ~290–350/ngày; vị trí TB ngày 16/12 xuống 10,2 (từ ~17–18), mới một ngày, chưa coi là xu hướng. Trang nhiều hiển thị: `cach-tinh-tien-xang-di-lam` 635 (vt 6,9, 4 nhấp), `gui-xe-may-o-ha-noi…` 89 (vt 6,3, 2 nhấp), /mua-xe-tra-gop 88 (vt 69), /tra-gop-xe-may 71 (vt 44), /xe/vision 70 (vt 8,6). Chưa có biến động thật.
+- Tăng trưởng: cập nhật `winner-x-hay-exciter-155` (bài cũ sai thực tế: coi Winner X như đang bán).
+- Chiều nay và sáng mai /dang-bai: #3 (biển số 5 số) chỉ khi có văn bản nguồn; không thì #9 (bảng khối lượng xe máy, goiY 18/12).
 
 ### 2026-12-17 (thứ Năm, ngày thường)
 - Sức khỏe: `npm test` 258/258, build 739 trang đạt. /seo-ky-thuat NHANH: P0 0, P1 0.

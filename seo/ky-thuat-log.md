@@ -7,7 +7,7 @@ Công cụ rà: `npm run build && node scripts/kiem-seo.js` (thêm `--chi-tiet` 
 
 | Mức | Lỗi | Số trang | Ghi chú |
 |---|---|---|---|
-| P2 | Title tự viết > 60 ký tự | 8 | `/` (66), `/luat-xe-may` (65), `/thi-bang-lai-xe-may` (64), `/thi-bang-lai-o-to` (72), `/thi-bang-lai-mo-to-b1` (65, trang mới 13/12, cùng hàm title với 2 trang thi kia), `/muc-phat-xe-may` (63), `/mua-xe-tra-gop` (61), `/xe/wave-alpha-phien-ban-co-dien` (72). Trang chương "Văn hóa giao thông"/"Cấu tạo, sửa chữa" đã sửa 13/12. Đổi title trang chủ/trụ cột là thử nghiệm thứ hạng: ghi `seo/thu-nghiem.md` trước khi đổi. |
+| P2 | Title tự viết > 60 ký tự | 5 | `/` (66), `/luat-xe-may` (65), `/muc-phat-xe-may` (63), `/muc-phat-o-to` (62), `/xe/wave-alpha-phien-ban-co-dien` (72). Ba trang thi bằng lái và /mua-xe-tra-gop đã hết quá dài (18/12). Trang chương "Văn hóa giao thông"/"Cấu tạo, sửa chữa" đã sửa 13/12. Đổi title trang chủ/trụ cột là thử nghiệm thứ hạng: ghi `seo/thu-nghiem.md` trước khi đổi. |
 | P2 | Description ngoài 120–160 ký tự | 286 | Đa số trang câu hỏi thi (câu hỏi ngắn + đáp án < 120 ký tự, viết thêm chữ đệm không có ích); còn ~20 trang công cụ/chương dài 165–218 hoặc ngắn < 100. |
 | P2 | Anchor "chi tiết" → `/chinh-sach-bao-mat#tro-ly` | 969 | Ở chân khung trợ lý AI (`app/views/partials/chat.html`). Đổi chữ là đổi giao diện → cần PR chờ duyệt; giá trị SEO thấp. |
 | P2 | Ảnh > 200 KB | 1 | `img/blog/gui-xe-may-o-ha-noi-moi-thang-het-bao-nhieu/1-1200.webp` 224 KB (ảnh nhiều chi tiết; chất lượng 0,5 vẫn > 200 KB; chỉ màn hình lớn tải). Gốc: `scripts/anh-bai.js` chụp JPEG chất lượng cố định 80 → ảnh Commons nhiều chi tiết vượt 200 KB. |
@@ -19,6 +19,11 @@ Công cụ rà: `npm run build && node scripts/kiem-seo.js` (thêm `--chi-tiet` 
 | 2026-12-11 | Title ≤ 60 (bỏ đuôi tên web khi quá dài; câu hỏi thi cắt ở 60), description giá lăn bánh ≤ 160 | 2026-12-25 | CTR/hiển thị nhóm `/thi-bang-lai-*/cau-*` và `/gia-lan-banh/*` (hiện gần 0, site mới) |
 
 ## Nhật ký
+
+### 2026-12-18 — NHANH (SEO Executive, thứ Sáu)
+- **Build/test**: `main` dffb577, `npm test` 258/258, build 745 trang + 404, 1.015 file HTML, sâu nhất 3 click.
+- **Trang đổi 24 giờ**: 3 bài mới `phat-nguoi-xe-may` (17/12 trưa), `thi-bang-lai-a1-hay-a` (17/12 chiều), `dau-gia-bien-so-xe-may` (18/12 sáng); giao diện GĐ5 (khung 1200px, trang thi/công cụ); title/mô tả 4 bài blog (PR #77). Rà: P0 0 · P1 0 · P2 1.334 (anchor "chi tiết" 1.036, mô tả 293, title > 60 còn 5: `/`, `/luat-xe-may`, `/muc-phat-xe-may`, `/muc-phat-o-to` (62, mới), `/xe/wave-alpha-phien-ban-co-dien`). Ba bài mới: `kiem-bai` đạt, 0 ô số chưa điền. Bài `thi-bang-lai-a1-hay-a` thiếu link về trụ cột /thi-bang-lai-xe-may → đã thêm.
+- **GSC** (Windsor, có số đến 16/12): không URL lạ mới.
 
 ### 2026-12-17 — NHANH (SEO Executive, thứ Năm)
 - **Build/test**: `main` 2e85326, `npm test` 258/258, build 739 trang + 404, 997 file HTML, sâu nhất 3 click.
