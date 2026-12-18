@@ -491,9 +491,22 @@ test('thi bằng lái: tổng quan, thi thử, 6 chương, 250 trang câu; đáp
   for (const q of D.questions) assert.ok(fs.existsSync(new URL(`../dist/thi-bang-lai-xe-may/cau-${q.id}/index.html`, import.meta.url)), `cau-${q.id}`);
   for (const s of ['quy-dinh-chung', 'bien-bao', 'sa-hinh', 'ky-thuat-lai-xe', 'van-hoa-giao-thong', 'cau-diem-liet']) assert.ok(fs.existsSync(new URL(`../dist/thi-bang-lai-xe-may/${s}/index.html`, import.meta.url)), s);
   const hub = read('/thi-bang-lai-xe-may/index.html');
-  assert.match(hub, /Đề 25 câu · 19 phút/);
-  assert.match(hub, /Hạng A1: đúng từ 21\/25 câu\. Hạng A: đúng từ 23\/25 câu\./);
-  assert.match(hub, /class="gx-kinds__item" href="\/thi-bang-lai-xe-may" aria-current="page"/);
+  // Trang gốc xe máy là trang ôn tập hạng A1; hạng A ở /hang-a (noindex vì chung bộ câu)
+  assert.match(hub, /<h1 class="pg-h1">Ôn thi bằng lái hạng A1<\/h1>/);
+  assert.match(hub, /<dt>Đề thi<\/dt><dd>25 câu<\/dd>/);
+  assert.match(hub, /<dt>Thời gian<\/dt><dd>19 phút<\/dd>/);
+  assert.match(hub, /<dt>Đạt khi đúng<\/dt><dd>21\/25<\/dd>/);
+  assert.match(hub, /href="\/thi-bang-lai-xe-may\/250-cau"/);
+  assert.match(hub, /href="\/thi-bang-lai-xe-may\/thi-thu\?hang=A1"/);
+  const hA = read('/thi-bang-lai-xe-may/hang-a/index.html');
+  assert.match(hA, /<dt>Đạt khi đúng<\/dt><dd>23\/25<\/dd>/);
+  assert.ok(hA.includes('<meta name="robots" content="noindex, follow">'));
+  // Trang 250 câu: đủ câu, có đáp án trong HTML (ẩn tới khi bật), mỗi câu dẫn tới trang câu
+  const bo = read('/thi-bang-lai-xe-may/250-cau/index.html');
+  assert.equal((bo.match(/<li data-id="/g) || []).length, 250);
+  assert.match(bo, /<li data-id="1"><a href="\/thi-bang-lai-xe-may\/cau-1"><b>Câu 1<\/b>/);
+  assert.match(bo, /<em class="gb-ans">Đáp án 2\. Phần đường xe chạy\.<\/em>/);
+  assert.equal((bo.match(/data-liet/g) || []).length, D.questions.filter((q) => q.liet).length);
   assert.ok(hub.includes(D.sources.bank.url));
   assert.match(read('/thi-bang-lai-xe-may/cau-diem-liet/index.html'), /20 câu dùng cho thi bằng lái hạng A1, A/);
   const c = read('/thi-bang-lai-xe-may/cau-1/index.html');
@@ -504,7 +517,7 @@ test('thi bằng lái: tổng quan, thi thử, 6 chương, 250 trang câu; đáp
   const thi = read('/thi-bang-lai-xe-may/thi-thu/index.html');
   assert.match(thi, /id="gx-data"/);
   assert.ok(fs.existsSync(new URL('../dist/js/models/gplx.model.js', import.meta.url)));
-  for (const f of ['gplx-thi.js', 'gplx-hoc.js', 'gplx-hub.js', 'gplx-store.js']) assert.ok(fs.existsSync(new URL(`../dist/js/${f}`, import.meta.url)), f);
+  for (const f of ['gplx-thi.js', 'gplx-hoc.js', 'gplx-hub.js', 'gplx-bo.js', 'gplx-store.js']) assert.ok(fs.existsSync(new URL(`../dist/js/${f}`, import.meta.url)), f);
 });
 
 test('thi bằng lái ô tô hạng B: 600 trang câu, 7 chương, quy tắc 30 câu/20 phút/đạt 27, nút chuyển xe máy – ô tô', () => {
@@ -514,20 +527,36 @@ test('thi bằng lái ô tô hạng B: 600 trang câu, 7 chương, quy tắc 30 
   for (const q of D.questions.filter((x) => x.img)) assert.ok(fs.existsSync(new URL(`../dist/img/thi-bang-lai/c${q.id}.webp`, import.meta.url)), `hình ${q.id}`);
   for (const s of ['quy-dinh-chung', 'bien-bao', 'sa-hinh', 'ky-thuat-lai-xe', 'cau-tao-sua-chua', 'van-hoa-giao-thong', 'cau-diem-liet']) assert.ok(fs.existsSync(new URL(`../dist/thi-bang-lai-o-to/${s}/index.html`, import.meta.url)), s);
   const hub = read('/thi-bang-lai-o-to/index.html');
-  assert.match(hub, /Thi bằng lái ô tô hạng B, C, D, E<\/h1>/);
-  assert.match(hub, /Đề 30–45 câu · 20–26 phút tùy hạng/);
-  assert.match(hub, /<th scope="row">B<\/th><td class="is-num">30<\/td><td class="is-num">20 phút<\/td><td class="is-num">27\/30<\/td>/);
-  assert.match(hub, /600 câu dành cho hạng B, C1, C, D1, D2, D, BE, C1E, CE, D1E, D2E, DE \(60 câu điểm liệt\)/);
+  assert.match(hub, /<h1 class="pg-h1">Ôn thi bằng lái hạng B<\/h1>/);
+  assert.match(hub, /<dt>Đề thi<\/dt><dd>30 câu<\/dd>/);
+  assert.match(hub, /<dt>Thời gian<\/dt><dd>20 phút<\/dd>/);
+  assert.match(hub, /<dt>Đạt khi đúng<\/dt><dd>27\/30<\/dd>/);
+  assert.match(hub, /<dt>Bộ đề<\/dt><dd>600 câu<\/dd>/);
   assert.match(hub, /không còn thi mô phỏng/);
-  assert.match(hub, /Đề 50 câu · 33 phút/);
-  assert.match(hub, /Đúng từ 45\/50 câu/);
+  assert.match(hub, /Từ 01\/03\/2027: đề 50 câu, 33 phút, đúng từ 45\/50 câu/);
   assert.match(hub, /data-gx-store="motomath:gplx-b"/);
   assert.match(hub, /href="\/thi-bang-lai-o-to\/thi-thu\?hang=B"/);
-  assert.match(hub, /class="gx-kinds__item" href="\/thi-bang-lai-o-to" aria-current="page"/);
-  assert.match(hub, /data-group="hang".*data-v="DE"/s);
-  assert.match(hub, /href="\/thi-bang-lai-o-to\/thi-thu\?hang=C1E">Thi thử/);
+  assert.match(hub, /<form class="gh-find" action="\/thi-bang-lai-o-to\/600-cau"/);
+  assert.doesNotMatch(hub, /Đề thi lý thuyết các hạng bằng/);
+  for (const h of ['A1', 'B1', 'C1', 'DE']) assert.match(hub, new RegExp(`class="gh-hangs">.*>${h}</a>`, 's'));
   // Menu: vẫn sáng mục "Thi bằng lái"
   assert.match(hub, /href="\/thi-bang-lai"[^>]*aria-current="page"/);
+  const c1 = read('/thi-bang-lai-o-to/hang-c1/index.html');
+  assert.match(c1, /<dt>Đề thi<\/dt><dd>35 câu<\/dd>/);
+  assert.match(c1, /href="\/thi-bang-lai-o-to\/thi-thu\?hang=C1"/);
+  assert.match(c1, /số liệu hạng C1 sẽ cập nhật/);
+  // Trang chọn hạng: nút Ôn tập vào đúng trang của hạng
+  const chung = read('/thi-bang-lai/index.html');
+  assert.match(chung, /href="\/thi-bang-lai-o-to\/hang-c1" aria-label="Ôn tập hạng C1"/);
+  assert.match(chung, /href="\/thi-bang-lai-o-to" aria-label="Ôn tập hạng B"/);
+  assert.match(chung, /href="\/thi-bang-lai-mo-to-b1" aria-label="Ôn tập hạng B1"/);
+  const bo = read('/thi-bang-lai-o-to/600-cau/index.html');
+  assert.equal((bo.match(/<li data-id="/g) || []).length, 600);
+  assert.match(bo, /<h1 class="pg-h1">600 câu hỏi thi bằng lái ô tô<\/h1>/);
+  // B1 không có trang từng câu: danh sách 300 câu dẫn về trang gốc
+  const b1 = read('/thi-bang-lai-mo-to-b1/300-cau/index.html');
+  assert.equal((b1.match(/<li data-id="/g) || []).length, 300);
+  assert.doesNotMatch(b1, /href="\/thi-bang-lai-mo-to-b1\/cau-/);
   assert.match(read('/thi-bang-lai-o-to/cau-diem-liet/index.html'), /60 câu dùng cho thi bằng lái hạng B/);
   const c = read('/thi-bang-lai-o-to/cau-264/index.html');
   assert.match(c, /href="\/thi-bang-lai-o-to\/cau-265"/);

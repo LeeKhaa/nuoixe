@@ -1,0 +1,43 @@
+<div class="container pg gb" data-gx-store="{{k.store}}">
+  <h1 class="pg-h1">{{total}} câu hỏi thi bằng lái {{k.bank}}</h1>
+  <div class="gb-grid">
+    <aside class="gb-toc" aria-label="Chương">
+      <h2>Chương</h2>
+      <nav>{{#groups}}<a href="#{{slug}}" data-toc="{{slug}}">{{label}}<span>{{count}}</span></a>{{/groups}}</nav>
+      <div class="gb-tocx">
+        <h2>Hạng dùng bộ này</h2>
+        <p class="gb-hangs">{{#hangs}}<a href="{{href}}">{{h}}</a>{{/hangs}}</p>
+        <a class="btn btn--primary btn--block" href="{{k.base}}/thi-thu">Thi thử</a>
+        <a class="gb-back" href="{{firstHref}}">Ôn tập hạng {{first}}</a>
+      </div>
+    </aside>
+    <div class="gb-main">
+      <div class="gb-bar" role="search">
+        <div class="gb-row">
+          <label class="visually-hidden" for="gb-q">Tìm câu hỏi</label>
+          <input class="gx-q" id="gb-q" type="search" placeholder="Tìm theo chữ trong câu hỏi, đáp án hoặc số câu" autocomplete="off" enterkeyhint="search">
+          <label class="gb-sw"><input type="checkbox" id="gb-ans"><span>Hiện đáp án đúng</span></label>
+        </div>
+        <div class="gb-row">
+          <div class="chips" data-group="loc">
+            <button class="chip" type="button" data-v="" aria-pressed="true">Tất cả</button>
+            <button class="chip" type="button" data-v="chua" aria-pressed="false">Chưa làm</button>
+            <button class="chip" type="button" data-v="sai" aria-pressed="false">Làm sai</button>
+            <button class="chip" type="button" data-v="liet" aria-pressed="false">Điểm liệt</button>
+            <button class="chip" type="button" data-v="hinh" aria-pressed="false">Có hình</button>
+          </div>
+          <p class="gb-count" id="gb-count" aria-live="polite">{{total}} câu</p>
+        </div>
+      </div>
+      <div class="gb-list is-noans" id="gb-list">
+        {{#groups}}<section class="gb-ch" id="{{slug}}" aria-labelledby="h-{{slug}}">
+          <h2 id="h-{{slug}}">{{label}} <span>{{count}} câu</span></h2>
+          <ol>{{#rows}}<li data-id="{{id}}"{{#liet}} data-liet{{/liet}}{{#img}} data-img{{/img}}><a href="{{href}}"><b>Câu {{id}}</b><span class="gb-q"><span data-t>{{q}}</span><em class="gb-ans">Đáp án {{ans}}. {{ansText}}</em>{{#liet}}<small class="gb-liet">Điểm liệt</small>{{/liet}}{{#img}}<small>Có hình</small>{{/img}}</span><i data-st></i></a></li>{{/rows}}</ol>
+        </section>{{/groups}}
+        <p class="gb-empty" id="gb-empty" hidden>Không có câu nào khớp. Thử bỏ dấu hoặc gõ ít chữ hơn.</p>
+      </div>
+      {{> partials/gx-src}}
+    </div>
+  </div>
+</div>
+<script type="module" src="/js/gplx-bo.js"></script>

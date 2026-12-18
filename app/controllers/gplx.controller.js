@@ -41,19 +41,19 @@ function relatedMap(questions) {
 const KIND_CFG = [
   {
     key: 'xe-may', D: DA, base: HOME, hangs: ['A1', 'A'], store: 'motomath:gplx',
-    tab: 'Xe máy', tabSub: 'Hạng A1, A', name: 'xe máy A1, A', short: 'A1, A',
+    tab: 'Xe máy', tabSub: 'Hạng A1, A', noun: 'xe máy', bankName: 'xe máy', name: 'xe máy A1, A', short: 'A1, A',
     chapters: [['quy-dinh', 'quy-dinh-chung'], ['bien-bao', 'bien-bao'], ['sa-hinh', 'sa-hinh'], ['ky-thuat', 'ky-thuat-lai-xe'], ['van-hoa', 'van-hoa-giao-thong'], ['liet', 'cau-diem-liet']],
   },
   {
     key: 'o-to', D: DB, base: '/thi-bang-lai-o-to', hangs: ['B', 'C1', 'C', 'D1', 'D2', 'D', 'BE', 'C1E', 'CE', 'D1E', 'D2E', 'DE'], store: 'motomath:gplx-b',
-    tab: 'Ô tô', tabSub: 'Hạng B, C, D, E', name: 'ô tô hạng B', short: 'B', all: 'ô tô hạng B, C, D, E',
+    tab: 'Ô tô', tabSub: 'Hạng B, C, D, E', noun: 'ô tô', bankName: 'ô tô', name: 'ô tô hạng B', short: 'B', all: 'ô tô hạng B, C, D, E',
     chapters: [['quy-dinh', 'quy-dinh-chung'], ['bien-bao', 'bien-bao'], ['sa-hinh', 'sa-hinh'], ['ky-thuat', 'ky-thuat-lai-xe'], ['cau-tao', 'cau-tao-sua-chua'], ['van-hoa', 'van-hoa-giao-thong'], ['liet', 'cau-diem-liet']],
   },
   {
     // Mô tô B1: 300 câu chọn từ bộ 600 (Phụ lục II Công văn 2262). Câu nào cũng đã có trang riêng ở xe máy hoặc ô tô,
     // nên loại này không làm trang từng câu: link câu dẫn về trang gốc.
     key: 'b1', D: DB1, base: '/thi-bang-lai-mo-to-b1', hangs: ['B1'], store: 'motomath:gplx-b1', noCau: true,
-    tab: 'Mô tô B1', tabSub: 'Hạng B1', name: 'mô tô hạng B1', short: 'B1',
+    tab: 'Mô tô B1', tabSub: 'Hạng B1', noun: 'mô tô', bankName: 'mô tô B1', name: 'mô tô hạng B1', short: 'B1',
     chapters: [['quy-dinh', 'quy-dinh-chung'], ['bien-bao', 'bien-bao'], ['sa-hinh', 'sa-hinh'], ['ky-thuat', 'ky-thuat-lai-xe'], ['cau-tao', 'cau-tao-sua-chua'], ['van-hoa', 'van-hoa-giao-thong'], ['liet', 'cau-diem-liet']],
   },
 ];
@@ -66,9 +66,15 @@ const altHref = (id, key) => `${baseOf(key === 'xe-may' ? 'o-to' : 'xe-may')}/ca
 const homeHref = (id) => `${baseOf(SHARED.has(id) ? 'xe-may' : 'o-to')}/cau-${id}`;
 // Thứ tự trên thanh chọn loại bằng: xe máy, mô tô B1, ô tô
 const NAV_ORDER = ['xe-may', 'b1', 'o-to'];
+// Trang ôn tập từng hạng: hạng đầu ở trang gốc của loại bằng (giữ địa chỉ cũ), hạng khác thêm /hang-x
+export const hangPath = (K, h) => (h === K.hangs[0] ? K.base : `${K.base}/hang-${h.toLowerCase()}`);
+// Trang tất cả câu hỏi của một bộ đề: /thi-bang-lai-o-to/600-cau
+export const bankPath = (K) => `${K.base}/${K.D.questions.length}-cau`;
+// Mọi hạng của mọi loại bằng, theo thứ tự trên thanh chọn: để chuyển nhanh giữa các trang ôn tập
+const ALL_HANGS = () => NAV_ORDER.map((key) => KIND_CFG.find((K) => K.key === key)).flatMap((K) => K.hangs.map((h) => ({ h, href: hangPath(K, h) })));
 const KINDS_NAV = NAV_ORDER.map((key) => KIND_CFG.find((K) => K.key === key)).map((K) => ({ key: K.key, label: K.tab, sub: K.tabSub, href: K.base, count: K.D.questions.length }));
 
-// Bảng mọi hạng bằng: số câu, phút, điểm đạt theo quy định đang áp dụng (Thông tư 12/2025, Công văn 2262)
+// Bảng mọi hạng bằng (dùng để đối chiếu trong test): số câu, phút, điểm đạt theo quy định đang áp dụng (Thông tư 12/2025, Công văn 2262)
 export function allHangs(today = vnToday()) {
   return NAV_ORDER.map((key) => KIND_CFG.find((K) => K.key === key)).map((K) => {
     const { rule } = ruleFor(K.D.rules, today);
@@ -103,7 +109,7 @@ function makeKind(K) {
     name: K.name, short: K.short, base: BASE, store: K.store, total,
     lietCount: D.questions.filter((q) => q.liet).length, car: K.key === 'o-to',
     hangs: K.hangs.map((h, i) => ({ h, on: i === 0 })), multi: K.hangs.length > 1, first: K.hangs[0], all: K.all || K.name,
-    hangList: K.hangs.join(', '),
+    hangList: K.hangs.join(', '), bank: K.bankName,
     kinds: KINDS_NAV.map((x) => ({ ...x, on: x.key === K.key })),
   });
 
@@ -150,21 +156,53 @@ function makeKind(K) {
   // Xe máy A1, A là trang "Thi bằng lái"; ô tô B là trang con của nó
   const crumbs = (...more) => [{ name: 'Thi bằng lái', path: LANDING }, { name: K.tab, path: BASE }, ...more];
 
-  function hub() {
+  // Trang ôn tập một hạng: thông tin đề của hạng, học theo chương, tiến độ, thi thử. Danh sách đủ câu ở trang bộ đề.
+  function hub(h = K.hangs[0]) {
     const r = rulesView();
+    const { rule } = ruleFor(D.rules, vnToday());
+    const x = forHang(rule, h);
+    const path = hangPath(K, h);
+    const nx = r.next;
+    // Quy định sắp áp dụng: có số liệu cho hạng này thì ghi rõ, không thì chỉ báo ngày đổi
+    const nextNote = !nx ? '' : nx.known && nx.pass?.[h] != null
+      ? `Từ ${nx.fromDate}: đề ${nx.count} câu, ${nx.minutes} phút, đúng từ ${nx.pass[h]}/${nx.count} câu, không quy định câu điểm liệt.`
+      : `Từ ${nx.fromDate} đề thi đổi theo quy định mới; số liệu hạng ${h} sẽ cập nhật khi đã đối chiếu văn bản.`;
+    const first = h === K.hangs[0];
     return {
       view: 'pages/gplx-hub',
       data: {
         ...meta({
-          title: `Thi bằng lái ${K.all || K.name} ${site.year}: thi thử ${total} câu, học theo chương`,
-          description: r.table
-            ? `Thi thử lý thuyết bằng lái ô tô các hạng như thi thật: hạng B đề 30 câu, C1 35 câu, C 40 câu, D và hạng E 45 câu, có câu điểm liệt. Học ${total} câu theo chương, có đáp án.`
-            : `Thi thử lý thuyết bằng lái ${K.name} như thi thật: đề ${r.now.count} câu, ${r.now.minutes} phút, có câu điểm liệt. Học ${total} câu theo chương, có đáp án và hình minh họa.`,
-          path: BASE, current: LANDING, crumbs: crumbs(),
+          title: `Thi bằng lái ${K.noun} hạng ${h} ${site.year}: ôn ${total} câu, thi thử`,
+          description: `Ôn thi lý thuyết bằng lái hạng ${h}: đề ${x.count} câu, ${x.minutes} phút, đúng từ ${x.pass[h]}/${x.count} câu, có câu điểm liệt. Học ${total} câu theo chương, thi thử như thật.`,
+          path, current: LANDING, crumbs: first ? crumbs() : crumbs({ name: `Hạng ${h}`, path }),
         }),
-        k: k(), r, chapters: CHAPTERS, total, src: src(), extra: moreLinks(), allHangs: allHangs(),
-        // Cụm "Thi bằng lái": bài blog có `cum: thi-bang-lai` + link sang cẩm nang luật xe
+        toolOnly: !first, // hạng phụ: noindex, follow (cùng bộ câu với hạng đầu)
+        k: k(), h, x: { count: x.count, minutes: x.minutes, pass: x.pass[h] }, liet: !!rule.liet,
+        scope: LOAI[h], until: r.now.untilDate, tt12: D.sources.tt12.name, nextNote, pending: r.pending, car: K.key === 'o-to',
+        chapters: CHAPTERS, total, bank: bankPath(K), src: src(), extra: moreLinks(),
+        others: ALL_HANGS().filter((o) => o.h !== h), sameBank: K.hangs.length > 1 ? K.hangs.filter((o) => o !== h).join(', ') : '',
         luatHub: cum.bySlug('luat-xe-may') && { href: cum.bySlug('luat-xe-may').path, title: cum.bySlug('luat-xe-may').h1 },
+      },
+    };
+  }
+
+  // Tất cả câu của bộ đề, chia theo chương; tìm, lọc, bật đáp án chạy trên máy (gplx-bo.js)
+  function bank() {
+    const path = bankPath(K);
+    const groups = K.chapters.filter(([id]) => id !== 'liet').map(([id, slug]) => {
+      const c = CHAPTERS.find((y) => y.id === id);
+      return { slug, label: c.label, count: c.count, rows: c.ids.map((qid) => { const q = byId[qid]; return { id: q.id, q: q.q, ans: q.ans, ansText: q.opts[q.ans - 1], liet: !!q.liet, img: !!q.img, href: cauHref(q.id) }; }) };
+    });
+    return {
+      view: 'pages/gplx-bo',
+      data: {
+        ...meta({
+          title: `${total} câu hỏi thi bằng lái ${K.bankName} có đáp án`,
+          description: `Đủ ${total} câu hỏi thi lý thuyết bằng lái ${K.bankName} (hạng ${K.hangs.join(', ')}) chia theo chương, có đáp án. Tìm câu theo chữ hoặc số câu, lọc câu điểm liệt, câu có hình.`,
+          path, current: LANDING, crumbs: crumbs({ name: `${total} câu`, path }),
+        }),
+        k: k(), total, groups, lietCount: D.questions.filter((q) => q.liet).length,
+        hangs: K.hangs.map((h) => ({ h, href: hangPath(K, h) })), first: K.hangs[0], firstHref: BASE, src: src(),
       },
     };
   }
@@ -309,7 +347,7 @@ function makeKind(K) {
     };
   }
 
-  return { key: K.key, BASE, CHAPTERS, bankIds: questionIds, questionIds: () => (K.noCau ? [] : questionIds()), dupOf, hub, thiThu, chapter, cau, meoNho, onTap };
+  return { key: K.key, BASE, K, CHAPTERS, bank, bankIds: questionIds, questionIds: () => (K.noCau ? [] : questionIds()), dupOf, hub, thiThu, chapter, cau, meoNho, onTap };
 }
 
 export const KINDS = KIND_CFG.map(makeKind);
@@ -363,7 +401,7 @@ export function chung() {
   const info = {};
   for (const K of KIND_CFG) {
     const { rule } = ruleFor(K.D.rules, today);
-    for (const h of K.hangs) { const x = forHang(rule, h); info[h] = { h, count: x.count, minutes: x.minutes, pass: x.pass[h], desc: LOAI[h], href: `${K.base}/thi-thu?hang=${h}`, study: K.base }; }
+    for (const h of K.hangs) { const x = forHang(rule, h); info[h] = { h, count: x.count, minutes: x.minutes, pass: x.pass[h], desc: LOAI[h], href: `${K.base}/thi-thu?hang=${h}`, study: hangPath(K, h) }; }
   }
   const groups = NHOM.map((g) => ({ ...g, list: g.hangs.join(', '), cards: g.hangs.map((h) => info[h]) }));
   const next = DB.rules.find((r) => r.from && r.from > today);

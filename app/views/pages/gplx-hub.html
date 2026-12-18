@@ -1,53 +1,60 @@
-<div class="container tool-page" data-gx-store="{{k.store}}">
-  <div class="tool-page__head gx-head">
-    <h1 class="t-h2">Thi bằng lái {{k.all}}</h1>
-    {{> partials/gx-kinds}}
-  </div>
+<div class="container pg gh" data-gx-store="{{k.store}}">
+  <h1 class="pg-h1">Ôn thi bằng lái hạng {{h}}</h1>
+  <dl class="gh-facts">
+    <div><dt>Đề thi</dt><dd>{{x.count}} câu</dd></div>
+    <div><dt>Thời gian</dt><dd>{{x.minutes}} phút</dd></div>
+    <div><dt>Đạt khi đúng</dt><dd>{{x.pass}}/{{x.count}}</dd></div>
+    <div><dt>Câu điểm liệt</dt><dd>{{#liet}}1, sai là trượt{{/liet}}{{^liet}}Không có{{/liet}}</dd></div>
+    <div><dt>Bộ đề</dt><dd>{{total}} câu</dd></div>
+  </dl>
+  <p class="pg-src gh-scope">Hạng {{h}}: {{scope}}. Số câu, thời gian, điểm đạt theo {{tt12}}{{#until}}, áp dụng đến hết {{until}}{{/until}}.{{#nextNote}} {{nextNote}}{{/nextNote}}</p>
+  {{#pending}}<div class="alert alert--warning gh-alert"><p>Từ {{fromDate}} đề thi{{#known}} gồm {{count}} câu, {{minutes}} phút{{/known}}. Đề thi thử sẽ chuyển sang cấu trúc mới khi bộ đề mới được ban hành.</p></div>{{/pending}}
+  {{#car}}<div class="alert alert--info gh-alert"><p>Từ 01/07/2026 <b>không còn thi mô phỏng tình huống giao thông</b> trên máy tính. Thi lý thuyết, rồi sa hình 11 bài liên hoàn và lái xe trên đường.</p></div>{{/car}}
 
-  <div class="gx-hero">
-    <div>
-      <div class="gx-rule">
-        <div><small>Đang áp dụng{{#r.now.untilDate}} đến {{r.now.untilDate}}{{/r.now.untilDate}}</small>{{#r.range}}<b>Đề {{count}} câu · {{minutes}} phút tùy hạng</b>
-          <ul><li>{{k.hangs.length}} hạng: {{k.hangList}}. Số câu, thời gian, điểm đạt từng hạng ở bảng bên dưới</li>{{/r.range}}{{^r.range}}<b>Đề {{r.now.count}} câu · {{r.now.minutes}} phút</b>
-          <ul><li>{{#r.now.passList}}Hạng {{h}}: đúng từ {{n}}/{{count}} câu. {{/r.now.passList}}</li>{{/r.range}}<li>Có 1 câu điểm liệt, sai là không đạt</li><li>Đề bốc ngẫu nhiên từ {{total}} câu dành cho hạng {{#r.range}}{{k.hangList}}{{/r.range}}{{^r.range}}{{k.short}}{{/r.range}} ({{k.lietCount}} câu điểm liệt)</li></ul></div>
-        {{#r.next}}<div><small>Áp dụng từ {{fromDate}}</small>{{#known}}<b>{{#r.nextHang}}Hạng {{r.nextHang}}: {{/r.nextHang}}Đề {{count}} câu · {{minutes}} phút</b>
-          <ul><li>Đúng từ {{passN}}/{{count}} câu, không quy định câu điểm liệt</li>{{#r.nextHang}}<li>Các hạng khác: web chưa có số liệu đã đối chiếu với văn bản, sẽ cập nhật</li>{{/r.nextHang}}</ul>{{/known}}{{^known}}<b>Theo quy định mới</b>
-          <ul><li>Trước ngày này vẫn thi theo đề {{r.now.count}} câu</li></ul>{{/known}}</div>{{/r.next}}
-      </div>
-      {{#r.pending}}<div class="alert alert--warning gx-pending"><p>Từ {{fromDate}} đề thi{{#known}} gồm {{count}} câu, {{minutes}} phút{{/known}}. Đề thi thử sẽ chuyển sang cấu trúc mới khi bộ đề mới được ban hành.</p></div>{{/r.pending}}
-      {{#k.car}}<div class="alert alert--info gx-pending"><p>Từ 01/07/2026 <b>không còn thi mô phỏng tình huống giao thông</b> trên máy tính. Hạng B thi lý thuyết, rồi sa hình 11 bài liên hoàn và lái xe trên đường.</p></div>{{/k.car}}
+  <div class="pg-grid">
+    <div class="gh-main">
+      <section aria-labelledby="gh-ch-h">
+        <h2 id="gh-ch-h">Học theo chương</h2>
+        <table class="dt gh-ch">
+          <thead><tr><th scope="col">Chương</th><th scope="col" class="is-num">Số câu</th><th scope="col" class="is-num">Đã làm</th><th scope="col" class="is-num">Đúng</th><th scope="col"><span class="visually-hidden">Học</span></th></tr></thead>
+          <tbody>{{#chapters}}<tr data-ids="{{ids}}"><th scope="row"><a href="{{href}}">{{label}}</a></th><td class="is-num">{{count}}</td><td class="is-num" data-r="done">–</td><td class="is-num" data-r="ok">–</td><td class="gh-go"><a href="{{href}}" data-r="go" aria-label="Học chương {{short}}">Bắt đầu</a></td></tr>{{/chapters}}</tbody>
+        </table>
+      </section>
+      <section aria-labelledby="gh-find-h">
+        <h2 id="gh-find-h">Tìm câu hỏi</h2>
+        <form class="gh-find" action="{{bank}}" method="get" role="search">
+          <label class="visually-hidden" for="gh-q">Tìm trong {{total}} câu</label>
+          <input class="gx-q" id="gh-q" name="q" type="search" placeholder="Tìm trong {{total}} câu: gõ chữ hoặc số câu" autocomplete="off" enterkeyhint="search">
+          <button class="btn btn--secondary" type="submit">Tìm</button>
+        </form>
+        <p class="pg-src">Hoặc <a href="{{bank}}">xem tất cả {{total}} câu</a> theo chương, có nút hiện đáp án.</p>
+      </section>
     </div>
-    <aside class="gx-start" aria-labelledby="gx-start-h">
-      <h2 id="gx-start-h">Thi thử như thi thật</h2>
-      {{#k.multi}}<div class="chips" data-group="hang">{{#k.hangs}}<button class="chip" type="button" data-v="{{h}}" aria-pressed="{{#on}}true{{/on}}{{^on}}false{{/on}}">Hạng {{h}}</button>{{/k.hangs}}</div>{{/k.multi}}
-      <p class="gx-small">{{^r.range}}Đề ngẫu nhiên đúng cấu trúc đề thật: {{r.structureText}}.{{/r.range}}{{#r.range}}Đề ngẫu nhiên đúng số câu, cấu trúc và đồng hồ của hạng bạn chọn.{{/r.range}}</p>
-      <a class="btn btn--primary btn--block" id="gx-go" data-base="{{k.base}}" href="{{k.base}}/thi-thu?hang={{k.first}}">Bắt đầu thi thử</a>
-      <p class="gx-small" id="gx-last" hidden></p>
+    <aside class="pg-aside gh-side" aria-label="Tiến độ và thi thử">
+      <section>
+        <h2>Tiến độ hạng {{h}}</h2>
+        <p class="gh-num"><b data-r="all-done">0</b> / {{total}} câu đã làm</p>
+        <div class="gh-bar"><i data-r="all-bar"></i></div>
+        <table class="dt gh-mini"><tbody>
+          <tr><th scope="row">Đúng</th><td class="is-num" data-r="all-ok">0</td></tr>
+          <tr><th scope="row">Sai</th><td class="is-num" data-r="all-bad">0</td></tr>
+          <tr><th scope="row">Chưa làm</th><td class="is-num" data-r="all-left">{{total}}</td></tr>
+        </tbody></table>
+        <p class="gh-note">Lưu trên máy này, không cần đăng ký.</p>
+        <p class="gh-note" id="gx-last" hidden></p>
+      </section>
+      <a class="btn btn--primary btn--block" href="{{k.base}}/thi-thu?hang={{h}}">Thi thử hạng {{h}}</a>
+      <section>
+        <h2>Ôn thêm</h2>
+        <ul class="pg-list">{{#extra}}<li><a href="{{href}}">{{label}}</a><small{{#wrong}} data-r="wrong"{{/wrong}}>{{sub}}</small></li>{{/extra}}{{#luatHub}}<li><a href="{{href}}">{{title}}</a><small>Giấy tờ, mức phạt khi không có bằng</small></li>{{/luatHub}}</ul>
+      </section>
+      <nav aria-labelledby="gh-other-h">
+        <h2 id="gh-other-h">Hạng khác</h2>
+        <p class="gh-hangs">{{#others}}<a href="{{href}}">{{h}}</a>{{/others}}</p>
+        {{#sameBank}}<p class="gh-note">Hạng {{sameBank}} dùng chung bộ {{total}} câu, khác số câu mỗi đề và điểm đạt.</p>{{/sameBank}}
+      </nav>
     </aside>
   </div>
-
-  <section class="gx-sec" aria-labelledby="gx-hang-h">
-    <h2 id="gx-hang-h">Đề thi lý thuyết các hạng bằng</h2>
-    <div class="gx-hangs">{{#allHangs}}<div class="table-wrap"><table class="table gx-hangs__t">
-      <caption><a href="{{href}}">{{label}}</a> <small>bộ {{bank}} câu</small></caption>
-      <thead><tr><th scope="col">Hạng</th><th scope="col" class="is-num">Số câu</th><th scope="col" class="is-num">Thời gian</th><th scope="col" class="is-num">Đạt từ</th><th scope="col"><span class="visually-hidden">Thi thử</span></th></tr></thead>
-      <tbody>{{#rows}}<tr><th scope="row">{{h}}</th><td class="is-num">{{count}}</td><td class="is-num">{{minutes}} phút</td><td class="is-num">{{pass}}/{{count}}</td><td><a href="{{href}}">Thi thử</a></td></tr>{{/rows}}</tbody>
-    </table></div>{{/allHangs}}</div>
-    <p class="gx-small">Mỗi đề có 1 câu điểm liệt, sai là không đạt. Theo Thông tư 12/2025/TT-BCA và Công văn 2262/CSGT-P5, áp dụng đến hết 28/02/2027.</p>
-  </section>
-
-  <section class="gx-sec" aria-labelledby="gx-ch-h">
-    <h2 id="gx-ch-h">Học theo chương</h2>
-    <div class="gx-ch">{{#chapters}}<a href="{{href}}" class="gx-ch__item" data-ids="{{ids}}"><b>{{label}}</b><small><span>{{count}} câu</span><span data-r="done"></span></small><span class="gx-bar"><i data-r="bar"></i></span></a>{{/chapters}}</div>
-  </section>
-
-  <section class="gx-sec" aria-labelledby="gx-more-h">
-    <h2 id="gx-more-h">Ôn tập và tra cứu</h2>
-    <div class="gx-ch gx-ch--more">{{#extra}}<a href="{{href}}" class="gx-ch__item"><b>{{label}}</b><small><span{{#wrong}} data-r="wrong"{{/wrong}}>{{sub}}</span></small></a>{{/extra}}</div>
-  </section>
-
-  {{#luatHub}}<p class="gx-sec rp--hub">Giấy tờ, mức phạt khi không có bằng, sang tên, khí thải: <a href="{{href}}">{{title}}</a></p>{{/luatHub}}
-
   {{> partials/gx-src}}
 </div>
 <script type="module" src="/js/gplx-hub.js"></script>

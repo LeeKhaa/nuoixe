@@ -33,7 +33,9 @@ export const routes = [
   // Thi bằng lái A1, A: tổng quan, thi thử, 6 chương học, 250 trang từng câu
   { path: gplx.LANDING, handler: gplx.chung },
   ...gplx.KINDS.flatMap((g) => [
-    { path: g.BASE, handler: g.hub },
+    // Trang ôn tập từng hạng: hạng đầu ở trang gốc; hạng khác dùng chung bộ câu nên không đưa lên Google
+    ...g.K.hangs.map((h, i) => ({ path: i ? `${g.BASE}/hang-${h.toLowerCase()}` : g.BASE, handler: () => g.hub(h), ...(i ? { noindex: true } : {}) })),
+    { path: `${g.BASE}/${g.bankIds().length}-cau`, handler: g.bank },
     { path: `${g.BASE}/thi-thu`, handler: g.thiThu },
     { path: `${g.BASE}/on-tap`, handler: () => g.onTap('sai'), noindex: true },
     { path: `${g.BASE}/luyen-sa-hinh`, handler: () => g.onTap('sa-hinh'), noindex: true },
