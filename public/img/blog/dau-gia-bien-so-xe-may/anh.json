@@ -1,0 +1,40 @@
+{
+  "hash": "c127038147c9",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:35211016",
+      "nguon": "pexels",
+      "moTa": "Black and white image showcasing a row of parked motorbikes against a wall.",
+      "credit": "Ảnh: Nguyen Duc Toan · Pexels",
+      "artist": "Nguyen Duc Toan",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/black-and-white-photo-of-parked-motorbikes-35211016/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:7241619",
+      "nguon": "pexels",
+      "moTa": "Crop unrecognizable distance employee surfing internet on netbook while working on project at desk in room",
+      "credit": "Ảnh: Eren Li · Pexels",
+      "artist": "Eren Li",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/crop-remote-worker-typing-on-laptop-in-house-7241619/"
+    }
+  ]
+}
