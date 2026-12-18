@@ -10,9 +10,8 @@ cars: [vision, lead-125, air-blade-125, vario-160, janus-125]
 anh:
   - pexels: "25533404"
     alt: "Người đàn ông dừng xe tay ga màu đỏ bên đường"
-  - tim: "Honda Lead"
-    nguon: commons
-    alt: "Xe tay ga Honda Lead 125 đời 2021 màu đen yên nâu"
+  - pexels: "33267420"
+    alt: "Dãy xe tay ga nhiều màu bày ngoài trời"
   - pixabay: "6950344"
     alt: "Dòng xe tay ga chạy trên phố Nha Trang"
   - pexels: "30726385"
@@ -53,7 +52,7 @@ Trong nhóm xe ga tầm trung phục vụ gia đình hoặc nam giới, [{{air-b
 
 Với những ai chuộng động cơ mạnh mẽ hơn như [{{vario-160.ten}}](/xe/vario-160), mức tiêu thụ nhiên liệu công bố là {{vario-160.l100}} lít/100 km, vẫn ở mức hợp lý với một xe dung tích lớn hơn chạy trong phố.
 
-![Xe tay ga Honda Lead 125 đời 2021 màu đen yên nâu](anh-2)
+![Dãy xe tay ga nhiều màu bày ngoài trời](anh-2)
 
 ## Tiền xăng hàng tháng chênh lệch thế nào theo nhu cầu đi lại?
 

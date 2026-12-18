@@ -13,8 +13,8 @@ anh:
     chu_thich: "Xe máy trước một cửa hàng Honda ở Hà Nội"
   - commons: "File:Hanoi street scene- motorbikes (22522817795).jpg"
     alt: "Người đi xe tay ga chờ đèn đỏ ở Hà Nội"
-  - tim: "Hanoi motorbike shop"
-    alt: "Người mua và người bán trao đổi bên dãy xe máy"
+  - pexels: "31868582"
+    alt: "Hai người đi xe tay ga qua khu chợ phố cổ"
   - pexels: "27349707"
     alt: "Cảnh sát giao thông làm nhiệm vụ giữa dòng xe máy"
 summary: "Mua xe máy cũ có nên sang tên không, hay để nguyên tên chủ cũ cho đỡ thủ tục? Nhiều người chọn cách sau cho tới khi bị phạt hoặc dính rắc rối từ chiếc xe. Tiền sang tên thật ra rẻ hơn bạn tưởng, xem bảng phí từng mẫu xe và các rủi ro ngay dưới đây."
@@ -94,7 +94,7 @@ Ngoài tiền phạt, để xe đứng tên người khác kéo theo nhiều phi
 - **Rủi ro pháp lý**: xe gây tai nạn hoặc liên quan vụ việc, cơ quan chức năng sẽ xác minh người đứng tên trước. Người bán có thể bị liên lụy, người mua khó chứng minh xe là của mình nếu giấy mua bán viết tay không rõ ràng.
 - **Bảo hiểm và giấy tờ**: mua bảo hiểm, đổi giấy đăng ký khi mất đều cần thông tin chủ xe khớp với giấy tờ.
 
-![Người mua và người bán trao đổi bên dãy xe máy](anh-3)
+![Hai người đi xe tay ga qua khu chợ phố cổ](anh-3)
 
 ## Mua xe cũ chỉ có giấy viết tay thì làm sao?
 

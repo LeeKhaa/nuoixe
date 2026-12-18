@@ -8,14 +8,14 @@ category: kien-thuc
 cum: thi-bang-lai
 tool: /le-phi-thi-bang-lai
 anh:
-  - tim: "Giấy phép lái xe Việt Nam"
-    alt: "Người lái xe máy tập qua bãi có cọc và lốp xe"
+  - pexels: "34022740"
+    alt: "Học sinh cười đùa bên dãy xe máy trước cổng trường"
   - pixabay: "5906819"
     alt: "Bác sĩ lấy máu xét nghiệm cho thanh niên đi khám"
   - pixabay: "3044456"
     alt: "Máy tính bỏ túi đặt trên các tờ tiền đồng"
-  - tim: "Trung tâm sát hạch"
-    alt: "Thí sinh chạy xe máy trên sân sát hạch"
+  - pexels: "13470202"
+    alt: "Dòng người đi xe máy qua cầu Trường Tiền, Huế"
 summary: "Thi bằng lái A1 bao nhiêu tiền không chỉ là lệ phí nhà nước thu. Học phí, khám sức khỏe và tiền thi lại nếu trượt mới làm tổng tiền chênh nhau nhiều. Xem từng khoản, khoản nào bắt buộc, khoản nào bớt được, trước khi đóng tiền cho trung tâm."
 faq:
   - q: "Thi bằng lái A1 năm 2026 phí sát hạch bao nhiêu?"
@@ -81,7 +81,7 @@ Muốn tiết kiệm, hỏi trước giá ở bệnh viện công cấp quận, 
 
 Phí sát hạch tính **theo lần thi**, nên trượt phần nào thì thi lại phần đó và nộp phí phần đó. Từ 1/7/2026, Thông tư 108/2026/TT-BCA (thay Thông tư 12/2025/TT-BCA) quy định thí sinh A1 thi lần lượt lý thuyết, bài 1, bài 2, và **không đạt phần trước thì không được thi phần sau**; kết quả lý thuyết đã đạt được **bảo lưu {{sl.gplx-bao-luu}}**.
 
-![Thí sinh chạy xe máy trên sân sát hạch](anh-4)
+![Dòng người đi xe máy qua cầu Trường Tiền, Huế](anh-4)
 
 | Tình huống | Phải nộp thêm |
 |---|---|

@@ -12,8 +12,8 @@ anh:
     alt: "Xe tay ga trưng bày trước cửa hàng Honda ở Hà Nội"
   - pixabay: "4915275"
     alt: "Tờ lịch bloc ngày Chủ nhật treo trên tường"
-  - tim: "Vietnamese family"
-    alt: "Hai vợ chồng xem hóa đơn và bấm máy tính"
+  - pexels: "36249211"
+    alt: "Gia đình đứng trước cửa nhà ngày Tết"
   - pexels: "41186293"
     alt: "Cụ bà đội nón lá ngồi đếm tiền ở chợ"
 summary: "Trả góp xe máy 12 tháng hay 24 tháng? Kỳ hạn dài làm tiền góp nhẹ đi trông thấy, nhưng ít ai cộng thử tổng tiền lãi phải trả thêm. Xem bảng so sánh 12, 24 và 36 tháng tính sẵn, cùng cách chọn kỳ hạn hợp với thu nhập của bạn."
@@ -83,7 +83,7 @@ Xe càng rẻ thì tiền góp 12 tháng càng thấp và khoản lãi chênh gi
 
 Chưa gồm gửi xe, nhớt và bảo dưỡng. Các khoản đó xem trong bài [chi phí nuôi xe máy 1 tháng](/blog/chi-phi-nuoi-xe-may-1-thang).
 
-![Hai vợ chồng xem hóa đơn và bấm máy tính](anh-3)
+![Gia đình đứng trước cửa nhà ngày Tết](anh-3)
 
 **Chọn 12 tháng khi:**
 

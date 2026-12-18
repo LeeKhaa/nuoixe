@@ -22,8 +22,8 @@ anh:
     alt: "Xấp tiền polymer Việt Nam đồng xếp hình quạt"
   - pexels: "8089862"
     alt: "Tay cầm tờ tiền 200.000 đồng Việt Nam"
-  - tim: "Vietnamese signing document"
-    alt: "Người đọc giấy tờ vay, bên cạnh máy tính"
+  - pexels: "32834464"
+    alt: "Người đàn ông ký giấy tờ vay tiền bên bàn"
   - pexels: "28319203"
     alt: "Tòa nhà ngân hàng Vietcombank bên đường phố"
 ---
@@ -104,7 +104,7 @@ Tới tháng cuối, bạn chỉ còn nợ một phần nhỏ nhưng vẫn trả
 - Để ý cách nói: "lãi tính trên số tiền vay" hay "lãi cố định mỗi tháng" thường là lãi phẳng. "Lãi tính trên dư nợ còn lại" là lãi giảm dần.
 - Hỏi thẳng lãi suất quy ra theo năm và tính trên dư nợ còn lại; con số này giúp so các gói dễ hơn.
 
-![Người đọc giấy tờ vay, bên cạnh máy tính](anh-3)
+![Người đàn ông ký giấy tờ vay tiền bên bàn](anh-3)
 
 ## Kỳ hạn dài hơn thì trả lãi nhiều hơn
 
