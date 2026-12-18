@@ -3,7 +3,7 @@
 import { parse as parseYaml } from 'yaml';
 import { numbers, fill } from './blog.numbers.js';
 import { validate, slugify, TOOLS } from './blog.model.js';
-import { checkPost as rulesCheckPost, checkAlt } from './blog.rules.js';
+import { checkPost as rulesCheckPost, checkAlt, checkImageLayout } from './blog.rules.js';
 import * as xe from './xe.model.js';
 import * as cum from './cum.model.js';
 
@@ -22,20 +22,29 @@ export function imageSourceErrors(a, n) {
   if (k === 'ai' && v.length < 20) return [`ảnh ${n}: ai: cần lời tả cảnh cụ thể (tiếng Anh, ≥ 20 ký tự)`];
   return [];
 }
-// Ảnh minh hoạ: bài mới phải có ít nhất 1 ảnh (ảnh đầu bài), mỗi ảnh có nguồn và mô tả (alt)
-export const IMG = { min: 1, max: 4, alt: [15, 125] };
+// Ảnh (chủ web 18/12): ảnh 1 = thumbnail đúng từ khóa, không hiện trong bài; trong thân bài 2–3 ảnh, mỗi ảnh
+// chèn đúng 1 lần bằng ![mô tả](anh-N) trong một mục ## cần minh họa, mỗi mục ## tối đa 1 ảnh, không trùng thumbnail.
+// Bài tải ảnh tay ở /admin không bắt đủ số.
+export const IMG = { min: 3, max: 4, alt: [15, 125] };
 export function checkImages(front, body) {
   const e = [];
   const anh = Array.isArray(front.anh) ? front.anh : [];
-  if (anh.length < IMG.min) e.push(`cần ít nhất ${IMG.min} ảnh minh hoạ trong phần đầu (anh:), ảnh 1 là ảnh đầu bài`);
-  if (anh.length > IMG.max) e.push(`tối đa ${IMG.max} ảnh`);
+  const own = anh.some((a) => a?.tai_len);
+  if (!own && anh.length < IMG.min) e.push(`cần ${IMG.min}–${IMG.max} ảnh trong phần đầu (anh:): ảnh 1 là thumbnail, thêm 2–3 ảnh, mỗi ảnh trong một mục ## cần minh họa (đang có ${anh.length})`);
+  if (anh.length > IMG.max) e.push(`tối đa ${IMG.max} ảnh (1 thumbnail + ${IMG.max - 1} ảnh trong bài)`);
   anh.forEach((a, i) => {
     if (a?.tai_len) { if (!/^tai-[a-z0-9]+\.jpg$/.test(String(a.tai_len))) e.push(`ảnh ${i + 1}: tai_len phải là tên tệp tải lên từ trang quản trị (tai-….jpg)`); }
     else e.push(...imageSourceErrors(a, i + 1));
     const alt = String(a?.alt || '');
     if (alt.length < IMG.alt[0] || alt.length > IMG.alt[1]) e.push(`ảnh ${i + 1}: alt dài ${alt.length} ký tự, cần ${IMG.alt[0]}–${IMG.alt[1]} (tả đúng nội dung ảnh, tiếng Việt)`);
   });
-  for (const [, n] of body.matchAll(/^!\[[^\]]*\]\(anh-(\d+)\)/gm)) if (!anh[Number(n) - 1]) e.push(`![…](anh-${n}) không có ảnh ${n} trong phần đầu`);
+  const placed = [...body.matchAll(/^!\[[^\]]*\]\(anh-(\d+)\)/gm)].map((x) => Number(x[1]));
+  for (const n of placed) if (!anh[n - 1]) e.push(`![…](anh-${n}) không có ảnh ${n} trong phần đầu`);
+  if (!own) for (let n = 2; n <= anh.length; n++) {
+    const k = placed.filter((x) => x === n).length;
+    if (k !== 1) e.push(`ảnh ${n} cần chèn đúng 1 lần trong bài bằng dòng ![mô tả](anh-${n}) (đang ${k} lần)`);
+  }
+  e.push(...checkImageLayout(body));
   if (/!\[[^\]]*\]\((?!anh-\d+\))/.test(body)) e.push('chỉ chèn ảnh bằng dòng riêng ![mô tả](anh-N), không dùng link ảnh ngoài');
   return e;
 }
@@ -48,7 +57,7 @@ const fold = (s) => String(s || '').normalize('NFC').toLowerCase();
 const words = (s) => slugify(String(s || '')).split('-').filter(Boolean);
 const toNum = (t) => Number(t.replace(/\.(?=\d{3}\b)/g, '').replace(',', '.'));
 
-export const LIMITS = { title: [30, 60], description: [140, 155], words: [1000, 2000], blogLinks: 2, placeholders: 3, faq: 2, h2: 3 };
+export const LIMITS = { title: [30, 60], description: [140, 155], sapo: [140, 320], words: [1000, 2000], blogLinks: 2, placeholders: 3, faq: 2, h2: 3 };
 
 // paths: tập đường dẫn route thật của web (kiem-bai.js truyền vào); có thì link tới mọi trang con có thật (vd /thi-bang-lai-xe-may/bien-bao) đều hợp lệ
 export function checkDraft(raw, { keyword = '', existing = [], nums = numbers(), images = true, paths = null } = {}) {
@@ -87,7 +96,15 @@ export function checkDraft(raw, { keyword = '', existing = [], nums = numbers(),
   if (n < LIMITS.words[0] || n > LIMITS.words[1]) e.push(`bài dài ${n} chữ, cần ${LIMITS.words[0]}–${LIMITS.words[1]}`);
   const faq = Array.isArray(front.faq) ? front.faq : [];
   if (faq.length < LIMITS.faq || faq.some((f) => !f?.q || !f?.a)) e.push(`faq cần ít nhất ${LIMITS.faq} câu, mỗi câu có q và a`);
-  if (!front.summary) e.push('thiếu summary (tóm tắt 1–2 câu)');
+  // Sapo (summary): dẫn dắt + lời mời đọc, chưa trả lời thẳng; không in đậm, không ô số (số để dành cho thân bài)
+  const sapo = String(front.summary || '').trim();
+  if (!sapo) e.push('thiếu summary (sapo 2–3 câu: nêu điều người đọc băn khoăn, kết bằng lời mời đọc tiếp)');
+  else {
+    if (sapo.length < LIMITS.sapo[0] || sapo.length > LIMITS.sapo[1]) e.push(`sapo (summary) dài ${sapo.length} ký tự, cần ${LIMITS.sapo[0]}–${LIMITS.sapo[1]}`);
+    let rawSapo = '';
+    try { rawSapo = String(parseYaml(m[1])?.summary || ''); } catch { /* lỗi YAML đã báo ở trên */ }
+    if (/\{\{|\*\*/.test(rawSapo)) e.push('sapo không chứa ô số {{…}} hay chữ in đậm: sapo dẫn dắt, chưa đưa đáp án; số để trong thân bài');
+  }
 
   // Số: phải lấy từ ô {{khóa}}
   const bodyKeys = keys.filter((k) => bodyRaw.includes(k));

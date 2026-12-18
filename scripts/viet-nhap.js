@@ -81,7 +81,7 @@ description: "…"   (${LIMITS.description[0]}–${LIMITS.description[1]} ký t�
 category: ${topic.chuyen_muc}
 tool: ${topic.cong_cu}
 cars: [${cars.join(', ')}]
-summary: "…"   (1–2 câu trả lời thẳng câu hỏi chính, có ô số)
+summary: "…"   (sapo 2–3 câu: nêu điều người đọc băn khoăn, chưa nói đáp án, không ô số, kết bằng lời mời đọc tiếp)
 faq:
   - q: "…"
     a: "…"

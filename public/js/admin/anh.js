@@ -39,7 +39,7 @@ export async function prepare(file, pos = 'center') {
 // Hộp tải ảnh lên. onDone(result) khi đã ghi xong.
 export function uploadDialog({ slug, sha, n, onDone }) {
   const d = openDialog(`
-    <div class="ad-dlg__head"><h2>Tải ảnh lên · ảnh ${n + 1}${n === 0 ? ' (ảnh đầu bài)' : ''}</h2><button class="ad-x" type="button" data-close aria-label="Đóng">×</button></div>
+    <div class="ad-dlg__head"><h2>Tải ảnh lên · ảnh ${n + 1}${n === 0 ? ' (thumbnail)' : ''}</h2><button class="ad-x" type="button" data-close aria-label="Đóng">×</button></div>
     <p class="ad-muted">Ảnh tự cắt khung 3:2, thu về rộng 1200px và làm bản nhẹ cho điện thoại. Chỉ dùng ảnh tự chụp hoặc ảnh được phép dùng lại.</p>
     <div class="ad-up">
       <div class="ad-up__pic">

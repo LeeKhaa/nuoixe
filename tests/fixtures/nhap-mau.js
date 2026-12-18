@@ -4,6 +4,8 @@ const body = (extra = '') => `Vision hay Lead là câu hỏi của nhiều ngư�
 
 ## Giá mua
 
+![Honda Vision màu trắng trong cửa hàng xe](anh-2)
+
 {{vision.ten}} có giá đề xuất từ {{vision.gia}}, {{lead-125.ten}} từ {{lead-125.gia}}. ${para}
 
 ${Array(4).fill(para).join('\n\n')}
@@ -16,7 +18,7 @@ ${Array(4).fill(para).join('\n\n')} Tính với xe của bạn ở [công cụ c
 
 ${Array(2).fill(para).join('\n\n')}
 
-![Honda Vision màu đỏ năm 2021](anh-1)
+![Honda Lead màu đỏ dựng bên lề đường](anh-3)
 
 Trả trước 30%, 12 tháng, lãi giảm dần 1,5%/tháng: {{vision.gop12}} mỗi tháng. Xem [trang Lead](/xe/lead-125) và [cách chọn xe máy](/chon-xe-may).${extra}
 
@@ -34,7 +36,11 @@ cars: [vision, lead-125]
 anh:
   - commons: "File:Honda Vision 2021 red.jpg"
     alt: "Honda Vision màu đỏ đỗ bên lề đường phố"
-summary: "Vision rẻ hơn: từ {{vision.gia}}, tiền xăng khoảng {{vision.xang30}} mỗi tháng khi đi 30 km/ngày."
+  - commons: "File:Honda Vision white.jpg"
+    alt: "Honda Vision màu trắng trong cửa hàng xe"
+  - commons: "File:Honda Lead red.jpg"
+    alt: "Honda Lead màu đỏ dựng bên lề đường"
+summary: "Chênh nhau vài bước giá, nhưng chọn sai xe là mỗi tháng đều trả thêm tiền xăng, tiền góp mà không hay. Bảng dưới tính sẵn theo quãng đường đi làm thật, đọc hết rồi hãy xuống tiền."
 faq:
   - q: "Vision hay Lead tốn xăng hơn?"
     a: "Lead tốn hơn: khoảng {{lead-125.xang30}} so với {{vision.xang30}} mỗi tháng khi đi 30 km/ngày."

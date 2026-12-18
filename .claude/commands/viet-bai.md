@@ -51,12 +51,16 @@ Báo ngắn cho người dùng: từ khóa chính, ý định tìm kiếm, dàn 
 **Phần đầu (frontmatter)**
 - `title`: 30–60 ký tự, chứa nguyên từ khóa chính, đặt từ khóa ở đầu nếu tự nhiên. Có lợi ích hoặc con số cụ thể khi được ("bao nhiêu", "nên chọn", "cách tính").
 - `description`: 140–155 ký tự **sau khi điền số**, chứa từ khóa, nói rõ người đọc nhận được gì.
-- `summary`: 1–2 câu trả lời thẳng câu hỏi chính, có ô số (đây là khung "Trả lời ngắn", Google hay lấy làm đoạn trích).
+- `summary` = **sapo** (đoạn in đậm dưới tiêu đề, chủ web 18/12): 2–3 câu, 140–320 ký tự. **Không trả lời thẳng**, không ô số, không in đậm. Chạm đúng điều người đọc đang băn khoăn (tình huống, nỗi lo, cái giá của việc làm sai), hé lộ thứ bài sẽ cho họ mà nơi khác không có, rồi **kết bằng một lời mời đọc tiếp đủ hấp dẫn** (CTA). Không giật tít, không hứa điều bài không có.
+  - Ví dụ (thay nhớt): "Thay nhớt sớm thì tốn tiền, thay muộn thì máy mòn mà không hay. Mốc đúng cho xe của bạn đã nằm sẵn trong sách của hãng, chỉ là ít ai mở ra đọc. Xem ngay bảng mốc theo từng dòng xe và ba dấu hiệu báo bạn nên thay sớm hơn."
+  - Sai: "Xe Honda thay nhớt lần đầu ở 1.000 km, sau đó mỗi 4.000 km." (trả lời thẳng, đó là việc của mục `##` đầu tiên).
 - `faq`: 3–5 câu người dùng thật sự hỏi (lấy từ bước 1), mỗi câu trả lời 1–3 câu, không lặp lại thân bài.
 
 **Thân bài** (1.000–2.000 chữ, viết đủ ý thì dừng, không độn chữ)
-- Đoạn mở đầu 2–3 câu: chứa nguyên từ khóa chính và **trả lời ngay**. Không chào hỏi, không "Trong bài viết này…".
+- Đoạn mở đầu (trước mục `##` đầu tiên) 2–4 câu: chứa nguyên từ khóa chính, **dẫn vào vấn đề, chưa đưa đáp án**: vì sao câu hỏi này quan trọng, hay nhầm ở đâu, bài dựa trên nguồn nào. Không chào hỏi, không "Trong bài viết này…".
+- **Mục `##` đầu tiên** là câu hỏi chính (chứa từ khóa) và **câu đầu tiên ngay dưới nó trả lời thẳng**, in đậm kết luận/con số (đây là chỗ Google và trợ lý AI lấy đoạn trích).
 - Ít nhất 3 mục `##`, có thể thêm `###`. Tiêu đề mục là câu người đọc hay hỏi hoặc chứa từ khóa phụ. Không dùng `#`.
+- **Insight**: mỗi bài có ít nhất 1 điều người đọc khó tự biết (bảng tính theo xe, so sánh cụ thể, chỗ hay hiểu sai, bẫy chi phí, mẹo từ văn bản gốc), viết thành mục riêng hoặc khối in đậm, có nguồn.
 - Ít nhất 1 bảng so sánh bằng ô số khi có từ 2 xe hoặc 2 phương án trở lên.
 - Câu ngắn, đoạn 2–4 câu, in đậm con số hoặc kết luận chính. Dùng danh sách khi liệt kê.
 - **Link nội bộ:** ít nhất 1 link tới công cụ (`/chi-phi-nuoi-xe` hoặc `/tra-gop-xe-may`) đặt ở chỗ người đọc muốn tự tính; link trang xe dạng `/xe/<slug>` khi nhắc tới xe; 1–2 link bài liên quan `/blog/<slug>` nếu có. Chữ trên link mô tả nội dung đích (không viết "bấm vào đây"). **Không link ra ngoài.**
@@ -94,7 +98,10 @@ faq:
 
 Không ghi `reviewed`. Chỉ người dùng duyệt mới được thêm.
 
-**Ảnh minh hoạ (bắt buộc):** thêm danh sách `anh:` (1–3 ảnh sát nội dung: ưu tiên ảnh chụp Pexels/Pixabay qua `tim:`, rồi ảnh báo chí của hãng `url:`, Commons `commons:`, cuối cùng ảnh AI `ai:`) và chèn ảnh trong bài bằng `![mô tả](anh-N)`, làm đúng mục "7a. Bài viết (ảnh + tự merge)" trong `.claude/commands/dang-bai.md`. Workflow "Ảnh bài viết" tự tải ảnh khi đẩy nhánh `nhap/<slug>`. **Alt ảnh** (cả `alt:` và `![mô tả]`) chỉ mô tả nội dung ảnh, ngắn khoảng 50 ký tự (tối đa 60), **không chứa nguồn, tác giả, giấy phép hay link ảnh**; nguồn ảnh tự hiện ở dòng "Nguồn ảnh" cuối bài.
+**Ảnh (bắt buộc, chủ web 18/12):** danh sách `anh:` làm đúng mục "7a. Bài viết (ảnh + tự merge)" trong `.claude/commands/dang-bai.md`:
+- **Ảnh 1 = thumbnail**: 1 ảnh đúng từ khóa/chủ đề bài. Chỉ hiện ở danh sách blog, bài liên quan và ảnh chia sẻ link; **không hiện trong trang bài, không chèn `![…](anh-1)`**.
+- **Ảnh trong bài: 2–3, tối đa 3** (`anh-2`, `anh-3`, `anh-4`), khác ảnh thumbnail, **chỉ nằm trong nội dung mục `##`** (không đặt trước mục `##` đầu tiên). **Mỗi mục `##` tối đa 1 ảnh**; mục nào cần hình để hiểu (thao tác, bộ phận xe, biển báo, giấy tờ, cảnh giao thông) thì chèn ảnh, đặt ngay dưới đoạn nó minh họa. Bài nhiều mục cần hình hơn 3 thì chọn 3 mục cần hình nhất.
+- Nguồn: ưu tiên ảnh chụp Pexels/Pixabay qua `tim:`, rồi ảnh báo chí của hãng `url:`, Commons `commons:`, cuối cùng ảnh AI `ai:`. Workflow "Ảnh bài viết" tự tải ảnh khi đẩy nhánh `nhap/<slug>`. **Alt ảnh** (cả `alt:` và `![mô tả]`) chỉ mô tả nội dung ảnh, ngắn khoảng 50 ký tự (tối đa 60), **không chứa nguồn, tác giả, giấy phép hay link ảnh**, **không mở đầu bằng "Ảnh minh họa"** (tả thẳng: "Thợ thay nhớt xe tay ga trên bàn nâng"); nguồn ảnh tự hiện ở dòng "Nguồn ảnh" cuối bài. `chu_thich` cũng không mở đầu bằng "Ảnh minh họa:".
 
 # Bước 5. Tự kiểm và sửa
 

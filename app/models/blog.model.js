@@ -66,6 +66,7 @@ function parse() {
       ...front,
       slug,
       images,
+      // Ảnh 1 = thumbnail: danh sách blog, bài liên quan, ảnh chia sẻ link; không hiện trong trang bài
       hero: images[0] || null,
       cover: manifest?.cover ? `${imageDir(slug)}/${manifest.cover}` : null,
       imagesMissing: Array.isArray(front.anh) && front.anh.length > 0 && !manifest,
@@ -77,7 +78,7 @@ function parse() {
       faq: front.faq || [],
       cars: front.cars || [],
       // Các ô {{khóa}} bài dùng: để liệt kê nguồn số liệu ở đầu bài
-      html, toc,
+      html, toc, body,
     };
   });
   parsed = posts.sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title, 'vi'));

@@ -52,8 +52,6 @@ Ngày bắt đầu không có nghĩa mọi xe phải kiểm ngay hôm đó. Đi�
 
 Muốn biết xe của mình phải kiểm từ ngày nào và phải đạt mức nào, nhập nơi đăng ký và năm sản xuất ở [công cụ tra lịch kiểm định khí thải xe máy](/kiem-dinh-khi-thai).
 
-![Vòng xoay Nguyễn Huệ – Lê Lợi ở TP.HCM có xe máy và taxi](anh-1)
-
 ## Bao lâu phải kiểm định khí thải một lần?
 
 Chu kỳ nằm ở Phụ lục V Thông tư 30/2026/TT-BXD của Bộ Xây dựng (ký 15/06/2026, hiệu lực 01/07/2026), tính theo thời gian từ năm sản xuất:

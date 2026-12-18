@@ -32,8 +32,6 @@ Thi bằng lái A1 hay A phụ thuộc vào xe bạn sẽ đi. **Bằng A1 lái 
 
 Người đã có bằng A1 cấp trước năm 2025 thì khác: bằng cũ **vẫn lái được xe dưới {{sl.gplx-a1-cu-cc}}**, không bắt buộc đổi. Bài này so sánh hai hạng, liệt kê xe phổ biến cần bằng nào và gợi ý nên thi hạng nào. Toàn bộ quy trình học, thi, lệ phí và bộ đề có ở trang [thi bằng lái xe máy](/thi-bang-lai-xe-may).
 
-![Dãy xe máy đỗ dọc phố ở Hà Nội](anh-1)
-
 ## Bằng A1 và bằng A khác nhau thế nào?
 
 Luật Trật tự, an toàn giao thông đường bộ 2024 bỏ hạng A2 cũ và chia xe mô tô hai bánh thành hai hạng theo dung tích xi-lanh hoặc công suất động cơ điện. Theo cổng thông tin tỉnh Hà Tĩnh tóm tắt luật, hạng A1 dành cho xe đến 125 cc hoặc động cơ điện đến 11 kW; hạng A dành cho xe trên mức đó **và lái được cả xe hạng A1**.

@@ -31,8 +31,6 @@ faq:
 
 Bài dưới đây gom dung tích bình của hơn 30 mẫu xe Honda, Yamaha đang có trên site, kèm tiền đổ đầy, số km mỗi lít, và lượng xăng còn lại khi đồng hồ báo vạch E theo sách hướng dẫn của hãng.
 
-![Người cầm vòi bơm đổ xăng vào bình xe tay ga](anh-1)
-
 ## Cách đọc bảng dung tích bình xăng
 
 - **Dung tích bình**: lấy từ trang sản phẩm của Honda Việt Nam và Yamaha Việt Nam, tra ngày {{ngay-du-lieu}}.

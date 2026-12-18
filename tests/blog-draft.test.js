@@ -29,8 +29,14 @@ test('bắt số AI tự viết, khóa lạ, link ngoài, thiếu từ khóa, tr
   has(checkDraft(draft().replace(' và [cách chọn xe máy](/chon-xe-may)', ''), { keyword: 'vision hay lead', existing, nums }), 'link nội bộ tới bài blog');
   has(checkDraft(draft({ extra: '\n\n' + Array(60).fill('Câu thêm cho dài bài.').join(' ').repeat(10) }), { keyword: 'vision hay lead', existing, nums }), 'cần 1000–2000');
   has(checkDraft('không có phần đầu', { nums }), 'YAML');
-  const noImg = draft().replace(/^anh:\n(  .*\n)+/m, '').replace(/^!\[.*\]\(anh-1\)\n/m, '');
-  has(checkDraft(noImg, { keyword: 'vision hay lead', existing, nums }), 'ảnh minh hoạ');
+  const noImg = draft().replace(/^anh:\n(  .*\n)+/m, '').replace(/^!\[.*\]\(anh-\d\)\n/gm, '');
+  has(checkDraft(noImg, { keyword: 'vision hay lead', existing, nums }), 'thumbnail');
+  // Bố cục ảnh (chủ web 18/12): thumbnail không vào bài, ảnh chỉ trong mục ##, mỗi mục 1 ảnh, alt không "Ảnh minh họa"
+  has(checkDraft(draft().replace('(anh-3)', '(anh-1)'), { keyword: 'vision hay lead', existing, nums }), 'thumbnail');
+  has(checkDraft(draft().replace('## Giá mua\n\n![Honda Vision màu trắng trong cửa hàng xe](anh-2)\n', '![Honda Vision màu trắng trong cửa hàng xe](anh-2)\n\n## Giá mua\n'), { keyword: 'vision hay lead', existing, nums }), 'trước mục ##');
+  has(checkDraft(draft({ extra: '\n\n![Honda Vision màu trắng trong cửa hàng xe](anh-2)' }), { keyword: 'vision hay lead', existing, nums }), 'tối đa 1 ảnh');
+  has(checkDraft(draft().replace('alt: "Honda Vision màu đỏ đỗ bên lề đường phố"', 'alt: "Ảnh minh họa Honda Vision màu đỏ"'), { keyword: 'vision hay lead', existing, nums }), 'Ảnh minh họa');
+  has(checkDraft(draft().replace(/^summary: .*$/m, 'summary: "Vision rẻ hơn: từ {{vision.gia}}, tiền xăng khoảng {{vision.xang30}} mỗi tháng khi đi 30 km mỗi ngày, Lead rộng cốp hơn và êm hơn."'), { keyword: 'vision hay lead', existing, nums }), 'sapo');
   has(checkDraft(draft({ extra: '\n\n![ảnh lạ](anh-3)' }), { keyword: 'vision hay lead', existing, nums }), 'anh-3');
   has(checkDraft(draft({ extra: ' ![x](https://a.com/b.jpg)' }), { keyword: 'vision hay lead', existing, nums }), 'link ảnh ngoài');
   has(checkDraft(draft().replace('alt: "Honda Vision màu đỏ đỗ bên lề đường phố"', 'alt: "xe"'), { keyword: 'vision hay lead', existing, nums }), 'alt dài');

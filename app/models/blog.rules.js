@@ -178,13 +178,31 @@ export function validate(front, file = '', { cums = null } = {}) {
 export const POST_LIMITS = { title: [20, 70], description: [80, 170] };
 // Alt ảnh: chỉ mô tả nội dung ảnh, ngắn (khoảng 50 ký tự). Nguồn, tác giả, giấy phép, link ảnh hiện ở dòng "Nguồn ảnh" cuối bài, không ở alt.
 export const ALT_MAX = 60;
+const ALT_MINH_HOA = /^ảnh minh h(?:ọa|oạ)/i;
 const ALT_NGUON = /https?:|www\.|wikimedia|commons|nguồn|tác giả|giấy phép|\bcc[ -]?by|\bcc0\b|public domain|ảnh:|photo|©/i;
 export function checkAlt(alt) {
   const a = String(alt || '').trim();
   if (!a) return 'Ảnh thiếu alt: viết 1 câu ngắn mô tả nội dung ảnh.';
   if (ALT_NGUON.test(a)) return `Alt "${a}" chứa nguồn/link ảnh. Alt chỉ mô tả nội dung ảnh; nguồn ảnh tự hiện ở dòng "Nguồn ảnh" cuối bài.`;
+  if (ALT_MINH_HOA.test(a)) return `Alt "${a}" mở đầu bằng "Ảnh minh họa". Bỏ chữ đó, tả thẳng cái có trong ảnh.`;
   if (a.length > ALT_MAX) return `Alt "${a}" dài ${a.length} ký tự, cần ≤ ${ALT_MAX} (khoảng 50 ký tự là vừa).`;
   return null;
+}
+// Bố cục ảnh (chủ web 18/12): ảnh 1 chỉ làm thumbnail (danh sách blog, ảnh chia sẻ link), không hiện trong bài;
+// ảnh trong bài (anh-2, anh-3…) chỉ nằm trong mục ##, không đứng trước mục ## đầu tiên, mỗi mục ## tối đa 1 ảnh. md = thân bài Markdown.
+export function checkImageLayout(md) {
+  const e = [];
+  const text = String(md).replace(/```[\s\S]*?```/g, '');
+  const firstH2 = text.search(/^## /m);
+  for (const m of text.matchAll(/^!\[[^\]]*\]\(anh-(\d+)\)/gm)) {
+    if (m[1] === '1') e.push('Ảnh 1 là thumbnail, không chèn vào bài: dùng ảnh khác (anh-2, anh-3…) trong thân bài.');
+    else if (firstH2 < 0 || m.index < firstH2) e.push(`Ảnh anh-${m[1]} đứng trước mục ## đầu tiên: ảnh chỉ đặt trong nội dung các mục ##.`);
+  }
+  for (const part of text.split(/^## /m).slice(1)) {
+    const n = (part.match(/^!\[[^\]]*\]\(anh-\d+\)/gm) || []).length;
+    if (n > 1) e.push(`Mục "## ${part.split('\n')[0]}" có ${n} ảnh: mỗi mục ## tối đa 1 ảnh, ảnh kia chuyển sang mục khác cần minh họa.`);
+  }
+  return [...new Set(e)];
 }
 export function checkPost(post, { paths, carSlugs }) {
   const e = [];
@@ -195,7 +213,8 @@ export function checkPost(post, { paths, carSlugs }) {
   else if (desc.length < dMin || desc.length > dMax) e.push(`Mô tả dài ${desc.length} ký tự, cần từ ${dMin} đến ${dMax} ký tự.`);
   if (/<h1[ >]/.test(post.html)) e.push('Trong bài không dùng tiêu đề cấp 1 (#). Dùng ## cho mục lớn, ### cho mục nhỏ.');
   if (!/<h2[ >]/.test(post.html)) e.push('Bài cần ít nhất 1 mục lớn (dòng bắt đầu bằng ##).');
-  const alts = [post.hero?.alt, ...[...String(post.html).matchAll(/<img [^>]*alt="([^"]*)"/g)].map((m) => m[1].replace(/&quot;/g, '"').replace(/&amp;/g, '&'))].filter((a) => a !== undefined);
+  if (post.body !== undefined) e.push(...checkImageLayout(post.body));
+  const alts = [post.images?.[0]?.alt, ...[...String(post.html).matchAll(/<img [^>]*alt="([^"]*)"/g)].map((m) => m[1].replace(/&quot;/g, '"').replace(/&amp;/g, '&'))].filter((a) => a !== undefined);
   for (const a of new Set(alts)) { const x = checkAlt(a); if (x) e.push(x); }
   if (post.imagesMissing) e.push('Bài có ảnh (anh:) nhưng chưa tải ảnh: chạy workflow "Ảnh bài viết" cho bài này rồi build lại.');
   if (/CẦN KIỂM TRA/i.test(`${title} ${post.html}`)) e.push('Bài còn chữ [CẦN KIỂM TRA]: kiểm tra số đó (hoặc thay bằng ô số ở /bang-so-lieu) rồi xoá chữ này.');

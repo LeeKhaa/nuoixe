@@ -47,8 +47,6 @@ Thông tư 108/2026/TT-BCA của Bộ Công an được ban hành cuối tháng 
 
 Điểm đáng chú ý: đề dài hơn hẳn, nhưng **số câu được phép sai vẫn là 4**. Nói cách khác, tỷ lệ đúng cần có cao hơn, nên ôn kiểu "đủ đậu" sẽ khó hơn trước. Theo Tiền Phong, nội dung câu hỏi mới sẽ bỏ kiểu "học mẹo, thi mẹo" và thêm kiến thức về Bộ luật Hình sự, xử phạt vi phạm hành chính.
 
-![Phòng máy tính nhiều người ngồi làm bài trên máy](anh-1)
-
 ## Đề lý thuyết A1 hiện hành gồm những câu gì?
 
 Theo LuatVietnam, đề {{sl.gplx-a1-cau}} được bốc ngẫu nhiên từ bộ **{{sl.gplx-a1-bo-cau}}** dành riêng cho hạng A1, A (theo công văn của Cục Cảnh sát giao thông), chia theo nhóm như sau:

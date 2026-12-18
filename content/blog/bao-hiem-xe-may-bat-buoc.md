@@ -42,8 +42,6 @@ Không. Thứ bị bỏ là **Thông tư 04/2021/TT-BTC**, không phải bảo h
 
 Nói gọn: nếu bạn đang có giấy chứng nhận còn hạn thì không phải làm gì thêm. Nếu đã hết hạn, nên mua lại, vì mức phạt và quyền lợi không thay đổi.
 
-![Dòng xe máy chờ qua giao lộ ở Hà Nội](anh-1)
-
 ## Bảo hiểm xe máy bắt buộc giá bao nhiêu?
 
 Phí do nhà nước quy định ở Phụ lục I Nghị định 67/2023/NĐ-CP, tính cho 1 năm, chưa gồm thuế giá trị gia tăng:

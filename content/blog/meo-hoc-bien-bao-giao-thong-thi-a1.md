@@ -45,8 +45,6 @@ Bộ câu hỏi ôn cho A1, A có **{{sl.gplx-a1-bo-cau}}**, chọn từ bộ **
 
 Một điều nên biết: hiện chỉ có 8 câu biển báo, nên sai quá 4 câu ở phần này là chắc chắn trượt dù các phần khác làm đúng hết. Câu hỏi biển báo luôn kèm hình, đáp án thường là "Biển 1", "Biển 2", "Cả ba biển", nên **phải nhận ra biển**, không đoán theo chữ được.
 
-![Biển cấm quay đầu xe ở ngã tư Trường Chinh, Hà Nội](anh-1)
-
 ## Mẹo 1: Nhìn hình dạng và màu để biết biển thuộc nhóm nào
 
 Một câu trong bộ đề hỏi thẳng "có bao nhiêu nhóm biển báo hiệu đường bộ", đáp án là **năm nhóm**: biển báo cấm, biển báo nguy hiểm, biển hiệu lệnh, biển chỉ dẫn và biển phụ. Mỗi nhóm có hình và màu riêng theo quy chuẩn kỹ thuật quốc gia về báo hiệu đường bộ, nên chỉ cần liếc qua là biết biển đang "nói" loại thông điệp gì.

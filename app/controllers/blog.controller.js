@@ -1,7 +1,7 @@
 // Blog: /blog (danh sách), /blog/[bai] (bài viết), /rss.xml. Nội dung từ content/blog qua blog.model.
 import fs from 'node:fs';
 import * as blog from '../models/blog.model.js';
-import { figure, photoCredits } from '../models/blog.model.js';
+import { photoCredits } from '../models/blog.model.js';
 import * as xe from '../models/xe.model.js';
 import * as cum from '../models/cum.model.js';
 import { site } from '../config.js';
@@ -145,7 +145,7 @@ export function post(slug) {
   const ld = [{
     '@context': 'https://schema.org', '@type': 'BlogPosting', headline: p.title, description: p.description,
     datePublished: isoVN(p.date), dateModified: isoVN(p.updated), inLanguage: 'vi', mainEntityOfPage: url,
-    ...(p.cover || p.hero ? { image: [p.cover, p.hero?.src].filter(Boolean).map((x) => site.url + x) } : {}),
+    ...(p.cover || p.images.length ? { image: [p.cover, ...p.images.map((i) => i.src)].filter(Boolean).map((x) => site.url + x) } : {}),
     author: organizationLd(),
     publisher: organizationLd(),
   }];
@@ -160,7 +160,6 @@ export function post(slug) {
       }),
       ogType: 'article',
       ...(p.cover ? { ogImage: site.url + p.cover, ogImageAlt: p.title } : {}),
-      heroHtml: p.hero ? figure(p.hero, { hero: true }) : '',
       photoCredits: photoCredits(p.images),
       noindex: !!p.draft,
       icons: ICONS,

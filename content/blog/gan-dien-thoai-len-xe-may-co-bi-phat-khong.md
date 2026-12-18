@@ -40,8 +40,6 @@ Lỗi gồm **hai vế cùng lúc**: tay cầm máy và sử dụng máy, trong 
 
 Ranh giới nằm ở bàn tay. Tháo máy khỏi giá để xem cho rõ, cầm lên nghe gọi, hay một tay lái một tay giữ máy vì giá lỏng đều là "tay cầm và sử dụng".
 
-![Điện thoại kẹp trên giá đỡ gắn ở tay lái xe máy](anh-1)
-
 ## Trường hợp nào vẫn bị phạt khi dùng điện thoại trên xe máy?
 
 Bảng dưới gom các tình huống hay gặp. Mức tiền và trừ điểm lấy theo Nghị định 168/2024/NĐ-CP, đối chiếu với Cổng hành chính công Nghệ An và LuatVietnam, tra ngày {{sl.phat-dien-thoai-xm-tu.ngay}}.

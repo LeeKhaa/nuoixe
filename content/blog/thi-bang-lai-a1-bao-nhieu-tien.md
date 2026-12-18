@@ -47,8 +47,6 @@ Theo Tuổi Trẻ, lệ phí cấp bằng **{{sl.gplx-le-phi-cap}}** đã giảm
 
 Cộng ba khoản trên, người thi đạt cả lý thuyết lẫn thực hành ngay lần đầu nộp cho nhà nước **{{lephi.tong}}**. Mức của bằng ô tô để so nằm ở [bảng lệ phí thi bằng lái](/le-phi-thi-bang-lai).
 
-![Người lái xe máy tập qua bãi có cọc và lốp xe](anh-1)
-
 ## Học phí học lái xe A1 có bắt buộc không?
 
 Có. Theo Thông tư 14/2025/TT-BXD của Bộ Xây dựng (hiệu lực từ 1/9/2025), người học hạng A1, A và B1 được chọn **tự học lý thuyết** hoặc học tập trung, nhưng **phần thực hành lái xe phải học tập trung tại cơ sở đào tạo**. Vì vậy, không có cách nào thi A1 mà không qua một cơ sở đào tạo.

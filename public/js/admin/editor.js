@@ -2,7 +2,7 @@
 // kiểm tra theo đúng luật lúc build, lưu nháp / đăng / ẩn, lịch sử và khôi phục bản cũ.
 import { api, meta, esc, when, ago, toast, errorBox, setGuard, openDialog } from './app.js';
 import {
-  fillSafe, unknownKeys, validate, autoDescription, guessCategory, cleanPasted, render, placeImages, postImages, figure, checkPost, slugify, dropImageRef, POST_LIMITS, humanChecks,
+  fillSafe, unknownKeys, validate, autoDescription, guessCategory, cleanPasted, render, placeImages, postImages, checkPost, slugify, dropImageRef, POST_LIMITS, humanChecks,
 } from '../models/blog.rules.js';
 import { uploadDialog, RULES as IMG } from './anh.js';
 import { deletePost } from './xoa.js';
@@ -28,10 +28,10 @@ export function check(post, slug, m, { publish, manifest = m.images[slug] || nul
   errors.push(...vErrors);
   const images = postImages(slug || 'moi', front.anh, manifest);
   const { html, toc } = render(placeImages(body, images));
-  const p = { ...front, html, imagesMissing: front.anh?.length > 0 && !manifest };
+  const p = { ...front, html, body, images, imagesMissing: front.anh?.length > 0 && !manifest };
   if (publish && !vErrors.length) errors.push(...checkPost(p, { paths: new Set(m.paths), carSlugs: new Set(m.cars.map((c) => c.slug)) }));
   if (!post.faq.length) notes.push('Chưa có hỏi đáp (FAQ): Google và trợ lý AI hay lấy phần này.');
-  if (!post.summary.trim()) notes.push('Chưa có “Trả lời ngắn” ở đầu bài.');
+  if (!post.summary.trim()) notes.push('Chưa có sapo (đoạn dẫn ở đầu bài).');
   if (front.description.length < 120) notes.push(`Mô tả trên Google mới ${front.description.length} ký tự, nên 120–160.`);
   if (!front.anh?.length) notes.push('Bài chưa có ảnh minh hoạ.');
   if (/\]\((?!https:\/\/|\/|anh-)/.test(post.body)) notes.push('Có link không bắt đầu bằng / hoặc https://');
@@ -137,8 +137,8 @@ export async function editor(main, slug) {
       <section class="ad-card">
         <h2 class="ad-card__t">Mô tả trên Google <span class="ad-count" id="c-desc"></span></h2>
         <textarea class="ad-input ad-ta" id="ed-desc" rows="3" data-field placeholder="Để trống thì lấy đoạn mở đầu bài."></textarea>
-        <h2 class="ad-card__t">Trả lời ngắn</h2>
-        <textarea class="ad-input ad-ta" id="ed-sum" rows="3" data-field placeholder="1–2 câu trả lời thẳng câu hỏi của bài, hiện ở đầu bài."></textarea>
+        <h2 class="ad-card__t">Sapo</h2>
+        <textarea class="ad-input ad-ta" id="ed-sum" rows="3" data-field placeholder="2–3 câu dẫn ở đầu bài: nêu đúng điều người đọc đang băn khoăn, chưa nói đáp án, kết bằng lời mời đọc tiếp."></textarea>
         <h2 class="ad-card__t">Trải nghiệm của mình <span class="ad-count">không bắt buộc</span></h2>
         <textarea class="ad-input ad-ta" id="ed-exp" rows="3" data-field placeholder="Vài câu thật: xe bạn đi, mỗi lần đổ bao nhiêu tiền, gặp chuyện gì. Để trống thì bài không hiện khung này."></textarea>
       </section>
@@ -364,7 +364,6 @@ export async function editor(main, slug) {
   };
   main.querySelectorAll('[data-tab]').forEach((b) => b.addEventListener('click', () => setTab(b.dataset.tab)));
   function previewHtml(r, p) {
-    const hero = r.images?.[0];
     const t = m.tools[r.front.tool];
     return `<article class="bl-art ad-art">
       <header class="bn-art__head">
@@ -372,7 +371,6 @@ export async function editor(main, slug) {
         <p class="bn-by"><b>Admin</b> · <time>${esc(when(p.updated || p.date || vnNow()))}</time></p>
         <p class="bn-art__sapo">${esc(r.front.summary || r.front.description)}</p>
       </header>
-      ${hero ? figure(hero, { hero: true }) : ''}
       <div class="post__body">${r.html}</div>
       ${String(p.trai_nghiem || '').trim() ? `<aside class="bn-exp"><b>Trải nghiệm của mình</b><p>${esc(fillSafe(p.trai_nghiem.trim(), m.numbers))}</p></aside>` : ''}
       ${t ? `<div class="bn-cta"><span><small>Tự tính với số của bạn</small><b>${esc(t)}</b></span><span class="btn btn--primary">Mở công cụ</span></div>` : ''}
@@ -479,15 +477,15 @@ export async function editor(main, slug) {
         const it = ready ? items[i] : null;
         return `<li class="ad-img">
           ${it ? `<img src="${esc(src(it))}" alt="" loading="lazy" width="96" height="64">` : '<span class="ad-img__none">Chưa có tệp</span>'}
-          <div class="ad-img__t"><b>Ảnh ${i + 1}${i === 0 ? ' · đầu bài' : ''}</b>
+          <div class="ad-img__t"><b>Ảnh ${i + 1}${i === 0 ? ' · thumbnail' : ''}</b>
             <span class="badge badge--${a.from === 'tai-len' ? 'primary' : 'neutral'}">${a.from === 'tai-len' ? 'Tải lên' : 'Wikimedia'}</span>
             <small title="${esc(a.alt)}">${esc(a.alt)}</small>
             ${it?.credit ? `<small class="ad-img__cr">${esc(it.credit)}</small>` : ''}
-            <span class="ad-img__act">${i > 0 ? `<button type="button" data-img="ins" data-n="${i + 1}" title="Chèn dòng ![…](anh-${i + 1}) vào chỗ con trỏ">Chèn vào bài</button>` : '<span class="ad-muted">Tự hiện trên cùng</span>'}
+            <span class="ad-img__act">${i > 0 ? `<button type="button" data-img="ins" data-n="${i + 1}" title="Chèn dòng ![…](anh-${i + 1}) vào chỗ con trỏ">Chèn vào bài</button>` : '<span class="ad-muted">Chỉ hiện ở danh sách blog và khi chia sẻ link</span>'}
               ${ready ? `<button type="button" class="ad-img__rm" data-img="rm" data-n="${i + 1}">Xoá</button>` : ''}</span>
           </div></li>`;
       }).join('')}</ol>
-      ${!isNew() && !anh.length ? '<p class="ad-muted">Chưa có ảnh. Ảnh 1 là ảnh đầu bài, hiện cả ở danh sách blog và khi chia sẻ link.</p>' : ''}
+      ${!isNew() && !anh.length ? '<p class="ad-muted">Chưa có ảnh. Ảnh 1 là thumbnail (danh sách blog, chia sẻ link), không hiện trong bài; ảnh 2, 3 chèn vào các mục ##.</p>' : ''}
       ${!isNew() && commons ? '<button class="btn btn--secondary btn--sm ad-img-wm" type="button" data-img="wm" title="Chạy việc “Ảnh bài viết” trên GitHub cho bài này">Lấy ảnh Wikimedia</button>' : ''}`;
   }
   $('#ed-img').addEventListener('click', async (e) => {
@@ -504,7 +502,7 @@ export async function editor(main, slug) {
       body.setRangeText(`${pre}![${a.alt}](anh-${n})\n`, at, body.selectionEnd, 'end');
       st.post.body = body.value; changed();
     } else if (k === 'rm') {
-      if (!confirm(`Xoá ảnh ${n} khỏi bài? Tệp ảnh bị xoá, các dòng ![…](anh-${n}) trong bài cũng bỏ đi.${n === 1 ? ' Ảnh 2 (nếu có) thành ảnh đầu bài.' : ''}`)) return;
+      if (!confirm(`Xoá ảnh ${n} khỏi bài? Tệp ảnh bị xoá, các dòng ![…](anh-${n}) trong bài cũng bỏ đi.${n === 1 ? ' Ảnh 2 (nếu có) thành thumbnail.' : ''}`)) return;
       b.setAttribute('aria-busy', 'true');
       try {
         const r = await api('image/remove', { method: 'POST', body: { slug: st.slug, sha: st.sha, n } });

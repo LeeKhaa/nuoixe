@@ -99,7 +99,8 @@ Chạy `seo-aeo-geo-ultimate:seo-research` với ứng viên tốt nhất để 
 
 Lập brief bằng `seo-aeo-geo-ultimate:seo-content`, rồi viết theo `viet-bai.md` (tạo file `draft: true`). Chuẩn bắt buộc:
 
-- **Trả lời câu hỏi chính ngay trong 2–3 câu đầu** (đoạn mở đầu chứa từ khóa, nói thẳng kết luận).
+- **Sapo (`summary`) không trả lời thẳng**: 2–3 câu chạm đúng băn khoăn của người đọc, kết bằng lời mời đọc tiếp (CTA) hấp dẫn, không giật tít. Đoạn mở đầu trước mục `##` đầu tiên chứa từ khóa, dẫn vào vấn đề, chưa đưa đáp án. **Câu đầu tiên dưới mục `##` đầu tiên trả lời thẳng** câu hỏi chính (đoạn trích cho Google/AI). Chi tiết và ví dụ: `viet-bai.md` Bước 3.
+- **Insight cho người đọc**: ít nhất 1 điều top 3 Google chưa nói rõ (bảng tính theo xe, chỗ hay hiểu sai, bẫy chi phí, điều khoản ít ai đọc), có nguồn.
 - **1.000–2.000 chữ**, viết đủ ý thì dừng, không độn. 1 H1 (là `title`, trong bài chỉ dùng `##`/`###`), ít nhất 3 mục `##`.
 - **Bảng** khi so sánh hoặc liệt kê số (giá, mức phạt, chi phí theo quãng đường…).
 - **FAQ 3–5 câu** ở phần đầu bài (`faq:`), câu hỏi người dùng thật sự hỏi (lấy từ Bước 3.3), trả lời 1–2 câu.
@@ -114,7 +115,7 @@ Lập brief bằng `seo-aeo-geo-ultimate:seo-content`, rồi viết theo `viet-b
 
 Build bản đã điền số (`BLOG_DRAFTS=1 npm run build`, đọc `dist/blog/<slug>/index.html`), chạy `seo-aeo-geo-ultimate:seo-aeo` và `seo-aeo-geo-ultimate:seo-geo`, rồi tự trả lời **từng mục** (ghi kết quả vào nhật ký):
 
-1. Đầu bài trả lời đúng ý định tìm kiếm chưa?
+1. Sapo có dẫn dắt + CTA mà không lộ đáp án? Mục `##` đầu tiên trả lời thẳng đúng ý định tìm kiếm chưa?
 2. Có ít nhất 1 góc nhìn/thông tin mà top 3 Google hiện tại chưa có (bảng tính theo xe, số từ công cụ của site, so sánh cụ thể…)? Ghi rõ là gì.
 3. Mọi con số có nguồn và ngày chưa?
 4. Thông tin pháp luật còn hiệu lực chưa (văn bản chưa bị thay thế, mức phạt đúng văn bản hiện hành)?
@@ -129,15 +130,19 @@ Mục nào trượt thì sửa rồi kiểm lại. **Sửa 2 lần vẫn trượ
 
 ## 7a. Bài viết (ảnh + tự merge)
 
-**Ảnh minh hoạ bắt buộc**: 1–3 ảnh **thật sự đúng nội dung đoạn nó minh họa** (chủ web 14/12: ảnh Commons cũ, không sát nội dung là không đạt). Mạng của phiên không vào được các kho ảnh, nên workflow **"Ảnh bài viết"** (chạy khi đẩy nhánh `nhap/*`) tìm, tải hoặc tạo ảnh. **Không lấy ảnh Google Images bất kỳ** (bản quyền, rủi ro DMCA/AdSense).
+**Ảnh bắt buộc, bố cục theo chủ web (18/12):**
+- **Ảnh 1 = thumbnail**, đúng từ khóa/chủ đề bài; chỉ dùng ở danh sách blog, bài liên quan, ảnh chia sẻ link (cover.jpg). **Không hiện trong trang bài, không chèn `![…](anh-1)`.**
+- **Ảnh trong bài 2–3 (tối đa 3)**, khác thumbnail, **mỗi ảnh trong nội dung một mục `##`** (không đặt ở đầu bài, không trước mục `##` đầu tiên), **mỗi mục `##` tối đa 1 ảnh**. Chọn những mục cần hình để hiểu nhất (thao tác, bộ phận xe, biển báo, giấy tờ, cảnh giao thông).
+- Ảnh phải **thật sự đúng nội dung đoạn nó minh họa** (chủ web 14/12: ảnh Commons cũ, không sát nội dung là không đạt).
+- Alt tả đúng cái thấy trong ảnh, **không mở đầu bằng "Ảnh minh họa"**. Mạng của phiên không vào được các kho ảnh, nên workflow **"Ảnh bài viết"** (chạy khi đẩy nhánh `nhap/*`) tìm, tải hoặc tạo ảnh. **Không lấy ảnh Google Images bất kỳ** (bản quyền, rủi ro DMCA/AdSense).
 
 Thứ tự ưu tiên nguồn:
 1. **Ảnh chụp mới, giấy phép dùng thương mại**: Pexels, Pixabay (`tim:` tự tìm Pexels → Pixabay → Commons). Từ tìm tiếng Anh, tả **cảnh cụ thể** cần minh họa ("mechanic changing scooter oil", "motorbike traffic jam rain"), không chỉ tên chủ đề.
 2. **Ảnh báo chí / press kit của hãng** (Honda, Yamaha, Piaggio, VinFast… Việt Nam) cho bài về một mẫu xe cụ thể, **chỉ khi trang đó là trang tin báo chí/thư viện ảnh cho báo chí của hãng** (không lấy ảnh từ báo khác, đại lý, Facebook). `url:` link tệp ảnh, `ghi_cong:` tên hãng, `trang:` link trang tin. Ghi trang nguồn vào thân PR.
 3. **Wikimedia Commons** (`commons:`): khi cần ảnh đúng một địa điểm, biển báo, mẫu xe cũ ở Việt Nam mà kho ảnh trên không có.
-4. **Ảnh minh họa AI** (`ai:`) — **chỉ khi không có ảnh thật nào hợp** sau khi đã xem lưới ứng viên. Lời tả tiếng Anh cụ thể (người, đồ vật, bối cảnh Việt Nam, góc chụp); script tự thêm "ảnh chụp thật, không chữ, không logo, không biển số đọc được, không mặt người nhận ra được". **Không dùng AI để tả một mẫu xe cụ thể, biển báo, giấy tờ, bảng giá** (AI vẽ sai chi tiết → thông tin sai). Ảnh AI tự ghi "Ảnh minh họa tạo bằng AI" ở dòng Nguồn ảnh; `chu_thich` nên có chữ "minh họa". Muốn ảnh khác: đổi `seed:` (2, 3…).
+4. **Ảnh minh họa AI** (`ai:`) — **chỉ khi không có ảnh thật nào hợp** sau khi đã xem lưới ứng viên. Lời tả tiếng Anh cụ thể (người, đồ vật, bối cảnh Việt Nam, góc chụp); script tự thêm "ảnh chụp thật, không chữ, không logo, không biển số đọc được, không mặt người nhận ra được". **Không dùng AI để tả một mẫu xe cụ thể, biển báo, giấy tờ, bảng giá** (AI vẽ sai chi tiết → thông tin sai). Ảnh AI tự ghi "Ảnh minh họa tạo bằng AI" ở dòng Nguồn ảnh; `chu_thich` tả cảnh, không mở đầu bằng "Ảnh minh họa:" (dòng Nguồn ảnh đã ghi là ảnh AI). Muốn ảnh khác: đổi `seed:` (2, 3…).
 
-1. Ghi vào phần đầu bài (ảnh 1 là ảnh đầu bài, cũng là nền ảnh chia sẻ link). Mỗi ảnh **đúng một** nguồn:
+1. Ghi vào phần đầu bài (ảnh 1 là thumbnail, cũng là nền ảnh chia sẻ link, không hiện trong bài). Mỗi ảnh **đúng một** nguồn:
    ```yaml
    anh:
      - tim: "mechanic changing scooter engine oil"   # tìm Pexels → Pixabay → Commons; nguon: pexels|pixabay|commons để ép 1 nguồn
@@ -154,7 +159,7 @@ Thứ tự ưu tiên nguồn:
        seed: 1
        alt: "…"
    ```
-   Ảnh 2, 3 chèn trong thân bài bằng một dòng riêng `![mô tả](anh-2)`, đặt ngay cạnh đoạn nó minh họa. `chon: N` lấy ứng viên thứ N của cùng từ tìm.
+   Ảnh 2, 3, … chèn trong thân bài bằng một dòng riêng `![mô tả](anh-2)`, trong mục `##` mà nó minh họa, ngay dưới đoạn liên quan (mỗi mục `##` tối đa 1 ảnh). `chon: N` lấy ứng viên thứ N của cùng từ tìm.
 2. Tạo nhánh `nhap/<slug>` từ main, commit "Bài nháp: <title>" (bài + `content/chu-de.csv` + `data/so-lieu-blog.json` + `seo/seo-log.md` nếu đổi), đẩy lên, mở PR vào main bằng `gh api repos/LeeKhaa/nuoixe/pulls` với **tiêu đề PR `blog: <tiêu đề bài>`** (thân PR: từ khóa, điểm chấm, kết quả cổng chất lượng, số mới kèm nguồn, ảnh dùng).
 3. Chờ workflow ảnh xong (kiểm mỗi 30 giây, tối đa 10 phút):
    `gh api "repos/LeeKhaa/nuoixe/actions/workflows/anh-bai.yml/runs?branch=nhap/<slug>&per_page=1" --jq '.workflow_runs[0] | .status + " " + (.conclusion // "")'`
