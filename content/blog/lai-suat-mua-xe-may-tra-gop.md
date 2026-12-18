@@ -8,14 +8,14 @@ category: tra-gop
 tool: /tra-gop-xe-may
 cars: [air-blade-160, vision]
 anh:
-  - pexels: "8293764"
-    alt: "Hai người ký hợp đồng, bên cạnh có máy tính bỏ túi"
-    chu_thich: "Lãi suất, cách tính lãi và biểu phí phải ghi trên hợp đồng trước khi ký."
-  - pexels: "7111490"
+  - pexels: "33267442"
+    alt: "Dãy xe tay ga mới nhiều màu xếp hàng ngoài trời"
+  - tim: "Vietnam ATM"
     alt: "Tờ giấy ghi chữ Paid, Due cạnh máy tính bỏ túi"
-    chu_thich: "Trễ hạn một kỳ là phát sinh lãi phạt, nên ghi sẵn ngày đến hạn mỗi tháng."
-  - pexels: "6963053"
+  - tim: "Vietnam bank"
     alt: "Hai người cùng xem giấy tờ và bấm máy tính"
+  - pexels: "37169034"
+    alt: "Phòng giao dịch ngân hàng HDBank trên phố"
 summary: "Lãi suất mua xe máy trả góp ghi trên tờ rơi chỉ là một nửa câu chuyện. Cách tính lãi, phí bảo hiểm khoản vay và phí thu hộ mới quyết định bạn thật sự trả bao nhiêu. Xem cách quy đổi ra lãi thật để so hai gói vay trong vài phút."
 faq:
   - q: "Lãi suất mua xe máy trả góp hiện nay bao nhiêu một tháng?"
@@ -50,6 +50,8 @@ Hai điểm cần nhớ từ bảng này:
 - **Mức trần rất cao.** {{sl.fe-lai-xm-max}} tính theo kiểu lãi phẳng là gần 3 lần mức {{qd2.muc}}/tháng trong bảng quy đổi bên dưới. Mức trần {{sl.hc-lai-xm-max}} của Home Credit cũng cao hơn lãi thật của gói lãi phẳng {{qd2.muc}}/tháng ({{qd2.k12}}/năm).
 
 Các con số này là mức công bố, có thể đổi theo từng thời kỳ. Trước khi ký, hãy hỏi nhân viên mức lãi áp cho đúng hồ sơ của bạn và xem lại trên hợp đồng.
+
+![Phòng giao dịch ngân hàng HDBank trên phố](anh-4)
 
 
 ## Lãi phẳng và lãi giảm dần: vì sao cùng con số mà tiền lãi khác xa?

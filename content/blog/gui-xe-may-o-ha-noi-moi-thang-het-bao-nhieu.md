@@ -12,8 +12,10 @@ anh:
     alt: "Hàng dài xe máy gửi trên vỉa hè dưới tán cây ở Hà Nội"
   - pexels: "11292415"
     alt: "Dãy xe máy nhiều màu đỗ sát nhau bên lề phố"
-  - pixabay: "2709398"
-    alt: "Đổ xăng vào bình xe tay ga"
+  - pexels: "19059918"
+    alt: "Xe máy vào đổ xăng ở cây xăng Petrolimex ban đêm"
+  - pexels: "9186468"
+    alt: "Điểm trông giữ xe máy bên vỉa hè Hà Nội"
 summary: "Ở Hà Nội, tiền gửi xe có thể ngang tiền xăng mà nhiều người quên cộng vào ngân sách. Gửi xe máy ở Hà Nội mỗi tháng hết bao nhiêu, vé tháng hay vé lượt có lợi hơn? Xem bảng giá mới và vài mẹo bớt tiền trước khi trả vé tháng tới."
 faq:
   - q: "Giá gửi xe này áp dụng ở bãi chung cư, tòa văn phòng không?"
@@ -28,6 +30,8 @@ faq:
 ## Bảng giá gửi xe máy trên lòng đường, hè phố Hà Nội
 
 Gửi xe máy ở Hà Nội mỗi tháng hết bao nhiêu tùy nơi bạn gửi. Tại điểm trông giữ trên lòng đường, hè phố trong Vành đai I, vé tháng là **{{sl.gui-xe-thang-hn}}**, riêng các phố cần hạn chế xe ở khu lõi là **{{sl.gui-xe-thang-hn-loi}}**. Bãi trong chung cư, tòa văn phòng hay trung tâm thương mại có giá riêng.
+
+![Điểm trông giữ xe máy bên vỉa hè Hà Nội](anh-4)
 
 Giá theo quyết định về giá trông giữ xe của UBND TP Hà Nội, áp dụng từ 15/10/2026, tra ngày {{sl.gui-xe-thang-hn.ngay}} qua báo Pháp Luật và Tiền Phong.
 
@@ -62,7 +66,7 @@ Vé tháng thường gắn với một điểm gửi. Mỗi ngày đỗ một n�
 
 Nhiều người tính tiền nuôi xe chỉ nghĩ tới xăng. Thật ra ở Hà Nội, tiền gửi xe tháng có thể ngang hoặc hơn tiền xăng.
 
-![Đổ xăng vào bình xe tay ga](anh-3)
+![Xe máy vào đổ xăng ở cây xăng Petrolimex ban đêm](anh-3)
 
 | Trường hợp | Tiền xăng mỗi tháng | Vé gửi xe tháng |
 |---|---:|---:|

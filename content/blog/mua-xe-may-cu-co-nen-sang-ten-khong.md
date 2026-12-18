@@ -13,8 +13,10 @@ anh:
     chu_thich: "Xe máy trước một cửa hàng Honda ở Hà Nội"
   - commons: "File:Hanoi street scene- motorbikes (22522817795).jpg"
     alt: "Người đi xe tay ga chờ đèn đỏ ở Hà Nội"
-  - pexels: "5622291"
+  - tim: "Hanoi motorbike shop"
     alt: "Người mua và người bán trao đổi bên dãy xe máy"
+  - pexels: "27349707"
+    alt: "Cảnh sát giao thông làm nhiệm vụ giữa dòng xe máy"
 summary: "Mua xe máy cũ có nên sang tên không, hay để nguyên tên chủ cũ cho đỡ thủ tục? Nhiều người chọn cách sau cho tới khi bị phạt hoặc dính rắc rối từ chiếc xe. Tiền sang tên thật ra rẻ hơn bạn tưởng, xem bảng phí từng mẫu xe và các rủi ro ngay dưới đây."
 faq:
   - q: "Mua xe máy cũ không sang tên có bị phạt không?"
@@ -39,6 +41,8 @@ Từ 01/01/2025, lỗi không làm thủ tục đăng ký khi thay đổi chủ 
 | Cá nhân | {{sl.phat-khong-sang-ten-tu}} đến {{sl.phat-khong-sang-ten-den}} |
 
 Mức này áp dụng khi cơ quan chức năng phát hiện xe đã đổi chủ mà người mua không làm thủ tục trong thời hạn. Lỗi này **không trừ điểm bằng lái**, nhưng sau khi nộp phạt bạn vẫn phải làm thủ tục sang tên như bình thường. Nghĩa là trốn sang tên không tiết kiệm được gì, chỉ tốn thêm tiền phạt. Số tham khảo theo văn bản, tra ngày {{sl.phat-khong-sang-ten-tu.ngay}}.
+
+![Cảnh sát giao thông làm nhiệm vụ giữa dòng xe máy](anh-4)
 
 Lưu ý: người đi xe không chính chủ (mượn xe người thân, bạn bè) không bị phạt lỗi này. Lỗi chỉ đặt ra khi xe đã thực sự đổi chủ qua mua bán, cho tặng mà người nhận không đăng ký.
 

@@ -14,8 +14,10 @@ anh:
   - pexels: "12164175"
     alt: "Xe Vespa màu đen gắn biển số trắng phía sau"
     chu_thich: "Biển số xe máy gắn ở đuôi xe; biển cấp ngay khi hồ sơ hợp lệ"
-  - pexels: "10347152"
-    alt: "Bìa hồ sơ và giấy tờ trên bàn làm việc"
+  - pexels: "12746747"
+    alt: "Xe tay ga gắn biển số dừng chờ ở ngã tư"
+  - pexels: "30843465"
+    alt: "Người đi xe máy trên con phố treo đèn lồng"
 summary: "Vừa nhận xe mới mà chưa có biển, chạy ra đường có bị phạt không? Mua xe máy bao nhiêu ngày có biển số, thời gian chờ thật ra không nằm ở khâu bạn nghĩ. Xem từng bước, giấy tờ cần mang và mẹo để có biển ngay trong một buổi."
 faq:
   - q: "Mua xe máy mới bao lâu thì có biển số?"
@@ -34,6 +36,8 @@ faq:
 **Biển số được cấp ngay trong lần bạn mang xe đi đăng ký**, khi cơ quan đăng ký đã nhận đủ hồ sơ hợp lệ. **Chứng nhận đăng ký xe (cà vẹt) cấp trong không quá 2 ngày làm việc**, theo khoản 1 Điều 7 Thông tư 79/2024/TT-BCA của Bộ Công an.
 
 Nói cách khác, thời gian chờ không nằm ở khâu cấp biển mà ở khâu chuẩn bị: lấy đủ giấy tờ từ cửa hàng, nộp lệ phí trước bạ, kê khai đăng ký.
+
+![Xe tay ga gắn biển số dừng chờ ở ngã tư](anh-3)
 
 Thông tư 79/2024/TT-BCA (hiệu lực từ 1/1/2025) quy định thời hạn giải quyết đăng ký xe. Hai văn bản sửa đổi sau đó là Thông tư 51/2025/TT-BCA và Thông tư 37/2026/TT-BCA không sửa điều về thời hạn này. Với xe máy mới:
 
@@ -74,8 +78,6 @@ Thông tư 79/2024/TT-BCA chia hồ sơ đăng ký lần đầu thành 4 nhóm:
 
 Khi nhận xe, hãy kiểm tra hóa đơn ghi đúng họ tên, số căn cước, số khung, số máy. Thông tin lệch giữa giấy tờ và xe thật thì hồ sơ chưa đạt, bạn phải quay lại cửa hàng xin sửa rồi mới đăng ký được.
 
-![Bìa hồ sơ và giấy tờ trên bàn làm việc](anh-3)
-
 ## Đăng ký xe máy mới tốn bao nhiêu tiền?
 
 Có 2 khoản nhà nước thu khi đăng ký lần đầu, cộng thêm bảo hiểm bắt buộc mua khi nhận xe.
@@ -98,6 +100,8 @@ Muốn biết tổng tiền phải trả cho chiếc xe định mua, dùng [côn
 ## Xe máy mới chưa có biển số có được chạy không?
 
 Không nên chạy ra đường. Theo khoản 3 Điều 14 Nghị định 168/2024/NĐ-CP, điều khiển xe máy **không gắn biển số bị phạt 4 đến 6 triệu đồng và trừ 6 điểm bằng lái**. Xe mới chưa đăng ký cũng chưa có chứng nhận đăng ký xe, nên còn có thể bị phạt thêm lỗi không có giấy đăng ký (điểm a khoản 2 cùng điều, trừ thêm 2 điểm). Mức phạt cụ thể của lỗi này có ở trang [mức phạt lỗi xe máy](/muc-phat-xe-may).
+
+![Người đi xe máy trên con phố treo đèn lồng](anh-4)
 
 Ngoại lệ là xe đã **đăng ký tạm thời**: trong thời hạn, tuyến đường và phạm vi ghi trên chứng nhận đăng ký tạm thời, xe được lưu thông mà không bị phạt. Ngoài trường hợp đó, xe mới nên được chở về hoặc đăng ký xong mới chạy.
 

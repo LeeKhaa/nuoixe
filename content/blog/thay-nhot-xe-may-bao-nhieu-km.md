@@ -11,11 +11,12 @@ anh:
   - pexels: "12741656"
     alt: "Thợ bảo dưỡng xe tay ga đặt trên bàn nâng"
     chu_thich: "Thay dầu động cơ theo mốc km trong sách hướng dẫn"
-  - pexels: "41253516"
-    alt: "Tay cầm que thăm dầu kiểm tra mức nhớt động cơ"
-    chu_thich: "Rút que thăm để xem mức và màu nhớt"
-  - pexels: "11890963"
-    alt: "Tay thợ đang bảo dưỡng động cơ xe máy"
+  - pexels: "14020941"
+    alt: "Xe máy đông đúc ở nút giao dưới cầu vượt"
+  - pexels: "12741638"
+    alt: "Thợ bảo dưỡng xe máy trong xưởng sửa chữa"
+  - pexels: "18715304"
+    alt: "Thợ sửa xe máy ngồi bảo dưỡng bánh sau trên vỉa hè"
 summary: "Thay nhớt xe máy bao nhiêu km mỗi lần, mỗi tiệm nói một kiểu. Thay sớm thì tốn tiền, thay muộn thì máy mòn mà không hay. Mốc đúng đã nằm sẵn trong sách của hãng, xem ngay bảng mốc theo từng dòng xe và những dấu hiệu báo bạn nên thay sớm hơn."
 faq:
   - q: "Xe máy mới mua chạy bao nhiêu km thì thay nhớt lần đầu?"
@@ -32,6 +33,8 @@ faq:
 ## Thay nhớt xe máy bao nhiêu km theo khuyến cáo của hãng?
 
 Thay nhớt xe máy bao nhiêu km là theo mốc trong sách hướng dẫn của chính chiếc xe. **Với các xe Honda như Lead 125, Air Blade 125/160, mốc thay dầu động cơ lần đầu là khoảng {{sl.nhot-honda-lan-dau}}, sau đó cứ khoảng {{sl.nhot-honda-dinh-ky}} thay một lần.** Đi trên {{sl.nhot-honda-km-thang}}, hay chạy dưới mưa, đường bụi hoặc tốc độ cao thì nên thay sớm hơn mốc đó.
+
+![Thợ sửa xe máy ngồi bảo dưỡng bánh sau trên vỉa hè](anh-4)
 
 Các mốc trong bài lấy từ sách hướng dẫn sử dụng do Honda Việt Nam đăng trên trang của hãng, tra ngày {{sl.nhot-honda-dinh-ky.ngay}}. Xe hãng khác có lịch riêng, nên bảng dưới đây là để hiểu cách tính, còn con số đúng cho xe của bạn vẫn là con số trong sổ bảo hành.
 
@@ -60,7 +63,7 @@ Mốc trong sách là cho điều kiện đi bình thường. Sách hướng d�
 
 Ngoài ra, theo khuyến cáo của Honda mà CafeF tổng hợp, xe chạy **trên {{sl.nhot-honda-km-thang}}** nên rút ngắn chu kỳ thay dầu.
 
-![Tay cầm que thăm dầu kiểm tra mức nhớt động cơ](anh-2)
+![Xe máy đông đúc ở nút giao dưới cầu vượt](anh-2)
 
 Một vài dấu hiệu nên kiểm tra nhớt ngay, không cần chờ đèn báo: que thăm nhớt chỉ dưới vạch thấp nhất, nhớt đen đặc, máy kêu to hơn bình thường. Sách Vision ghi rõ dầu cũ hoặc bẩn cần được thay càng sớm càng tốt.
 
@@ -89,7 +92,7 @@ Lượng dầu mỗi xe khác nhau, ghi ở mục thông số kỹ thuật cuố
 
 Sách Vision ghi hai mức dầu sau khi xả tùy phiên bản; con số trong bảng là mức lớn hơn. "Sau khi rã máy" là khi sửa lớn, máy khô hoàn toàn; thay nhớt thường chỉ cần mức "sau khi xả".
 
-![Tay thợ đang bảo dưỡng động cơ xe máy](anh-3)
+![Thợ bảo dưỡng xe máy trong xưởng sửa chữa](anh-3)
 
 Điểm quan trọng nhất khi chọn nhớt là **đúng chuẩn cho loại xe**:
 

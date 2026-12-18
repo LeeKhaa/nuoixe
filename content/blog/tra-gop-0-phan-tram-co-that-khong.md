@@ -23,10 +23,13 @@ anh:
   - commons: "File:Motorbikes in Hanoi (22901065530).jpg"
     alt: "Hàng xe máy đỗ dọc bờ Hồ Tây, Hà Nội về đêm"
     cat: center
-  - pexels: "7821937"
+  - tim: "Vietnamese woman reading"
     alt: "Kính lúp soi phần điều khoản của hợp đồng"
-  - pexels: "5622293"
+  - tim: "Honda Vietnam"
+    nguon: commons
     alt: "Khách hỏi nhân viên bán hàng bên dãy xe máy"
+  - pexels: "2830762"
+    alt: "Xe Honda Super Cub màu đỏ dựng trên vỉa hè"
 ---
 ## Trả góp 0% là gì?
 
@@ -82,6 +85,8 @@ Cùng vay {{vay.so-vay}} trong 12 tháng:
 | Lãi suất thật mỗi năm | {{tt0.pct}} | {{0.lai-that-nam}} | {{giam.lai-that-nam}} |
 
 Gói 0% có phí vẫn rẻ hơn vay 1,5%/tháng lãi giảm dần tới **{{0.re-hon-giam}}**. Nghĩa là 0% có phí không hẳn là xấu, chỉ là bạn cần biết con số thật để so cho đúng. Còn gói vay **lãi phẳng** thì đắt hơn nhiều, xem bài [lãi phẳng và lãi giảm dần](/blog/lai-phang-va-lai-giam-dan).
+
+![Xe Honda Super Cub màu đỏ dựng trên vỉa hè](anh-4)
 
 ## Khi nào nên chọn gói 0%?
 

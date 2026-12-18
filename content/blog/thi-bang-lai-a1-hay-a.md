@@ -12,11 +12,12 @@ anh:
   - pexels: "29127886"
     alt: "Dãy xe máy đỗ dọc phố ở Hà Nội"
     chu_thich: "Phần lớn xe phổ thông trên phố như Vision, Lead, Wave chỉ cần bằng A1"
-  - pexels: "35426814"
-    alt: "Thanh niên ngồi trên xe côn tay thể thao"
-    chu_thich: "Chụp ở nước ngoài; xe côn tay Yamaha R15 có dung tích trên 125 cc nên phải có bằng A"
+  - pexels: "39256453"
+    alt: "Người đàn ông ngồi trên mô tô phân khối lớn ở bờ sông"
   - pexels: "41352630"
     alt: "Xe số đỗ bên công viên ở TP.HCM"
+  - pexels: "37981415"
+    alt: "Xe mô tô Honda chở hành lý trên cung đường Hà Giang"
 summary: "Thi nhầm hạng, bạn có thể bị phạt ngay khi chạy chiếc xe vừa mua. Thi bằng lái A1 hay A giờ khó chọn hơn, vì ranh giới đã đổi từ năm 2025 và nhiều mẫu xe ga quen thuộc nằm ở phía bên kia. Xem xe của bạn cần bằng gì trước khi đăng ký học."
 faq:
   - q: "Bằng A1 mới có chạy được Air Blade 160, SH160i không?"
@@ -33,6 +34,8 @@ faq:
 ## Bằng A1 và bằng A khác nhau thế nào?
 
 Thi bằng lái A1 hay A phụ thuộc vào xe bạn sẽ đi. **Bằng A1 lái được xe mô tô hai bánh đến 125 cc (xe điện đến 11 kW)**, đủ cho Vision, Lead 125, Vario 125, Wave hay Future. **Xe trên 125 cc như Air Blade 160, Vario 160, SH160i, NMAX, Exciter 155 phải có bằng A**, theo Điều 57 Luật Trật tự, an toàn giao thông đường bộ 2024 (hiệu lực từ 1/1/2025).
+
+![Xe mô tô Honda chở hành lý trên cung đường Hà Giang](anh-4)
 
 Người đã có bằng A1 cấp trước năm 2025 thì khác: bằng cũ **vẫn lái được xe dưới {{sl.gplx-a1-cu-cc}}**, không bắt buộc đổi.
 
@@ -65,7 +68,7 @@ Ranh giới là **125 cc**. Xe có chữ 125 trong tên vẫn thuộc hạng A1,
 
 Với xe điện, xem công suất động cơ ghi trong giấy đăng ký hoặc thông số của hãng: đến 11 kW là hạng A1, trên mức đó là hạng A. Xe điện công suất thấp được xếp loại **xe gắn máy** không thuộc hai hạng này; người đủ {{sl.tuoi-xe-gan-may}} được điều khiển xe gắn máy. Khi mua xe điện cho học sinh, hỏi cửa hàng giấy tờ xe ghi là xe gắn máy hay xe mô tô.
 
-![Thanh niên ngồi trên xe côn tay thể thao](anh-2)
+![Người đàn ông ngồi trên mô tô phân khối lớn ở bờ sông](anh-2)
 
 ## Bằng A1 cũ (cấp trước 2025) có lái được xe 150, 160 không?
 

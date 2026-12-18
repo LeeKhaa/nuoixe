@@ -14,8 +14,10 @@ anh:
   - commons: "File:Road sign, Hải Vân Pass, Vietnam (6944549862).jpg"
     alt: "Biển nền xanh báo địa phận Đà Nẵng trên đèo Hải Vân"
     chu_thich: "Biển chữ nhật nền xanh chữ trắng thuộc nhóm biển chỉ dẫn: chỉ báo thông tin, không cấm hay bắt buộc"
-  - pexels: "16901207"
-    alt: "Người điều khiển giao thông đứng giữa ngã tư"
+  - pexels: "32081868"
+    alt: "Cảnh sát giao thông điều khiển xe trên phố Hà Nội"
+  - pexels: "38430318"
+    alt: "Biển cấm và biển chỉ hướng trên phố đông xe máy"
 summary: "Phần biển báo khiến nhiều người trượt bằng A1 dù đã học thuộc gần hết bộ đề. Mẹo học biển báo giao thông thi A1 nhanh hơn là nhìn hình và màu để đoán nhóm biển. Đọc bốn mẹo dưới đây cùng lộ trình ôn 5 buổi để vào phòng thi tự tin hơn."
 faq:
   - q: "Đề thi lý thuyết A1 có bao nhiêu câu biển báo?"
@@ -85,6 +87,8 @@ Biển phụ đặt dưới biển cấm bóp còi ghi khoảng cách là **chi�
 
 Phần lớn câu sai ở phần biển báo đến từ vài cặp biển trông gần giống nhau. Học riêng từng cặp, đặt cạnh nhau, sẽ nhớ lâu hơn học lần lượt từng câu.
 
+![Biển cấm và biển chỉ hướng trên phố đông xe máy](anh-4)
+
 | Cặp biển | Cách phân biệt nhanh |
 |---|---|
 | Đường cấm và Cấm đi ngược chiều | Đường cấm: tròn viền đỏ, nền trắng trống, cấm mọi xe (trừ xe ưu tiên). Cấm đi ngược chiều: tròn nền đỏ có vạch trắng ngang |
@@ -107,7 +111,7 @@ Hai câu trong phần quy định chung hỏi về biển báo nhưng không có
 
 Cách nhớ: cái gì "mới đặt ra cho tình huống lúc này" thì có hiệu lực cao hơn. Người điều khiển giao thông đứng đó hôm nay, biển tạm thời đặt vì đường đang sửa, nên đều thắng biển cố định.
 
-![Người điều khiển giao thông đứng giữa ngã tư](anh-3)
+![Cảnh sát giao thông điều khiển xe trên phố Hà Nội](anh-3)
 
 ## Lộ trình ôn biển báo thi A1 trong 5 buổi
 

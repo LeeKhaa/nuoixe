@@ -12,6 +12,8 @@ ${Array(4).fill(para).join('\n\n')}
 
 ## Tiền xăng mỗi tháng
 
+![Xe máy xếp hàng đổ xăng ở cây xăng Petrolimex](anh-4)
+
 ${Array(4).fill(para).join('\n\n')} Tính với xe của bạn ở [công cụ chi phí](/chi-phi-nuoi-xe?xe=vision).
 
 ## Trả góp
@@ -40,6 +42,8 @@ anh:
     alt: "Honda Vision màu trắng trong cửa hàng xe"
   - commons: "File:Honda Lead red.jpg"
     alt: "Honda Lead màu đỏ dựng bên lề đường"
+  - pexels: "19059918"
+    alt: "Xe máy xếp hàng đổ xăng ở cây xăng Petrolimex"
 summary: "Vision hay Lead chênh nhau vài bước giá, nhưng chọn sai xe là mỗi tháng đều trả thêm tiền xăng, tiền góp mà không hay. Bảng dưới tính sẵn theo quãng đường đi làm thật, đọc hết rồi hãy xuống tiền."
 faq:
   - q: "Vision hay Lead tốn xăng hơn?"

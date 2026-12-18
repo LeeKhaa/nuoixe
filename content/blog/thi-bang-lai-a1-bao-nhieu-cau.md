@@ -11,11 +11,12 @@ anh:
   - pexels: "35571660"
     alt: "Phòng máy tính nhiều người ngồi làm bài trên máy"
     chu_thich: "Phần lý thuyết A1 làm trắc nghiệm trên máy tính tại nơi sát hạch"
-  - pexels: "34888554"
+  - tim: "driving test Vietnam motorbike"
     alt: "Người lái xe máy nhỏ qua bãi tập có thùng và lốp"
-    chu_thich: "Bãi tập lái; sân thi A1 thật có hình số 8, vạch đường thẳng, vạch cản và đường gồ ghề"
-  - pexels: "6958538"
-    alt: "Người trẻ ngồi học bài với sách và vở ghi"
+  - pexels: "30355854"
+    alt: "Nữ sinh ngồi trong lớp học, cầm tài liệu ôn tập"
+  - pexels: "5530488"
+    alt: "Nữ sinh ngồi trước máy tính trong phòng máy"
 summary: "Đề thi A1 sắp đổi và nhiều người đang phân vân nên thi ngay hay chờ. Thi bằng lái A1 bao nhiêu câu, làm bao lâu, được sai mấy câu ở đề cũ và đề mới? Xem bảng so sánh để chọn thời điểm thi có lợi nhất cho bạn."
 faq:
   - q: "Thi bằng lái A1 năm 2026 bao nhiêu câu?"
@@ -64,7 +65,7 @@ Theo LuatVietnam, đề {{sl.gplx-a1-cau}} được bốc ngẫu nhiên từ b�
 
 Mỗi câu tính 1 điểm, mỗi câu có từ 2 đến 4 đáp án. Câu điểm liệt được bốc từ nhóm **{{sl.gplx-a1-liet}}** về tình huống mất an toàn nghiêm trọng; chọn sai câu này là trượt phần lý thuyết dù tổng điểm đủ.
 
-![Người trẻ ngồi học bài với sách và vở ghi](anh-3)
+![Nữ sinh ngồi trong lớp học, cầm tài liệu ôn tập](anh-3)
 
 Hai nhóm nặng điểm nhất là **quy tắc giao thông** và **biển báo**, cộng lại chiếm hơn nửa đề, nên đây là hai phần nên học trước. Cách nhớ nhanh theo nhóm biển có trong bài [mẹo học biển báo giao thông thi A1](/blog/meo-hoc-bien-bao-giao-thong-thi-a1); muốn luyện riêng thì vào [chương biển báo của bộ đề A1](/thi-bang-lai-xe-may/bien-bao).
 
@@ -76,6 +77,8 @@ Có hai cách trượt phần lý thuyết:
 2. **Sai câu điểm liệt.** Theo Thông tư 12/2025/TT-BCA, chỉ cần sai câu này là không đạt, kể cả khi đúng hết những câu khác.
 
 Về câu điểm liệt từ 1/3/2027: Tiền Phong, Người Quan Sát và Thư Viện Pháp Luật khi tóm tắt Thông tư 108/2026/TT-BCA đều chỉ nêu số câu, thời gian và điểm đạt, **không nói câu điểm liệt còn hay bỏ**. Chúng tôi chưa đọc được nguyên văn phụ lục ở điểm này nên không khẳng định. Cách an toàn nhất là vẫn học kỹ nhóm tình huống nguy hiểm, vì đây là kiến thức lái xe thật chứ không chỉ để thi.
+
+![Nữ sinh ngồi trước máy tính trong phòng máy](anh-4)
 
 Người dân tộc thiểu số không biết đọc, viết tiếng Việt được thi lý thuyết trên giấy. Từ 1/3/2027, đề trên giấy có **{{sl.gplx-2027-giay-cau}}**, làm trong **{{sl.gplx-2027-giay-phut}}**, đạt khi đúng từ **{{sl.gplx-2027-giay-dat}}**.
 

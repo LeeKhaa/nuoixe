@@ -8,14 +8,14 @@ category: kien-thuc
 cum: thi-bang-lai
 tool: /le-phi-thi-bang-lai
 anh:
-  - pexels: "34888554"
+  - tim: "Giấy phép lái xe Việt Nam"
     alt: "Người lái xe máy tập qua bãi có cọc và lốp xe"
-    chu_thich: "Bãi tập lái; phần thực hành A1 thi trên sân sát hạch, phí tính theo từng lần thi"
-  - pexels: "6749698"
-    alt: "Bác sĩ khám mắt cho người đến khám bằng máy soi"
-    chu_thich: "Khám mắt là một phần của khám sức khỏe lái xe; giá khám tùy nơi"
+  - pixabay: "5906819"
+    alt: "Bác sĩ lấy máu xét nghiệm cho thanh niên đi khám"
   - pixabay: "3044456"
     alt: "Máy tính bỏ túi đặt trên các tờ tiền đồng"
+  - tim: "Trung tâm sát hạch"
+    alt: "Thí sinh chạy xe máy trên sân sát hạch"
 summary: "Thi bằng lái A1 bao nhiêu tiền không chỉ là lệ phí nhà nước thu. Học phí, khám sức khỏe và tiền thi lại nếu trượt mới làm tổng tiền chênh nhau nhiều. Xem từng khoản, khoản nào bắt buộc, khoản nào bớt được, trước khi đóng tiền cho trung tâm."
 faq:
   - q: "Thi bằng lái A1 năm 2026 phí sát hạch bao nhiêu?"
@@ -75,11 +75,13 @@ Hồ sơ thi bằng lái cần giấy khám sức khỏe cho người lái xe. N
 
 Muốn tiết kiệm, hỏi trước giá ở bệnh viện công cấp quận, huyện gần nhà, và hỏi cơ sở đào tạo xem họ có đưa học viên đi khám theo đoàn không. Giấy khám có thời hạn, nên khám gần ngày nộp hồ sơ để không phải khám lại.
 
-![Bác sĩ khám mắt cho người đến khám bằng máy soi](anh-2)
+![Bác sĩ lấy máu xét nghiệm cho thanh niên đi khám](anh-2)
 
 ## Thi trượt thì tốn thêm bao nhiêu?
 
 Phí sát hạch tính **theo lần thi**, nên trượt phần nào thì thi lại phần đó và nộp phí phần đó. Từ 1/7/2026, Thông tư 108/2026/TT-BCA (thay Thông tư 12/2025/TT-BCA) quy định thí sinh A1 thi lần lượt lý thuyết, bài 1, bài 2, và **không đạt phần trước thì không được thi phần sau**; kết quả lý thuyết đã đạt được **bảo lưu {{sl.gplx-bao-luu}}**.
+
+![Thí sinh chạy xe máy trên sân sát hạch](anh-4)
 
 | Tình huống | Phải nộp thêm |
 |---|---|

@@ -8,13 +8,14 @@ category: chon-xe
 tool: /chi-phi-nuoi-xe
 cars: []
 anh:
-  - commons: "File:Honda Wave 125 S 2007.jpg"
-    alt: "Xe số Honda Wave màu xanh dương đỗ bên hồ"
-    chu_thich: "Honda Wave 125 S bản Thái Lan đời 2007, kiểu dáng khác Wave Alpha bán ở Việt Nam"
-  - pexels: "20860238"
-    alt: "Thanh niên đi xe tay ga trên phố"
-  - pexels: "11292442"
+  - pexels: "34022740"
+    alt: "Học sinh đứng cạnh xe máy trước cổng trường"
+  - pexels: "34022703"
+    alt: "Nam sinh ngồi đọc sách cạnh chiếc xe tay ga"
+  - tim: "Vietnamese student motorbike"
     alt: "Hai người đội mũ bảo hiểm đi xe máy trên phố"
+  - pexels: "34022690"
+    alt: "Hai thanh niên dừng xe tay ga trò chuyện trên phố"
 summary: "Mua xe máy cho sinh viên, giá xe chỉ là bước đầu. Tiền xăng, gửi xe, giấy tờ và cả khoản góp nếu mua trả góp mới quyết định ví tiền sinh viên có thở được hay không. Xem bảng so sánh và các khoản hay bị quên trước khi đi xem xe."
 faq:
   - q: "Sinh viên nên chọn mua xe số hay xe tay ga?"
@@ -30,7 +31,7 @@ Khi chuẩn bị bước vào giảng đường, nhu cầu di chuyển của sin
 *   **Mức tiêu thụ xăng:** Quãng đường đi học mỗi ngày dao động từ 15 km/ngày đến 30 km/ngày. Chọn một mẫu xe tiết kiệm xăng giúp giảm bớt gánh nặng sinh hoạt phí mỗi tháng.
 *   **Chi phí bảo dưỡng và sửa chữa:** Các dòng xe phổ thông, phụ tùng dễ tìm, giá sửa chữa hợp lý sẽ giúp bạn không phải lo lắng nhiều khi xe gặp trục trặc trên đường.
 
-![Thanh niên đi xe tay ga trên phố](anh-2)
+![Nam sinh ngồi đọc sách cạnh chiếc xe tay ga](anh-2)
 
 ## So sánh các mẫu xe máy phổ biến dành cho sinh viên
 
@@ -44,6 +45,8 @@ Tùy vào nhu cầu sử dụng cốp chứa đồ hay ưu tiên độ bền b�
 | [{{vision.ten}}](/xe/vision) | {{vision.gia}} | {{vision.l100}} L/100 km | {{vision.xang30}} | {{vision.nuoi30}} |
 
 Dòng xe số như [Honda Wave Alpha 110](/xe/wave-alpha-110) hay [Yamaha Sirius FI](/xe/sirius-fi) có mức giá ban đầu rất vừa vặn với túi tiền sinh viên. Trong khi đó, nếu cần sàn để chân sạch sẽ khi trời mưa và cốp xe rộng để chứa laptop hay tài liệu học tập, các lựa chọn như [Honda Vision](/xe/vision) hoặc [Yamaha Janus 125](/xe/janus-125) lại đem lại sự tiện lợi vượt trội. Muốn xem kỹ mẫu ga nào ăn ít xăng nhất, đọc thêm bài [xe tay ga tiết kiệm xăng nhất](/blog/xe-tay-ga-tiet-kiem-xang-nhat); nữ sinh dáng nhỏ có thể xem [7 mẫu xe máy cho nữ nhẹ, yên thấp](/blog/xe-may-cho-nu), hoặc đặt hai mẫu cạnh nhau bằng công cụ [so sánh xe máy](/so-sanh-xe).
+
+![Hai thanh niên dừng xe tay ga trò chuyện trên phố](anh-4)
 
 ## Ước tính chi phí nuôi xe hàng tháng của sinh viên
 

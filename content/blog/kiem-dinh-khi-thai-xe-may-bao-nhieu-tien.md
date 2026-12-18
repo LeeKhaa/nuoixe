@@ -11,11 +11,12 @@ anh:
   - commons: "File:Roundabout at Nguyen Hue - Le Loi intersection, Saigon.jpg"
     alt: "Xe máy và taxi ở vòng xoay Nguyễn Huệ, TP.HCM"
     chu_thich: "TP.HCM cùng Hà Nội là nơi bắt đầu kiểm định khí thải xe máy từ 01/07/2027"
-  - commons: "File:Mekanik motor - motorcycle mechanic.jpg"
-    alt: "Thợ tháo lắp động cơ xe máy số trong xưởng"
-    chu_thich: "Bảo dưỡng định kỳ giúp xe dễ đạt chuẩn khí thải (ảnh minh hoạ)"
-  - pexels: "5803398"
-    alt: "Ống xả và động cơ xe máy nhìn cận cảnh"
+  - pexels: "41067372"
+    alt: "Thợ sửa xe máy ngay trên vỉa hè thành phố"
+  - pexels: "12741630"
+    alt: "Kỹ thuật viên kiểm tra xe máy trong xưởng dịch vụ"
+  - pexels: "27349702"
+    alt: "Cảnh sát giao thông đứng làm nhiệm vụ bên đường"
 summary: "Xe máy sắp phải đi kiểm định khí thải và ai cũng hỏi: kiểm định khí thải xe máy bao nhiêu tiền? Có điều đã chắc chắn, có điều vẫn chờ văn bản, và lịch của bạn tùy nơi đăng ký xe. Xem ngay để chuẩn bị đúng lúc, không mất tiền oan."
 faq:
   - q: "Kiểm định khí thải xe máy lần đầu có mất tiền không?"
@@ -91,11 +92,13 @@ Hồ sơ chủ yếu là **giấy tờ về đăng ký xe**. Xe đã cải tạo
 
 Giấy chứng nhận điện tử là lý do bạn nên kiểm tra trước thông tin đăng ký xe của mình: xe mua lại chưa sang tên sẽ vướng ở bước hồ sơ. Nếu đang dùng xe cũ đứng tên người khác, đọc bài [mua xe máy cũ có nên sang tên không](/blog/mua-xe-may-cu-co-nen-sang-ten-khong) để xử lý trước mốc kiểm định.
 
-![Ống xả và động cơ xe máy nhìn cận cảnh](anh-3)
+![Kỹ thuật viên kiểm tra xe máy trong xưởng dịch vụ](anh-3)
 
 ## Không kiểm định khí thải xe máy bị phạt bao nhiêu?
 
 Theo **điểm b khoản 1 Điều 32 Nghị định 168/2024/NĐ-CP**, cá nhân là chủ xe mô tô, xe gắn máy đưa xe không có giấy chứng nhận kiểm định khí thải, giấy đã hết hạn hoặc giấy không do cơ quan có thẩm quyền cấp bị phạt **{{sl.phat-khong-kdkt-tu}} đến {{sl.phat-khong-kdkt-den}}**. Chủ xe là tổ chức chịu mức gấp đôi. Số tra ngày {{sl.phat-khong-kdkt-tu.ngay}}.
+
+![Cảnh sát giao thông đứng làm nhiệm vụ bên đường](anh-4)
 
 Mức phạt này chỉ có ý nghĩa khi lộ trình ở địa phương đã bắt đầu và hết {{sl.kdkt-gia-han}} để hoàn thành. Ví dụ ở Hà Nội, TP.HCM, lộ trình bắt đầu từ 01/07/2027 nên hiện nay lỗi này chưa bị xử phạt ở hai thành phố. Còn lỗi xe không có ống xả hoặc ống xả không đạt chuẩn khí thải, tiếng ồn thì đang áp dụng và nặng hơn nhiều: xem [bảng mức phạt lỗi xe máy](/muc-phat-xe-may) để tra đủ.
 
@@ -124,7 +127,7 @@ Xe gắn máy sản xuất năm 2016 chưa có mức riêng trong bảng của q
 
 Xe càng mới thì mức phải đạt càng cao, nhưng xe mới cũng thường đạt dễ hơn vì động cơ và bộ xử lý khí thải còn tốt. Một chiếc [{{vision.ten}}](/xe/vision) mua năm 2020 phải đạt Mức 3; một chiếc [{{wave-alpha-110.ten}}](/xe/wave-alpha-110) đời 2010 chỉ cần Mức 2. Nhóm cần để ý nhất là xe đã chạy nhiều năm mà ít bảo dưỡng, nhất là ở Hà Nội, TP.HCM với mốc Mức 2 từ 01/01/2028.
 
-![Thợ sửa xe tháo lắp động cơ xe máy số trong xưởng](anh-2)
+![Thợ sửa xe máy ngay trên vỉa hè thành phố](anh-2)
 
 ## Nên chuẩn bị gì từ bây giờ?
 
