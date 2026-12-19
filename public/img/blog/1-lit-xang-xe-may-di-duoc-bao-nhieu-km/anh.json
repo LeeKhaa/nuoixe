@@ -1,5 +1,5 @@
 {
-  "hash": "93b3c109fc0f",
+  "hash": "787c72f2bd7e",
   "cover": "cover.jpg",
   "items": [
     {
@@ -62,30 +62,13 @@
         800,
         1200
       ],
-      "spec": "tim:Vietnam petrol station refueling scooter:1:",
+      "spec": "pexels:19708425",
       "nguon": "pexels",
-      "query": "Vietnam petrol station refueling scooter",
-      "chon": 1,
-      "chosen": "pexels:35022880",
-      "ungVien": [
-        "pexels:35022880",
-        "pexels:19708425",
-        "pexels:19059918",
-        "pexels:33046834",
-        "pexels:21930909",
-        "pexels:41352630",
-        "pexels:33455651",
-        "pexels:41582480",
-        "pixabay:1839760",
-        "pixabay:1914310",
-        "pixabay:6999638",
-        "pixabay:7908694"
-      ],
-      "moTa": "Aerial view of a gas station with people fueling motorcycles at night.",
-      "credit": "Ảnh: Pham Huynh  Tuan Vy · Pexels",
-      "artist": "Pham Huynh  Tuan Vy",
+      "moTa": "Busy street scene with vehicles and pedestrians at a Petrolimex gas station under daylight.",
+      "credit": "Ảnh: Thái Nguyễn · Pexels",
+      "artist": "Thái Nguyễn",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/nighttime-gas-station-with-motorcyclists-35022880/"
+      "source": "https://www.pexels.com/photo/cars-and-people-walking-and-riding-motor-scooters-on-street-19708425/"
     }
   ]
 }
