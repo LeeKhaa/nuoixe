@@ -20,6 +20,12 @@ Công cụ rà: `npm run build && node scripts/kiem-seo.js` (thêm `--chi-tiet` 
 
 ## Nhật ký
 
+### 2026-12-19 — NHANH (SEO Executive, thứ Bảy)
+- **Build/test**: `main` 4156b38, `npm test` 263/263, build 1.019 file HTML, sitemap 749 URL.
+- **Trang đổi 24 giờ**: bài `xe-may-bao-nhieu-kg` (18/12 chiều), `xe-so-hay-xe-ga-tiet-kiem-xang-hon` (19/12 sáng), ảnh/alt nhiều bài cũ, CSS link trang thi, mốc quy định. Rà: P0 0 · P1 0 · P2 1.
+- **Đã sửa (PR này)**: mô tả `/blog/trang/2` 107 ký tự (ngoài 120–160, xuất hiện khi blog sang trang 2) → ghi rõ dải bài "bài 31 trong 31 bài…" (`blog.controller.js`). P2 còn 0.
+- **GSC** (Windsor, số đến 17/12): URL lạ chỉ còn bản `http://` 1 hiển thị/trang (dữ liệu cũ, canonical đúng). Không trang tụt. 263 trang có hiển thị trong 7 ngày.
+
 ### 2026-12-18 — NHANH (SEO Executive, thứ Sáu)
 - **Build/test**: `main` dffb577, `npm test` 258/258, build 745 trang + 404, 1.015 file HTML, sâu nhất 3 click.
 - **Trang đổi 24 giờ**: 3 bài mới `phat-nguoi-xe-may` (17/12 trưa), `thi-bang-lai-a1-hay-a` (17/12 chiều), `dau-gia-bien-so-xe-may` (18/12 sáng); giao diện GĐ5 (khung 1200px, trang thi/công cụ); title/mô tả 4 bài blog (PR #77). Rà: P0 0 · P1 0 · P2 1.334 (anchor "chi tiết" 1.036, mô tả 293, title > 60 còn 5: `/`, `/luat-xe-may`, `/muc-phat-xe-may`, `/muc-phat-o-to` (62, mới), `/xe/wave-alpha-phien-ban-co-dien`). Ba bài mới: `kiem-bai` đạt, 0 ô số chưa điền. Bài `thi-bang-lai-a1-hay-a` thiếu link về trụ cột /thi-bang-lai-xe-may → đã thêm.

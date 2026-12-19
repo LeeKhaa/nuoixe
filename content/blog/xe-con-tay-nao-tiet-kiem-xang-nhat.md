@@ -92,7 +92,7 @@ Nhiều người nghĩ xe côn tay luôn "uống xăng". Số hãng công bố c
 | Tay ga | [{{air-blade-125.ten}}](/xe/air-blade-125) | {{air-blade-125.l100}} | {{air-blade-125.xang30}} |
 | Côn tay | [{{exciter-155-vva.ten}}](/xe/exciter-155-vva) | {{exciter-155-vva.l100}} | {{exciter-155-vva.xang30}} |
 
-{{exciter-155-vva.ten}} ăn xăng ngang một chiếc tay ga 125 cc như {{air-blade-125.ten}}, dù máy lớn hơn. Xe số vẫn là nhóm tiết kiệm nhất. Nếu tiền xăng là ưu tiên số một, xem thêm bài [xe tay ga tiết kiệm xăng nhất](/blog/xe-tay-ga-tiet-kiem-xang-nhat) và [cẩm nang chọn xe máy](/chon-xe-may) để so cả ba kiểu xe.
+{{exciter-155-vva.ten}} ăn xăng ngang một chiếc tay ga 125 cc như {{air-blade-125.ten}}, dù máy lớn hơn. Xe số vẫn là nhóm tiết kiệm nhất, nhưng chênh với xe ga nhiều hay ít còn tùy từng cặp xe: xem bảng so cùng hãng ở bài [xe số hay xe ga tiết kiệm xăng hơn](/blog/xe-so-hay-xe-ga-tiet-kiem-xang-hon). Nếu tiền xăng là ưu tiên số một, xem thêm bài [xe tay ga tiết kiệm xăng nhất](/blog/xe-tay-ga-tiet-kiem-xang-nhat) và [cẩm nang chọn xe máy](/chon-xe-may) để so cả ba kiểu xe.
 
 ![Xe tay ga, xe số và côn tay chạy cùng phố TP.HCM](anh-4)
 
