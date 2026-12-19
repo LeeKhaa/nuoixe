@@ -27,8 +27,11 @@ tests/                   node:test (~263 test)
 .github/workflows/       ci.yml + việc tự động (giá xăng, giá xe, mốc quy định, dựng lại ngày đổi, IndexNow…)
 ```
 
-## Bản React (đang chuyển dần, chưa lên web)
-React Router 8 (chế độ framework) + TypeScript trong `web/`, chạy song song với build cũ. Mọi trang prerender ra HTML.
+## Bản React (đang chạy trên web)
+React Router 8 (chế độ framework) + TypeScript trong `web/`. Mọi trang prerender ra HTML. `npm run build` dựng bản cũ
+vào `dist/` rồi dựng `web/` và chép đè trang đã chuyển (scripts/gop-react.js); `NO_REACT=1` chỉ dựng bản cũ (test dùng).
+CSP nằm trong `<meta>` từng trang (React nhúng dữ liệu riêng từng trang), header chỉ còn frame-ancestors.
+`?v=` của /css, /js do React gắn lúc dựng (lib/asset.ts, VITE_ASSET_V), không sửa HTML sau dựng (lệch hydrate).
 ```
 web/react-router.config.ts  prerender danh sách trang
 web/app/routes.ts           bảng đường dẫn (thêm trang: 1 dòng + MIGRATED ở web/prerender.ts)
@@ -47,7 +50,7 @@ web/app/types/              kiểu dữ liệu dùng chung
   1 route `routes/gplx.tsx` tìm trang trong app/routes.js rồi chọn giao diện ở components/gplx/; tiến độ lưu máy
   ở lib/gplx-store.ts (cùng khóa bản cũ), thi khi mất mạng ở hooks/useOffline.ts. /admin: khung React
   (routes/admin.tsx, hooks/useAdmin.ts), màn hình vẫn là mô-đun public/js/admin/*.js tải lúc chạy, dùng chung core.js.
-  Còn: 404 + Worker (chuyển deploy sang bản React).
+  Còn ở bản cũ: trang 404 (Mustache). Worker không đổi (chỉ /api/*).
 - Trang controller cũ chưa khai kiểu: loader trả `ViewData` (types/page.ts), khai kiểu cục bộ khi dùng.
 - Danh sách trang dựng sẵn: `web/prerender.ts` (MIGRATED lọc từ app/routes.js).
 

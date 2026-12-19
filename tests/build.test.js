@@ -792,22 +792,25 @@ test('blog phân trang: trang 2 không có khối nổi bật, có thanh chuyể
   assert.notEqual(out.first, out.first2);
 });
 
-test('bảo mật: HSTS + CSP có mã băm khớp mọi script viết trong trang, không có on…= trong HTML', async () => {
+test('bảo mật: HSTS + CSP (meta từng trang) có mã băm khớp mọi script viết trong trang, không có on…= trong HTML', async () => {
   const { inlineHashes } = await import('../scripts/build.js');
   const headers = read('/_headers');
   assert.match(headers, /Strict-Transport-Security: max-age=31536000/);
-  const csp = headers.match(/Content-Security-Policy: (.*)/)[1];
-  assert.match(csp, /default-src 'self'/);
-  assert.match(csp, /object-src 'none'/);
-  assert.match(csp, /frame-ancestors 'none'/);
-  assert.doesNotMatch(csp, /script-src[^;]*'unsafe-inline'/);
+  assert.match(headers, /Content-Security-Policy: frame-ancestors 'none'/);
   const files = fs.readdirSync(new URL('../dist', import.meta.url), { recursive: true }).filter((f) => f.endsWith('.html'));
   const htmls = files.map((f) => read(`/${f}`));
-  const hashes = inlineHashes(htmls);
-  assert.ok(hashes.length >= 2 && hashes.length <= 8, `số đoạn script trong trang: ${hashes.length}`);
-  for (const h of hashes) assert.ok(csp.includes(h), `thiếu ${h}`);
-  // Xử lý sự kiện viết thẳng trong thẻ (onclick=…) bị CSP chặn: phải gắn bằng JS
-  files.forEach((f, i) => assert.doesNotMatch(htmls[i], /<[a-z][^>]*\son[a-z]+="/i, f));
+  files.forEach((f, i) => {
+    const csp = htmls[i].match(/<meta http-equiv="Content-Security-Policy" content="([^"]*)">/)?.[1];
+    assert.ok(csp, `${f}: thiếu CSP`);
+    assert.match(csp, /default-src 'self'/);
+    assert.match(csp, /object-src 'none'/);
+    assert.doesNotMatch(csp, /script-src[^;]*'unsafe-inline'/);
+    // CSP phải đứng trước mọi script
+    assert.ok(htmls[i].indexOf('Content-Security-Policy') < htmls[i].indexOf('<script'), `${f}: CSP sau script`);
+    for (const h of inlineHashes([htmls[i]])) assert.ok(csp.includes(h), `${f}: thiếu ${h}`);
+    // Xử lý sự kiện viết thẳng trong thẻ (onclick=…) bị CSP chặn: phải gắn bằng JS
+    assert.doesNotMatch(htmls[i], /<[a-z][^>]*\son[a-z]+="/i, f);
+  });
 });
 
 test('a11y: chip chương là link (aria-current), không gắn aria-pressed', () => {
