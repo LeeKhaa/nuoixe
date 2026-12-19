@@ -49,7 +49,7 @@ export async function dataPage(main, params = new URLSearchParams()) {
     <div class="ad-stack">
       <section class="ad-card">
         <div class="ad-card__head"><h2>Việc cập nhật</h2></div>
-        ${[['Cập nhật giá xăng', 'cap-nhat-xang.yml', d.xang.runs, 'mỗi ngày 7:23 và 16:23'], ['Cập nhật giá xe', 'cap-nhat-xe.yml', d.xe.runs, 'thứ Hai 8:41']].map(([t, f, runs, lich]) => `
+        ${[['Cập nhật giá xăng', 'cap-nhat-xang.yml', d.xang.runs, 'mỗi ngày 15:05'], ['Cập nhật giá xe', 'cap-nhat-xe.yml', d.xe.runs, 'thứ Hai 8:41']].map(([t, f, runs, lich]) => `
         <div class="ad-job">
           <div class="ad-card__row"><span><b>${t}</b><small class="ad-sub">${lich}</small></span><button class="btn btn--secondary btn--sm" type="button" data-run="${f}">Chạy lại</button></div>
           <ol class="ad-runs">${runs.map((r) => `<li><a href="${esc(r.url)}" target="_blank" rel="noopener">${runBadge(r)}</a><span title="${esc(when(r.at))}">${esc(ago(r.at))}</span></li>`).join('') || '<li class="ad-muted">Chưa chạy lần nào</li>'}</ol>

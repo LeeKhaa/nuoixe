@@ -67,6 +67,9 @@ npx wrangler deploy --dry-run         # kiểm cấu hình Worker
 - Không sao chép thiết kế VnExpress.
 - Giữ nút "Hỏi trợ lý"; khung trợ lý không có dòng chữ nhỏ cuối khung (đã xoá theo yêu cầu).
 - Tác giả bài: "Admin". Không có nút "Báo sai số liệu". Đầu trang chỉ có tiêu đề.
+- Bài admin tự viết (tạo ở /admin → `tu_viet: true`) đăng thẳng, không qua bộ luật bài AI (`checkPost`), chỉ chặn
+  thiếu tiêu đề và ô `{{khóa}}` sai (làm hỏng build). Bài AI viết nháp vẫn kiểm tra đủ.
+- Giá xăng cào 1 lần/ngày lúc 15:05 giờ VN (`cap-nhat-xang.yml` + `worker/nhac-gio.js`).
 - Đề thi A1/A từ 01/03/2027 (Thông tư 108/2026): 40 câu, 27 phút, đạt 36/40, không quy định điểm liệt.
   Số câu từng chương chưa công bố → tạm chia theo tỉ lệ bộ 250 câu (`provisional` trong gplx.model.js),
   trang ghi rõ là tạm. Ô tô, B1 giữ đề cũ + báo chờ đến khi đủ số liệu mọi hạng.
@@ -80,7 +83,7 @@ npx wrangler deploy --dry-run         # kiểm cấu hình Worker
   sa hình, mẹo nhớ, thi thử như thật, thi khi mất mạng (service worker), tự đổi đề theo ngày.
 - Blog + 4 trang trụ cột (nuôi xe, trả góp, chọn xe, luật xe máy); số trong bài điền từ `{{khóa}}`.
 - Trợ lý chat (Gemini/Groq, giới hạn lượt, Turnstile), 👍/👎.
-- /admin (Cloudflare Access): viết/sửa/xoá/khôi phục bài, ảnh, hẹn giờ đăng, kế hoạch bài, số liệu,
+- /admin (Cloudflare Access): soạn bài trực quan kiểu Word (`public/js/admin/soan.js`, lưu xuống vẫn là Markdown; tab "Mã" sửa thẳng Markdown), viết/sửa/xoá/khôi phục bài, ảnh, hẹn giờ đăng, kế hoạch bài, số liệu,
   lượt dùng công cụ + link 404, Search Console, trạng thái bản dựng và việc tự động.
 - Vận hành: CI trình duyệt, canh web sập, sao lưu KV, Dependabot, IndexNow, nhắc giờ workflow từ cron Worker.
 - Giao diện máy tính + điện thoại hoàn chỉnh, chế độ tối.

@@ -231,7 +231,7 @@ export function editable(raw) {
     title: String(front.title || ''), category: front.category || '', description: String(front.description || ''),
     summary: String(front.summary || ''), trai_nghiem: String(front.trai_nghiem || ''), tool: front.tool || '', cars: front.cars || [],
     faq: (front.faq || []).map((x) => ({ q: String(x?.q || ''), a: String(x?.a || '') })),
-    draft: !!front.draft, date: String(front.date || ''), updated: String(front.updated || ''), reviewed: String(front.reviewed || ''),
+    draft: !!front.draft, tu_viet: !!front.tu_viet, date: String(front.date || ''), updated: String(front.updated || ''), reviewed: String(front.reviewed || ''),
     anh: Array.isArray(front.anh) ? front.anh.map((a) => ({ alt: String(a?.alt || ''), chu_thich: String(a?.chu_thich || ''), from: a?.tai_len ? 'tai-len' : 'commons' })) : [], body: parts.body.replace(/^\n/, ''),
   };
 }
@@ -268,6 +268,7 @@ export function compose(oldRaw, input, action, now = vnNow()) {
     const fresh = new Document({});
     fresh.contents = fresh.createNode({});
     fresh.set('title', clean.title);
+    fresh.set('tu_viet', true); // bài admin tự viết: đăng không qua bộ luật bài AI
     for (const k of ['description']) if (doc.has(k)) fresh.set(k, doc.get(k));
     fresh.set('date', now);
     for (const k of ['category', 'tool']) if (doc.has(k)) fresh.set(k, doc.get(k));

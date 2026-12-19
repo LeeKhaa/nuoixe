@@ -8,8 +8,7 @@ export const REPO = 'LeeKhaa/nuoixe';
 // Giờ UTC, giống cron trong .github/workflows/*.yml. days: thứ trong tuần (0 = Chủ nhật), bỏ trống = mỗi ngày.
 // only: việc chỉ Cloudflare hẹn giờ (workflow không có schedule), vì chạy 2 lần sẽ hỏng (vd 2 bài nháp).
 export const JOBS = [
-  { file: 'cap-nhat-xang.yml', at: '00:23' },
-  { file: 'cap-nhat-xang.yml', at: '09:23' },
+  { file: 'cap-nhat-xang.yml', at: '08:05' }, // 15:05 giờ VN, 1 lần/ngày
   { file: 'cap-nhat-xe.yml', at: '01:41', days: [1] },
   { file: 'cap-nhat-moc.yml', at: '02:13' },
   { file: 'doi-ngay.yml', at: '17:07' }, // dựng lại web ngày đổi quy định (0:07 giờ VN)

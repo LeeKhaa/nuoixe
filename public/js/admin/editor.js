@@ -1,5 +1,6 @@
-// Trình soạn bài: tiêu đề, nội dung Markdown (thanh công cụ, chèn ô số), thông tin bài, xem trước đúng giao diện blog,
-// kiểm tra theo đúng luật lúc build, lưu nháp / đăng / ẩn, lịch sử và khôi phục bản cũ.
+// Trình soạn bài: tiêu đề, nội dung soạn trực quan như Word (lưu xuống vẫn là Markdown, có tab xem mã), chèn ô số,
+// thông tin bài, xem trước đúng giao diện blog, lưu nháp / đăng / ẩn, lịch sử và khôi phục bản cũ.
+// Bài admin tự viết (tu_viet) đăng thẳng; bài AI viết nháp vẫn kiểm tra theo luật lúc build.
 import { api, meta, esc, when, ago, toast, errorBox, setGuard, openDialog } from './app.js';
 import {
   fillSafe, unknownKeys, validate, autoDescription, guessCategory, cleanPasted, render, placeImages, postImages, checkPost, slugify, dropImageRef, POST_LIMITS, humanChecks,
@@ -7,8 +8,9 @@ import {
 import { uploadDialog, RULES as IMG } from './anh.js';
 import { deletePost } from './xoa.js';
 import { seoCard } from './hieuqua.js';
+import { toHtml, toMd, cleanPaste, chip } from './soan.js';
 
-const EMPTY = { title: '', category: '', description: '', summary: '', trai_nghiem: '', tool: '', cars: [], faq: [], draft: true, date: '', updated: '', reviewed: '', anh: [], body: '' };
+const EMPTY = { title: '', category: '', description: '', summary: '', trai_nghiem: '', tool: '', cars: [], faq: [], draft: true, tu_viet: false, date: '', updated: '', reviewed: '', anh: [], body: '' };
 const vnNow = () => new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 16);
 
 // Kiểm tra như lúc build: errors chặn đăng, notes là gợi ý
@@ -20,6 +22,7 @@ export function check(post, slug, m, { publish, manifest = m.images[slug] || nul
   const front = {
     title: f(post.title), category: post.category, description: f(post.description), summary: f(post.summary),
     tool: post.tool || undefined, cars: post.cars, faq: post.faq.map((x) => ({ q: f(x.q), a: f(x.a) })), date: post.date || vnNow(), anh: post.anh,
+    tu_viet: post.tu_viet || undefined,
   };
   const body = f(cleanPasted(post.body));
   if (!front.description) { front.description = autoDescription(body); front.descriptionAuto = true; }
@@ -30,6 +33,8 @@ export function check(post, slug, m, { publish, manifest = m.images[slug] || nul
   const { html, toc } = render(placeImages(body, images));
   const p = { ...front, html, body, images, imagesMissing: front.anh?.length > 0 && !manifest };
   if (publish && !vErrors.length) errors.push(...checkPost(p, { paths: new Set(m.paths), carSlugs: new Set(m.cars.map((c) => c.slug)) }));
+  // Bài tự viết: chỉ chặn lỗi làm hỏng bản dựng (thiếu tiêu đề, ô số sai), không gợi ý, không chấm "giống người viết"
+  if (post.tu_viet) return { errors, notes, human: [], html, toc, front, images };
   if (!post.faq.length) notes.push('Chưa có hỏi đáp (FAQ): Google và trợ lý AI hay lấy phần này.');
   if (!post.summary.trim()) notes.push('Chưa có sapo (đoạn dẫn ở đầu bài).');
   if (front.description.length < 120) notes.push(`Mô tả trên Google mới ${front.description.length} ký tự, nên 120–160.`);
@@ -63,7 +68,7 @@ export const henBadge = (h) => (h.error ? '<span class="badge badge--danger">H�
 export async function editor(main, slug) {
   let m, data;
   try {
-    [m, data] = await Promise.all([meta(), slug ? api(`post?slug=${encodeURIComponent(slug)}`) : { post: { ...EMPTY }, sha: null }]);
+    [m, data] = await Promise.all([meta(), slug ? api(`post?slug=${encodeURIComponent(slug)}`) : { post: { ...EMPTY, tu_viet: true }, sha: null }]);
   } catch (e) { main.innerHTML = errorBox(e); return; }
   // Lịch hẹn đăng của bài nháp (KV); lỗi đọc lịch thì coi như chưa hẹn
   const hen = slug && data.post.draft ? await api('schedule').then((r) => r.items?.[slug] || null, () => null) : null;
@@ -97,24 +102,38 @@ export async function editor(main, slug) {
           <div class="segmented ad-seg" role="tablist">
             <button class="segmented__item" type="button" role="tab" data-tab="write">Soạn</button>
             <button class="segmented__item" type="button" role="tab" data-tab="preview">Xem trước</button>
+            <button class="segmented__item" type="button" role="tab" data-tab="md" title="Mã Markdown của bài, cho ai quen viết Markdown">Mã</button>
           </div>
           <div class="ad-tools" id="ed-tools" role="toolbar" aria-label="Định dạng">
-            <button type="button" data-md="h2" title="Mục lớn (##)">H2</button>
-            <button type="button" data-md="h3" title="Mục nhỏ (###)">H3</button>
+            <select class="ad-tools__fmt" id="ed-fmt" aria-label="Kiểu đoạn" title="Kiểu đoạn">
+              <option value="p">Đoạn văn</option><option value="h2">Tiêu đề mục</option><option value="h3">Tiêu đề mục nhỏ</option>
+            </select>
             <span class="ad-tools__sep"></span>
-            <button type="button" data-md="b" title="Chữ đậm (Ctrl+B)"><b>B</b></button>
-            <button type="button" data-md="i" title="Chữ nghiêng (Ctrl+I)"><i>I</i></button>
-            <button type="button" data-md="link" title="Chèn link">Link</button>
+            <button type="button" data-cmd="bold" title="Chữ đậm (Ctrl+B)"><b>B</b></button>
+            <button type="button" data-cmd="italic" title="Chữ nghiêng (Ctrl+I)"><i>I</i></button>
+            <button type="button" data-cmd="link" title="Chèn link (Ctrl+K)">Link</button>
+            <button type="button" data-cmd="unlink" title="Bỏ link ở chữ đang chọn">Bỏ link</button>
             <span class="ad-tools__sep"></span>
-            <button type="button" data-md="ul" title="Danh sách chấm">• Danh sách</button>
-            <button type="button" data-md="ol" title="Danh sách số">1. Danh sách</button>
-            <button type="button" data-md="table" title="Chèn bảng">Bảng</button>
-            <button type="button" data-md="quote" title="Trích dẫn">Trích</button>
+            <button type="button" data-cmd="ul" title="Danh sách chấm">• Danh sách</button>
+            <button type="button" data-cmd="ol" title="Danh sách số">1. Danh sách</button>
+            <button type="button" data-cmd="quote" title="Trích dẫn">Trích dẫn</button>
+            <button type="button" data-cmd="table" title="Chèn bảng">Bảng</button>
+            <span class="ad-tools__tbl" id="ed-tbl" hidden>
+              <button type="button" data-cmd="row" title="Thêm dòng dưới ô đang chọn">+ Dòng</button>
+              <button type="button" data-cmd="col" title="Thêm cột bên phải ô đang chọn">+ Cột</button>
+              <button type="button" data-cmd="rmrow" title="Xoá dòng đang chọn">− Dòng</button>
+              <button type="button" data-cmd="rmcol" title="Xoá cột đang chọn">− Cột</button>
+            </span>
             <span class="ad-tools__sep"></span>
-            <button type="button" class="ad-tools__num" data-md="num" title="Chèn ô số liệu {{khóa}}">{{ }} Chèn số liệu</button>
+            <button type="button" data-cmd="undo" title="Hoàn tác (Ctrl+Z)" aria-label="Hoàn tác">↶</button>
+            <button type="button" data-cmd="redo" title="Làm lại (Ctrl+Y)" aria-label="Làm lại">↷</button>
+            <span class="ad-tools__sep"></span>
+            <button type="button" class="ad-tools__num" data-cmd="num" title="Chèn số tự cập nhật (giá xăng, giá xe, phí…)">{{ }} Chèn số liệu</button>
           </div>
         </div>
-        <textarea class="ad-body-input" id="ed-body" spellcheck="false" placeholder="Viết nội dung bài bằng Markdown. Dùng ## cho mục lớn, ### cho mục nhỏ. Số liệu nên chèn bằng ô {{khóa}} để tự cập nhật."></textarea>
+        <div class="ad-rte post__body" id="ed-rte" contenteditable="true" role="textbox" aria-multiline="true" aria-label="Nội dung bài" spellcheck="true"
+          data-ph="Gõ nội dung bài ở đây, như trong Word. Chọn “Tiêu đề mục” cho mỗi phần lớn của bài. Có thể dán thẳng từ Word hoặc Google Docs."></div>
+        <textarea class="ad-body-input" id="ed-body" spellcheck="false" hidden placeholder="Mã Markdown của bài: ## mục lớn, ### mục nhỏ, **đậm**, [chữ](link). Ô số {{khóa}} tự cập nhật."></textarea>
         <div class="ad-preview" id="ed-preview" hidden></div>
       </div>
     </div>
@@ -164,13 +183,14 @@ export async function editor(main, slug) {
 
   const $ = (s) => main.querySelector(s);
   if ($('#ed-seo')) seoCard($('#ed-seo'), slug);
+  const rte = $('#ed-rte');
   const title = $('#ed-title'), body = $('#ed-body'), desc = $('#ed-desc'), sum = $('#ed-sum'), exp = $('#ed-exp'), cat = $('#ed-cat'), tool = $('#ed-tool');
   // Ô chữ ở cột phải tự cao theo nội dung
   const grow = (el) => { el.style.height = 'auto'; el.style.height = `${el.scrollHeight + 2}px`; };
   const growAll = () => main.querySelectorAll('.ad-ta').forEach(grow);
   main.addEventListener('input', (e) => { if (e.target.classList?.contains('ad-ta')) grow(e.target); });
   const fillForm = () => {
-    title.value = st.post.title; body.value = st.post.body; desc.value = st.post.description; sum.value = st.post.summary; exp.value = st.post.trai_nghiem || '';
+    title.value = st.post.title; body.value = st.post.body; if (!rte.firstElementChild || toMd(rte) !== st.post.body) drawRte(); desc.value = st.post.description; sum.value = st.post.summary; exp.value = st.post.trai_nghiem || '';
     cat.value = st.post.category || ''; tool.value = st.post.tool || '';
     drawCars(); drawFaq(); requestAnimationFrame(growAll);
   };
@@ -205,7 +225,7 @@ export async function editor(main, slug) {
   cat.addEventListener('change', () => { st.post.category = cat.value; changed(); });
   tool.addEventListener('change', () => { st.post.tool = tool.value; changed(); });
   // Ô đang gõ cuối cùng: nơi chèn ô số
-  main.addEventListener('focusin', (e) => { if (e.target === body || e.target === title || e.target.hasAttribute?.('data-field')) st.lastField = e.target; });
+  main.addEventListener('focusin', (e) => { if (e.target === rte || e.target === body || e.target === title || e.target.hasAttribute?.('data-field')) st.lastField = e.target; });
 
   // ----- Kiểm tra, đầu trang, nút -----
   let result;
@@ -222,6 +242,11 @@ export async function editor(main, slug) {
   function drawCheck() {
     const errs = st.serverErrors || result.errors;
     const ok = !errs.length;
+    if (st.post.tu_viet) {
+      $('#ed-check').innerHTML = `<h2 class="ad-card__t">Đăng bài</h2>
+        ${ok ? '<p class="ad-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Bài tự viết: bấm Đăng là lên web, không qua bước kiểm tra.</p>' : `<p class="ad-bad">Cần sửa trước khi đăng:</p><ul class="ad-errs">${errs.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`}`;
+      return;
+    }
     $('#ed-check').innerHTML = `
       <h2 class="ad-card__t">Kiểm tra trước khi đăng</h2>
       ${ok ? '<p class="ad-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Đạt, đăng được.</p>' : `<p class="ad-bad">${errs.length} lỗi cần sửa trước khi đăng:</p><ul class="ad-errs">${errs.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`}
@@ -357,9 +382,13 @@ export async function editor(main, slug) {
 
   // ----- Tab soạn / xem trước -----
   const setTab = (t) => {
+    const prev = st.tab;
     st.tab = t;
     main.querySelectorAll('[data-tab]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.tab === t)));
-    body.hidden = t !== 'write'; $('#ed-tools').hidden = t !== 'write'; $('#ed-preview').hidden = t !== 'preview';
+    // Từ tab Mã quay lại Soạn: dựng lại khung soạn từ Markdown vừa sửa
+    if (t === 'write' && prev === 'md') drawRte();
+    rte.hidden = t !== 'write'; body.hidden = t !== 'md'; $('#ed-tools').hidden = t !== 'write'; $('#ed-preview').hidden = t !== 'preview';
+    if (t === 'md') body.value = st.post.body;
     if (t === 'preview') drawPreview();
   };
   main.querySelectorAll('[data-tab]').forEach((b) => b.addEventListener('click', () => setTab(b.dataset.tab)));
@@ -388,48 +417,127 @@ export async function editor(main, slug) {
     if (st.local[f]) { img.src = st.local[f]; img.closest('picture')?.querySelectorAll('source').forEach((x) => x.remove()); }
   });
 
-  // ----- Thanh định dạng Markdown -----
-  const wrap = (before, after = before, ph = 'chữ') => {
-    const { selectionStart: a, selectionEnd: b, value: v } = body;
-    const sel = v.slice(a, b) || ph;
-    body.setRangeText(`${before}${sel}${after}`, a, b, 'select');
-    body.setSelectionRange(a + before.length, a + before.length + sel.length);
+  // ----- Khung soạn trực quan -----
+  const imgSrc = (n) => {
+    const it = st.images?.items?.[n - 1];
+    return it ? (st.local[it.file] || `/img/blog/${st.slug}/${it.file}`) : '';
   };
-  const lines = (fn) => {
-    const v = body.value;
-    const a = v.lastIndexOf('\n', body.selectionStart - 1) + 1;
-    let b = v.indexOf('\n', body.selectionEnd); if (b < 0) b = v.length;
-    const out = v.slice(a, b).split('\n').map(fn).join('\n');
-    body.setRangeText(out, a, b, 'end');
+  function drawRte() {
+    rte.innerHTML = toHtml(st.post.body, { imgSrc, numbers: m.numbers });
+    rte.classList.toggle('is-empty', !st.post.body.trim());
+  }
+  const syncRte = () => {
+    st.post.body = toMd(rte);
+    rte.classList.toggle('is-empty', !st.post.body.trim() && !rte.querySelector('img, table, li'));
+    changed();
   };
-  const block = (text) => {
-    const a = body.selectionStart, v = body.value;
-    const pre = a && v[a - 1] !== '\n' ? '\n\n' : (a > 1 && v[a - 2] !== '\n' ? '\n' : '');
-    body.setRangeText(`${pre}${text}\n`, a, body.selectionEnd, 'end');
-  };
-  const MD = {
-    h2: () => lines((l) => `## ${l.replace(/^#+\s*/, '')}`),
-    h3: () => lines((l) => `### ${l.replace(/^#+\s*/, '')}`),
-    b: () => wrap('**'), i: () => wrap('*'),
-    link: () => {
-      const url = prompt('Link (trang trong web bắt đầu bằng /, ví dụ /chi-phi-nuoi-xe; trang ngoài bắt đầu bằng https://):', '/');
-      if (url) wrap('[', `](${url.trim()})`, 'chữ hiện ra');
-    },
-    ul: () => lines((l) => `- ${l.replace(/^([-*]|\d+\.)\s+/, '')}`),
-    ol: () => { let n = 0; lines((l) => `${++n}. ${l.replace(/^([-*]|\d+\.)\s+/, '')}`); },
-    quote: () => lines((l) => `> ${l.replace(/^>\s?/, '')}`),
-    table: () => block('| Cột 1 | Cột 2 |\n|---|--:|\n| Nội dung | Số |'),
-    num: () => openNumbers(),
-  };
-  $('#ed-tools').addEventListener('click', (e) => {
-    const k = e.target.closest('[data-md]')?.dataset.md;
-    if (!k) return;
-    if (k !== 'num') body.focus();
-    MD[k]();
-    if (k !== 'num') { st.post.body = body.value; changed(); }
+  rte.addEventListener('input', syncRte);
+  try { document.execCommand('defaultParagraphSeparator', false, 'p'); } catch { /* trình duyệt cũ */ }
+
+  // Vị trí con trỏ trong khung soạn: giữ lại để chèn ô số, ảnh sau khi bấm nút / mở hộp thoại
+  let range = null;
+  const inRte = (n) => n && (n === rte || rte.contains(n));
+  document.addEventListener('selectionchange', () => {
+    const sel = getSelection();
+    if (!sel.rangeCount || !inRte(sel.anchorNode)) return;
+    range = sel.getRangeAt(0).cloneRange();
+    drawToolState();
   });
+  const restore = () => {
+    rte.focus();
+    if (!range || !inRte(range.startContainer)) { range = document.createRange(); range.selectNodeContents(rte); range.collapse(false); }
+    const sel = getSelection(); sel.removeAllRanges(); sel.addRange(range);
+  };
+  const insertHtml = (html) => { restore(); document.execCommand('insertHTML', false, html); syncRte(); };
+  const here = (sel) => { const n = range?.startContainer; return (n?.nodeType === 1 ? n : n?.parentElement)?.closest(sel); };
+  function drawToolState() {
+    const h = here('h2, h3, h1, h4');
+    $('#ed-fmt').value = h ? (h.tagName === 'H3' || h.tagName === 'H4' ? 'h3' : 'h2') : 'p';
+    $('#ed-tbl').hidden = !(here('td, th') && inRte(here('td, th')));
+  }
+
+  const escAttr = (s) => esc(s).replace(/"/g, '&quot;');
+  function addLink() {
+    const sel = getSelection();
+    const text = sel.rangeCount && inRte(sel.anchorNode) ? sel.toString() : '';
+    const url = prompt('Link tới đâu? Trang trong web bắt đầu bằng / (ví dụ /chi-phi-nuoi-xe), trang ngoài bắt đầu bằng https://', here('a')?.getAttribute('href') || '/');
+    if (!url || !url.trim()) return;
+    const u = url.trim();
+    if (!/^(\/|https:\/\/)/.test(u)) { toast('Link phải bắt đầu bằng / hoặc https://', 'danger'); return; }
+    restore();
+    if (text) document.execCommand('createLink', false, u);
+    else {
+      const t = prompt('Chữ hiện ra cho link:', '');
+      if (!t) return;
+      document.execCommand('insertHTML', false, `<a href="${escAttr(u)}">${esc(t)}</a>`);
+    }
+    syncRte();
+  }
+  const emptyRow = (n, cell = 'td') => `<tr>${`<${cell}><br></${cell}>`.repeat(n)}</tr>`;
+  function tableOp(op) {
+    const c = here('td, th'); if (!c) return;
+    const tr = c.closest('tr'), tbl = c.closest('table');
+    const idx = [...tr.children].indexOf(c);
+    const rows = [...tbl.querySelectorAll('tr')];
+    if (op === 'row') {
+      const r = document.createElement('tbody'); r.innerHTML = emptyRow(tr.children.length);
+      if (tr.parentElement.tagName === 'THEAD') (tbl.tBodies[0] || tbl.appendChild(document.createElement('tbody'))).prepend(r.firstChild);
+      else tr.after(r.firstChild);
+    } else if (op === 'col') {
+      for (const r of rows) { const ref = r.children[idx]; const x = document.createElement(ref?.tagName === 'TH' ? 'th' : 'td'); x.innerHTML = '<br>'; (ref ? ref.after(x) : r.append(x)); }
+    } else if (op === 'rmrow') {
+      if (rows.length <= 2 || tr.parentElement.tagName === 'THEAD') { if (confirm('Xoá cả bảng?')) tbl.remove(); } else tr.remove();
+    } else if (op === 'rmcol') {
+      if (tr.children.length <= 1) { if (confirm('Xoá cả bảng?')) tbl.remove(); } else for (const r of rows) r.children[idx]?.remove();
+    }
+    syncRte(); drawToolState();
+  }
+  const CMD = {
+    bold: () => document.execCommand('bold'),
+    italic: () => document.execCommand('italic'),
+    unlink: () => document.execCommand('unlink'),
+    ul: () => document.execCommand('insertUnorderedList'),
+    ol: () => document.execCommand('insertOrderedList'),
+    quote: () => (here('blockquote') ? document.execCommand('outdent') : document.execCommand('formatBlock', false, '<blockquote>')),
+    table: () => document.execCommand('insertHTML', false, `<table><thead>${emptyRow(2, 'th').replace('<th><br></th><th><br></th>', '<th>Cột 1</th><th>Cột 2</th>')}</thead><tbody>${emptyRow(2)}${emptyRow(2)}</tbody></table><p><br></p>`),
+    undo: () => document.execCommand('undo'),
+    redo: () => document.execCommand('redo'),
+  };
+  // Bấm nút không làm mất chỗ con trỏ trong khung soạn
+  $('#ed-tools').addEventListener('mousedown', (e) => { if (e.target.closest('button')) e.preventDefault(); });
+  $('#ed-tools').addEventListener('click', (e) => {
+    const k = e.target.closest('[data-cmd]')?.dataset.cmd;
+    if (!k) return;
+    if (k === 'num') { openNumbers(); return; }
+    if (k === 'link') { addLink(); return; }
+    if (['row', 'col', 'rmrow', 'rmcol'].includes(k)) { tableOp(k); return; }
+    restore();
+    CMD[k]();
+    syncRte();
+  });
+  $('#ed-fmt').addEventListener('change', (e) => { restore(); document.execCommand('formatBlock', false, `<${e.target.value}>`); syncRte(); });
+  rte.addEventListener('keydown', (e) => {
+    if ((e.ctrlKey || e.metaKey) && e.key === 'k') { e.preventDefault(); addLink(); }
+  });
+  // Dán: giữ mục, đậm, nghiêng, link, danh sách, bảng; bỏ màu, cỡ chữ, ảnh. Chữ thường (kể cả Markdown) thì dựng thành đoạn.
+  rte.addEventListener('paste', (e) => {
+    const html = e.clipboardData.getData('text/html'), text = e.clipboardData.getData('text/plain');
+    if (!html && !text) return;
+    e.preventDefault();
+    document.execCommand('insertHTML', false, html ? cleanPaste(html) : toHtml(text, { imgSrc, numbers: m.numbers }));
+    syncRte();
+  });
+  // Kéo thả tệp ảnh vào bài: dùng nút "Tải ảnh lên" (ảnh cần alt, được nén và đặt tên đúng)
+  rte.addEventListener('drop', (e) => { if (e.dataTransfer?.files?.length) { e.preventDefault(); toast('Thêm ảnh bằng nút “+ Tải ảnh lên” ở khung Ảnh minh hoạ, rồi bấm “Chèn vào bài”.', 'info'); } });
+  // Tab Mã: sửa thẳng Markdown
   body.addEventListener('keydown', (e) => {
-    if ((e.ctrlKey || e.metaKey) && (e.key === 'b' || e.key === 'i')) { e.preventDefault(); MD[e.key](); st.post.body = body.value; changed(); }
+    if ((e.ctrlKey || e.metaKey) && (e.key === 'b' || e.key === 'i')) {
+      e.preventDefault();
+      const mk = e.key === 'b' ? '**' : '*';
+      const { selectionStart: a, selectionEnd: b2, value: v } = body;
+      body.setRangeText(`${mk}${v.slice(a, b2) || 'chữ'}${mk}`, a, b2, 'select');
+      st.post.body = body.value; changed();
+    }
   });
 
   // ----- Chèn ô số -----
@@ -454,7 +562,17 @@ export async function editor(main, slug) {
     const k = e.target.closest('[data-key]')?.dataset.key;
     if (!k) return;
     dlg.close();
-    const el = st.lastField || body;
+    const el = st.lastField || rte;
+    if (el === rte) {
+      // Chèn thẳng vào vị trí con trỏ (insertHTML hay đẩy ô không sửa được ra ngoài đoạn)
+      restore();
+      const c = chip(document, k, m.numbers), sp = document.createTextNode('\u00a0');
+      range.deleteContents(); range.insertNode(sp); range.insertNode(c);
+      range.setStartAfter(sp); range.collapse(true);
+      const sel = getSelection(); sel.removeAllRanges(); sel.addRange(range);
+      syncRte();
+      return;
+    }
     el.focus();
     el.setRangeText(`{{${k}}}`, el.selectionStart, el.selectionEnd, 'end');
     el.dispatchEvent(new Event('input', { bubbles: true }));
@@ -481,7 +599,7 @@ export async function editor(main, slug) {
             <span class="badge badge--${a.from === 'tai-len' ? 'primary' : 'neutral'}">${a.from === 'tai-len' ? 'Tải lên' : 'Wikimedia'}</span>
             <small title="${esc(a.alt)}">${esc(a.alt)}</small>
             ${it?.credit ? `<small class="ad-img__cr">${esc(it.credit)}</small>` : ''}
-            <span class="ad-img__act">${i > 0 ? `<button type="button" data-img="ins" data-n="${i + 1}" title="Chèn dòng ![…](anh-${i + 1}) vào chỗ con trỏ">Chèn vào bài</button>` : '<span class="ad-muted">Chỉ hiện ở danh sách blog và khi chia sẻ link</span>'}
+            <span class="ad-img__act">${i > 0 ? `<button type="button" data-img="ins" data-n="${i + 1}" title="Chèn ảnh vào chỗ con trỏ trong bài">Chèn vào bài</button>` : '<span class="ad-muted">Chỉ hiện ở danh sách blog và khi chia sẻ link</span>'}
               ${ready ? `<button type="button" class="ad-img__rm" data-img="rm" data-n="${i + 1}">Xoá</button>` : ''}</span>
           </div></li>`;
       }).join('')}</ol>
@@ -496,11 +614,8 @@ export async function editor(main, slug) {
       uploadDialog({ slug: st.slug, sha: () => st.sha, n: st.post.anh.length, onDone: (r, local) => { Object.assign(st.local, local); applyImages(r, null); } });
     } else if (k === 'ins') {
       const a = st.post.anh[n - 1];
-      setTab('write'); body.focus();
-      const v = body.value, at = body.selectionStart;
-      const pre = at && v[at - 1] !== '\n' ? '\n\n' : '';
-      body.setRangeText(`${pre}![${a.alt}](anh-${n})\n`, at, body.selectionEnd, 'end');
-      st.post.body = body.value; changed();
+      setTab('write');
+      insertHtml(`<p><img data-anh="${n}" src="${escAttr(imgSrc(n))}" alt="${escAttr(a.alt)}"></p><p><br></p>`);
     } else if (k === 'rm') {
       if (!confirm(`Xoá ảnh ${n} khỏi bài? Tệp ảnh bị xoá, các dòng ![…](anh-${n}) trong bài cũng bỏ đi.${n === 1 ? ' Ảnh 2 (nếu có) thành thumbnail.' : ''}`)) return;
       b.setAttribute('aria-busy', 'true');
@@ -524,7 +639,7 @@ export async function editor(main, slug) {
     st.images = r.images;
     st.post.anh = r.post.anh;
     if (removed) {
-      st.post.body = dropImageRef(st.post.body, removed); body.value = st.post.body;
+      st.post.body = dropImageRef(st.post.body, removed); body.value = st.post.body; drawRte();
       const saved = JSON.parse(st.saved); saved[7] = dropImageRef(saved[7], removed); st.saved = JSON.stringify(saved);
     }
     drawImages(); update();

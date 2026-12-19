@@ -161,7 +161,8 @@ export function render(md) {
 export function validate(front, file = '', { cums = null } = {}) {
   const e = [];
   if (!front.title) e.push(`${file}: thiếu tiêu đề (title)`);
-  if (!front.description || front.description.length < 50) e.push(front.descriptionAuto
+  // Bài admin tự viết (tu_viet): không bắt độ dài mô tả
+  if (!front.tu_viet && (!front.description || front.description.length < 50)) e.push(front.descriptionAuto
     ? `${file}: đoạn mở đầu bài quá ngắn, cần ít nhất 80 ký tự (dùng làm mô tả trên Google)`
     : `${file}: mô tả (description) cần ít nhất 50 ký tự`);
   // Có thể kèm giờ (giờ Việt Nam) để xếp các bài cùng ngày: 2026-12-06T18:43
@@ -208,7 +209,10 @@ export function checkImageLayout(md) {
   }
   return [...new Set(e)];
 }
+// Bài admin tự viết ở trang quản trị (tu_viet: true): đăng thẳng, không qua bộ luật này (chủ web 19/12).
+// Bộ luật chỉ còn áp cho bài AI viết nháp.
 export function checkPost(post, { paths, carSlugs }) {
+  if (post.tu_viet) return [];
   const e = [];
   const [tMin, tMax] = POST_LIMITS.title, [dMin, dMax] = POST_LIMITS.description;
   const title = String(post.title || ''), desc = String(post.description || '');

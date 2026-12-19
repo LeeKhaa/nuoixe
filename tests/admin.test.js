@@ -149,14 +149,13 @@ test('viết bài mới: lưu nháp tạo file draft, có ngày giờ VN; đăng
   assert.equal((await call('post', { method: 'PUT', body: { slug: r.data.slug, sha: r.data.sha, action: 'publish', post: r.data.post } })).status, 409);
 });
 
-test('đăng bài lỗi (tiêu đề ngắn, link gãy, ô số sai) → 422 kèm danh sách lỗi, không ghi gì', async () => {
+test('bài tự viết: chỉ chặn ô số sai (làm hỏng bản dựng); tiêu đề ngắn, link gãy vẫn đăng (chủ web 19/12)', async () => {
   const r = await call('post', { method: 'PUT', body: { slug: null, action: 'publish', post: { ...NEW, title: 'Ngắn quá', body: `${NEW.body}\nXem [trang](/khong-co) và {{khong.co}}.\n` } } });
   assert.equal(r.status, 422);
-  assert.ok(r.data.errors.some((e) => /\{\{khong\.co\}\}/.test(e)), 'báo ô số sai');
-  assert.ok(r.data.errors.some((e) => /Tiêu đề dài/.test(e)));
-  const r2 = await call('post', { method: 'PUT', body: { slug: null, action: 'publish', post: { ...NEW, body: `${NEW.body}\nXem [trang](/khong-co).\n` } } });
-  assert.ok(r2.data.errors.some((e) => /\/khong-co/.test(e)));
+  assert.deepEqual(r.data.errors.filter((e) => !/\{\{khong\.co\}\}/.test(e)), [], 'chỉ báo ô số sai');
   assert.equal(calls.filter((c) => c.method === 'PUT').length, 0);
+  const r2 = await call('post', { method: 'PUT', body: { slug: null, action: 'publish', post: { ...NEW, title: 'Ngắn quá', body: `${NEW.body}\nXem [trang](/khong-co).\n` } } });
+  assert.equal(r2.status, 200);
 });
 
 test('ghép bài: giữ khóa không sửa được (ảnh, từ khóa), cập nhật bài đã đăng ghi updated, ẩn bài = về nháp', () => {

@@ -1,11 +1,10 @@
-# Cập nhật giá xăng RON 95-III mỗi sáng từ thông cáo chính thức của Petrolimex.
+# Cập nhật giá xăng RON 95-III mỗi ngày (15:05) từ thông cáo chính thức của Petrolimex.
 # Giá đổi và đã kiểm tra (OCR + Gemini cùng ra một số, qua ngưỡng hợp lý) → ghi data/xang.json → Cloudflare build lại → mọi số trên web đổi theo.
 # Không chắc → giữ giá cũ, mở Issue báo chủ web (không trùng lặp).
 name: Cập nhật giá xăng
 on:
   schedule:
-    - cron: '23 0 * * *' # 7:23 sáng giờ Việt Nam
-    - cron: '23 9 * * *' # 16:23: kỳ điều chỉnh thường áp dụng 15:00
+    - cron: '5 8 * * *' # 15:05 giờ Việt Nam, ngay sau giờ áp dụng kỳ điều chỉnh (15:00)
   workflow_dispatch:
     inputs:
       do_thu:
