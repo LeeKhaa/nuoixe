@@ -2,7 +2,8 @@
 // Chạy: npm run build && npm run web:build && node scripts/so-sanh-react.js
 import fs from 'node:fs';
 import path from 'node:path';
-import { prerenderPaths } from '../web/app/routes.ts';
+import { prerenderPaths as list } from '../web/prerender.ts';
+const prerenderPaths = list();
 
 const OLD = 'dist', NEW = 'web/build/client';
 const read = (dir, p) => fs.readFileSync(path.join(dir, p, 'index.html'), 'utf8');

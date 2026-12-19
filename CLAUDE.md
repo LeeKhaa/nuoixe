@@ -31,7 +31,7 @@ tests/                   node:test (~263 test)
 React Router 8 (chế độ framework) + TypeScript trong `web/`, chạy song song với build cũ. Mọi trang prerender ra HTML.
 ```
 web/react-router.config.ts  prerender danh sách trang
-web/app/routes.ts           bảng đường dẫn + prerenderPaths (thêm trang: 1 dòng mỗi chỗ)
+web/app/routes.ts           bảng đường dẫn (thêm trang: 1 dòng + MIGRATED ở web/prerender.ts)
 web/app/root.tsx            khung HTML chung (head, header, footer, trợ lý)
 web/app/routes/*.tsx        mỗi trang: loader (= controller, gọi model) + component (= view)
 web/app/components/layout/  SiteHeader, SiteFooter, DocumentHead, ChatWidget…
@@ -41,7 +41,8 @@ web/app/types/              kiểu dữ liệu dùng chung
 ```
 - `npm run web:build`, `npm run web:typecheck`; `node scripts/so-sanh-react.js` so từng trang với `dist/` (có test).
 - Không dùng Tailwind (đã có tokens.json + CSS). Trang đã chuyển không tải nuoixe.js (DOM do React quản).
-- Đã chuyển: /gioi-thieu. Bước sau: blog + trang trụ cột → công cụ → thi bằng lái → /admin → Worker.
+- Đã chuyển: /gioi-thieu, blog (danh sách, từng bài), 4 trang trụ cột. Bước sau: công cụ → thi bằng lái → /admin → Worker.
+- Danh sách trang dựng sẵn: `web/prerender.ts` (MIGRATED lọc từ app/routes.js).
 
 ## Chạy, kiểm tra, deploy
 ```bash
