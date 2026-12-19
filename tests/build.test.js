@@ -335,7 +335,9 @@ test('trang /blog kiểu báo: tab theo cụm chủ đề, khối nổi bật, x
   assert.ok(!fs.existsSync(new URL('../dist/blog/chuyen-muc', import.meta.url)));
   const redirects = fs.readFileSync(new URL('../dist/_redirects', import.meta.url), 'utf8');
   for (const [cat, hub] of Object.entries(cum.CATEGORY_HUB)) assert.match(redirects, new RegExp(`^/blog/chuyen-muc/${cat} /${hub} 301$`, 'm'));
-  assert.equal((html.match(/<article class="bn-item"/g) || []).length, posts.length);
+  // Trang 1 chỉ có PER_PAGE bài đầu, phần còn lại sang /blog/trang/2…
+  const { PER_PAGE } = await import('../app/controllers/blog.controller.js');
+  assert.equal((html.match(/<article class="bn-item"/g) || []).length, Math.min(posts.length, PER_PAGE));
   assert.doesNotMatch(html, /phút đọc|\?muc=/);
   assert.match(html, /src="\/js\/blog\.js/);
   // Bài mới cập nhật nhất nằm đầu danh sách
