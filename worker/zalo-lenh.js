@@ -2,7 +2,7 @@
 // Lệnh đổi web (đăng, hẹn, ẩn, dựng lại) phải trả lời "có" mới chạy.
 import { adminCall } from './admin.js';
 import { buildStatus } from './admin-flow.js';
-import { gh, mainHead, commitFiles, toB64, vnNow } from './admin-core.js';
+import { gh, mainHead, commitFiles, toB64, vnNow, tokenInfo } from './admin-core.js';
 import { slugify } from '../app/models/blog.rules.js';
 import { ron95 } from '../app/models/xang.model.js';
 import { list as mocList, vnToday } from '../app/models/moc.model.js';
@@ -13,6 +13,8 @@ const CHO_TTL = 300; // 5 phút không trả lời thì bỏ
 const XANG_CHO = 'zalo:xang-cho'; // KV: đã bấm cào giá xăng, chờ kết quả
 const TOM_TAT = 'zalo:tom-tat'; // KV: "1" = gửi tóm tắt 8:00 mỗi sáng
 const SANG = 8; // giờ VN gửi tóm tắt
+const TOKEN_BAO = 3 * 864e5; // GH_TOKEN còn dưới 3 ngày thì nhắc (mỗi ngày 1 lần)
+const XANG_TU = 15 * 60, XANG_DEN = 16 * 60 + 30; // khung giờ VN xem kết quả cào xăng 15:05
 
 const money = (n) => `${Number(n).toLocaleString('vi-VN')} đ`;
 const hhmm = (iso) => (iso ? new Date(Date.parse(iso) + 7 * 3600e3).toISOString().slice(11, 16) : '');
@@ -261,22 +263,39 @@ export async function baoTin(now, env, published = []) {
   }
   out.push(...(await baiMoiDang(env)));
   if (!env.GH_TOKEN) return out;
-  // Cào giá xăng: kết quả lần bấm từ bot, hoặc lỗi lần tự chạy
-  const run = await lastRun(env, 'cap-nhat-xang.yml');
-  const cho = await env.CHAT_KV.get(XANG_CHO, 'json');
-  if (run?.status === 'completed') {
-    const mine = cho && Date.parse(run.created_at) >= Date.parse(cho.since) - 60e3;
-    if (mine) { await env.CHAT_KV.delete(XANG_CHO); await once(env, `xang-run:${run.id}`); out.push(run.conclusion === 'success' ? 'Cào giá xăng xong. Giá đổi thì web tự dựng lại, vài phút nữa mình báo giá mới.' : `Cào giá xăng lỗi: ${run.html_url}`); }
-    else if (run.conclusion === 'failure' && (await once(env, `xang-run:${run.id}`))) out.push(`Cào giá xăng ${hhmm(run.created_at)} bị lỗi: ${run.html_url}`);
-  }
-  // Web sập (canh-web lỗi)
-  const canh = await lastRun(env, 'canh-web.yml');
-  if (canh?.status === 'completed' && canh.conclusion === 'failure' && (await once(env, `canh:${canh.id}`))) out.push(`Canh web báo lỗi lúc ${hhmm(canh.created_at)}: web có thể đang sập. ${canh.html_url}`);
-  // Bản dựng lỗi (1 lần mỗi commit)
-  const b = await buildStatus(env).catch(() => null);
-  if (b?.state === 'failed' && (await once(env, `build:${b.head.sha}`))) out.push(`Bản dựng lỗi (${b.head.sha}: ${b.head.message}):\n${b.failed.map((f) => `- ${f.name}: ${f.url}`).join('\n')}`);
-  // Tóm tắt sáng
   const vn = new Date(now.getTime() + 7 * 3600e3);
+  const phut = vn.getUTCHours() * 60 + vn.getUTCMinutes();
+  // Token GitHub: hỏi đầu main (1 lần gọi/5 phút) để vừa biết có commit mới, vừa đọc hạn token
+  let head;
+  try { head = await mainHead(env); } catch (e) {
+    if ((e.status === 401 || e.status === 403) && (await once(env, `token-loi:${today}`, 86400))) out.push(`GH_TOKEN không dùng được nữa (${e.status}): bot, hẹn giờ đăng, viết bài đều ngưng. Tạo token mới rồi dán vào Cloudflare.`);
+    return out;
+  }
+  const het = tokenInfo().expires;
+  const con = het ? Date.parse(het) - now.getTime() : Infinity;
+  if (con < TOKEN_BAO && (await once(env, `token-han:${today}`, 86400))) out.push(`GH_TOKEN ${con > 0 ? `hết hạn lúc ${new Date(Date.parse(het) + 7 * 3600e3).toISOString().slice(0, 16).replace('T', ' ')} (giờ VN)` : 'đã hết hạn'}. Tạo token mới trên GitHub rồi dán vào Cloudflare (GH_TOKEN), kẻo bot và hẹn giờ đăng ngưng chạy.`);
+  // Cào giá xăng: chỉ xem lúc vừa bấm từ bot, hoặc quanh giờ tự chạy 15:05 (tới 16:30)
+  const cho = await env.CHAT_KV.get(XANG_CHO, 'json');
+  if (cho || (phut >= XANG_TU && phut <= XANG_DEN)) {
+    const run = await lastRun(env, 'cap-nhat-xang.yml');
+    if (run?.status === 'completed') {
+      const mine = cho && Date.parse(run.created_at) >= Date.parse(cho.since) - 60e3;
+      if (mine) { await env.CHAT_KV.delete(XANG_CHO); await once(env, `xang-run:${run.id}`); out.push(run.conclusion === 'success' ? 'Cào giá xăng xong. Giá đổi thì web tự dựng lại, vài phút nữa mình báo giá mới.' : `Cào giá xăng lỗi: ${run.html_url}`); }
+      else if (run.conclusion === 'failure' && (await once(env, `xang-run:${run.id}`))) out.push(`Cào giá xăng ${hhmm(run.created_at)} bị lỗi: ${run.html_url}`);
+    }
+  }
+  // Web sập (canh-web chạy :07 và :37, GitHub hay trễ): xem 4 lần mỗi giờ
+  if (vn.getUTCMinutes() % 15 < 5) {
+    const canh = await lastRun(env, 'canh-web.yml');
+    if (canh?.status === 'completed' && canh.conclusion === 'failure' && (await once(env, `canh:${canh.id}`))) out.push(`Canh web báo lỗi lúc ${hhmm(canh.created_at)}: web có thể đang sập. ${canh.html_url}`);
+  }
+  // Bản dựng lỗi (1 lần mỗi commit): chỉ kiểm khi main có commit chưa xem xong
+  if ((await env.CHAT_KV.get('zalo:build-xong')) !== head) {
+    const b = await buildStatus(env).catch(() => null);
+    if (b && b.state !== 'building') await env.CHAT_KV.put('zalo:build-xong', head);
+    if (b?.state === 'failed' && (await once(env, `build:${b.head.sha}`))) out.push(`Bản dựng lỗi (${b.head.sha}: ${b.head.message}):\n${b.failed.map((f) => `- ${f.name}: ${f.url}`).join('\n')}`);
+  }
+  // Tóm tắt sáng
   if (vn.getUTCHours() === SANG && (await env.CHAT_KV.get(TOM_TAT)) && (await once(env, `sang:${today}`))) out.push(`Chào buổi sáng! Tình hình web:\n${await tinhHinh(env)}`);
   return out;
 }

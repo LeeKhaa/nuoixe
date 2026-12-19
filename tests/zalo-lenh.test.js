@@ -66,3 +66,26 @@ test('báo bài mới lên web (đọc rss.xml), lần đầu chỉ ghi nhớ', 
   assert.deepEqual(t, ['Bài mới đã đăng: Bài C\nhttps://camnangxeviet.com/blog/c\nĐăng lúc: 2026-12-19 08:00']);
   assert.equal((await baoTin(now, env)).filter((x) => x.startsWith('Bài mới')).length, 0);
 });
+
+test('nhắc GH_TOKEN sắp hết hạn (dưới 3 ngày), mỗi ngày 1 lần; ít gọi GitHub', async () => {
+  const calls = [];
+  const realFetch = globalThis.fetch;
+  globalThis.fetch = async (u) => {
+    calls.push(String(u));
+    const h = { 'github-authentication-token-expiration': '2026-12-21 00:00:00 UTC' };
+    if (String(u).includes('/git/ref/heads/main')) return Response.json({ object: { sha: 'abc' } }, { headers: h });
+    if (String(u).includes('/commits?')) return Response.json([{ sha: 'abc', commit: { message: 'm' } }], { headers: h });
+    return Response.json({ check_runs: [] }, { headers: h });
+  };
+  try {
+    const env = { CHAT_KV: kv(), GH_TOKEN: 'x' };
+    const now = new Date('2026-12-19T03:07:00Z'); // 10:07 VN: không phải giờ xem xăng, không phải phút xem canh web
+    await baoTin(new Date('2026-11-01T03:07:00Z'), { CHAT_KV: env.CHAT_KV }); // ghi nhớ mốc trước
+    const t = await baoTin(now, env);
+    assert.equal(t.length, 1, t.join('|'));
+    assert.match(t[0], /GH_TOKEN hết hạn lúc 2026-12-21 07:00/);
+    calls.length = 0;
+    assert.deepEqual(await baoTin(now, env), []);
+    assert.deepEqual(calls.map((u) => u.replace(/^.*nuoixe/, "")), ["/git/ref/heads/main"]); // chỉ hỏi đầu main: bản dựng đã xem, chưa có commit mới
+  } finally { globalThis.fetch = realFetch; }
+});
