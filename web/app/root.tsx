@@ -7,6 +7,7 @@ import { SiteHeader } from './components/layout/SiteHeader';
 import { SiteFooter } from './components/layout/SiteFooter';
 import { ChatWidget } from './components/layout/ChatWidget';
 import { ToolPosts } from './components/layout/ToolPosts';
+import { useToolPage } from './hooks/useToolPage';
 
 const usePage = () => useMatches().map((m) => m.loaderData as PageData | undefined).filter((x) => x?.site).at(-1);
 
@@ -34,5 +35,6 @@ export function Layout({ children }: { children: ReactNode }) {
 }
 
 export default function App() {
+  useToolPage();
   return <Outlet />;
 }

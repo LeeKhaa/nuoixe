@@ -16,6 +16,12 @@ export default [
   route('muc-phat-o-to', 'routes/muc-phat.tsx', { id: 'muc-phat-o-to' }),
   route('xe', 'routes/xe-list.tsx'),
   route('xe/:slug', 'routes/xe.tsx'),
+  route('kiem-dinh-khi-thai', 'routes/khi-thai.tsx'),
+  route('phi-sang-ten-xe', 'routes/sang-ten.tsx'),
+  route('xe-dien-hay-xe-xang', 'routes/xe-dien.tsx'),
+  route('tim-xe', 'routes/tim-xe.tsx'),
+  route('gia-lan-banh', 'routes/lan-banh.tsx'),
+  route('gia-lan-banh/:slug', 'routes/lan-banh-xe.tsx'),
   route(':hub', 'routes/cum.tsx'), // trang trụ cột chủ đề
 ] satisfies RouteConfig;
 
