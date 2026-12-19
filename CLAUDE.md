@@ -60,7 +60,8 @@ npx wrangler deploy --dry-run         # kiểm cấu hình Worker
 ## Quyết định đã chốt (không làm ngược lại)
 - Mọi thứ miễn phí; không dùng Claude API.
 - **Không bịa số liệu.** Không bịa câu hỏi/cấu trúc đề thi. Chưa có nguồn thì để trống/null và ghi rõ.
-- Không đề xuất AI viết nháp bài nữa (chủ web tự viết bài).
+- Không tự đề xuất AI viết nháp bài. Ngoại lệ chủ web chốt 19/12: lệnh "viết bài" qua bot Zalo (`worker/zalo.js`)
+  → `viet-nhap.yml` (Gemini/Groq) với `dang_luon`: đạt `checkDraft` thì đẩy thẳng main, bot nhắn link bài.
 - Bảo mật: không nhập mật khẩu hộ (chủ web tự đăng nhập); không xin/dán secret, token, private key trong chat;
   secret để ở Cloudflare (Worker nuoixe → Settings → Variables and Secrets) hoặc GitHub Secrets.
   CMS/công cụ đòi kết nối GitHub hoặc token → hỏi trước.
@@ -85,6 +86,8 @@ npx wrangler deploy --dry-run         # kiểm cấu hình Worker
 - Trợ lý chat (Gemini/Groq, giới hạn lượt, Turnstile), 👍/👎.
 - /admin (Cloudflare Access): soạn bài trực quan kiểu Word (`public/js/admin/soan.js`, lưu xuống vẫn là Markdown; tab "Mã" sửa thẳng Markdown), viết/sửa/xoá/khôi phục bài, ảnh, hẹn giờ đăng, kế hoạch bài, số liệu,
   lượt dùng công cụ + link 404, Search Console, trạng thái bản dựng và việc tự động.
+- Bot Zalo (Zalo Bot Platform, `worker/zalo.js`): POST /api/zalo (header X-Bot-Api-Secret-Token), chỉ nghe ZALO_ADMIN_ID;
+  secret Cloudflare: ZALO_BOT_TOKEN, ZALO_WEBHOOK_SECRET, ZALO_ADMIN_ID; nối webhook: mở /api/admin/zalo/ket-noi.
 - Vận hành: CI trình duyệt, canh web sập, sao lưu KV, Dependabot, IndexNow, nhắc giờ workflow từ cron Worker.
 - Giao diện máy tính + điện thoại hoàn chỉnh, chế độ tối.
 

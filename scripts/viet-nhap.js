@@ -2,6 +2,7 @@
 //   node --env-file=.dev.vars scripts/viet-nhap.js                 lấy chủ đề đầu tiên chưa viết trong content/chu-de.csv
 //   --bo-qua "slug1 slug2": bỏ qua chủ đề đang có nhánh nháp chờ duyệt
 //   node scripts/viet-nhap.js --tu-khoa "vision hay lead" --chu-de "…" --chuyen-muc chon-xe --xe "vision lead-125" --cong-cu /chi-phi-nuoi-xe
+//   --tieu-de "…": dùng đúng tiêu đề này (lệnh từ bot Zalo); --dang: đạt kiểm tra thì ghi bài đã đăng (không draft)
 // Khóa AI: GEMINI_API_KEY / GROQ_API_KEY trong biến môi trường (GitHub Secrets hoặc .dev.vars). Không ghi khóa vào file nào khác.
 // AI không được tự viết số: mọi số là ô {{khóa}} do blog.numbers.js tính. Bài phải qua blog.check.js, sai thì gửi lỗi cho AI sửa (tối đa 3 lần).
 import fs from 'node:fs';
@@ -37,7 +38,7 @@ export function parseCsv(text) {
 // Chủ đề tiếp theo: dòng đầu tiên chưa có bài (content/blog/<slug từ khóa>.md), chưa có nhánh nháp đang chờ duyệt,
 // và cột trang_thai để trống (ghi "bo" để bỏ hẳn chủ đề).
 export function pickTopic(args, { csv = fs.readFileSync(CSV, 'utf8'), existing = index() } = {}) {
-  if (args['tu-khoa']) return { tu_khoa: args['tu-khoa'], chu_de: args['chu-de'] || args['tu-khoa'], chuyen_muc: args['chuyen-muc'] || 'chon-xe', xe: args.xe || '', cong_cu: args['cong-cu'] || '/chi-phi-nuoi-xe' };
+  if (args['tu-khoa']) return { tu_khoa: args['tu-khoa'], tieu_de: args['tieu-de'] || '', chu_de: args['chu-de'] || args['tieu-de'] || args['tu-khoa'], chuyen_muc: args['chuyen-muc'] || 'chon-xe', xe: args.xe || '', cong_cu: args['cong-cu'] || '/chi-phi-nuoi-xe' };
   const [head, ...rows] = parseCsv(csv);
   const skip = new Set(String(args['bo-qua'] || '').split(/\s+/).filter(Boolean));
   const done = new Set(existing.map((p) => p.slug));
@@ -57,7 +58,7 @@ export function prompt(topic, nums, existing) {
   return `Viết một bài blog cho Cẩm Nang Xe Việt.
 
 Từ khóa chính: "${topic.tu_khoa}"
-Chủ đề gợi ý: ${topic.chu_de}
+${topic.tieu_de ? `Tiêu đề bắt buộc (title, giữ nguyên từng chữ): "${topic.tieu_de}"` : `Chủ đề gợi ý: ${topic.chu_de}`}
 Chuyên mục (category): ${topic.chuyen_muc}
 Công cụ liên quan (tool): ${topic.cong_cu}
 Xe liên quan (cars): ${cars.join(', ') || '(không có)'}
@@ -110,7 +111,9 @@ export async function compose(topic, { nums = numbers(), existing = index(), wri
     // Code tự ghi ngày, đánh dấu nháp và từ khóa, không để AI làm
     const fm = text.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
     if (fm) {
-      const lines = fm[1].split('\n').filter((l) => !/^(date|draft|reviewed|updated|keyword):/.test(l));
+      let lines = fm[1].split('\n').filter((l) => !/^(date|draft|reviewed|updated|keyword):/.test(l));
+      // Tiêu đề do chủ web đặt: code ghi đè, AI không được đổi
+      if (topic.tieu_de) lines = [`title: ${JSON.stringify(topic.tieu_de)}`, ...lines.filter((l) => !/^title:/.test(l))];
       text = `---\ndate: ${today()}\ndraft: true\nkeyword: "${topic.tu_khoa.replace(/"/g, '')}"\n${lines.join('\n')}\n---\n${fm[2].trim()}`;
     }
     errors = checkDraft(text + '\n', { keyword: topic.tu_khoa, existing, nums, images: false }); // AI API không chọn ảnh: người duyệt thêm anh: trước khi merge
@@ -122,7 +125,7 @@ export async function compose(topic, { nums = numbers(), existing = index(), wri
 }
 
 async function main() {
-  const { values: args } = parseArgs({ options: { 'tu-khoa': { type: 'string' }, 'chu-de': { type: 'string' }, 'chuyen-muc': { type: 'string' }, xe: { type: 'string' }, 'cong-cu': { type: 'string' }, 'pr-body': { type: 'string' }, 'bo-qua': { type: 'string' } } });
+  const { values: args } = parseArgs({ options: { 'tu-khoa': { type: 'string' }, 'chu-de': { type: 'string' }, 'chuyen-muc': { type: 'string' }, xe: { type: 'string' }, 'cong-cu': { type: 'string' }, 'pr-body': { type: 'string' }, 'bo-qua': { type: 'string' }, 'tieu-de': { type: 'string' }, dang: { type: 'boolean' } } });
   const topic = pickTopic(args);
   if (!CATEGORIES[topic.chuyen_muc]) throw new Error(`chuyen_muc phải là ${Object.keys(CATEGORIES).join(', ')}`);
   const nums = numbers();
@@ -131,10 +134,16 @@ async function main() {
   if (existing.some((p) => p.slug === slug)) throw new Error(`Đã có bài /blog/${slug}. Đổi từ khóa hoặc xóa bài cũ.`);
   console.log(`Viết nháp: "${topic.tu_khoa}" → content/blog/${slug}.md`);
   const { md, provider } = await compose(topic, { nums, existing });
-  fs.writeFileSync(new URL(`content/blog/${slug}.md`, ROOT), md);
+  fs.writeFileSync(new URL(`content/blog/${slug}.md`, ROOT), args.dang ? publish(md) : md);
   if (args['pr-body']) fs.writeFileSync(args['pr-body'], prBody(md, slug, topic, provider, nums));
   if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `slug=${slug}\ntitle=${fill(md.match(/^title:\s*"?(.*?)"?\s*$/m)[1], nums)}\n`);
-  console.log(`Đã lưu content/blog/${slug}.md (nháp).`);
+  console.log(`Đã lưu content/blog/${slug}.md (${args.dang ? 'đăng luôn' : 'nháp'}).`);
+}
+
+// Đăng luôn (lệnh từ bot Zalo): bỏ draft, ngày đăng kèm giờ Việt Nam để xếp trên cùng blog
+export function publish(md, now = new Date()) {
+  const vn = new Date(now.getTime() + 7 * 3600e3).toISOString();
+  return md.replace(/^draft: true\n/m, '').replace(/^date: .*$/m, `date: ${vn.slice(0, 16)}\nreviewed: ${vn.slice(0, 10)}`);
 }
 
 // Nội dung Pull Request: hướng dẫn duyệt + bản đọc thử đã điền số

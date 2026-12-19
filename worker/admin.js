@@ -23,6 +23,7 @@ import {
 import { dataRoute } from './admin-data.js';
 import { seoRoute } from './admin-seo.js';
 import { luotRoute } from './admin-luot.js';
+import { zaloConnect } from './zalo.js';
 import {
   buildStatus, addRedirect, removeRedirect, hasRedirect, hubPathOf, redirectChange, REDIRECTS, scheduleRoute, planRoute,
   readSchedule, SCHEDULE_KEY, publishDue,
@@ -567,6 +568,10 @@ export async function admin(request, env) {
   try { const r = await luotRoute(route, request, env, url); if (r) return r; } catch (e) {
     if (e instanceof GhError) return fail(e.status === 409 ? 409 : 502, e.message);
     console.log('luot lỗi', e?.stack || e); return fail(500, 'Lỗi máy chủ.');
+  }
+  // Nối bot Zalo với web (setWebhook): mở một lần sau khi đặt ZALO_BOT_TOKEN, ZALO_WEBHOOK_SECRET
+  if (route === 'zalo/ket-noi' && request.method === 'GET') {
+    try { return json(await zaloConnect(env, url.origin)); } catch (e) { return fail(502, e.message); }
   }
   if (!env.GH_TOKEN) return fail(503, 'Chưa có GH_TOKEN: chưa đọc, ghi được GitHub.');
   const slug = url.searchParams.get('slug') || '';

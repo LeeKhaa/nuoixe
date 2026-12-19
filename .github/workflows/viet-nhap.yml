@@ -2,7 +2,9 @@
 # Chỉ chạy khi tự bấm (bài tự động hằng ngày do Claude viết, xem .claude/commands/dang-bai.md): tab Actions → "Viết nháp bài blog" → Run workflow.
 # Lịch do Cloudflare bấm chạy (worker/nhac-gio.js), không dùng schedule của GitHub: GitHub hay chạy trễ vài tiếng → dễ ra 2 bài nháp.
 # Cần GitHub Secrets: GEMINI_API_KEY và/hoặc GROQ_API_KEY (Settings → Secrets and variables → Actions).
+# Bot Zalo (worker/zalo.js) gọi với tieu_de + dang_luon: đạt kiểm tra thì đẩy thẳng lên main (đăng luôn), không mở PR.
 name: Viết nháp bài blog
+run-name: "${{ inputs.tu_khoa && format('Viết bài: {0}', inputs.tu_khoa) || 'Viết nháp bài blog' }}"
 on:
   workflow_dispatch:
     inputs:
@@ -25,6 +27,13 @@ on:
         type: choice
         options: [/chi-phi-nuoi-xe, /tra-gop-xe-may]
         default: /chi-phi-nuoi-xe
+      tieu_de:
+        description: 'Tiêu đề bắt buộc (để trống = AI tự đặt)'
+        required: false
+      dang_luon:
+        description: 'Đạt kiểm tra thì đăng luôn lên web (không mở PR)'
+        type: boolean
+        default: false
 permissions:
   contents: write
   pull-requests: write
@@ -50,19 +59,34 @@ jobs:
           CHUYEN_MUC: ${{ inputs.chuyen_muc }}
           XE: ${{ inputs.xe }}
           CONG_CU: ${{ inputs.cong_cu }}
+          TIEU_DE: ${{ inputs.tieu_de }}
+          DANG_LUON: ${{ inputs.dang_luon }}
         run: |
           # Bỏ qua chủ đề đang có bài nháp chờ duyệt (nhánh nhap/…)
           skip=$(git ls-remote --heads origin 'nhap/*' | sed 's#.*refs/heads/nhap/##' | tr '\n' ' ')
           args=(--pr-body "$RUNNER_TEMP/pr.md" --bo-qua "$skip")
           if [ -n "$TU_KHOA" ]; then
-            args+=(--tu-khoa "$TU_KHOA" --chu-de "$CHU_DE" --chuyen-muc "$CHUYEN_MUC" --xe "$XE" --cong-cu "$CONG_CU")
+            args+=(--tu-khoa "$TU_KHOA" --chu-de "$CHU_DE" --chuyen-muc "$CHUYEN_MUC" --xe "$XE" --cong-cu "$CONG_CU" --tieu-de "$TIEU_DE")
           fi
+          [ "$DANG_LUON" = "true" ] && args+=(--dang)
           node scripts/viet-nhap.js "${args[@]}"
       - name: Kiểm tra build (cả bản có bài nháp)
         run: |
           npm test
           BLOG_DRAFTS=1 npm run build
+      - name: Đăng luôn (đẩy lên main)
+        if: inputs.dang_luon
+        env:
+          SLUG: ${{ steps.viet.outputs.slug }}
+          TITLE: ${{ steps.viet.outputs.title }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "content/blog/$SLUG.md"
+          git commit -m "blog: $TITLE" -m "AI viết theo lệnh từ bot Zalo, đạt kiểm tra, đăng luôn."
+          for i in 1 2 3 4; do git pull --rebase -q origin main && git push origin HEAD:main && break; [ "$i" = 4 ] && exit 1; sleep $((i * 15)); done
       - name: Mở Pull Request
+        if: ${{ !inputs.dang_luon }}
         env:
           GH_TOKEN: ${{ github.token }}
           SLUG: ${{ steps.viet.outputs.slug }}
