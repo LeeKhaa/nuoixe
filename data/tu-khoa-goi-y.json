@@ -1,53 +1,62 @@
 {
  "note": "Gợi ý tìm kiếm Google (hl=vi, gl=vn) cho các từ khóa gốc về xe máy, xếp theo điểm phổ biến; và xu hướng tìm kiếm Google Trends VN liên quan xe. Tạo bởi scripts/tu-khoa-hot.js.",
- "updated": "2026-12-18",
- "xuHuong": [],
+ "updated": "2026-12-19",
+ "xuHuong": [
+  {
+   "q": "sân vận động vinfast trống đồng",
+   "traffic": "100+"
+  }
+ ],
  "xuHuongTatCa": [
   {
-   "q": "giải uefa conference",
-   "traffic": "200+"
+   "q": "mikel arteta",
+   "traffic": "100+"
   },
   {
-   "q": "hứa minh đạt",
-   "traffic": "2000+"
+   "q": "giáo dục",
+   "traffic": "100+"
   },
   {
-   "q": "giải bóng đá vô địch thế giới",
-   "traffic": "2000+"
+   "q": "sân vận động vinfast trống đồng",
+   "traffic": "100+"
   },
   {
-   "q": "hoàng thúy hậu",
+   "q": "song hye-kyo",
+   "traffic": "100+"
+  },
+  {
+   "q": "marcus rashford",
+   "traffic": "100+"
+  },
+  {
+   "q": "cristiano ronaldo",
    "traffic": "500+"
   },
   {
-   "q": "tập đoàn fpt",
+   "q": "날씨",
+   "traffic": "500+"
+  },
+  {
+   "q": "houthis",
    "traffic": "100+"
   },
   {
-   "q": "giá dầu hôm nay",
-   "traffic": "2000+"
-  },
-  {
-   "q": "fifa",
+   "q": "phạm nhật vượng",
    "traffic": "200+"
   },
   {
-   "q": "이서진",
+   "q": "xshg",
    "traffic": "100+"
-  },
-  {
-   "q": "câu lạc bộ bóng đá arsenal",
-   "traffic": "200+"
-  },
-  {
-   "q": "khai thác mỏ",
-   "traffic": "200+"
   }
  ],
  "goiY": [
   {
    "q": "mua xe máy cũ có nên sang tên không",
    "diem": 25
+  },
+  {
+   "q": "xe máy điện vespa",
+   "diem": 20
   },
   {
    "q": "vario 160 bao nhiêu kg",
@@ -226,10 +235,6 @@
    "diem": 12
   },
   {
-   "q": "giá xe máy lead 2026",
-   "diem": 12
-  },
-  {
    "q": "xe máy điện vinfast có nên sạc qua đêm không",
    "diem": 12
   },
@@ -262,10 +267,6 @@
    "diem": 11
   },
   {
-   "q": "xe máy honda",
-   "diem": 10
-  },
-  {
    "q": "xe máy nào mắc nhất",
    "diem": 10
   },
@@ -294,7 +295,7 @@
    "diem": 10
   },
   {
-   "q": "giá xe mitsubishi",
+   "q": "giá xe ab 125 mới nhất 2026",
    "diem": 10
   },
   {
@@ -438,10 +439,6 @@
    "diem": 10
   },
   {
-   "q": "xe máy điện",
-   "diem": 10
-  },
-  {
    "q": "xe máy điện nào đẹp",
    "diem": 10
   },
@@ -474,7 +471,7 @@
    "diem": 10
   },
   {
-   "q": "xe điện vinfast nhỏ nhất",
+   "q": "xe điện vinfast evo grand",
    "diem": 10
   },
   {
@@ -930,7 +927,7 @@
    "diem": 10
   },
   {
-   "q": "giá xăng dầu hom nay",
+   "q": "giá xăng hom nay",
    "diem": 10
   },
   {
@@ -1162,7 +1159,7 @@
    "diem": 10
   },
   {
-   "q": "xe máy điện vinfast evo",
+   "q": "xe máy honda",
    "diem": 9
   },
   {
@@ -1198,7 +1195,7 @@
    "diem": 9
   },
   {
-   "q": "giá xe ab 125 mới nhất 2026",
+   "q": "giá xe vf2",
    "diem": 9
   },
   {
@@ -1338,7 +1335,7 @@
    "diem": 9
   },
   {
-   "q": "xe máy điện yadea giá bao nhiêu",
+   "q": "xe máy điện",
    "diem": 9
   },
   {
@@ -1370,7 +1367,7 @@
    "diem": 9
   },
   {
-   "q": "xe điện vinfast buôn ma thuột",
+   "q": "xe điện vinfast nhỏ nhất",
    "diem": 9
   },
   {
@@ -1818,7 +1815,7 @@
    "diem": 9
   },
   {
-   "q": "giá xăng hom nay",
+   "q": "giá xăng dầu hom nay",
    "diem": 9
   },
   {
@@ -2054,7 +2051,7 @@
    "diem": 8
   },
   {
-   "q": "giá xe vf2",
+   "q": "giá xe vf6",
    "diem": 8
   },
   {
@@ -2198,7 +2195,7 @@
    "diem": 8
   },
   {
-   "q": "xe máy điện era e2",
+   "q": "xe máy điện yadea giá bao nhiêu",
    "diem": 8
   },
   {
@@ -2230,7 +2227,7 @@
    "diem": 8
   },
   {
-   "q": "xe điện vinfast feliz 2 2026",
+   "q": "xe điện vinfast buôn ma thuột",
    "diem": 8
   },
   {
@@ -2443,6 +2440,14 @@
   },
   {
    "q": "yamaha grande giá bao nhiêu tiền",
+   "diem": 8
+  },
+  {
+   "q": "yamaha grande 2026 đen bóng",
+   "diem": 8
+  },
+  {
+   "q": "nên mua yamaha grande hay lead",
    "diem": 8
   }
  ]
