@@ -8,14 +8,14 @@ category: chon-xe
 tool: /chi-phi-nuoi-xe
 cars: [future-125-fi, lead-125, wave-alpha-110, vision, jupiter-finn, grande]
 anh:
-  - tim: "honda wave scooter parked street vietnam"
-    alt: "Xe số và xe tay ga đỗ cạnh nhau trên phố"
-  - tim: "gas station motorbike vietnam"
-    alt: "Người đi xe máy chờ đổ xăng ở cây xăng"
-  - tim: "motorbike traffic hanoi rush hour"
-    alt: "Dòng xe máy đông đúc giờ cao điểm trong phố"
-  - tim: "delivery motorbike vietnam"
-    alt: "Người chạy xe số chở hàng trên đường"
+  - pexels: "41352630"
+    alt: "Xe số đỗ bên công viên, so với xe ga có đỡ tốn xăng"
+  - pexels: "19059918"
+    alt: "Xe máy vào đổ xăng ở cây xăng Petrolimex buổi tối"
+  - pexels: "33470146"
+    alt: "Người chạy xe số chở nhiều thùng hàng trên phố"
+  - pexels: "36660890"
+    alt: "Người đi làm về bằng xe máy trên phố Hà Nội"
 summary: "Xe số hay xe ga tiết kiệm xăng hơn là câu hỏi gần như ai sắp mua xe cũng đặt ra, và câu trả lời quen thuộc \"xe số chắc chắn đỡ tốn hơn\" chỉ đúng một nửa. Có cặp xe chênh rõ, có cặp chênh không đáng kể so với tiền mua xe. Xem bảng so từng cặp cùng hãng trước khi quyết định."
 faq:
   - q: "Xe số có luôn tiết kiệm xăng hơn xe ga không?"
@@ -64,7 +64,7 @@ Muốn xem riêng xe ga nào đỡ tốn nhất, đọc thêm [bảng xe tay ga 
 
 Lít trên 100 km khó hình dung, nên quy ra tiền: với người đi 30 km mỗi ngày, 26 ngày một tháng, phần chênh giữa xe số và xe ga cùng hãng **thường chưa bằng một lần đổ đầy bình xe ga**.
 
-![Người đi xe máy xếp hàng đổ xăng ở cây xăng](anh-2)
+![Xe máy vào đổ xăng ở cây xăng Petrolimex buổi tối](anh-2)
 
 | Mẫu xe | Tiền xăng/tháng (30 km/ngày) | Tiền xăng/tháng (50 km/ngày) | Đổ đầy bình xe ga | Giá đề xuất thấp nhất |
 |---|---|---|---|---|
@@ -95,7 +95,7 @@ Khi tính tổng, đừng quên các khoản khác như bảo hiểm, gửi xe, 
 
 Số hãng công bố không cho biết xe nào chịu đựng kẹt xe tốt hơn, nên phần này không đưa con số mới mà chỉ gợi ý cách dùng bảng trên cho đúng hoàn cảnh.
 
-![Dòng xe máy kín đường giờ cao điểm trong phố](anh-3)
+![Người chạy xe số chở nhiều thùng hàng trên phố](anh-3)
 
 - **Đi làm trong phố, quãng ngắn, hay kẹt xe:** chênh tiền xăng một tháng nhỏ, nên chọn theo nhu cầu khác như cốp đựng đồ, chiều cao yên, kiểu ngồi. Bài [xe máy cho nữ](/blog/xe-may-cho-nu) có bảng chiều cao yên từng mẫu.
 - **Đi xa mỗi ngày, chở hàng, chạy dịch vụ:** quãng đường càng dài thì phần chênh càng lớn. Lúc này cặp như {{future-125-fi.ten}} và {{lead-125.ten}} mới thấy rõ khác biệt trong năm.
@@ -107,7 +107,7 @@ Dù chọn loại nào, cách đi vẫn ảnh hưởng lớn tới mức ăn xă
 
 Bảng trên dùng giả định 30 và 50 km mỗi ngày. Quãng đường của bạn khác thì kết quả cũng khác, nên cách chắc nhất là tự tính.
 
-![Người chạy xe số chở hàng trên đường phố](anh-4)
+![Người đi làm về bằng xe máy trên phố Hà Nội](anh-4)
 
 1. Mở công cụ [tính chi phí nuôi xe máy](/chi-phi-nuoi-xe), chọn chiếc xe số và chiếc xe ga bạn đang phân vân.
 2. Nhập số km bạn đi mỗi ngày, công cụ quy ra tiền xăng theo giá hiện hành trên trang [giá xăng hôm nay](/gia-xang).
