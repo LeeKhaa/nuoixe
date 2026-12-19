@@ -4,6 +4,10 @@
 - Không có việc code nào dở. Commit gần nhất: rút 5 title > 60 ký tự, sửa mô tả /bang-so-lieu, xoá ảnh chụp thử ở gốc repo
   → `kiem-seo.js` P0/P1/P2 đều = 0.
 
+## Đổi 19/12 (tối): thiết lập bộ SEO `/seo` (seo-aeo-geo-ultimate)
+- Khu làm việc `seo/suite/` (index.md, sổ phủ 27 kỹ năng, kiểm kê 751 URL đủ điều kiện / 271 loại, bản đồ hệ SEO có sẵn).
+- Chờ chủ web: có làm hồ sơ Markdown công khai (/llms.txt, /sitemap.md, bản .md mỗi trang) không — xem `seo/suite/ho-so-markdown.md`.
+
 ## Đổi 19/12 (chiều): sửa theo báo cáo SEOAUDIT + PageSpeed
 - Ảnh thẻ bài: `blog.card()` / `row()` ghi rõ `eager: false` (Mustache lấy eager của bài đầu trong `{{#lead}}` → 8 ảnh trang chủ,
   4 ảnh /blog đều fetchpriority="high", không lazy). Ảnh cột bên trang chủ `small` → sizes 112px.

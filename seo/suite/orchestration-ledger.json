@@ -1,0 +1,307 @@
+{
+  "ledger_version": "1.0.0",
+  "suite_version": "3.3.0",
+  "created_at": "2026-12-19T09:51:48Z",
+  "request": {
+    "summary": "Thiết lập bộ SEO cho camnangxeviet.com: khu làm việc, sổ phủ 27 kỹ năng, kiểm kê URL, kế hoạch hồ sơ Markdown công khai",
+    "mode": "broad",
+    "authorized_boundary": "Đọc repo, dựng dist cục bộ, ghi tài liệu làm việc trong seo/suite; chưa đổi trang công khai, chưa gọi nhà cung cấp"
+  },
+  "overall_state": "in-progress",
+  "skills": [
+    {
+      "skill": "ai-search-research",
+      "state": "required",
+      "reason": "Chưa có quan sát câu trả lời AI; không bịa",
+      "evidence_refs": [
+        "hien-trang.md"
+      ],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-aeo",
+      "state": "required",
+      "reason": "Cần Research Pack trước",
+      "evidence_refs": [
+        "hien-trang.md"
+      ],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-geo",
+      "state": "required",
+      "reason": "Cần Research Pack trước",
+      "evidence_refs": [
+        "hien-trang.md"
+      ],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "ai-visibility-monitor",
+      "state": "required",
+      "reason": "Cần bộ truy vấn + quan sát trước",
+      "evidence_refs": [
+        "hien-trang.md"
+      ],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo",
+      "state": "completed",
+      "reason": "Cửa vào; lập khu làm việc, kiểm kê, sổ phủ",
+      "evidence_refs": [
+        "inventory.md"
+      ],
+      "output_refs": [
+        "index.md",
+        "delivery-summary.md"
+      ],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-action-plan",
+      "state": "required",
+      "reason": "Lập sau khi có phát hiện đã xác thực",
+      "evidence_refs": [
+        "hien-trang.md"
+      ],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-agentic",
+      "state": "required",
+      "reason": "Công cụ tính có form; rà khi cần",
+      "evidence_refs": [
+        "inventory.md"
+      ],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-architecture",
+      "state": "required",
+      "reason": "Bản đồ chủ đề theo 6 nhóm URL; chờ quyết định",
+      "evidence_refs": [
+        "inventory.md"
+      ],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-authority",
+      "state": "required",
+      "reason": "Off-page do seo-executive; chưa có dữ liệu backlink",
+      "evidence_refs": [
+        "hien-trang.md"
+      ],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-audit",
+      "state": "required",
+      "reason": "Dùng khi chủ web xin rà toàn site",
+      "evidence_refs": [
+        "hien-trang.md"
+      ],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-commerce",
+      "state": "not-applicable",
+      "reason": "Web không bán hàng; giá xe là tham khảo, không có giỏ hàng/feed",
+      "evidence_refs": [],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-competitor-pages",
+      "state": "not-applicable",
+      "reason": "Không làm trang so sánh đối thủ; so-sanh-xe là so xe, không so web",
+      "evidence_refs": [],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-content",
+      "state": "required",
+      "reason": "Duyệt nội dung .md sinh từ dữ liệu; chờ quyết định",
+      "evidence_refs": [
+        "ho-so-markdown.md"
+      ],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-hreflang",
+      "state": "not-applicable",
+      "reason": "Chỉ tiếng Việt, một vùng",
+      "evidence_refs": [],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-images",
+      "state": "required",
+      "reason": "Ảnh blog/xe; đã sửa lazy/fetchpriority 19/12",
+      "evidence_refs": [
+        "hien-trang.md"
+      ],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-local",
+      "state": "not-applicable",
+      "reason": "Không có cửa hàng/địa điểm phục vụ",
+      "evidence_refs": [],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-news-discover",
+      "state": "not-applicable",
+      "reason": "Không phải báo; blog cẩm nang, không xin Google News",
+      "evidence_refs": [],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-page",
+      "state": "required",
+      "reason": "Title/mô tả/canonical do kiem-seo.js kiểm; dùng cho trang cụ thể",
+      "evidence_refs": [
+        "hien-trang.md"
+      ],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-plan",
+      "state": "required",
+      "reason": "Lộ trình đã có ở seo/ke-hoach.md; nối khi có hành động mới",
+      "evidence_refs": [
+        "hien-trang.md"
+      ],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-programmatic",
+      "state": "required",
+      "reason": "~700 trang sinh từ mẫu (câu thi, xe, lăn bánh)",
+      "evidence_refs": [
+        "inventory.md"
+      ],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-research",
+      "state": "required",
+      "reason": "Sở hữu từ khóa theo trang; đã có tu-khoa-hot.js + seo/cum-chu-de.md làm nguồn",
+      "evidence_refs": [
+        "hien-trang.md"
+      ],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-performance",
+      "state": "required",
+      "reason": "Baseline Search Console qua Windsor (skill bao-cao-tuan); chưa gọi ở lượt thiết lập",
+      "evidence_refs": [
+        "hien-trang.md"
+      ],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-schema",
+      "state": "required",
+      "reason": "Schema đã có nhiều loại; rà khi làm trang",
+      "evidence_refs": [
+        "hien-trang.md"
+      ],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-sitemap",
+      "state": "required",
+      "reason": "Hồ sơ Markdown cần sitemap.md + chú thích sitemap.xml; chờ quyết định",
+      "evidence_refs": [
+        "inventory.md"
+      ],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-technical",
+      "state": "required",
+      "reason": "llms.txt, _headers cho .md, chú thích robots; chờ quyết định",
+      "evidence_refs": [
+        "inventory.md"
+      ],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-video",
+      "state": "not-applicable",
+      "reason": "Không có video",
+      "evidence_refs": [],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "optimise-seo",
+      "state": "required",
+      "reason": "Thực hiện sau khi chủ web duyệt",
+      "evidence_refs": [
+        "ho-so-markdown.md"
+      ],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    }
+  ],
+  "coverage_summary": "Thiết lập: seo hoàn tất; 20 lane cần dùng (chờ quyết hồ sơ Markdown/đo); 6 lane không áp dụng (commerce, local, video, hreflang, news, competitor).",
+  "limitations": [
+    "Chưa kiểm web thật",
+    "Chưa có quan sát câu trả lời AI",
+    "Hồ sơ Markdown công khai chờ chủ web"
+  ]
+}

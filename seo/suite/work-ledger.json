@@ -1,0 +1,42 @@
+{
+  "ledger_version": "1.0.0",
+  "title": "Thiết lập bộ SEO/AEO/GEO cho camnangxeviet.com",
+  "steps": [
+    {
+      "id": "inventory",
+      "path": "inventory.md",
+      "title": "Kiểm kê URL",
+      "status": "completed",
+      "owner": "seo-ky-thuat",
+      "outcome": "751 URL đủ điều kiện, 271 URL loại có lý do",
+      "sha256": "cc0e6cf34c99a6b27895a752a0b4c4215e931aaba864077b6243459a633ca78d"
+    },
+    {
+      "id": "hien-trang",
+      "path": "hien-trang.md",
+      "title": "Hiện trạng hệ SEO có sẵn",
+      "status": "completed",
+      "owner": "seo-executive",
+      "outcome": "Ghép bộ SEO vào skill nhà, không làm trùng",
+      "sha256": "5c43d8f2f9244f24647bb8116e230deaef5e519600da465362319b5c08a32e2e"
+    },
+    {
+      "id": "ho-so-markdown",
+      "path": "ho-so-markdown.md",
+      "title": "Kế hoạch hồ sơ Markdown công khai",
+      "status": "draft",
+      "owner": "Chủ web",
+      "outcome": "Chờ chủ web chọn phương án",
+      "sha256": "283dbd74b00978543ca9da7f121b646baa095e1b83f7462098b9e51417e54440"
+    },
+    {
+      "id": "delivery-summary",
+      "path": "delivery-summary.md",
+      "title": "Tóm tắt bàn giao",
+      "status": "completed",
+      "owner": "seo",
+      "outcome": "Thiết lập cục bộ xong",
+      "sha256": "be21de66d8e8c419366fdcb5e1865fc8e91c22451e9b8f2f12e3b9c9dd9e39a9"
+    }
+  ]
+}
