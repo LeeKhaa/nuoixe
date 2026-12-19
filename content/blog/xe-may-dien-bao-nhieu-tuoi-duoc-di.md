@@ -9,7 +9,7 @@ tool: /muc-phat-xe-may
 cars: []
 anh:
   - pexels: "34022740"
-    alt: "Học sinh áo dài cạnh xe máy trước cổng trường"
+    alt: "Học sinh bên xe máy trước cổng trường, mấy tuổi được đi"
   - pexels: "33267414"
     alt: "Dãy xe máy điện bày bán, cần xem công suất khi mua"
   - pexels: "35246239"
