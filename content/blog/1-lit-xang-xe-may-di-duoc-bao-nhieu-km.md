@@ -11,12 +11,12 @@ anh:
   - pexels: "21930909"
     alt: "Cây xăng ở Việt Nam, nơi 1 lít xăng quyết định đi bao xa"
   - pexels: "7904738"
-    alt: "Xe côn tay, nhóm có mẫu hao xăng nhất, đỗ trên phố"
+    alt: "Xe côn tay đỗ thành hàng trên phố TP.HCM"
   - pexels: "38095509"
     alt: "Xe máy kẹt giữa dòng ô tô giờ cao điểm ở Hà Nội"
-  - ai: "a Vietnamese gas station attendant filling fuel into the open under-seat fuel tank of a scooter, rider waiting beside, daytime, Vietnam, close view of the nozzle and tank, no signboards, no text anywhere, no license plates"
-    seed: 1
-    alt: "Nhân viên cây xăng đổ đầy bình xăng xe tay ga"
+  - ai: "close-up of a hand holding a plain silver fuel nozzle inserted into the open fuel tank under the lifted seat of a white scooter, blurred tropical street background in Vietnam, natural daylight, plain surfaces, no fuel pump, no screens, no signboards, no logos, no text anywhere"
+    seed: 2
+    alt: "Vòi bơm đổ đầy bình xăng dưới yên xe tay ga"
 summary: "1 lít xăng xe máy đi được bao nhiêu km là con số ai cũng muốn biết trước khi mua xe, nhưng hãng lại chỉ ghi lít cho 100 km nên rất khó so. Chênh lệch giữa xe ít hao nhất và hao nhất lớn hơn nhiều người nghĩ. Xem bảng quy đổi cho 30 mẫu xe đang bán và cách tự đo đúng xe của bạn."
 faq:
   - q: "1 lít xăng xe Wave Alpha đi được bao nhiêu km?"
@@ -99,7 +99,7 @@ Theo từng nhóm, xe hao nhất là:
 - **Xe tay ga**: {{sh160i.ten}} ({{sh160i.l100}}), sát sau là {{nmax.ten}} ({{nmax.l100}}) và {{air-blade-160.ten}} ({{air-blade-160.l100}}).
 - **Xe côn tay**: {{cbr150r.ten}} ({{cbr150r.l100}}). {{winner-r.ten}} ghi {{winner-r.l100}} nhưng đo theo cách khác nên không xếp chung.
 
-![Xe côn tay, nhóm có mẫu hao xăng nhất, đỗ trên phố](anh-2)
+![Xe côn tay đỗ thành hàng trên phố TP.HCM](anh-2)
 
 Điểm đáng chú ý: mẫu tay ga hybrid {{gear-125-hybrid.ten}} đi được xa hơn {{wave-alpha-110.ten}} với một lít xăng, còn {{grande.ten}} gần ngang, theo số hai hãng công bố. Vì Honda và Yamaha có thể đo khác nhau, so chéo hãng chỉ nên dùng để tham khảo; so trong cùng hãng thì chắc hơn. Muốn so riêng nhóm xe ga hay xe số, xem bài [xe tay ga tiết kiệm xăng nhất](/blog/xe-tay-ga-tiet-kiem-xang-nhat) và [xe số hay xe ga tiết kiệm xăng hơn](/blog/xe-so-hay-xe-ga-tiet-kiem-xang-hon).
 
@@ -141,7 +141,7 @@ Cách đơn giản nhất là đo bằng hai lần đổ đầy bình:
 3. Quay lại đổ đầy bình, ghi số lít vừa đổ trên cột bơm.
 4. Lấy số km đã đi chia cho số lít vừa đổ: ra số km mỗi lít của xe bạn.
 
-![Nhân viên cây xăng đổ đầy bình xăng xe tay ga](anh-4)
+![Vòi bơm đổ đầy bình xăng dưới yên xe tay ga](anh-4)
 
 Đo hai ba lần rồi lấy trung bình sẽ chính xác hơn, vì mỗi lần vòi ngắt ở mức hơi khác nhau. Nên đổ cùng một cây xăng và cùng loại xăng. Bình xăng mỗi xe chứa bao nhiêu lít, và còn bao nhiêu khi kim chạm vạch E, xem bài [dung tích bình xăng xe máy](/blog/dung-tich-binh-xang-xe-may).
 
