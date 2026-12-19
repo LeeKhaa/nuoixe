@@ -47,7 +47,9 @@ export const RSS = [
   'https://dantri.com.vn/rss/o-to-xe-may.rss',
   'https://vietnamnet.vn/rss/oto-xe-may.rss',
 ];
-const unxml = (t) => t.replace(/<!\[CDATA\[|\]\]>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/<[^>]+>/g, '').trim();
+// Dấu kiểu &ocirc; &aacute; (Thanh Niên) → ký tự có dấu
+const DAU = { acute: '\u0301', grave: '\u0300', circ: '\u0302', tilde: '\u0303' };
+const unxml = (t) => t.replace(/<!\[CDATA\[|\]\]>/g, '').replace(/&([a-zA-Z])(acute|grave|circ|tilde);/g, (_, c, d) => (c + DAU[d]).normalize('NFC')).replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n)).replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/<[^>]+>/g, '').trim();
 export function parseRss(xml, nguon) {
   return [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].map(([, it]) => ({
     tieuDe: unxml(/<title>([\s\S]*?)<\/title>/.exec(it)?.[1] || ''),
