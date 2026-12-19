@@ -26,8 +26,9 @@ export default {
   async scheduled(event, env, ctx) {
     const now = new Date(event.scheduledTime);
     ctx.waitUntil(nhacGio(now, env));
-    ctx.waitUntil(publishScheduled(now, env).catch((e) => console.log('hen-dang lỗi', e?.stack || e)));
-    ctx.waitUntil(zaloCron(now, env).catch((e) => console.log('zalo lỗi', e?.stack || e)));
+    // Bài hẹn giờ đăng xong (hoặc lỗi) thì bot Zalo báo chủ web
+    const hen = publishScheduled(now, env).catch((e) => { console.log('hen-dang lỗi', e?.stack || e); return []; });
+    ctx.waitUntil(hen.then((r) => zaloCron(now, env, r)).catch((e) => console.log('zalo lỗi', e?.stack || e)));
     ctx.waitUntil(saoLuu(now, env).catch((e) => console.log('sao-luu lỗi', e?.stack || e)));
   },
 };

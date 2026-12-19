@@ -547,7 +547,6 @@ async function tokenStatus(env) {
 
 export async function admin(request, env) {
   const url = new URL(request.url);
-  const route = url.pathname.replace(/^\/api\/admin\/?/, '');
   const auth = await verifyAccess(request, env);
   if (auth.error) return fail(auth.status, auth.error);
   // Chống gửi lệnh từ trang khác (CSRF): lệnh ghi phải là JSON kèm header X-Admin, cùng nguồn
@@ -555,6 +554,20 @@ export async function admin(request, env) {
     const origin = request.headers.get('origin');
     if (request.headers.get('x-admin') !== '1' || !String(request.headers.get('content-type')).startsWith('application/json') || (origin && origin !== url.origin)) return fail(403, 'Yêu cầu không hợp lệ.');
   }
+  return adminRoute(request, env, url, auth);
+}
+
+// Gọi chức năng quản trị từ trong Worker (bot Zalo đã tự kiểm người gửi): bỏ qua bước đăng nhập Cloudflare Access.
+// path như /api/admin/<path>; trả { status, data }
+export async function adminCall(env, path, { method = 'GET', body } = {}) {
+  const url = new URL(`https://camnangxeviet.com/api/admin/${path}`);
+  const request = new Request(url, { method, ...(body ? { body: JSON.stringify(body), headers: { 'content-type': 'application/json' } } : {}) });
+  const r = await adminRoute(request, env, url, { email: 'zalo-bot' });
+  return { status: r.status, data: await r.json().catch(() => ({})) };
+}
+
+async function adminRoute(request, env, url, auth) {
+  const route = url.pathname.replace(/^\/api\/admin\/?/, '');
   if (route === 'me') return json({ email: auth.email, coToken: !!env.GH_TOKEN, repo: REPO, token: env.GH_TOKEN ? await tokenStatus(env) : null });
   // Hiệu quả trên Google: không cần GitHub
   if (route === 'seo') {

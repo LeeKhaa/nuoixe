@@ -8,6 +8,7 @@
 // GH_TOKEN dùng chung với nhắc giờ (quyền Actions: Read and write).
 import { REPO } from './nhac-gio.js';
 import { slugify, guessCategory } from '../app/models/blog.rules.js';
+import { lenh, baoTin } from './zalo-lenh.js';
 
 const API = 'https://bot-api.zaloplatforms.com';
 export const SITE = 'https://camnangxeviet.com';
@@ -64,13 +65,18 @@ export function checkCommand({ key, title }) {
   return e;
 }
 
+const HELP_THEM = `• Xem: tình hình · lượt dùng · google · giá xăng · bài mới · bài nháp · kế hoạch
+• Làm: cập nhật giá xăng · thêm việc: <việc>
+• Đổi web (hỏi lại "có"): đăng <tên bài> · hẹn <tên bài> 20:00 · ẩn <tên bài> · dựng lại web
+• Tóm tắt 8:00 sáng: bật tóm tắt / tắt tóm tắt`;
 const HELP = `Lệnh cho bot Cẩm Nang Xe Việt:
 • Viết và đăng bài:
 viết bài
 key: thay lốp xe máy bao nhiêu tiền
 title: Thay lốp xe máy hết bao nhiêu tiền? Giá từng loại
 (có thể thêm dòng xe: vision lead-125)
-• Xem việc đang chạy: việc`;
+• Xem việc viết bài đang chạy: việc
+${HELP_THEM}`;
 
 const gh = (env, path, init = {}) => fetch(`https://api.github.com/repos/${REPO}${path}`, {
   ...init,
@@ -116,7 +122,9 @@ export async function zaloWebhook(request, env, now = new Date()) {
   if (String(m.from.id) !== String(env.ZALO_ADMIN_ID)) return Response.json({ ok: true });
   const c = parseCommand(m.text);
   try {
-    if (c.cmd === 'viet') await reply(await startPost(env, m.chat.id, c, now));
+    const l = c.cmd === 'viet' ? null : await lenh(env, m.chat.id, m.text, now);
+    if (l) await reply(l);
+    else if (c.cmd === 'viet') await reply(await startPost(env, m.chat.id, c, now));
     else if (c.cmd === 'viec') await reply(await status(env));
     else await reply(HELP);
   } catch (e) {
@@ -127,8 +135,13 @@ export async function zaloWebhook(request, env, now = new Date()) {
 }
 
 // Cron 5 phút: việc viết bài xong chưa → bài lên web chưa → nhắn chủ web
-export async function zaloCron(now, env) {
-  if (!env.ZALO_BOT_TOKEN || !env.GH_TOKEN) return null;
+export async function zaloCron(now, env, published = []) {
+  if (!env.ZALO_BOT_TOKEN) return null;
+  if (env.ZALO_ADMIN_ID && env.CHAT_KV) {
+    const tin = await baoTin(now, env, published).catch((e) => { console.log('zalo báo tin lỗi', e?.stack || e); return []; });
+    for (const t of tin) await send(env, env.ZALO_ADMIN_ID, t).catch((e) => console.log('zalo gửi lỗi', e?.message));
+  }
+  if (!env.GH_TOKEN) return null;
   const job = await env.CHAT_KV.get(JOB, 'json');
   if (!job) return null;
   const age = now.getTime() - Date.parse(job.since);

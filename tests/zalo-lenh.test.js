@@ -1,0 +1,56 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { parseLenh, parseHen, findPost, lenh, baoTin } from '../worker/zalo-lenh.js';
+
+const kv = () => { const m = new Map(); return { m, get: async (k, t) => (m.has(k) ? (t === 'json' ? JSON.parse(m.get(k)) : m.get(k)) : null), put: async (k, v) => { m.set(k, v); }, delete: async (k) => { m.delete(k); } }; };
+
+test('tách lệnh bot Zalo', () => {
+  assert.deepEqual(parseLenh('Giá xăng'), { cmd: 'xang', arg: '' });
+  assert.equal(parseLenh('cập nhật giá xăng').cmd, 'cao-xang');
+  assert.deepEqual(parseLenh('thêm việc: viết bài thay nhớt'), { cmd: 'them-viec', arg: 'viết bài thay nhớt' });
+  assert.deepEqual(parseLenh('Đăng thay lốp xe máy'), { cmd: 'dang', arg: 'thay lốp xe máy' });
+  assert.equal(parseLenh('ẩn bai-cu').cmd, 'an');
+  assert.equal(parseLenh('có').cmd, 'co');
+  assert.equal(parseLenh('đăng'), null);
+  assert.equal(parseLenh('viết bài key: a'), null);
+  assert.equal(parseLenh('anh ơi'), null);
+});
+
+test('hẹn giờ: giờ đã qua thì sang ngày mai (giờ VN)', () => {
+  const now = new Date('2026-12-19T10:00:00Z'); // 17:00 VN
+  assert.deepEqual(parseHen('thay lốp 20:00', now), { name: 'thay lốp', at: '2026-12-19T20:00' });
+  assert.deepEqual(parseHen('thay lốp lúc 8h30', now), { name: 'thay lốp', at: '2026-12-20T08:30' });
+  assert.equal(parseHen('thay lốp', now), null);
+  assert.equal(parseHen('thay lốp 25:00', now), null);
+});
+
+test('tìm bài theo tên gõ tay', () => {
+  const posts = [{ slug: 'thay-lop-xe-may', title: 'Thay lốp xe máy bao nhiêu tiền' }, { slug: 'thay-nhot-xe-may', title: 'Thay nhớt' }];
+  assert.equal(findPost(posts, 'thay-lop-xe-may')[0].slug, 'thay-lop-xe-may');
+  assert.equal(findPost(posts, 'lốp xe').length, 1);
+  assert.equal(findPost(posts, 'xe máy').length, 2);
+  assert.equal(findPost(posts, 'bảo hiểm').length, 0);
+});
+
+test('lệnh đổi web phải trả lời "có"; huỷ thì bỏ', async () => {
+  const env = { CHAT_KV: kv(), GH_TOKEN: 'x' };
+  const r = await lenh(env, 1, 'dựng lại web');
+  assert.match(r, /Trả lời: có/);
+  assert.ok(env.CHAT_KV.m.has('zalo:cho'));
+  assert.equal(await lenh(env, 1, 'không'), 'Đã huỷ.');
+  assert.match(await lenh(env, 1, 'có'), /Không có lệnh nào/);
+  assert.match(await lenh({ CHAT_KV: kv() }, 1, 'đăng abc'), /GH_TOKEN/);
+  assert.match(await lenh(env, 1, 'giá xăng'), /đ/);
+  assert.equal(await lenh(env, 1, 'chào bot'), null);
+});
+
+test('tin tự báo: lần đầu chỉ ghi nhớ, bài hẹn giờ báo 1 lần', async () => {
+  const env = { CHAT_KV: kv() };
+  const now = new Date('2026-12-19T03:00:00Z');
+  assert.deepEqual(await baoTin(now, env), []);
+  env.CHAT_KV.m.set('zalo:xang', '10000|2026-01-01T15:00');
+  const t = await baoTin(now, env, [{ slug: 'a', result: 'đã đăng' }, { slug: 'b', result: 'bài chưa đạt' }]);
+  assert.equal(t.length, 3);
+  assert.match(t[0], /Giá xăng đổi: 10\.000 đ/);
+  assert.deepEqual(await baoTin(now, env, [{ slug: 'b', result: 'bài chưa đạt' }]), []);
+});

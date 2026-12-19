@@ -88,6 +88,8 @@ npx wrangler deploy --dry-run         # kiểm cấu hình Worker
   lượt dùng công cụ + link 404, Search Console, trạng thái bản dựng và việc tự động.
 - Bot Zalo (Zalo Bot Platform, `worker/zalo.js`): POST /api/zalo (header X-Bot-Api-Secret-Token), chỉ nghe ZALO_ADMIN_ID;
   secret Cloudflare: ZALO_BOT_TOKEN, ZALO_WEBHOOK_SECRET, ZALO_ADMIN_ID; nối webhook: mở /api/admin/zalo/ket-noi.
+  Lệnh xem/quản lý + tin tự báo (giá xăng đổi, cào lỗi, bản dựng lỗi, web sập, bài hẹn giờ, mốc mới, tóm tắt 8:00) ở
+  `worker/zalo-lenh.js`, gọi chức năng /admin qua `adminCall`; lệnh đổi web (đăng/hẹn/ẩn/dựng lại) phải trả lời "có".
 - Vận hành: CI trình duyệt, canh web sập, sao lưu KV, Dependabot, IndexNow, nhắc giờ workflow từ cron Worker.
 - Giao diện máy tính + điện thoại hoàn chỉnh, chế độ tối.
 
