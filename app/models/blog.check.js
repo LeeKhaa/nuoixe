@@ -53,6 +53,8 @@ const ALLOWED = new Set([15, 25, 26, 30, 50, 24, 36, 100, 1.5]);
 const isYear = (v) => Number.isInteger(v) && v >= 1990 && v <= 2035;
 // Số hiệu văn bản và điều khoản (Nghị định 168/2024/NĐ-CP, Điều 7, khoản 4) không phải số liệu
 const LEGAL_REF = /(nghị định|thông tư|quyết định|nghị quyết|luật số)\s+(số\s+)?\d+(\/\d{4})?(\/[a-zđA-ZĐ-]+)?|(điều|khoản|chương)\s+\d{1,3}(?![\d.,])/gi;
+// Ngày, giờ và số hiệu tiêu chuẩn (31/12/2026, 18h30, 7:00, QCVN 14:2024/BGTVT, TCVN 7362:2003) cũng không phải số liệu
+const DATE_REF = /\b\d{1,2}\/\d{1,2}(\/\d{4})?\b|\b\d{1,2}h(\d{2})?\b|\b\d{1,2}:\d{2}\b|\b(qcvn|tcvn|iso)\s+[\d:.-]+(\/[a-zđA-ZĐ-]+)?/gi;
 const fold = (s) => String(s || '').normalize('NFC').toLowerCase();
 const words = (s) => slugify(String(s || '')).split('-').filter(Boolean);
 const toNum = (t) => Number(t.replace(/\.(?=\d{3}\b)/g, '').replace(',', '.'));
@@ -109,7 +111,7 @@ export function checkDraft(raw, { keyword = '', existing = [], nums = numbers(),
   const bodyKeys = keys.filter((k) => bodyRaw.includes(k));
   if (bodyKeys.length < LIMITS.placeholders) e.push(`cần ít nhất ${LIMITS.placeholders} số lấy từ ô {{khóa}} trong thân bài (đang có ${bodyKeys.length})`);
   const carNums = new Set(xe.all().flatMap((c) => (c.name.match(/\d+/g) || []).map(Number)));
-  const plain = raw.replace(LEGAL_REF, ' ').replace(/^\s*-?\s*(commons|tim|chon|cat|tai_len|pexels|pixabay|url|ghi_cong|trang|ai|seed|nguon):.*$/gm, '').replace(/\{\{[^}]*\}\}/g, ' ').replace(/^(date|reviewed|updated):.*$/gm, '').replace(/\]\([^)]*\)/g, ']').replace(/^(tool|cars):.*$/gm, '');
+  const plain = raw.replace(LEGAL_REF, ' ').replace(DATE_REF, ' ').replace(/^\s*-?\s*(commons|tim|chon|cat|tai_len|pexels|pixabay|url|ghi_cong|trang|ai|seed|nguon):.*$/gm, '').replace(/\{\{[^}]*\}\}/g, ' ').replace(/^(date|reviewed|updated):.*$/gm, '').replace(/\]\([^)]*\)/g, ']').replace(/^(tool|cars):.*$/gm, '');
   const bad = [...new Set((plain.match(/\d[\d.,]*\d|\d/g) || []).filter((t) => {
     const v = toNum(t);
     return !(Number.isInteger(v) && v <= 12) && !ALLOWED.has(v) && !carNums.has(v) && !isYear(v);

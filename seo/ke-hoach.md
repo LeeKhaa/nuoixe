@@ -17,6 +17,28 @@ Site mới (Google bắt đầu hiển thị từ 8/12), nên tháng này lo **n
 
 ### Giao cho /dang-bai
 
+**Ngân hàng chủ đề đa dạng (chủ web 19/12: bớt bài quanh xăng, lấy tin + số liệu mới từ bên ngoài).** `/dang-bai` xen kẽ bảng này với bảng ưu tiên bên dưới theo luật "Đa dạng chủ đề" trong `dang-bai.md` (3 bài/ngày thuộc 3 nhóm khác nhau, nhóm xăng tối đa 1 bài/3 ngày, mỗi ngày ≥ 1 bài thời sự). Tin dẫn đường tra ngày 19/12/2026; trước khi viết phải đọc lại bài gốc và tìm tin mới hơn.
+
+| Nhóm | Từ khóa gợi ý | Tin/nguồn dẫn đường |
+|---|---|---|
+| xe-dien | cấm xe máy xăng vành đai 1 Hà Nội: giờ cấm, tuyến đường, phạt | VietnamPlus, VnExpress, logistics.gov.vn (áp dụng theo khung giờ từ 1/7/2026) |
+| xe-dien | hỗ trợ đổi xe máy xăng sang xe điện Hà Nội bao nhiêu tiền | CafeF 01/11/2026 (dự kiến tới 20 triệu cho hộ nghèo), Tiền Phong, Báo Văn hóa (3 mức đề xuất) |
+| xe-dien | có nên mua xe máy điện 2027 (thị phần 31,9%, ưu nhược thật) | VnEconomy "Xe máy điện đạt 31,9% thị phần 2026", VOV |
+| xe-dien | xe máy điện có nên sạc qua đêm / pin bao lâu phải thay | goiY 18/12; tài liệu hãng VinFast, Honda |
+| xe-dien | xe máy điện mới ra mắt 2026–2027 (VinFast, Honda, Yamaha, TMT…) | VnBusiness, Tiền Phong, VietTimes, CafeF 07/11/2026 |
+| mua-ban-gia-xe | xe máy bán chạy nhất 2026 (gần 3,9 triệu xe 11 tháng) | VnEconomy "Xe máy Việt 11 tháng 2026" |
+| mua-ban-gia-xe | giá xe máy Honda/Yamaha tháng 12/2026, có nên mua cuối năm / trước Tết | Công Luận "Giá xe máy Honda tháng 12/2026", VnExpress V-Bike |
+| mua-ban-gia-xe | NVX / SH / Winner mới khi nào ra mắt | goiY 18/12 ("nvx 2026 khi nào ra mắt", "honda sh 2026 khi nào ra mắt"); chỉ viết khi hãng/báo có tin |
+| luat-giay-to | quy định giao thông mới có hiệu lực từ 1/1/2027 | Người Quan Sát, Tuổi Trẻ, CafeF; kiểm văn bản gốc |
+| luat-giay-to | trừ điểm bằng lái xe máy: lỗi nào trừ bao nhiêu, phục hồi điểm | NĐ 168/2024; thuvienphapluat |
+| luat-giay-to | nồng độ cồn xe máy phạt bao nhiêu 2026 | NĐ 168/2024 (kiểm trùng /muc-phat-xe-may: viết góc "uống bao nhiêu thì vượt") |
+| sua-chua-bao-duong | xe máy bị ngập nước xử lý thế nào, xe hay bị chết máy | goiY 18/12 ("xe máy hay bị chết máy"); sách hướng dẫn hãng |
+| sua-chua-bao-duong | ắc quy / lốp xe máy bao lâu thay, giá bao nhiêu | sách hướng dẫn hãng, báo |
+| sua-chua-bao-duong | xe máy có nên dán nilon / phủ ceramic không | goiY 18/12 |
+| an-toan-di-lai | đi xe máy về quê Tết 2027: chuẩn bị xe, gửi xe theo tàu, giá | Tết Đinh Mùi 2027; giá gửi xe của ga Hà Nội/Sài Gòn khi có công bố |
+| an-toan-di-lai | trẻ em mấy tuổi được ngồi xe máy, chở trẻ phải đội mũ | Luật TTATGT 2024, NĐ 168/2024 |
+| o-to | thi bằng lái B từ 2027: số câu, thời gian, học phí | Thông tư mới về sát hạch (kiểm dữ liệu `data/thi-bang-lai-b.json`) |
+
 **Chủ đề ưu tiên** (theo thứ tự; vẫn chấm điểm và qua cổng chất lượng; 14 lượt trong tuần, còn lại tự chọn theo từ khóa hot):
 
 | # | Từ khóa | Cụm | Công cụ dẫn tới | Vì sao |

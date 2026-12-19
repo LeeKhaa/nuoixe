@@ -19,28 +19,31 @@ Chưa có `node_modules` thì chạy `npm ci`. Lấy main mới nhất (`git che
 
 1. Chốt **1 từ khóa chính**: cụm người Việt thật sự gõ lên Google (ngắn, không dấu câu), và 3–5 từ khóa phụ hoặc cách hỏi khác.
 2. Xác định người tìm muốn gì: một con số, một so sánh, cách tính hay lời khuyên chọn xe. Câu trả lời cho ý định đó phải nằm ngay đoạn đầu.
-3. Nếu tìm web được: xem 5–10 kết quả đầu và mục "Mọi người cũng hỏi" để biết **họ hỏi gì và bài khác còn thiếu gì**. Chỉ dùng để chọn ý và câu hỏi FAQ, **không chép nội dung, không lấy số từ web**.
+3. Nếu tìm web được: xem 5–10 kết quả đầu và mục "Mọi người cũng hỏi" để biết **họ hỏi gì và bài khác còn thiếu gì**. Dùng để chọn ý, câu hỏi FAQ và **lấy số liệu, tin mới nhất** (số đưa vào bài theo Bước 2: ghi vào `data/so-lieu-blog.json` kèm link + trích dẫn). Không chép nguyên văn câu chữ của bài khác; viết lại bằng góc nhìn riêng.
 4. Đọc `content/blog/` để **không viết trùng**. Nếu chủ đề đã có bài, dừng lại và đề xuất góc khác hoặc cập nhật bài cũ.
 5. Chọn `category` (chi-phi | tra-gop | chon-xe | kien-thuc | luat-xe), `tool` (một khóa của `TOOLS` trong `app/models/blog.model.js`) và `cars` (slug có trong `data/xe.json`).
 6. **Cụm chủ đề (trang trụ cột)**: bài tự vào cụm theo chuyên mục: chon-xe → `/chon-xe-may`, tra-gop → `/mua-xe-tra-gop`, chi-phi và kien-thuc → `/nuoi-xe-may`, luat-xe → `/luat-xe-may`. Bài về **thi bằng lái** (đề thi, mẹo thi, hạng bằng, học phí) ghi thêm `cum: thi-bang-lai` để vào cụm `/thi-bang-lai-xe-may`. Trong thân bài, link ít nhất 1 lần về trang trụ cột của cụm (vd "xem [cẩm nang chọn xe máy](/chon-xe-may)") và 1–2 bài cùng cụm có liên quan.
 
 Báo ngắn cho người dùng: từ khóa chính, ý định tìm kiếm, dàn ý H2. Rồi viết luôn, không chờ.
 
-# Bước 2. Quy tắc số liệu (bắt buộc, không ngoại lệ)
+# Bước 2. Quy tắc số liệu
+
+Chủ web 19/12: **nới lỏng rà soát số liệu** để bài phong phú, có số mới nhất từ bên ngoài. Giữ đúng 2 điều cứng: **không bịa** (số nào cũng có link nguồn đọc tận nơi) và **số qua ô `{{khóa}}`/`{{sl.*}}`** (để build kiểm được). Phần còn lại được nới như dưới đây.
 
 - **Không tự gõ bất kỳ con số tiền, giá, lít, km/lít, phần trăm nào.** Mọi số phải là ô `{{khóa}}` có trong `app/models/blog.numbers.js`. Chạy `node scripts/kiem-bai.js --khoa` để xem danh sách khóa kèm giá trị hiện tại.
 - Chỉ được viết thẳng các giả định đầu vào: 15, 25, 30, 50 km/ngày, 26 ngày/tháng, trả trước 30%, 12, 24, 36 tháng, 1,5%/tháng, và số từ 0 đến 12.
 - **Cần số mà chưa có khóa: tự research rồi thêm vào, không dừng lại hỏi.** Làm đúng cách sau:
-  1. Tìm trên web, ưu tiên nguồn gốc: trang hãng xe, văn bản nhà nước (.gov.vn, thuvienphapluat), Petrolimex, ngân hàng hoặc công ty tài chính; sau đó tới báo lớn (VnExpress, Tuổi Trẻ, Thanh Niên, Dân Trí…). Không dùng diễn đàn, mạng xã hội, trang bán hàng nhỏ hay trang tổng hợp không rõ nguồn.
+  1. Tìm trên web. Nguồn dùng được: trang hãng xe, văn bản nhà nước (.gov.vn, thuvienphapluat), Petrolimex, ngân hàng/công ty tài chính, hiệp hội (VAMM, VAMA), **báo chính thống bất kỳ** (VnExpress, Tuổi Trẻ, Thanh Niên, Dân Trí, VnEconomy, VietnamPlus, Nhân Dân, VOV, Tiền Phong, CafeF, ZingNews/Znews, Vietnamnet, báo địa phương…), báo chuyên xe (Autopro, Xe Plus, Zing Xe…) và hãng tin/nghiên cứu quốc tế (Reuters, Bloomberg, Statista có số công khai). **1 nguồn là đủ.** Không lấy số từ diễn đàn, mạng xã hội, trang bán hàng nhỏ hay trang tổng hợp không rõ nguồn (những nơi này vẫn dùng được để lấy ý, câu hỏi, trải nghiệm người dùng, kể lại kiểu "nhiều người trên Otofun phản ánh…").
   2. Mở trang nguồn và đọc tận nơi. Con số phải **xuất hiện nguyên văn** trên trang. Không tự suy ra, không làm tròn, không lấy từ đoạn tóm tắt của kết quả tìm kiếm.
-  3. Số dạng khoảng hoặc dễ thay đổi (giá dịch vụ, phí bảo dưỡng…): cần **ít nhất 2 nguồn độc lập** khớp nhau, hoặc 1 nguồn chính thức. Hai nguồn lệch nhau thì ghi dạng khoảng "từ X đến Y" theo đúng 2 nguồn.
+  3. Số dạng khoảng hoặc dễ thay đổi (giá xe đại lý, giá dịch vụ, phí bảo dưỡng…): 1 bài báo/1 trang đại lý lớn là đủ, ghi rõ "theo <báo/nơi>, tháng <MM/YYYY>". Hai nguồn lệch nhau thì ghi dạng khoảng "từ X đến Y". **Số đề xuất, dự thảo, dự kiến** (mức hỗ trợ đổi xe điện, lộ trình cấm xe xăng…) được dùng khi viết rõ là đề xuất/dự kiến và ai đề xuất.
   4. Thêm số vào `data/so-lieu-blog.json`, mỗi số gồm: `key`, `value`, `unit`, `note` (số này là gì), `sources` (url + đoạn trích nguyên văn chứa số), `checked` (ngày tra). Khi đó bài dùng được ô `{{sl.<key>}}` (giá trị kèm đơn vị) và `{{sl.<key>.ngay}}` (ngày tra). Ví dụ:
      ```json
      { "key": "thay-nhot-tay-ga", "value": 120000, "unit": "đ", "note": "giá thay nhớt xe tay ga tại đại lý", "checked": "2026-12-06",
        "sources": [{ "url": "https://…", "quote": "…thay nhớt 120.000 đồng…" }] }
      ```
      Mỗi `quote` phải chứa đúng con số; build sẽ báo lỗi nếu thiếu nguồn, thiếu trích dẫn hay sai định dạng.
-  5. Không tìm được nguồn đạt chuẩn: **bỏ ý đó khỏi bài**, viết bằng ý khác có số. Tuyệt đối không đoán.
+  5. Không tìm được nguồn nào: **bỏ ý đó khỏi bài**, viết bằng ý khác có số. Tuyệt đối không đoán.
+  - Ngày, giờ, số hiệu văn bản và tiêu chuẩn (31/12/2026, 18h30, Nghị định 168/2024, QCVN 14:2024) viết thẳng, không cần ô số.
   6. Ghi rõ trong bài số lấy từ đâu và tra ngày nào (ví dụ "theo bảng giá dịch vụ của hãng, tra ngày {{sl.thay-nhot-tay-ga.ngay}}").
 - Không viết số bằng chữ ("vài triệu", "cả trăm nghìn"). Không gọi xe nào trên site là "phân khối lớn".
 - Không bịa thông số kỹ thuật, khuyến mãi, chính sách cửa hàng hay ngân hàng. Không biết thì không viết.
