@@ -54,3 +54,15 @@ test('tin tự báo: lần đầu chỉ ghi nhớ, bài hẹn giờ báo 1 lần
   assert.match(t[0], /Giá xăng đổi: 10\.000 đ/);
   assert.deepEqual(await baoTin(now, env, [{ slug: 'b', result: 'bài chưa đạt' }]), []);
 });
+
+test('báo bài mới lên web (đọc rss.xml), lần đầu chỉ ghi nhớ', async () => {
+  let xml = '<rss><item><title>Bài A &amp; B</title><link>https://camnangxeviet.com/blog/a</link><pubDate>Sat, 19 Dec 2026 05:29:00 GMT</pubDate></item></rss>';
+  const env = { CHAT_KV: kv(), ASSETS: { fetch: async () => new Response(xml) } };
+  env.CHAT_KV.m.set('zalo:xang', 'x'); env.CHAT_KV.m.set('zalo:moc', '[]');
+  const now = new Date('2026-12-19T03:00:00Z');
+  await baoTin(now, env);
+  xml = xml.replace('<rss>', '<rss><item><title>Bài C</title><link>https://camnangxeviet.com/blog/c</link><pubDate>Sat, 19 Dec 2026 01:00:00 GMT</pubDate></item>');
+  const t = (await baoTin(now, env)).filter((x) => x.startsWith('Bài mới'));
+  assert.deepEqual(t, ['Bài mới đã đăng: Bài C\nhttps://camnangxeviet.com/blog/c\nĐăng lúc: 2026-12-19 08:00']);
+  assert.equal((await baoTin(now, env)).filter((x) => x.startsWith('Bài mới')).length, 0);
+});

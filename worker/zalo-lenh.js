@@ -214,6 +214,25 @@ async function once(env, key, ttl = 3 * 86400) {
 }
 const lastRun = async (env, file) => (await gh(env, `/actions/workflows/${file}/runs?per_page=1`).catch(() => null))?.workflow_runs?.[0] || null;
 
+// Bài mới lên web (đọc rss.xml của bản đang chạy: có trong rss là đã lên web thật)
+export function rssItems(xml) {
+  const tag = (s, t) => (s.match(new RegExp(`<${t}>([\\s\\S]*?)</${t}>`)) || [])[1] || '';
+  const unxml = (s) => s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&');
+  return [...String(xml).matchAll(/<item>([\s\S]*?)<\/item>/g)].map(([, s]) => ({ title: unxml(tag(s, 'title')), link: tag(s, 'link'), date: tag(s, 'pubDate') }));
+}
+async function baiMoiDang(env) {
+  if (!env.ASSETS) return [];
+  const r = await env.ASSETS.fetch(new Request(`${SITE}/rss.xml`)).catch(() => null);
+  if (!r?.ok) return [];
+  const items = rssItems(await r.text()).filter((x) => x.link);
+  const seen = await env.CHAT_KV.get('zalo:bai', 'json');
+  await env.CHAT_KV.put('zalo:bai', JSON.stringify(items.map((x) => x.link)));
+  if (!seen) return []; // lần đầu chỉ ghi nhớ
+  const job = await env.CHAT_KV.get('zalo:viec', 'json'); // bài viết từ lệnh "viết bài": zalo.js tự báo
+  return items.filter((x) => !seen.includes(x.link) && !(job && x.link.endsWith(`/blog/${job.slug}`)))
+    .map((x) => `Bài mới đã đăng: ${x.title}\n${x.link}\nĐăng lúc: ${new Date(Date.parse(x.date) + 7 * 3600e3).toISOString().slice(0, 16).replace('T', ' ')}`);
+}
+
 // Trả danh sách tin cần gửi (thuần phần so sánh, có test qua env giả)
 export async function baoTin(now, env, published = []) {
   const out = [];
@@ -240,6 +259,7 @@ export async function baoTin(now, env, published = []) {
     if (o.result === 'đã đăng') out.push(`Đã đăng bài hẹn giờ: ${SITE}/blog/${o.slug}`);
     else if (o.result !== 'đã đăng từ trước' && (await once(env, `hen:${o.slug}:${o.result}`, 86400))) out.push(`Bài hẹn giờ "${o.slug}" chưa đăng được: ${o.result}. Xem /admin.`);
   }
+  out.push(...(await baiMoiDang(env)));
   if (!env.GH_TOKEN) return out;
   // Cào giá xăng: kết quả lần bấm từ bot, hoặc lỗi lần tự chạy
   const run = await lastRun(env, 'cap-nhat-xang.yml');
