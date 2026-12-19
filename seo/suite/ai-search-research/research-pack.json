@@ -1,0 +1,852 @@
+{
+ "schema_version": "1.1.0",
+ "research_id": "camnangxeviet-ai-search-2026-12",
+ "created_at": "2026-12-19T10:06:36Z",
+ "scope": "camnangxeviet.com, vi-VN, 10 nhu cầu chính (xăng, trả góp, thi A1, lăn bánh, khí thải, thương hiệu); 5 bề mặt AI.",
+ "locales": [
+  "vi-VN"
+ ],
+ "engines": [
+  {
+   "engine": "google",
+   "surfaces": [
+    "ai-overview",
+    "ai-mode"
+   ],
+   "locales": [
+    "vi-VN"
+   ]
+  },
+  {
+   "engine": "openai",
+   "surfaces": [
+    "chatgpt-search"
+   ],
+   "locales": [
+    "vi-VN"
+   ]
+  },
+  {
+   "engine": "microsoft",
+   "surfaces": [
+    "copilot-search"
+   ],
+   "locales": [
+    "vi-VN"
+   ]
+  },
+  {
+   "engine": "perplexity",
+   "surfaces": [
+    "perplexity-search"
+   ],
+   "locales": [
+    "vi-VN"
+   ]
+  }
+ ],
+ "entities": [
+  {
+   "entity_id": "cam-nang-xe-viet",
+   "name": "Cẩm Nang Xe Việt",
+   "entity_type": "website",
+   "aliases": [
+    "camnangxeviet.com",
+    "camnangxeviet"
+   ],
+   "ambiguities": [
+    "Query \"cẩm nang xe\" và \"biển báo giao thông camnangxe\" trong Search Console có thể nhắm site khác tên gần giống; chưa xác định."
+   ]
+  },
+  {
+   "entity_id": "xang-e10-ron95",
+   "name": "Xăng E10 RON 95-III",
+   "entity_type": "product",
+   "aliases": [
+    "xăng E10",
+    "RON 95"
+   ],
+   "ambiguities": [
+    "Giá khác nhau theo vùng 1 / vùng 2 và theo kỳ điều chỉnh."
+   ]
+  },
+  {
+   "entity_id": "gplx-a1",
+   "name": "Bằng lái xe hạng A1",
+   "entity_type": "license-class",
+   "aliases": [
+    "bằng A1",
+    "GPLX A1"
+   ],
+   "ambiguities": [
+    "Cấu trúc đề đổi từ 01/03/2027 (Thông tư 108/2026); câu trả lời phụ thuộc ngày hỏi."
+   ]
+  },
+  {
+   "entity_id": "honda-air-blade-160",
+   "name": "Honda Air Blade 160",
+   "entity_type": "product",
+   "aliases": [
+    "Air Blade 160",
+    "AB 160"
+   ],
+   "ambiguities": [
+    "Giá lăn bánh khác nhau theo tỉnh và phiên bản."
+   ]
+  },
+  {
+   "entity_id": "tra-gop-xe-may",
+   "name": "Mua xe máy trả góp",
+   "entity_type": "topic",
+   "aliases": [
+    "trả góp xe máy"
+   ],
+   "ambiguities": []
+  },
+  {
+   "entity_id": "kiem-dinh-khi-thai-xe-may",
+   "name": "Kiểm định khí thải xe máy",
+   "entity_type": "topic",
+   "aliases": [],
+   "ambiguities": []
+  }
+ ],
+ "queries": [
+  {
+   "query_id": "q-di-60km-tien-xang",
+   "text": "đi 60km hết bao nhiêu tiền xăng",
+   "locale": "vi-VN",
+   "intent": "Tính tiền xăng cho một quãng đường cụ thể",
+   "audience": "nguoi-di-xe-may",
+   "journey_stage": "consideration",
+   "target_entities": [
+    "xang-e10-ron95"
+   ],
+   "applicability": [
+    {
+     "engine": "google",
+     "surface": "ai-overview"
+    },
+    {
+     "engine": "google",
+     "surface": "ai-mode"
+    },
+    {
+     "engine": "openai",
+     "surface": "chatgpt-search"
+    },
+    {
+     "engine": "microsoft",
+     "surface": "copilot-search"
+    },
+    {
+     "engine": "perplexity",
+     "surface": "perplexity-search"
+    }
+   ]
+  },
+  {
+   "query_id": "q-tra-gop-xe-may",
+   "text": "trả góp xe máy",
+   "locale": "vi-VN",
+   "intent": "Tìm hiểu cách mua xe máy trả góp và số tiền phải trả",
+   "audience": "nguoi-di-xe-may",
+   "journey_stage": "consideration",
+   "target_entities": [
+    "tra-gop-xe-may"
+   ],
+   "applicability": [
+    {
+     "engine": "google",
+     "surface": "ai-overview"
+    },
+    {
+     "engine": "google",
+     "surface": "ai-mode"
+    },
+    {
+     "engine": "openai",
+     "surface": "chatgpt-search"
+    },
+    {
+     "engine": "microsoft",
+     "surface": "copilot-search"
+    },
+    {
+     "engine": "perplexity",
+     "surface": "perplexity-search"
+    }
+   ]
+  },
+  {
+   "query_id": "q-lai-suat-tra-gop",
+   "text": "lãi suất vay mua xe máy trả góp",
+   "locale": "vi-VN",
+   "intent": "Biết mức lãi suất khi vay mua xe máy",
+   "audience": "nguoi-di-xe-may",
+   "journey_stage": "decision",
+   "target_entities": [
+    "tra-gop-xe-may"
+   ],
+   "applicability": [
+    {
+     "engine": "google",
+     "surface": "ai-overview"
+    },
+    {
+     "engine": "google",
+     "surface": "ai-mode"
+    },
+    {
+     "engine": "openai",
+     "surface": "chatgpt-search"
+    },
+    {
+     "engine": "microsoft",
+     "surface": "copilot-search"
+    },
+    {
+     "engine": "perplexity",
+     "surface": "perplexity-search"
+    }
+   ]
+  },
+  {
+   "query_id": "q-meo-hoc-a1",
+   "text": "mẹo học bằng lái xe a1",
+   "locale": "vi-VN",
+   "intent": "Mẹo nhớ đáp án để thi lý thuyết A1",
+   "audience": "nguoi-hoc-lai",
+   "journey_stage": "support",
+   "target_entities": [
+    "gplx-a1"
+   ],
+   "applicability": [
+    {
+     "engine": "google",
+     "surface": "ai-overview"
+    },
+    {
+     "engine": "google",
+     "surface": "ai-mode"
+    },
+    {
+     "engine": "openai",
+     "surface": "chatgpt-search"
+    },
+    {
+     "engine": "microsoft",
+     "surface": "copilot-search"
+    },
+    {
+     "engine": "perplexity",
+     "surface": "perplexity-search"
+    }
+   ]
+  },
+  {
+   "query_id": "q-kiem-dinh-khi-thai",
+   "text": "kiểm định khí thải xe máy",
+   "locale": "vi-VN",
+   "intent": "Biết quy định và chi phí kiểm định khí thải xe máy",
+   "audience": "nguoi-di-xe-may",
+   "journey_stage": "awareness",
+   "target_entities": [
+    "kiem-dinh-khi-thai-xe-may"
+   ],
+   "applicability": [
+    {
+     "engine": "google",
+     "surface": "ai-overview"
+    },
+    {
+     "engine": "google",
+     "surface": "ai-mode"
+    },
+    {
+     "engine": "openai",
+     "surface": "chatgpt-search"
+    },
+    {
+     "engine": "microsoft",
+     "surface": "copilot-search"
+    },
+    {
+     "engine": "perplexity",
+     "surface": "perplexity-search"
+    }
+   ]
+  },
+  {
+   "query_id": "q-gia-air-blade-hn",
+   "text": "giá xe air blade 2026 tại hà nội",
+   "locale": "vi-VN",
+   "intent": "Biết giá lăn bánh Air Blade ở Hà Nội",
+   "audience": "nguoi-di-xe-may",
+   "journey_stage": "decision",
+   "target_entities": [
+    "honda-air-blade-160"
+   ],
+   "applicability": [
+    {
+     "engine": "google",
+     "surface": "ai-overview"
+    },
+    {
+     "engine": "google",
+     "surface": "ai-mode"
+    },
+    {
+     "engine": "openai",
+     "surface": "chatgpt-search"
+    },
+    {
+     "engine": "microsoft",
+     "surface": "copilot-search"
+    },
+    {
+     "engine": "perplexity",
+     "surface": "perplexity-search"
+    }
+   ]
+  },
+  {
+   "query_id": "q-cam-nang-xe",
+   "text": "cẩm nang xe",
+   "locale": "vi-VN",
+   "intent": "Tìm trang web có tên gần \"cẩm nang xe\"",
+   "audience": "nguoi-di-xe-may",
+   "journey_stage": "trust",
+   "target_entities": [
+    "cam-nang-xe-viet"
+   ],
+   "applicability": [
+    {
+     "engine": "google",
+     "surface": "ai-overview"
+    },
+    {
+     "engine": "google",
+     "surface": "ai-mode"
+    },
+    {
+     "engine": "openai",
+     "surface": "chatgpt-search"
+    },
+    {
+     "engine": "microsoft",
+     "surface": "copilot-search"
+    },
+    {
+     "engine": "perplexity",
+     "surface": "perplexity-search"
+    }
+   ]
+  },
+  {
+   "query_id": "q-gia-xang-hom-nay",
+   "text": "giá xăng hôm nay",
+   "locale": "vi-VN",
+   "intent": "Biết giá xăng bán lẻ hiện hành",
+   "audience": "nguoi-di-xe-may",
+   "journey_stage": "awareness",
+   "target_entities": [
+    "xang-e10-ron95"
+   ],
+   "applicability": [
+    {
+     "engine": "google",
+     "surface": "ai-overview"
+    },
+    {
+     "engine": "google",
+     "surface": "ai-mode"
+    },
+    {
+     "engine": "openai",
+     "surface": "chatgpt-search"
+    },
+    {
+     "engine": "microsoft",
+     "surface": "copilot-search"
+    },
+    {
+     "engine": "perplexity",
+     "surface": "perplexity-search"
+    }
+   ]
+  },
+  {
+   "query_id": "q-a1-bao-nhieu-cau",
+   "text": "thi bằng lái A1 bao nhiêu câu",
+   "locale": "vi-VN",
+   "intent": "Biết số câu, thời gian, điểm đạt của đề A1 hiện tại và sắp tới",
+   "audience": "nguoi-hoc-lai",
+   "journey_stage": "awareness",
+   "target_entities": [
+    "gplx-a1"
+   ],
+   "applicability": [
+    {
+     "engine": "google",
+     "surface": "ai-overview"
+    },
+    {
+     "engine": "google",
+     "surface": "ai-mode"
+    },
+    {
+     "engine": "openai",
+     "surface": "chatgpt-search"
+    },
+    {
+     "engine": "microsoft",
+     "surface": "copilot-search"
+    },
+    {
+     "engine": "perplexity",
+     "surface": "perplexity-search"
+    }
+   ]
+  },
+  {
+   "query_id": "q-nuoi-xe-1-thang",
+   "text": "nuôi xe máy 1 tháng hết bao nhiêu tiền",
+   "locale": "vi-VN",
+   "intent": "Ước chi phí nuôi xe máy hằng tháng",
+   "audience": "nguoi-di-xe-may",
+   "journey_stage": "consideration",
+   "target_entities": [
+    "xang-e10-ron95"
+   ],
+   "applicability": [
+    {
+     "engine": "google",
+     "surface": "ai-overview"
+    },
+    {
+     "engine": "google",
+     "surface": "ai-mode"
+    },
+    {
+     "engine": "openai",
+     "surface": "chatgpt-search"
+    },
+    {
+     "engine": "microsoft",
+     "surface": "copilot-search"
+    },
+    {
+     "engine": "perplexity",
+     "surface": "perplexity-search"
+    }
+   ]
+  }
+ ],
+ "evidence": [
+  {
+   "claim_id": "robots-cho-phep-tat-ca",
+   "claim": "robots.txt của camnangxeviet.com cho mọi User-agent vào mọi đường dẫn trừ /admin.",
+   "classification": "confirmed",
+   "source_kind": "direct_observation",
+   "engine": "not_applicable",
+   "surface": "not_applicable",
+   "locale": "not_applicable",
+   "source_title": "camnangxeviet.com robots.txt",
+   "source_url": "https://camnangxeviet.com/robots.txt",
+   "source_published_or_updated_at": null,
+   "accessed_at": "2026-12-19T10:06:36Z",
+   "raw_evidence_ref": "raw/access/robots.txt",
+   "observation_method": "curl HTTPS GET qua proxy phiên làm việc",
+   "limitations": [
+    "Chỉ là quy tắc robots; không chứng minh máy AI có đọc hay trích dẫn trang."
+   ],
+   "raw_evidence_sha256": "834226a8eff0d4d3390efa686ed8ca900803bd3dd4f2a4c4790fdb801ba6327c"
+  },
+  {
+   "claim_id": "ua-bot-ai-nhan-200",
+   "claim": "Yêu cầu tới /gia-xang với chuỗi User-Agent của Googlebot, OAI-SearchBot, GPTBot, PerplexityBot, bingbot, ClaudeBot đều nhận HTTP 200 cùng kích thước 29616 byte.",
+   "classification": "confirmed",
+   "source_kind": "direct_observation",
+   "engine": "not_applicable",
+   "surface": "not_applicable",
+   "locale": "not_applicable",
+   "source_title": "Thử User-Agent tới camnangxeviet.com/gia-xang",
+   "source_url": "https://camnangxeviet.com/gia-xang",
+   "source_published_or_updated_at": null,
+   "accessed_at": "2026-12-19T10:06:36Z",
+   "raw_evidence_ref": "raw/access/ua-test.txt",
+   "observation_method": "curl -A <UA> từ IP container, không phải IP thật của bot",
+   "limitations": [
+    "Cloudflare xác minh bot theo IP; kết quả với UA giả không chứng minh bot thật được phục vụ giống vậy. Cần xem Cloudflare → Security / AI Crawl Control."
+   ],
+   "raw_evidence_sha256": "e3c11754140fc00ed59034b79659749de71b7fdfe229918f741246c7b46475df"
+  },
+  {
+   "claim_id": "html-di-60km-tien-xang",
+   "target_id": "q-di-60km-tien-xang",
+   "claim": "Trang /blog/cach-tinh-tien-xang-di-lam trả HTTP 200 và có nội dung trả lời trong HTML ban đầu (không cần chạy JavaScript).",
+   "classification": "confirmed",
+   "source_kind": "direct_observation",
+   "engine": "not_applicable",
+   "surface": "not_applicable",
+   "locale": "vi-VN",
+   "source_title": "Bản chụp HTML /blog/cach-tinh-tien-xang-di-lam",
+   "source_url": "https://camnangxeviet.com/blog/cach-tinh-tien-xang-di-lam",
+   "source_published_or_updated_at": null,
+   "accessed_at": "2026-12-19T10:06:36Z",
+   "raw_evidence_ref": "raw/targets/blog_cach-tinh-tien-xang-di-lam.html",
+   "observation_method": "curl HTTPS GET, lưu nguyên HTML",
+   "limitations": [
+    "Không chứng minh trang được lập chỉ mục, được AI lấy về hay trích dẫn."
+   ],
+   "raw_evidence_sha256": "17b24b1c3b7a0b77c987dccda35eb9a2a593093e0d462b4a12215f158d70f779"
+  },
+  {
+   "claim_id": "html-tra-gop-xe-may",
+   "target_id": "q-tra-gop-xe-may",
+   "claim": "Trang /mua-xe-tra-gop trả HTTP 200 và có nội dung trả lời trong HTML ban đầu (không cần chạy JavaScript).",
+   "classification": "confirmed",
+   "source_kind": "direct_observation",
+   "engine": "not_applicable",
+   "surface": "not_applicable",
+   "locale": "vi-VN",
+   "source_title": "Bản chụp HTML /mua-xe-tra-gop",
+   "source_url": "https://camnangxeviet.com/mua-xe-tra-gop",
+   "source_published_or_updated_at": null,
+   "accessed_at": "2026-12-19T10:06:36Z",
+   "raw_evidence_ref": "raw/targets/mua-xe-tra-gop.html",
+   "observation_method": "curl HTTPS GET, lưu nguyên HTML",
+   "limitations": [
+    "Không chứng minh trang được lập chỉ mục, được AI lấy về hay trích dẫn."
+   ],
+   "raw_evidence_sha256": "aa3a07616fbc49bccd7103fd61a81eba4e2be097de75c8b29010f41037897e1d"
+  },
+  {
+   "claim_id": "html-lai-suat-tra-gop",
+   "target_id": "q-lai-suat-tra-gop",
+   "claim": "Trang /blog/lai-suat-mua-xe-may-tra-gop trả HTTP 200 và có nội dung trả lời trong HTML ban đầu (không cần chạy JavaScript).",
+   "classification": "confirmed",
+   "source_kind": "direct_observation",
+   "engine": "not_applicable",
+   "surface": "not_applicable",
+   "locale": "vi-VN",
+   "source_title": "Bản chụp HTML /blog/lai-suat-mua-xe-may-tra-gop",
+   "source_url": "https://camnangxeviet.com/blog/lai-suat-mua-xe-may-tra-gop",
+   "source_published_or_updated_at": null,
+   "accessed_at": "2026-12-19T10:06:36Z",
+   "raw_evidence_ref": "raw/targets/blog_lai-suat-mua-xe-may-tra-gop.html",
+   "observation_method": "curl HTTPS GET, lưu nguyên HTML",
+   "limitations": [
+    "Không chứng minh trang được lập chỉ mục, được AI lấy về hay trích dẫn."
+   ],
+   "raw_evidence_sha256": "44da89749f3ff8ac8f8609f2a56ab285c13392a925189d01b1708d67d543c5dd"
+  },
+  {
+   "claim_id": "html-meo-hoc-a1",
+   "target_id": "q-meo-hoc-a1",
+   "claim": "Trang /thi-bang-lai-xe-may/meo-nho trả HTTP 200 và có nội dung trả lời trong HTML ban đầu (không cần chạy JavaScript).",
+   "classification": "confirmed",
+   "source_kind": "direct_observation",
+   "engine": "not_applicable",
+   "surface": "not_applicable",
+   "locale": "vi-VN",
+   "source_title": "Bản chụp HTML /thi-bang-lai-xe-may/meo-nho",
+   "source_url": "https://camnangxeviet.com/thi-bang-lai-xe-may/meo-nho",
+   "source_published_or_updated_at": null,
+   "accessed_at": "2026-12-19T10:06:36Z",
+   "raw_evidence_ref": "raw/targets/thi-bang-lai-xe-may_meo-nho.html",
+   "observation_method": "curl HTTPS GET, lưu nguyên HTML",
+   "limitations": [
+    "Không chứng minh trang được lập chỉ mục, được AI lấy về hay trích dẫn."
+   ],
+   "raw_evidence_sha256": "1dcb14f5b148705c39dbc1c00660e3635c7bc66e56e8ea54427d17c8349ac9fb"
+  },
+  {
+   "claim_id": "html-kiem-dinh-khi-thai",
+   "target_id": "q-kiem-dinh-khi-thai",
+   "claim": "Trang /kiem-dinh-khi-thai trả HTTP 200 và có nội dung trả lời trong HTML ban đầu (không cần chạy JavaScript).",
+   "classification": "confirmed",
+   "source_kind": "direct_observation",
+   "engine": "not_applicable",
+   "surface": "not_applicable",
+   "locale": "vi-VN",
+   "source_title": "Bản chụp HTML /kiem-dinh-khi-thai",
+   "source_url": "https://camnangxeviet.com/kiem-dinh-khi-thai",
+   "source_published_or_updated_at": null,
+   "accessed_at": "2026-12-19T10:06:36Z",
+   "raw_evidence_ref": "raw/targets/kiem-dinh-khi-thai.html",
+   "observation_method": "curl HTTPS GET, lưu nguyên HTML",
+   "limitations": [
+    "Không chứng minh trang được lập chỉ mục, được AI lấy về hay trích dẫn."
+   ],
+   "raw_evidence_sha256": "a9b935c57e79112f7aaa7d3860b61dd9759b886b0a02748c53e7635d6a8b22ac"
+  },
+  {
+   "claim_id": "html-gia-air-blade-hn",
+   "target_id": "q-gia-air-blade-hn",
+   "claim": "Trang /gia-lan-banh/air-blade-160 trả HTTP 200 và có nội dung trả lời trong HTML ban đầu (không cần chạy JavaScript).",
+   "classification": "confirmed",
+   "source_kind": "direct_observation",
+   "engine": "not_applicable",
+   "surface": "not_applicable",
+   "locale": "vi-VN",
+   "source_title": "Bản chụp HTML /gia-lan-banh/air-blade-160",
+   "source_url": "https://camnangxeviet.com/gia-lan-banh/air-blade-160",
+   "source_published_or_updated_at": null,
+   "accessed_at": "2026-12-19T10:06:36Z",
+   "raw_evidence_ref": "raw/targets/gia-lan-banh_air-blade-160.html",
+   "observation_method": "curl HTTPS GET, lưu nguyên HTML",
+   "limitations": [
+    "Không chứng minh trang được lập chỉ mục, được AI lấy về hay trích dẫn."
+   ],
+   "raw_evidence_sha256": "5543ba4f8dc8f9125f3b7801558c97b703a34c96f3a84a17cbd1e5ea07bc8bbf"
+  },
+  {
+   "claim_id": "html-cam-nang-xe",
+   "target_id": "q-cam-nang-xe",
+   "claim": "Trang / trả HTTP 200 và có nội dung trả lời trong HTML ban đầu (không cần chạy JavaScript).",
+   "classification": "confirmed",
+   "source_kind": "direct_observation",
+   "engine": "not_applicable",
+   "surface": "not_applicable",
+   "locale": "vi-VN",
+   "source_title": "Bản chụp HTML /",
+   "source_url": "https://camnangxeviet.com/",
+   "source_published_or_updated_at": null,
+   "accessed_at": "2026-12-19T10:06:36Z",
+   "raw_evidence_ref": "raw/targets/trang-chu.html",
+   "observation_method": "curl HTTPS GET, lưu nguyên HTML",
+   "limitations": [
+    "Không chứng minh trang được lập chỉ mục, được AI lấy về hay trích dẫn."
+   ],
+   "raw_evidence_sha256": "1852dc7d07339b4d267af8d8941f73f1eff1a18a3236837c3f429f453d93bf5b"
+  },
+  {
+   "claim_id": "html-gia-xang-hom-nay",
+   "target_id": "q-gia-xang-hom-nay",
+   "claim": "Trang /gia-xang trả HTTP 200 và có nội dung trả lời trong HTML ban đầu (không cần chạy JavaScript).",
+   "classification": "confirmed",
+   "source_kind": "direct_observation",
+   "engine": "not_applicable",
+   "surface": "not_applicable",
+   "locale": "vi-VN",
+   "source_title": "Bản chụp HTML /gia-xang",
+   "source_url": "https://camnangxeviet.com/gia-xang",
+   "source_published_or_updated_at": null,
+   "accessed_at": "2026-12-19T10:06:36Z",
+   "raw_evidence_ref": "raw/targets/gia-xang.html",
+   "observation_method": "curl HTTPS GET, lưu nguyên HTML",
+   "limitations": [
+    "Không chứng minh trang được lập chỉ mục, được AI lấy về hay trích dẫn."
+   ],
+   "raw_evidence_sha256": "572543ad4558c666be3f17c6087f51895ae40f088724e06b164e823fc0a5f7cf"
+  },
+  {
+   "claim_id": "html-a1-bao-nhieu-cau",
+   "target_id": "q-a1-bao-nhieu-cau",
+   "claim": "Trang /blog/thi-bang-lai-a1-bao-nhieu-cau trả HTTP 200 và có nội dung trả lời trong HTML ban đầu (không cần chạy JavaScript).",
+   "classification": "confirmed",
+   "source_kind": "direct_observation",
+   "engine": "not_applicable",
+   "surface": "not_applicable",
+   "locale": "vi-VN",
+   "source_title": "Bản chụp HTML /blog/thi-bang-lai-a1-bao-nhieu-cau",
+   "source_url": "https://camnangxeviet.com/blog/thi-bang-lai-a1-bao-nhieu-cau",
+   "source_published_or_updated_at": null,
+   "accessed_at": "2026-12-19T10:06:36Z",
+   "raw_evidence_ref": "raw/targets/blog_thi-bang-lai-a1-bao-nhieu-cau.html",
+   "observation_method": "curl HTTPS GET, lưu nguyên HTML",
+   "limitations": [
+    "Không chứng minh trang được lập chỉ mục, được AI lấy về hay trích dẫn."
+   ],
+   "raw_evidence_sha256": "4e00fc982a3922adc275df1ff706cc46f4b014c1677e52399d76c7de423768ab"
+  },
+  {
+   "claim_id": "html-nuoi-xe-1-thang",
+   "target_id": "q-nuoi-xe-1-thang",
+   "claim": "Trang /blog/chi-phi-nuoi-xe-may-1-thang trả HTTP 200 và có nội dung trả lời trong HTML ban đầu (không cần chạy JavaScript).",
+   "classification": "confirmed",
+   "source_kind": "direct_observation",
+   "engine": "not_applicable",
+   "surface": "not_applicable",
+   "locale": "vi-VN",
+   "source_title": "Bản chụp HTML /blog/chi-phi-nuoi-xe-may-1-thang",
+   "source_url": "https://camnangxeviet.com/blog/chi-phi-nuoi-xe-may-1-thang",
+   "source_published_or_updated_at": null,
+   "accessed_at": "2026-12-19T10:06:36Z",
+   "raw_evidence_ref": "raw/targets/blog_chi-phi-nuoi-xe-may-1-thang.html",
+   "observation_method": "curl HTTPS GET, lưu nguyên HTML",
+   "limitations": [
+    "Không chứng minh trang được lập chỉ mục, được AI lấy về hay trích dẫn."
+   ],
+   "raw_evidence_sha256": "915dc64a1ff26fdf7e6c596fc1c2f46e8c338a440c6545b2a13b47d91f745d91"
+  }
+ ],
+ "competitor_observations": [],
+ "ground_truth": [
+  {
+   "fact_id": "gia-xang-ron95-vung1",
+   "accepted_value": {
+    "product": "Xăng E10 RON 95-III",
+    "vnd_per_litre": 18040,
+    "region": "Vùng 1",
+    "vendor": "Petrolimex"
+   },
+   "provenance_ref": "raw/ground-truth/xang.json",
+   "valid_from": "2026-12-17T08:00:00Z",
+   "valid_until": null,
+   "provenance_sha256": "05840d88618c9bcce7ebf69cb90863839c3ae3ab89ee4dc0615f0d425007d92d"
+  },
+  {
+   "fact_id": "de-a1-tt12",
+   "accepted_value": {
+    "cau": 25,
+    "phut": 19,
+    "dat_A1": 21,
+    "dat_A": 23,
+    "cau_diem_liet": true
+   },
+   "provenance_ref": "raw/ground-truth/thi-bang-lai.json",
+   "valid_from": "2025-01-01T00:00:00Z",
+   "valid_until": "2027-02-28T16:59:59Z",
+   "provenance_sha256": "269d12c71da6e6e1fee748b3ca453a7045251a9ac1c09700fb41b8054ef83b4a"
+  },
+  {
+   "fact_id": "de-a1-tt108",
+   "accepted_value": {
+    "cau": 40,
+    "phut": 27,
+    "dat": 36,
+    "cau_diem_liet": "không quy định",
+    "so_cau_tung_chuong": "chưa công bố"
+   },
+   "provenance_ref": "raw/ground-truth/thi-bang-lai.json",
+   "valid_from": "2027-02-28T17:00:00Z",
+   "valid_until": null,
+   "provenance_sha256": "269d12c71da6e6e1fee748b3ca453a7045251a9ac1c09700fb41b8054ef83b4a"
+  },
+  {
+   "fact_id": "lan-banh-ab160-ha-noi",
+   "accepted_value": {
+    "vnd_tu": 61097800,
+    "noi": "Hà Nội, TP.HCM",
+    "ghi_chu": "giá tính trên web, theo phí lăn bánh và giá đề xuất trong data/"
+   },
+   "provenance_ref": "raw/targets/gia-lan-banh_air-blade-160.html",
+   "valid_from": "2026-12-19T10:06:36Z",
+   "valid_until": null,
+   "provenance_sha256": "5543ba4f8dc8f9125f3b7801558c97b703a34c96f3a84a17cbd1e5ea07bc8bbf"
+  }
+ ],
+ "gaps": [
+  {
+   "gap_id": "khong-vao-google-ai-overview",
+   "gap_type": "inaccessible_surface",
+   "engine": "google",
+   "surface": "ai-overview",
+   "locale": "vi-VN",
+   "description": "Không thu được câu trả lời google ai-overview cho 10 truy vấn: mạng phiên làm việc chỉ cho camnangxeviet.com, không có tài khoản/trình duyệt đăng nhập.",
+   "limitations": [
+    "Chưa có dữ liệu nhắc tên, trích dẫn hay đối thủ trong câu trả lời AI."
+   ],
+   "related_claim_ids": []
+  },
+  {
+   "gap_id": "khong-vao-google-ai-mode",
+   "gap_type": "inaccessible_surface",
+   "engine": "google",
+   "surface": "ai-mode",
+   "locale": "vi-VN",
+   "description": "Không thu được câu trả lời google ai-mode cho 10 truy vấn: mạng phiên làm việc chỉ cho camnangxeviet.com, không có tài khoản/trình duyệt đăng nhập.",
+   "limitations": [
+    "Chưa có dữ liệu nhắc tên, trích dẫn hay đối thủ trong câu trả lời AI."
+   ],
+   "related_claim_ids": []
+  },
+  {
+   "gap_id": "khong-vao-openai-chatgpt-search",
+   "gap_type": "inaccessible_surface",
+   "engine": "openai",
+   "surface": "chatgpt-search",
+   "locale": "vi-VN",
+   "description": "Không thu được câu trả lời openai chatgpt-search cho 10 truy vấn: mạng phiên làm việc chỉ cho camnangxeviet.com, không có tài khoản/trình duyệt đăng nhập.",
+   "limitations": [
+    "Chưa có dữ liệu nhắc tên, trích dẫn hay đối thủ trong câu trả lời AI."
+   ],
+   "related_claim_ids": []
+  },
+  {
+   "gap_id": "khong-vao-microsoft-copilot-search",
+   "gap_type": "inaccessible_surface",
+   "engine": "microsoft",
+   "surface": "copilot-search",
+   "locale": "vi-VN",
+   "description": "Không thu được câu trả lời microsoft copilot-search cho 10 truy vấn: mạng phiên làm việc chỉ cho camnangxeviet.com, không có tài khoản/trình duyệt đăng nhập.",
+   "limitations": [
+    "Chưa có dữ liệu nhắc tên, trích dẫn hay đối thủ trong câu trả lời AI."
+   ],
+   "related_claim_ids": []
+  },
+  {
+   "gap_id": "khong-vao-perplexity-perplexity-search",
+   "gap_type": "inaccessible_surface",
+   "engine": "perplexity",
+   "surface": "perplexity-search",
+   "locale": "vi-VN",
+   "description": "Không thu được câu trả lời perplexity perplexity-search cho 10 truy vấn: mạng phiên làm việc chỉ cho camnangxeviet.com, không có tài khoản/trình duyệt đăng nhập.",
+   "limitations": [
+    "Chưa có dữ liệu nhắc tên, trích dẫn hay đối thủ trong câu trả lời AI."
+   ],
+   "related_claim_ids": []
+  },
+  {
+   "gap_id": "thieu-luong-tim-kiem",
+   "gap_type": "missing_evidence",
+   "engine": "not_applicable",
+   "surface": "not_applicable",
+   "locale": "not_applicable",
+   "description": "Không có công cụ lượng tìm kiếm (Keyword Planner…); demand chỉ có số hiển thị Search Console đã ghi trong seo/*.md.",
+   "limitations": [
+    "Không xếp hạng truy vấn theo lượng tìm."
+   ],
+   "related_claim_ids": []
+  },
+  {
+   "gap_id": "thieu-luot-gioi-thieu-ai",
+   "gap_type": "missing_evidence",
+   "engine": "not_applicable",
+   "surface": "not_applicable",
+   "locale": "not_applicable",
+   "description": "Chưa đọc analytics/log Cloudflare cho lượt vào từ chatgpt.com, perplexity.ai, copilot; chưa xem nhật ký bot AI.",
+   "limitations": [
+    "Không biết hiện có lượt giới thiệu từ AI hay không."
+   ],
+   "related_claim_ids": []
+  },
+  {
+   "gap_id": "thieu-tai-lieu-nha-cung-cap",
+   "gap_type": "missing_evidence",
+   "engine": "not_applicable",
+   "surface": "not_applicable",
+   "locale": "not_applicable",
+   "description": "Chưa lưu bản chụp tài liệu chính thức (Google \"AI features and your website\", OpenAI OAI-SearchBot, Bing) vì mạng không cho các tên miền đó.",
+   "limitations": [
+    "Không đưa khuyến nghị kỹ thuật riêng cho từng máy AI."
+   ],
+   "related_claim_ids": []
+  },
+  {
+   "gap_id": "mo-ho-thuong-hieu",
+   "gap_type": "unresolved_ambiguity",
+   "engine": "not_applicable",
+   "surface": "not_applicable",
+   "locale": "vi-VN",
+   "description": "\"cẩm nang xe\", \"camnangxe\" có thể nhắm site khác; chưa biết người tìm muốn camnangxeviet.com.",
+   "limitations": [
+    "Truy vấn thương hiệu không dùng để đo hiệu quả."
+   ],
+   "related_claim_ids": []
+  }
+ ]
+}

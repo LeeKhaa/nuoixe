@@ -1,0 +1,6 @@
+Googlebot/2.1 (+http://www.google.com/bot.html) => 200 29616
+Mozilla/5.0 (compatible; OAI-SearchBot/1.0; +https://openai.com/searchbot) => 200 29616
+Mozilla/5.0 (compatible; GPTBot/1.1; +https://openai.com/gptbot) => 200 29616
+Mozilla/5.0 (compatible; PerplexityBot/1.0; +https://perplexity.ai/perplexitybot) => 200 29616
+Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) => 200 29616
+Mozilla/5.0 (compatible; ClaudeBot/1.0; +claudebot@anthropic.com) => 200 29616

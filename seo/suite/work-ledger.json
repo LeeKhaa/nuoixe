@@ -37,6 +37,33 @@
       "owner": "seo",
       "outcome": "Thiết lập cục bộ xong",
       "sha256": "be21de66d8e8c419366fdcb5e1865fc8e91c22451e9b8f2f12e3b9c9dd9e39a9"
+    },
+    {
+      "id": "ai-search-research",
+      "path": "ai-search-research/ai-search-research.md",
+      "title": "Nghiên cứu tìm kiếm AI",
+      "status": "completed",
+      "owner": "ai-search-research",
+      "outcome": "Research Pack + Query Corpus qua kiểm tra; 5 bề mặt AI chưa quan sát được",
+      "sha256": "f46b1972ae96fa548b01a737b31d821379f2ce98674529fbfbf2dde9e92dfd75"
+    },
+    {
+      "id": "source-register",
+      "path": "ai-search-research/source-register.md",
+      "title": "Sổ nguồn nghiên cứu AI",
+      "status": "completed",
+      "owner": "ai-search-research",
+      "outcome": "Mọi nguồn có SHA-256",
+      "sha256": "46d0745ed48485717f9aa5bc1f190e1dfe71a48e0c25cad4267882d34e756dbf"
+    },
+    {
+      "id": "question-map",
+      "path": "ai-search-research/question-map.md",
+      "title": "Bản đồ câu hỏi → trang",
+      "status": "completed",
+      "owner": "ai-search-research",
+      "outcome": "10 truy vấn, 1 trùng trang, 2 chưa rõ trang chính",
+      "sha256": "a0469ef8a68faba0dcfd79ac01427dfbac5c0df9095137a623b2a6251fac2a62"
     }
   ]
 }

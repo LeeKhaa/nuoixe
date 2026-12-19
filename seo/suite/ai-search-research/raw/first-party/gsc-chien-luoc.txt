@@ -1,0 +1,6 @@
+| Số query vị trí ≤ 10 (28 ngày) | ~12, hầu hết 1 hiển thị, nhiều query thương hiệu | tăng so với baseline |
+| Số trang được index | chưa đo (API không có; cần chủ web xuất "Lập chỉ mục trang") | có số đầu tiên |
+| Sitemap | 715 URL, 0 lỗi | giữ 0 lỗi |
+
+Ghi chú baseline: 28 ngày có 1 click đầu tiên (/gia-lan-banh/air-blade-160, query "giá xe air blade 2026 tại hà nội"). Có 1 URL `http://` (/thi-bang-lai-xe-may/thi-thu) xuất hiện trong GSC: theo dõi, giao `/seo-ky-thuat` kiểm canonical/redirect https.
+

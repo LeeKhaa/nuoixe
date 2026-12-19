@@ -1,0 +1,80 @@
+{
+ "file": "data/thi-bang-lai.json",
+ "rules": [
+  {
+   "id": "tt12",
+   "until": "2027-02-28",
+   "count": 25,
+   "minutes": 19,
+   "pass": {
+    "A1": 21,
+    "A": 23
+   },
+   "liet": true,
+   "structure": [
+    {
+     "group": "liet",
+     "n": 1
+    },
+    {
+     "group": "quy-dinh",
+     "n": 8
+    },
+    {
+     "group": "van-hoa",
+     "n": 1
+    },
+    {
+     "group": "ky-thuat",
+     "n": 1
+    },
+    {
+     "group": "bien-bao",
+     "n": 8
+    },
+    {
+     "group": "sa-hinh",
+     "n": 6
+    }
+   ]
+  },
+  {
+   "id": "tt108",
+   "from": "2027-03-01",
+   "count": 40,
+   "minutes": 27,
+   "pass": {
+    "A1": 36,
+    "A": 36
+   },
+   "structure": null
+  }
+ ],
+ "sources": {
+  "bank": {
+   "name": "Bộ 600 câu hỏi dùng cho sát hạch lái xe cơ giới đường bộ",
+   "by": "Cục Cảnh sát giao thông, Bộ Công an",
+   "effective": "2025-06-01",
+   "url": "https://www.csgt.vn/m/vanbanphapluat/319/Bo-600-cau-hoi-danh-cho-sat-hach-lai-xe-co-gioi-duong-bo.html",
+   "note": "Câu hỏi, đáp án (phần gạch chân) và hình lấy nguyên văn bản PDF của Cục Cảnh sát giao thông."
+  },
+  "cv": {
+   "name": "Công văn 2262/CSGT-P5 ngày 07/05/2025",
+   "by": "Cục Cảnh sát giao thông",
+   "url": "https://www.csgt.vn/m/vanbanphapluat/319/Bo-600-cau-hoi-danh-cho-sat-hach-lai-xe-co-gioi-duong-bo.html",
+   "note": "Danh sách 250 câu dùng cho hạng A1, A (Phụ lục 1), 20 câu điểm liệt và cấu trúc đề 25 câu."
+  },
+  "tt12": {
+   "name": "Thông tư 12/2025/TT-BCA",
+   "effective": "2025-03-01",
+   "url": "https://vbpl.vn/TW/Lists/vbpq/Attachments/175618/PL%20TT%2012-TT-BCA.%202025.docx",
+   "note": "Phụ lục I: thi lý thuyết A1, A 25 câu, 19 phút; A1 đạt từ 21/25, A đạt từ 23/25; sai câu điểm liệt là không đạt. Áp dụng đến hết 28/02/2027 (khoản 6 Điều 41 Thông tư 108/2026/TT-BCA)."
+  },
+  "tt108": {
+   "name": "Thông tư 108/2026/TT-BCA",
+   "effective": "2026-07-01",
+   "url": "https://luatnguyen.vn/van-ban-phap-luat/thong-tu-108-2026-tt-bca-cua-bo-cong-an-quy-dinh-ve-sat-hach-cap-giay-phep-lai-xe-cap-su-dung-giay-phep-lai-xe-quoc-te-4384.html",
+   "note": "Ký ngày 29/06/2026. Phụ lục I: từ 01/03/2027 (khoản 2 Điều 41) đề lý thuyết A1, A gồm 40 câu, 27 phút, mỗi câu 1 điểm, đạt từ 36/40; phụ lục không quy định câu điểm liệt. Đối chiếu bản PDF đầy đủ của thông tư."
+  }
+ }
+}

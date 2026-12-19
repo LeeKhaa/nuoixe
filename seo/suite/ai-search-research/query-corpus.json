@@ -1,0 +1,857 @@
+{
+ "schema_version": "1.0.0",
+ "corpus_id": "camnangxeviet-query-corpus-2026-12",
+ "research_id": "camnangxeviet-ai-search-2026-12",
+ "research_sha256": "8278e51abc72f6bcfed938d4fa0327b253b51d1388cce484d9785d26a4558fdc",
+ "created_at": "2026-12-19T10:06:36Z",
+ "frozen_at": "2026-12-19T10:06:36Z",
+ "scope": "camnangxeviet.com, vi-VN, 10 nhu cầu chính (xăng, trả góp, thi A1, lăn bánh, khí thải, thương hiệu); 5 bề mặt AI.",
+ "queries": [
+  {
+   "query_id": "q-di-60km-tien-xang",
+   "need_id": "need-di-60km-tien-xang",
+   "query_type": "observed_search_query",
+   "text": "đi 60km hết bao nhiêu tiền xăng",
+   "locale": "vi-VN",
+   "country": "VN",
+   "location": null,
+   "device": "unspecified",
+   "engine": "google",
+   "surface": "web-search",
+   "parent_query_id": null,
+   "conversation_id": null,
+   "turn_index": null,
+   "intent": "Tính tiền xăng cho một quãng đường cụ thể",
+   "audience": "nguoi-di-xe-may",
+   "journey_stage": "consideration",
+   "target_entities": [
+    "xang-e10-ron95"
+   ],
+   "fact_ids": [
+    "gia-xang-ron95-vung1"
+   ],
+   "applicability": [
+    {
+     "engine": "google",
+     "surface": "ai-overview"
+    },
+    {
+     "engine": "google",
+     "surface": "ai-mode"
+    },
+    {
+     "engine": "openai",
+     "surface": "chatgpt-search"
+    },
+    {
+     "engine": "microsoft",
+     "surface": "copilot-search"
+    },
+    {
+     "engine": "perplexity",
+     "surface": "perplexity-search"
+    }
+   ],
+   "source": {
+    "source_kind": "first_party",
+    "source_url": null,
+    "source_ref": "raw/first-party/gsc-ra-soat-3-ngay.txt",
+    "source_sha256": "04b05a31dbcaf71728a2360b81b7119760fbbf48ebed890ca477558bdfe91f82",
+    "observed_at": "2026-12-14T00:00:00Z",
+    "methodology": "Truy vấn Search Console (Windsor.ai) đã ghi trong seo/*.md; chép nguyên dòng.",
+    "limitations": [
+     "Số hiển thị nhỏ; chép từ ghi chép, không phải tệp xuất gốc."
+    ]
+   },
+   "demand": {
+    "status": "unavailable",
+    "monthly_volume": null,
+    "trend_index": null,
+    "difficulty": null,
+    "provider": null,
+    "observed_at": null,
+    "source_url": null,
+    "source_ref": null,
+    "source_sha256": null,
+    "limitations": [
+     "Không có nguồn lượng tìm kiếm."
+    ]
+   },
+   "coverage": {
+    "state": "covered",
+    "current_urls": [
+     "https://camnangxeviet.com/blog/cach-tinh-tien-xang-di-lam"
+    ],
+    "target_url": "https://camnangxeviet.com/blog/cach-tinh-tien-xang-di-lam",
+    "competing_urls": [],
+    "evidence_ref": "raw/targets/blog_cach-tinh-tien-xang-di-lam.html",
+    "evidence_sha256": "17b24b1c3b7a0b77c987dccda35eb9a2a593093e0d462b4a12215f158d70f779"
+   },
+   "confidence": "high",
+   "limitations": [
+    "Chưa quan sát câu trả lời AI cho truy vấn này."
+   ]
+  },
+  {
+   "query_id": "q-tra-gop-xe-may",
+   "need_id": "need-tra-gop-xe-may",
+   "query_type": "observed_search_query",
+   "text": "trả góp xe máy",
+   "locale": "vi-VN",
+   "country": "VN",
+   "location": null,
+   "device": "unspecified",
+   "engine": "google",
+   "surface": "web-search",
+   "parent_query_id": null,
+   "conversation_id": null,
+   "turn_index": null,
+   "intent": "Tìm hiểu cách mua xe máy trả góp và số tiền phải trả",
+   "audience": "nguoi-di-xe-may",
+   "journey_stage": "consideration",
+   "target_entities": [
+    "tra-gop-xe-may"
+   ],
+   "fact_ids": [],
+   "applicability": [
+    {
+     "engine": "google",
+     "surface": "ai-overview"
+    },
+    {
+     "engine": "google",
+     "surface": "ai-mode"
+    },
+    {
+     "engine": "openai",
+     "surface": "chatgpt-search"
+    },
+    {
+     "engine": "microsoft",
+     "surface": "copilot-search"
+    },
+    {
+     "engine": "perplexity",
+     "surface": "perplexity-search"
+    }
+   ],
+   "source": {
+    "source_kind": "first_party",
+    "source_url": null,
+    "source_ref": "raw/first-party/gsc-ra-soat-3-ngay.txt",
+    "source_sha256": "04b05a31dbcaf71728a2360b81b7119760fbbf48ebed890ca477558bdfe91f82",
+    "observed_at": "2026-12-14T00:00:00Z",
+    "methodology": "Truy vấn Search Console (Windsor.ai) đã ghi trong seo/*.md; chép nguyên dòng.",
+    "limitations": [
+     "Số hiển thị nhỏ; chép từ ghi chép, không phải tệp xuất gốc."
+    ]
+   },
+   "demand": {
+    "status": "unavailable",
+    "monthly_volume": null,
+    "trend_index": null,
+    "difficulty": null,
+    "provider": null,
+    "observed_at": null,
+    "source_url": null,
+    "source_ref": null,
+    "source_sha256": null,
+    "limitations": [
+     "Không có nguồn lượng tìm kiếm."
+    ]
+   },
+   "coverage": {
+    "state": "covered",
+    "current_urls": [
+     "https://camnangxeviet.com/mua-xe-tra-gop"
+    ],
+    "target_url": "https://camnangxeviet.com/mua-xe-tra-gop",
+    "competing_urls": [],
+    "evidence_ref": "raw/targets/mua-xe-tra-gop.html",
+    "evidence_sha256": "aa3a07616fbc49bccd7103fd61a81eba4e2be097de75c8b29010f41037897e1d"
+   },
+   "confidence": "medium",
+   "limitations": [
+    "Chưa quan sát câu trả lời AI cho truy vấn này."
+   ]
+  },
+  {
+   "query_id": "q-lai-suat-tra-gop",
+   "need_id": "need-lai-suat-tra-gop",
+   "query_type": "observed_search_query",
+   "text": "lãi suất vay mua xe máy trả góp",
+   "locale": "vi-VN",
+   "country": "VN",
+   "location": null,
+   "device": "unspecified",
+   "engine": "google",
+   "surface": "web-search",
+   "parent_query_id": null,
+   "conversation_id": null,
+   "turn_index": null,
+   "intent": "Biết mức lãi suất khi vay mua xe máy",
+   "audience": "nguoi-di-xe-may",
+   "journey_stage": "decision",
+   "target_entities": [
+    "tra-gop-xe-may"
+   ],
+   "fact_ids": [],
+   "applicability": [
+    {
+     "engine": "google",
+     "surface": "ai-overview"
+    },
+    {
+     "engine": "google",
+     "surface": "ai-mode"
+    },
+    {
+     "engine": "openai",
+     "surface": "chatgpt-search"
+    },
+    {
+     "engine": "microsoft",
+     "surface": "copilot-search"
+    },
+    {
+     "engine": "perplexity",
+     "surface": "perplexity-search"
+    }
+   ],
+   "source": {
+    "source_kind": "first_party",
+    "source_url": null,
+    "source_ref": "raw/first-party/gsc-ra-soat-3-ngay.txt",
+    "source_sha256": "04b05a31dbcaf71728a2360b81b7119760fbbf48ebed890ca477558bdfe91f82",
+    "observed_at": "2026-12-14T00:00:00Z",
+    "methodology": "Truy vấn Search Console (Windsor.ai) đã ghi trong seo/*.md; chép nguyên dòng.",
+    "limitations": [
+     "Số hiển thị nhỏ; chép từ ghi chép, không phải tệp xuất gốc."
+    ]
+   },
+   "demand": {
+    "status": "unavailable",
+    "monthly_volume": null,
+    "trend_index": null,
+    "difficulty": null,
+    "provider": null,
+    "observed_at": null,
+    "source_url": null,
+    "source_ref": null,
+    "source_sha256": null,
+    "limitations": [
+     "Không có nguồn lượng tìm kiếm."
+    ]
+   },
+   "coverage": {
+    "state": "cannibalized",
+    "current_urls": [
+     "https://camnangxeviet.com/blog/lai-suat-mua-xe-may-tra-gop",
+     "https://camnangxeviet.com/tra-gop-xe-may",
+     "https://camnangxeviet.com/mua-xe-tra-gop"
+    ],
+    "target_url": "https://camnangxeviet.com/blog/lai-suat-mua-xe-may-tra-gop",
+    "competing_urls": [
+     "https://camnangxeviet.com/tra-gop-xe-may",
+     "https://camnangxeviet.com/mua-xe-tra-gop"
+    ],
+    "evidence_ref": "raw/targets/blog_lai-suat-mua-xe-may-tra-gop.html",
+    "evidence_sha256": "44da89749f3ff8ac8f8609f2a56ab285c13392a925189d01b1708d67d543c5dd"
+   },
+   "confidence": "medium",
+   "limitations": [
+    "Chưa quan sát câu trả lời AI cho truy vấn này."
+   ]
+  },
+  {
+   "query_id": "q-meo-hoc-a1",
+   "need_id": "need-meo-hoc-a1",
+   "query_type": "observed_search_query",
+   "text": "mẹo học bằng lái xe a1",
+   "locale": "vi-VN",
+   "country": "VN",
+   "location": null,
+   "device": "unspecified",
+   "engine": "google",
+   "surface": "web-search",
+   "parent_query_id": null,
+   "conversation_id": null,
+   "turn_index": null,
+   "intent": "Mẹo nhớ đáp án để thi lý thuyết A1",
+   "audience": "nguoi-hoc-lai",
+   "journey_stage": "support",
+   "target_entities": [
+    "gplx-a1"
+   ],
+   "fact_ids": [],
+   "applicability": [
+    {
+     "engine": "google",
+     "surface": "ai-overview"
+    },
+    {
+     "engine": "google",
+     "surface": "ai-mode"
+    },
+    {
+     "engine": "openai",
+     "surface": "chatgpt-search"
+    },
+    {
+     "engine": "microsoft",
+     "surface": "copilot-search"
+    },
+    {
+     "engine": "perplexity",
+     "surface": "perplexity-search"
+    }
+   ],
+   "source": {
+    "source_kind": "first_party",
+    "source_url": null,
+    "source_ref": "raw/first-party/gsc-bao-cao-tuan.txt",
+    "source_sha256": "8c7dfa3282a9e23afc005da1efacde0c6f293440e0066d3d8d6b49e325b319ba",
+    "observed_at": "2026-12-14T00:00:00Z",
+    "methodology": "Truy vấn Search Console (Windsor.ai) đã ghi trong seo/*.md; chép nguyên dòng.",
+    "limitations": [
+     "Số hiển thị nhỏ; chép từ ghi chép, không phải tệp xuất gốc."
+    ]
+   },
+   "demand": {
+    "status": "unavailable",
+    "monthly_volume": null,
+    "trend_index": null,
+    "difficulty": null,
+    "provider": null,
+    "observed_at": null,
+    "source_url": null,
+    "source_ref": null,
+    "source_sha256": null,
+    "limitations": [
+     "Không có nguồn lượng tìm kiếm."
+    ]
+   },
+   "coverage": {
+    "state": "covered",
+    "current_urls": [
+     "https://camnangxeviet.com/thi-bang-lai-xe-may/meo-nho"
+    ],
+    "target_url": "https://camnangxeviet.com/thi-bang-lai-xe-may/meo-nho",
+    "competing_urls": [],
+    "evidence_ref": "raw/targets/thi-bang-lai-xe-may_meo-nho.html",
+    "evidence_sha256": "1dcb14f5b148705c39dbc1c00660e3635c7bc66e56e8ea54427d17c8349ac9fb"
+   },
+   "confidence": "high",
+   "limitations": [
+    "Chưa quan sát câu trả lời AI cho truy vấn này."
+   ]
+  },
+  {
+   "query_id": "q-kiem-dinh-khi-thai",
+   "need_id": "need-kiem-dinh-khi-thai",
+   "query_type": "observed_search_query",
+   "text": "kiểm định khí thải xe máy",
+   "locale": "vi-VN",
+   "country": "VN",
+   "location": null,
+   "device": "unspecified",
+   "engine": "google",
+   "surface": "web-search",
+   "parent_query_id": null,
+   "conversation_id": null,
+   "turn_index": null,
+   "intent": "Biết quy định và chi phí kiểm định khí thải xe máy",
+   "audience": "nguoi-di-xe-may",
+   "journey_stage": "awareness",
+   "target_entities": [
+    "kiem-dinh-khi-thai-xe-may"
+   ],
+   "fact_ids": [],
+   "applicability": [
+    {
+     "engine": "google",
+     "surface": "ai-overview"
+    },
+    {
+     "engine": "google",
+     "surface": "ai-mode"
+    },
+    {
+     "engine": "openai",
+     "surface": "chatgpt-search"
+    },
+    {
+     "engine": "microsoft",
+     "surface": "copilot-search"
+    },
+    {
+     "engine": "perplexity",
+     "surface": "perplexity-search"
+    }
+   ],
+   "source": {
+    "source_kind": "first_party",
+    "source_url": null,
+    "source_ref": "raw/first-party/gsc-bao-cao-tuan.txt",
+    "source_sha256": "8c7dfa3282a9e23afc005da1efacde0c6f293440e0066d3d8d6b49e325b319ba",
+    "observed_at": "2026-12-14T00:00:00Z",
+    "methodology": "Truy vấn Search Console (Windsor.ai) đã ghi trong seo/*.md; chép nguyên dòng.",
+    "limitations": [
+     "Số hiển thị nhỏ; chép từ ghi chép, không phải tệp xuất gốc."
+    ]
+   },
+   "demand": {
+    "status": "unavailable",
+    "monthly_volume": null,
+    "trend_index": null,
+    "difficulty": null,
+    "provider": null,
+    "observed_at": null,
+    "source_url": null,
+    "source_ref": null,
+    "source_sha256": null,
+    "limitations": [
+     "Không có nguồn lượng tìm kiếm."
+    ]
+   },
+   "coverage": {
+    "state": "covered",
+    "current_urls": [
+     "https://camnangxeviet.com/kiem-dinh-khi-thai"
+    ],
+    "target_url": "https://camnangxeviet.com/kiem-dinh-khi-thai",
+    "competing_urls": [],
+    "evidence_ref": "raw/targets/kiem-dinh-khi-thai.html",
+    "evidence_sha256": "a9b935c57e79112f7aaa7d3860b61dd9759b886b0a02748c53e7635d6a8b22ac"
+   },
+   "confidence": "high",
+   "limitations": [
+    "Chưa quan sát câu trả lời AI cho truy vấn này."
+   ]
+  },
+  {
+   "query_id": "q-gia-air-blade-hn",
+   "need_id": "need-gia-air-blade-hn",
+   "query_type": "observed_search_query",
+   "text": "giá xe air blade 2026 tại hà nội",
+   "locale": "vi-VN",
+   "country": "VN",
+   "location": null,
+   "device": "unspecified",
+   "engine": "google",
+   "surface": "web-search",
+   "parent_query_id": null,
+   "conversation_id": null,
+   "turn_index": null,
+   "intent": "Biết giá lăn bánh Air Blade ở Hà Nội",
+   "audience": "nguoi-di-xe-may",
+   "journey_stage": "decision",
+   "target_entities": [
+    "honda-air-blade-160"
+   ],
+   "fact_ids": [
+    "lan-banh-ab160-ha-noi"
+   ],
+   "applicability": [
+    {
+     "engine": "google",
+     "surface": "ai-overview"
+    },
+    {
+     "engine": "google",
+     "surface": "ai-mode"
+    },
+    {
+     "engine": "openai",
+     "surface": "chatgpt-search"
+    },
+    {
+     "engine": "microsoft",
+     "surface": "copilot-search"
+    },
+    {
+     "engine": "perplexity",
+     "surface": "perplexity-search"
+    }
+   ],
+   "source": {
+    "source_kind": "first_party",
+    "source_url": null,
+    "source_ref": "raw/first-party/gsc-chien-luoc.txt",
+    "source_sha256": "4d73060c39be719febbb53387a939e6de9d16d07e08ec4271e21164f13683996",
+    "observed_at": "2026-12-14T00:00:00Z",
+    "methodology": "Truy vấn Search Console (Windsor.ai) đã ghi trong seo/*.md; chép nguyên dòng.",
+    "limitations": [
+     "Số hiển thị nhỏ; chép từ ghi chép, không phải tệp xuất gốc."
+    ]
+   },
+   "demand": {
+    "status": "unavailable",
+    "monthly_volume": null,
+    "trend_index": null,
+    "difficulty": null,
+    "provider": null,
+    "observed_at": null,
+    "source_url": null,
+    "source_ref": null,
+    "source_sha256": null,
+    "limitations": [
+     "Không có nguồn lượng tìm kiếm."
+    ]
+   },
+   "coverage": {
+    "state": "covered",
+    "current_urls": [
+     "https://camnangxeviet.com/gia-lan-banh/air-blade-160"
+    ],
+    "target_url": "https://camnangxeviet.com/gia-lan-banh/air-blade-160",
+    "competing_urls": [],
+    "evidence_ref": "raw/targets/gia-lan-banh_air-blade-160.html",
+    "evidence_sha256": "5543ba4f8dc8f9125f3b7801558c97b703a34c96f3a84a17cbd1e5ea07bc8bbf"
+   },
+   "confidence": "medium",
+   "limitations": [
+    "Chưa quan sát câu trả lời AI cho truy vấn này."
+   ]
+  },
+  {
+   "query_id": "q-cam-nang-xe",
+   "need_id": "need-cam-nang-xe",
+   "query_type": "observed_search_query",
+   "text": "cẩm nang xe",
+   "locale": "vi-VN",
+   "country": "VN",
+   "location": null,
+   "device": "unspecified",
+   "engine": "google",
+   "surface": "web-search",
+   "parent_query_id": null,
+   "conversation_id": null,
+   "turn_index": null,
+   "intent": "Tìm trang web có tên gần \"cẩm nang xe\"",
+   "audience": "nguoi-di-xe-may",
+   "journey_stage": "trust",
+   "target_entities": [
+    "cam-nang-xe-viet"
+   ],
+   "fact_ids": [],
+   "applicability": [
+    {
+     "engine": "google",
+     "surface": "ai-overview"
+    },
+    {
+     "engine": "google",
+     "surface": "ai-mode"
+    },
+    {
+     "engine": "openai",
+     "surface": "chatgpt-search"
+    },
+    {
+     "engine": "microsoft",
+     "surface": "copilot-search"
+    },
+    {
+     "engine": "perplexity",
+     "surface": "perplexity-search"
+    }
+   ],
+   "source": {
+    "source_kind": "first_party",
+    "source_url": null,
+    "source_ref": "raw/first-party/gsc-bao-cao-tuan.txt",
+    "source_sha256": "8c7dfa3282a9e23afc005da1efacde0c6f293440e0066d3d8d6b49e325b319ba",
+    "observed_at": "2026-12-14T00:00:00Z",
+    "methodology": "Truy vấn Search Console (Windsor.ai) đã ghi trong seo/*.md; chép nguyên dòng.",
+    "limitations": [
+     "Số hiển thị nhỏ; chép từ ghi chép, không phải tệp xuất gốc."
+    ]
+   },
+   "demand": {
+    "status": "unavailable",
+    "monthly_volume": null,
+    "trend_index": null,
+    "difficulty": null,
+    "provider": null,
+    "observed_at": null,
+    "source_url": null,
+    "source_ref": null,
+    "source_sha256": null,
+    "limitations": [
+     "Không có nguồn lượng tìm kiếm."
+    ]
+   },
+   "coverage": {
+    "state": "unknown",
+    "current_urls": [],
+    "target_url": null,
+    "competing_urls": [],
+    "evidence_ref": "raw/targets/trang-chu.html",
+    "evidence_sha256": "1852dc7d07339b4d267af8d8941f73f1eff1a18a3236837c3f429f453d93bf5b"
+   },
+   "confidence": "low",
+   "limitations": [
+    "Chưa quan sát câu trả lời AI cho truy vấn này."
+   ]
+  },
+  {
+   "query_id": "q-gia-xang-hom-nay",
+   "need_id": "need-gia-xang-hom-nay",
+   "query_type": "user_need",
+   "text": "giá xăng hôm nay",
+   "locale": "vi-VN",
+   "country": "VN",
+   "location": null,
+   "device": "unspecified",
+   "engine": null,
+   "surface": null,
+   "parent_query_id": null,
+   "conversation_id": null,
+   "turn_index": null,
+   "intent": "Biết giá xăng bán lẻ hiện hành",
+   "audience": "nguoi-di-xe-may",
+   "journey_stage": "awareness",
+   "target_entities": [
+    "xang-e10-ron95"
+   ],
+   "fact_ids": [
+    "gia-xang-ron95-vung1"
+   ],
+   "applicability": [
+    {
+     "engine": "google",
+     "surface": "ai-overview"
+    },
+    {
+     "engine": "google",
+     "surface": "ai-mode"
+    },
+    {
+     "engine": "openai",
+     "surface": "chatgpt-search"
+    },
+    {
+     "engine": "microsoft",
+     "surface": "copilot-search"
+    },
+    {
+     "engine": "perplexity",
+     "surface": "perplexity-search"
+    }
+   ],
+   "source": {
+    "source_kind": "editorial_hypothesis",
+    "source_url": null,
+    "source_ref": "research-pack.json",
+    "source_sha256": "8278e51abc72f6bcfed938d4fa0327b253b51d1388cce484d9785d26a4558fdc",
+    "observed_at": "2026-12-19T10:06:36Z",
+    "methodology": "Nhu cầu suy từ cụm chủ đề và dữ liệu web; chưa thấy trong Search Console.",
+    "limitations": [
+     "Giả thuyết; chưa có bằng chứng nhu cầu."
+    ]
+   },
+   "demand": {
+    "status": "unavailable",
+    "monthly_volume": null,
+    "trend_index": null,
+    "difficulty": null,
+    "provider": null,
+    "observed_at": null,
+    "source_url": null,
+    "source_ref": null,
+    "source_sha256": null,
+    "limitations": [
+     "Không có nguồn lượng tìm kiếm."
+    ]
+   },
+   "coverage": {
+    "state": "covered",
+    "current_urls": [
+     "https://camnangxeviet.com/gia-xang"
+    ],
+    "target_url": "https://camnangxeviet.com/gia-xang",
+    "competing_urls": [],
+    "evidence_ref": "raw/targets/gia-xang.html",
+    "evidence_sha256": "572543ad4558c666be3f17c6087f51895ae40f088724e06b164e823fc0a5f7cf"
+   },
+   "confidence": "medium",
+   "limitations": [
+    "Chưa quan sát câu trả lời AI cho truy vấn này."
+   ]
+  },
+  {
+   "query_id": "q-a1-bao-nhieu-cau",
+   "need_id": "need-a1-bao-nhieu-cau",
+   "query_type": "user_need",
+   "text": "thi bằng lái A1 bao nhiêu câu",
+   "locale": "vi-VN",
+   "country": "VN",
+   "location": null,
+   "device": "unspecified",
+   "engine": null,
+   "surface": null,
+   "parent_query_id": null,
+   "conversation_id": null,
+   "turn_index": null,
+   "intent": "Biết số câu, thời gian, điểm đạt của đề A1 hiện tại và sắp tới",
+   "audience": "nguoi-hoc-lai",
+   "journey_stage": "awareness",
+   "target_entities": [
+    "gplx-a1"
+   ],
+   "fact_ids": [
+    "de-a1-tt12",
+    "de-a1-tt108"
+   ],
+   "applicability": [
+    {
+     "engine": "google",
+     "surface": "ai-overview"
+    },
+    {
+     "engine": "google",
+     "surface": "ai-mode"
+    },
+    {
+     "engine": "openai",
+     "surface": "chatgpt-search"
+    },
+    {
+     "engine": "microsoft",
+     "surface": "copilot-search"
+    },
+    {
+     "engine": "perplexity",
+     "surface": "perplexity-search"
+    }
+   ],
+   "source": {
+    "source_kind": "editorial_hypothesis",
+    "source_url": null,
+    "source_ref": "research-pack.json",
+    "source_sha256": "8278e51abc72f6bcfed938d4fa0327b253b51d1388cce484d9785d26a4558fdc",
+    "observed_at": "2026-12-19T10:06:36Z",
+    "methodology": "Nhu cầu suy từ cụm chủ đề và dữ liệu web; chưa thấy trong Search Console.",
+    "limitations": [
+     "Giả thuyết; chưa có bằng chứng nhu cầu."
+    ]
+   },
+   "demand": {
+    "status": "unavailable",
+    "monthly_volume": null,
+    "trend_index": null,
+    "difficulty": null,
+    "provider": null,
+    "observed_at": null,
+    "source_url": null,
+    "source_ref": null,
+    "source_sha256": null,
+    "limitations": [
+     "Không có nguồn lượng tìm kiếm."
+    ]
+   },
+   "coverage": {
+    "state": "covered",
+    "current_urls": [
+     "https://camnangxeviet.com/blog/thi-bang-lai-a1-bao-nhieu-cau"
+    ],
+    "target_url": "https://camnangxeviet.com/blog/thi-bang-lai-a1-bao-nhieu-cau",
+    "competing_urls": [],
+    "evidence_ref": "raw/targets/blog_thi-bang-lai-a1-bao-nhieu-cau.html",
+    "evidence_sha256": "4e00fc982a3922adc275df1ff706cc46f4b014c1677e52399d76c7de423768ab"
+   },
+   "confidence": "medium",
+   "limitations": [
+    "Chưa quan sát câu trả lời AI cho truy vấn này."
+   ]
+  },
+  {
+   "query_id": "q-nuoi-xe-1-thang",
+   "need_id": "need-nuoi-xe-1-thang",
+   "query_type": "user_need",
+   "text": "nuôi xe máy 1 tháng hết bao nhiêu tiền",
+   "locale": "vi-VN",
+   "country": "VN",
+   "location": null,
+   "device": "unspecified",
+   "engine": null,
+   "surface": null,
+   "parent_query_id": null,
+   "conversation_id": null,
+   "turn_index": null,
+   "intent": "Ước chi phí nuôi xe máy hằng tháng",
+   "audience": "nguoi-di-xe-may",
+   "journey_stage": "consideration",
+   "target_entities": [
+    "xang-e10-ron95"
+   ],
+   "fact_ids": [
+    "gia-xang-ron95-vung1"
+   ],
+   "applicability": [
+    {
+     "engine": "google",
+     "surface": "ai-overview"
+    },
+    {
+     "engine": "google",
+     "surface": "ai-mode"
+    },
+    {
+     "engine": "openai",
+     "surface": "chatgpt-search"
+    },
+    {
+     "engine": "microsoft",
+     "surface": "copilot-search"
+    },
+    {
+     "engine": "perplexity",
+     "surface": "perplexity-search"
+    }
+   ],
+   "source": {
+    "source_kind": "editorial_hypothesis",
+    "source_url": null,
+    "source_ref": "research-pack.json",
+    "source_sha256": "8278e51abc72f6bcfed938d4fa0327b253b51d1388cce484d9785d26a4558fdc",
+    "observed_at": "2026-12-19T10:06:36Z",
+    "methodology": "Nhu cầu suy từ cụm chủ đề và dữ liệu web; chưa thấy trong Search Console.",
+    "limitations": [
+     "Giả thuyết; chưa có bằng chứng nhu cầu."
+    ]
+   },
+   "demand": {
+    "status": "unavailable",
+    "monthly_volume": null,
+    "trend_index": null,
+    "difficulty": null,
+    "provider": null,
+    "observed_at": null,
+    "source_url": null,
+    "source_ref": null,
+    "source_sha256": null,
+    "limitations": [
+     "Không có nguồn lượng tìm kiếm."
+    ]
+   },
+   "coverage": {
+    "state": "unknown",
+    "current_urls": [],
+    "target_url": null,
+    "competing_urls": [],
+    "evidence_ref": "raw/targets/blog_chi-phi-nuoi-xe-may-1-thang.html",
+    "evidence_sha256": "915dc64a1ff26fdf7e6c596fc1c2f46e8c338a440c6545b2a13b47d91f745d91"
+   },
+   "confidence": "low",
+   "limitations": [
+    "Chưa quan sát câu trả lời AI cho truy vấn này."
+   ]
+  }
+ ],
+ "limitations": [
+  "10 truy vấn, không đại diện toàn bộ nhu cầu.",
+  "Không có quan sát máy AI."
+ ]
+}

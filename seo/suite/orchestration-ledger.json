@@ -11,12 +11,16 @@
   "skills": [
     {
       "skill": "ai-search-research",
-      "state": "required",
-      "reason": "Chưa có quan sát câu trả lời AI; không bịa",
+      "state": "completed",
+      "reason": "Research Pack 1.1.0 + Query Corpus qua kiểm tra; 5 bề mặt AI là khoảng trống",
       "evidence_refs": [
         "hien-trang.md"
       ],
-      "output_refs": [],
+      "output_refs": [
+        "ai-search-research/research-pack.json",
+        "ai-search-research/query-corpus.json",
+        "ai-search-research/ai-search-research.md"
+      ],
       "blocker": null,
       "owner_decision_ref": null
     },
