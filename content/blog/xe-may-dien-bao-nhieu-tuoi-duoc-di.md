@@ -8,14 +8,14 @@ category: luat-xe
 tool: /muc-phat-xe-may
 cars: []
 anh:
-  - tim: "vietnamese student riding electric scooter school uniform"
-    alt: "Học sinh đi xe máy điện, câu hỏi bao nhiêu tuổi được đi"
-  - tim: "electric scooter parked street vietnam"
-    alt: "Xe máy điện đỗ bên đường ở Việt Nam"
-  - tim: "vietnam students riding bicycles after school"
-    alt: "Học sinh đạp xe đi học trên phố Việt Nam"
-  - tim: "vietnam traffic police checkpoint motorbike"
-    alt: "Cảnh sát giao thông kiểm tra người đi xe máy"
+  - pexels: "34022740"
+    alt: "Học sinh áo dài cạnh xe máy trước cổng trường"
+  - pexels: "33267414"
+    alt: "Dãy xe máy điện bày bán, cần xem công suất khi mua"
+  - pexels: "35246239"
+    alt: "Học sinh áo trắng đạp xe đi học trên đường"
+  - pexels: "27403219"
+    alt: "Cảnh sát giao thông làm việc với người đi xe máy"
 summary: "Xe máy điện bao nhiêu tuổi được đi là câu hỏi của nhiều phụ huynh khi nhiều cửa hàng chào \"xe cho học sinh, không cần bằng lái\". Nhưng không cần bằng không có nghĩa là con đã đủ tuổi, và người bị phạt nặng nhất nhiều khi lại là bố mẹ. Xem bảng theo từng độ tuổi và cách tự kiểm chiếc xe trước khi giao chìa khóa cho con."
 faq:
   - q: "Học sinh lớp 10 đi xe máy điện có cần bằng lái không?"
@@ -50,7 +50,7 @@ Số tuổi, ngưỡng công suất và vận tốc lấy theo luật và nghị
 | Xe máy điện loại xe gắn máy | động cơ không quá {{sl.xe-gan-may-kw}}, vận tốc thiết kế không quá {{sl.xe-gan-may-vt}} | đủ {{sl.tuoi-xe-gan-may}} | không cần |
 | Mô tô điện | vượt một trong hai ngưỡng trên | đủ {{sl.tuoi-gplx-a1-a}} | bằng A1 hoặc A |
 
-![Xe máy điện đỗ bên đường, cần xem công suất để biết loại xe](anh-2)
+![Dãy xe máy điện bày bán, cần xem công suất khi mua](anh-2)
 
 Cách tự kiểm trước khi mua hoặc trước khi giao xe cho con:
 
@@ -73,7 +73,7 @@ Khoản tiền nặng nằm ở **người giao xe**. Khoản 10 Điều 32 củ
 
 So với tiền mua một chiếc xe máy điện cho học sinh, khoản phạt này không nhỏ. Và vì luật phạt việc "giao xe cho người không đủ điều kiện", mức này áp dụng dù con bao nhiêu tuổi, miễn là chưa đủ điều kiện lái loại xe đó.
 
-![Học sinh đạp xe đi học, lựa chọn đúng luật khi chưa đủ tuổi](anh-3)
+![Học sinh áo trắng đạp xe đi học trên đường](anh-3)
 
 Với học sinh cấp hai, lựa chọn đúng luật là **xe đạp hoặc xe đạp điện**. Xe đạp điện khác xe máy điện ở chỗ động cơ chỉ trợ lực và phải ngắt khi xe đạt {{sl.xe-dap-dien-ngat}}. Khi mua, cần soi kỹ: nhiều mẫu dáng xe đạp điện nhưng thông số lại là xe máy điện.
 
@@ -102,7 +102,7 @@ Ngoài ra, điểm b của khoản này tịch thu xe với hành vi chạy xe b
 
 Ví dụ mới nhất: theo Tuổi Trẻ (tháng 12/2026), một nam sinh lớp 11 ở xã Tiên Lãng, TP Hải Phòng nằm trên yên xe máy điện khi chạy trên đường thôn, nhờ bạn quay video đăng TikTok. Công an xã lập hồ sơ xử lý ngày 14/12 và em đối diện hình thức tịch thu xe.
 
-![Cảnh sát giao thông kiểm tra người đi xe máy trên phố](anh-4)
+![Cảnh sát giao thông làm việc với người đi xe máy](anh-4)
 
 Lỗi thứ hai hay gặp ở học sinh là **độ xe**. Theo CafeF ngày 8/11/2026, một học sinh ở Lào Cai mua linh kiện độ xe máy điện, sau khi can thiệp chiếc xe đạt tới **{{sl.do-xe-dien-lao-cai}}**. Công an buộc tháo phụ kiện, khôi phục xe về trạng thái ban đầu và mời phụ huynh làm việc. Chiếc xe đã độ chạy nhanh gấp nhiều lần ngưỡng {{sl.xe-gan-may-vt}} của xe gắn máy, tức là thông số đã không còn như lúc đăng ký.
 
