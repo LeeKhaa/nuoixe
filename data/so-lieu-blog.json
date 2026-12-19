@@ -1779,6 +1779,162 @@
           "quote": "thùng nhiên liệu được đổ tới ít nhất là 90% dung tích theo quy định của nhà sản xuất;"
         }
       ]
+    },
+    {
+      "key": "xe-gan-may-vt",
+      "value": 50,
+      "unit": "km/h",
+      "note": "Vận tốc thiết kế tối đa của xe gắn máy, khoản 1 Điều 34 Luật TTATGT đường bộ 2024 (Tiền Phong 08/07/2026)",
+      "checked": "2026-12-19",
+      "sources": [
+        {
+          "url": "https://tienphong.vn/tu-ngay-158-nguoi-du-16-tuoi-co-con-duoc-dieu-khien-xe-may-50cc-khong-post1857645.tpo",
+          "quote": "Xe gắn máy là phương tiện có vận tốc thiết kế không quá 50 km/h"
+        }
+      ]
+    },
+    {
+      "key": "xe-gan-may-cc",
+      "value": 50,
+      "unit": "cm³",
+      "note": "Dung tích xi-lanh tối đa của xe gắn máy chạy động cơ đốt trong, Điều 34 Luật TTATGT đường bộ 2024",
+      "checked": "2026-12-19",
+      "sources": [
+        {
+          "url": "https://tienphong.vn/tu-ngay-158-nguoi-du-16-tuoi-co-con-duoc-dieu-khien-xe-may-50cc-khong-post1857645.tpo",
+          "quote": "nếu dùng động cơ đốt trong thì dung tích xi-lanh không quá 50 cm³"
+        }
+      ]
+    },
+    {
+      "key": "xe-gan-may-kw",
+      "value": 4,
+      "unit": "kW",
+      "note": "Công suất động cơ điện tối đa của xe gắn máy, Điều 34 Luật TTATGT đường bộ 2024",
+      "checked": "2026-12-19",
+      "sources": [
+        {
+          "url": "https://tienphong.vn/tu-ngay-158-nguoi-du-16-tuoi-co-con-duoc-dieu-khien-xe-may-50cc-khong-post1857645.tpo",
+          "quote": "còn nếu dùng động cơ điện thì công suất không quá 4 kW"
+        }
+      ]
+    },
+    {
+      "key": "tuoi-canh-cao-xe-may",
+      "value": 14,
+      "unit": "tuổi",
+      "note": "Tuổi bắt đầu bị phạt cảnh cáo khi lái xe mô tô, xe gắn máy (từ đủ 14 đến dưới 16 tuổi), khoản 1 Điều 18 Nghị định 168/2024/NĐ-CP",
+      "checked": "2026-12-19",
+      "sources": [
+        {
+          "url": "https://luatvietnam.vn/tin-van-ban-moi/muc-phat-doi-voi-nguoi-chua-du-tuoi-dieu-khien-xe-gan-may-theo-nghi-dinh-168-186-100712-article.html",
+          "quote": "Phạt cảnh cáo người từ đủ 14 tuổi - dưới 16 tuổi điều khiển xe mô tô, xe gắn máy"
+        }
+      ]
+    },
+    {
+      "key": "phat-16-18-mo-to-tu",
+      "value": 400000,
+      "unit": "đ",
+      "note": "Mức phạt thấp người từ đủ 16 đến dưới 18 tuổi lái xe mô tô, điểm a khoản 4 Điều 18 NĐ 168/2024 sửa bởi NĐ 238/2026 (hiệu lực 15/8/2026)",
+      "checked": "2026-12-19",
+      "sources": [
+        {
+          "url": "https://cafef.vn/quy-dinh-moi-ve-xu-phat-vi-pham-giao-thong-ap-dung-tu-ngay-15-8-tat-ca-nguoi-dan-chu-y-188260730065435832.chn",
+          "quote": "hành vi này bị phạt tiền từ 400.000 đồng đến 600.000 đồng"
+        }
+      ]
+    },
+    {
+      "key": "phat-16-18-mo-to-den",
+      "value": 600000,
+      "unit": "đ",
+      "note": "Mức phạt cao người từ đủ 16 đến dưới 18 tuổi lái xe mô tô, điểm a khoản 4 Điều 18 NĐ 168/2024 sửa bởi NĐ 238/2026",
+      "checked": "2026-12-19",
+      "sources": [
+        {
+          "url": "https://cafef.vn/quy-dinh-moi-ve-xu-phat-vi-pham-giao-thong-ap-dung-tu-ngay-15-8-tat-ca-nguoi-dan-chu-y-188260730065435832.chn",
+          "quote": "hành vi này bị phạt tiền từ 400.000 đồng đến 600.000 đồng"
+        }
+      ]
+    },
+    {
+      "key": "phat-giao-xe-xm-tu",
+      "value": 8000000,
+      "unit": "đ",
+      "note": "Mức phạt thấp cá nhân là chủ xe mô tô, xe gắn máy giao xe cho người không đủ điều kiện, khoản 10 Điều 32 NĐ 168/2024",
+      "checked": "2026-12-19",
+      "sources": [
+        {
+          "url": "https://luatvietnam.vn/tin-van-ban-moi/muc-phat-doi-voi-nguoi-chua-du-tuoi-dieu-khien-xe-gan-may-theo-nghi-dinh-168-186-100712-article.html",
+          "quote": "Phạt tiền từ 8.000.000 đồng đến 10.000.000 đồng đối với cá nhân"
+        }
+      ]
+    },
+    {
+      "key": "phat-giao-xe-xm-den",
+      "value": 10000000,
+      "unit": "đ",
+      "note": "Mức phạt cao cá nhân là chủ xe mô tô, xe gắn máy giao xe cho người không đủ điều kiện, khoản 10 Điều 32 NĐ 168/2024",
+      "checked": "2026-12-19",
+      "sources": [
+        {
+          "url": "https://luatvietnam.vn/tin-van-ban-moi/muc-phat-doi-voi-nguoi-chua-du-tuoi-dieu-khien-xe-gan-may-theo-nghi-dinh-168-186-100712-article.html",
+          "quote": "Phạt tiền từ 8.000.000 đồng đến 10.000.000 đồng đối với cá nhân"
+        }
+      ]
+    },
+    {
+      "key": "phat-giao-xe-xm-tc-tu",
+      "value": 16000000,
+      "unit": "đ",
+      "note": "Mức phạt thấp tổ chức là chủ xe mô tô, xe gắn máy giao xe cho người không đủ điều kiện, khoản 10 Điều 32 NĐ 168/2024",
+      "checked": "2026-12-19",
+      "sources": [
+        {
+          "url": "https://luatvietnam.vn/tin-van-ban-moi/muc-phat-doi-voi-nguoi-chua-du-tuoi-dieu-khien-xe-gan-may-theo-nghi-dinh-168-186-100712-article.html",
+          "quote": "từ 16.000.000 đồng đến 20.000.000 đồng đối với tổ chức"
+        }
+      ]
+    },
+    {
+      "key": "phat-giao-xe-xm-tc-den",
+      "value": 20000000,
+      "unit": "đ",
+      "note": "Mức phạt cao tổ chức là chủ xe mô tô, xe gắn máy giao xe cho người không đủ điều kiện, khoản 10 Điều 32 NĐ 168/2024",
+      "checked": "2026-12-19",
+      "sources": [
+        {
+          "url": "https://luatvietnam.vn/tin-van-ban-moi/muc-phat-doi-voi-nguoi-chua-du-tuoi-dieu-khien-xe-gan-may-theo-nghi-dinh-168-186-100712-article.html",
+          "quote": "từ 16.000.000 đồng đến 20.000.000 đồng đối với tổ chức"
+        }
+      ]
+    },
+    {
+      "key": "xe-dap-dien-ngat",
+      "value": 25,
+      "unit": "km/h",
+      "note": "Tốc độ mà động cơ xe đạp điện phải ngắt trợ lực (An ninh Thủ đô 28/08/2026)",
+      "checked": "2026-12-19",
+      "sources": [
+        {
+          "url": "https://anninhthudo.vn/giao-xe-cho-con-chua-du-tuoi-di-hoc-phu-huynh-co-the-bi-phat-den-10-trieu-dong-post664903.antd",
+          "quote": "nguồn động lực từ động cơ phải ngắt khi người điều khiển dừng đạp hoặc khi xe đạt tốc độ 25 km/h"
+        }
+      ]
+    },
+    {
+      "key": "do-xe-dien-lao-cai",
+      "value": 151,
+      "unit": "km/h",
+      "note": "Tốc độ chiếc xe máy điện do một học sinh ở Lào Cai tự độ đạt được (CafeF 08/11/2026)",
+      "checked": "2026-12-19",
+      "sources": [
+        {
+          "url": "https://cafef.vn/1-hoc-sinh-o-lao-cai-mua-linh-kien-do-xe-may-dien-chay-toi-151-km-h-188261108200556152.chn",
+          "quote": "Sau khi được can thiệp, chiếc xe có khả năng đạt tốc độ lên tới 151 km/h."
+        }
+      ]
     }
   ]
 }
