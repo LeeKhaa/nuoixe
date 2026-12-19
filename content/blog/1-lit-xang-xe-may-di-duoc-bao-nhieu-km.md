@@ -1,8 +1,8 @@
 ---
 title: "1 lít xăng xe máy đi được bao nhiêu km? Bảng 30 mẫu xe"
 description: "1 lít xăng xe máy đi được bao nhiêu km: {{future-125-fi.ten}} khoảng {{future-125-fi.kml}} km, {{vision.ten}} {{vision.kml}} km. Bảng 30 mẫu xe đang bán, xe nào hao xăng nhất."
-date: 2026-12-19T12:15
-draft: true
+date: 2026-12-19T12:29
+reviewed: 2026-12-19
 keyword: "1 lít xăng xe máy đi được bao nhiêu km"
 category: chi-phi
 tool: /chi-phi-nuoi-xe
