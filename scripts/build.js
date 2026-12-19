@@ -31,10 +31,28 @@ function write(file, html) {
   fs.writeFileSync(file, html);
 }
 
+// Rút gọn CSS khi chép vào dist/ (bỏ chú thích, khoảng trắng thừa); bản gốc trong public/ giữ nguyên để đọc, sửa.
+// Chuỗi trong nháy để nguyên (không có chuỗi nào chứa /*). Không đụng dấu cách quanh + - trong calc(), quanh : (selector "a :hover" khác "a:hover").
+export function minCss(css) {
+  const keep = [];
+  return css
+    .replace(/\/\*[\s\S]*?\*\//g, '') // chú thích bỏ trước: trong chú thích có dấu ' lẻ
+    .replace(/"(?:[^"\\\n]|\\.)*"|'(?:[^'\\\n]|\\.)*'/g, (m) => `\u0000${keep.push(m) - 1}\u0000`)
+    .replace(/\s+/g, ' ')
+    .replace(/\s*([{};,>])\s*/g, '$1')
+    .replace(/;}/g, '}')
+    .replace(/\u0000(\d+)\u0000/g, (_, i) => keep[i])
+    .trim();
+}
+
 export async function build() {
   fs.rmSync(DIST, { recursive: true, force: true });
   fs.cpSync(path.join(ROOT, 'public'), DIST, { recursive: true });
   write(path.join(DIST, 'css', 'tokens.css'), tokensCss());
+  for (const f of fs.readdirSync(path.join(DIST, 'css')).filter((f) => f.endsWith('.css'))) {
+    const file = path.join(DIST, 'css', f);
+    fs.writeFileSync(file, minCss(fs.readFileSync(file, 'utf8')));
+  }
   // Model thuần dùng lại trên trình duyệt: một công thức, không chép tay
   for (const f of browserModels) fs.cpSync(path.join(ROOT, 'app/models', f), path.join(DIST, 'js/models', f));
 

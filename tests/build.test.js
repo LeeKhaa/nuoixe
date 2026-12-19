@@ -103,7 +103,16 @@ test('tokens.css sinh từ design/tokens.json, có theme sáng và tối', () =>
   const css = read('/css/tokens.css');
   assert.match(css, /--primary: #c2410c;/);
   assert.match(css, /\[data-theme="dark"\]/);
-  assert.match(css, /\.t-h1 \{/);
+  assert.match(css, /\.t-h1 ?\{/);
+});
+
+test('CSS trong dist/ được rút gọn, giữ nguyên chuỗi và calc()', async () => {
+  const { minCss } = await import('../scripts/build.js');
+  assert.equal(minCss('/* chú thích của tôi */\n.a > .b ,\n.c {\n  content: "  x ; y  ";\n  width: calc(100% - 2px);\n}\n'), '.a>.b,.c{content: "  x ; y  ";width: calc(100% - 2px)}');
+  assert.equal(minCss('a :hover{color: red}'), 'a :hover{color: red}', 'dấu cách trước : là selector con, phải giữ');
+  const src = fs.readFileSync(new URL('../public/css/main.css', import.meta.url), 'utf8');
+  const out = read('/css/main.css');
+  assert.ok(out.length < src.length * 0.9 && !out.includes('/*'));
 });
 
 test('CSS trang chỉ dùng biến, không viết mã màu trực tiếp', () => {
@@ -901,8 +910,8 @@ test('điện thoại: CSS riêng chỉ nạp ở màn ≤ 899px, menu ☰ khóa
   assert.match(home, /<link rel="stylesheet" href="\/css\/mobile\.css\?v=[^"]+" media="\(max-width: 899px\)">/);
   assert.match(home, /viewport-fit=cover/);
   const css = read('/css/mobile.css');
-  assert.match(css, /\.site-nav\.is-open \{[^}]*position: fixed/);
-  assert.match(css, /\.bl-search input[^{]*\{ font-size: 16px; \}/);
+  assert.match(css, /\.site-nav\.is-open ?\{[^}]*position: fixed/);
+  assert.match(css, /\.bl-search input[^{]*\{ ?font-size: 16px;? ?\}/);
   const js = read('/js/nuoixe.js');
   assert.match(js, /el\.inert = open/, 'nền trang bị khóa khi mở menu');
   assert.match(js, /e\.key === 'Escape'/);

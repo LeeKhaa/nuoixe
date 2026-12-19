@@ -28,7 +28,10 @@ let cache, parsed;
 export const all = () => (cache ||= parse().filter((p) => !p.draft));
 // Thẻ bài cho danh sách: tiêu đề, chuyên mục, ngày, mô tả
 // Nhãn và link chuyên mục trên thẻ bài là cụm chủ đề của bài (trang trụ cột), không còn trang chuyên mục riêng.
-export const card = (p) => ({
+// eager/big/small ghi rõ false: thẻ nằm trong khối {{#lead}} của view, thiếu khóa thì Mustache lấy eager của bài đầu
+// → ảnh nào cũng fetchpriority="high", không lazy. small: ảnh nhỏ cột bên (~104px) chỉ cần bản 480w.
+export const card = (p, { small = false } = {}) => ({
+  eager: false, big: false, small,
   href: `/blog/${p.slug}`, title: p.title, categoryLabel: p.hub.short, category: p.category,
   thumb: p.hero?.src || null, thumbSet: p.hero ? webpSrcset(p.hero.src, p.hero.webp) : '', catHref: p.hub.path,
   dateText: p.date.slice(0, 10).split('-').reverse().join('/'), date: p.date.slice(0, 10), description: p.description,

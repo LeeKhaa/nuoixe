@@ -41,6 +41,7 @@ const row = (p) => ({
   slug: p.slug, href: `/blog/${p.slug}`, title: p.title, description: p.description,
   category: p.hub.slug, categoryLabel: p.hub.short, thumb: p.hero?.src || null, thumbSet: p.hero ? blog.webpSrcset(p.hero.src, p.hero.webp) : '', catHref: p.hub.path,
   date: formatDate(p.updated.slice(0, 10)), updated: p.updated, find: fold(`${p.title} ${p.description} ${p.hub.short}`),
+  eager: false, // ghi rõ: bài phụ nằm trong {{#lead}}, thiếu khóa thì lấy eager của bài đầu → ảnh nào cũng fetchpriority="high"
 });
 
 // Link "chuyên mục" của bài = trang trụ cột của cụm chủ đề. Trang /blog/chuyen-muc/* cũ chuyển 301 về đây (public/_redirects).

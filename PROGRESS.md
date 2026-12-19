@@ -1,8 +1,18 @@
-# Tiến độ (cập nhật 18/12/2026)
+# Tiến độ (cập nhật 19/12/2026)
 
 ## Đang làm dở
 - Không có việc code nào dở. Commit gần nhất: rút 5 title > 60 ký tự, sửa mô tả /bang-so-lieu, xoá ảnh chụp thử ở gốc repo
   → `kiem-seo.js` P0/P1/P2 đều = 0.
+
+## Đổi 19/12 (chiều): sửa theo báo cáo SEOAUDIT + PageSpeed
+- Ảnh thẻ bài: `blog.card()` / `row()` ghi rõ `eager: false` (Mustache lấy eager của bài đầu trong `{{#lead}}` → 8 ảnh trang chủ,
+  4 ảnh /blog đều fetchpriority="high", không lazy). Ảnh cột bên trang chủ `small` → sizes 112px.
+- `fonts.css`: khối vietnamese khai báo sau latin-ext (trình duyệt xét khối sau trước) → hết tải 5 tệp latin-ext ~67 KB/trang.
+- Build rút gọn CSS vào dist/ (`minCss` trong scripts/build.js; nguồn public/ giữ nguyên). main.css gzip 23 → 18 KB.
+- Organization có `logo`; trang thi bằng lái (hạng, bộ câu, chương, mẹo) có WebPage author/publisher + citation bộ đề;
+  dòng "Biên soạn: Cẩm Nang Xe Việt" trong khung nguồn; `<meta name="author">` mọi trang.
+- Không sửa (đúng thiết kế): câu ô tô trùng bộ 250 không ở sitemap vì canonical về trang xe máy; câu hỏi gần giống nhau là
+  nguyên văn bộ đề; "cau-2" là câu số 2 chứ không phải trang trùng. Chờ chủ web: địa chỉ/điện thoại cho Organization (nếu muốn).
 
 ## Đổi 19/12: đa dạng chủ đề bài, nới rà soát số liệu
 - Chủ web: bài quanh xăng nhiều quá; muốn từ khóa hot đa dạng + số liệu mới từ bên ngoài, nới rà soát.

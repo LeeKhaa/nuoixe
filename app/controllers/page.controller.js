@@ -86,7 +86,7 @@ function postsBlock() {
   const all = blog.all();
   const lead = all[0] && { ...blog.card(all[0]), eager: true, big: true };
   // Trang chủ chỉ hiện 8 bài mới nhất (1 bài lớn, hàng 3 bài vừa, 4 bài nhỏ); còn lại ở /blog
-  return { lead, pair: all.slice(1, 4).map(blog.card), side: all.slice(4, 8).map(blog.card) };
+  return { lead, pair: all.slice(1, 4).map((p) => blog.card(p)), side: all.slice(4, 8).map((p) => blog.card(p, { small: true })) };
 }
 
 // Cẩm nang theo chủ đề: mỗi cụm 3 bài mới nhất thật sự có trên web

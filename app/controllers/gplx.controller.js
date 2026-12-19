@@ -11,7 +11,7 @@ import GT from '../../data/gplx-giai-thich.json' with { type: 'json' };
 import FEE from '../../data/le-phi-thi-bang-lai.json' with { type: 'json' };
 import { ruleFor, forHang, describe } from '../models/gplx.model.js';
 import { vnToday } from '../models/moc.model.js';
-import { meta, formatDate, clip, fitDesc } from './shared.js';
+import { meta, formatDate, clip, fitDesc, organizationLd } from './shared.js';
 import * as blog from '../models/blog.model.js';
 import * as cum from '../models/cum.model.js';
 
@@ -118,6 +118,13 @@ function makeKind(K) {
     return { bank: doc(s.bank), cv: doc(s.cv), tt12: doc(s.tt12), tt108: doc(s.tt108), updated: formatDate(D.updated) };
   }
 
+  // Trang tổng hợp câu hỏi (YMYL): ghi rõ đơn vị biên soạn, ngày cập nhật và văn bản gốc của bộ đề
+  const pageLd = (name, path) => ({
+    '@context': 'https://schema.org', '@type': 'WebPage', name, url: site.url + path, inLanguage: 'vi',
+    isPartOf: { '@id': `${site.url}/#website` }, author: organizationLd(), publisher: organizationLd(),
+    dateModified: D.updated, citation: { '@type': 'CreativeWork', name: D.sources.bank.name, url: D.sources.bank.url, author: { '@type': 'GovernmentOrganization', name: D.sources.bank.by } },
+  });
+
   function rulesView() {
     const today = vnToday();
     const { rule, pending } = ruleFor(D.rules, today, D.questions);
@@ -170,6 +177,7 @@ function makeKind(K) {
           title: `Thi bằng lái ${K.noun} hạng ${h} ${site.year}: ôn ${total} câu, thi thử`,
           description: `Ôn thi lý thuyết bằng lái hạng ${h}: đề ${x.count} câu, ${x.minutes} phút, đúng từ ${x.pass[h]}/${x.count} câu${rule.liet ? ', có câu điểm liệt' : ''}. Học ${total} câu theo chương, thi thử như thật.`,
           path, current: LANDING, crumbs: first ? crumbs() : crumbs({ name: `Hạng ${h}`, path }),
+          ld: [pageLd(`Thi bằng lái ${K.noun} hạng ${h}`, path)],
         }),
         toolOnly: !first, // hạng phụ: noindex, follow (cùng bộ câu với hạng đầu)
         k: k(), h, x: { count: x.count, minutes: x.minutes, pass: x.pass[h] }, liet: !!rule.liet,
@@ -198,6 +206,7 @@ function makeKind(K) {
             `Đủ ${total} câu hỏi thi lý thuyết bằng lái ${K.bankName}, ${K.hangs.length} hạng, chia theo chương, có đáp án. Tìm câu theo chữ hoặc số câu, lọc câu điểm liệt, câu có hình.`,
           ].find((t) => [...t].length <= 160) || clip(`Đủ ${total} câu hỏi thi lý thuyết bằng lái ${K.bankName} chia theo chương, có đáp án. Tìm câu theo chữ hoặc số câu, lọc câu điểm liệt, câu có hình.`),
           path, current: LANDING, crumbs: crumbs({ name: `${total} câu`, path }),
+          ld: [pageLd(`${total} câu hỏi thi bằng lái ${K.bankName} có đáp án`, path)],
         }),
         k: k(), total, groups, lietCount: D.questions.filter((q) => q.liet).length,
         hangs: K.hangs.map((h) => ({ h, href: hangPath(K, h) })), first: K.hangs[0], firstHref: BASE, src: src(),
@@ -255,6 +264,7 @@ function makeKind(K) {
             'Có đáp án, lưu câu đã làm trên máy để ôn lại câu sai.', `Học tiếp các chương khác trong bộ ${total} câu.`,
           ]),
           path: c.href, current: LANDING, crumbs: crumbs({ name: c.short, path: c.href }),
+          ld: [pageLd(`${c.short}: ${c.count} câu thi bằng lái ${K.name}`, c.href)],
         }),
         k: k(), c, chapters: CHAPTERS.map((x) => ({ ...x, on: x.slug === slug })),
         cards: c.ids.map((id) => card(byId[id])), src: src(),
@@ -316,6 +326,7 @@ function makeKind(K) {
           title: `${list.length} mẹo nhớ thi bằng lái ${K.short} khớp đáp án`,
           description: `Mẹo nhớ nhanh khi thi lý thuyết bằng lái ${K.name}: khoảng cách, tốc độ, độ tuổi, xe ưu tiên... Mỗi mẹo dẫn tới câu hỏi gốc để đối chiếu đáp án.`,
           path: `${BASE}/meo-nho`, current: LANDING, crumbs: crumbs({ name: 'Mẹo nhớ', path: `${BASE}/meo-nho` }),
+          ld: [pageLd(`${list.length} mẹo nhớ thi bằng lái ${K.short}`, `${BASE}/meo-nho`)],
         }),
         k: k(), tips: list, src: src(),
       },

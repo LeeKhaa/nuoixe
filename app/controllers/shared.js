@@ -82,6 +82,7 @@ export function organizationLd() {
   const sameAs = [site.facebookUrl].filter(Boolean);
   return {
     '@type': 'Organization', '@id': ORG_ID, name: site.name, url: `${site.url}/`,
+    logo: { '@type': 'ImageObject', url: `${site.url}/img/app/icon-512.png`, width: 512, height: 512 },
     ...(site.contactEmail ? { email: site.contactEmail } : {}),
     ...(sameAs.length ? { sameAs } : {}),
   };
