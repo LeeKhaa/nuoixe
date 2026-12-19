@@ -10,10 +10,8 @@ type Core = {
   setGuard: (fn: null) => void; hasGuard: () => boolean;
   tokenBanner: (t: unknown) => void; buildStatus: () => Promise<unknown>;
 };
-// Tải lúc chạy từ /js/admin (vite không đụng tới). Bản build gắn ?v=<băm> vào import giữa các mô-đun đó,
-// nên phải dùng đúng ?v ấy (lấy từ link admin.css), không thì core.js chạy 2 bản, mỗi bản một trạng thái.
-const ver = () => document.querySelector<HTMLLinkElement>('link[href^="/css/admin.css"]')?.href.split('?')[1];
-const load = <T,>(f: string) => { const v = ver(); return import(/* @vite-ignore */ `/js/admin/${f}${v ? `?${v}` : ''}`) as Promise<T>; };
+// Tải lúc chạy từ /js/admin (vite không đụng tới)
+const load = <T,>(f: string) => import(/* @vite-ignore */ `/js/admin/${f}`) as Promise<T>;
 
 // #/bai/abc?loc=nhap → màn hình nào, menu nào sáng
 export function parseHash(hash: string) {

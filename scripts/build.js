@@ -18,7 +18,6 @@ import * as blog from '../app/models/blog.model.js';
 import { checkPost } from '../app/models/blog.check.js';
 import * as adminCtrl from '../app/controllers/admin.controller.js';
 import { summarize } from '../worker/admin.js';
-import { gopReact } from './gop-react.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
@@ -46,7 +45,7 @@ export function minCss(css) {
     .trim();
 }
 
-export async function build({ react = false } = {}) {
+export async function build() {
   fs.rmSync(DIST, { recursive: true, force: true });
   fs.cpSync(path.join(ROOT, 'public'), DIST, { recursive: true });
   write(path.join(DIST, 'css', 'tokens.css'), tokensCss());
@@ -85,9 +84,7 @@ export async function build({ react = false } = {}) {
   write(path.join(DIST, 'admin', 'index.html'), render(ad.view, ad.data, 'layouts/admin'));
   write(path.join(DIST, 'admin', 'meta.json'), JSON.stringify(adminMeta(paths)));
   fs.cpSync(path.join(ROOT, 'node_modules/marked/lib/marked.esm.js'), path.join(DIST, 'js/vendor/marked.js'));
-  const v = assetVersion();
-  if (react) console.log(`Bản React: ${gopReact(DIST, { v })} trang`);
-  versionAssets(DIST, v);
+  versionAssets();
   writeServiceWorker(routes.map((r) => r.path));
   addCsp();
   return pages.map((p) => p.path || p);
@@ -117,9 +114,7 @@ export function inlineHashes(htmls) {
 // Content-Security-Policy: trình duyệt chỉ chạy script của web, các đoạn script trong trang có mã băm khớp,
 // Cloudflare Web Analytics và Turnstile (chống spam trợ lý). Lỡ ai chèn được mã lạ vào trang thì mã đó không chạy.
 // Mã băm tính lại mỗi lần build nên sửa đoạn script trong layout không cần sửa tay ở đây.
-// Trang React nhúng dữ liệu riêng từng trang trong <script> nên CSP đặt trong <meta> của từng trang (mã băm của
-// chính trang đó); header chỉ giữ frame-ancestors (thẻ meta không nhận chỉ thị này).
-export function cspValue(hashes, { meta = false } = {}) {
+export function cspValue(hashes) {
   return [
     "default-src 'self'",
     `script-src 'self' ${hashes.join(' ')} https://static.cloudflareinsights.com https://challenges.cloudflare.com`,
@@ -131,23 +126,17 @@ export function cspValue(hashes, { meta = false } = {}) {
     "object-src 'none'",
     "base-uri 'self'",
     "form-action 'self'",
-    !meta && "frame-ancestors 'none'",
+    "frame-ancestors 'none'",
     'upgrade-insecure-requests',
-  ].filter(Boolean).join('; ');
+  ].join('; ');
 }
 
 function addCsp() {
   // Bật quảng cáo AdSense thì quảng cáo cần tải từ rất nhiều tên miền Google: bỏ CSP thay vì chặn nhầm quảng cáo
   if (site.adsenseClient) return;
-  for (const f of fs.readdirSync(DIST, { recursive: true }).filter((f) => f.endsWith('.html'))) {
-    const file = path.join(DIST, f);
-    const html = fs.readFileSync(file, 'utf8');
-    const tag = `<meta http-equiv="Content-Security-Policy" content="${cspValue(inlineHashes([html]), { meta: true })}">`;
-    const out = html.replace(/<meta charset="utf-8"\s*\/?>/i, (m) => m + tag);
-    if (out === html) throw new Error(`${f}: không có <meta charset> để chèn CSP`);
-    fs.writeFileSync(file, out);
-  }
-  fs.appendFileSync(path.join(DIST, '_headers'), "\n# Tạo lúc build (scripts/build.js → addCsp); phần còn lại của CSP nằm trong <meta> từng trang\n/*\n  Content-Security-Policy: frame-ancestors 'none'\n");
+  const files = fs.readdirSync(DIST, { recursive: true }).filter((f) => f.endsWith('.html'));
+  const hashes = inlineHashes(files.map((f) => fs.readFileSync(path.join(DIST, f), 'utf8')));
+  fs.appendFileSync(path.join(DIST, '_headers'), `\n# Tạo lúc build (scripts/build.js → addCsp)\n/*\n  Content-Security-Policy: ${cspValue(hashes)}\n`);
 }
 
 // Dữ liệu trang quản trị + tóm tắt sẵn từng bài (kèm sha tệp trong git): danh sách bài chỉ tính lại bài đã đổi sau bản build
@@ -194,7 +183,7 @@ export function offlineFiles(paths, dist = DIST) {
   };
   for (const p of pages) {
     const html = fs.readFileSync(path.join(dist, p, 'index.html'), 'utf8');
-    for (const m of html.matchAll(/(?:href|src)="(\/(?:css|js|fonts|assets)\/[^"]+)"/g)) visit(m[1]);
+    for (const m of html.matchAll(/(?:href|src)="(\/(?:css|js|fonts)\/[^"]+)"/g)) visit(m[1]);
   }
   return [...pages, ...[...files].sort()];
 }
@@ -209,17 +198,12 @@ export function writeServiceWorker(paths, dist = DIST) {
   return list;
 }
 
-// Mã ?v: băm mọi tệp /css, /js (trừ /assets của Vite, tên tệp đã có băm)
-export function assetVersion(dist = DIST) {
-  const assets = walk(dist).filter((f) => /\.(css|js)$/.test(f) && !f.includes(`${path.sep}assets${path.sep}`)).sort();
+export function versionAssets(dist = DIST) {
+  const files = walk(dist);
+  const assets = files.filter((f) => /\.(css|js)$/.test(f)).sort();
   const hash = crypto.createHash('sha256');
   for (const f of assets) hash.update(fs.readFileSync(f));
-  return hash.digest('hex').slice(0, 10);
-}
-
-export function versionAssets(dist = DIST, v = assetVersion(dist)) {
-  const files = walk(dist);
-  const assets = files.filter((f) => /\.(css|js)$/.test(f) && !f.includes(`${path.sep}assets${path.sep}`)).sort();
+  const v = hash.digest('hex').slice(0, 10);
   for (const f of assets.filter((f) => f.endsWith('.js'))) {
     const src = fs.readFileSync(f, 'utf8');
     const out = src.replace(/((?:from|import)\s*\(?\s*)(['"])(\.{1,2}\/[^'"?]+\.js)\2/g, `$1$2$3?v=${v}$2`);
@@ -235,7 +219,6 @@ export function versionAssets(dist = DIST, v = assetVersion(dist)) {
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const t = Date.now();
-  // Lệnh build (Cloudflare, CI) dựng cả bản React; test gọi build() chỉ dựng bản cũ. NO_REACT=1 để bỏ qua.
-  const pages = await build({ react: process.env.NO_REACT !== '1' });
+  const pages = await build();
   console.log(`Đã build ${pages.length} trang + 404 vào dist/ (${Date.now() - t} ms)`);
 }
