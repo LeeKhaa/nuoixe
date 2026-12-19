@@ -1,6 +1,6 @@
 // Màn Hiệu quả: số liệu Google Search Console (lượt bấm, hiển thị, CTR, vị trí) cho cả web và từng bài,
 // từ khoá sắp lên trang 1. Chỉ đọc. Chưa kết nối thì hiện các bước kết nối.
-import { api, esc, errorBox, meta, money, onReload } from './app.js';
+import { api, esc, errorBox, meta, money, onReload } from './core.js';
 
 const PERIODS = [7, 28, 90];
 const pct = (x) => `${(x * 100).toLocaleString('vi-VN', { maximumFractionDigits: 1 })}%`;

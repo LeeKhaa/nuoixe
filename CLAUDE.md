@@ -45,8 +45,9 @@ web/app/types/              kiểu dữ liệu dùng chung
   (chi phí, trả góp, so sánh, lăn bánh, tìm xe, xe điện, sang tên, khí thải). Hành vi chung của công cụ (đếm lượt dùng,
   thanh kết quả điện thoại, gập nguồn) ở hooks/useToolPage.ts, components/tool/. Thi bằng lái (~900 trang):
   1 route `routes/gplx.tsx` tìm trang trong app/routes.js rồi chọn giao diện ở components/gplx/; tiến độ lưu máy
-  ở lib/gplx-store.ts (cùng khóa bản cũ), thi khi mất mạng ở hooks/useOffline.ts. Còn: 404 (làm cùng Worker) →
-  /admin → Worker.
+  ở lib/gplx-store.ts (cùng khóa bản cũ), thi khi mất mạng ở hooks/useOffline.ts. /admin: khung React
+  (routes/admin.tsx, hooks/useAdmin.ts), màn hình vẫn là mô-đun public/js/admin/*.js tải lúc chạy, dùng chung core.js.
+  Còn: 404 + Worker (chuyển deploy sang bản React).
 - Trang controller cũ chưa khai kiểu: loader trả `ViewData` (types/page.ts), khai kiểu cục bộ khi dùng.
 - Danh sách trang dựng sẵn: `web/prerender.ts` (MIGRATED lọc từ app/routes.js).
 

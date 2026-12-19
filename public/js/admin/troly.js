@@ -1,6 +1,6 @@
 // Màn Trợ lý: lượt hỏi AI hôm nay so với giới hạn, 👍/👎 14 ngày, câu trả lời bị chấm 👎 để sửa trợ lý.
 // Chỉ đọc bộ đếm có sẵn trong KV; web không lưu nội dung câu hỏi, trừ câu người dùng chấm 👎 (90 ngày, không kèm IP).
-import { api, esc, when, toast, errorBox, onReload } from './app.js';
+import { api, esc, when, toast, errorBox, onReload } from './core.js';
 
 const dm = (iso) => iso.slice(5, 10).split('-').reverse().join('/');
 

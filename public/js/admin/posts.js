@@ -1,5 +1,5 @@
 // Màn Bài viết: danh sách bài (đã đăng + nháp), lọc theo chuyên mục, trạng thái, tìm theo tên; cờ việc cần xử lý.
-import { api, meta, esc, when, ago, errorBox } from './app.js';
+import { api, meta, esc, when, ago, errorBox } from './core.js';
 import { deletePost, restorePost } from './xoa.js';
 import { henBadge } from './editor.js';
 

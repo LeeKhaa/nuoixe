@@ -1,5 +1,5 @@
 // Xoá bài (cả ảnh của bài) và khôi phục bài đã xoá. Dùng ở danh sách bài và trình soạn.
-import { api, esc, toast, openDialog } from './app.js';
+import { api, esc, toast, openDialog } from './core.js';
 
 // Hỏi lại (gõ "xoa" để xác nhận) rồi xoá. Trả true nếu đã xoá.
 export function deletePost({ slug, title, sha, draft }) {

@@ -31,6 +31,7 @@ export default [
     route(b, 'routes/gplx.tsx', { id: b }),
     ...(b === 'thi-bang-lai' ? [] : [route(`${b}/:p`, 'routes/gplx.tsx', { id: `${b}/p` })]),
   ]),
+  route('admin', 'routes/admin.tsx'),
   route(':hub', 'routes/cum.tsx'), // trang trụ cột chủ đề
 ] satisfies RouteConfig;
 

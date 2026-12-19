@@ -1,6 +1,6 @@
 // Màn Số liệu: giá xăng (hiện tại + lịch sử), giá xe, cảnh báo số liệu cũ / việc cập nhật lỗi,
 // sửa tay khi thấy sai (bắt buộc ghi link nguồn), lịch sử sửa và hoàn tác lần sửa tay gần nhất.
-import { api, esc, when, ago, toast, errorBox, onReload, openDialog, parseMoney, money, setGuard } from './app.js';
+import { api, esc, when, ago, toast, errorBox, onReload, openDialog, parseMoney, money, setGuard } from './core.js';
 import { runBadge } from './overview.js';
 
 const fold = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/gi, 'd').toLowerCase();

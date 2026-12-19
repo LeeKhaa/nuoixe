@@ -1,6 +1,6 @@
 // Màn Kế hoạch bài: danh sách việc cho blog. Nguồn: từ khoá Google sắp lên trang 1 (trang Hiệu quả) + ý tưởng tự ghi.
 // Mỗi việc có trạng thái (Cần làm, Đang làm, Xong, Bỏ qua) và ghi chú; lưu ở Cloudflare KV (worker/admin-flow.js).
-import { api, esc, errorBox, meta, money, toast, ago, onReload } from './app.js';
+import { api, esc, errorBox, meta, money, toast, ago, onReload } from './core.js';
 
 const FILTERS = [['mo', 'Chưa xong'], ['xong', 'Xong'], ['bo-qua', 'Bỏ qua'], ['', 'Tất cả']];
 const pos = (x) => (x ? Number(x).toLocaleString('vi-VN', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) : '—');

@@ -1,6 +1,6 @@
 // Ảnh bài viết trong trình soạn: tải ảnh từ máy (cắt 3:2, thu về rộng ≤ 1200px, làm bản WebP), xoá ảnh, lấy ảnh Wikimedia.
 // Cắt ảnh làm ngay trong trình duyệt (canvas), máy chủ chỉ kiểm tra rồi ghi lên GitHub.
-import { api, esc, toast, openDialog } from './app.js';
+import { api, esc, toast, openDialog } from './core.js';
 
 export const RULES = { max: 4, alt: [15, 125], minWidth: 800, width: 1200, ratio: 3 / 2, webp: [480, 800, 1200], maxBytes: 1.5e6 };
 

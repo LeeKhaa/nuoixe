@@ -9,11 +9,19 @@ import { ChatWidget } from './components/layout/ChatWidget';
 import { ToolPosts } from './components/layout/ToolPosts';
 import { useToolPage } from './hooks/useToolPage';
 import { ResultBar } from './components/tool/ResultBar';
+import { AdminHead } from './components/admin/AdminHead';
 
 const usePage = () => useMatches().map((m) => m.loaderData as PageData | undefined).filter((x) => x?.site).at(-1);
 
 export function Layout({ children }: { children: ReactNode }) {
   const d = usePage();
+  // Trang quản trị: khung riêng, không đầu trang, chân trang, trợ lý
+  if (d && (d as { admin?: boolean }).admin) return (
+    <html lang={d.site.lang || 'vi'} data-theme="light" suppressHydrationWarning>
+      <head><AdminHead title={d.pageTitle} /><Meta /><Links /></head>
+      <body className="ad">{children}<Scripts /></body>
+    </html>
+  );
   return (
     <html lang={d?.site.lang || 'vi'} data-theme="light" suppressHydrationWarning>
       <head>

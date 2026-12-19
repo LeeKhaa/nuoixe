@@ -1,6 +1,6 @@
 // Màn Lượt dùng: số người mở và dùng từng công cụ, thi thử bằng lái, link lỗi 404 (đếm ẩn danh: worker/so-lieu.js).
 // Link lỗi 404 có nút thêm chuyển hướng 301 (ghi vào public/_redirects qua GitHub: worker/admin-luot.js).
-import { api, esc, errorBox, meta, money, toast, onReload, openDialog } from './app.js';
+import { api, esc, errorBox, meta, money, toast, onReload, openDialog } from './core.js';
 import { pathOf, suggest } from './luot-util.js';
 
 const PERIODS = [7, 28, 90];

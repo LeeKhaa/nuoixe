@@ -1,7 +1,7 @@
 // Trình soạn bài: tiêu đề, nội dung soạn trực quan như Word (lưu xuống vẫn là Markdown, có tab xem mã), chèn ô số,
 // thông tin bài, xem trước đúng giao diện blog, lưu nháp / đăng / ẩn, lịch sử và khôi phục bản cũ.
 // Bài admin tự viết (tu_viet) đăng thẳng; bài AI viết nháp vẫn kiểm tra theo luật lúc build.
-import { api, meta, esc, when, ago, toast, errorBox, setGuard, openDialog } from './app.js';
+import { api, meta, esc, when, ago, toast, errorBox, setGuard, openDialog } from './core.js';
 import {
   fillSafe, unknownKeys, validate, autoDescription, guessCategory, cleanPasted, render, placeImages, postImages, checkPost, slugify, dropImageRef, POST_LIMITS, humanChecks,
 } from '../models/blog.rules.js';

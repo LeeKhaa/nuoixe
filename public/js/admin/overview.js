@@ -1,5 +1,5 @@
 // Màn Tổng quan: việc tự động (lần chạy gần nhất, chạy lại), nhắc giờ, cập nhật gần đây, trạng thái build web.
-import { api, esc, ago, when, toast, errorBox, onReload, me, tokenDays, TOKEN_WARN_DAYS } from './app.js';
+import { api, esc, ago, when, toast, errorBox, onReload, me, tokenDays, TOKEN_WARN_DAYS } from './core.js';
 
 export function runBadge(r) {
   if (!r) return '<span class="badge badge--neutral">Chưa chạy</span>';
