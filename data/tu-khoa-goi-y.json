@@ -1,2454 +1,3721 @@
 {
- "note": "Gợi ý tìm kiếm Google (hl=vi, gl=vn) cho các từ khóa gốc về xe máy, xếp theo điểm phổ biến; và xu hướng tìm kiếm Google Trends VN liên quan xe. Tạo bởi scripts/tu-khoa-hot.js.",
+ "note": "Gợi ý tìm kiếm Google (hl=vi, gl=vn) cho các từ khóa gốc về xe, xếp theo điểm phổ biến, gắn nhóm chủ đề (theoNhom); xu hướng Google Trends VN liên quan xe; tinMoi = tin xe 7 ngày qua từ RSS báo lớn. Tạo bởi scripts/tu-khoa-hot.js.",
  "updated": "2026-12-19",
- "xuHuong": [
-  {
-   "q": "sân vận động vinfast trống đồng",
-   "traffic": "100+"
-  }
- ],
+ "xuHuong": [],
  "xuHuongTatCa": [
   {
-   "q": "mikel arteta",
+   "q": "vn-index",
    "traffic": "100+"
   },
   {
-   "q": "giáo dục",
-   "traffic": "100+"
-  },
-  {
-   "q": "sân vận động vinfast trống đồng",
-   "traffic": "100+"
-  },
-  {
-   "q": "song hye-kyo",
-   "traffic": "100+"
-  },
-  {
-   "q": "marcus rashford",
-   "traffic": "100+"
-  },
-  {
-   "q": "cristiano ronaldo",
-   "traffic": "500+"
-  },
-  {
-   "q": "날씨",
-   "traffic": "500+"
-  },
-  {
-   "q": "houthis",
-   "traffic": "100+"
-  },
-  {
-   "q": "phạm nhật vượng",
+   "q": "brisbane đấu với ws wanderers",
    "traffic": "200+"
   },
   {
-   "q": "xshg",
+   "q": "vissel kobe đấu với marinos",
+   "traffic": "200+"
+  },
+  {
+   "q": "ung thư",
+   "traffic": "500+"
+  },
+  {
+   "q": "nguyễn thị phương thảo",
+   "traffic": "500+"
+  },
+  {
+   "q": "báo vĩnh long",
+   "traffic": "200+"
+  },
+  {
+   "q": "hà nội",
+   "traffic": "200+"
+  },
+  {
+   "q": "xuất khẩu",
+   "traffic": "1000+"
+  },
+  {
+   "q": "nhật bản",
+   "traffic": "200+"
+  },
+  {
+   "q": "mls",
    "traffic": "100+"
   }
  ],
+ "tinMoi": [
+  {
+   "tieuDe": "Bé gái 8 tuổi rơi khỏi ôtô đưa đón, suýt bị xe buýt cán qua",
+   "link": "https://vnexpress.net/be-gai-8-tuoi-roi-khoi-oto-dua-don-suyt-bi-xe-buyt-can-qua-5157615.html",
+   "ngay": "2026-12-19",
+   "nguon": "vnexpress.net"
+  },
+  {
+   "tieuDe": "Xe điện sắp rẻ hơn xe xăng, không cần trợ giá",
+   "link": "https://tuoitre.vn/xe-dien-sap-re-hon-xe-xang-khong-can-tro-gia-100261219094247678.htm",
+   "ngay": "2026-12-19",
+   "nguon": "tuoitre.vn"
+  },
+  {
+   "tieuDe": "Tin tức giá xe: Suzuki Jimny giảm giá kỷ lục, chỉ còn chưa đến 600 triệu, ngang SUV cỡ A",
+   "link": "https://tuoitre.vn/tin-tuc-gia-xe-suzuki-jimny-giam-gia-ky-luc-chi-con-chua-den-600-trieu-ngang-suv-co-a-100261218155224185.htm",
+   "ngay": "2026-12-19",
+   "nguon": "tuoitre.vn"
+  },
+  {
+   "tieuDe": "Mitsubishi Pajero mới giá cao hơn Everest, tiệm cận Prado: Ai sẽ xuống tiền?",
+   "link": "https://tuoitre.vn/mitsubishi-pajero-moi-gia-cao-hon-everest-tiem-can-prado-ai-se-xuong-tien-100261218143323595.htm",
+   "ngay": "2026-12-19",
+   "nguon": "tuoitre.vn"
+  },
+  {
+   "tieuDe": "10 thương hiệu &ocirc; t&ocirc; tốt nhất năm 2027: Subaru vượt c&aacute;c h&atilde;ng xe sang Đức, Nhật",
+   "link": "https://thanhnien.vn/10-thuong-hieu-o-to-tot-nhat-nam-2027-subaru-vuot-cac-hang-xe-sang-duc-nhat-18526121909564916.htm",
+   "ngay": "2026-12-19",
+   "nguon": "thanhnien.vn"
+  },
+  {
+   "tieuDe": "Jaguar Land Rover tiếp tục đ&acirc;m đơn kiện, ngăn BYD b&aacute;n SUV Ti 7 tại &Uacute;c",
+   "link": "https://thanhnien.vn/jaguar-land-rover-tiep-tuc-dam-don-kien-ngan-byd-ban-suv-ti-7-tai-uc-185261218151916773.htm",
+   "ngay": "2026-12-19",
+   "nguon": "thanhnien.vn"
+  },
+  {
+   "tieuDe": "Jaecoo J5 EV gây tranh cãi tại Indonesia vì quảng cáo sai cấu hình",
+   "link": "https://dantri.com.vn/o-to-xe-may/jaecoo-j5-ev-gay-tranh-cai-tai-indonesia-vi-quang-cao-sai-cau-hinh-20261218151928379.htm",
+   "ngay": "2026-12-19",
+   "nguon": "dantri.com.vn"
+  },
+  {
+   "tieuDe": "BMW thay Giám đốc thiết kế, người tạo ra nhiều mẫu xe gây tranh cãi",
+   "link": "https://dantri.com.vn/o-to-xe-may/bmw-thay-giam-doc-thiet-ke-nguoi-tao-ra-nhieu-mau-xe-gay-tranh-cai-20261218233049000.htm",
+   "ngay": "2026-12-19",
+   "nguon": "dantri.com.vn"
+  },
+  {
+   "tieuDe": "Audi sẽ có một mẫu SUV địa hình cạnh tranh Mercedes-Benz G-Class",
+   "link": "https://dantri.com.vn/o-to-xe-may/audi-se-co-mot-mau-suv-dia-hinh-canh-tranh-mercedes-benz-g-class-20261219012800628.htm",
+   "ngay": "2026-12-19",
+   "nguon": "dantri.com.vn"
+  },
+  {
+   "tieuDe": "Cùng bác tài công nghệ khám phá những lựa chọn chuyển đổi xanh tại EV-Fest",
+   "link": "https://dantri.com.vn/o-to-xe-may/cung-bac-tai-cong-nghe-kham-pha-nhung-lua-chon-chuyen-doi-xanh-tai-ev-fest-20261219104215222.htm",
+   "ngay": "2026-12-19",
+   "nguon": "dantri.com.vn"
+  },
+  {
+   "tieuDe": "Kia Việt Nam đồng hành cùng khách hàng cá nhân hóa Carnival Royal Hybrid và Carnival Hybrid",
+   "link": "https://dantri.com.vn/o-to-xe-may/kia-viet-nam-dong-hanh-cung-khach-hang-ca-nhan-hoa-carnival-royal-hybrid-va-carnival-hybrid-20261218212154575.htm",
+   "ngay": "2026-12-19",
+   "nguon": "dantri.com.vn"
+  },
+  {
+   "tieuDe": "Mẫu ô tô điện Renault chỉ đạt mức an toàn 2 sao, hãng xe Pháp nói gì?",
+   "link": "https://vietnamnet.vn/mau-o-to-dien-renault-chi-dat-2-sao-an-toan-2586657.html",
+   "ngay": "2026-12-19",
+   "nguon": "vietnamnet.vn"
+  },
+  {
+   "tieuDe": "DFSK E5 Plus dưới 800 triệu, nhận đặt cọc tại Việt Nam",
+   "link": "https://vietnamnet.vn/dfsk-e5-plus-duoi-800-trieu-nhan-dat-coc-tai-viet-nam-2586660.html",
+   "ngay": "2026-12-19",
+   "nguon": "vietnamnet.vn"
+  },
+  {
+   "tieuDe": "Mercedes S 680 Guard - xe sang bọc thép giá gần 140.000 USD",
+   "link": "https://vnexpress.net/mercedes-s-680-guard-xe-sang-boc-thep-gia-gan-140-000-usd-5157562.html",
+   "ngay": "2026-12-18",
+   "nguon": "vnexpress.net"
+  },
+  {
+   "tieuDe": "Mỹ thành 'mỏ vàng' ngành ôtô vì cấm xe Trung Quốc",
+   "link": "https://vnexpress.net/my-thanh-mo-vang-nganh-oto-vi-cam-xe-trung-quoc-5157552.html",
+   "ngay": "2026-12-18",
+   "nguon": "vnexpress.net"
+  },
+  {
+   "tieuDe": "Vì sao nhiều xe con 'nộp mạng' khi vượt xe tải?",
+   "link": "https://vnexpress.net/vi-sao-nhieu-xe-con-nop-mang-khi-vuot-xe-tai-5157611.html",
+   "ngay": "2026-12-18",
+   "nguon": "vnexpress.net"
+  },
+  {
+   "tieuDe": "DFSK E5 Plus - CUV cỡ C sạc ngoài gia nhập thị trường Việt",
+   "link": "https://vnexpress.net/dfsk-e5-plus-cuv-co-c-sac-ngoai-gia-nhap-thi-truong-viet-5157567.html",
+   "ngay": "2026-12-18",
+   "nguon": "vnexpress.net"
+  },
+  {
+   "tieuDe": "Hai xe bán tải 'nhắm mắt' lao vào nhau giữa ngã tư",
+   "link": "https://vnexpress.net/hai-xe-ban-tai-nham-mat-lao-vao-nhau-giua-nga-tu-5157056.html",
+   "ngay": "2026-12-18",
+   "nguon": "vnexpress.net"
+  },
+  {
+   "tieuDe": "Nhu cầu MPV cỡ nhỏ sụt giảm mạnh tại Việt Nam",
+   "link": "https://vnexpress.net/nhu-cau-mpv-co-nho-sut-giam-manh-tai-viet-nam-5157504.html",
+   "ngay": "2026-12-18",
+   "nguon": "vnexpress.net"
+  },
+  {
+   "tieuDe": "Ôtô điện ở Nhật Bản bị đánh thêm thuế trọng lượng",
+   "link": "https://vnexpress.net/oto-dien-o-nhat-ban-bi-danh-them-thue-trong-luong-5157421.html",
+   "ngay": "2026-12-18",
+   "nguon": "vnexpress.net"
+  },
+  {
+   "tieuDe": "VinFast VF 8 chiếm hơn 64% thị phần xe gầm cao cỡ D tháng 11",
+   "link": "https://vnexpress.net/vinfast-vf-8-chiem-hon-64-thi-phan-xe-gam-cao-co-d-thang-11-5157230.html",
+   "ngay": "2026-12-18",
+   "nguon": "vnexpress.net"
+  },
+  {
+   "tieuDe": "Omoda &amp; Jaecoo mang xe điện đến EV-Fest 2026",
+   "link": "https://vnexpress.net/omoda-jaecoo-mang-xe-dien-den-ev-fest-2026-5157772.html",
+   "ngay": "2026-12-18",
+   "nguon": "vnexpress.net"
+  },
+  {
+   "tieuDe": "Motul đồng hành đoàn caravan Việt Nam tại Subiefest 2026",
+   "link": "https://vnexpress.net/motul-dong-hanh-doan-caravan-viet-nam-tai-subiefest-2026-5157763.html",
+   "ngay": "2026-12-18",
+   "nguon": "vnexpress.net"
+  },
+  {
+   "tieuDe": "Hành trình khám phá Tây Bắc trên những mẫu xe Yamaha",
+   "link": "https://vnexpress.net/hanh-trinh-kham-pha-tay-bac-tren-nhung-mau-xe-yamaha-5157671.html",
+   "ngay": "2026-12-18",
+   "nguon": "vnexpress.net"
+  },
+  {
+   "tieuDe": "Lý do khu trưng bày Wuling hút khách tại VnMS 2026",
+   "link": "https://vnexpress.net/ly-do-khu-trung-bay-wuling-hut-khach-tai-vnms-2026-5155937.html",
+   "ngay": "2026-12-18",
+   "nguon": "vnexpress.net"
+  },
+  {
+   "tieuDe": "Điểm nhấn trên bộ đôi xe 7 chỗ Wuling Grango và Darion",
+   "link": "https://vnexpress.net/diem-nhan-tren-bo-doi-xe-7-cho-wuling-grango-va-darion-5155938.html",
+   "ngay": "2026-12-18",
+   "nguon": "vnexpress.net"
+  },
+  {
+   "tieuDe": "Lợi thế chở hàng nội đô của VinFast EC Van",
+   "link": "https://vnexpress.net/loi-the-cho-hang-noi-do-cua-vinfast-ec-van-5157200.html",
+   "ngay": "2026-12-18",
+   "nguon": "vnexpress.net"
+  },
+  {
+   "tieuDe": "VinFast VF 2 - lợi thế xe nhỏ khi di chuyển trong đô thị",
+   "link": "https://vnexpress.net/vinfast-vf-2-loi-the-xe-nho-khi-di-chuyen-trong-do-thi-5157199.html",
+   "ngay": "2026-12-18",
+   "nguon": "vnexpress.net"
+  },
+  {
+   "tieuDe": "Porsche Cayenne cũ được thanh lý với giá chỉ từ 400 triệu đồng",
+   "link": "https://tuoitre.vn/porsche-cayenne-cu-duoc-thanh-ly-voi-gia-chi-tu-400-trieu-dong-100261218145740891.htm",
+   "ngay": "2026-12-18",
+   "nguon": "tuoitre.vn"
+  },
+  {
+   "tieuDe": "100% xe buýt đô thị tại Đà Nẵng đã được thay thế bằng xe buýt điện",
+   "link": "https://tuoitre.vn/100-xe-buyt-do-thi-tai-da-nang-da-duoc-thay-the-bang-xe-buyt-dien-100261218170822166.htm",
+   "ngay": "2026-12-18",
+   "nguon": "tuoitre.vn"
+  },
+  {
+   "tieuDe": "Ở xứ sở siêu xe, Nissan Patrol không chỉ để đi phố",
+   "link": "https://tuoitre.vn/o-xu-so-sieu-xe-nissan-patrol-khong-chi-de-di-pho-100261218144405848.htm",
+   "ngay": "2026-12-18",
+   "nguon": "tuoitre.vn"
+  },
+  {
+   "tieuDe": "Tin tức giá xe: Jaecoo J5 bản điện có giá từ 609 triệu đồng kèm điều kiện",
+   "link": "https://tuoitre.vn/tin-tuc-gia-xe-jaecoo-j5-ban-dien-co-gia-tu-609-trieu-dong-kem-dieu-kien-100261218115112875.htm",
+   "ngay": "2026-12-18",
+   "nguon": "tuoitre.vn"
+  },
+  {
+   "tieuDe": "Vừa nằm vừa lái xe máy điện, nam sinh đối diện nguy cơ bị tịch thu xe",
+   "link": "https://tuoitre.vn/vua-nam-vua-lai-xe-may-dien-nam-sinh-doi-dien-nguy-co-bi-tich-thu-xe-100261218024138961.htm",
+   "ngay": "2026-12-18",
+   "nguon": "tuoitre.vn"
+  },
+  {
+   "tieuDe": "Giảm phạt tiền với lỗi giao thông vô ý: Làm sao phân biệt vô ý hay cố ý?",
+   "link": "https://tuoitre.vn/giam-phat-tien-voi-loi-giao-thong-vo-y-lam-sao-phan-biet-vo-y-hay-co-y-10026121813005732.htm",
+   "ngay": "2026-12-18",
+   "nguon": "tuoitre.vn"
+  },
+  {
+   "tieuDe": "Đỗ ô tô ngay ngã ba, khóa cửa để con bên trong rồi rời đi, nữ tài xế bị phạt 900.000 đồng",
+   "link": "https://tuoitre.vn/do-o-to-ngay-nga-ba-khoa-cua-de-con-ben-trong-roi-roi-di-nu-tai-xe-bi-phat-900000-dong-100261218023225906.htm",
+   "ngay": "2026-12-18",
+   "nguon": "tuoitre.vn"
+  },
+  {
+   "tieuDe": "Xe tai nạn bỗng trở thành 'địa danh lịch sử' trên Google Maps, còn được đánh giá gần 5 sao",
+   "link": "https://tuoitre.vn/xe-tai-nan-bong-tro-thanh-dia-danh-lich-su-tren-google-maps-con-duoc-danh-gia-gan-5-sao-100261218085707919.htm",
+   "ngay": "2026-12-18",
+   "nguon": "tuoitre.vn"
+  },
+  {
+   "tieuDe": "Mazda CX-5, Mitsubishi Outlander bán xe tiền tỉ, khách Việt phải cân nhắc",
+   "link": "https://tuoitre.vn/mazda-cx-5-mitsubishi-outlander-ban-xe-tien-ti-khach-viet-phai-can-nhac-100261217172310242.htm",
+   "ngay": "2026-12-18",
+   "nguon": "tuoitre.vn"
+  },
+  {
+   "tieuDe": "Cho mượn &ocirc; t&ocirc; sử dụng rồi bị phạt nguội: Chủ xe khai b&aacute;o thế n&agrave;o?",
+   "link": "https://thanhnien.vn/cho-muon-o-to-su-dung-roi-bi-phat-nguoi-chu-xe-khai-bao-the-nao-185261218132358692.htm",
+   "ngay": "2026-12-18",
+   "nguon": "thanhnien.vn"
+  },
+  {
+   "tieuDe": "Vi phạm biển b&aacute;o, vạch kẻ trong khu đ&ocirc; thị, chung cư c&oacute; bị CSGT xử phạt?",
+   "link": "https://thanhnien.vn/vi-pham-bien-bao-vach-ke-trong-khu-do-thi-chung-cu-co-bi-csgt-xu-phat-185261218131701858.htm",
+   "ngay": "2026-12-18",
+   "nguon": "thanhnien.vn"
+  },
+  {
+   "tieuDe": "Xe b&aacute;n tải tạt đầu &ocirc; t&ocirc;, vượt đ&egrave;n đỏ: T&agrave;i xế bị phạt 24 triệu",
+   "link": "https://thanhnien.vn/xe-ban-tai-tat-dau-o-to-vuot-den-do-tai-xe-bi-phat-24-trieu-18526121811272498.htm",
+   "ngay": "2026-12-18",
+   "nguon": "thanhnien.vn"
+  },
+  {
+   "tieuDe": "BYD tung đ&ograve;n ph&aacute;p l&yacute;, th&aacute;ch thức quyền thiết kế Land Rover Defender",
+   "link": "https://thanhnien.vn/byd-tung-don-phap-ly-thach-thuc-quyen-thiet-ke-land-rover-defender-185261218112840808.htm",
+   "ngay": "2026-12-18",
+   "nguon": "thanhnien.vn"
+  },
+  {
+   "tieuDe": "Sedan hạng C: Doanh số giảm Mazda3 vẫn b&aacute;n gấp 4 lần Honda Civic, Hyundai Elantra",
+   "link": "https://thanhnien.vn/sedan-hang-c-doanh-so-giam-mazda3-van-ban-gap-4-lan-honda-civic-hyundai-elantra-185261215140615278.htm",
+   "ngay": "2026-12-18",
+   "nguon": "thanhnien.vn"
+  },
+  {
+   "tieuDe": "Giải m&atilde; n&uacute;t SEL, SET tr&ecirc;n bảng đồng hồ xe m&aacute;y, xe tay ga",
+   "link": "https://thanhnien.vn/giai-ma-nut-sel-set-tren-bang-dong-ho-xe-may-xe-tay-ga-185261217171451827.htm",
+   "ngay": "2026-12-18",
+   "nguon": "thanhnien.vn"
+  },
+  {
+   "tieuDe": "MINI Cooper S dùng 8 năm, giá xe cũ còn gần một nửa so với xe mới",
+   "link": "https://dantri.com.vn/o-to-xe-may/mini-cooper-s-dung-8-nam-gia-xe-cu-con-gan-mot-nua-so-voi-xe-moi-20261218140021867.htm",
+   "ngay": "2026-12-18",
+   "nguon": "dantri.com.vn"
+  },
+  {
+   "tieuDe": "Ducati Monster và Hypermotard mới chốt giá từ 429 triệu đồng tại Việt Nam",
+   "link": "https://dantri.com.vn/o-to-xe-may/ducati-monster-va-hypermotard-moi-chot-gia-tu-429-trieu-dong-tai-viet-nam-20261216074816904.htm",
+   "ngay": "2026-12-18",
+   "nguon": "dantri.com.vn"
+  },
+  {
+   "tieuDe": "Kinh nghiệm lái xe trong điều kiện băng tuyết, tài xế cần nhớ nằm lòng",
+   "link": "https://dantri.com.vn/o-to-xe-may/kinh-nghiem-lai-xe-trong-dieu-kien-bang-tuyet-tai-xe-can-nho-nam-long-20261218123337421.htm",
+   "ngay": "2026-12-18",
+   "nguon": "dantri.com.vn"
+  },
+  {
+   "tieuDe": "Tay đua 67 tuổi cầm lái chiếc Mitsubishi Pajero mới tại giải đua địa hình",
+   "link": "https://dantri.com.vn/o-to-xe-may/tay-dua-67-tuoi-cam-lai-chiec-mitsubishi-pajero-moi-tai-giai-dua-dia-hinh-20261218130548164.htm",
+   "ngay": "2026-12-18",
+   "nguon": "dantri.com.vn"
+  },
+  {
+   "tieuDe": "Indonesia muốn học công thức phát triển ngành công nghiệp ô tô của Việt Nam",
+   "link": "https://dantri.com.vn/o-to-xe-may/indonesia-muon-hoc-cong-thuc-phat-trien-nganh-cong-nghiep-o-to-cua-viet-nam-20261218103936562.htm",
+   "ngay": "2026-12-18",
+   "nguon": "dantri.com.vn"
+  },
+  {
+   "tieuDe": "Nhỏ gọn, dễ điều khiển, đậm cá tính - VinFast VF 3 giúp người trẻ tự tin mua ô tô đầu đời",
+   "link": "https://dantri.com.vn/o-to-xe-may/nho-gon-de-dieu-khien-dam-ca-tinh-vinfast-vf-3-giup-nguoi-tre-tu-tin-mua-o-to-dau-doi-20261218160205258.htm",
+   "ngay": "2026-12-18",
+   "nguon": "dantri.com.vn"
+  },
+  {
+   "tieuDe": "Li Auto lựa chọn công nghệ REEV để tiếp cận thị trường Việt, đâu là sự khác biệt?",
+   "link": "https://dantri.com.vn/o-to-xe-may/li-auto-lua-chon-cong-nghe-reev-de-tiep-can-thi-truong-viet-dau-la-su-khac-biet-20261218085045652.htm",
+   "ngay": "2026-12-18",
+   "nguon": "dantri.com.vn"
+  },
+  {
+   "tieuDe": "Mazda khởi động chuỗi lái thử và trải nghiệm CX-5 thế hệ mới trên toàn quốc tháng 12",
+   "link": "https://dantri.com.vn/o-to-xe-may/mazda-khoi-dong-chuoi-lai-thu-va-trai-nghiem-cx-5-the-he-moi-tren-toan-quoc-thang-12-20261217191557800.htm",
+   "ngay": "2026-12-18",
+   "nguon": "dantri.com.vn"
+  },
+  {
+   "tieuDe": "Người Việt ngày càng thích xe SUV cỡ B, phân khúc sedan cỡ C đang bị 'bóp nghẹt'",
+   "link": "https://vietnamnet.vn/nguoi-viet-ngay-cang-thich-xe-suv-co-b-2585601.html",
+   "ngay": "2026-12-18",
+   "nguon": "vietnamnet.vn"
+  },
+  {
+   "tieuDe": "Ô tô lao vào đám đông trước quán trà, tài xế khai đạp nhầm chân ga",
+   "link": "https://vietnamnet.vn/o-to-lao-vao-dam-dong-tai-xe-khai-dap-nham-chan-ga-2586451.html",
+   "ngay": "2026-12-18",
+   "nguon": "vietnamnet.vn"
+  },
+  {
+   "tieuDe": "Mua xe Toyota cũ qua mạng, khách phát hiện xe từng tai nạn và bị tua công tơ mét",
+   "link": "https://vietnamnet.vn/mua-xe-toyota-cu-khach-phat-hien-xe-tung-tai-nan-va-bi-tua-km-2586428.html",
+   "ngay": "2026-12-18",
+   "nguon": "vietnamnet.vn"
+  },
+  {
+   "tieuDe": "Ô tô điện BYD Seal 06 bốc khói rồi cháy khi đang sạc siêu nhanh",
+   "link": "https://vietnamnet.vn/o-to-dien-byd-boc-khoi-roi-chay-khi-dang-sac-sieu-nhanh-2586415.html",
+   "ngay": "2026-12-18",
+   "nguon": "vietnamnet.vn"
+  },
+  {
+   "tieuDe": "SUV cỡ C Nhật Bản đồng loạt tăng giá hàng trăm triệu, liệu có đi ngược xu hướng?",
+   "link": "https://vietnamnet.vn/suv-co-c-nhat-ban-dong-loat-tang-gia-hang-tram-trieu-2586381.html",
+   "ngay": "2026-12-18",
+   "nguon": "vietnamnet.vn"
+  },
+  {
+   "tieuDe": "Cuộc đua 'nước rút' doanh số các thương hiệu ôtô tại Việt Nam",
+   "link": "https://vnexpress.net/cuoc-dua-nuoc-rut-doanh-so-cac-thuong-hieu-oto-tai-viet-nam-5157136.html",
+   "ngay": "2026-12-17",
+   "nguon": "vnexpress.net"
+  },
+  {
+   "tieuDe": "Dừng giữa đường ray, ôtô bị tàu hỏa đâm bay",
+   "link": "https://vnexpress.net/dung-giua-duong-ray-oto-bi-tau-hoa-dam-bay-5157244.html",
+   "ngay": "2026-12-17",
+   "nguon": "vnexpress.net"
+  },
+  {
+   "tieuDe": "'Bóng ma' túi khí Takata tiếp tục đeo bám ngành ôtô",
+   "link": "https://vnexpress.net/bong-ma-tui-khi-takata-tiep-tuc-deo-bam-nganh-oto-5157032.html",
+   "ngay": "2026-12-17",
+   "nguon": "vnexpress.net"
+  },
+  {
+   "tieuDe": "Hyundai Santa Fe 2027: Hệ thống hybrid mới, công nghệ an toàn mới",
+   "link": "https://vnexpress.net/hyundai-santa-fe-2027-he-thong-hybrid-moi-cong-nghe-an-toan-moi-5156973.html",
+   "ngay": "2026-12-17",
+   "nguon": "vnexpress.net"
+  },
+  {
+   "tieuDe": "Cục CSGT: 'Chưa thể rút ngắn thời gian nộp phạt nguội'",
+   "link": "https://vnexpress.net/cuc-csgt-chua-the-rut-ngan-thoi-gian-nop-phat-nguoi-5157049.html",
+   "ngay": "2026-12-17",
+   "nguon": "vnexpress.net"
+  },
+  {
+   "tieuDe": "Sedan cỡ C lao dốc doanh số",
+   "link": "https://vnexpress.net/sedan-co-c-lao-doc-doanh-so-5156779.html",
+   "ngay": "2026-12-17",
+   "nguon": "vnexpress.net"
+  },
+  {
+   "tieuDe": "Hãng Mỹ từ bỏ cuộc chơi sau khi 'đốt' 4 tỷ USD vào xe điện",
+   "link": "https://vnexpress.net/hang-my-tu-bo-cuoc-choi-sau-khi-dot-4-ty-usd-vao-xe-dien-5157002.html",
+   "ngay": "2026-12-17",
+   "nguon": "vnexpress.net"
+  },
+  {
+   "tieuDe": "Honda ra mắt Rebel 1100 bản mới, giá gần 420 triệu đồng",
+   "link": "https://vnexpress.net/honda-ra-mat-rebel-1100-ban-moi-gia-gan-420-trieu-dong-5156357.html",
+   "ngay": "2026-12-17",
+   "nguon": "vnexpress.net"
+  },
+  {
+   "tieuDe": "Xe tải lách qua khe hẹp, lao lên dải phân cách trên cao tốc",
+   "link": "https://vnexpress.net/xe-tai-lach-qua-khe-hep-lao-len-dai-phan-cach-tren-cao-toc-5157021.html",
+   "ngay": "2026-12-17",
+   "nguon": "vnexpress.net"
+  },
+  {
+   "tieuDe": "Nissan Skyline - chiếc xe ngốn tiền không dành để kiếm tiền",
+   "link": "https://vnexpress.net/nissan-skyline-chiec-xe-ngon-tien-khong-danh-de-kiem-tien-5156590.html",
+   "ngay": "2026-12-17",
+   "nguon": "vnexpress.net"
+  },
+  {
+   "tieuDe": "Lý do Hyundai Tucson Hybrid thắng giải 'Xe gầm cao cỡ C 2026'",
+   "link": "https://vnexpress.net/ly-do-hyundai-tucson-hybrid-thang-giai-xe-gam-cao-co-c-2026-5155940.html",
+   "ngay": "2026-12-17",
+   "nguon": "vnexpress.net"
+  },
+  {
+   "tieuDe": "Vietmap S770 - camera hành trình 3 kênh hỗ trợ tài xế",
+   "link": "https://vnexpress.net/vietmap-s770-camera-hanh-trinh-3-kenh-ho-tro-tai-xe-5155838.html",
+   "ngay": "2026-12-17",
+   "nguon": "vnexpress.net"
+  },
+  {
+   "tieuDe": "Đổi pin nhanh - yếu tố hút khách của VinFast Viper",
+   "link": "https://vnexpress.net/doi-pin-nhanh-yeu-to-hut-khach-cua-vinfast-viper-5157028.html",
+   "ngay": "2026-12-17",
+   "nguon": "vnexpress.net"
+  },
+  {
+   "tieuDe": "Xe điện BYD bốc cháy khi cắm sạc siêu nhanh",
+   "link": "https://tuoitre.vn/xe-dien-byd-boc-chay-khi-cam-sac-sieu-nhanh-100261217143129444.htm",
+   "ngay": "2026-12-17",
+   "nguon": "tuoitre.vn"
+  },
+  {
+   "tieuDe": "Việt Nam sắp biến tàu cũ thành đầu máy xe lửa chạy bằng nhiên liệu không tốn dầu",
+   "link": "https://tuoitre.vn/viet-nam-sap-bien-tau-cu-thanh-dau-may-xe-lua-chay-bang-nhien-lieu-khong-ton-dau-100261217102453405.htm",
+   "ngay": "2026-12-17",
+   "nguon": "tuoitre.vn"
+  },
+  {
+   "tieuDe": "Hãng xe đầu tư nhà máy hơn 8.000 tỉ đồng tại Việt Nam còn muốn làm gì ngoài lắp ráp?",
+   "link": "https://tuoitre.vn/hang-xe-dau-tu-nha-may-hon-8000-ti-dong-tai-viet-nam-con-muon-lam-gi-ngoai-lap-rap-100261217144916761.htm",
+   "ngay": "2026-12-17",
+   "nguon": "tuoitre.vn"
+  },
+  {
+   "tieuDe": "Cảnh sát giao thông Thanh Hóa chuyển địa điểm giải quyết vi phạm giao thông để gần dân hơn",
+   "link": "https://tuoitre.vn/canh-sat-giao-thong-thanh-hoa-chuyen-dia-diem-giai-quyet-vi-pham-giao-thong-de-gan-dan-hon-100261217164018037.htm",
+   "ngay": "2026-12-17",
+   "nguon": "tuoitre.vn"
+  },
+  {
+   "tieuDe": "Cảnh cáo thay vì phạt tiền lỗi giao thông vô ý: Người dân và chuyên gia đồng tình",
+   "link": "https://tuoitre.vn/canh-cao-thay-vi-phat-tien-loi-giao-thong-vo-y-nguoi-dan-va-chuyen-gia-dong-tinh-100261217162634239.htm",
+   "ngay": "2026-12-17",
+   "nguon": "tuoitre.vn"
+  },
+  {
+   "tieuDe": "Cao tốc về miền Tây: Tài xế ngán ngẩm vì chạy tốc độ thấp",
+   "link": "https://tuoitre.vn/cao-toc-ve-mien-tay-tai-xe-ngan-ngam-vi-chay-toc-do-thap-100261217154930989.htm",
+   "ngay": "2026-12-17",
+   "nguon": "tuoitre.vn"
+  },
+  {
+   "tieuDe": "BYD kiện ngược Land Rover sau khi bị cấm bán xe tạm thời",
+   "link": "https://tuoitre.vn/byd-kien-nguoc-land-rover-sau-khi-bi-cam-ban-xe-tam-thoi-100261217150009787.htm",
+   "ngay": "2026-12-17",
+   "nguon": "tuoitre.vn"
+  },
+  {
+   "tieuDe": "Thượng viện Mỹ thông qua dự luật cấm ô tô Trung Quốc đến năm 2042",
+   "link": "https://tuoitre.vn/thuong-vien-my-thong-qua-du-luat-cam-o-to-trung-quoc-den-nam-2042-100261217141413817.htm",
+   "ngay": "2026-12-17",
+   "nguon": "tuoitre.vn"
+  },
+  {
+   "tieuDe": "Đề xuất cao tốc 2 làn xe được chạy tối đa 90km/h thay vì 80km/h như hiện nay",
+   "link": "https://tuoitre.vn/de-xuat-cao-toc-2-lan-xe-duoc-chay-toi-da-90-km-h-thay-vi-80-km-h-nhu-hien-nay-100261217134147457.htm",
+   "ngay": "2026-12-17",
+   "nguon": "tuoitre.vn"
+  },
+  {
+   "tieuDe": "Loạt ô tô từng có thời hoàng kim tại Việt Nam dừng bán trong năm 2026",
+   "link": "https://tuoitre.vn/loat-o-to-tung-co-thoi-hoang-kim-tai-viet-nam-dung-ban-trong-nam-2026-100261217085255887.htm",
+   "ngay": "2026-12-17",
+   "nguon": "tuoitre.vn"
+  },
+  {
+   "tieuDe": "Vì sao giá vé xe khách chậm giảm theo giá xăng dầu?",
+   "link": "https://tuoitre.vn/vi-sao-gia-ve-xe-khach-cham-giam-theo-gia-xang-dau-100261217110849328.htm",
+   "ngay": "2026-12-17",
+   "nguon": "tuoitre.vn"
+  }
+ ],
+ "theoNhom": {
+  "xe-dien": [
+   "xe máy điện feliz 2027",
+   "evo200 giá hiện tại",
+   "đổi xe xăng sang xe điện vinfast 2026",
+   "xe máy điện học sinh giá rẻ",
+   "ô tô điện vinfast giá rẻ nhất",
+   "xe máy điện vespa",
+   "xe máy điện học sinh giá bao nhiêu",
+   "honda icon e giá mua pin",
+   "xe máy điện nào học sinh được đi",
+   "yamaha neo giá",
+   "trẻ em đi xe máy điện bị phạt bao nhiêu",
+   "giá thuê pin xe máy điện vinfast 2026",
+   "xe máy điện vinfast evo grand",
+   "xe máy điện vinfast có nên mua",
+   "xe ô tô điện vinfast cho nữ",
+   "thuê pin xe máy vinfast giá bao nhiêu",
+   "xe máy điện cho học sinh giá bao nhiêu",
+   "xe điện yamaha neo giá bao nhiêu",
+   "ắc quy xe máy điện giá bao nhiêu",
+   "honda icon e chở được bao nhiêu kg",
+   "xe máy điện vinfast evo",
+   "xe máy điện vinfast có nên sạc qua đêm không",
+   "xe máy điện vinfast cho học sinh giá bao nhiêu",
+   "yamaha neo's giảm giá",
+   "ô tô điện vinfast vf3 giá bao nhiêu"
+  ],
+  "luat-giay-to": [
+   "mua xe máy cũ có nên sang tên không",
+   "camera phạt nguội giá bao nhiêu",
+   "sang tên xe máy bao nhiêu",
+   "đăng ký xe máy online 2026",
+   "camera phạt nguội 2026",
+   "định danh biển số xe máy bao nhiêu tiền",
+   "biển số xe máy 5 số có từ khi nào",
+   "trừ điểm bằng lái tính như thế nào",
+   "sang tên xe máy cũ giá bao nhiêu",
+   "thi bằng lái b 2026",
+   "đăng kiểm ô tô giá bao nhiêu",
+   "trẻ em đi xe máy phạt bao nhiêu",
+   "thi bằng lái b bao nhiêu câu",
+   "phạt nguội xe máy giá",
+   "giá thi bằng lái b 2026",
+   "camera ai phạt nguội giá bao nhiêu",
+   "sang tên xe máy cũ 2026",
+   "mức phạt xe máy 2026",
+   "xe chưa có biển số có nên cúng không",
+   "phạt xe máy không bảo hiểm",
+   "phạt nguội xe máy như thế nào",
+   "phạt nguội xe máy bao nhiêu tiền",
+   "phạt xe máy 2026",
+   "mức phạt bất hợp pháp tại đài loan mới nhất",
+   "mức phạt nào áp dụng cho đối tác tài xế"
+  ],
+  "xang-chi-phi": [
+   "xe máy nào hao xăng nhất",
+   "air blade 2026 bình xăng bao nhiêu lít",
+   "honda vision 2026 phiên bản thể thao",
+   "xe tay ga có nên đổ xăng e5",
+   "xe số hay xe ga tiết kiệm xăng hơn",
+   "xe côn tay nào tiết kiệm xăng nhất",
+   "xe máy hao xăng là do đâu",
+   "xăng e10 từ đâu",
+   "xăng e10 khi nào áp dụng",
+   "xăng e10 bao nhiêu tiền một lít",
+   "xăng e10 có nên đổ đầy bình không",
+   "xăng e10 2026",
+   "xăng e10 hay e5",
+   "xăng e10 giá hiện tại",
+   "giá xăng hom nay",
+   "giá xăng nào giảm",
+   "giá xăng bao nhiêu tiền 1 l",
+   "giá xăng dầu có nên nữa không",
+   "giá xăng 2026",
+   "giá xăng hay dầu đắt hơn",
+   "giá xăng giá",
+   "xe máy nào chạy được xăng e10",
+   "xe tay ga nào tiết kiệm xăng nhất hiện nay",
+   "xe số nào ít hao xăng nhất",
+   "xe số hay xe ga tốn xăng hơn"
+  ],
+  "sua-chua-bao-duong": [
+   "xe máy bị ngập nước có nên nổ máy không",
+   "xe máy hay chết bugi",
+   "giá bảo dưỡng xe máy honda tại head 2026",
+   "phanh abs và cbs cái nào đắt hơn",
+   "dầu phanh bao nhiêu tiền",
+   "dầu phanh oto giá bao nhiêu",
+   "giá lốp xe máy suzuki hayate",
+   "phanh abs hay cbs an toàn hơn",
+   "phanh abs vision giá bao nhiêu",
+   "bộ phanh abs giá bao nhiêu",
+   "xe máy hay bị chết máy",
+   "xe tay ga bao nhiêu cây số thay nhớt",
+   "thay nhớt xe 50cc",
+   "thay nhớt xe khi nào",
+   "thay nhớt xe bao nhiêu km",
+   "có nên tự thay nhớt xe máy",
+   "thay nhớt xe vision 2026",
+   "thay nhớt xe hayate",
+   "thay nhớt xe giá bao nhiêu",
+   "bảo dưỡng xe máy tphcm",
+   "bảo dưỡng xe máy như nào",
+   "bảo dưỡng xe máy bao nhiêu km",
+   "có nên bảo dưỡng xe máy",
+   "nên bảo dưỡng xe máy trong hãng hay ở ngoài",
+   "bảo dưỡng xe máy giá bao nhiêu"
+  ],
+  "an-toan-di-lai": [
+   "mũ bảo hiểm xe máy cho nữ",
+   "mũ bảo hiểm bé 2 tuổi",
+   "mũ bảo hiểm bao nhiêu tiền",
+   "mũ bảo hiểm giá bao nhiêu",
+   "đội mũ bảo hiểm có nên xịt gôm không",
+   "mũ bảo hiểm 2026",
+   "mũ bảo hiểm cho nữ đẹp",
+   "mũ bảo hiểm brabus hay brabus",
+   "mũ bảo hiểm giá rẻ hà nội",
+   "trẻ em đi xe máy ngồi trước",
+   "đi phượt bằng xe máy cần chuẩn bị những gì",
+   "có nên đi phượt đà lạt bằng xe máy",
+   "thuê xe máy đi tết",
+   "xe tay ga có nên đi phượt"
+  ],
+  "o-to": [
+   "giá xe ô tô vios mới nhất",
+   "giá xe ô tô nào rẻ nhất",
+   "giá xe ô tô bao nhiêu tiền",
+   "xe ô tô nhập khẩu giá rẻ có nên mua",
+   "giá xe ô tô 2026",
+   "giá xe ô tô cho nữ",
+   "giá xe ô tô tăng hay giảm",
+   "giá xe ô tô giá rẻ"
+  ],
+  "mua-ban-gia-xe": [
+   "giá xe máy cho nữ",
+   "yamaha janus giá bao nhiêu",
+   "nvx v3 khi nào ra mắt",
+   "xe máy cũ giá rẻ gần đây",
+   "air blade giá bao nhiêu tiền",
+   "kiểm định khí thải xe máy bao nhiêu tiền",
+   "winner x giá mới",
+   "vario 160 giá bnh",
+   "nvx 2026 khi nào ra mắt",
+   "mua xe máy có nên xem ngày không",
+   "honda vision 2026 trả góp",
+   "honda vision giá bán",
+   "honda sh 2026 khi nào ra mắt",
+   "winner x 2026 khi nào ra mắt",
+   "mua xe máy cũ hay mới",
+   "mua xe máy có nên cúng không",
+   "future 125 giá nhiêu",
+   "mua xe máy cũ có nên cúng không",
+   "bảo hiểm xe máy giá bao nhiêu",
+   "winner x giá cũ",
+   "yamaha janus 2026 khi nào ra mắt",
+   "giá xe máy hayate mới",
+   "honda lead giá bao nhiêu tiền",
+   "mua xe máy có nên chọn màu hợp mệnh không",
+   "xe máy giá bao nhiêu tiền"
+  ],
+  "khac": [
+   "vario 160 bao nhiêu kg",
+   "bảo hiểm xe máy bao nhiêu năm",
+   "honda lead bao nhiêu kg",
+   "yamaha grande bao nhiêu kg",
+   "wave alpha bao nhiêu ký",
+   "future 125 bao nhiêu hp",
+   "kiểm định khí thải xe máy như thế nào",
+   "xe máy cho nữ",
+   "vario 160 bao nhiêu",
+   "honda vision 2026 nâu xám",
+   "honda lead bao nhiêu",
+   "future 125 bao nhiêu kg",
+   "xe máy cho nữ cao 1m40",
+   "honda lead ra đời năm nào",
+   "kiểm định khí thải xe máy 2026",
+   "xe máy cho nữ cao 1m60",
+   "xe máy cho nữ cao 1m50",
+   "xe máy cho nữ chạy",
+   "xe máy nào mắc nhất",
+   "xe máy bao nhiêu",
+   "xe máy có nên dán nilon không",
+   "xe máy 2026 đẹp",
+   "xe tay ga",
+   "xe tay ga nào rẻ",
+   "xe tay ga cho nữ thấp"
+  ]
+ },
  "goiY": [
   {
    "q": "mua xe máy cũ có nên sang tên không",
-   "diem": 25
+   "diem": 25,
+   "nhom": "luat-giay-to"
   },
   {
-   "q": "xe máy điện vespa",
-   "diem": 20
+   "q": "xe máy bị ngập nước có nên nổ máy không",
+   "diem": 24,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "camera phạt nguội giá bao nhiêu",
+   "diem": 23,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "xe máy điện feliz 2027",
+   "diem": 20,
+   "nhom": "xe-dien"
   },
   {
    "q": "vario 160 bao nhiêu kg",
-   "diem": 20
+   "diem": 20,
+   "nhom": "khac"
   },
   {
    "q": "sang tên xe máy bao nhiêu",
-   "diem": 20
+   "diem": 20,
+   "nhom": "luat-giay-to"
   },
   {
    "q": "bảo hiểm xe máy bao nhiêu năm",
-   "diem": 20
+   "diem": 20,
+   "nhom": "khac"
+  },
+  {
+   "q": "evo200 giá hiện tại",
+   "diem": 20,
+   "nhom": "xe-dien"
   },
   {
    "q": "xe máy nào hao xăng nhất",
-   "diem": 19
+   "diem": 19,
+   "nhom": "xang-chi-phi"
   },
   {
    "q": "giá xe máy cho nữ",
-   "diem": 19
+   "diem": 19,
+   "nhom": "mua-ban-gia-xe"
   },
   {
    "q": "honda lead bao nhiêu kg",
-   "diem": 19
+   "diem": 19,
+   "nhom": "khac"
   },
   {
    "q": "yamaha grande bao nhiêu kg",
-   "diem": 19
+   "diem": 19,
+   "nhom": "khac"
   },
   {
    "q": "wave alpha bao nhiêu ký",
-   "diem": 19
+   "diem": 19,
+   "nhom": "khac"
   },
   {
    "q": "future 125 bao nhiêu hp",
-   "diem": 19
+   "diem": 19,
+   "nhom": "khac"
   },
   {
    "q": "kiểm định khí thải xe máy như thế nào",
-   "diem": 19
+   "diem": 19,
+   "nhom": "khac"
+  },
+  {
+   "q": "đổi xe xăng sang xe điện vinfast 2026",
+   "diem": 19,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "xe máy điện học sinh giá rẻ",
+   "diem": 19,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "ô tô điện vinfast giá rẻ nhất",
+   "diem": 19,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "xe máy điện vespa",
+   "diem": 18,
+   "nhom": "xe-dien"
   },
   {
    "q": "xe máy cho nữ",
-   "diem": 18
+   "diem": 18,
+   "nhom": "khac"
   },
   {
    "q": "yamaha janus giá bao nhiêu",
-   "diem": 18
+   "diem": 18,
+   "nhom": "mua-ban-gia-xe"
   },
   {
    "q": "vario 160 bao nhiêu",
-   "diem": 18
-  },
-  {
-   "q": "honda vision 2026 nâu xám",
-   "diem": 17
-  },
-  {
-   "q": "honda lead bao nhiêu",
-   "diem": 17
-  },
-  {
-   "q": "nvx v3 khi nào ra mắt",
-   "diem": 17
-  },
-  {
-   "q": "xe máy cũ giá rẻ gần đây",
-   "diem": 17
-  },
-  {
-   "q": "biển số xe máy 5 số có từ khi nào",
-   "diem": 17
-  },
-  {
-   "q": "air blade giá bao nhiêu tiền",
-   "diem": 16
-  },
-  {
-   "q": "future 125 bao nhiêu kg",
-   "diem": 16
-  },
-  {
-   "q": "kiểm định khí thải xe máy bao nhiêu tiền",
-   "diem": 16
-  },
-  {
-   "q": "sang tên xe máy cũ giá bao nhiêu",
-   "diem": 16
-  },
-  {
-   "q": "xe máy cho nữ cao 1m40",
-   "diem": 15
-  },
-  {
-   "q": "air blade 2026 bình xăng bao nhiêu lít",
-   "diem": 15
-  },
-  {
-   "q": "honda lead ra đời năm nào",
-   "diem": 15
-  },
-  {
-   "q": "winner x giá mới",
-   "diem": 15
-  },
-  {
-   "q": "vario 160 giá bnh",
-   "diem": 15
-  },
-  {
-   "q": "nvx 2026 khi nào ra mắt",
-   "diem": 15
-  },
-  {
-   "q": "giá bảo dưỡng xe máy honda tại head 2026",
-   "diem": 15
-  },
-  {
-   "q": "mua xe máy có nên xem ngày không",
-   "diem": 14
-  },
-  {
-   "q": "xe máy điện vinfast có nên mua",
-   "diem": 14
-  },
-  {
-   "q": "honda vision 2026 phiên bản thể thao",
-   "diem": 14
-  },
-  {
-   "q": "honda vision 2026 trả góp",
-   "diem": 14
-  },
-  {
-   "q": "honda vision giá bán",
-   "diem": 14
-  },
-  {
-   "q": "honda sh 2026 khi nào ra mắt",
-   "diem": 14
-  },
-  {
-   "q": "winner x 2026 khi nào ra mắt",
-   "diem": 14
-  },
-  {
-   "q": "mua xe máy cũ hay mới",
-   "diem": 14
-  },
-  {
-   "q": "kiểm định khí thải xe máy 2026",
-   "diem": 14
-  },
-  {
-   "q": "mua xe máy có nên cúng không",
-   "diem": 13
-  },
-  {
-   "q": "future 125 giá nhiêu",
-   "diem": 13
-  },
-  {
-   "q": "mua xe máy cũ có nên cúng không",
-   "diem": 13
-  },
-  {
-   "q": "bảo hiểm xe máy giá bao nhiêu",
-   "diem": 13
-  },
-  {
-   "q": "xe máy cho nữ cao 1m60",
-   "diem": 12
-  },
-  {
-   "q": "xe máy cho nữ cao 1m50",
-   "diem": 12
-  },
-  {
-   "q": "xe máy điện vinfast có nên sạc qua đêm không",
-   "diem": 12
-  },
-  {
-   "q": "winner x giá cũ",
-   "diem": 12
-  },
-  {
-   "q": "yamaha janus 2026 khi nào ra mắt",
-   "diem": 12
-  },
-  {
-   "q": "xe máy cho nữ chạy",
-   "diem": 11
-  },
-  {
-   "q": "giá xe máy hayate mới",
-   "diem": 11
-  },
-  {
-   "q": "honda lead giá bao nhiêu tiền",
-   "diem": 11
-  },
-  {
-   "q": "sang tên xe máy cũ 2026",
-   "diem": 11
-  },
-  {
-   "q": "mức phạt xe máy 2026",
-   "diem": 11
-  },
-  {
-   "q": "xe máy nào mắc nhất",
-   "diem": 10
-  },
-  {
-   "q": "xe máy bao nhiêu",
-   "diem": 10
-  },
-  {
-   "q": "xe máy có nên dán nilon không",
-   "diem": 10
-  },
-  {
-   "q": "mua xe máy có nên chọn màu hợp mệnh không",
-   "diem": 10
-  },
-  {
-   "q": "xe máy 2026 đẹp",
-   "diem": 10
-  },
-  {
-   "q": "xe máy hay bị chết máy",
-   "diem": 10
-  },
-  {
-   "q": "xe máy giá bao nhiêu tiền",
-   "diem": 10
-  },
-  {
-   "q": "giá xe ab 125 mới nhất 2026",
-   "diem": 10
-  },
-  {
-   "q": "giá xe nào rẻ nhất",
-   "diem": 10
-  },
-  {
-   "q": "giá xe taxi bao nhiêu tiền 1km",
-   "diem": 10
-  },
-  {
-   "q": "giá xe 2026",
-   "diem": 10
-  },
-  {
-   "q": "giá xe cho nữ",
-   "diem": 10
-  },
-  {
-   "q": "giá xe hayabusa cũ",
-   "diem": 10
-  },
-  {
-   "q": "giá xe giá rẻ",
-   "diem": 10
-  },
-  {
-   "q": "giá xe máy ở đài loan",
-   "diem": 10
-  },
-  {
-   "q": "giá xe máy bao nhiêu",
-   "diem": 10
-  },
-  {
-   "q": "xe máy nhập khẩu giá rẻ có nên mua",
-   "diem": 10
-  },
-  {
-   "q": "giá xe máy 2026",
-   "diem": 10
-  },
-  {
-   "q": "giá xe máy giáp bình dương",
-   "diem": 10
-  },
-  {
-   "q": "xe tay ga",
-   "diem": 10
-  },
-  {
-   "q": "xe tay ga nào rẻ",
-   "diem": 10
-  },
-  {
-   "q": "xe tay ga bao nhiêu cây số thay nhớt",
-   "diem": 10
-  },
-  {
-   "q": "xe tay ga có nên đổ xăng e5",
-   "diem": 10
-  },
-  {
-   "q": "xe tay ga 2026 giá bao nhiêu",
-   "diem": 10
-  },
-  {
-   "q": "xe tay ga cho nữ thấp",
-   "diem": 10
-  },
-  {
-   "q": "xe tay ga hayate 125",
-   "diem": 10
-  },
-  {
-   "q": "xe tay ga giá bao nhiêu tiền",
-   "diem": 10
-  },
-  {
-   "q": "xe số tự động hạng gì",
-   "diem": 10
-  },
-  {
-   "q": "xe số nào bền nhất",
-   "diem": 10
-  },
-  {
-   "q": "xe số bao nhiêu tiền",
-   "diem": 10
-  },
-  {
-   "q": "xe chưa có biển số có nên cúng không",
-   "diem": 10
-  },
-  {
-   "q": "xe số 2026",
-   "diem": 10
-  },
-  {
-   "q": "xe số cho nữ đẹp",
-   "diem": 10
-  },
-  {
-   "q": "xe số hay xe ga tiết kiệm xăng hơn",
-   "diem": 10
-  },
-  {
-   "q": "xe số giá 20 triệu",
-   "diem": 10
-  },
-  {
-   "q": "xe côn tay suzuki gsx s150",
-   "diem": 10
-  },
-  {
-   "q": "xe côn tay nào tiết kiệm xăng nhất",
-   "diem": 10
-  },
-  {
-   "q": "xe côn tay bao nhiêu cc",
-   "diem": 10
-  },
-  {
-   "q": "đi xe côn tay có nên âm côn",
-   "diem": 10
-  },
-  {
-   "q": "xe côn tay 2026",
-   "diem": 10
-  },
-  {
-   "q": "xe côn tay cho nữ",
-   "diem": 10
-  },
-  {
-   "q": "xe tay côn hay tắt máy",
-   "diem": 10
-  },
-  {
-   "q": "xe côn tay giá",
-   "diem": 10
-  },
-  {
-   "q": "xe máy điện nào đẹp",
-   "diem": 10
-  },
-  {
-   "q": "xe máy điện bao nhiêu tuổi thì được phép đi",
-   "diem": 10
-  },
-  {
-   "q": "xe máy điện có nên mua không",
-   "diem": 10
-  },
-  {
-   "q": "xe máy điện 2026 giá bao nhiêu",
-   "diem": 10
-  },
-  {
-   "q": "xe máy điện cho nữ cấp 3",
-   "diem": 10
-  },
-  {
-   "q": "xe máy điện hay xe máy xăng tốt hơn",
-   "diem": 10
-  },
-  {
-   "q": "xe máy điện vinfast hay bị lỗi",
-   "diem": 10
-  },
-  {
-   "q": "xe máy điện giá 20 triệu",
-   "diem": 10
-  },
-  {
-   "q": "xe điện vinfast evo grand",
-   "diem": 10
-  },
-  {
-   "q": "xe điện vinfast nào có abs",
-   "diem": 10
-  },
-  {
-   "q": "xe điện vinfast bao nhiêu w",
-   "diem": 10
-  },
-  {
-   "q": "xe điện vinfast có nên sạc đầy không",
-   "diem": 10
-  },
-  {
-   "q": "xe điện vinfast 2026 đổi pin",
-   "diem": 10
-  },
-  {
-   "q": "xe điện vinfast cho nữ",
-   "diem": 10
-  },
-  {
-   "q": "xe điện vinfast hay yadea tốt hơn",
-   "diem": 10
-  },
-  {
-   "q": "xe điện vinfast giá nhiêu",
-   "diem": 10
-  },
-  {
-   "q": "honda vision bao tiền",
-   "diem": 10
-  },
-  {
-   "q": "honda vision 2026 bao nhiêu cc",
-   "diem": 10
-  },
-  {
-   "q": "honda vision nước nào sản xuất",
-   "diem": 10
-  },
-  {
-   "q": "honda vision bao nhiêu tiền",
-   "diem": 10
-  },
-  {
-   "q": "honda vision cho nữ",
-   "diem": 10
-  },
-  {
-   "q": "honda vision haynes manual",
-   "diem": 10
-  },
-  {
-   "q": "air blade năm 2025",
-   "diem": 10
-  },
-  {
-   "q": "air blade nào có abs",
-   "diem": 10
-  },
-  {
-   "q": "air blade bao nhiêu kg",
-   "diem": 10
-  },
-  {
-   "q": "air blade cho nữ",
-   "diem": 10
-  },
-  {
-   "q": "air blade hay vision đắt hơn",
-   "diem": 10
-  },
-  {
-   "q": "honda sh mode 2016",
-   "diem": 10
-  },
-  {
-   "q": "honda sh bao nhiêu tiền",
-   "diem": 10
-  },
-  {
-   "q": "honda sh 2026 giá",
-   "diem": 10
-  },
-  {
-   "q": "honda sh giá bao nhiêu",
-   "diem": 10
-  },
-  {
-   "q": "sh mode 2027",
-   "diem": 10
-  },
-  {
-   "q": "sh mode nào có abs",
-   "diem": 10
-  },
-  {
-   "q": "sh mode bao nhiêu cx",
-   "diem": 10
-  },
-  {
-   "q": "sh mode có nên mua",
-   "diem": 10
-  },
-  {
-   "q": "sh mode 2026 mấy val",
-   "diem": 10
-  },
-  {
-   "q": "sh mode cho nữ",
-   "diem": 10
-  },
-  {
-   "q": "sh mode hay vision tốt hơn",
-   "diem": 10
-  },
-  {
-   "q": "sh mode giá bán",
-   "diem": 10
-  },
-  {
-   "q": "honda lead bản nào có abs",
-   "diem": 10
-  },
-  {
-   "q": "honda lead 2026 160cc",
-   "diem": 10
-  },
-  {
-   "q": "honda lead cho nữ",
-   "diem": 10
-  },
-  {
-   "q": "nên mua honda lead hay yamaha grande",
-   "diem": 10
-  },
-  {
-   "q": "honda lead giá",
-   "diem": 10
-  },
-  {
-   "q": "winner x v3 bạc",
-   "diem": 10
-  },
-  {
-   "q": "winner x hãng nào",
-   "diem": 10
-  },
-  {
-   "q": "winner x bao nhiêu mã lực",
-   "diem": 10
-  },
-  {
-   "q": "winner x 2026 có abs không",
-   "diem": 10
-  },
-  {
-   "q": "winner x hay exciter 155",
-   "diem": 10
-  },
-  {
-   "q": "exciter tiếng anh là gì",
-   "diem": 10
-  },
-  {
-   "q": "exciter nào đẹp nhất",
-   "diem": 10
-  },
-  {
-   "q": "exciter bao nhiêu mã lực",
-   "diem": 10
-  },
-  {
-   "q": "exciter 2026 abs",
-   "diem": 10
-  },
-  {
-   "q": "exciter cho nữ",
-   "diem": 10
-  },
-  {
-   "q": "exciter hay winner",
-   "diem": 10
-  },
-  {
-   "q": "exciter giá bao nhiêu",
-   "diem": 10
-  },
-  {
-   "q": "yamaha janus đỏ",
-   "diem": 10
-  },
-  {
-   "q": "yamaha janus bao nhiêu tiền",
-   "diem": 10
-  },
-  {
-   "q": "yamaha janus 2026 giá",
-   "diem": 10
-  },
-  {
-   "q": "yamaha janus hay honda vision",
-   "diem": 10
-  },
-  {
-   "q": "yamaha grande màu đen",
-   "diem": 10
-  },
-  {
-   "q": "yamaha grande 2026 khi nào ra mắt",
-   "diem": 10
-  },
-  {
-   "q": "yamaha grande 2026 màu trắng",
-   "diem": 10
-  },
-  {
-   "q": "yamaha grande hay sh mode",
-   "diem": 10
-  },
-  {
-   "q": "yamaha grande giá 2026",
-   "diem": 10
-  },
-  {
-   "q": "wave alpha 110cc xanh",
-   "diem": 10
-  },
-  {
-   "q": "wave alpha đời nào tốt nhất",
-   "diem": 10
-  },
-  {
-   "q": "wave alpha 2026 xanh",
-   "diem": 10
-  },
-  {
-   "q": "wave alpha hay sirius",
-   "diem": 10
-  },
-  {
-   "q": "wave alpha giá bao nhiêu 2025",
-   "diem": 10
-  },
-  {
-   "q": "future 125 cao cấp",
-   "diem": 10
-  },
-  {
-   "q": "future 125 của hãng nào",
-   "diem": 10
-  },
-  {
-   "q": "future 125 2026",
-   "diem": 10
-  },
-  {
-   "q": "vario 160 bản nào có abs",
-   "diem": 10
-  },
-  {
-   "q": "vario 160 2026 có mấy màu",
-   "diem": 10
-  },
-  {
-   "q": "vario 160 hay ab 160",
-   "diem": 10
-  },
-  {
-   "q": "nvx của hãng nào",
-   "diem": 10
-  },
-  {
-   "q": "nvx hãng nào",
-   "diem": 10
-  },
-  {
-   "q": "nvx bao nhiêu mã lực",
-   "diem": 10
-  },
-  {
-   "q": "nvx 2026 sp",
-   "diem": 10
-  },
-  {
-   "q": "nvx hay ab",
-   "diem": 10
-  },
-  {
-   "q": "nvx giá lăn bánh",
-   "diem": 10
-  },
-  {
-   "q": "trả góp xe máy là như thế nào",
-   "diem": 10
-  },
-  {
-   "q": "trả góp xe máy như nào",
-   "diem": 10
-  },
-  {
-   "q": "trả góp xe máy bao nhiêu phần trăm",
-   "diem": 10
-  },
-  {
-   "q": "có nên trả góp xe máy không",
-   "diem": 10
-  },
-  {
-   "q": "trả góp xe máy 2026",
-   "diem": 10
-  },
-  {
-   "q": "nên mua xe máy trả góp hay vay ngân hàng",
-   "diem": 10
-  },
-  {
-   "q": "giá trả góp xe máy",
-   "diem": 10
-  },
-  {
-   "q": "mua xe máy điện trả góp 0",
-   "diem": 10
-  },
-  {
-   "q": "mua xe máy nào",
-   "diem": 10
-  },
-  {
-   "q": "mua xe máy bao nhiêu tuổi được đứng tên",
-   "diem": 10
-  },
-  {
-   "q": "mua xe máy 2026",
-   "diem": 10
-  },
-  {
-   "q": "mua xe máy cho nữ",
-   "diem": 10
-  },
-  {
-   "q": "mua xe máy hay xe điện",
-   "diem": 10
-  },
-  {
-   "q": "mua xe máy giá rẻ tphcm",
-   "diem": 10
-  },
-  {
-   "q": "xe máy cũ ở đồng nai",
-   "diem": 10
-  },
-  {
-   "q": "xe máy cũ bao nhiêu tiền",
-   "diem": 10
-  },
-  {
-   "q": "xe máy cũ 2026",
-   "diem": 10
-  },
-  {
-   "q": "xe máy cũ cho nữ",
-   "diem": 10
-  },
-  {
-   "q": "xe máy cũ hayate",
-   "diem": 10
-  },
-  {
-   "q": "thay nhớt xe 50cc",
-   "diem": 10
-  },
-  {
-   "q": "thay nhớt xe khi nào",
-   "diem": 10
-  },
-  {
-   "q": "thay nhớt xe bao nhiêu km",
-   "diem": 10
-  },
-  {
-   "q": "có nên tự thay nhớt xe máy",
-   "diem": 10
-  },
-  {
-   "q": "thay nhớt xe vision 2026",
-   "diem": 10
-  },
-  {
-   "q": "thay nhớt xe hayate",
-   "diem": 10
-  },
-  {
-   "q": "thay nhớt xe giá bao nhiêu",
-   "diem": 10
-  },
-  {
-   "q": "bảo dưỡng xe máy tphcm",
-   "diem": 10
-  },
-  {
-   "q": "bảo dưỡng xe máy như nào",
-   "diem": 10
-  },
-  {
-   "q": "bảo dưỡng xe máy bao nhiêu km",
-   "diem": 10
-  },
-  {
-   "q": "có nên bảo dưỡng xe máy",
-   "diem": 10
-  },
-  {
-   "q": "nên bảo dưỡng xe máy trong hãng hay ở ngoài",
-   "diem": 10
-  },
-  {
-   "q": "bảo dưỡng xe máy giá bao nhiêu",
-   "diem": 10
-  },
-  {
-   "q": "xe máy hao xăng là do đâu",
-   "diem": 10
-  },
-  {
-   "q": "xăng e10 từ đâu",
-   "diem": 10
-  },
-  {
-   "q": "xăng e10 khi nào áp dụng",
-   "diem": 10
-  },
-  {
-   "q": "xăng e10 bao nhiêu tiền một lít",
-   "diem": 10
-  },
-  {
-   "q": "xăng e10 có nên đổ đầy bình không",
-   "diem": 10
-  },
-  {
-   "q": "xăng e10 2026",
-   "diem": 10
-  },
-  {
-   "q": "xăng e10 hay e5",
-   "diem": 10
-  },
-  {
-   "q": "xăng e10 giá hiện tại",
-   "diem": 10
-  },
-  {
-   "q": "giá xăng hom nay",
-   "diem": 10
-  },
-  {
-   "q": "giá xăng nào giảm",
-   "diem": 10
-  },
-  {
-   "q": "giá xăng bao nhiêu tiền 1 l",
-   "diem": 10
-  },
-  {
-   "q": "giá xăng dầu có nên nữa không",
-   "diem": 10
-  },
-  {
-   "q": "giá xăng 2026",
-   "diem": 10
-  },
-  {
-   "q": "giá xăng hay dầu đắt hơn",
-   "diem": 10
-  },
-  {
-   "q": "giá xăng giá",
-   "diem": 10
-  },
-  {
-   "q": "phạt xe máy không bảo hiểm",
-   "diem": 10
-  },
-  {
-   "q": "phạt nguội xe máy như thế nào",
-   "diem": 10
-  },
-  {
-   "q": "phạt nguội xe máy bao nhiêu tiền",
-   "diem": 10
-  },
-  {
-   "q": "phạt xe máy 2026",
-   "diem": 10
-  },
-  {
-   "q": "phạt nguội xe máy giá",
-   "diem": 10
-  },
-  {
-   "q": "mức phạt bất hợp pháp tại đài loan mới nhất",
-   "diem": 10
-  },
-  {
-   "q": "mức phạt nào áp dụng cho đối tác tài xế",
-   "diem": 10
-  },
-  {
-   "q": "mức phạt bao nhiêu",
-   "diem": 10
-  },
-  {
-   "q": "mức phạt 2026",
-   "diem": 10
-  },
-  {
-   "q": "mức phạt giá điện",
-   "diem": 10
-  },
-  {
-   "q": "bằng lái xe máy dưới 150cc là bằng gì",
-   "diem": 10
-  },
-  {
-   "q": "bằng lái xe máy nào cao nhất",
-   "diem": 10
-  },
-  {
-   "q": "bằng lái xe máy bao nhiêu",
-   "diem": 10
-  },
-  {
-   "q": "có nên đổi bằng lái xe máy",
-   "diem": 10
-  },
-  {
-   "q": "bằng lái xe máy 2026 có thời hạn không",
-   "diem": 10
-  },
-  {
-   "q": "bằng lái xe máy a hay a1",
-   "diem": 10
-  },
-  {
-   "q": "bằng lái xe máy giá bao nhiêu tiền",
-   "diem": 10
-  },
-  {
-   "q": "thi bằng lái a1 được sai mấy câu",
-   "diem": 10
-  },
-  {
-   "q": "thi bằng lái a1 online 2026",
-   "diem": 10
-  },
-  {
-   "q": "thi bằng lái a1 bao nhiêu câu lý thuyết là đậu",
-   "diem": 10
-  },
-  {
-   "q": "thi bằng lái a1 khi nào có",
-   "diem": 10
-  },
-  {
-   "q": "thi bằng lái a1 bao nhiêu câu là đậu",
-   "diem": 10
-  },
-  {
-   "q": "thi bằng lái a1 2026 bao nhiêu tiền",
-   "diem": 10
-  },
-  {
-   "q": "thi bằng lái a1 hay a",
-   "diem": 10
-  },
-  {
-   "q": "thi bằng lái a1 giá bao nhiêu",
-   "diem": 10
-  },
-  {
-   "q": "kiểm định khí thải xe máy khi nào",
-   "diem": 10
-  },
-  {
-   "q": "kiểm định khí thải xe máy giá bao nhiêu",
-   "diem": 10
-  },
-  {
-   "q": "đăng ký xe máy điện trên cổng dịch vụ công",
-   "diem": 10
-  },
-  {
-   "q": "đăng ký xe máy như thế nào",
-   "diem": 10
-  },
-  {
-   "q": "đăng ký xe máy bao nhiêu tiền",
-   "diem": 10
-  },
-  {
-   "q": "có nên tự đi đăng ký xe máy",
-   "diem": 10
-  },
-  {
-   "q": "đăng ký xe máy 2026",
-   "diem": 10
-  },
-  {
-   "q": "số đăng ký xe là số khung hay số máy",
-   "diem": 10
-  },
-  {
-   "q": "đăng ký xe máy giá bao nhiêu",
-   "diem": 10
-  },
-  {
-   "q": "biển số xe máy khi nào có",
-   "diem": 10
-  },
-  {
-   "q": "biển số xe máy bao nhiêu tiền",
-   "diem": 10
-  },
-  {
-   "q": "có nên ép biển số xe máy",
-   "diem": 10
-  },
-  {
-   "q": "biển số xe máy 2026",
-   "diem": 10
-  },
-  {
-   "q": "biển số xe máy đẹp hay xấu",
-   "diem": 10
-  },
-  {
-   "q": "biển số xe máy giả",
-   "diem": 10
-  },
-  {
-   "q": "sang tên xe máy như nào",
-   "diem": 10
-  },
-  {
-   "q": "có nên sang tên xe máy",
-   "diem": 10
-  },
-  {
-   "q": "sang tên xe máy 2026 cần những giấy tờ gì",
-   "diem": 10
-  },
-  {
-   "q": "sang tên xe máy có cần chủ cũ hay không",
-   "diem": 10
-  },
-  {
-   "q": "sang tên xe máy giá bao nhiêu",
-   "diem": 10
-  },
-  {
-   "q": "bảo hiểm xe máy nào uy tín",
-   "diem": 10
-  },
-  {
-   "q": "bảo hiểm xe máy có nên mua không",
-   "diem": 10
-  },
-  {
-   "q": "bảo hiểm xe máy 2026 có bắt buộc không",
-   "diem": 10
-  },
-  {
-   "q": "mũ bảo hiểm xe máy cho nữ",
-   "diem": 10
-  },
-  {
-   "q": "bảo hiểm xe máy bắt buộc hay tự nguyện",
-   "diem": 10
-  },
-  {
-   "q": "bảo hiểm xe máy giá bao nhiêu 2026",
-   "diem": 10
-  },
-  {
-   "q": "xe máy honda",
-   "diem": 9
-  },
-  {
-   "q": "xe máy nào chạy được xăng e10",
-   "diem": 9
-  },
-  {
-   "q": "xe máy bao nhiêu cc",
-   "diem": 9
-  },
-  {
-   "q": "xe máy có nên dán ppf không",
-   "diem": 9
-  },
-  {
-   "q": "xe máy điện có nên rửa không",
-   "diem": 9
-  },
-  {
-   "q": "xe máy 2026 cho nữ",
-   "diem": 9
-  },
-  {
-   "q": "xe máy cho nữ thấp",
-   "diem": 9
-  },
-  {
-   "q": "xe máy hay bị hỏng bugi",
-   "diem": 9
-  },
-  {
-   "q": "xe máy giá 25 triệu",
-   "diem": 9
-  },
-  {
-   "q": "giá xe vf2",
-   "diem": 9
-  },
-  {
-   "q": "giá xe nào đắt nhất thế giới",
-   "diem": 9
-  },
-  {
-   "q": "giá xe ôm bao nhiêu tiền 1km",
-   "diem": 9
-  },
-  {
-   "q": "giá xe 2026 ab",
-   "diem": 9
-  },
-  {
-   "q": "giá xe hayate cũ",
-   "diem": 9
-  },
-  {
-   "q": "giá xe giáp bình dương",
-   "diem": 9
-  },
-  {
-   "q": "giá xe máy 50cc ở nhật",
-   "diem": 9
-  },
-  {
-   "q": "giá grab xe máy bao nhiêu tiền 1km",
-   "diem": 9
-  },
-  {
-   "q": "giá xe máy honda 2026",
-   "diem": 9
-  },
-  {
-   "q": "giá xe máy điện cho nữ",
-   "diem": 9
-  },
-  {
-   "q": "giá xe máy tăng hay giảm",
-   "diem": 9
-  },
-  {
-   "q": "giá xe máy giá rẻ",
-   "diem": 9
-  },
-  {
-   "q": "xe tay ga 50cc solo",
-   "diem": 9
-  },
-  {
-   "q": "xe tay ga nào tiết kiệm xăng nhất hiện nay",
-   "diem": 9
-  },
-  {
-   "q": "xe tay ga bao nhiêu tiền",
-   "diem": 9
-  },
-  {
-   "q": "xe tay ga có nên đi phượt",
-   "diem": 9
-  },
-  {
-   "q": "xe tay ga 2026",
-   "diem": 9
-  },
-  {
-   "q": "xe tay ga cho nữ dưới 20 triệu",
-   "diem": 9
-  },
-  {
-   "q": "xe tay ga hay bị hụt ga",
-   "diem": 9
-  },
-  {
-   "q": "xe tay ga giá tầm 30 triệu",
-   "diem": 9
-  },
-  {
-   "q": "xe số sàn tiếng anh",
-   "diem": 9
-  },
-  {
-   "q": "xe số nào ít hao xăng nhất",
-   "diem": 9
-  },
-  {
-   "q": "xe số bao nhiêu cc",
-   "diem": 9
-  },
-  {
-   "q": "xe số yamaha 2026",
-   "diem": 9
-  },
-  {
-   "q": "xe số cho nữ",
-   "diem": 9
-  },
-  {
-   "q": "xe số hay xe ga tốn xăng hơn",
-   "diem": 9
-  },
-  {
-   "q": "xe số giá rẻ dưới 30 triệu",
-   "diem": 9
-  },
-  {
-   "q": "xe côn tay suzuki gn125",
-   "diem": 9
-  },
-  {
-   "q": "xe côn tay nào tốt nhất",
-   "diem": 9
-  },
-  {
-   "q": "xe tay côn bao nhiêu tiền",
-   "diem": 9
-  },
-  {
-   "q": "có nên đi xe côn tay trong thành phố",
-   "diem": 9
-  },
-  {
-   "q": "xe côn tay yamaha 2026",
-   "diem": 9
-  },
-  {
-   "q": "xe tay côn cho nữ thấp",
-   "diem": 9
-  },
-  {
-   "q": "xe côn tay hay tay côn",
-   "diem": 9
-  },
-  {
-   "q": "xe côn tay giá rẻ dưới 20 triệu",
-   "diem": 9
-  },
-  {
-   "q": "xe máy điện",
-   "diem": 9
-  },
-  {
-   "q": "xe máy điện nào của vinfast tốt nhất",
-   "diem": 9
-  },
-  {
-   "q": "xe máy điện bao nhiêu tuổi được đi 2026",
-   "diem": 9
-  },
-  {
-   "q": "xe máy điện có nên sạc qua đêm không",
-   "diem": 9
-  },
-  {
-   "q": "xe máy điện 2026",
-   "diem": 9
-  },
-  {
-   "q": "xe máy điện cho nữ đi làm",
-   "diem": 9
-  },
-  {
-   "q": "xe máy điện hay xe xăng",
-   "diem": 9
-  },
-  {
-   "q": "xe máy điện giá 15tr",
-   "diem": 9
-  },
-  {
-   "q": "xe điện vinfast nhỏ nhất",
-   "diem": 9
-  },
-  {
-   "q": "xe điện vinfast nào 7 chỗ",
-   "diem": 9
-  },
-  {
-   "q": "xe điện vinfast bao nhiêu tuổi",
-   "diem": 9
-  },
-  {
-   "q": "xe điện vinfast có nên mua",
-   "diem": 9
-  },
-  {
-   "q": "xe điện vinfast 2026",
-   "diem": 9
-  },
-  {
-   "q": "xe điện vinfast 50cc cho nữ",
-   "diem": 9
-  },
-  {
-   "q": "xe điện vinfast hay bị lỗi",
-   "diem": 9
-  },
-  {
-   "q": "xe điện vinfast giá bao nhiêu ô tô",
-   "diem": 9
-  },
-  {
-   "q": "honda vision 2026 khi nào ra mắt",
-   "diem": 9
-  },
-  {
-   "q": "honda vision bao nhiêu cc",
-   "diem": 9
-  },
-  {
-   "q": "vision honda hay yamaha",
-   "diem": 9
-  },
-  {
-   "q": "honda vision giá bao nhiêu tiền",
-   "diem": 9
-  },
-  {
-   "q": "air blade 2015 đen",
-   "diem": 9
-  },
-  {
-   "q": "air blade hãng nào",
-   "diem": 9
-  },
-  {
-   "q": "air blade bao nhiêu lít xăng",
-   "diem": 9
-  },
-  {
-   "q": "air blade 2026 xám đỏ đen",
-   "diem": 9
-  },
-  {
-   "q": "xe air blade cho nữ",
-   "diem": 9
-  },
-  {
-   "q": "air blade hay vario",
-   "diem": 9
-  },
-  {
-   "q": "air blade giá bao tiền",
-   "diem": 9
-  },
-  {
-   "q": "honda sh 2007",
-   "diem": 9
-  },
-  {
-   "q": "honda sh của nước nào",
-   "diem": 9
-  },
-  {
-   "q": "honda sh bao nhiêu cc",
-   "diem": 9
-  },
-  {
-   "q": "honda sh 2026 ra mắt",
-   "diem": 9
-  },
-  {
-   "q": "honda sh giá",
-   "diem": 9
-  },
-  {
-   "q": "sh mode 2026",
-   "diem": 9
-  },
-  {
-   "q": "sh mode màu nào đẹp nhất",
-   "diem": 9
-  },
-  {
-   "q": "sh mode bao nhiêu ký",
-   "diem": 9
-  },
-  {
-   "q": "sh mode 2026 chiều cao yên",
-   "diem": 9
-  },
-  {
-   "q": "sh mode cho nữ thấp",
-   "diem": 9
-  },
-  {
-   "q": "sh mode hay sh 125",
-   "diem": 9
-  },
-  {
-   "q": "sh mode giá bao nhiêu tiền một chiếc",
-   "diem": 9
-  },
-  {
-   "q": "honda lead 2026 khi nào ra mắt",
-   "diem": 9
-  },
-  {
-   "q": "honda lead 2026 màu bạc",
-   "diem": 9
-  },
-  {
-   "q": "nên mua honda lead hay vision",
-   "diem": 9
-  },
-  {
-   "q": "honda lead giá 2026",
-   "diem": 9
-  },
-  {
-   "q": "winner x v3 khác gì v4",
-   "diem": 9
-  },
-  {
-   "q": "winner x màu nào đẹp nhất",
-   "diem": 9
-  },
-  {
-   "q": "winner x bao nhiêu cc",
-   "diem": 9
-  },
-  {
-   "q": "winner x hay exciter",
-   "diem": 9
-  },
-  {
-   "q": "exciter màu trắng",
-   "diem": 9
-  },
-  {
-   "q": "exciter hãng nào",
-   "diem": 9
-  },
-  {
-   "q": "exciter bao nhiêu số",
-   "diem": 9
-  },
-  {
-   "q": "exciter 2026 ra mắt",
-   "diem": 9
-  },
-  {
-   "q": "xe exciter cho nữ",
-   "diem": 9
-  },
-  {
-   "q": "exciter hay winner bền hơn",
-   "diem": 9
-  },
-  {
-   "q": "exciter giá hiện tại",
-   "diem": 9
-  },
-  {
-   "q": "yamaha janus 2025 giá",
-   "diem": 9
-  },
-  {
-   "q": "yamaha janus ra mắt năm nào",
-   "diem": 9
-  },
-  {
-   "q": "yamaha janus bao nhiêu kg",
-   "diem": 9
-  },
-  {
-   "q": "yamaha janus 2026 bản giới hạn",
-   "diem": 9
-  },
-  {
-   "q": "nên mua yamaha janus hay vision",
-   "diem": 9
-  },
-  {
-   "q": "yamaha janus giá lăn bánh",
-   "diem": 9
-  },
-  {
-   "q": "yamaha grande 2027 khi nào ra mắt",
-   "diem": 9
-  },
-  {
-   "q": "yamaha grande bao nhiêu tiền",
-   "diem": 9
-  },
-  {
-   "q": "yamaha grande 2026 thông số kỹ thuật",
-   "diem": 9
-  },
-  {
-   "q": "nên mua yamaha grande hay honda vision",
-   "diem": 9
-  },
-  {
-   "q": "yamaha grande giá lăn bánh",
-   "diem": 9
-  },
-  {
-   "q": "wave alpha đời nào khoẻ nhất",
-   "diem": 9
-  },
-  {
-   "q": "wave alpha bao nhiêu lít nhớt",
-   "diem": 9
-  },
-  {
-   "q": "wave alpha 2026 màu đen",
-   "diem": 9
-  },
-  {
-   "q": "wave alpha hay rsx",
-   "diem": 9
-  },
-  {
-   "q": "wave alpha giá hiện tại bao nhiêu",
-   "diem": 9
-  },
-  {
-   "q": "future 125 của nước nào",
-   "diem": 9
-  },
-  {
-   "q": "future 125 2026 giá bao nhiêu",
-   "diem": 9
-  },
-  {
-   "q": "future 125 giá bao nhiêu hồng đức",
-   "diem": 9
-  },
-  {
-   "q": "vario 160 khi nào ra mẫu mới",
-   "diem": 9
-  },
-  {
-   "q": "vario 160 2026 khi nào ra mắt",
-   "diem": 9
-  },
-  {
-   "q": "nên mua vario 160 hay nvx 155",
-   "diem": 9
-  },
-  {
-   "q": "vario 160 giá bán",
-   "diem": 9
-  },
-  {
-   "q": "nvx 155 bao nhiêu mã lực",
-   "diem": 9
-  },
-  {
-   "q": "nvx bao nhiêu tiền",
-   "diem": 9
-  },
-  {
-   "q": "nvx giá bao nhiêu",
-   "diem": 9
-  },
-  {
-   "q": "nvx 2026 125",
-   "diem": 9
-  },
-  {
-   "q": "nvx hay nmax",
-   "diem": 9
-  },
-  {
-   "q": "nvx giá",
-   "diem": 9
-  },
-  {
-   "q": "trả góp xe máy sh",
-   "diem": 9
-  },
-  {
-   "q": "trả góp xe máy tính như thế nào",
-   "diem": 9
-  },
-  {
-   "q": "trả góp xe máy bao nhiêu tháng",
-   "diem": 9
-  },
-  {
-   "q": "trả góp xe máy vision 2026",
-   "diem": 9
-  },
-  {
-   "q": "giá trả góp xe máy điện vinfast",
-   "diem": 9
-  },
-  {
-   "q": "mua xe máy cũ ở bắc ninh",
-   "diem": 9
-  },
-  {
-   "q": "nên mua xe máy nào",
-   "diem": 9
-  },
-  {
-   "q": "mua xe máy bao nhiêu ngày có biển số",
-   "diem": 9
-  },
-  {
-   "q": "mua xe máy 2026 voz",
-   "diem": 9
-  },
-  {
-   "q": "mua xe máy gì cho nữ",
-   "diem": 9
-  },
-  {
-   "q": "mua xe máy xăng hay điện",
-   "diem": 9
-  },
-  {
-   "q": "mua xe máy giá rẻ",
-   "diem": 9
-  },
-  {
-   "q": "xe máy cũ voz",
-   "diem": 9
-  },
-  {
-   "q": "thuế xe máy cũ bao nhiêu",
-   "diem": 9
-  },
-  {
-   "q": "giá xe máy cũ 2026",
-   "diem": 9
-  },
-  {
-   "q": "xe máy cũ giá rẻ hcm",
-   "diem": 9
-  },
-  {
-   "q": "thay nhớt xe máy mất bao lâu",
-   "diem": 9
-  },
-  {
-   "q": "thay nhớt xe vision loại nào tốt",
-   "diem": 9
-  },
-  {
-   "q": "thay nhớt xe bao nhiêu",
-   "diem": 9
-  },
-  {
-   "q": "mới mua xe có nên thay nhớt không",
-   "diem": 9
-  },
-  {
-   "q": "thay nhớt xe ab 2026",
-   "diem": 9
-  },
-  {
-   "q": "thay nhớt lap xe hayate",
-   "diem": 9
-  },
-  {
-   "q": "thay nhớt xe máy giá bao nhiêu",
-   "diem": 9
-  },
-  {
-   "q": "bảo dưỡng xe máy chuyên sâu",
-   "diem": 9
-  },
-  {
-   "q": "bảo dưỡng xe máy khi nào",
-   "diem": 9
-  },
-  {
-   "q": "bảo dưỡng xe máy bao nhiêu tiền",
-   "diem": 9
-  },
-  {
-   "q": "có nên bảo dưỡng xe máy ở hãng yamaha",
-   "diem": 9
-  },
-  {
-   "q": "bảo dưỡng xe máy giá",
-   "diem": 9
-  },
-  {
-   "q": "xe máy hao xăng",
-   "diem": 9
-  },
-  {
-   "q": "xe máy nào chạy ít hao xăng nhất",
-   "diem": 9
-  },
-  {
-   "q": "xăng e10 bị cấm",
-   "diem": 9
-  },
-  {
-   "q": "xăng e10 khi nào bán",
-   "diem": 9
-  },
-  {
-   "q": "xăng e10 bao nhiêu ethanol",
-   "diem": 9
-  },
-  {
-   "q": "xăng e10 có nên đổ đầy không",
-   "diem": 9
-  },
-  {
-   "q": "xăng e10 từ 2026",
-   "diem": 9
-  },
-  {
-   "q": "xăng e10 hay 92 tốt hơn",
-   "diem": 9
-  },
-  {
-   "q": "xăng e10 giá bao nhiêu 1 lít",
-   "diem": 9
-  },
-  {
-   "q": "giá xăng dầu hom nay",
-   "diem": 9
-  },
-  {
-   "q": "giá xăng nào",
-   "diem": 9
-  },
-  {
-   "q": "giá xăng bao nhiêu 1 lít hôm nay",
-   "diem": 9
-  },
-  {
-   "q": "giá xăng dầu có nên không",
-   "diem": 9
-  },
-  {
-   "q": "giá xăng dầu 2026",
-   "diem": 9
-  },
-  {
-   "q": "giá xăng hay dầu cao hơn",
-   "diem": 9
-  },
-  {
-   "q": "giá xăng giá điện giảm",
-   "diem": 9
-  },
-  {
-   "q": "phạt xe máy đi vào đường cao tốc",
-   "diem": 9
-  },
-  {
-   "q": "phạt gương xe máy bao nhiêu",
-   "diem": 9
-  },
-  {
-   "q": "các lỗi phạt xe máy giá từ thấp lên cao",
-   "diem": 9
-  },
-  {
-   "q": "mức phạt ko giấy phép lái xe máy",
-   "diem": 9
-  },
-  {
-   "q": "mức phạt nào áp dụng cho đối tác tài xế không tuân thủ quy định về đồng phục của green sm",
-   "diem": 9
-  },
-  {
-   "q": "mức phạt bao nhiêu thì phạt tại chỗ",
-   "diem": 9
-  },
-  {
-   "q": "mức phạt cồn 2026",
-   "diem": 9
-  },
-  {
-   "q": "mức phạt giáo viên dạy thêm",
-   "diem": 9
-  },
-  {
-   "q": "bằng lái xe máy hạn bao lâu",
-   "diem": 9
-  },
-  {
-   "q": "bằng lái xe máy là hạng nào",
-   "diem": 9
-  },
-  {
-   "q": "bằng lái xe máy bao nhiêu tuổi được thi",
-   "diem": 9
-  },
-  {
-   "q": "có nên mua bằng lái xe máy không",
-   "diem": 9
-  },
-  {
-   "q": "bằng lái xe máy 2026 có thời hạn bao lâu",
-   "diem": 9
-  },
-  {
-   "q": "bằng lái xe máy a1 hay a2",
-   "diem": 9
-  },
-  {
-   "q": "thi bằng lái xe máy giá bao nhiêu",
-   "diem": 9
-  },
-  {
-   "q": "thi bằng lái xe a1 khi nào",
-   "diem": 9
-  },
-  {
-   "q": "thi bằng lái a1 2026 bao nhiêu câu",
-   "diem": 9
-  },
-  {
-   "q": "thi bằng lái a1 hay a2",
-   "diem": 9
-  },
-  {
-   "q": "thi bằng lái a1 giá bao nhiêu 2026",
-   "diem": 9
-  },
-  {
-   "q": "kiểm định khí thải xe máy 2 thì",
-   "diem": 9
-  },
-  {
-   "q": "không kiểm định khí thải xe máy phạt bao nhiêu",
-   "diem": 9
-  },
-  {
-   "q": "giá kiểm định khí thải xe máy",
-   "diem": 9
-  },
-  {
-   "q": "đăng ký xe máy tại đâu",
-   "diem": 9
-  },
-  {
-   "q": "đăng ký xe máy điện như thế nào",
-   "diem": 9
-  },
-  {
-   "q": "đăng ký xe máy bao nhiêu ngày có biển số",
-   "diem": 9
+   "diem": 18,
+   "nhom": "khac"
   },
   {
    "q": "đăng ký xe máy online 2026",
-   "diem": 9
+   "diem": 18,
+   "nhom": "luat-giay-to"
   },
   {
-   "q": "cách kiểm tra đăng ký xe máy thật hay giả",
-   "diem": 9
+   "q": "xe máy điện học sinh giá bao nhiêu",
+   "diem": 18,
+   "nhom": "xe-dien"
   },
   {
-   "q": "đăng ký xe máy giá",
-   "diem": 9
+   "q": "honda icon e giá mua pin",
+   "diem": 18,
+   "nhom": "xe-dien"
   },
   {
-   "q": "biển số xe máy tuyên quang",
-   "diem": 9
+   "q": "camera phạt nguội 2026",
+   "diem": 18,
+   "nhom": "luat-giay-to"
   },
   {
-   "q": "đấu giá biển số xe máy khi nào",
-   "diem": 9
+   "q": "định danh biển số xe máy bao nhiêu tiền",
+   "diem": 18,
+   "nhom": "luat-giay-to"
   },
   {
-   "q": "biển số xe máy bao nhiêu",
-   "diem": 9
+   "q": "xe máy điện nào học sinh được đi",
+   "diem": 17,
+   "nhom": "xe-dien"
   },
   {
-   "q": "phí biển số xe máy 2026",
-   "diem": 9
+   "q": "honda vision 2026 nâu xám",
+   "diem": 17,
+   "nhom": "khac"
   },
   {
-   "q": "tra biển số xe máy đẹp hay xấu",
-   "diem": 9
+   "q": "honda lead bao nhiêu",
+   "diem": 17,
+   "nhom": "khac"
   },
   {
-   "q": "biển số xe máy giá bao nhiêu",
-   "diem": 9
+   "q": "nvx v3 khi nào ra mắt",
+   "diem": 17,
+   "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "sang tên xe máy cũ như thế nào",
-   "diem": 9
+   "q": "xe máy cũ giá rẻ gần đây",
+   "diem": 17,
+   "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "sang tên xe máy bao nhiêu ngày",
-   "diem": 9
+   "q": "biển số xe máy 5 số có từ khi nào",
+   "diem": 17,
+   "nhom": "luat-giay-to"
   },
   {
-   "q": "sang tên xe máy 2026",
-   "diem": 9
+   "q": "yamaha neo giá",
+   "diem": 17,
+   "nhom": "xe-dien"
   },
   {
-   "q": "sang tên xe máy giá",
-   "diem": 9
+   "q": "trừ điểm bằng lái tính như thế nào",
+   "diem": 17,
+   "nhom": "luat-giay-to"
   },
   {
-   "q": "bảo hiểm xe máy nhiêu tiền",
-   "diem": 9
+   "q": "xe máy hay chết bugi",
+   "diem": 16,
+   "nhom": "sua-chua-bao-duong"
   },
   {
-   "q": "bảo hiểm xe máy nào tốt",
-   "diem": 9
+   "q": "air blade giá bao nhiêu tiền",
+   "diem": 16,
+   "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "bảo hiểm xe máy bao nhiêu tiền một năm",
-   "diem": 9
+   "q": "future 125 bao nhiêu kg",
+   "diem": 16,
+   "nhom": "khac"
   },
   {
-   "q": "có nên mua bảo hiểm xe máy online không",
-   "diem": 9
+   "q": "kiểm định khí thải xe máy bao nhiêu tiền",
+   "diem": 16,
+   "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "bảo hiểm xe máy 2026",
-   "diem": 9
+   "q": "sang tên xe máy cũ giá bao nhiêu",
+   "diem": 16,
+   "nhom": "luat-giay-to"
   },
   {
-   "q": "bảo hiểm xe máy có bỏ hay không",
-   "diem": 9
+   "q": "trẻ em đi xe máy điện bị phạt bao nhiêu",
+   "diem": 16,
+   "nhom": "xe-dien"
   },
   {
-   "q": "xe máy vinfast đà nẵng",
-   "diem": 8
+   "q": "thi bằng lái b 2026",
+   "diem": 16,
+   "nhom": "luat-giay-to"
   },
   {
-   "q": "xe máy nào chạy nhanh nhất thế giới",
-   "diem": 8
+   "q": "đăng kiểm ô tô giá bao nhiêu",
+   "diem": 16,
+   "nhom": "luat-giay-to"
   },
   {
-   "q": "xe máy bao nhiêu km phải thay nhớt",
-   "diem": 8
+   "q": "xe máy cho nữ cao 1m40",
+   "diem": 15,
+   "nhom": "khac"
   },
   {
-   "q": "xe máy có nên dán keo",
-   "diem": 8
+   "q": "air blade 2026 bình xăng bao nhiêu lít",
+   "diem": 15,
+   "nhom": "xang-chi-phi"
   },
   {
-   "q": "xe máy 2026 cho nam",
-   "diem": 8
+   "q": "honda lead ra đời năm nào",
+   "diem": 15,
+   "nhom": "khac"
   },
   {
-   "q": "xe máy cho nữ hot nhất hiện nay",
-   "diem": 8
+   "q": "winner x giá mới",
+   "diem": 15,
+   "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "xe máy hayate suzuki",
-   "diem": 8
+   "q": "vario 160 giá bnh",
+   "diem": 15,
+   "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "xe máy giá cao nhất",
-   "diem": 8
+   "q": "nvx 2026 khi nào ra mắt",
+   "diem": 15,
+   "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "giá xe vf6",
-   "diem": 8
+   "q": "giá bảo dưỡng xe máy honda tại head 2026",
+   "diem": 15,
+   "nhom": "sua-chua-bao-duong"
   },
   {
-   "q": "giá xe nào rẻ nhất hiện nay",
-   "diem": 8
+   "q": "giá thuê pin xe máy điện vinfast 2026",
+   "diem": 15,
+   "nhom": "xe-dien"
   },
   {
-   "q": "giá xe vf5 bao nhiêu tiền",
-   "diem": 8
+   "q": "trẻ em đi xe máy phạt bao nhiêu",
+   "diem": 15,
+   "nhom": "luat-giay-to"
   },
   {
-   "q": "giá xe 2026 sh",
-   "diem": 8
+   "q": "xe máy điện vinfast evo grand",
+   "diem": 14,
+   "nhom": "xe-dien"
   },
   {
-   "q": "giá xe ga cho nữ",
-   "diem": 8
+   "q": "mua xe máy có nên xem ngày không",
+   "diem": 14,
+   "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "giá xe hayabusa",
-   "diem": 8
+   "q": "xe máy điện vinfast có nên mua",
+   "diem": 14,
+   "nhom": "xe-dien"
   },
   {
-   "q": "giá xe giá",
-   "diem": 8
+   "q": "xe ô tô điện vinfast cho nữ",
+   "diem": 14,
+   "nhom": "xe-dien"
   },
   {
-   "q": "giá xe máy ở việt nam",
-   "diem": 8
+   "q": "honda vision 2026 phiên bản thể thao",
+   "diem": 14,
+   "nhom": "xang-chi-phi"
   },
   {
-   "q": "giá xe máy vision bao nhiêu",
-   "diem": 8
+   "q": "honda vision 2026 trả góp",
+   "diem": 14,
+   "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "giá xe máy vision 2026",
-   "diem": 8
+   "q": "honda vision giá bán",
+   "diem": 14,
+   "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "giá xe máy honda cho nữ",
-   "diem": 8
+   "q": "honda sh 2026 khi nào ra mắt",
+   "diem": 14,
+   "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "giá xe máy suzuki hayate 125cc",
-   "diem": 8
+   "q": "winner x 2026 khi nào ra mắt",
+   "diem": 14,
+   "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "giá xe máy điện giá bao nhiêu",
-   "diem": 8
+   "q": "mua xe máy cũ hay mới",
+   "diem": 14,
+   "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "xe tay ga 110cc giá rẻ",
-   "diem": 8
+   "q": "kiểm định khí thải xe máy 2026",
+   "diem": 14,
+   "nhom": "khac"
   },
   {
-   "q": "xe tay ga nào đẹp nhất",
-   "diem": 8
+   "q": "thuê pin xe máy vinfast giá bao nhiêu",
+   "diem": 14,
+   "nhom": "xe-dien"
   },
   {
-   "q": "xe tay ga bao nhiêu km thay nhớt 1 lần",
-   "diem": 8
+   "q": "xe máy điện cho học sinh giá bao nhiêu",
+   "diem": 14,
+   "nhom": "xe-dien"
   },
   {
-   "q": "có nên mua xe tay ga 50cc không",
-   "diem": 8
+   "q": "xe điện yamaha neo giá bao nhiêu",
+   "diem": 14,
+   "nhom": "xe-dien"
   },
   {
-   "q": "xe tay ga 2026 nữ",
-   "diem": 8
+   "q": "ắc quy xe máy điện giá bao nhiêu",
+   "diem": 14,
+   "nhom": "xe-dien"
   },
   {
-   "q": "xe tay ga cho nữ 1m50",
-   "diem": 8
+   "q": "phanh abs và cbs cái nào đắt hơn",
+   "diem": 14,
+   "nhom": "sua-chua-bao-duong"
   },
   {
-   "q": "xe tay ga hay xe số dễ chạy hơn",
-   "diem": 8
+   "q": "dầu phanh bao nhiêu tiền",
+   "diem": 14,
+   "nhom": "sua-chua-bao-duong"
   },
   {
-   "q": "xe tay ga giá 20tr",
-   "diem": 8
+   "q": "dầu phanh oto giá bao nhiêu",
+   "diem": 14,
+   "nhom": "sua-chua-bao-duong"
   },
   {
-   "q": "xe số tay ga",
-   "diem": 8
+   "q": "thi bằng lái b bao nhiêu câu",
+   "diem": 14,
+   "nhom": "luat-giay-to"
   },
   {
-   "q": "xe số nào đẹp",
-   "diem": 8
+   "q": "mua xe máy có nên cúng không",
+   "diem": 13,
+   "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "xe số bao nhiêu km thay nhớt",
-   "diem": 8
+   "q": "giá lốp xe máy suzuki hayate",
+   "diem": 13,
+   "nhom": "sua-chua-bao-duong"
   },
   {
-   "q": "xe số honda 2026",
-   "diem": 8
+   "q": "future 125 giá nhiêu",
+   "diem": 13,
+   "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "xe máy số cho nữ",
-   "diem": 8
+   "q": "mua xe máy cũ có nên cúng không",
+   "diem": 13,
+   "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "xe số hay xe ga bền hơn",
-   "diem": 8
+   "q": "phạt nguội xe máy giá",
+   "diem": 13,
+   "nhom": "luat-giay-to"
   },
   {
-   "q": "xe số giá từ 30 đến 40 triệu",
-   "diem": 8
+   "q": "bảo hiểm xe máy giá bao nhiêu",
+   "diem": 13,
+   "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "xe côn tay honda tại việt nam",
-   "diem": 8
+   "q": "honda icon e chở được bao nhiêu kg",
+   "diem": 13,
+   "nhom": "xe-dien"
   },
   {
-   "q": "nên mua xe côn tay nào",
-   "diem": 8
+   "q": "giá thi bằng lái b 2026",
+   "diem": 13,
+   "nhom": "luat-giay-to"
   },
   {
-   "q": "xe tay côn bao nhiêu số",
-   "diem": 8
+   "q": "xe máy điện vinfast evo",
+   "diem": 12,
+   "nhom": "xe-dien"
   },
   {
-   "q": "có nên mua xe côn tay không",
-   "diem": 8
+   "q": "xe máy cho nữ cao 1m60",
+   "diem": 12,
+   "nhom": "khac"
   },
   {
-   "q": "xe côn tay honda 2026",
-   "diem": 8
+   "q": "xe máy cho nữ cao 1m50",
+   "diem": 12,
+   "nhom": "khac"
   },
   {
-   "q": "xe côn tay nhỏ gọn cho nữ",
-   "diem": 8
+   "q": "xe máy điện vinfast có nên sạc qua đêm không",
+   "diem": 12,
+   "nhom": "xe-dien"
   },
   {
-   "q": "winner là xe côn hay tay ga",
-   "diem": 8
+   "q": "winner x giá cũ",
+   "diem": 12,
+   "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "xe côn tay giá rẻ dưới 30 triệu",
-   "diem": 8
+   "q": "yamaha janus 2026 khi nào ra mắt",
+   "diem": 12,
+   "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "xe máy điện yadea giá bao nhiêu",
-   "diem": 8
+   "q": "xe máy điện vinfast cho học sinh giá bao nhiêu",
+   "diem": 12,
+   "nhom": "xe-dien"
   },
   {
-   "q": "xe máy điện nào bền",
-   "diem": 8
+   "q": "yamaha neo's giảm giá",
+   "diem": 12,
+   "nhom": "xe-dien"
   },
   {
-   "q": "xe máy điện bao nhiêu tuổi được đăng ký",
-   "diem": 8
+   "q": "camera ai phạt nguội giá bao nhiêu",
+   "diem": 12,
+   "nhom": "luat-giay-to"
   },
   {
-   "q": "xe máy điện có nên sạc đầy không",
-   "diem": 8
+   "q": "phanh abs hay cbs an toàn hơn",
+   "diem": 12,
+   "nhom": "sua-chua-bao-duong"
   },
   {
-   "q": "xe máy điện 2026 mới nhất",
-   "diem": 8
+   "q": "ô tô điện vinfast vf3 giá bao nhiêu",
+   "diem": 12,
+   "nhom": "xe-dien"
   },
   {
-   "q": "xe máy điện cho nữ đẹp",
-   "diem": 8
+   "q": "xe máy cho nữ chạy",
+   "diem": 11,
+   "nhom": "khac"
   },
   {
-   "q": "xe máy điện hay xăng voz",
-   "diem": 8
+   "q": "giá xe máy hayate mới",
+   "diem": 11,
+   "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "xe máy điện giá tầm bao nhiêu",
-   "diem": 8
+   "q": "xe máy điện nào đổi pin",
+   "diem": 11,
+   "nhom": "xe-dien"
   },
   {
-   "q": "xe điện vinfast buôn ma thuột",
-   "diem": 8
+   "q": "honda lead giá bao nhiêu tiền",
+   "diem": 11,
+   "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "xe điện vinfast nào rẻ nhất",
-   "diem": 8
+   "q": "sang tên xe máy cũ 2026",
+   "diem": 11,
+   "nhom": "luat-giay-to"
   },
   {
-   "q": "xe điện vinfast bao nhiêu phần trăm thì sạc",
-   "diem": 8
+   "q": "mức phạt xe máy 2026",
+   "diem": 11,
+   "nhom": "luat-giay-to"
   },
   {
-   "q": "xe điện vinfast 2026 giá",
-   "diem": 8
+   "q": "pin xe điện yamaha neo's giá bao nhiêu",
+   "diem": 11,
+   "nhom": "xe-dien"
   },
   {
-   "q": "xe điện vinfast dành cho nữ",
-   "diem": 8
+   "q": "phanh abs vision giá bao nhiêu",
+   "diem": 11,
+   "nhom": "sua-chua-bao-duong"
   },
   {
-   "q": "xe điện vinfast hay yadea",
-   "diem": 8
+   "q": "bộ phanh abs giá bao nhiêu",
+   "diem": 11,
+   "nhom": "sua-chua-bao-duong"
   },
   {
-   "q": "xe điện vinfast giá mới nhất",
-   "diem": 8
+   "q": "xe máy nào mắc nhất",
+   "diem": 10,
+   "nhom": "khac"
   },
   {
-   "q": "honda vision sport 2025",
-   "diem": 8
+   "q": "xe máy bao nhiêu",
+   "diem": 10,
+   "nhom": "khac"
   },
   {
-   "q": "honda vision 2027 khi nào ra mắt",
-   "diem": 8
+   "q": "xe máy có nên dán nilon không",
+   "diem": 10,
+   "nhom": "khac"
   },
   {
-   "q": "honda vision bao nhiêu mã lực",
-   "diem": 8
+   "q": "mua xe máy có nên chọn màu hợp mệnh không",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "nên mua honda vision hay yamaha janus",
-   "diem": 8
+   "q": "xe máy 2026 đẹp",
+   "diem": 10,
+   "nhom": "khac"
   },
   {
-   "q": "honda vision giá rẻ",
-   "diem": 8
+   "q": "xe máy hay bị chết máy",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
   },
   {
-   "q": "air blade việt nam",
-   "diem": 8
+   "q": "xe máy giá bao nhiêu tiền",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "air blade đời nào tiết kiệm xăng nhất",
-   "diem": 8
+   "q": "giá xe ab 125 mới nhất 2026",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "air blade bao nhiêu tiền",
-   "diem": 8
+   "q": "giá xe nào rẻ nhất",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "air blade 2026 phiên bản thể thao",
-   "diem": 8
+   "q": "giá xe taxi bao nhiêu tiền 1km",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "air blade hay vision",
-   "diem": 8
+   "q": "giá xe 2026",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "air blade giá lăn bánh",
-   "diem": 8
+   "q": "giá xe cho nữ",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "honda sh 150i 2025",
-   "diem": 8
+   "q": "giá xe hayabusa cũ",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "honda sh 2027 khi nào ra mắt",
-   "diem": 8
+   "q": "giá xe giá rẻ",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "sh honda bao nhiêu",
-   "diem": 8
+   "q": "giá xe máy ở đài loan",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "honda sh 2026",
-   "diem": 8
+   "q": "giá xe máy bao nhiêu",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "honda sh giá lăn bánh",
-   "diem": 8
+   "q": "xe máy nhập khẩu giá rẻ có nên mua",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "sh mode",
-   "diem": 8
+   "q": "giá xe máy 2026",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "sh mode hãng nào",
-   "diem": 8
+   "q": "giá xe máy giáp bình dương",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "sh mode bao nhiêu km",
-   "diem": 8
+   "q": "xe tay ga",
+   "diem": 10,
+   "nhom": "khac"
   },
   {
-   "q": "sh mode 2026 125 hay 150",
-   "diem": 8
+   "q": "xe tay ga nào rẻ",
+   "diem": 10,
+   "nhom": "khac"
   },
   {
-   "q": "sh mode dành cho nữ cao bao nhiêu",
-   "diem": 8
+   "q": "xe tay ga bao nhiêu cây số thay nhớt",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
   },
   {
-   "q": "sh mode hay vision nặng hơn",
-   "diem": 8
+   "q": "xe tay ga có nên đổ xăng e5",
+   "diem": 10,
+   "nhom": "xang-chi-phi"
   },
   {
-   "q": "sh mode giá 2026 hà nội",
-   "diem": 8
+   "q": "xe tay ga 2026 giá bao nhiêu",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "honda lead 2027 khi nào ra mắt",
-   "diem": 8
+   "q": "xe tay ga cho nữ thấp",
+   "diem": 10,
+   "nhom": "khac"
   },
   {
-   "q": "honda lead bao nhiêu cc",
-   "diem": 8
+   "q": "xe tay ga hayate 125",
+   "diem": 10,
+   "nhom": "khac"
   },
   {
-   "q": "honda lead 2026 cũ",
-   "diem": 8
+   "q": "xe tay ga giá bao nhiêu tiền",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "nên mua honda lead hay sh mode",
-   "diem": 8
+   "q": "xe số tự động hạng gì",
+   "diem": 10,
+   "nhom": "khac"
   },
   {
-   "q": "winner x v4 bao nhiêu cc",
-   "diem": 8
+   "q": "xe số nào bền nhất",
+   "diem": 10,
+   "nhom": "khac"
   },
   {
-   "q": "winner x nước nào sản xuất",
-   "diem": 8
+   "q": "xe số bao nhiêu tiền",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "winner x bao nhiêu lít xăng",
-   "diem": 8
+   "q": "xe chưa có biển số có nên cúng không",
+   "diem": 10,
+   "nhom": "luat-giay-to"
   },
   {
-   "q": "winner x 2026 thông số kỹ thuật",
-   "diem": 8
+   "q": "xe số 2026",
+   "diem": 10,
+   "nhom": "khac"
   },
   {
-   "q": "winner x hay bị lỗi gì",
-   "diem": 8
+   "q": "xe số cho nữ đẹp",
+   "diem": 10,
+   "nhom": "khac"
   },
   {
-   "q": "winner x giá rẻ",
-   "diem": 8
+   "q": "xe số hay xe ga tiết kiệm xăng hơn",
+   "diem": 10,
+   "nhom": "xang-chi-phi"
   },
   {
-   "q": "exciter 155 bản tiêu chuẩn",
-   "diem": 8
+   "q": "xe số giá 20 triệu",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "exciter khi nào ra mắt",
-   "diem": 8
+   "q": "xe côn tay suzuki gsx s150",
+   "diem": 10,
+   "nhom": "khac"
   },
   {
-   "q": "exciter bao nhiêu",
-   "diem": 8
+   "q": "xe côn tay nào tiết kiệm xăng nhất",
+   "diem": 10,
+   "nhom": "xang-chi-phi"
   },
   {
-   "q": "exciter 2026 50cc",
-   "diem": 8
+   "q": "xe côn tay bao nhiêu cc",
+   "diem": 10,
+   "nhom": "khac"
   },
   {
-   "q": "exciter hay nhất",
-   "diem": 8
+   "q": "đi xe côn tay có nên âm côn",
+   "diem": 10,
+   "nhom": "khac"
   },
   {
-   "q": "exciter giá rẻ",
-   "diem": 8
+   "q": "xe côn tay 2026",
+   "diem": 10,
+   "nhom": "khac"
   },
   {
-   "q": "yamaha janus sản xuất năm nào",
-   "diem": 8
+   "q": "xe côn tay cho nữ",
+   "diem": 10,
+   "nhom": "khac"
   },
   {
-   "q": "yamaha janus bao nhiêu cc",
-   "diem": 8
+   "q": "xe tay côn hay tắt máy",
+   "diem": 10,
+   "nhom": "khac"
   },
   {
-   "q": "yamaha janus 2026",
-   "diem": 8
+   "q": "xe côn tay giá",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "yamaha janus giá 2025",
-   "diem": 8
+   "q": "xe máy điện nào đẹp",
+   "diem": 10,
+   "nhom": "xe-dien"
   },
   {
-   "q": "yamaha grande 2018 cũ",
-   "diem": 8
+   "q": "xe máy điện bao nhiêu tuổi thì được phép đi",
+   "diem": 10,
+   "nhom": "xe-dien"
   },
   {
-   "q": "yamaha grande 2025 khi nào ra mắt",
-   "diem": 8
+   "q": "xe máy điện có nên mua không",
+   "diem": 10,
+   "nhom": "xe-dien"
   },
   {
-   "q": "yamaha grande bao nhiêu cc",
-   "diem": 8
+   "q": "xe máy điện 2026 giá bao nhiêu",
+   "diem": 10,
+   "nhom": "xe-dien"
   },
   {
-   "q": "yamaha grande giá bao nhiêu tiền",
-   "diem": 8
+   "q": "xe máy điện cho nữ cấp 3",
+   "diem": 10,
+   "nhom": "xe-dien"
   },
   {
-   "q": "yamaha grande 2026 đen bóng",
-   "diem": 8
+   "q": "xe máy điện hay xe máy xăng tốt hơn",
+   "diem": 10,
+   "nhom": "xe-dien"
   },
   {
-   "q": "nên mua yamaha grande hay lead",
-   "diem": 8
+   "q": "xe máy điện vinfast hay bị lỗi",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "xe máy điện giá 20 triệu",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "xe điện vinfast evo grand",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "xe điện vinfast nào có abs",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "xe điện vinfast bao nhiêu w",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "xe điện vinfast có nên sạc đầy không",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "xe điện vinfast 2026 đổi pin",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "xe điện vinfast cho nữ",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "xe điện vinfast hay yadea tốt hơn",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "xe điện vinfast giá nhiêu",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "honda vision bao tiền",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "honda vision 2026 bao nhiêu cc",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "honda vision nước nào sản xuất",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "honda vision bao nhiêu tiền",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "honda vision cho nữ",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "honda vision haynes manual",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "air blade năm 2025",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "air blade nào có abs",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "air blade bao nhiêu kg",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "air blade cho nữ",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "air blade hay vision đắt hơn",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "honda sh mode 2016",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "honda sh bao nhiêu tiền",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "honda sh 2026 giá",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "honda sh giá bao nhiêu",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "sh mode 2027",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "sh mode nào có abs",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "sh mode bao nhiêu cx",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "sh mode có nên mua",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "sh mode 2026 mấy val",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "sh mode cho nữ",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "sh mode hay vision tốt hơn",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "sh mode giá bán",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "honda lead bản nào có abs",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "honda lead 2026 160cc",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "honda lead cho nữ",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "nên mua honda lead hay yamaha grande",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "honda lead giá",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "winner x v3 bạc",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "winner x hãng nào",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "winner x bao nhiêu mã lực",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "winner x 2026 có abs không",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "winner x hay exciter 155",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "exciter tiếng anh là gì",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "exciter nào đẹp nhất",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "exciter bao nhiêu mã lực",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "exciter 2026 abs",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "exciter cho nữ",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "exciter hay winner",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "exciter giá bao nhiêu",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "yamaha janus đỏ",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "yamaha janus bao nhiêu tiền",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "yamaha janus 2026 giá",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "yamaha janus hay honda vision",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "yamaha grande màu đen",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "yamaha grande 2026 khi nào ra mắt",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "yamaha grande 2026 màu trắng",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "yamaha grande hay sh mode",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "yamaha grande giá 2026",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "wave alpha 110cc xanh",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "wave alpha đời nào tốt nhất",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "wave alpha 2026 xanh",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "wave alpha hay sirius",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "wave alpha giá bao nhiêu 2025",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "future 125 cao cấp",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "future 125 của hãng nào",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "future 125 2026",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "vario 160 bản nào có abs",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "vario 160 2026 có mấy màu",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "vario 160 hay ab 160",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "nvx của hãng nào",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "nvx hãng nào",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "nvx bao nhiêu mã lực",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "nvx 2026 sp",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "nvx hay ab",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "nvx giá lăn bánh",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "trả góp xe máy là như thế nào",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "trả góp xe máy như nào",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "trả góp xe máy bao nhiêu phần trăm",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "có nên trả góp xe máy không",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "trả góp xe máy 2026",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "nên mua xe máy trả góp hay vay ngân hàng",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "giá trả góp xe máy",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "mua xe máy điện trả góp 0",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "mua xe máy nào",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "mua xe máy bao nhiêu tuổi được đứng tên",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "mua xe máy 2026",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "mua xe máy cho nữ",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "mua xe máy hay xe điện",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "mua xe máy giá rẻ tphcm",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "xe máy cũ ở đồng nai",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "xe máy cũ bao nhiêu tiền",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "xe máy cũ 2026",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "xe máy cũ cho nữ",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "xe máy cũ hayate",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "thay nhớt xe 50cc",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "thay nhớt xe khi nào",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "thay nhớt xe bao nhiêu km",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "có nên tự thay nhớt xe máy",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "thay nhớt xe vision 2026",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "thay nhớt xe hayate",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "thay nhớt xe giá bao nhiêu",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "bảo dưỡng xe máy tphcm",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "bảo dưỡng xe máy như nào",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "bảo dưỡng xe máy bao nhiêu km",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "có nên bảo dưỡng xe máy",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "nên bảo dưỡng xe máy trong hãng hay ở ngoài",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "bảo dưỡng xe máy giá bao nhiêu",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "xe máy hao xăng là do đâu",
+   "diem": 10,
+   "nhom": "xang-chi-phi"
+  },
+  {
+   "q": "xăng e10 từ đâu",
+   "diem": 10,
+   "nhom": "xang-chi-phi"
+  },
+  {
+   "q": "xăng e10 khi nào áp dụng",
+   "diem": 10,
+   "nhom": "xang-chi-phi"
+  },
+  {
+   "q": "xăng e10 bao nhiêu tiền một lít",
+   "diem": 10,
+   "nhom": "xang-chi-phi"
+  },
+  {
+   "q": "xăng e10 có nên đổ đầy bình không",
+   "diem": 10,
+   "nhom": "xang-chi-phi"
+  },
+  {
+   "q": "xăng e10 2026",
+   "diem": 10,
+   "nhom": "xang-chi-phi"
+  },
+  {
+   "q": "xăng e10 hay e5",
+   "diem": 10,
+   "nhom": "xang-chi-phi"
+  },
+  {
+   "q": "xăng e10 giá hiện tại",
+   "diem": 10,
+   "nhom": "xang-chi-phi"
+  },
+  {
+   "q": "giá xăng hom nay",
+   "diem": 10,
+   "nhom": "xang-chi-phi"
+  },
+  {
+   "q": "giá xăng nào giảm",
+   "diem": 10,
+   "nhom": "xang-chi-phi"
+  },
+  {
+   "q": "giá xăng bao nhiêu tiền 1 l",
+   "diem": 10,
+   "nhom": "xang-chi-phi"
+  },
+  {
+   "q": "giá xăng dầu có nên nữa không",
+   "diem": 10,
+   "nhom": "xang-chi-phi"
+  },
+  {
+   "q": "giá xăng 2026",
+   "diem": 10,
+   "nhom": "xang-chi-phi"
+  },
+  {
+   "q": "giá xăng hay dầu đắt hơn",
+   "diem": 10,
+   "nhom": "xang-chi-phi"
+  },
+  {
+   "q": "giá xăng giá",
+   "diem": 10,
+   "nhom": "xang-chi-phi"
+  },
+  {
+   "q": "phạt xe máy không bảo hiểm",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "phạt nguội xe máy như thế nào",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "phạt nguội xe máy bao nhiêu tiền",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "phạt xe máy 2026",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "mức phạt bất hợp pháp tại đài loan mới nhất",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "mức phạt nào áp dụng cho đối tác tài xế",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "mức phạt bao nhiêu",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "mức phạt 2026",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "mức phạt nguội 2026",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "mức phạt giá điện",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "bằng lái xe máy dưới 150cc là bằng gì",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "bằng lái xe máy nào cao nhất",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "bằng lái xe máy bao nhiêu",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "có nên đổi bằng lái xe máy",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "bằng lái xe máy 2026 có thời hạn không",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "bằng lái xe máy a hay a1",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "bằng lái xe máy giá bao nhiêu tiền",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "thi bằng lái a1 được sai mấy câu",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "thi bằng lái a1 online 2026",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "thi bằng lái a1 bao nhiêu câu lý thuyết là đậu",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "thi bằng lái a1 khi nào có",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "thi bằng lái a1 bao nhiêu câu là đậu",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "thi bằng lái a1 2026 bao nhiêu tiền",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "thi bằng lái a1 hay a",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "thi bằng lái a1 giá bao nhiêu",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "kiểm định khí thải xe máy khi nào",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "kiểm định khí thải xe máy giá bao nhiêu",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "đăng ký xe máy điện trên cổng dịch vụ công",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "đăng ký xe máy như thế nào",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "đăng ký xe máy bao nhiêu tiền",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "có nên tự đi đăng ký xe máy",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "đăng ký xe máy 2026",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "số đăng ký xe là số khung hay số máy",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "đăng ký xe máy giá bao nhiêu",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "biển số xe máy khi nào có",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "biển số xe máy bao nhiêu tiền",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "có nên ép biển số xe máy",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "biển số xe máy 2026",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "biển số xe máy đẹp hay xấu",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "biển số xe máy giả",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "sang tên xe máy như nào",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "có nên sang tên xe máy",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "sang tên xe máy 2026 cần những giấy tờ gì",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "sang tên xe máy có cần chủ cũ hay không",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "sang tên xe máy giá bao nhiêu",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "bảo hiểm xe máy nào uy tín",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "bảo hiểm xe máy có nên mua không",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "bảo hiểm xe máy 2026 có bắt buộc không",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "mũ bảo hiểm xe máy cho nữ",
+   "diem": 10,
+   "nhom": "an-toan-di-lai"
+  },
+  {
+   "q": "bảo hiểm xe máy bắt buộc hay tự nguyện",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "bảo hiểm xe máy giá bao nhiêu 2026",
+   "diem": 10,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "cấm xe máy xăng ở hà nội",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "cấm xe máy xăng khi nào",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "cấm xe máy xăng 2026",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "cấm xe xăng là xe máy hay ô tô",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "đổi xe xăng sang xe điện ở đâu",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "khi nào đổi xe xăng sang xe điện",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "có nên đổi xe xăng sang xe điện",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "giá đổi xe xăng sang xe điện vinfast",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "pin xe máy điện vinfast bao nhiêu kwh",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "pin xe máy điện loại nào tốt nhất",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "pin xe máy điện bao nhiêu vôn",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "có nên sạc pin xe máy điện qua đêm",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "giá pin xe máy điện vinfast 2026",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "xe máy điện dùng pin hay ắc quy tốt hơn",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "pin xe máy điện giá bao nhiêu",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "trạm sạc xe máy điện vinfast huế",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "trạm sạc xe máy điện bao nhiêu tiền",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "trạm sạc xe máy điện vinfast hà nội 2026",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "trạm sạc xe máy điện giá bao nhiêu",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "thuê pin vinfast 1 năm",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "thuê pin vinfast như thế nào",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "thuê pin vinfast bao nhiêu 1 tháng",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "thuê pin vinfast 2026",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "vinfast có cho thuê pin nữa không",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "thuê pin hay mua pin vinfast",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "thuê pin vinfast giá bao nhiêu",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "xe máy điện học sinh có được đi không",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "xe máy điện học sinh bao nhiêu tuổi được đi",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "luật đi xe máy điện cho học sinh 2026",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "xe máy điện cho học sinh nữ cấp 3",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "honda icon e đặc biệt",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "honda icon e ra mắt khi nào",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "honda icon e bao nhiêu tiền",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "có nên mua honda icon e",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "honda icon e 2026",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "honda icon e hay vinfast",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "yamaha neo's 2025",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "yamaha neo giá bao nhiêu",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "yamaha neo 2026",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "evo200 bao nhiêu kw",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "evo200 lite 2026",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "evo200 hay evo grand",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "vinfast feliz 2 thông số kỹ thuật",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "vinfast feliz ii khi nào ra mắt",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "vinfast feliz bao nhiêu tiền",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "vinfast feliz 2026 giá",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "vinfast evo hay feliz",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "vinfast feliz giá lăn bánh",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "yadea xe điện giá",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "yadea bao nhiêu tiền",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "yadea 2026",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "yadea cho nữ",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "yadea hay vinfast",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "yadea giá rẻ nhất",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "phạt nguội vỉa hè",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "phạt nguội rạch giá",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "phạt nguội nào có kết quả",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "phạt nguội bao nhiêu ngày thì có",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "phạt nguội 2026",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "phạt nguội chủ xe hay người lái",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "phạt nguội giá bao nhiêu",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "camera phạt nguội cao tốc",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "camera phạt nguội như nào",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "camera phạt nguội bao nhiêu ngày thì lên hệ thống",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "camera phạt nguội tự động hay có người giám sát",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "định danh biển số năm nào",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "định danh biển số bao nhiêu tiền",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "biển số định danh 2026",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "kiểm tra biển số định danh hay chưa",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "định danh biển số đấu giá",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "vneid xe buýt",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "đăng ký xe online đã trả kết quả",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "đăng ký xe online như thế nào",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "đăng ký xe online hết bao nhiêu tiền",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "đăng ký xe online 2026",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "đăng ký xe máy online biển đấu giá",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "giấy phép lái xe tích hợp",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "tích hợp giấy phép lái xe như thế nào",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "có nên tích hợp giấy phép lái xe vào vneid",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "tích hợp giấy phép lái xe vào vneid 2026",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "mũ bảo hiểm bé 2 tuổi",
+   "diem": 10,
+   "nhom": "an-toan-di-lai"
+  },
+  {
+   "q": "mũ bảo hiểm nào bị phạt",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "mũ bảo hiểm bao nhiêu tiền",
+   "diem": 10,
+   "nhom": "an-toan-di-lai"
+  },
+  {
+   "q": "mũ bảo hiểm giá bao nhiêu",
+   "diem": 10,
+   "nhom": "an-toan-di-lai"
+  },
+  {
+   "q": "đội mũ bảo hiểm có nên xịt gôm không",
+   "diem": 10,
+   "nhom": "an-toan-di-lai"
+  },
+  {
+   "q": "mũ bảo hiểm 2026",
+   "diem": 10,
+   "nhom": "an-toan-di-lai"
+  },
+  {
+   "q": "mũ bảo hiểm cho nữ đẹp",
+   "diem": 10,
+   "nhom": "an-toan-di-lai"
+  },
+  {
+   "q": "mũ bảo hiểm brabus hay brabus",
+   "diem": 10,
+   "nhom": "an-toan-di-lai"
+  },
+  {
+   "q": "mũ bảo hiểm giá rẻ hà nội",
+   "diem": 10,
+   "nhom": "an-toan-di-lai"
+  },
+  {
+   "q": "trẻ em đi xe máy ngồi trước",
+   "diem": 10,
+   "nhom": "an-toan-di-lai"
+  },
+  {
+   "q": "nồng độ cồn 0 36",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "nồng độ cồn bia nào cao nhất",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "nồng độ cồn bao nhiêu bị phạt 2026",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "uống coca có nên nồng độ cồn không",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "nồng độ cồn 2026 phạt bao nhiêu",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "nồng độ cồn 5 là cao hay thấp",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "nồng độ cồn giá bao nhiêu",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "trừ điểm bằng lái khi nào phục hồi",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "trừ bao nhiêu điểm bằng lái thì phải thi lại",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "xe máy bị ngập nước có ảnh hưởng gì không",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "xe máy bị ngập nước sửa hết bao nhiêu",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "xe máy bị ngập nước làm thế nào",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "sửa xe máy bị ngập nước bao nhiêu tiền",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "xe máy ngập nước hay bị lỗi gì",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "giá sửa xe máy bị ngập nước",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "xe máy không nổ máy được",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "ắc quy xe máy nào tốt nhất",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "ac quy xe máy bao nhiêu a",
+   "diem": 10,
+   "nhom": "khac"
+  },
+  {
+   "q": "có nên thay bình ắc quy xe máy",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "bình ắc quy xe máy hayate",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "ắc quy xe máy giá",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "lốp xe máy đi bao lâu nên thay",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "lốp xe máy nào bền nhất",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "lốp xe máy bao nhiêu km phải thay",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "xe máy thủng lốp có nên đi tiếp",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "lốp xe máy hay bị xì dù không cán đinh",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "lốp xe máy giá bao nhiêu tiền",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "phanh abs như nào",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "phanh abs bao nhiêu tiền",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "phanh abs sh 2026",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "phanh abs giá",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "bugi xe máy yamaha",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "bugi xe máy nào tốt",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "bugi xe máy bao nhiêu km thì nên thay",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "có nên thay bugi xe máy định kỳ không",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "bugi xe máy giá bao nhiêu tiền",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "dầu phanh vhdp dot3",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "dầu phanh khi nào thay",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "phanh dầu hay phanh cơ tốt hơn",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "dầu phanh giá",
+   "diem": 10,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "đi phượt bằng xe máy cần chuẩn bị những gì",
+   "diem": 10,
+   "nhom": "an-toan-di-lai"
+  },
+  {
+   "q": "có nên đi phượt đà lạt bằng xe máy",
+   "diem": 10,
+   "nhom": "an-toan-di-lai"
+  },
+  {
+   "q": "thuê xe máy đi tết",
+   "diem": 10,
+   "nhom": "an-toan-di-lai"
+  },
+  {
+   "q": "giá xe ô tô vios mới nhất",
+   "diem": 10,
+   "nhom": "o-to"
+  },
+  {
+   "q": "giá xe ô tô nào rẻ nhất",
+   "diem": 10,
+   "nhom": "o-to"
+  },
+  {
+   "q": "giá xe ô tô bao nhiêu tiền",
+   "diem": 10,
+   "nhom": "o-to"
+  },
+  {
+   "q": "xe ô tô nhập khẩu giá rẻ có nên mua",
+   "diem": 10,
+   "nhom": "o-to"
+  },
+  {
+   "q": "giá xe ô tô 2026",
+   "diem": 10,
+   "nhom": "o-to"
+  },
+  {
+   "q": "giá xe ô tô cho nữ",
+   "diem": 10,
+   "nhom": "o-to"
+  },
+  {
+   "q": "giá xe ô tô tăng hay giảm",
+   "diem": 10,
+   "nhom": "o-to"
+  },
+  {
+   "q": "giá xe ô tô giá rẻ",
+   "diem": 10,
+   "nhom": "o-to"
+  },
+  {
+   "q": "thi bằng lái bằng a",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "thi bằng lái b gồm những phần nào",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "nên thi bằng lái b hay c1",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "thi bằng lái b giá bao nhiêu",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "đăng kiểm ô tô tphcm",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "đăng kiểm ô tô mức nào là tốt nhất",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "đăng kiểm ô tô bao nhiêu tiền",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "đăng kiểm ô tô 2026",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "ô tô điện vinfast vf8",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "xe ô tô điện vinfast nào tốt nhất",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "ô tô điện vinfast bao nhiêu tiền",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "có nên mua ô tô điện vinfast không",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "ô tô điện vinfast 2026",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "xe ô tô điện vinfast có hay bị lỗi không",
+   "diem": 10,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "phí trước bạ khi mua đất",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "phí trước bạ tính như thế nào",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "phí trước bạ bao nhiêu",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "phí trước bạ 2026",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "phí trước bạ bên mua hay bên bán chịu",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "lệ phí trước bạ giá bao nhiêu",
+   "diem": 10,
+   "nhom": "luat-giay-to"
+  },
+  {
+   "q": "xe máy nào chạy được xăng e10",
+   "diem": 9,
+   "nhom": "xang-chi-phi"
+  },
+  {
+   "q": "xe máy bao nhiêu cc",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "xe máy có nên dán ppf không",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "xe máy điện có nên rửa không",
+   "diem": 9,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "xe máy 2026 cho nữ",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "xe máy cho nữ thấp",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "xe máy hay bị hỏng bugi",
+   "diem": 9,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "xe máy giá 25 triệu",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "giá xe vf2",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "giá xe nào đắt nhất thế giới",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "giá xe ôm bao nhiêu tiền 1km",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "giá xe 2026 ab",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "giá xe hayate cũ",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "giá xe giáp bình dương",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "giá xe máy 50cc ở nhật",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "giá grab xe máy bao nhiêu tiền 1km",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "giá xe máy honda 2026",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "giá xe máy điện cho nữ",
+   "diem": 9,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "giá xe máy tăng hay giảm",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "giá xe máy giá rẻ",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "xe tay ga 50cc solo",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "xe tay ga nào tiết kiệm xăng nhất hiện nay",
+   "diem": 9,
+   "nhom": "xang-chi-phi"
+  },
+  {
+   "q": "xe tay ga bao nhiêu tiền",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "xe tay ga có nên đi phượt",
+   "diem": 9,
+   "nhom": "an-toan-di-lai"
+  },
+  {
+   "q": "xe tay ga 2026",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "xe tay ga cho nữ dưới 20 triệu",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "xe tay ga hay bị hụt ga",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "xe tay ga giá tầm 30 triệu",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "xe số sàn tiếng anh",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "xe số nào ít hao xăng nhất",
+   "diem": 9,
+   "nhom": "xang-chi-phi"
+  },
+  {
+   "q": "xe số bao nhiêu cc",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "xe số yamaha 2026",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "xe số cho nữ",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "xe số hay xe ga tốn xăng hơn",
+   "diem": 9,
+   "nhom": "xang-chi-phi"
+  },
+  {
+   "q": "xe số giá rẻ dưới 30 triệu",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "xe côn tay suzuki gn125",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "xe côn tay nào tốt nhất",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "xe tay côn bao nhiêu tiền",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "có nên đi xe côn tay trong thành phố",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "xe côn tay yamaha 2026",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "xe tay côn cho nữ thấp",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "xe côn tay hay tay côn",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "xe côn tay giá rẻ dưới 20 triệu",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "xe máy điện nào của vinfast tốt nhất",
+   "diem": 9,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "xe máy điện bao nhiêu tuổi được đi 2026",
+   "diem": 9,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "xe máy điện có nên sạc qua đêm không",
+   "diem": 9,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "xe máy điện 2026",
+   "diem": 9,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "xe máy điện cho nữ đi làm",
+   "diem": 9,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "xe máy điện hay xe xăng",
+   "diem": 9,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "xe máy điện giá 15tr",
+   "diem": 9,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "xe điện vinfast nhỏ nhất",
+   "diem": 9,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "xe điện vinfast nào 7 chỗ",
+   "diem": 9,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "xe điện vinfast bao nhiêu tuổi",
+   "diem": 9,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "xe điện vinfast có nên mua",
+   "diem": 9,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "xe điện vinfast 2026",
+   "diem": 9,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "xe điện vinfast 50cc cho nữ",
+   "diem": 9,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "xe điện vinfast hay bị lỗi",
+   "diem": 9,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "xe điện vinfast giá bao nhiêu ô tô",
+   "diem": 9,
+   "nhom": "xe-dien"
+  },
+  {
+   "q": "honda vision 2026 khi nào ra mắt",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "honda vision bao nhiêu cc",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "vision honda hay yamaha",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "honda vision giá bao nhiêu tiền",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "air blade 2015 đen",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "air blade hãng nào",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "air blade bao nhiêu lít xăng",
+   "diem": 9,
+   "nhom": "xang-chi-phi"
+  },
+  {
+   "q": "air blade 2026 xám đỏ đen",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "xe air blade cho nữ",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "air blade hay vario",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "air blade giá bao tiền",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "honda sh 2007",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "honda sh của nước nào",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "honda sh bao nhiêu cc",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "honda sh 2026 ra mắt",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "honda sh giá",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "sh mode 2026",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "sh mode màu nào đẹp nhất",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "sh mode bao nhiêu ký",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "sh mode 2026 chiều cao yên",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "sh mode cho nữ thấp",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "sh mode hay sh 125",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "sh mode giá bao nhiêu tiền một chiếc",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "honda lead 2026 khi nào ra mắt",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "honda lead 2026 màu bạc",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "nên mua honda lead hay vision",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "honda lead giá 2026",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "winner x v3 khác gì v4",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "winner x màu nào đẹp nhất",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "winner x bao nhiêu cc",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "winner x hay exciter",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "exciter màu trắng",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "exciter hãng nào",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "exciter bao nhiêu số",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "exciter 2026 ra mắt",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "xe exciter cho nữ",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "exciter hay winner bền hơn",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "exciter giá hiện tại",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "yamaha janus 2025 giá",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "yamaha janus ra mắt năm nào",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "yamaha janus bao nhiêu kg",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "yamaha janus 2026 bản giới hạn",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "nên mua yamaha janus hay vision",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "yamaha janus giá lăn bánh",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "yamaha grande 2027 khi nào ra mắt",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "yamaha grande bao nhiêu tiền",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "yamaha grande 2026 thông số kỹ thuật",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "nên mua yamaha grande hay honda vision",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "yamaha grande giá lăn bánh",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "wave alpha đời nào khoẻ nhất",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "wave alpha bao nhiêu lít nhớt",
+   "diem": 9,
+   "nhom": "sua-chua-bao-duong"
+  },
+  {
+   "q": "wave alpha 2026 màu đen",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "wave alpha hay rsx",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "wave alpha giá hiện tại bao nhiêu",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "future 125 của nước nào",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "future 125 2026 giá bao nhiêu",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "future 125 giá bao nhiêu hồng đức",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
+  },
+  {
+   "q": "vario 160 khi nào ra mẫu mới",
+   "diem": 9,
+   "nhom": "khac"
+  },
+  {
+   "q": "vario 160 2026 khi nào ra mắt",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
   }
  ]
 }
