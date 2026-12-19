@@ -43,8 +43,10 @@ web/app/types/              kiểu dữ liệu dùng chung
 - Không dùng Tailwind (đã có tokens.json + CSS). Trang đã chuyển không tải nuoixe.js (DOM do React quản).
 - Đã chuyển: trang chủ, trang tĩnh, blog, 4 trang trụ cột, giá xăng, mức phạt, /xe, /xe/<mã> và mọi công cụ
   (chi phí, trả góp, so sánh, lăn bánh, tìm xe, xe điện, sang tên, khí thải). Hành vi chung của công cụ (đếm lượt dùng,
-  thanh kết quả điện thoại, gập nguồn) ở hooks/useToolPage.ts, components/tool/. Còn: 404 (làm cùng Worker) →
-  thi bằng lái → /admin → Worker.
+  thanh kết quả điện thoại, gập nguồn) ở hooks/useToolPage.ts, components/tool/. Thi bằng lái (~900 trang):
+  1 route `routes/gplx.tsx` tìm trang trong app/routes.js rồi chọn giao diện ở components/gplx/; tiến độ lưu máy
+  ở lib/gplx-store.ts (cùng khóa bản cũ), thi khi mất mạng ở hooks/useOffline.ts. Còn: 404 (làm cùng Worker) →
+  /admin → Worker.
 - Trang controller cũ chưa khai kiểu: loader trả `ViewData` (types/page.ts), khai kiểu cục bộ khi dùng.
 - Danh sách trang dựng sẵn: `web/prerender.ts` (MIGRATED lọc từ app/routes.js).
 

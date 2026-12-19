@@ -49,5 +49,5 @@ self.addEventListener('fetch', (e) => {
   if (url.origin !== location.origin) return;
   if (req.mode === 'navigate') { if (url.pathname.startsWith('/thi-bang-lai')) e.respondWith(page(req)); return; }
   if (url.pathname.startsWith('/img/thi-bang-lai/')) { e.respondWith(asset(req, IMG)); return; }
-  if (/^\/(css|js|fonts)\//.test(url.pathname) || url.pathname === '/favicon.svg') e.respondWith(asset(req, PAGES));
+  if (/^\/(css|js|fonts|assets)\//.test(url.pathname) || url.pathname === '/favicon.svg') e.respondWith(asset(req, PAGES));
 });

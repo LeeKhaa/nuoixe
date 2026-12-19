@@ -12,3 +12,4 @@ export * as chiphi from '../../../app/controllers/chiphi.controller.js';
 export * as tragop from '../../../app/controllers/tragop.controller.js';
 export * as sosanh from '../../../app/controllers/sosanh.controller.js';
 export * as page from '../../../app/controllers/page.controller.js';
+export { routes as legacyRoutes } from '../../../app/routes.js';

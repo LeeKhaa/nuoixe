@@ -26,6 +26,11 @@ export default [
   route('so-sanh-xe', 'routes/so-sanh.tsx'),
   route('chi-phi-nuoi-xe', 'routes/chi-phi.tsx'),
   route('tra-gop-xe-may', 'routes/tra-gop.tsx'),
+  // Thi bằng lái: 1 trang gốc + mọi trang con của từng loại bằng
+  ...['thi-bang-lai', 'thi-bang-lai-xe-may', 'thi-bang-lai-o-to', 'thi-bang-lai-mo-to-b1'].flatMap((b) => [
+    route(b, 'routes/gplx.tsx', { id: b }),
+    ...(b === 'thi-bang-lai' ? [] : [route(`${b}/:p`, 'routes/gplx.tsx', { id: `${b}/p` })]),
+  ]),
   route(':hub', 'routes/cum.tsx'), // trang trụ cột chủ đề
 ] satisfies RouteConfig;
 
