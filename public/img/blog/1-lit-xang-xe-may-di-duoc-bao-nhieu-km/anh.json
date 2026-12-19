@@ -1,5 +1,5 @@
 {
-  "hash": "abd5f7c3c9e3",
+  "hash": "978da4b947a9",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,30 +11,13 @@
         800,
         1200
       ],
-      "spec": "tim:motorbike gas station Vietnam:1:",
+      "spec": "pexels:21930909",
       "nguon": "pexels",
-      "query": "motorbike gas station Vietnam",
-      "chon": 1,
-      "chosen": "pexels:33046834",
-      "ungVien": [
-        "pexels:33046834",
-        "pexels:19059918",
-        "pexels:21930909",
-        "pexels:14024410",
-        "pexels:19708425",
-        "pexels:35022880",
-        "pexels:19571388",
-        "pexels:10556938",
-        "pixabay:5843476",
-        "pixabay:7379683",
-        "pixabay:8104131",
-        "pixabay:4559795"
-      ],
-      "moTa": "Night view of a Petrolimex gas station illuminated by neon lights with people and motorbikes.",
-      "credit": "Ảnh: meomupmofilm · Pexels",
-      "artist": "meomupmofilm",
+      "moTa": "A bustling day at Saigon Petro gas station in urban Vietnam, showcasing city life.",
+      "credit": "Ảnh: Nguyễn Hoàng Văn · Pexels",
+      "artist": "Nguyễn Hoàng Văn",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/petrolimex-gas-station-at-night-with-neon-lights-33046834/"
+      "source": "https://www.pexels.com/photo/a-saigon-petro-gas-station-in-a-city-21930909/"
     },
     {
       "file": "2.jpg",
@@ -45,30 +28,13 @@
         800,
         1200
       ],
-      "spec": "tim:big scooter Vietnam street:1:",
+      "spec": "pexels:7904738",
       "nguon": "pexels",
-      "query": "big scooter Vietnam street",
-      "chon": 1,
-      "chosen": "pexels:30726385",
-      "ungVien": [
-        "pexels:30726385",
-        "pexels:33821467",
-        "pexels:19504817",
-        "pexels:7904738",
-        "pexels:28899313",
-        "pexels:26107320",
-        "pexels:32381153",
-        "pexels:12164173",
-        "pixabay:8104131",
-        "pixabay:6753797",
-        "pixabay:6950344",
-        "pixabay:7776847"
-      ],
-      "moTa": "A busy urban street scene with numerous motorcyclists waiting at a traffic light.",
-      "credit": "Ảnh: Pham Huynh  Tuan Vy · Pexels",
-      "artist": "Pham Huynh  Tuan Vy",
+      "moTa": "A woman sits on a parked motorcycle near a decorated wall in Ho Chi Minh City, Vietnam.",
+      "credit": "Ảnh: Dmax Tran · Pexels",
+      "artist": "Dmax Tran",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/bustling-city-street-filled-with-motorcycles-30726385/"
+      "source": "https://www.pexels.com/photo/man-sitting-on-one-of-motorbikes-standing-in-a-row-in-front-of-a-building-7904738/"
     },
     {
       "file": "3.jpg",
@@ -79,30 +45,13 @@
         800,
         1200
       ],
-      "spec": "tim:Hanoi motorbike traffic jam:1:",
+      "spec": "pexels:38095509",
       "nguon": "pexels",
-      "query": "Hanoi motorbike traffic jam",
-      "chon": 1,
-      "chosen": "pexels:39623585",
-      "ungVien": [
-        "pexels:39623585",
-        "pexels:41016196",
-        "pexels:37881461",
-        "pexels:30829092",
-        "pexels:28170043",
-        "pexels:36660886",
-        "pexels:10822385",
-        "pexels:38095509",
-        "pixabay:599202",
-        "pixabay:6753797",
-        "pixabay:6674136",
-        "pixabay:4176310"
-      ],
-      "moTa": "Busy street view in Hanoi, featuring people, shops, and vehicles, capturing the vibrant city life.",
-      "credit": "Ảnh: Đạt Nguyễn · Pexels",
-      "artist": "Đạt Nguyễn",
+      "moTa": "Busy Hanoi street with motorbikes and cars in a traffic jam during the day.",
+      "credit": "Ảnh: Talha Kılıç · Pexels",
+      "artist": "Talha Kılıç",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/bustling-street-scene-in-hanoi-vietnam-39623585/"
+      "source": "https://www.pexels.com/photo/hanoi-traffic-jam-with-motorbikes-and-cars-38095509/"
     },
     {
       "file": "4.jpg",
@@ -113,30 +62,13 @@
         800,
         1200
       ],
-      "spec": "tim:filling motorbike fuel tank Vietnam:1:",
-      "nguon": "pexels",
-      "query": "filling motorbike fuel tank Vietnam",
-      "chon": 1,
-      "chosen": "pexels:5594382",
-      "ungVien": [
-        "pexels:5594382",
-        "pexels:19059918",
-        "pexels:21930909",
-        "pexels:9582672",
-        "pexels:12996956",
-        "pexels:5254703",
-        "pexels:33046834",
-        "pexels:5192330",
-        "pixabay:1905281",
-        "pixabay:6999638",
-        "pixabay:2157211",
-        "pixabay:1408490"
-      ],
-      "moTa": "A person refuels a scooter with gasoline using a red nozzle, outdoors on a sunny day.",
-      "credit": "Ảnh: cottonbro studio · Pexels",
-      "artist": "cottonbro studio",
-      "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/a-person-in-white-skirt-filling-up-a-motorcycle-with-gas-5594382/"
+      "spec": "ai:a Vietnamese gas station attendant filling fuel into the open under-seat fuel tank of a scooter, rider waiting beside, daytime, Vietnam, close view of the nozzle and tank, no signboards, no text anywhere, no license plates:1",
+      "nguon": "ai",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): a Vietnamese gas station attendant filling fuel into the open under-seat fuel tank of a scooter, rider waiting beside, daytime, Vietnam, close view of the nozzle and tank, no signboards, no text anywhere, no license plates",
+      "credit": "Ảnh minh họa tạo bằng AI",
+      "artist": "AI",
+      "license": "Ảnh tạo bằng AI",
+      "source": ""
     }
   ]
 }
