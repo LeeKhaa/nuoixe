@@ -1,5 +1,6 @@
 // Thẻ <head> từng trang: tiêu đề, mô tả, canonical, Open Graph, JSON-LD. Giống app/views/layouts/main.html.
 import type { PageData } from '../../types/page';
+import { asset } from '../../lib/asset';
 
 const FONTS = ['be-vietnam-pro-latin-400', 'be-vietnam-pro-vietnamese-400', 'be-vietnam-pro-latin-500', 'be-vietnam-pro-vietnamese-500',
   'be-vietnam-pro-latin-600', 'be-vietnam-pro-vietnamese-600', 'be-vietnam-pro-latin-700', 'be-vietnam-pro-vietnamese-700',
@@ -41,10 +42,10 @@ export function DocumentHead({ d }: { d: PageData }) {
     <script dangerouslySetInnerHTML={{ __html: THEME }} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     {FONTS.map((f) => <link rel="preload" href={`/fonts/${f}-normal.woff2`} as="font" type="font/woff2" crossOrigin="" key={f} />)}
-    <link rel="stylesheet" href="/css/fonts.css" />
-    <link rel="stylesheet" href="/css/tokens.css" />
-    <link rel="stylesheet" href="/css/components.css" />
-    <link rel="stylesheet" href="/css/main.css" />
-    <link rel="stylesheet" href="/css/mobile.css" media="(max-width: 899px)" />
+    <link rel="stylesheet" href={asset('/css/fonts.css')} />
+    <link rel="stylesheet" href={asset('/css/tokens.css')} />
+    <link rel="stylesheet" href={asset('/css/components.css')} />
+    <link rel="stylesheet" href={asset('/css/main.css')} />
+    <link rel="stylesheet" href={asset('/css/mobile.css')} media="(max-width: 899px)" />
   </>;
 }
