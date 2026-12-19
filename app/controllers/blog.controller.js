@@ -104,6 +104,8 @@ export function list(page = 1) {
   }).filter((t) => t.count);
   const from = (page - 1) * PER_PAGE + 1;
   const path = pagePath(page);
+  const to = Math.min(from + PER_PAGE - 1, all.length);
+  const range = to > from ? `${from}–${to}` : `${from}`;
   return {
     view: 'pages/blog-list',
     data: {
@@ -111,7 +113,7 @@ export function list(page = 1) {
         title: page === 1 ? 'Blog: tiền nuôi xe, trả góp, chọn xe' : `Blog: tiền nuôi xe, trả góp, chọn xe (trang ${page})`,
         description: page === 1
           ? 'Bài ngắn, có số, có nguồn về chi phí nuôi xe máy, trả góp và chọn xe. Số trong bài tính bằng công cụ của Cẩm Nang Xe Việt.'
-          : `Trang ${page}/${pages} các bài viết về chi phí nuôi xe máy, trả góp và chọn xe của Cẩm Nang Xe Việt, mới cập nhật trước.`,
+          : `Trang ${page}/${pages} blog Cẩm Nang Xe Việt: bài ${range} trong ${all.length} bài về tiền nuôi xe máy, trả góp, chọn xe, luật và thi bằng lái, mới cập nhật trước.`,
         path, current: '/blog',
         crumbs: page === 1 ? [{ name: 'Blog', path: '/blog' }] : [{ name: 'Blog', path: '/blog' }, { name: `Trang ${page}`, path }],
       }),

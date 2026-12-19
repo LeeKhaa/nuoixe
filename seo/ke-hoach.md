@@ -51,9 +51,17 @@ Site mới (Google bắt đầu hiển thị từ 8/12), nên tháng này lo **n
 - [x] 16/12: link ngữ cảnh tới /thi-bang-lai-xe-may/thi-thu (từ bài gắn điện thoại, thay link chung tới trang thi) và /muc-phat-xe-may (từ bài sang tên xe cũ), nay 7/7. Lần sau: bài `bao-hiem-xe-may-bat-buoc` có anchor "thi thử bằng lái xe máy" nhưng trỏ /thi-bang-lai-xe-may → đổi sang /thi-thu sau khi đo xong thử nghiệm 15/12 (29/12).
 - [x] 17/12: cập nhật bài cũ `tra-gop-0-phan-tram-co-that-khong` (~830 → ~1.350 chữ, 6 ô `sl.*` mới có nguồn Home Credit; ghi `seo/thu-nghiem.md`).
 - [x] 18/12: /dang-bai đã đăng #7 (phạt nguội, 17/12 trưa), #6 (A1 hay A, 17/12 chiều), đấu giá biển số (18/12 sáng). Thêm link về trụ cột /thi-bang-lai-xe-may cho bài A1 hay A. Cập nhật bài cũ `winner-x-hay-exciter-155` (ghi `seo/thu-nghiem.md`).
+- [x] 19/12: link ngữ cảnh từ `xe-con-tay-nao-tiet-kiem-xang-nhat` tới bài mới `xe-so-hay-xe-ga-tiet-kiem-xang-hon` (ghi `seo/thu-nghiem.md`). Kiểm hai bài mới 18–19/12: link trụ cột /chon-xe-may + công cụ đủ.
 - [ ] Off-page: tìm 1–3 câu hỏi diễn đàn/báo về tiền xăng, trả góp mà công cụ trả lời trực tiếp; soạn sẵn cho chủ web
 
 ## Nhật ký điều hành (mới nhất ở trên)
+
+### 2026-12-19 (thứ Bảy, ngày thường)
+- Sức khỏe: `npm test` 263/263, build đạt. /seo-ky-thuat NHANH: P0 0, P1 0; sửa P2 duy nhất (mô tả /blog/trang/2 quá ngắn).
+- /dang-bai: 18/12 chiều `xe-may-bao-nhieu-kg` (#9), 19/12 sáng `xe-so-hay-xe-ga-tiet-kiem-xang-hon`. Đọc lại: 0 ô số chưa điền, link trụ cột /chon-xe-may + /so-sanh-xe, /chi-phi-nuoi-xe đúng, mỗi bài ~1.500 chữ, 4 ảnh.
+- GSC (Windsor, số đến 17/12): 7 ngày 11–17/12 **17 nhấp / 2.272 hiển thị**; 7 ngày 04–10/12 4 nhấp / 295 hiển thị (site mới, không so được). 17/12 là ngày cao nhất (389 hiển thị). Trang nhiều hiển thị: `cach-tinh-tien-xang-di-lam` 563 (vt 7,0, 3 nhấp), /mua-xe-tra-gop 105 (vt 68), /tra-gop-xe-may 103 (vt 35, từ 44), `gui-xe-may-o-ha-noi…` 75 (vt 6,9, 3 nhấp), /xe/vision 52 (vt 7,0, 1 nhấp). Chưa có biến động thật.
+- Tăng trưởng: 1 link ngữ cảnh tới bài xe số hay xe ga (ghi `seo/thu-nghiem.md`).
+- Chiều nay và sáng mai /dang-bai: #3 (biển số 5 số) chỉ khi có văn bản nguồn; không thì tự chọn theo từ khóa hot, ưu tiên cụm Thi bằng lái/Luật.
 
 ### 2026-12-18 (thứ Sáu, ngày thường)
 - Sức khỏe: `npm test` 258/258, build 745 trang đạt. /seo-ky-thuat NHANH: P0 0, P1 0.
