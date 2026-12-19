@@ -4,6 +4,14 @@
 - Không có việc code nào dở. Commit gần nhất: rút 5 title > 60 ký tự, sửa mô tả /bang-so-lieu, xoá ảnh chụp thử ở gốc repo
   → `kiem-seo.js` P0/P1/P2 đều = 0.
 
+## Đổi 19/12: đa dạng chủ đề bài, nới rà soát số liệu
+- Chủ web: bài quanh xăng nhiều quá; muốn từ khóa hot đa dạng + số liệu mới từ bên ngoài, nới rà soát.
+- `scripts/tu-khoa-hot.js`: thêm seed (xe điện, cấm xe xăng, phạt nguội, sửa chữa, an toàn, ô tô…), gắn `nhom` cho gợi ý, `theoNhom`, `tinMoi` (RSS chuyên mục xe 5 báo, 7 ngày).
+- `dang-bai.md`: luật đa dạng (3 bài/ngày 3 nhóm, xăng ≤ 1 bài/3 ngày, ≥ 1 bài thời sự/ngày), tiêu chí "Đa dạng" thay "Liên kết công cụ".
+- `viet-bai.md` Bước 2: 1 nguồn báo chính thống là đủ, được lấy số từ web, số đề xuất ghi rõ. Vẫn giữ: không bịa, số qua `{{sl.*}}` có link + trích dẫn.
+- `blog.check.js`: ngày, giờ, số hiệu QCVN/TCVN không còn bị coi là số tự viết.
+- `seo/ke-hoach.md`: "Ngân hàng chủ đề đa dạng" (17 từ khóa, 6 nhóm).
+
 ## Việc tiếp theo
 1. **Chủ web kiểm tra GH_TOKEN**: mở https://camnangxeviet.com/api/nhac-gio, phải thấy `coToken: true`
    (cần cho nhắc giờ dự phòng, trong đó có việc dựng lại web ngày 01/03/2027).

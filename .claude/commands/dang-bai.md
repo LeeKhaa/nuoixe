@@ -28,6 +28,16 @@ Quy tắc viết, số liệu, SEO và tự kiểm chi tiết: **`.claude/comman
 - Không mua/spam backlink, không tạo trang rác, không nhồi từ khóa.
 - **Gặp lỗi** (không vào được repo, Search Console…): dừng phần đó, ghi lỗi rõ ràng vào nhật ký và báo cáo, phần nào làm được thì vẫn làm.
 
+# Đa dạng chủ đề (chủ web 19/12)
+
+Chủ web chê bài cứ xoay quanh xăng. Từ 19/12:
+
+- **Nhóm chủ đề** (khớp `theoNhom` trong `data/tu-khoa-goi-y.json`): `xe-dien` (xe máy điện, pin, sạc, đổi xe xăng sang điện, cấm xe xăng), `luat-giay-to` (phạt, phạt nguội, bằng lái, đăng ký, biển số, định danh, VNeID), `sua-chua-bao-duong` (hỏng hóc, ngập nước, ắc quy, lốp, phanh), `an-toan-di-lai` (mũ bảo hiểm, chở trẻ em, đi Tết, phượt, mưa bão), `mua-ban-gia-xe` (giá xe tháng này, mẫu mới ra mắt, xe cũ, so sánh), `o-to` (thi bằng B, đăng kiểm, giá lăn bánh, ô tô điện), `xang-chi-phi` (xăng, hao xăng, chi phí nuôi xe).
+- **3 bài trong ngày thuộc 3 nhóm khác nhau.** Nhóm `xang-chi-phi` **tối đa 1 bài mỗi 3 ngày** (site đã có nhiều bài nhóm này); nhóm nào chưa có bài trong 7 ngày thì được cộng ưu tiên.
+- **Mỗi ngày ít nhất 1 bài thời sự** lấy từ `tinMoi` (tin xe 7 ngày qua của báo lớn) hoặc tìm web: chính sách mới, mẫu xe mới, số liệu thị trường mới, sự kiện. Góc viết: "điều này ảnh hưởng gì tới người đi xe, phải làm gì", có số mới nhất và nguồn báo.
+- Bài không cần xoay quanh số liệu của site: được dùng số liệu bên ngoài (Bước 5) làm xương sống bài. Link công cụ vẫn cần 1 cái nhưng chọn cái hợp nhất (mức phạt, thi thử, giá lăn bánh, so sánh xe, tìm xe, xe điện hay xăng…), không bẻ bài cho khớp công cụ.
+- Ngân hàng chủ đề gợi ý: `seo/ke-hoach.md` mục "Ngân hàng chủ đề đa dạng".
+
 # Bộ skill SEO-AEO-GEO Ultimate
 
 Chủ site yêu cầu dùng bộ skill **SEO-AEO-GEO Ultimate** (`seo-aeo-geo-ultimate:*`), gọi bằng công cụ Skill, phạm vi chỉ **1 bài, 1 từ khóa** (không chạy `seo-aeo-geo-ultimate:seo` tổng hay audit cả site):
@@ -70,8 +80,8 @@ Windsor.ai, connector `searchconsole`, tài khoản `sc-domain:camnangxeviet.com
 
 # Bước 3. Tìm từ khóa hot
 
-1. `data/tu-khoa-goi-y.json` (workflow "Từ khóa hot" cập nhật mỗi ngày): `xuHuong` = xu hướng Google Trends VN, `goiY` = gợi ý tìm kiếm Google xếp theo điểm phổ biến.
-2. Tìm web: tin xe máy Việt Nam **7 ngày qua** (luật/nghị định mới, mức phạt, mẫu xe mới, giá xăng, biển số, khí thải, đăng kiểm…).
+1. `data/tu-khoa-goi-y.json` (workflow "Từ khóa hot" cập nhật mỗi ngày): `xuHuong` = xu hướng Google Trends VN, `goiY` = gợi ý tìm kiếm Google xếp theo điểm phổ biến (mỗi dòng có `nhom`), `theoNhom` = gợi ý gom theo nhóm chủ đề, `tinMoi` = tiêu đề + link tin xe 7 ngày qua (VnExpress, Tuổi Trẻ, Thanh Niên, Dân Trí, Vietnamnet).
+2. Tìm web (WebSearch): tin xe máy, ô tô Việt Nam **7 ngày qua** ở **mọi nhóm** (xe điện, chính sách, mẫu xe mới, giá xe tháng này, số liệu thị trường VAMM, phạt nguội, đăng ký xe, an toàn, mùa Tết/mưa…), không chỉ giá xăng.
 3. Câu hỏi người dùng hay hỏi: "Mọi người cũng hỏi", gợi ý tìm kiếm, diễn đàn/nhóm (Otofun, Voz, Tinhte, nhóm Facebook xe máy).
 4. Từ khóa đối thủ đang có mà site chưa có (trang tin xe, trang đại lý, trang luật).
 5. Ưu tiên **từ khóa dài, ý định rõ** ("xe máy không chính chủ phạt bao nhiêu 2025" hơn "phạt xe máy").
@@ -85,7 +95,7 @@ Chấm mỗi ứng viên **1–5** theo 5 tiêu chí, cộng điểm (tối đa 
 | Nhu cầu tìm kiếm | có trong GSC với hiển thị cao, hoặc điểm `goiY` cao, hoặc trong `xuHuong` |
 | Thời sự | có tin/quy định mới trong 7 ngày qua |
 | Khả năng thắng | kết quả top hiện tại mỏng/cũ/thiếu số; site có dữ liệu hoặc góc nhìn mà họ chưa có |
-| Liên kết công cụ | dẫn tự nhiên tới một công cụ của site (`TOOLS` trong `app/models/blog.model.js`) |
+| Đa dạng | nhóm chủ đề chưa có bài trong 7 ngày (5), có 1 bài (3), nhóm `xang-chi-phi` hoặc nhóm đã có ≥ 2 bài trong 7 ngày (1) |
 | Không trùng | không bài nào của site đang nhắm cùng ý định |
 
 Chạy `seo-aeo-geo-ultimate:seo-research` với ứng viên tốt nhất để kiểm ý định và ăn thịt từ khóa (kể cả với trang công cụ như `/kiem-dinh-khi-thai`, `/muc-phat-xe-may`).
@@ -104,7 +114,7 @@ Lập brief bằng `seo-aeo-geo-ultimate:seo-content`, rồi viết theo `viet-b
 - **1.000–2.000 chữ**, viết đủ ý thì dừng, không độn. 1 H1 (là `title`, trong bài chỉ dùng `##`/`###`), ít nhất 3 mục `##`.
 - **Bảng** khi so sánh hoặc liệt kê số (giá, mức phạt, chi phí theo quãng đường…).
 - **FAQ 3–5 câu** ở phần đầu bài (`faq:`), câu hỏi người dùng thật sự hỏi (lấy từ Bước 3.3), trả lời 1–2 câu.
-- **Mọi con số có nguồn và ngày tra**: số trên site lấy từ ô `{{khóa}}` (`node scripts/kiem-bai.js --khoa`); số mới research thêm vào `data/so-lieu-blog.json` với link nguồn, đoạn trích chứa số và ngày tra (test bắt buộc). Trong bài, nêu nguồn bằng chữ ("theo Nghị định 168/2024/NĐ-CP", "giá Petrolimex ngày 10/12/2025"). Nguồn ưu tiên: trang hãng xe, chinhphu.vn, thuvienphapluat.vn, csgt.vn, Petrolimex, Bộ Công an, Bộ GTVT/Bộ Xây dựng. **Không có nguồn thì không đưa số.**
+- **Mọi con số có nguồn** (rà soát đã nới 19/12, chi tiết `viet-bai.md` Bước 2): số trên site lấy từ ô `{{khóa}}` (`node scripts/kiem-bai.js --khoa`); số bên ngoài thêm vào `data/so-lieu-blog.json` với link + đoạn trích chứa số + ngày tra, **1 nguồn báo chính thống là đủ**, số mới nhất được ưu tiên (doanh số, thị phần, giá xe tháng này, mức hỗ trợ đề xuất, số vụ vi phạm…). Trong bài nêu nguồn bằng chữ ("theo VnExpress ngày 17/12/2026", "theo Nghị định 168/2024/NĐ-CP"). Số đề xuất/dự kiến ghi rõ là đề xuất. **Không có nguồn thì không đưa số.**
 - **Link nội bộ 2–4 cái** tới bài blog, trang trụ cột hoặc trang xe `/xe/<slug>`, **và ít nhất 1 link tới Công cụ/Tra cứu** (chi phí, trả góp, giá lăn bánh, giá xăng, mức phạt, so sánh…). Không link ra ngoài.
 - **Từ khóa chính** ở `title`, đoạn đầu và 1–2 mục `##`, không nhồi.
 - `title` **≤ 60 ký tự** (30–60), `description` **140–155 ký tự** sau khi điền số, không giật tít.
@@ -117,8 +127,9 @@ Build bản đã điền số (`BLOG_DRAFTS=1 npm run build`, đọc `dist/blog/
 
 1. Sapo có dẫn dắt + CTA mà không lộ đáp án? Mục `##` đầu tiên trả lời thẳng đúng ý định tìm kiếm chưa?
 2. Có ít nhất 1 góc nhìn/thông tin mà top 3 Google hiện tại chưa có (bảng tính theo xe, số từ công cụ của site, so sánh cụ thể…)? Ghi rõ là gì.
-3. Mọi con số có nguồn và ngày chưa?
-4. Thông tin pháp luật còn hiệu lực chưa (văn bản chưa bị thay thế, mức phạt đúng văn bản hiện hành)?
+3. Mọi con số có link nguồn (1 nguồn báo chính thống là đủ)? Số đề xuất/dự kiến đã ghi rõ là đề xuất chưa?
+4. Thông tin pháp luật còn hiệu lực chưa (văn bản chưa bị thay thế, mức phạt đúng văn bản hiện hành)? Chính sách đang dự thảo thì ghi rõ "dự thảo", ngày tin.
+4b. Bài có thuộc nhóm chủ đề khác 2 bài còn lại của ngày, và đúng giới hạn nhóm `xang-chi-phi`?
 5. Không trùng từ khóa với bài cũ?
 6. Có link nội bộ và link công cụ?
 7. Title/description đúng độ dài, không giật tít?

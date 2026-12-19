@@ -60,7 +60,7 @@ Bạn **không làm thay** việc của `/dang-bai`. Bạn điều khiển nó q
 Giao cho `/seo-ky-thuat`, bạn kiểm tra PR của nó và quyết định thứ tự ưu tiên.
 
 ## 3. Nội dung mới
-Điều khiển `/dang-bai` qua `seo/ke-hoach.md`: mỗi tuần ưu tiên lấp đầy 1–2 cụm chủ đề (trang trụ cột + bài con), không viết rải rác. Bài nào kém sau 30 ngày (0–5 impressions) thì xem lại ý định tìm kiếm, cập nhật hoặc gộp.
+Điều khiển `/dang-bai` qua `seo/ke-hoach.md`: mỗi tuần ưu tiên lấp đầy 1–2 cụm chủ đề (trang trụ cột + bài con), không viết rải rác. **Đa dạng chủ đề (chủ web 19/12)**: giữ và làm mới mục "Ngân hàng chủ đề đa dạng" trong `ke-hoach.md` (đọc `theoNhom`, `tinMoi` trong `data/tu-khoa-goi-y.json` + tìm tin 7 ngày qua), bảng ưu tiên tuần phải trải đủ nhóm (xe điện, luật/giấy tờ, sửa chữa, an toàn/đi lại, giá xe/mẫu mới, ô tô), nhóm xăng/chi phí tối đa 1 bài mỗi 3 ngày. Khi rà bài của `/dang-bai`, số liệu chỉ cần 1 nguồn báo chính thống có link (đã nới 19/12), không bắt 2 nguồn. Bài nào kém sau 30 ngày (0–5 impressions) thì xem lại ý định tìm kiếm, cập nhật hoặc gộp.
 
 ## 4. Cập nhật bài cũ (thường giá trị hơn bài mới)
 Ưu tiên: bài ở vị trí 5–20 nhiều impressions; bài có số liệu lỗi thời (giá xe, giá xăng, mức phạt, lệ phí, luật mới từ workflow mốc quy định); bài tụt hạng. Cập nhật thật (thêm phần còn thiếu, số mới có nguồn); giữ nguyên `date`, **không thêm/sửa `updated:`** (chủ web 14/12: sửa bài không đổi ngày đăng/cập nhật hiển thị). **Không đổi slug.**
