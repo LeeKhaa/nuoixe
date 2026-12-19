@@ -1,6 +1,6 @@
 ---
 title: "Xe số hay xe ga tiết kiệm xăng hơn? Bảng so theo từng cặp xe"
-description: "Xe số hay xe ga tiết kiệm xăng hơn: {{future-125-fi.ten}} {{future-125-fi.l100}}, {{lead-125.ten}} {{lead-125.l100}}. Bảng so từng cặp cùng hãng, tiền xăng mỗi tháng, khi nào chênh đáng kể."
+description: "Xe số hay xe ga tiết kiệm xăng hơn: {{future-125-fi.ten}} ăn {{future-125-fi.l100}} lít/100 km, {{lead-125.ten}} {{lead-125.l100}}. Bảng so từng cặp cùng hãng và tiền xăng mỗi tháng."
 date: 2026-12-19T08:30
 draft: true
 keyword: "xe số hay xe ga tiết kiệm xăng hơn"
@@ -29,28 +29,28 @@ faq:
 ---
 ## Xe số hay xe ga tiết kiệm xăng hơn?
 
-**So cùng hãng và cùng tầm máy, xe số tiết kiệm xăng hơn xe ga, nhưng mức chênh rất khác nhau giữa từng cặp.** Chênh rõ nhất là {{future-125-fi.ten}} ({{future-125-fi.l100}}) với {{lead-125.ten}} ({{lead-125.l100}}). Còn {{wave-alpha-110.ten}} ({{wave-alpha-110.l100}}) với {{vision.ten}} ({{vision.l100}}), hay {{jupiter-finn.ten}} ({{jupiter-finn.l100}}) với {{grande.ten}} ({{grande.l100}}), gần như ngang nhau.
+**So cùng hãng và cùng tầm máy, xe số tiết kiệm xăng hơn xe ga, nhưng mức chênh rất khác nhau giữa từng cặp.** Tính theo lít xăng cho 100 km, chênh rõ nhất là {{future-125-fi.ten}} ({{future-125-fi.l100}}) với {{lead-125.ten}} ({{lead-125.l100}}). Còn {{wave-alpha-110.ten}} ({{wave-alpha-110.l100}}) với {{vision.ten}} ({{vision.l100}}), hay {{jupiter-finn.ten}} ({{jupiter-finn.l100}}) với {{grande.ten}} ({{grande.l100}}), gần như ngang nhau.
 
-Cũng có ngoại lệ ngược chiều: {{sirius.ten}} bản thường ăn {{sirius.l100}}, nhiều hơn cả {{vision.ten}} và {{grande.ten}}. Vì vậy câu "xe số chắc chắn đỡ tốn xăng hơn" chỉ đúng khi bạn so đúng cặp.
+Cũng có ngoại lệ ngược chiều: {{sirius.ten}} bản thường ăn {{sirius.l100}} lít/100 km, nhiều hơn cả {{vision.ten}} và {{grande.ten}}. Vì vậy câu "xe số chắc chắn đỡ tốn xăng hơn" chỉ đúng khi bạn so đúng cặp.
 
 Số trong bài là mức tiêu hao nhiên liệu do Honda Việt Nam và Yamaha Việt Nam công bố trên trang sản phẩm, tra ngày {{ngay-du-lieu}}. Đây là số đo trong điều kiện thử của hãng, đi thực tế trong phố đông, chở nặng hay tăng ga gấp thì thường tốn hơn. Tiền xăng tính theo giá {{xang.gia}} ({{xang.ghi-chu}}).
 
 ## Bảng mức ăn xăng xe số và xe ga cùng hãng
 
-Bảng dưới xếp các mẫu đang bán theo hãng, xe số một cột, xe ga một cột, để so trong cùng một hãng (hai hãng có thể đo khác nhau, nên so chéo hãng chỉ để tham khảo).
+Bảng dưới xếp các mẫu đang bán theo hãng (Honda ở trên, Yamaha ở dưới), xe số một cột, xe ga một cột, để so trong cùng một hãng (hai hãng có thể đo khác nhau, nên so chéo hãng chỉ để tham khảo).
 
-| Hãng | Xe số | Ăn xăng | Xe ga | Ăn xăng |
-|---|---|---|---|---|
-| Honda | [{{future-125-fi.ten}}](/xe/future-125-fi) | {{future-125-fi.l100}} | [{{vision.ten}}](/xe/vision) | {{vision.l100}} |
-| Honda | [{{wave-rsx.ten}}](/xe/wave-rsx) | {{wave-rsx.l100}} | [{{lead-125.ten}}](/xe/lead-125) | {{lead-125.l100}} |
-| Honda | [{{wave-alpha-110.ten}}](/xe/wave-alpha-110) | {{wave-alpha-110.l100}} | [{{vario-125.ten}}](/xe/vario-125) | {{vario-125.l100}} |
-| Honda | [{{blade.ten}}](/xe/blade) | {{blade.l100}} | [{{air-blade-125.ten}}](/xe/air-blade-125) | {{air-blade-125.l100}} |
-| Honda | | | [{{sh-mode-125.ten}}](/xe/sh-mode-125) | {{sh-mode-125.l100}} |
-| Yamaha | [{{jupiter-finn.ten}}](/xe/jupiter-finn) | {{jupiter-finn.l100}} | [{{gear-125-hybrid.ten}}](/xe/gear-125-hybrid) | {{gear-125-hybrid.l100}} |
-| Yamaha | [{{sirius-fi.ten}}](/xe/sirius-fi) | {{sirius-fi.l100}} | [{{grande.ten}}](/xe/grande) | {{grande.l100}} |
-| Yamaha | [{{sirius.ten}}](/xe/sirius) | {{sirius.l100}} | [{{latte.ten}}](/xe/latte) | {{latte.l100}} |
-| Yamaha | | | [{{janus-125.ten}}](/xe/janus-125) | {{janus-125.l100}} |
-| Yamaha | | | [{{freego.ten}}](/xe/freego) | {{freego.l100}} |
+| Xe số | Lít/100 km | Xe ga | Lít/100 km |
+|---|---|---|---|
+| [{{future-125-fi.ten}}](/xe/future-125-fi) | {{future-125-fi.l100}} | [{{vision.ten}}](/xe/vision) | {{vision.l100}} |
+| [{{wave-rsx.ten}}](/xe/wave-rsx) | {{wave-rsx.l100}} | [{{lead-125.ten}}](/xe/lead-125) | {{lead-125.l100}} |
+| [{{wave-alpha-110.ten}}](/xe/wave-alpha-110) | {{wave-alpha-110.l100}} | [{{vario-125.ten}}](/xe/vario-125) | {{vario-125.l100}} |
+| [{{blade.ten}}](/xe/blade) | {{blade.l100}} | [{{air-blade-125.ten}}](/xe/air-blade-125) | {{air-blade-125.l100}} |
+| | | [{{sh-mode-125.ten}}](/xe/sh-mode-125) | {{sh-mode-125.l100}} |
+| [{{jupiter-finn.ten}}](/xe/jupiter-finn) | {{jupiter-finn.l100}} | [{{gear-125-hybrid.ten}}](/xe/gear-125-hybrid) | {{gear-125-hybrid.l100}} |
+| [{{sirius-fi.ten}}](/xe/sirius-fi) | {{sirius-fi.l100}} | [{{grande.ten}}](/xe/grande) | {{grande.l100}} |
+| [{{sirius.ten}}](/xe/sirius) | {{sirius.l100}} | [{{latte.ten}}](/xe/latte) | {{latte.l100}} |
+| | | [{{janus-125.ten}}](/xe/janus-125) | {{janus-125.l100}} |
+| | | [{{freego.ten}}](/xe/freego) | {{freego.l100}} |
 
 Đọc bảng sẽ thấy ba điều:
 
@@ -66,7 +66,7 @@ Lít trên 100 km khó hình dung, nên quy ra tiền: với người đi 30 km 
 
 ![Người đi xe máy xếp hàng đổ xăng ở cây xăng](anh-2)
 
-| Cặp so sánh | Tiền xăng/tháng (30 km/ngày) | Tiền xăng/tháng (50 km/ngày) | Đổ đầy bình xe ga | Giá đề xuất thấp nhất |
+| Mẫu xe | Tiền xăng/tháng (30 km/ngày) | Tiền xăng/tháng (50 km/ngày) | Đổ đầy bình xe ga | Giá đề xuất thấp nhất |
 |---|---|---|---|---|
 | {{future-125-fi.ten}} | {{future-125-fi.xang30}} | {{future-125-fi.xang50}} | | {{future-125-fi.gia}} |
 | {{lead-125.ten}} | {{lead-125.xang30}} | {{lead-125.xang50}} | {{lead-125.day-binh}} | {{lead-125.gia}} |
