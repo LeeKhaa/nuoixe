@@ -5,6 +5,7 @@ import type { Route } from './+types/xe-list';
 import type { ViewData } from '../types/page';
 import { xe } from '../lib/legacy';
 import { WarnIcon } from '../components/ui/Warn';
+import { SrcFold } from '../components/ui/SrcFold';
 
 type Car = { slug: string; name: string; brand: string; type: string; typeLabel: string; stopped: boolean; price: string; priceMin: number; l100: string; l100Raw: number; tank: string; versions: number };
 type Sort = 'l100' | 'price' | 'name';
@@ -57,7 +58,7 @@ export default function XeList({ loaderData: d }: Route.ComponentProps) {
 
       <div className="table-wrap">
         <table className="table">
-          <caption>Giá niêm yết trên trang chủ hãng ({d.officialHosts}), từ thấp nhất đến cao nhất theo phiên bản, tr = triệu đồng; chưa gồm lệ phí trước bạ, biển số và chênh lệch của đại lý. Cập nhật ngày {d.dataDate}.{d.otherHosts && ` Xe không còn trên trang hãng lấy giá từ: ${d.otherHosts}.`}</caption>
+          <caption><SrcFold>Giá niêm yết trên trang chủ hãng ({d.officialHosts}), từ thấp nhất đến cao nhất theo phiên bản, tr = triệu đồng; chưa gồm lệ phí trước bạ, biển số và chênh lệch của đại lý. Cập nhật ngày {d.dataDate}.{d.otherHosts && ` Xe không còn trên trang hãng lấy giá từ: ${d.otherHosts}.`}</SrcFold></caption>
           <thead><tr><th scope="col">Mẫu xe</th><th scope="col">Loại</th><th scope="col" className="is-num">Giá niêm yết hãng (tr)</th><th scope="col" className="is-num">Ăn xăng (L/100 km)</th><th scope="col" className="is-num">Bình xăng (lít)</th><th scope="col"><span className="visually-hidden">Thao tác</span></th></tr></thead>
           <tbody id="xe-rows">
             {rows.map((c) => <tr key={c.slug} hidden={!match(c, type, brand)}>

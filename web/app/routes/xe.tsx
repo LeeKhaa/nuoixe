@@ -4,6 +4,7 @@ import type { Route } from './+types/xe';
 import type { ViewData } from '../types/page';
 import { xe } from '../lib/legacy';
 import { WarnIcon } from '../components/ui/Warn';
+import { SrcFold } from '../components/ui/SrcFold';
 
 type LV = { label: string; value: string };
 type BudgetRow = { self: boolean; name: string; href: string; type: string; price: string; priceDiff: string; fuel: string; fuelDiff: string; cheaperFuel: boolean; compare: string | null };
@@ -36,7 +37,7 @@ export default function Xe({ loaderData: d }: Route.ComponentProps) {
           <section className="xe-section" aria-labelledby="tien-xang">
             <h2 className="t-h2" id="tien-xang">Tiền xăng mỗi tháng</h2>
             <div className="table-wrap"><table className="table">
-              <caption>{d.xe.name}, đi 26 ngày/tháng, xăng {d.fuelPrice}/lít ({d.fuelNote}). Chưa gồm gửi xe, nhớt, bảo dưỡng.</caption>
+              <caption><SrcFold>{d.xe.name}, đi 26 ngày/tháng, xăng {d.fuelPrice}/lít ({d.fuelNote}). Chưa gồm gửi xe, nhớt, bảo dưỡng.</SrcFold></caption>
               <thead><tr><th scope="col">Quãng đường</th><th scope="col" className="is-num hide-sm">Km/tháng</th><th scope="col" className="is-num">Lít/tháng</th><th scope="col" className="is-num">Tiền xăng</th></tr></thead>
               <tbody>{(d.fuelRows as { label: string; km: string; litres: string; cost: string; selected: boolean }[]).map((r) => <tr key={r.label} className={r.selected ? 'is-selected' : undefined}><th scope="row">{r.label}</th><td className="is-num hide-sm">{r.km}</td><td className="is-num">{r.litres}</td><td className="is-num is-strong">{r.cost}</td></tr>)}</tbody>
             </table></div>
@@ -48,7 +49,7 @@ export default function Xe({ loaderData: d }: Route.ComponentProps) {
           <section className="xe-section" aria-labelledby="gia">
             <h2 className="t-h2" id="gia">Phiên bản và giá niêm yết</h2>
             <div className="table-wrap"><table className="table">
-              <caption>Giá {d.xe.brand} đề xuất. Chưa gồm lệ phí trước bạ, biển số. Giá ở cửa hàng có thể khác.</caption>
+              <caption><SrcFold>Giá {d.xe.brand} đề xuất. Chưa gồm lệ phí trước bạ, biển số. Giá ở cửa hàng có thể khác.</SrcFold></caption>
               <thead><tr><th scope="col">Phiên bản</th><th scope="col" className="is-num">Giá</th></tr></thead>
               <tbody>{(d.versions as { name: string; price: string }[]).map((v) => <tr key={v.name}><th scope="row">{v.name}</th><td className="is-num is-strong">{v.price}</td></tr>)}</tbody>
             </table></div>
@@ -59,7 +60,7 @@ export default function Xe({ loaderData: d }: Route.ComponentProps) {
           <section className="xe-section" aria-labelledby="thong-so">
             <h2 className="t-h2" id="thong-so">Thông số kỹ thuật</h2>
             <div className="table-wrap"><table className="table">
-              {d.specNote && <caption>{d.specNote}.</caption>}
+              {d.specNote && <caption><SrcFold>{d.specNote}.</SrcFold></caption>}
               <tbody>{(d.facts as LV[]).map((f) => <tr key={f.label}><th scope="row">{f.label}</th><td className="is-num">{f.value}</td></tr>)}</tbody>
             </table></div>
             {!d.stopped && <p><a href={d.links.compare}>So sánh thông số với xe khác</a></p>}

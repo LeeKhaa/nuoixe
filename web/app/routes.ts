@@ -1,8 +1,9 @@
 // Bảng đường dẫn của bản React. Thêm trang: tạo routes/<tên>.tsx (loader + component), thêm 1 dòng ở đây
 // và thêm đường dẫn vào MIGRATED ở web/prerender.ts (dựng sẵn HTML cho các trang này).
-import { type RouteConfig, route } from '@react-router/dev/routes';
+import { type RouteConfig, index, route } from '@react-router/dev/routes';
 
 export default [
+  index('routes/home.tsx'),
   route('gioi-thieu', 'routes/gioi-thieu.tsx'),
   route('blog', 'routes/blog-list.tsx', { id: 'blog' }),
   route('blog/trang/:n', 'routes/blog-list.tsx', { id: 'blog-trang' }),
@@ -22,6 +23,9 @@ export default [
   route('tim-xe', 'routes/tim-xe.tsx'),
   route('gia-lan-banh', 'routes/lan-banh.tsx'),
   route('gia-lan-banh/:slug', 'routes/lan-banh-xe.tsx'),
+  route('so-sanh-xe', 'routes/so-sanh.tsx'),
+  route('chi-phi-nuoi-xe', 'routes/chi-phi.tsx'),
+  route('tra-gop-xe-may', 'routes/tra-gop.tsx'),
   route(':hub', 'routes/cum.tsx'), // trang trụ cột chủ đề
 ] satisfies RouteConfig;
 

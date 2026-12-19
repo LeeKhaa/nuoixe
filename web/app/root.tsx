@@ -8,6 +8,7 @@ import { SiteFooter } from './components/layout/SiteFooter';
 import { ChatWidget } from './components/layout/ChatWidget';
 import { ToolPosts } from './components/layout/ToolPosts';
 import { useToolPage } from './hooks/useToolPage';
+import { ResultBar } from './components/tool/ResultBar';
 
 const usePage = () => useMatches().map((m) => m.loaderData as PageData | undefined).filter((x) => x?.site).at(-1);
 
@@ -25,6 +26,7 @@ export function Layout({ children }: { children: ReactNode }) {
         {d && <SiteHeader site={d.site} nav={d.nav} menu={d.menu} menuCurrent={d.menuCurrent} />}
         <main id="noi-dung">{children}{d && <ToolPosts posts={d.toolPosts as never} hub={d.toolHub} />}</main>
         {d && <SiteFooter site={d.site} menu={d.menu} hubs={d.hubs} dataUpdated={d.dataUpdated} />}
+        {d && <ResultBar />}
         {d?.site.chatEnabled && !d.noindex && <ChatWidget turnstile={d.site.turnstileSiteKey} />}
         {d?.site.analyticsToken && <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: d.site.analyticsToken })} />}
         <ScrollRestoration />
