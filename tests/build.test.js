@@ -309,7 +309,9 @@ test('4 bài blog có trang, có trong sitemap và RSS; không còn {{ }} chưa 
     assert.ok(p.toc.length >= 2, `${p.slug}: mục lục`);
     for (const t of p.toc) assert.match(html, new RegExp(`<h2 id="${t.id}">`), `${p.slug}#${t.id}`);
   }
-  assert.match(read('/blog/index.html'), /href="\/blog\/lai-phang-va-lai-giam-dan"/);
+  // Bài cũ có thể đã sang trang 2, 3… của danh sách (bài mới đăng mỗi ngày)
+  const lists = ['/blog/index.html', ...fs.readdirSync(new URL('../dist/blog/trang/', import.meta.url)).map((n) => `/blog/trang/${n}/index.html`)];
+  assert.ok(lists.some((f) => read(f).includes('href="/blog/lai-phang-va-lai-giam-dan"')), 'danh sách blog thiếu bài lãi phẳng');
 });
 
 test('số trong bài lãi phẳng khớp model trả góp', () => {
