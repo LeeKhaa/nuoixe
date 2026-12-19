@@ -5,3 +5,5 @@ dist/
 .wrangler/
 .dev.vars
 ung-vien/
+web/build/
+web/.react-router/

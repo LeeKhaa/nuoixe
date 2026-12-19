@@ -1,0 +1,37 @@
+// Khung HTML chung. Dữ liệu trang (tiêu đề, menu…) lấy từ loader của trang đang mở.
+import { Links, Meta, Outlet, Scripts, ScrollRestoration, useMatches } from 'react-router';
+import type { ReactNode } from 'react';
+import type { PageData } from './types/page';
+import { DocumentHead } from './components/layout/DocumentHead';
+import { SiteHeader } from './components/layout/SiteHeader';
+import { SiteFooter } from './components/layout/SiteFooter';
+import { ChatWidget } from './components/layout/ChatWidget';
+
+const usePage = () => useMatches().map((m) => m.loaderData as PageData | undefined).filter((x) => x?.site).at(-1);
+
+export function Layout({ children }: { children: ReactNode }) {
+  const d = usePage();
+  return (
+    <html lang={d?.site.lang || 'vi'} data-theme="light" suppressHydrationWarning>
+      <head>
+        {d && <DocumentHead d={d} />}
+        <Meta />
+        <Links />
+      </head>
+      <body>
+        <a className="skip-link" href="#noi-dung">Bỏ qua, tới nội dung</a>
+        {d && <SiteHeader site={d.site} nav={d.nav} menu={d.menu} menuCurrent={d.menuCurrent} />}
+        <main id="noi-dung">{children}</main>
+        {d && <SiteFooter site={d.site} menu={d.menu} hubs={d.hubs} dataUpdated={d.dataUpdated} />}
+        {d?.site.chatEnabled && !d.noindex && <ChatWidget turnstile={d.site.turnstileSiteKey} />}
+        {d?.site.analyticsToken && <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: d.site.analyticsToken })} />}
+        <ScrollRestoration />
+        <Scripts />
+      </body>
+    </html>
+  );
+}
+
+export default function App() {
+  return <Outlet />;
+}

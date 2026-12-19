@@ -1636,3 +1636,6 @@ a.bn-thumb { text-decoration: none; }
   .bn-tabs a { white-space: nowrap; padding: 6px 10px; }
   .bn-head .bl-search { width: 200px; flex: none; }
 }
+
+/* Chân trang: đoạn giới thiệu dưới logo (bản React không dùng style viết trong thẻ) */
+.site-footer__about { margin: 12px 0 0; max-width: 340px; }

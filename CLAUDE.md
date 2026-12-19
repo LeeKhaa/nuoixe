@@ -27,6 +27,22 @@ tests/                   node:test (~263 test)
 .github/workflows/       ci.yml + việc tự động (giá xăng, giá xe, mốc quy định, dựng lại ngày đổi, IndexNow…)
 ```
 
+## Bản React (đang chuyển dần, chưa lên web)
+React Router 8 (chế độ framework) + TypeScript trong `web/`, chạy song song với build cũ. Mọi trang prerender ra HTML.
+```
+web/react-router.config.ts  prerender danh sách trang
+web/app/routes.ts           bảng đường dẫn + prerenderPaths (thêm trang: 1 dòng mỗi chỗ)
+web/app/root.tsx            khung HTML chung (head, header, footer, trợ lý)
+web/app/routes/*.tsx        mỗi trang: loader (= controller, gọi model) + component (= view)
+web/app/components/layout/  SiteHeader, SiteFooter, DocumentHead, ChatWidget…
+web/app/hooks/              hành vi giao diện (menu ☰, thả xuống…), thay dần public/js/nuoixe.js
+web/app/lib/legacy.ts       cầu nối tới controller/model cũ (app/), chỉ chạy lúc build
+web/app/types/              kiểu dữ liệu dùng chung
+```
+- `npm run web:build`, `npm run web:typecheck`; `node scripts/so-sanh-react.js` so từng trang với `dist/` (có test).
+- Không dùng Tailwind (đã có tokens.json + CSS). Trang đã chuyển không tải nuoixe.js (DOM do React quản).
+- Đã chuyển: /gioi-thieu. Bước sau: blog + trang trụ cột → công cụ → thi bằng lái → /admin → Worker.
+
 ## Chạy, kiểm tra, deploy
 ```bash
 npm ci
