@@ -1,5 +1,5 @@
 {
-  "hash": "978da4b947a9",
+  "hash": "9a4f04ced196",
   "cover": "cover.jpg",
   "items": [
     {
@@ -62,9 +62,9 @@
         800,
         1200
       ],
-      "spec": "ai:a Vietnamese gas station attendant filling fuel into the open under-seat fuel tank of a scooter, rider waiting beside, daytime, Vietnam, close view of the nozzle and tank, no signboards, no text anywhere, no license plates:1",
+      "spec": "ai:close-up of a hand holding a plain silver fuel nozzle inserted into the open fuel tank under the lifted seat of a white scooter, blurred tropical street background in Vietnam, natural daylight, plain surfaces, no fuel pump, no screens, no signboards, no logos, no text anywhere:2",
       "nguon": "ai",
-      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): a Vietnamese gas station attendant filling fuel into the open under-seat fuel tank of a scooter, rider waiting beside, daytime, Vietnam, close view of the nozzle and tank, no signboards, no text anywhere, no license plates",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): close-up of a hand holding a plain silver fuel nozzle inserted into the open fuel tank under the lifted seat of a white scooter, blurred tropical street background in Vietnam, natural daylight, plain surfaces, no fuel pump, no screens, no signboards, no log",
       "credit": "Ảnh minh họa tạo bằng AI",
       "artist": "AI",
       "license": "Ảnh tạo bằng AI",
