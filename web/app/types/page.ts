@@ -23,4 +23,10 @@ export interface PageData {
   menuCurrent?: boolean;
   hubs: Link[];
   dataUpdated?: string;
+  toolPosts?: import('./blog').PostCard[] & { dateText: string }[];
+  toolHub?: { href: string; title: string } | null;
 }
+
+// Dữ liệu trang từ controller cũ chưa khai kiểu chi tiết (JS): truy cập trường tự do, chuyển dần sang kiểu riêng
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+export type ViewData = PageData & Record<string, any>;

@@ -10,7 +10,7 @@ const read = (dir, p) => fs.readFileSync(path.join(dir, p, 'index.html'), 'utf8'
 const unesc = (s) => s.replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 const attr = (html, re) => [...html.matchAll(re)].map((m) => unesc(m[1]));
 const text = (html) => unesc((html.match(/<main[^>]*>([\s\S]*?)<\/main>/) || [])[1] || '')
-  .replace(/<!--[\s\S]*?-->/g, '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+  .replace(/<!--[\s\S]*?-->/g, '').replace(/<script[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
 
 // Phần cần giống: tiêu đề, mô tả, robots, canonical, og, JSON-LD, đầu trang, chữ trong <main>, các link
 export function seo(html) {
@@ -32,7 +32,12 @@ export function diff(p) {
 
 if (import.meta.url === `file://${process.argv[1]}`) {
   const bad = prerenderPaths.flatMap(diff);
-  for (const d of bad) console.log(`✗ ${d.path} ${d.field}\n  cũ:   ${JSON.stringify(d.old).slice(0, 400)}\n  mới:  ${JSON.stringify(d.new).slice(0, 400)}`);
+  // Chỉ in đoạn quanh chỗ khác đầu tiên
+  const at = (a, b) => { let i = 0; while (i < a.length && a[i] === b[i]) i++; return Math.max(0, i - 80); };
+  for (const d of bad) {
+    const a = JSON.stringify(d.old), b = JSON.stringify(d.new), i = at(a, b);
+    console.log(`✗ ${d.path} ${d.field}\n  cũ:   …${a.slice(i, i + 300)}\n  mới:  …${b.slice(i, i + 300)}`);
+  }
   console.log(bad.length ? `${bad.length} chỗ lệch` : `✓ ${prerenderPaths.length} trang giống bản cũ`);
   process.exitCode = bad.length ? 1 : 0;
 }

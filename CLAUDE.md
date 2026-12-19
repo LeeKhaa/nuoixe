@@ -41,7 +41,10 @@ web/app/types/              kiểu dữ liệu dùng chung
 ```
 - `npm run web:build`, `npm run web:typecheck`; `node scripts/so-sanh-react.js` so từng trang với `dist/` (có test).
 - Không dùng Tailwind (đã có tokens.json + CSS). Trang đã chuyển không tải nuoixe.js (DOM do React quản).
-- Đã chuyển: /gioi-thieu, blog (danh sách, từng bài), 4 trang trụ cột. Bước sau: công cụ → thi bằng lái → /admin → Worker.
+- Đã chuyển: trang tĩnh (giới thiệu, liên hệ, bảo mật, điều khoản, lệ phí thi), blog, 4 trang trụ cột, giá xăng,
+  mức phạt xe máy/ô tô, /xe và /xe/<mã>. Còn: công cụ có form (chi phí, trả góp, so sánh, lăn bánh, tìm xe, xe điện,
+  sang tên, khí thải), trang chủ, 404 → thi bằng lái → /admin → Worker.
+- Trang controller cũ chưa khai kiểu: loader trả `ViewData` (types/page.ts), khai kiểu cục bộ khi dùng.
 - Danh sách trang dựng sẵn: `web/prerender.ts` (MIGRATED lọc từ app/routes.js).
 
 ## Chạy, kiểm tra, deploy

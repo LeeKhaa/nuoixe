@@ -7,6 +7,15 @@ export default [
   route('blog', 'routes/blog-list.tsx', { id: 'blog' }),
   route('blog/trang/:n', 'routes/blog-list.tsx', { id: 'blog-trang' }),
   route('blog/:slug', 'routes/blog-post.tsx'),
+  route('lien-he', 'routes/lien-he.tsx'),
+  route('chinh-sach-bao-mat', 'routes/bao-mat.tsx'),
+  route('dieu-khoan', 'routes/dieu-khoan.tsx'),
+  route('le-phi-thi-bang-lai', 'routes/le-phi-thi.tsx'),
+  route('gia-xang', 'routes/gia-xang.tsx'),
+  route('muc-phat-xe-may', 'routes/muc-phat.tsx', { id: 'muc-phat-xe-may' }),
+  route('muc-phat-o-to', 'routes/muc-phat.tsx', { id: 'muc-phat-o-to' }),
+  route('xe', 'routes/xe-list.tsx'),
+  route('xe/:slug', 'routes/xe.tsx'),
   route(':hub', 'routes/cum.tsx'), // trang trụ cột chủ đề
 ] satisfies RouteConfig;
 

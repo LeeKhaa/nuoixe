@@ -3,6 +3,6 @@
 import { routes } from '../app/routes.js';
 
 // Trang đã chuyển sang React
-export const MIGRATED = [/^\/gioi-thieu$/, /^\/blog(\/.*)?$/, /^\/(chon-xe-may|mua-xe-tra-gop|nuoi-xe-may|luat-xe-may)$/];
+export const MIGRATED = [/^\/(gioi-thieu|lien-he|chinh-sach-bao-mat|dieu-khoan|le-phi-thi-bang-lai|gia-xang|muc-phat-xe-may|muc-phat-o-to)$/, /^\/blog(\/.*)?$/, /^\/xe(\/.*)?$/, /^\/(chon-xe-may|mua-xe-tra-gop|nuoi-xe-may|luat-xe-may)$/];
 
 export const prerenderPaths = () => (routes as { path: string }[]).map((r) => r.path).filter((p) => MIGRATED.some((re) => re.test(p)));
