@@ -1,0 +1,142 @@
+{
+  "hash": "52ddd5218faf",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:vietnamese student riding electric scooter school uniform:1:",
+      "nguon": "pexels",
+      "query": "vietnamese student riding electric scooter school uniform",
+      "chon": 1,
+      "chosen": "pexels:36961706",
+      "ungVien": [
+        "pexels:36961706",
+        "pexels:34022704",
+        "pexels:36971446",
+        "pexels:34022739",
+        "pexels:37976703",
+        "pexels:6426067",
+        "pexels:34022740",
+        "pexels:32001509",
+        "pixabay:6210483",
+        "pixabay:1822474",
+        "pixabay:876543",
+        "pixabay:1870022"
+      ],
+      "moTa": "Four young men in school uniforms posing on scooters, showing camaraderie.",
+      "credit": "Ảnh: Hoàng Tiến Anh · Pexels",
+      "artist": "Hoàng Tiến Anh",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/group-of-young-men-on-scooters-in-uniforms-36961706/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:electric scooter parked street vietnam:1:",
+      "nguon": "pexels",
+      "query": "electric scooter parked street vietnam",
+      "chon": 1,
+      "chosen": "pexels:6426067",
+      "ungVien": [
+        "pexels:6426067",
+        "pexels:11520933",
+        "pexels:39048219",
+        "pexels:32381153",
+        "pexels:33267414",
+        "pexels:33267582",
+        "pexels:9322186",
+        "pexels:2930796",
+        "pixabay:6958508",
+        "pixabay:4983759",
+        "pixabay:8104131",
+        "pixabay:517227"
+      ],
+      "moTa": "Man sitting on a scooter parked by a city street, captured in a candid moment.",
+      "credit": "Ảnh: Lan Yao · Pexels",
+      "artist": "Lan Yao",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/a-man-on-a-scooter-6426067/"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:vietnam students riding bicycles after school:1:",
+      "nguon": "pexels",
+      "query": "vietnam students riding bicycles after school",
+      "chon": 1,
+      "chosen": "pexels:36781102",
+      "ungVien": [
+        "pexels:36781102",
+        "pexels:35246239",
+        "pexels:5928425",
+        "pexels:40937775",
+        "pexels:11311995",
+        "pexels:28706860",
+        "pexels:34022738",
+        "pexels:36634657",
+        "pixabay:5833719",
+        "pixabay:5833791",
+        "pixabay:6123173",
+        "pixabay:876543"
+      ],
+      "moTa": "Two teenage girls in school uniforms with red scarves outside a school building.",
+      "credit": "Ảnh: Ngọc Bích Kiều · Pexels",
+      "artist": "Ngọc Bích Kiều",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/teenage-students-in-uniform-with-red-scarves-outdoors-36781102/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:vietnam traffic police checkpoint motorbike:1:",
+      "nguon": "pexels",
+      "query": "vietnam traffic police checkpoint motorbike",
+      "chon": 1,
+      "chosen": "pexels:28994779",
+      "ungVien": [
+        "pexels:28994779",
+        "pexels:27403219",
+        "pexels:32081868",
+        "pexels:27349707",
+        "pexels:35424595",
+        "pexels:35761236",
+        "pexels:30726420",
+        "pexels:34084423",
+        "pixabay:599202",
+        "pixabay:6950344",
+        "pixabay:3989110",
+        "pixabay:6564874"
+      ],
+      "moTa": "Vietnamese traffic officer checks information on the street. Urban setting with graffiti.",
+      "credit": "Ảnh: Mehrajul Karim · Pexels",
+      "artist": "Mehrajul Karim",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/urban-vietnamese-traffic-officer-in-action-28994779/"
+    }
+  ]
+}
