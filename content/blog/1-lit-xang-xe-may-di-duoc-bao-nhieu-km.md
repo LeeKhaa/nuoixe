@@ -14,8 +14,7 @@ anh:
     alt: "Xe côn tay đỗ thành hàng trên phố TP.HCM"
   - pexels: "38095509"
     alt: "Xe máy kẹt giữa dòng ô tô giờ cao điểm ở Hà Nội"
-  - ai: "close-up of a hand holding a plain silver fuel nozzle inserted into the open fuel tank under the lifted seat of a white scooter, blurred tropical street background in Vietnam, natural daylight, plain surfaces, no fuel pump, no screens, no signboards, no logos, no text anywhere"
-    seed: 2
+  - tim: "Vietnam petrol station refueling scooter"
     alt: "Vòi bơm đổ đầy bình xăng dưới yên xe tay ga"
 summary: "1 lít xăng xe máy đi được bao nhiêu km là con số ai cũng muốn biết trước khi mua xe, nhưng hãng lại chỉ ghi lít cho 100 km nên rất khó so. Chênh lệch giữa xe ít hao nhất và hao nhất lớn hơn nhiều người nghĩ. Xem bảng quy đổi cho 30 mẫu xe đang bán và cách tự đo đúng xe của bạn."
 faq:
