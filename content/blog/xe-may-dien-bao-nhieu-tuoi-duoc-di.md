@@ -1,8 +1,8 @@
 ---
 title: "Xe máy điện bao nhiêu tuổi được đi? Luật và mức phạt 2026"
 description: "Xe máy điện bao nhiêu tuổi được đi: đủ {{sl.tuoi-xe-gan-may}} với xe không quá {{sl.xe-gan-may-kw}}, không cần bằng; giao xe cho con chưa đủ tuổi, chủ xe bị phạt tới {{sl.phat-giao-xe-xm-den}}."
-date: 2026-12-19T16:45
-draft: true
+date: 2026-12-19T16:27
+reviewed: 2026-12-19
 keyword: "xe máy điện bao nhiêu tuổi được đi"
 category: luat-xe
 tool: /muc-phat-xe-may
