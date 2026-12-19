@@ -14,8 +14,8 @@ anh:
     alt: "Xe côn tay đỗ thành hàng trên phố TP.HCM"
   - pexels: "38095509"
     alt: "Xe máy kẹt giữa dòng ô tô giờ cao điểm ở Hà Nội"
-  - tim: "Vietnam petrol station refueling scooter"
-    alt: "Vòi bơm đổ đầy bình xăng dưới yên xe tay ga"
+  - pexels: "19708425"
+    alt: "Cây xăng Petrolimex, nơi đổ đầy bình để tự đo"
 summary: "1 lít xăng xe máy đi được bao nhiêu km là con số ai cũng muốn biết trước khi mua xe, nhưng hãng lại chỉ ghi lít cho 100 km nên rất khó so. Chênh lệch giữa xe ít hao nhất và hao nhất lớn hơn nhiều người nghĩ. Xem bảng quy đổi cho 30 mẫu xe đang bán và cách tự đo đúng xe của bạn."
 faq:
   - q: "1 lít xăng xe Wave Alpha đi được bao nhiêu km?"
@@ -140,7 +140,7 @@ Cách đơn giản nhất là đo bằng hai lần đổ đầy bình:
 3. Quay lại đổ đầy bình, ghi số lít vừa đổ trên cột bơm.
 4. Lấy số km đã đi chia cho số lít vừa đổ: ra số km mỗi lít của xe bạn.
 
-![Vòi bơm đổ đầy bình xăng dưới yên xe tay ga](anh-4)
+![Cây xăng Petrolimex, nơi đổ đầy bình để tự đo](anh-4)
 
 Đo hai ba lần rồi lấy trung bình sẽ chính xác hơn, vì mỗi lần vòi ngắt ở mức hơi khác nhau. Nên đổ cùng một cây xăng và cùng loại xăng. Bình xăng mỗi xe chứa bao nhiêu lít, và còn bao nhiêu khi kim chạm vạch E, xem bài [dung tích bình xăng xe máy](/blog/dung-tich-binh-xang-xe-may).
 
