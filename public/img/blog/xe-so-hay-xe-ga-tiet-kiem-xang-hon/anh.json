@@ -1,0 +1,142 @@
+{
+  "hash": "34b82cf919e4",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:honda wave scooter parked street vietnam:1:",
+      "nguon": "pexels",
+      "query": "honda wave scooter parked street vietnam",
+      "chon": 1,
+      "chosen": "pexels:41352630",
+      "ungVien": [
+        "pexels:41352630",
+        "pexels:31353695",
+        "pexels:2044873",
+        "pexels:2830762",
+        "pexels:2044869",
+        "pexels:6762742",
+        "pexels:25533404",
+        "pexels:2044868",
+        "pixabay:6958508",
+        "pixabay:8104131",
+        "pixabay:517227",
+        "pixabay:6753797"
+      ],
+      "moTa": "A motorcycle parked on the edge of a green park in Ho Chi Minh City, providing a serene urban scene.",
+      "credit": "Ảnh: Khải Nguyễn Thanh · Pexels",
+      "artist": "Khải Nguyễn Thanh",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/motorbike-parked-in-ho-chi-minh-city-park-41352630/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:gas station motorbike vietnam:1:",
+      "nguon": "pexels",
+      "query": "gas station motorbike vietnam",
+      "chon": 1,
+      "chosen": "pexels:33046834",
+      "ungVien": [
+        "pexels:33046834",
+        "pexels:19059918",
+        "pexels:21930909",
+        "pexels:19708425",
+        "pexels:14024410",
+        "pexels:35022880",
+        "pexels:19571388",
+        "pexels:10556938",
+        "pixabay:5843476",
+        "pixabay:7379683",
+        "pixabay:8104131",
+        "pixabay:4559795"
+      ],
+      "moTa": "Night view of a Petrolimex gas station illuminated by neon lights with people and motorbikes.",
+      "credit": "Ảnh: meomupmofilm · Pexels",
+      "artist": "meomupmofilm",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/petrolimex-gas-station-at-night-with-neon-lights-33046834/"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:motorbike traffic hanoi rush hour:1:",
+      "nguon": "pexels",
+      "query": "motorbike traffic hanoi rush hour",
+      "chon": 1,
+      "chosen": "pexels:36660890",
+      "ungVien": [
+        "pexels:36660890",
+        "pexels:39014977",
+        "pexels:31842974",
+        "pexels:36649327",
+        "pexels:8467467",
+        "pexels:40611562",
+        "pexels:38095509",
+        "pexels:14364065",
+        "pixabay:701176",
+        "pixabay:599202",
+        "pixabay:7859033",
+        "pixabay:400811"
+      ],
+      "moTa": "Bustling evening street traffic in Hanoi featuring motorcyclists wearing helmets and colorful city lights.",
+      "credit": "Ảnh: Thang Nguyen · Pexels",
+      "artist": "Thang Nguyen",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/evening-traffic-scene-in-hanoi-with-motorcyclists-36660890/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:delivery motorbike vietnam:1:",
+      "nguon": "pexels",
+      "query": "delivery motorbike vietnam",
+      "chon": 1,
+      "chosen": "pexels:39325575",
+      "ungVien": [
+        "pexels:39325575",
+        "pexels:28137396",
+        "pexels:37059721",
+        "pexels:33470146",
+        "pexels:29756709",
+        "pexels:37047922",
+        "pexels:35774329",
+        "pexels:37098544",
+        "pixabay:6753797",
+        "pixabay:5036506",
+        "pixabay:4274609",
+        "pixabay:4863073"
+      ],
+      "moTa": "A vibrant street market scene in Hanoi with motorbikes loaded with goods and people shopping.",
+      "credit": "Ảnh: Duc Nguyen · Pexels",
+      "artist": "Duc Nguyen",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/bustling-hanoi-street-market-scene-with-motorbikes-39325575/"
+    }
+  ]
+}
