@@ -1,8 +1,8 @@
 ---
 title: "Xe số hay xe ga tiết kiệm xăng hơn? Bảng so theo từng cặp xe"
 description: "Xe số hay xe ga tiết kiệm xăng hơn: {{future-125-fi.ten}} ăn {{future-125-fi.l100}} lít/100 km, {{lead-125.ten}} {{lead-125.l100}}. Bảng so từng cặp cùng hãng và tiền xăng mỗi tháng."
-date: 2026-12-19T08:30
-draft: true
+date: 2026-12-19T08:23
+reviewed: 2026-12-19
 keyword: "xe số hay xe ga tiết kiệm xăng hơn"
 category: chon-xe
 tool: /chi-phi-nuoi-xe
