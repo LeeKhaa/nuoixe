@@ -1,8 +1,8 @@
 ---
 title: "Trừ điểm bằng lái xe máy: lỗi nào bị trừ, khi nào phục hồi?"
 description: "Trừ điểm bằng lái xe máy: bảng lỗi bị trừ 2 đến 10 điểm, cách tính khi phạm nhiều lỗi, bao lâu được cộng lại đủ 12 điểm và hết điểm phải thi lại thế nào."
-date: 2026-12-20T08:40
-draft: true
+date: 2026-12-20T08:29
+reviewed: 2026-12-20
 keyword: "trừ điểm bằng lái xe máy"
 category: luat-xe
 tool: /muc-phat-xe-may
