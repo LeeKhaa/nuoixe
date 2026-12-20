@@ -8,9 +8,11 @@ category: kien-thuc
 tool: /chi-phi-nuoi-xe
 cars: [vision, wave-alpha-110, air-blade-160]
 anh:
-  - tim: "saigon flooded street motorbike"
+  - tim: "flood Vietnam motorbike"
+    nguon: commons
     alt: "Xe máy lội qua đường ngập nước ở Việt Nam"
-  - tim: "hanoi flood motorbike water"
+  - ai: "a Vietnamese man in a raincoat pushing a stalled scooter through knee-deep brown floodwater on a residential street in Vietnam, overcast sky, documentary photo, no signboards, no text anywhere, no license plates"
+    seed: 1
     alt: "Người dắt xe máy qua đoạn đường ngập sâu"
   - pexels: "12741630"
     alt: "Kỹ thuật viên HEAD kiểm tra xe máy sau ngập nước"
