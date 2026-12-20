@@ -14,8 +14,8 @@ anh:
     alt: "Vespa xăng màu trắng chạy qua phố chợ Tết"
   - pexels: "1368554"
     alt: "Người phụ nữ ngồi trên Vespa ở phố Đồng Khởi"
-  - pexels: "39048219"
-    alt: "Cụ bà chạy xe máy điện trong công viên Hà Nội"
+  - pexels: "33267414"
+    alt: "Dãy xe máy điện bày bán, so trước khi chờ Vespa"
 summary: "Vespa điện giá bao nhiêu là câu nhiều người hỏi ngay khi ảnh chiếc Primavera chạy điện xuất hiện ở đại lý Việt Nam. Con số đang được nhắc tới gây bất ngờ, nhưng thứ quyết định bạn có phải thi bằng lái hay không lại nằm ở một thông số ít ai để ý. Xem những gì đã chắc, những gì còn là tin đồn trước khi đặt cọc."
 faq:
   - q: "Vespa điện bán ở Việt Nam giá bao nhiêu?"
@@ -106,6 +106,6 @@ Không có câu trả lời chung, nhưng có thể chia theo cách bạn đi xe
 - **Nên mua bản xăng** nếu bạn hay đi đường dài, về quê dịp Tết hoặc không có chỗ sạc ổn định. Quãng đường mỗi lần sạc của bản châu Âu chỉ {{sl.vespa-dien-tam}} ở chế độ tiết kiệm, chưa đủ cho một chuyến đi xa không dừng sạc.
 - **Đang cân nhắc giữa xe điện và xe xăng nói chung**: tiền điện rẻ hơn tiền xăng, nhưng chênh giá mua và chi phí thay pin mới là khoản lớn. Hãy nhập quãng đường của bạn vào công cụ [xe điện hay xe xăng](/xe-dien-hay-xe-xang) để xem sau bao lâu thì phần tiết kiệm bù được chênh giá.
 
-![Cụ bà chạy xe máy điện trong công viên Hà Nội](anh-4)
+![Dãy xe máy điện bày bán, so trước khi chờ Vespa](anh-4)
 
 Nếu chưa chắc chọn dòng nào, [cẩm nang chọn xe máy](/chon-xe-may) gom các tiêu chí theo ngân sách và nhu cầu. Bài này sẽ cập nhật khi Piaggio Việt Nam công bố giá và thông số chính thức.
