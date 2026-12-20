@@ -2013,6 +2013,136 @@
           "quote": "hoặc công suất động cơ điện đến 11 kW"
         }
       ]
+    },
+    {
+      "key": "ngap-nhot-tu",
+      "value": 100000,
+      "unit": "đ",
+      "note": "Giá thay dầu nhớt thấp nhất cho xe máy sau ngập nước (VietNamNet tháng 10/2025, chủ cơ sở sửa xe ở Hà Nội)",
+      "checked": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://vietnamnet.vn/chi-phi-sua-xe-may-sau-khi-bi-ngap-nuoc-het-bao-nhieu-tien-2449864.html",
+          "quote": "Chi phí thay dầu nhớt dao động từ 100.000 - 180.000 đồng (tùy loại xe và loại nhớt)"
+        }
+      ]
+    },
+    {
+      "key": "ngap-nhot-den",
+      "value": 180000,
+      "unit": "đ",
+      "note": "Giá thay dầu nhớt cao nhất cho xe máy sau ngập nước (VietNamNet tháng 10/2025)",
+      "checked": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://vietnamnet.vn/chi-phi-sua-xe-may-sau-khi-bi-ngap-nuoc-het-bao-nhieu-tien-2449864.html",
+          "quote": "Chi phí thay dầu nhớt dao động từ 100.000 - 180.000 đồng (tùy loại xe và loại nhớt)"
+        }
+      ]
+    },
+    {
+      "key": "ngap-suc-may-tu",
+      "value": 100000,
+      "unit": "đ",
+      "note": "Tiền công súc rửa động cơ xe máy sau ngập, mức thấp (VietNamNet tháng 10/2025)",
+      "checked": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://vietnamnet.vn/chi-phi-sua-xe-may-sau-khi-bi-ngap-nuoc-het-bao-nhieu-tien-2449864.html",
+          "quote": "công súc rửa động cơ: 100.000-200.000"
+        }
+      ]
+    },
+    {
+      "key": "ngap-suc-may-den",
+      "value": 200000,
+      "unit": "đ",
+      "note": "Tiền công súc rửa động cơ xe máy sau ngập, mức cao (VietNamNet tháng 10/2025)",
+      "checked": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://vietnamnet.vn/chi-phi-sua-xe-may-sau-khi-bi-ngap-nuoc-het-bao-nhieu-tien-2449864.html",
+          "quote": "công súc rửa động cơ: 100.000-200.000"
+        }
+      ]
+    },
+    {
+      "key": "ngap-ic-xe-so-tu",
+      "value": 600000,
+      "unit": "đ",
+      "note": "Giá thay IC xe số (Wave, Sirius, Exciter) khi hỏng do ngập, mức thấp (VietNamNet tháng 10/2025)",
+      "checked": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://vietnamnet.vn/chi-phi-sua-xe-may-sau-khi-bi-ngap-nuoc-het-bao-nhieu-tien-2449864.html",
+          "quote": "Giá IC cho các dòng xe như Honda Wave, Yamaha Sirius, Yamaha Exciter thường có mức giá dao động từ 600.000-1.000.000 đồng."
+        }
+      ]
+    },
+    {
+      "key": "ngap-ic-xe-so-den",
+      "value": 1000000,
+      "unit": "đ",
+      "note": "Giá thay IC xe số khi hỏng do ngập, mức cao (VietNamNet tháng 10/2025)",
+      "checked": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://vietnamnet.vn/chi-phi-sua-xe-may-sau-khi-bi-ngap-nuoc-het-bao-nhieu-tien-2449864.html",
+          "quote": "Giá IC cho các dòng xe như Honda Wave, Yamaha Sirius, Yamaha Exciter thường có mức giá dao động từ 600.000-1.000.000 đồng."
+        }
+      ]
+    },
+    {
+      "key": "ngap-ic-tay-ga-tu",
+      "value": 2000000,
+      "unit": "đ",
+      "note": "Giá thay IC xe tay ga phổ biến khi hỏng do ngập, mức thấp (VietNamNet tháng 10/2025)",
+      "checked": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://vietnamnet.vn/chi-phi-sua-xe-may-sau-khi-bi-ngap-nuoc-het-bao-nhieu-tien-2449864.html",
+          "quote": "Các dòng xe tay ga phổ biến hiện nay thì có mức giá thay IC từ 2.000.000-4.000.000 đồng."
+        }
+      ]
+    },
+    {
+      "key": "ngap-ic-tay-ga-den",
+      "value": 4000000,
+      "unit": "đ",
+      "note": "Giá thay IC xe tay ga phổ biến khi hỏng do ngập, mức cao (VietNamNet tháng 10/2025)",
+      "checked": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://vietnamnet.vn/chi-phi-sua-xe-may-sau-khi-bi-ngap-nuoc-het-bao-nhieu-tien-2449864.html",
+          "quote": "Các dòng xe tay ga phổ biến hiện nay thì có mức giá thay IC từ 2.000.000-4.000.000 đồng."
+        }
+      ]
+    },
+    {
+      "key": "ngap-tong-nhe-tu",
+      "value": 400000,
+      "unit": "đ",
+      "note": "Tổng chi phí xử lý xe máy ngập nhẹ, xử lý kịp thời, mức thấp (VietNamNet tháng 10/2025)",
+      "checked": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://vietnamnet.vn/chi-phi-sua-xe-may-sau-khi-bi-ngap-nuoc-het-bao-nhieu-tien-2449864.html",
+          "quote": "sẽ dao động trong khoảng 400.000-1.000.000 đồng"
+        }
+      ]
+    },
+    {
+      "key": "ngap-tong-nhe-den",
+      "value": 1000000,
+      "unit": "đ",
+      "note": "Tổng chi phí xử lý xe máy ngập nhẹ, xử lý kịp thời, mức cao (VietNamNet tháng 10/2025)",
+      "checked": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://vietnamnet.vn/chi-phi-sua-xe-may-sau-khi-bi-ngap-nuoc-het-bao-nhieu-tien-2449864.html",
+          "quote": "sẽ dao động trong khoảng 400.000-1.000.000 đồng"
+        }
+      ]
     }
   ]
 }
