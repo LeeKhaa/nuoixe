@@ -18,7 +18,7 @@ const DONG: [keyof ViPham, string][] = [['thoiGian', 'Thời gian'], ['diaDiem',
 async function goi<T>(url: string, body?: unknown): Promise<T> {
   const r = await fetch(url, body ? { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) } : {});
   const d = await r.json().catch(() => ({ loi: `Máy chủ trả lỗi ${r.status}.` }));
-  if (!r.ok) throw Object.assign(new Error(d.loi || `Lỗi ${r.status}`), { saiMa: !!d.saiMa });
+  if (!r.ok) throw Object.assign(new Error((d.loi || `Lỗi ${r.status}`) + (d.chiTiet ? ` (chi tiết: ${d.chiTiet})` : '')), { saiMa: !!d.saiMa });
   return d as T;
 }
 

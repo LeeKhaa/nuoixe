@@ -28,11 +28,17 @@ function quaLuot(ip) {
 }
 
 async function layMa() {
-  const r = await goi(`${GOC}lib/captcha/captcha.class.php?t=${Date.now()}`);
-  if (!r.ok) throw new Error(`csgt.vn trả ${r.status}`);
+  // Mở trang tra cứu trước như trình duyệt (lấy cookie phiên), rồi mới lấy ảnh mã trong cùng phiên
+  const f = await goi(FORM, { redirect: 'manual' });
+  const c0 = cookieTu(f);
+  if (f.status >= 300) throw new Error(`trang tra cứu csgt.vn trả ${f.status}${f.headers.get('location') ? ` → ${f.headers.get('location')}` : ''}`);
+  const r = await goi(`${GOC}lib/captcha/captcha.class.php?t=${Date.now()}`, { headers: c0 ? { cookie: c0 } : {}, redirect: 'manual' });
+  if (!r.ok) throw new Error(`ảnh mã csgt.vn trả ${r.status}`);
   const type = r.headers.get('content-type') || 'image/png';
-  if (!type.startsWith('image/')) throw new Error('csgt.vn không trả ảnh mã xác nhận');
-  return { anh: `data:${type};base64,${b64(await r.arrayBuffer())}`, phien: btoa(cookieTu(r)) };
+  if (!type.startsWith('image/')) throw new Error(`csgt.vn không trả ảnh mã (nhận ${type})`);
+  // Gộp cookie của 2 lần (trang tra cứu + ảnh mã), cookie sau ghi đè cookie trước cùng tên
+  const gop = new Map([c0, cookieTu(r)].join('; ').split('; ').filter(Boolean).map((x) => [x.split('=')[0], x]));
+  return { anh: `data:${type};base64,${b64(await r.arrayBuffer())}`, phien: btoa([...gop.values()].join('; ')) };
 }
 
 async function tra({ bien, xe, ma, phien }) {
@@ -69,6 +75,8 @@ export async function phatNguoi(request, env) {
     // Không ghi biển số vào log, chỉ ghi lỗi
     console.log('phat-nguoi lỗi', e?.message || e);
     const het = e?.name === 'TimeoutError';
-    return json({ loi: het ? 'csgt.vn không phản hồi (quá 20 giây). Thử lại sau.' : 'Chưa tra được từ csgt.vn lúc này. Thử lại sau.' }, 502);
+    // Bản thử: kèm lý do kỹ thuật (không chứa biển số) để dò lỗi
+    const lyDo = [e?.name, e?.message, e?.cause?.message].filter(Boolean).join(': ').slice(0, 200);
+    return json({ loi: het ? 'csgt.vn không phản hồi (quá 20 giây). Thử lại sau.' : 'Chưa tra được từ csgt.vn lúc này. Thử lại sau.', chiTiet: lyDo }, 502);
   }
 }

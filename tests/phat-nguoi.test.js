@@ -37,6 +37,7 @@ test('phạt nguội: worker lấy mã, tra, chuyển cookie phiên', async () =
   const thay = [];
   globalThis.fetch = async (url, init = {}) => {
     thay.push({ url: String(url), cookie: init.headers?.cookie, body: init.body?.toString() });
+    if (String(url).endsWith('.html')) return new Response('<html></html>', { headers: { 'set-cookie': 'a=1; path=/' } });
     if (String(url).includes('captcha')) return new Response(new Uint8Array([1, 2, 3]), { headers: { 'content-type': 'image/png', 'set-cookie': 'PHPSESSID=abc; path=/' } });
     if (String(url).includes('tracuu_post')) return new Response(init.body.get('captcha') === 'xyz12' ? '{"success":"true","href":"https://www.csgt.vn/kq"}' : '404');
     return new Response(MAU);
@@ -52,9 +53,9 @@ test('phạt nguội: worker lấy mã, tra, chuyển cookie phiên', async () =
     const r = await tra({ bien: '99X1-999.99', xe: 2, ma: 'xyz12', phien: ma.phien });
     assert.equal((await r.json()).viPham.length, 2);
     const post = thay.find((t) => t.url.includes('tracuu_post'));
-    assert.equal(post.cookie, 'PHPSESSID=abc');
+    assert.equal(post.cookie, 'a=1; PHPSESSID=abc');
     assert.match(post.body, /BienKS=99X199999/);
-    assert.equal(thay.at(-1).cookie, 'PHPSESSID=abc');
+    assert.equal(thay.at(-1).cookie, 'a=1; PHPSESSID=abc');
     assert.equal((await tra({ bien: 'abc', xe: 2, ma: 'xyz12', phien: ma.phien })).status, 400);
   } finally { globalThis.fetch = goc; }
 });
