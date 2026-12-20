@@ -8,12 +8,11 @@ category: kien-thuc
 tool: /chi-phi-nuoi-xe
 cars: [vision, wave-alpha-110, air-blade-160]
 anh:
-  - ai: "a scooter rider wearing a poncho slowly riding through a flooded street in Vietnam, water up to the exhaust pipe, blurred plain houses in background, rainy overcast day, documentary photo, plain scooter with no lettering or decals, no signboards, no text anywhere, no license plates"
-    seed: 2
+  - ai: "wide shot from a distance, several small figures in colorful raincoats riding and pushing scooters through a flooded street in a Vietnamese town, brown water up to the wheels, overcast rainy sky, trees, documentary photo, no signboards, no text anywhere, no license plates"
+    seed: 3
     alt: "Xe máy lội qua đường ngập nước ở Việt Nam"
-  - ai: "a Vietnamese man in a green raincoat walking beside and pushing a plain white scooter with the engine off through knee-deep muddy floodwater, background of blurred green trees and plain concrete walls, overcast, documentary photo, plain scooter with no lettering or decals, no shops, no signboards, no text anywhere, no license plates"
-    seed: 2
-    alt: "Người dắt xe máy qua đoạn đường ngập sâu"
+  - pexels: "29461918"
+    alt: "Người dân lội qua phố ngập nước ở Hội An"
   - pexels: "12741630"
     alt: "Kỹ thuật viên HEAD kiểm tra xe máy sau ngập nước"
   - pexels: "41067372"
@@ -52,7 +51,7 @@ Cùng một câu "xe bị ngập" nhưng mức nước quyết định gần h�
 
 Điều ít ai để ý: xe ngâm lâu thì việc đầu tiên không phải là thay nhớt mà là **kiểm tra hệ thống điện**. VnExpress dẫn lời một thợ sửa xe lâu năm khuyên kiểm tra điện trước tiên, nhất là xe tay ga phun xăng điện tử, và thay ắc quy nếu nước ngập toàn bộ xe.
 
-![Người dắt xe máy qua đoạn đường ngập sâu](anh-2)
+![Người dân lội qua phố ngập nước ở Hội An](anh-2)
 
 ## 7 việc cần làm khi xe máy bị ngập nước
 
