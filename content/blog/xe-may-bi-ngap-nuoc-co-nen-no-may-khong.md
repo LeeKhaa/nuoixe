@@ -8,8 +8,8 @@ category: kien-thuc
 tool: /chi-phi-nuoi-xe
 cars: [vision, wave-alpha-110, air-blade-160]
 anh:
-  - tim: "flood Vietnam motorbike"
-    nguon: commons
+  - ai: "a scooter rider wearing a poncho slowly riding through a flooded street in Vietnam, water up to the exhaust pipe, rows of narrow tube houses in background, rainy overcast day, documentary photo, no signboards, no text anywhere, no license plates"
+    seed: 1
     alt: "Xe máy lội qua đường ngập nước ở Việt Nam"
   - ai: "a Vietnamese man in a raincoat pushing a stalled scooter through knee-deep brown floodwater on a residential street in Vietnam, overcast sky, documentary photo, no signboards, no text anywhere, no license plates"
     seed: 1
