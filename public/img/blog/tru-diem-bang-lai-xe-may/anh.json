@@ -1,5 +1,5 @@
 {
-  "hash": "35746fdac7af",
+  "hash": "14df9aec1783",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,25 +11,8 @@
         800,
         1200
       ],
-      "spec": "tim:vietnam traffic police motorbike:1:",
+      "spec": "pexels:28994779",
       "nguon": "pexels",
-      "query": "vietnam traffic police motorbike",
-      "chon": 1,
-      "chosen": "pexels:28994779",
-      "ungVien": [
-        "pexels:28994779",
-        "pexels:27403219",
-        "pexels:32081868",
-        "pexels:35424595",
-        "pexels:35761236",
-        "pexels:27349707",
-        "pexels:30726420",
-        "pexels:34084423",
-        "pixabay:599202",
-        "pixabay:6950344",
-        "pixabay:3989110",
-        "pixabay:6564874"
-      ],
       "moTa": "Vietnamese traffic officer checks information on the street. Urban setting with graffiti.",
       "credit": "Ảnh: Mehrajul Karim · Pexels",
       "artist": "Mehrajul Karim",
@@ -45,30 +28,13 @@
         800,
         1200
       ],
-      "spec": "tim:motorbikes waiting red light vietnam:1:",
+      "spec": "pexels:36649338",
       "nguon": "pexels",
-      "query": "motorbikes waiting red light vietnam",
-      "chon": 1,
-      "chosen": "pexels:37350267",
-      "ungVien": [
-        "pexels:37350267",
-        "pexels:36660888",
-        "pexels:36649338",
-        "pexels:6426067",
-        "pexels:37881461",
-        "pexels:33125219",
-        "pexels:37985372",
-        "pexels:25533404",
-        "pixabay:5843476",
-        "pixabay:7379683",
-        "pixabay:8104131",
-        "pixabay:4559795"
-      ],
-      "moTa": "Motorbikes waiting at an intersection on a busy city road with traffic.",
-      "credit": "Ảnh: Pew Nguyen · Pexels",
-      "artist": "Pew Nguyen",
+      "moTa": "A crowded city street with motorbikes and cars stopped at a red traffic light, depicting urban congestion.",
+      "credit": "Ảnh: Thang Nguyen · Pexels",
+      "artist": "Thang Nguyen",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/busy-urban-intersection-with-motorbikes-in-traffic-37350267/"
+      "source": "https://www.pexels.com/photo/urban-traffic-jam-with-motorbikes-at-red-light-36649338/"
     },
     {
       "file": "3.jpg",
@@ -79,30 +45,13 @@
         800,
         1200
       ],
-      "spec": "tim:hanoi motorbike traffic police checkpoint:1:",
+      "spec": "pexels:27349707",
       "nguon": "pexels",
-      "query": "hanoi motorbike traffic police checkpoint",
-      "chon": 1,
-      "chosen": "pexels:32081868",
-      "ungVien": [
-        "pexels:32081868",
-        "pexels:27349707",
-        "pexels:28994779",
-        "pexels:33670373",
-        "pexels:27403219",
-        "pexels:36660890",
-        "pexels:34084423",
-        "pexels:39325575",
-        "pixabay:599202",
-        "pixabay:6753797",
-        "pixabay:6674136",
-        "pixabay:4176310"
-      ],
-      "moTa": "A traffic officer manages a busy street in Hanoi, Vietnam with pedestrians and cyclists.",
-      "credit": "Ảnh: Nimit N · Pexels",
-      "artist": "Nimit N",
+      "moTa": "A police officer in uniform directing traffic on a bustling city street.",
+      "credit": "Ảnh: Nguyễn Đại Phát · Pexels",
+      "artist": "Nguyễn Đại Phát",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/traffic-officer-oversees-busy-hanoi-street-scene-32081868/"
+      "source": "https://www.pexels.com/photo/a-police-officer-standing-in-front-of-a-motorcycle-27349707/"
     },
     {
       "file": "4.jpg",
@@ -113,13 +62,30 @@
         800,
         1200
       ],
-      "spec": "ai:a young Vietnamese man sitting on a parked scooter on a quiet Hanoi street, looking at his smartphone screen, seen from the side, soft morning light, no signboards, no text anywhere:1",
-      "nguon": "ai",
-      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): a young Vietnamese man sitting on a parked scooter on a quiet Hanoi street, looking at his smartphone screen, seen from the side, soft morning light, no signboards, no text anywhere",
-      "credit": "Ảnh minh họa tạo bằng AI",
-      "artist": "AI",
-      "license": "Ảnh tạo bằng AI",
-      "source": ""
+      "spec": "tim:vietnamese man scooter looking at smartphone:1:",
+      "nguon": "pexels",
+      "query": "vietnamese man scooter looking at smartphone",
+      "chon": 1,
+      "chosen": "pexels:6426067",
+      "ungVien": [
+        "pexels:6426067",
+        "pexels:18703299",
+        "pexels:17022280",
+        "pexels:26510616",
+        "pexels:34261035",
+        "pexels:34493849",
+        "pexels:40611616",
+        "pexels:32381153",
+        "pixabay:2507499",
+        "pixabay:1868730",
+        "pixabay:5207984",
+        "pixabay:8509637"
+      ],
+      "moTa": "Man sitting on a scooter parked by a city street, captured in a candid moment.",
+      "credit": "Ảnh: Lan Yao · Pexels",
+      "artist": "Lan Yao",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/a-man-on-a-scooter-6426067/"
     }
   ]
 }
