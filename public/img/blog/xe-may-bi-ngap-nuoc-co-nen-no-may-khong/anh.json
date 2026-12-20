@@ -1,5 +1,5 @@
 {
-  "hash": "22d2ad45eb0a",
+  "hash": "c08e67f2bbb4",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,30 +11,13 @@
         800,
         1200
       ],
-      "spec": "tim:saigon flooded street motorbike:1:",
-      "nguon": "pexels",
-      "query": "saigon flooded street motorbike",
-      "chon": 1,
-      "chosen": "pexels:23939154",
-      "ungVien": [
-        "pexels:23939154",
-        "pexels:21961065",
-        "pexels:21617985",
-        "pexels:21960705",
-        "pexels:21960700",
-        "pexels:21960699",
-        "pexels:38557142",
-        "pexels:30309542",
-        "pixabay:3989110",
-        "pixabay:6564874",
-        "pixabay:5680458",
-        "pixabay:9944334"
-      ],
-      "moTa": "Motorcyclists navigate through a flooded street in Kolkata, India.",
-      "credit": "Ảnh: Dibakar Roy · Pexels",
-      "artist": "Dibakar Roy",
-      "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/men-riding-motorcycles-on-a-flooded-street-23939154/"
+      "spec": "ai:a scooter rider wearing a poncho slowly riding through a flooded street in Vietnam, water up to the exhaust pipe, rows of narrow tube houses in background, rainy overcast day, documentary photo, no signboards, no text anywhere, no license plates:1",
+      "nguon": "ai",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): a scooter rider wearing a poncho slowly riding through a flooded street in Vietnam, water up to the exhaust pipe, rows of narrow tube houses in background, rainy overcast day, documentary photo, no signboards, no text anywhere, no license plates",
+      "credit": "Ảnh minh họa tạo bằng AI",
+      "artist": "AI",
+      "license": "Ảnh tạo bằng AI",
+      "source": ""
     },
     {
       "file": "2.jpg",
@@ -45,30 +28,13 @@
         800,
         1200
       ],
-      "spec": "tim:hanoi flood motorbike water:1:",
-      "nguon": "pexels",
-      "query": "hanoi flood motorbike water",
-      "chon": 1,
-      "chosen": "pexels:21961065",
-      "ungVien": [
-        "pexels:21961065",
-        "pexels:23939154",
-        "pexels:21617985",
-        "pexels:21960705",
-        "pexels:27567485",
-        "pexels:21960700",
-        "pexels:21960699",
-        "pexels:26146693",
-        "pixabay:6753797",
-        "pixabay:599202",
-        "pixabay:6674136",
-        "pixabay:4176310"
-      ],
-      "moTa": "A motorcyclist rides through a flooded street in Kolkata, India, showcasing urban resilience.",
-      "credit": "Ảnh: Dibakar Roy · Pexels",
-      "artist": "Dibakar Roy",
-      "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/man-trying-to-restart-his-motorcycle-during-flooding-21961065/"
+      "spec": "ai:a Vietnamese man in a raincoat pushing a stalled scooter through knee-deep brown floodwater on a residential street in Vietnam, overcast sky, documentary photo, no signboards, no text anywhere, no license plates:1",
+      "nguon": "ai",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): a Vietnamese man in a raincoat pushing a stalled scooter through knee-deep brown floodwater on a residential street in Vietnam, overcast sky, documentary photo, no signboards, no text anywhere, no license plates",
+      "credit": "Ảnh minh họa tạo bằng AI",
+      "artist": "AI",
+      "license": "Ảnh tạo bằng AI",
+      "source": ""
     },
     {
       "file": "3.jpg",
