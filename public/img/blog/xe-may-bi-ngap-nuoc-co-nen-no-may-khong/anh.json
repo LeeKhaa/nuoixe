@@ -1,5 +1,5 @@
 {
-  "hash": "c08e67f2bbb4",
+  "hash": "5a73c8237efe",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,9 +11,9 @@
         800,
         1200
       ],
-      "spec": "ai:a scooter rider wearing a poncho slowly riding through a flooded street in Vietnam, water up to the exhaust pipe, rows of narrow tube houses in background, rainy overcast day, documentary photo, no signboards, no text anywhere, no license plates:1",
+      "spec": "ai:a scooter rider wearing a poncho slowly riding through a flooded street in Vietnam, water up to the exhaust pipe, blurred plain houses in background, rainy overcast day, documentary photo, plain scooter with no lettering or decals, no signboards, no text anywhere, no license plates:2",
       "nguon": "ai",
-      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): a scooter rider wearing a poncho slowly riding through a flooded street in Vietnam, water up to the exhaust pipe, rows of narrow tube houses in background, rainy overcast day, documentary photo, no signboards, no text anywhere, no license plates",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): a scooter rider wearing a poncho slowly riding through a flooded street in Vietnam, water up to the exhaust pipe, blurred plain houses in background, rainy overcast day, documentary photo, plain scooter with no lettering or decals, no signboards, no text an",
       "credit": "Ảnh minh họa tạo bằng AI",
       "artist": "AI",
       "license": "Ảnh tạo bằng AI",
@@ -28,9 +28,9 @@
         800,
         1200
       ],
-      "spec": "ai:a Vietnamese man in a raincoat pushing a stalled scooter through knee-deep brown floodwater on a residential street in Vietnam, overcast sky, documentary photo, no signboards, no text anywhere, no license plates:1",
+      "spec": "ai:a Vietnamese man in a green raincoat walking beside and pushing a plain white scooter with the engine off through knee-deep muddy floodwater, background of blurred green trees and plain concrete walls, overcast, documentary photo, plain scooter with no lettering or decals, no shops, no signboards, no text anywhere, no license plates:2",
       "nguon": "ai",
-      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): a Vietnamese man in a raincoat pushing a stalled scooter through knee-deep brown floodwater on a residential street in Vietnam, overcast sky, documentary photo, no signboards, no text anywhere, no license plates",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): a Vietnamese man in a green raincoat walking beside and pushing a plain white scooter with the engine off through knee-deep muddy floodwater, background of blurred green trees and plain concrete walls, overcast, documentary photo, plain scooter with no lett",
       "credit": "Ảnh minh họa tạo bằng AI",
       "artist": "AI",
       "license": "Ảnh tạo bằng AI",
