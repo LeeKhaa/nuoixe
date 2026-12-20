@@ -8,14 +8,13 @@ category: luat-xe
 tool: /muc-phat-xe-may
 cars: []
 anh:
-  - tim: "vietnam traffic police motorbike"
-    alt: "Cảnh sát giao thông kiểm tra người đi xe máy"
-  - tim: "motorbikes waiting red light vietnam"
-    alt: "Dòng xe máy dừng chờ đèn đỏ ở ngã tư"
-  - tim: "hanoi motorbike traffic police checkpoint"
-    alt: "Chốt cảnh sát giao thông kiểm tra xe máy"
-  - ai: "a young Vietnamese man sitting on a parked scooter on a quiet Hanoi street, looking at his smartphone screen, seen from the side, soft morning light, no signboards, no text anywhere"
-    seed: 1
+  - pexels: "28994779"
+    alt: "Cảnh sát giao thông tra thông tin vi phạm trên phố"
+  - pexels: "36649338"
+    alt: "Người đi xe máy dừng chờ đèn đỏ giữa dòng xe"
+  - pexels: "27349707"
+    alt: "Cảnh sát giao thông làm nhiệm vụ trên phố đông xe máy"
+  - tim: "vietnamese man scooter looking at smartphone"
     alt: "Người đi xe máy dừng bên đường xem điện thoại"
 summary: "Trừ điểm bằng lái xe máy đã áp dụng gần hai năm, nhưng nhiều người vẫn chưa biết bằng của mình còn bao nhiêu điểm, lỗi nào bị trừ và lỗi nào chỉ phạt tiền. Có lỗi quen tay chỉ cần lặp lại vài lần trong một năm là mất trắng cả bằng. Xem bảng lỗi bị trừ điểm, cách điểm được cộng lại và đường thi lại khi lỡ hết điểm."
 faq:
@@ -66,7 +65,7 @@ Không phải lỗi nào cũng trừ điểm. Bảng dưới gom các lỗi xe m
 | Gây tai nạn rồi bỏ đi, không trình báo | 6 | điểm c khoản 9, điểm c khoản 13 Điều 7 |
 | Có nồng độ cồn ở mức giữa | 10 | điểm b khoản 8, điểm d khoản 13 Điều 7 |
 
-![Dòng xe máy dừng chờ đèn đỏ ở ngã tư](anh-2)
+![Người đi xe máy dừng chờ đèn đỏ giữa dòng xe](anh-2)
 
 Điều bảng này cho thấy mà nhiều bài tổng hợp không nói rõ:
 
@@ -105,7 +104,7 @@ Hai điều nên biết thêm:
 | Xe mô tô hai bánh đến {{sl.xm-nguong-cc}} hoặc điện đến {{sl.xm-nguong-kw}} | {{sl.phat-het-diem-xm-tu}} đến {{sl.phat-het-diem-xm-den}} |
 | Xe mô tô hai bánh trên {{sl.xm-nguong-cc}} hoặc điện trên {{sl.xm-nguong-kw}} | {{sl.phat-het-diem-xm-lon-tu}} đến {{sl.phat-het-diem-xm-lon-den}} |
 
-![Chốt cảnh sát giao thông kiểm tra xe máy](anh-3)
+![Cảnh sát giao thông làm nhiệm vụ trên phố đông xe máy](anh-3)
 
 Đường lấy lại điểm:
 
