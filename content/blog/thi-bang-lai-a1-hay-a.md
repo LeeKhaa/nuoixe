@@ -66,7 +66,7 @@ Ranh giới là **125 cc**. Xe có chữ 125 trong tên vẫn thuộc hạng A1,
 | Janus 125, Grande, Freego, Latte, GEAR 125 Hybrid | [Exciter 155 VVA](/xe/exciter-155-vva), YZF-R15 |
 | Sirius, Sirius FI, Jupiter Finn | [Winner R](/xe/winner-r), CBR150R |
 
-Với xe điện, xem công suất động cơ ghi trong giấy đăng ký hoặc thông số của hãng: đến 11 kW là hạng A1, trên mức đó là hạng A. Xe điện công suất thấp được xếp loại **xe gắn máy** không thuộc hai hạng này; người đủ {{sl.tuoi-xe-gan-may}} được điều khiển xe gắn máy. Khi mua xe điện cho học sinh, hỏi cửa hàng giấy tờ xe ghi là xe gắn máy hay xe mô tô.
+Với xe điện, xem công suất động cơ ghi trong giấy đăng ký hoặc thông số của hãng: đến 11 kW là hạng A1, trên mức đó là hạng A. Xe điện công suất thấp được xếp loại **xe gắn máy** không thuộc hai hạng này; người đủ {{sl.tuoi-xe-gan-may}} được điều khiển xe gắn máy. Khi mua xe điện cho học sinh, hỏi cửa hàng giấy tờ xe ghi là xe gắn máy hay xe mô tô; bảng theo từng độ tuổi có ở bài [xe máy điện bao nhiêu tuổi được đi](/blog/xe-may-dien-bao-nhieu-tuoi-duoc-di).
 
 ![Người ngồi trên mô tô dung tích lớn, phải có bằng A](anh-2)
 

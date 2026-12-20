@@ -33,7 +33,7 @@ faq:
 
 Cũng có ngoại lệ ngược chiều: {{sirius.ten}} bản thường ăn {{sirius.l100}} lít/100 km, nhiều hơn cả {{vision.ten}} và {{grande.ten}}. Vì vậy câu "xe số chắc chắn đỡ tốn xăng hơn" chỉ đúng khi bạn so đúng cặp.
 
-Số trong bài là mức tiêu hao nhiên liệu do Honda Việt Nam và Yamaha Việt Nam công bố trên trang sản phẩm, tra ngày {{ngay-du-lieu}}. Đây là số đo trong điều kiện thử của hãng, đi thực tế trong phố đông, chở nặng hay tăng ga gấp thì thường tốn hơn. Tiền xăng tính theo giá {{xang.gia}} ({{xang.ghi-chu}}).
+Số trong bài là mức tiêu hao nhiên liệu do Honda Việt Nam và Yamaha Việt Nam công bố trên trang sản phẩm, tra ngày {{ngay-du-lieu}}. Đây là số đo trong điều kiện thử của hãng, đi thực tế trong phố đông, chở nặng hay tăng ga gấp thì thường tốn hơn. Muốn đổi sang số km đi được cho mỗi lít, xem [bảng 1 lít xăng xe máy đi được bao nhiêu km](/blog/1-lit-xang-xe-may-di-duoc-bao-nhieu-km) cho 30 mẫu xe. Tiền xăng tính theo giá {{xang.gia}} ({{xang.ghi-chu}}).
 
 ## Bảng mức ăn xăng xe số và xe ga cùng hãng
 

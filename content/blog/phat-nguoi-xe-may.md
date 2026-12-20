@@ -97,7 +97,7 @@ Camera giao thông và camera AI ở các thành phố lớn thường ghi lại
 | Chạy quá tốc độ từ 5 km/h đến dưới 10 km/h | {{sl.phat-xm-400-tu}} đến {{sl.phat-xm-400-den}} | Không |
 | Không đội mũ bảo hiểm hoặc không cài quai đúng quy cách | {{sl.phat-xm-400-tu}} đến {{sl.phat-xm-400-den}} | Không |
 
-Muốn tra đủ các lỗi khác (dừng đỗ sai chỗ, không gương, chở quá số người…) kèm số điểm bị trừ, dùng [công cụ tra mức phạt xe máy](/muc-phat-xe-may). Lỗi dùng điện thoại khi lái cũng có thể bị camera ghi lại, xem [gắn điện thoại lên xe máy có bị phạt không](/blog/gan-dien-thoai-len-xe-may-co-bi-phat-khong).
+Muốn tra đủ các lỗi khác (dừng đỗ sai chỗ, không gương, chở quá số người…) kèm số điểm bị trừ, dùng [công cụ tra mức phạt xe máy](/muc-phat-xe-may). Điểm bị trừ cộng dồn trên cùng một bằng, cách tính và khi nào được phục hồi đủ 12 điểm có ở bài [trừ điểm bằng lái xe máy](/blog/tru-diem-bang-lai-xe-may). Lỗi dùng điện thoại khi lái cũng có thể bị camera ghi lại, xem [gắn điện thoại lên xe máy có bị phạt không](/blog/gan-dien-thoai-len-xe-may-co-bi-phat-khong).
 
 ![Dòng xe máy dừng chờ đèn, vượt đèn đỏ hay bị phạt nguội](anh-3)
 

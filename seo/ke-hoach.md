@@ -53,7 +53,7 @@ Site mới (Google bắt đầu hiển thị từ 8/12), nên tháng này lo **n
 | 9 | xe máy bao nhiêu kg: bảng khối lượng các mẫu phổ biến (Vario 160, Lead, Grande, Wave Alpha, Future 125…) | Chọn xe | /so-sanh-xe, /xe/* | goiY 18/12: "vario 160 bao nhiêu kg" 20, "honda lead bao nhiêu kg" 19, "yamaha grande bao nhiêu kg" 19, "wave alpha bao nhiêu ký" 19, "future 125 bao nhiêu kg" 16. Một bài bảng tổng hợp dùng ô `{xe}.kg` (29 xe có số hãng), ghi rõ trọng lượng ướt hay khối lượng bản thân; không viết từng xe. |
 | 8 | thi bằng lái A1 bao lâu thì có bằng | Thi bằng lái | /thi-bang-lai-xe-may/thi-thu | goiY "thi bằng lái a1 khi nào có" (16/12). Cần nguồn thời hạn cấp bằng theo thông tư hiện hành. |
 
-**Tránh**: như tuần trước (sang tên, xe cho nữ, màu xe, xem ngày, trọng lượng đơn lẻ) + "xăng E10" (đã có bài 14/12) + "xe côn tay tiết kiệm xăng" (13/12) + "thi bằng lái A1 bao nhiêu tiền" (14/12) + "dung tích bình xăng / đổ đầy bình" (15/12) + "lãi suất trả góp" (15/12) + "thi A1 bao nhiêu câu / bao nhiêu điểm đậu" (16/12).
+**Tránh**: như tuần trước (sang tên, xe cho nữ, màu xe, xem ngày, trọng lượng đơn lẻ) + "xăng E10" (đã có bài 14/12) + "xe côn tay tiết kiệm xăng" (13/12) + "thi bằng lái A1 bao nhiêu tiền" (14/12) + "dung tích bình xăng / đổ đầy bình" (15/12) + "lãi suất trả góp" (15/12) + "thi A1 bao nhiêu câu / bao nhiêu điểm đậu" (16/12). + "xe số hay xe ga tiết kiệm xăng", "1 lít xăng đi bao nhiêu km", "xe máy điện bao nhiêu tuổi được đi" (19/12) + "trừ điểm bằng lái xe máy" (20/12). **Nhóm xăng/chi phí**: 19/12 đã có 2 bài (xe số hay xe ga, 1 lít xăng) → không viết bài nhóm xăng trước 23/12.
 
 **Bài cũ cần cập nhật** (tính là 1 bài của ngày, giữ slug, giữ `date`, không ghi `updated:`):
 1. ~~`lai-phang-va-lai-giam-dan`~~, ~~`mua-xe-may-cho-sinh-vien`~~ — xong 14/12 (báo cáo tuần). Không sửa lại trước 28/12.
@@ -74,9 +74,17 @@ Site mới (Google bắt đầu hiển thị từ 8/12), nên tháng này lo **n
 - [x] 17/12: cập nhật bài cũ `tra-gop-0-phan-tram-co-that-khong` (~830 → ~1.350 chữ, 6 ô `sl.*` mới có nguồn Home Credit; ghi `seo/thu-nghiem.md`).
 - [x] 18/12: /dang-bai đã đăng #7 (phạt nguội, 17/12 trưa), #6 (A1 hay A, 17/12 chiều), đấu giá biển số (18/12 sáng). Thêm link về trụ cột /thi-bang-lai-xe-may cho bài A1 hay A. Cập nhật bài cũ `winner-x-hay-exciter-155` (ghi `seo/thu-nghiem.md`).
 - [x] 19/12: link ngữ cảnh từ `xe-con-tay-nao-tiet-kiem-xang-nhat` tới bài mới `xe-so-hay-xe-ga-tiet-kiem-xang-hon` (ghi `seo/thu-nghiem.md`). Kiểm hai bài mới 18–19/12: link trụ cột /chon-xe-may + công cụ đủ.
+- [x] 20/12: link ngữ cảnh tới 3 bài mới chưa có link vào từ thân bài: `phat-nguoi-xe-may` → `tru-diem-bang-lai-xe-may`, `thi-bang-lai-a1-hay-a` → `xe-may-dien-bao-nhieu-tuoi-duoc-di`, `xe-so-hay-xe-ga-tiet-kiem-xang-hon` → `1-lit-xang-xe-may-di-duoc-bao-nhieu-km` (ghi `seo/thu-nghiem.md`).
 - [ ] Off-page: tìm 1–3 câu hỏi diễn đàn/báo về tiền xăng, trả góp mà công cụ trả lời trực tiếp; soạn sẵn cho chủ web
 
 ## Nhật ký điều hành (mới nhất ở trên)
+
+### 2026-12-20 (Chủ nhật, ngày thường)
+- Sức khỏe: `main` 7a9b1bb (web đã chạy bản React từ 19/12 tối, 4 check GitHub xanh). `npm test` 281/281, build 752 trang + 404 (1.022 file HTML). /seo-ky-thuat NHANH: P0 0, P1 0, P2 0.
+- /dang-bai: 19/12 trưa `1-lit-xang-xe-may-di-duoc-bao-nhieu-km`, 19/12 chiều `xe-may-dien-bao-nhieu-tuoi-duoc-di`, 20/12 sáng `tru-diem-bang-lai-xe-may`. Đọc lại: ~1.900–2.100 chữ, 4 ảnh Pexels, FAQ, link trụ cột /luat-xe-may + /muc-phat-xe-may đúng; trụ cột tự liệt kê bài theo `category`. Ghi nhận: 19/12 có 2 bài nhóm xăng (sáng + trưa, trước khi luật đa dạng 19/12 có hiệu lực) → chặn nhóm xăng tới 23/12. Bài 1 lít xăng gần ý định với `cach-tinh-tien-xang-di-lam` (mục "20k đi bao nhiêu km") và `dung-tich-binh-xang-xe-may`: để `/ra-soat-3-ngay` theo dõi ăn thịt từ khóa khi có số.
+- GSC (Windsor, số đến 18/12): 7 ngày 12–18/12 **15 nhấp / 2.369 hiển thị**; 7 ngày 05–11/12 7 nhấp / 580 hiển thị (site mới, không so được). Hiển thị 17–18/12 ~385/ngày, cao nhất từ trước tới nay; vị trí TB ~14. Chưa có biến động thật.
+- Tăng trưởng: 3 link ngữ cảnh tới 3 bài mới (ghi `seo/thu-nghiem.md`).
+- Chiều nay và sáng mai /dang-bai: ưu tiên ngân hàng chủ đề đa dạng, nhóm chưa có bài tuần này: sửa chữa/bảo dưỡng (xe ngập nước, ắc quy/lốp), an toàn/đi lại (về quê Tết 2027), giá xe (bán chạy 2026, giá cuối năm). Không nhóm xăng.
 
 ### 2026-12-19 (thứ Bảy, ngày thường)
 - Sức khỏe: `npm test` 263/263, build đạt. /seo-ky-thuat NHANH: P0 0, P1 0; sửa P2 duy nhất (mô tả /blog/trang/2 quá ngắn).
