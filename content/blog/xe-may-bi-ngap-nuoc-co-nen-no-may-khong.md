@@ -1,8 +1,8 @@
 ---
 title: "Xe máy bị ngập nước có nên nổ máy không? Cách xử lý đúng"
 description: "Xe máy bị ngập nước có nên nổ máy không, khi nào được đề lại, 7 việc cần làm theo thứ tự và chi phí sửa từng hạng mục, từ thay nhớt tới thay IC xe tay ga."
-date: 2026-12-20T12:30
-draft: true
+date: 2026-12-20T12:36
+reviewed: 2026-12-20
 keyword: "xe máy bị ngập nước có nên nổ máy không"
 category: kien-thuc
 tool: /chi-phi-nuoi-xe
