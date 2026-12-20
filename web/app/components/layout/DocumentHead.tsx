@@ -9,7 +9,7 @@ const FONTS = ['be-vietnam-pro-latin-400', 'be-vietnam-pro-vietnamese-400', 'be-
 // Mở bằng tên miền cũ thì chuyển về tên miền chính; đặt sáng/tối trước khi vẽ (tránh nháy màu)
 const redirectScript = (s: PageData['site']) =>
   `if(${JSON.stringify(s.oldHosts)}.includes(location.hostname))location.replace(${JSON.stringify(s.url)}+location.pathname+location.search+location.hash)`;
-const THEME = `(function(){var m='auto';try{m=localStorage.getItem('nx-theme')||'auto'}catch(e){}var d=m==='dark'||(m==='auto'&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.setAttribute('data-theme',d?'dark':'light');document.documentElement.classList.add('js')})();`;
+const THEME = `(function(){var m='light';try{m=localStorage.getItem('nx-theme')||'light'}catch(e){}var d=m==='dark'||(m==='auto'&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.setAttribute('data-theme',d?'dark':'light');document.documentElement.classList.add('js')})();`;
 
 export function DocumentHead({ d }: { d: PageData }) {
   const { site } = d;
@@ -37,8 +37,7 @@ export function DocumentHead({ d }: { d: PageData }) {
     <meta property="og:locale" content="vi_VN" />
     <meta name="twitter:card" content="summary_large_image" />
     {d.jsonLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: d.jsonLd }} />}
-    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#0f1318" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#ffffff" />
     <script dangerouslySetInnerHTML={{ __html: THEME }} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     {FONTS.map((f) => <link rel="preload" href={`/fonts/${f}-normal.woff2`} as="font" type="font/woff2" crossOrigin="" key={f} />)}
