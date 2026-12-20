@@ -1,0 +1,74 @@
+{
+  "hash": "de2b5c7af162",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:28994779",
+      "nguon": "pexels",
+      "moTa": "Vietnamese traffic officer checks information on the street. Urban setting with graffiti.",
+      "credit": "Ảnh: Mehrajul Karim · Pexels",
+      "artist": "Mehrajul Karim",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/urban-vietnamese-traffic-officer-in-action-28994779/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:36649338",
+      "nguon": "pexels",
+      "moTa": "A crowded city street with motorbikes and cars stopped at a red traffic light, depicting urban congestion.",
+      "credit": "Ảnh: Thang Nguyen · Pexels",
+      "artist": "Thang Nguyen",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/urban-traffic-jam-with-motorbikes-at-red-light-36649338/"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:27349707",
+      "nguon": "pexels",
+      "moTa": "A police officer in uniform directing traffic on a bustling city street.",
+      "credit": "Ảnh: Nguyễn Đại Phát · Pexels",
+      "artist": "Nguyễn Đại Phát",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/a-police-officer-standing-in-front-of-a-motorcycle-27349707/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:17022280",
+      "nguon": "pexels",
+      "moTa": "A man casually relaxes on a motorbike while using his smartphone on a bustling urban street.",
+      "credit": "Ảnh: Mariam Sakhokia · Pexels",
+      "artist": "Mariam Sakhokia",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/man-resting-on-a-motorcycle-by-a-shop-17022280/"
+    }
+  ]
+}
