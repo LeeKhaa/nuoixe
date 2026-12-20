@@ -1,5 +1,5 @@
 {
-  "hash": "d653ae34f3ec",
+  "hash": "22d2ad45eb0a",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,9 +11,9 @@
         800,
         1200
       ],
-      "spec": "tim:motorbike flooded street vietnam:1:",
+      "spec": "tim:saigon flooded street motorbike:1:",
       "nguon": "pexels",
-      "query": "motorbike flooded street vietnam",
+      "query": "saigon flooded street motorbike",
       "chon": 1,
       "chosen": "pexels:23939154",
       "ungVien": [
@@ -21,14 +21,14 @@
         "pexels:21961065",
         "pexels:21617985",
         "pexels:21960705",
-        "pexels:19271636",
         "pexels:21960700",
         "pexels:21960699",
         "pexels:38557142",
+        "pexels:30309542",
+        "pixabay:3989110",
+        "pixabay:6564874",
         "pixabay:5680458",
-        "pixabay:5843476",
-        "pixabay:7379683",
-        "pixabay:8104131"
+        "pixabay:9944334"
       ],
       "moTa": "Motorcyclists navigate through a flooded street in Kolkata, India.",
       "credit": "Ảnh: Dibakar Roy · Pexels",
@@ -45,30 +45,30 @@
         800,
         1200
       ],
-      "spec": "tim:people pushing motorbike through flood vietnam:1:",
+      "spec": "tim:hanoi flood motorbike water:1:",
       "nguon": "pexels",
-      "query": "people pushing motorbike through flood vietnam",
+      "query": "hanoi flood motorbike water",
       "chon": 1,
-      "chosen": "pexels:23939154",
+      "chosen": "pexels:21961065",
       "ungVien": [
+        "pexels:21961065",
         "pexels:23939154",
         "pexels:21617985",
-        "pexels:21961065",
-        "pexels:29461918",
+        "pexels:21960705",
         "pexels:27567485",
-        "pexels:8568719",
-        "pexels:17609960",
-        "pexels:34959193",
-        "pixabay:5680458",
-        "pixabay:5833719",
-        "pixabay:5843476",
-        "pixabay:7379683"
+        "pexels:21960700",
+        "pexels:21960699",
+        "pexels:26146693",
+        "pixabay:6753797",
+        "pixabay:599202",
+        "pixabay:6674136",
+        "pixabay:4176310"
       ],
-      "moTa": "Motorcyclists navigate through a flooded street in Kolkata, India.",
+      "moTa": "A motorcyclist rides through a flooded street in Kolkata, India, showcasing urban resilience.",
       "credit": "Ảnh: Dibakar Roy · Pexels",
       "artist": "Dibakar Roy",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/men-riding-motorcycles-on-a-flooded-street-23939154/"
+      "source": "https://www.pexels.com/photo/man-trying-to-restart-his-motorcycle-during-flooding-21961065/"
     },
     {
       "file": "3.jpg",
@@ -79,30 +79,13 @@
         800,
         1200
       ],
-      "spec": "tim:motorbike mechanic repair shop vietnam:1:",
+      "spec": "pexels:12741630",
       "nguon": "pexels",
-      "query": "motorbike mechanic repair shop vietnam",
-      "chon": 1,
-      "chosen": "pexels:12741656",
-      "ungVien": [
-        "pexels:12741656",
-        "pexels:41067372",
-        "pexels:18652019",
-        "pexels:12741630",
-        "pexels:37145330",
-        "pexels:9919451",
-        "pexels:12741644",
-        "pexels:18715304",
-        "pixabay:407186",
-        "pixabay:1868726",
-        "pixabay:8104131",
-        "pixabay:5843476"
-      ],
-      "moTa": "Mechanic performing maintenance on a scooter in an indoor repair shop setting.",
+      "moTa": "Mechanics wearing uniforms work on motorcycles inside a Honda service center.",
       "credit": "Ảnh: Quang Nguyen Vinh · Pexels",
       "artist": "Quang Nguyen Vinh",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/a-mechanic-checking-the-gray-motorcycle-12741656/"
+      "source": "https://www.pexels.com/photo/honda-mechanics-at-work-12741630/"
     },
     {
       "file": "4.jpg",
@@ -113,30 +96,13 @@
         800,
         1200
       ],
-      "spec": "tim:motorbike riding rain vietnam street:1:",
+      "spec": "pexels:41067372",
       "nguon": "pexels",
-      "query": "motorbike riding rain vietnam street",
-      "chon": 1,
-      "chosen": "pexels:9999921",
-      "ungVien": [
-        "pexels:9999921",
-        "pexels:31217652",
-        "pexels:12192487",
-        "pexels:9999917",
-        "pexels:37876897",
-        "pexels:9999922",
-        "pexels:20863415",
-        "pexels:5195485",
-        "pixabay:5843476",
-        "pixabay:4559795",
-        "pixabay:6753797",
-        "pixabay:7379683"
-      ],
-      "moTa": "Two motorcyclists in raincoats ride through wet roads in Vietnam's rainy weather.",
-      "credit": "Ảnh: Pew Nguyen · Pexels",
-      "artist": "Pew Nguyen",
+      "moTa": "Candid street scene of a mechanic working on a motorcycle in Vietnam city street.",
+      "credit": "Ảnh: ORKUN SATICI · Pexels",
+      "artist": "ORKUN SATICI",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/people-wearing-raincoats-riding-a-motorcycle-9999921/"
+      "source": "https://www.pexels.com/photo/motorcycle-repairs-on-vietnamese-street-41067372/"
     }
   ]
 }
