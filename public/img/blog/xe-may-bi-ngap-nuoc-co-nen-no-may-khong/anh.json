@@ -1,5 +1,5 @@
 {
-  "hash": "4a0f2379ed9b",
+  "hash": "0bcb65011d35",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,13 +11,13 @@
         800,
         1200
       ],
-      "spec": "ai:wide shot from a distance, several small figures in colorful raincoats riding and pushing scooters through a flooded street in a Vietnamese town, brown water up to the wheels, overcast rainy sky, trees, documentary photo, no signboards, no text anywhere, no license plates:3",
-      "nguon": "ai",
-      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): wide shot from a distance, several small figures in colorful raincoats riding and pushing scooters through a flooded street in a Vietnamese town, brown water up to the wheels, overcast rainy sky, trees, documentary photo, no signboards, no text anywhere, no",
-      "credit": "Ảnh minh họa tạo bằng AI",
-      "artist": "AI",
-      "license": "Ảnh tạo bằng AI",
-      "source": ""
+      "spec": "pexels:37876897",
+      "nguon": "pexels",
+      "moTa": "Motorcyclists navigate a rainy intersection in Ho Chi Minh City, showcasing urban resilience and mobility.",
+      "credit": "Ảnh: Elijah _photo · Pexels",
+      "artist": "Elijah _photo",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/motorcyclists-braving-a-ho-chi-minh-city-downpour-37876897/"
     },
     {
       "file": "2.jpg",
