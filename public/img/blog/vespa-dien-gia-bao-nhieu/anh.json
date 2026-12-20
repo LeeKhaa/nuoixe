@@ -1,5 +1,5 @@
 {
-  "hash": "029a1bf9f490",
+  "hash": "e25a29e68e2e",
   "cover": "cover.jpg",
   "items": [
     {
@@ -62,13 +62,13 @@
         800,
         1200
       ],
-      "spec": "pexels:39048219",
+      "spec": "pexels:33267414",
       "nguon": "pexels",
-      "moTa": "Elderly woman on a scooter navigating a park in Hanoi, Vietnam, wearing a hat and mask.",
-      "credit": "Ảnh: Henry Nguyen · Pexels",
-      "artist": "Henry Nguyen",
+      "moTa": "A vibrant outdoor display of pink, blue, and yellow VinFast scooters. Eye-catching and modern.",
+      "credit": "Ảnh: Sóc Năng Động · Pexels",
+      "artist": "Sóc Năng Động",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/elderly-woman-riding-scooter-in-hanoi-park-39048219/"
+      "source": "https://www.pexels.com/photo/colorful-vinfast-scooters-display-outdoors-33267414/"
     }
   ]
 }
