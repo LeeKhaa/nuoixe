@@ -50,7 +50,8 @@ web/app/types/              kiểu dữ liệu dùng chung
   1 route `routes/gplx.tsx` tìm trang trong app/routes.js rồi chọn giao diện ở components/gplx/; tiến độ lưu máy
   ở lib/gplx-store.ts (cùng khóa bản cũ), thi khi mất mạng ở hooks/useOffline.ts. /admin: khung React
   (routes/admin.tsx, hooks/useAdmin.ts), màn hình vẫn là mô-đun public/js/admin/*.js tải lúc chạy, dùng chung core.js.
-  Còn ở bản cũ: trang 404 (Mustache). Worker không đổi (chỉ /api/*).
+  404: routes/not-found.tsx (route `*`, dựng ở /404 → dist/404.html; trang trụ cột khai từng đường dẫn, không dùng
+  :hub). Worker không đổi (chỉ /api/*).
 - Trang controller cũ chưa khai kiểu: loader trả `ViewData` (types/page.ts), khai kiểu cục bộ khi dùng.
 - Danh sách trang dựng sẵn: `web/prerender.ts` (MIGRATED lọc từ app/routes.js).
 

@@ -22,5 +22,9 @@ export function gopReact(dist, { v, dung = true } = {}) {
     fs.copyFileSync(path.join(OUT, f), to);
     if (f.endsWith('.html')) pages++;
   }
+  // Trang 404: Cloudflare trả dist/404.html cho đường dẫn không có (not_found_handling)
+  fs.renameSync(path.join(dist, '404/index.html'), path.join(dist, '404.html'));
+  fs.rmSync(path.join(dist, '404'), { recursive: true, force: true });
+  fs.rmSync(path.join(dist, '404.data'), { force: true });
   return pages;
 }

@@ -1,6 +1,7 @@
 // Bảng đường dẫn của bản React. Thêm trang: tạo routes/<tên>.tsx (loader + component), thêm 1 dòng ở đây
 // và thêm đường dẫn vào MIGRATED ở web/prerender.ts (dựng sẵn HTML cho các trang này).
 import { type RouteConfig, index, route } from '@react-router/dev/routes';
+import { pages as hubs } from '../../app/models/cum.model.js';
 
 export default [
   index('routes/home.tsx'),
@@ -32,6 +33,9 @@ export default [
     ...(b === 'thi-bang-lai' ? [] : [route(`${b}/:p`, 'routes/gplx.tsx', { id: `${b}/p` })]),
   ]),
   route('admin', 'routes/admin.tsx'),
-  route(':hub', 'routes/cum.tsx'), // trang trụ cột chủ đề
+  // Trang trụ cột chủ đề: khai từng đường dẫn (không dùng :hub, để đường dẫn lạ rơi vào 404)
+  ...hubs().map((h: { path: string }) => route(h.path.slice(1), 'routes/cum.tsx', { id: `cum${h.path}` })),
+  // Mọi đường dẫn không có: dựng sẵn 1 lần (/404) thành dist/404.html, Cloudflare trả cho link hỏng
+  route('*', 'routes/not-found.tsx'),
 ] satisfies RouteConfig;
 

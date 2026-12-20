@@ -12,8 +12,9 @@ type Data = PageData & {
   others: { href: string; label: string; lead: string }[];
 };
 
-export const loader = ({ params }: Route.LoaderArgs) => {
-  const h = cumModel.pages().find((x: { path: string }) => x.path === `/${params.hub}`);
+export const loader = ({ request }: Route.LoaderArgs) => {
+  const path = new URL(request.url).pathname.replace(/\.data$/, '').replace(/\/$/, '');
+  const h = cumModel.pages().find((x: { path: string }) => x.path === path);
   if (!h) throw new Response('Không có', { status: 404 });
   const d = cum.hub(h.slug).data as unknown as Data;
   return { ...d, hub: { h1: d.hub.h1 } };

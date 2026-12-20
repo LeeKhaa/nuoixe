@@ -5,5 +5,5 @@ import { routes } from '../app/routes.js';
 // Trang đã chuyển sang React
 export const MIGRATED = [/^\/$/, /^\/thi-bang-lai(-[a-z0-9-]+)?(\/.*)?$/, /^\/(gioi-thieu|lien-he|chinh-sach-bao-mat|dieu-khoan|le-phi-thi-bang-lai|gia-xang|muc-phat-xe-may|muc-phat-o-to|kiem-dinh-khi-thai|phi-sang-ten-xe|xe-dien-hay-xe-xang|tim-xe|so-sanh-xe|chi-phi-nuoi-xe|tra-gop-xe-may)$/, /^\/gia-lan-banh(\/.*)?$/, /^\/blog(\/.*)?$/, /^\/xe(\/.*)?$/, /^\/(chon-xe-may|mua-xe-tra-gop|nuoi-xe-may|luat-xe-may)$/];
 
-// /admin không nằm trong app/routes.js (bản cũ dựng riêng)
-export const prerenderPaths = () => [...(routes as { path: string }[]).map((r) => r.path).filter((p) => MIGRATED.some((re) => re.test(p))), '/admin'];
+// /admin, /404 không nằm trong app/routes.js (bản cũ dựng riêng)
+export const prerenderPaths = () => [...(routes as { path: string }[]).map((r) => r.path).filter((p) => MIGRATED.some((re) => re.test(p))), '/admin', '/404'];

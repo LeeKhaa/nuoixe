@@ -49,7 +49,8 @@ export function useToolPage() {
     if (document.querySelector('[data-404]')) {
       let ref = document.referrer, same = false;
       try { same = !!ref && new URL(ref).origin === location.origin; } catch { ref = ''; }
-      dem({ n: '404', path: pathname, ref, same }, true);
+      // đường dẫn thật trên thanh địa chỉ (bộ định tuyến coi trang này là /404, xem routes/not-found.tsx)
+      dem({ n: '404', path: location.pathname, ref, same }, true);
       return;
     }
     const name = document.querySelector('.tool-page, .sl-page, .hm-top') && toolName(pathname);

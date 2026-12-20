@@ -6,7 +6,8 @@ import { prerenderPaths as list } from '../web/prerender.ts';
 const prerenderPaths = list();
 
 const OLD = 'dist', NEW = 'web/build/client';
-const read = (dir, p) => fs.readFileSync(path.join(dir, p, 'index.html'), 'utf8');
+// /404: bản cũ dựng thẳng dist/404.html
+const read = (dir, p) => fs.readFileSync(p === '/404' && dir.endsWith('dist') ? path.join(dir, '404.html') : path.join(dir, p, 'index.html'), 'utf8');
 const unesc = (s) => s.replace(/&nbsp;/g, '\u00a0').replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 const attr = (html, re) => [...html.matchAll(re)].map((m) => unesc(m[1]));
 const text = (html) => unesc((html.match(/<main[^>]*>([\s\S]*?)<\/main>/) || [])[1] || '')
