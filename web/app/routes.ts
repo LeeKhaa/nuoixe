@@ -33,6 +33,7 @@ export default [
     ...(b === 'thi-bang-lai' ? [] : [route(`${b}/:p`, 'routes/gplx.tsx', { id: `${b}/p` })]),
   ]),
   route('admin', 'routes/admin.tsx'),
+  route('tra-cuu-phat-nguoi-thu', 'routes/phat-nguoi-thu.tsx'), // bản thử, trang ẩn
   // Trang trụ cột chủ đề: khai từng đường dẫn (không dùng :hub, để đường dẫn lạ rơi vào 404)
   ...hubs().map((h: { path: string }) => route(h.path.slice(1), 'routes/cum.tsx', { id: `cum${h.path}` })),
   // Mọi đường dẫn không có: dựng sẵn 1 lần (/404) thành dist/404.html, Cloudflare trả cho link hỏng

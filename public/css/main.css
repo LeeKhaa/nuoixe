@@ -1639,3 +1639,14 @@ a.bn-thumb { text-decoration: none; }
 
 /* Chân trang: đoạn giới thiệu dưới logo (bản React không dùng style viết trong thẻ) */
 .site-footer__about { margin: 12px 0 0; max-width: 340px; }
+
+/* Tra cứu phạt nguội (bản thử, web/app/routes/phat-nguoi-thu.tsx) */
+.pn-form { display: grid; gap: var(--space-4); max-width: 480px; margin: var(--space-5) 0; padding: var(--space-5); border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--surface); }
+.pn-ma { display: flex; align-items: center; gap: var(--space-3); margin-bottom: var(--space-2); }
+.pn-ma img { border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--bg); }
+.pn-kq { display: grid; gap: var(--space-4); max-width: 720px; }
+.pn-vp { padding: var(--space-4); border: 1px solid var(--line); border-radius: var(--radius-md); }
+.pn-vp dl { display: grid; gap: var(--space-2); margin: var(--space-3) 0 0; }
+.pn-vp dl div { display: grid; grid-template-columns: 140px 1fr; gap: var(--space-3); }
+.pn-vp dt { color: var(--muted); }
+.pn-vp dd { margin: 0; white-space: pre-line; }

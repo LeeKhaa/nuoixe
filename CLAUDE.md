@@ -52,6 +52,9 @@ web/app/types/              kiểu dữ liệu dùng chung
   (routes/admin.tsx, hooks/useAdmin.ts), màn hình vẫn là mô-đun public/js/admin/*.js tải lúc chạy, dùng chung core.js.
   404: routes/not-found.tsx (route `*`, dựng ở /404 → dist/404.html; trang trụ cột khai từng đường dẫn, không dùng
   :hub). Worker không đổi (chỉ /api/*).
+- Tra cứu phạt nguội (bản thử, trang ẩn /tra-cuu-phat-nguoi-thu, noindex, không menu/sitemap): Worker trung gian
+  csgt.vn (`worker/phat-nguoi.js`, /api/phat-nguoi/ma|tra), người dùng tự gõ mã xác nhận, không lưu biển số;
+  đọc kết quả ở `app/models/phatnguoi.model.js`. Tắt: biến Cloudflare PHAT_NGUOI=tat. Trang chỉ có ở React: REACT_ONLY.
 - Trang controller cũ chưa khai kiểu: loader trả `ViewData` (types/page.ts), khai kiểu cục bộ khi dùng.
 - Danh sách trang dựng sẵn: `web/prerender.ts` (MIGRATED lọc từ app/routes.js).
 

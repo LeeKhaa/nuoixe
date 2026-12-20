@@ -2,8 +2,8 @@
 // Chạy: npm run build && npm run web:build && node scripts/so-sanh-react.js
 import fs from 'node:fs';
 import path from 'node:path';
-import { prerenderPaths as list } from '../web/prerender.ts';
-const prerenderPaths = list();
+import { prerenderPaths as list, REACT_ONLY } from '../web/prerender.ts';
+const prerenderPaths = list().filter((p) => !REACT_ONLY.includes(p));
 
 const OLD = 'dist', NEW = 'web/build/client';
 // /404: bản cũ dựng thẳng dist/404.html

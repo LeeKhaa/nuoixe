@@ -5,6 +5,7 @@ import { admin, publishScheduled } from './admin.js';
 import { dem } from './so-lieu.js';
 import { saoLuu } from './sao-luu.js';
 import { zaloWebhook, zaloCron } from './zalo.js';
+import { phatNguoi } from './phat-nguoi.js';
 
 // Durable Object đếm lượt dùng (wrangler.jsonc → durable_objects)
 export { SoLieu } from './so-lieu.js';
@@ -17,6 +18,7 @@ export default {
     if (pathname === '/api/nhac-gio') return trangThai(env);
     if (pathname === '/api/dem') return dem(request, env, ctx);
     if (pathname === '/api/zalo') return zaloWebhook(request, env);
+    if (pathname.startsWith('/api/phat-nguoi/')) return phatNguoi(request, env);
     if (pathname === '/api/admin' || pathname.startsWith('/api/admin/')) return admin(request, env);
     if (pathname.startsWith('/api/')) return new Response('Không có', { status: 404 });
     return env.ASSETS.fetch(request);

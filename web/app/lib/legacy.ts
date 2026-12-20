@@ -14,3 +14,4 @@ export * as sosanh from '../../../app/controllers/sosanh.controller.js';
 export * as page from '../../../app/controllers/page.controller.js';
 export { routes as legacyRoutes } from '../../../app/routes.js';
 export * as admin from '../../../app/controllers/admin.controller.js';
+export * as shared from '../../../app/controllers/shared.js';
