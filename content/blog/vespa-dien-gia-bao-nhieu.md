@@ -8,14 +8,14 @@ tool: /xe-dien-hay-xe-xang
 cars: []
 draft: true
 anh:
-  - tim: "vespa scooter vietnam street"
-    alt: "Xe Vespa đỗ trên phố Việt Nam"
-  - tim: "vespa scooters parked hoi an"
-    alt: "Dãy xe Vespa đỗ bên đường phố cổ"
-  - tim: "woman riding vespa vietnam"
-    alt: "Người phụ nữ chạy xe Vespa trên phố"
-  - tim: "electric scooter charging vietnam"
-    alt: "Xe máy điện đang cắm sạc"
+  - pexels: "12164173"
+    alt: "Xe Vespa đỗ trên phố, chờ giá bản điện ở Việt Nam"
+  - pexels: "31868582"
+    alt: "Vespa xăng màu trắng chạy qua phố chợ Tết"
+  - pexels: "1368554"
+    alt: "Người phụ nữ ngồi trên Vespa ở phố Đồng Khởi"
+  - pexels: "39048219"
+    alt: "Cụ bà chạy xe máy điện trong công viên Hà Nội"
 summary: "Vespa điện giá bao nhiêu là câu nhiều người hỏi ngay khi ảnh chiếc Primavera chạy điện xuất hiện ở đại lý Việt Nam. Con số đang được nhắc tới gây bất ngờ, nhưng thứ quyết định bạn có phải thi bằng lái hay không lại nằm ở một thông số ít ai để ý. Xem những gì đã chắc, những gì còn là tin đồn trước khi đặt cọc."
 faq:
   - q: "Vespa điện bán ở Việt Nam giá bao nhiêu?"
@@ -46,11 +46,11 @@ Vì vậy, mọi con số giá trong bài này nên đọc là **giá dự kiế
 | Dòng xe | Bản xăng (giá niêm yết) | Bản điện (giá dự kiến, chưa chính thức) |
 |---|---|---|
 | Primavera | Primavera 125, Primavera S 125: {{sl.vespa-primavera-xang-tu}} đến {{sl.vespa-primavera-xang-den}} | {{sl.vespa-dien-primavera-tu}} đến {{sl.vespa-dien-primavera-den}} |
-| Sprint | Sprint 125: {{sl.vespa-sprint-xang-tu}} đến {{sl.vespa-sprint-xang-den}} tùy phiên bản | khoảng {{sl.vespa-dien-sprint}} |
+| Sprint | Sprint 125: từ {{sl.vespa-sprint-xang-tu}}, tùy phiên bản | khoảng {{sl.vespa-dien-sprint}} |
 
-![Dãy xe Vespa đỗ bên đường phố cổ](anh-2)
+![Vespa xăng màu trắng chạy qua phố chợ Tết](anh-2)
 
-Mức này rất khác lần đầu Vespa nói chuyện xe điện. Năm 2018, Vespa Elettrica thế hệ đầu bán ở châu Âu với giá quy đổi khoảng **{{sl.vespa-elettrica-2018}}**, gần gấp đôi một chiếc Primavera xăng, và Piaggio khi đó hẹn đưa xe sang châu Á từ năm 2019 (Báo Pháp luật Việt Nam, tháng 11/2018). Lần hẹn đó không thành bán chính thức ở Việt Nam. Lần này khác ở chỗ đã có xe về đại lý và có giá dự kiến cụ thể.
+Đây không phải lần đầu Vespa nói chuyện xe điện ở châu Á. Vespa Elettrica thế hệ đầu lên kệ ở châu Âu từ cuối năm 2018, và Piaggio khi đó hẹn đưa xe sang châu Á từ đầu năm 2019 (Báo Pháp luật Việt Nam, tháng 11/2018). Lần này khác ở chỗ đã có xe về đại lý và có giá dự kiến cụ thể.
 
 Có một điểm cần nhớ khi so: giá niêm yết bản xăng đã là giá hãng công bố, còn giá bản điện mới là lời của người bán xe. Mức chênh nhỏ trên giấy có thể đổi chiều khi giá chính thức ra, nhất là khi đợt đầu chỉ có khoảng {{sl.vespa-dien-dot-dau}} và đại lý dễ bán kèm chênh.
 
@@ -66,12 +66,12 @@ Vespa có nhiều phiên bản điện với tốc độ rất khác nhau, nên 
 | Phiên bản | Tốc độ tối đa | Theo luật Việt Nam (nếu bán đúng thông số này) |
 |---|---|---|
 | Primavera Elettrica, Sprint S Elettrica bản châu Âu | {{sl.vespa-dien-eu-vt}} | dưới ngưỡng {{sl.xe-gan-may-vt}}; là xe gắn máy nếu động cơ không quá {{sl.xe-gan-may-kw}} |
-| Primavera Tech Elettrica (châu Âu) | {{sl.vespa-dien-tech-vt}} | vượt ngưỡng tốc độ, là mô tô điện, cần bằng A1 |
+| Primavera Tech Elettrica (châu Âu) | trên {{sl.xe-gan-may-vt}} | vượt ngưỡng tốc độ, là mô tô điện, cần bằng A1 |
 | Bản sắp bán ở Việt Nam (theo website một đại lý ở Hà Nội, chưa xác nhận) | {{sl.vespa-dien-vn-vt}} | vượt ngưỡng tốc độ, là mô tô điện, cần bằng A1 |
 
 Nguồn tốc độ: Tuổi Trẻ ngày 19/12/2026 và trang moto.it (Ý) tháng 11/2026. Ở châu Âu, hai bản tốc độ thấp được đăng ký là xe máy loại nhẹ, tương tự xe gắn máy ở Việt Nam.
 
-![Người phụ nữ chạy xe Vespa trên phố](anh-3)
+![Người phụ nữ ngồi trên Vespa ở phố Đồng Khởi](anh-3)
 
 Nói gọn: nếu bản về Việt Nam chạy được {{sl.vespa-dien-vn-vt}} như đại lý ghi, bạn **cần bằng A1** như khi đi Vespa xăng, và học sinh chưa đủ {{sl.tuoi-gplx-a1-a}} không được lái. Muốn mua cho con đi học, hãy chờ bảng thông số chính thức và đọc kỹ dòng vận tốc thiết kế, công suất động cơ ghi trên giấy tờ xe. Chi tiết từng độ tuổi xem bài [xe máy điện bao nhiêu tuổi được đi](/blog/xe-may-dien-bao-nhieu-tuoi-duoc-di), còn chọn hạng bằng thì xem [thi bằng lái A1 hay A](/blog/thi-bang-lai-a1-hay-a).
 
@@ -106,6 +106,6 @@ Không có câu trả lời chung, nhưng có thể chia theo cách bạn đi xe
 - **Nên mua bản xăng** nếu bạn hay đi đường dài, về quê dịp Tết hoặc không có chỗ sạc ổn định. Quãng đường mỗi lần sạc của bản châu Âu chỉ {{sl.vespa-dien-tam}} ở chế độ tiết kiệm, chưa đủ cho một chuyến đi xa không dừng sạc.
 - **Đang cân nhắc giữa xe điện và xe xăng nói chung**: tiền điện rẻ hơn tiền xăng, nhưng chênh giá mua và chi phí thay pin mới là khoản lớn. Hãy nhập quãng đường của bạn vào công cụ [xe điện hay xe xăng](/xe-dien-hay-xe-xang) để xem sau bao lâu thì phần tiết kiệm bù được chênh giá.
 
-![Xe máy điện đang cắm sạc](anh-4)
+![Cụ bà chạy xe máy điện trong công viên Hà Nội](anh-4)
 
 Nếu chưa chắc chọn dòng nào, [cẩm nang chọn xe máy](/chon-xe-may) gom các tiêu chí theo ngân sách và nhu cầu. Bài này sẽ cập nhật khi Piaggio Việt Nam công bố giá và thông số chính thức.

@@ -2236,19 +2236,6 @@
       ]
     },
     {
-      "key": "vespa-sprint-xang-den",
-      "value": 127,
-      "unit": "triệu đồng",
-      "note": "Giá niêm yết cao nhất Vespa Sprint 125 (bản xăng, tùy phiên bản), Tuổi Trẻ 19/12/2026",
-      "checked": "2026-12-20",
-      "sources": [
-        {
-          "url": "https://tuoitre.vn/xe-dien-vespa-lo-dien-o-viet-nam-sap-ra-mat-voi-gia-du-kien-ngang-ban-xang-100261219120602601.htm",
-          "quote": "Trong khi đó, Vespa Sprint 125 có giá từ 85,9 - 127 triệu đồng tùy phiên bản."
-        }
-      ]
-    },
-    {
       "key": "vespa-dien-vn-vt",
       "value": 80,
       "unit": "km/h",
@@ -2279,23 +2266,6 @@
       ]
     },
     {
-      "key": "vespa-dien-tech-vt",
-      "value": 67,
-      "unit": "km/h",
-      "note": "Tốc độ tối đa Vespa Primavera Tech Elettrica (bản châu Âu, giới thiệu tại EICMA 2026)",
-      "checked": "2026-12-20",
-      "sources": [
-        {
-          "url": "https://tuoitre.vn/xe-dien-vespa-lo-dien-o-viet-nam-sap-ra-mat-voi-gia-du-kien-ngang-ban-xang-100261219120602601.htm",
-          "quote": "cũng như mức 67km/h của Primavera Tech Elettrica được giới thiệu tại triển lãm EICMA 2026 hồi tháng 11."
-        },
-        {
-          "url": "https://www.moto.it/news/vespa-elettrica-una-nuova-gamma-a-emissioni-zero-a-eicma-2026.html",
-          "quote": "Pensata per un raggio d’azione più ampio, questa versione raggiunge una velocità massima di 67 km/h."
-        }
-      ]
-    },
-    {
       "key": "vespa-dien-tam",
       "value": 85,
       "unit": "km",
@@ -2309,19 +2279,6 @@
         {
           "url": "https://electrek.co/2026/11/09/the-electric-vespa-just-got-better-where-it-actually-matters/",
           "quote": "Range reaches up to 85 km (53 miles) in Eco mode."
-        }
-      ]
-    },
-    {
-      "key": "vespa-elettrica-2018",
-      "value": 170,
-      "unit": "triệu đồng",
-      "note": "Giá Vespa Elettrica thế hệ đầu tại châu Âu năm 2018 (6.390 EUR quy đổi), Báo Pháp luật VN - Doanh nhân 06/11/2018",
-      "checked": "2026-12-20",
-      "sources": [
-        {
-          "url": "https://doanhnhan.baophapluat.vn/vespa-cung-co-xe-may-dien-gia-tu-170-trieu-se-ban-tai-viet-nam-tu-2019-10201.html",
-          "quote": "Vespa Elettrica lên kệ tại Châu Âu với mức giá lên tới 6.390 EUR (tương đương 170 triệu đồng)."
         }
       ]
     }
