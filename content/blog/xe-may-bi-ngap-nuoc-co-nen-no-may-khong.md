@@ -8,11 +8,11 @@ category: kien-thuc
 tool: /chi-phi-nuoi-xe
 cars: [vision, wave-alpha-110, air-blade-160]
 anh:
-  - ai: "a scooter rider wearing a poncho slowly riding through a flooded street in Vietnam, water up to the exhaust pipe, rows of narrow tube houses in background, rainy overcast day, documentary photo, no signboards, no text anywhere, no license plates"
-    seed: 1
+  - ai: "a scooter rider wearing a poncho slowly riding through a flooded street in Vietnam, water up to the exhaust pipe, blurred plain houses in background, rainy overcast day, documentary photo, plain scooter with no lettering or decals, no signboards, no text anywhere, no license plates"
+    seed: 2
     alt: "Xe máy lội qua đường ngập nước ở Việt Nam"
-  - ai: "a Vietnamese man in a raincoat pushing a stalled scooter through knee-deep brown floodwater on a residential street in Vietnam, overcast sky, documentary photo, no signboards, no text anywhere, no license plates"
-    seed: 1
+  - ai: "a Vietnamese man in a green raincoat walking beside and pushing a plain white scooter with the engine off through knee-deep muddy floodwater, background of blurred green trees and plain concrete walls, overcast, documentary photo, plain scooter with no lettering or decals, no shops, no signboards, no text anywhere, no license plates"
+    seed: 2
     alt: "Người dắt xe máy qua đoạn đường ngập sâu"
   - pexels: "12741630"
     alt: "Kỹ thuật viên HEAD kiểm tra xe máy sau ngập nước"
