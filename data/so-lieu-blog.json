@@ -1935,6 +1935,84 @@
           "quote": "Sau khi được can thiệp, chiếc xe có khả năng đạt tốc độ lên tới 151 km/h."
         }
       ]
+    },
+    {
+      "key": "phat-het-diem-xm-tu",
+      "value": 2000000,
+      "unit": "đ",
+      "note": "Mức phạt thấp nhất người lái xe mô tô hai bánh đến 125 cm³ (điện đến 11 kW) dùng giấy phép lái xe đã bị trừ hết điểm hoặc không có bằng (điểm a khoản 5 Điều 18 NĐ 168/2024/NĐ-CP)",
+      "checked": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://hethongphapluat.com/nghi-dinh-168-2024-nd-cp-quy-dinh-xu-phat-vi-pham-hanh-chinh-ve-trat-tu-an-toan-giao-thong-trong-linh-vuc-giao-thong-duong-bo-tru-diem-phuc-hoi-diem-giay-phep-lai-xe/dieu-18",
+          "quote": "Phạt tiền từ 2.000.000 đồng đến 4.000.000 đồng đối với người điều khiển xe mô tô hai bánh"
+        }
+      ]
+    },
+    {
+      "key": "phat-het-diem-xm-den",
+      "value": 4000000,
+      "unit": "đ",
+      "note": "Mức phạt cao nhất, cùng hành vi trên (điểm a khoản 5 Điều 18 NĐ 168/2024/NĐ-CP)",
+      "checked": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://hethongphapluat.com/nghi-dinh-168-2024-nd-cp-quy-dinh-xu-phat-vi-pham-hanh-chinh-ve-trat-tu-an-toan-giao-thong-trong-linh-vuc-giao-thong-duong-bo-tru-diem-phuc-hoi-diem-giay-phep-lai-xe/dieu-18",
+          "quote": "Phạt tiền từ 2.000.000 đồng đến 4.000.000 đồng đối với người điều khiển xe mô tô hai bánh"
+        }
+      ]
+    },
+    {
+      "key": "phat-het-diem-xm-lon-tu",
+      "value": 6000000,
+      "unit": "đ",
+      "note": "Mức phạt thấp nhất người lái xe mô tô hai bánh trên 125 cm³ (điện trên 11 kW) dùng giấy phép lái xe đã bị trừ hết điểm (điểm b khoản 7 Điều 18 NĐ 168/2024/NĐ-CP)",
+      "checked": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://hethongphapluat.com/nghi-dinh-168-2024-nd-cp-quy-dinh-xu-phat-vi-pham-hanh-chinh-ve-trat-tu-an-toan-giao-thong-trong-linh-vuc-giao-thong-duong-bo-tru-diem-phuc-hoi-diem-giay-phep-lai-xe/dieu-18",
+          "quote": "Phạt tiền từ 6.000.000 đồng đến 8.000.000 đồng đối với người điều khiển xe mô tô hai bánh"
+        }
+      ]
+    },
+    {
+      "key": "phat-het-diem-xm-lon-den",
+      "value": 8000000,
+      "unit": "đ",
+      "note": "Mức phạt cao nhất, cùng hành vi trên (điểm b khoản 7 Điều 18 NĐ 168/2024/NĐ-CP)",
+      "checked": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://hethongphapluat.com/nghi-dinh-168-2024-nd-cp-quy-dinh-xu-phat-vi-pham-hanh-chinh-ve-trat-tu-an-toan-giao-thong-trong-linh-vuc-giao-thong-duong-bo-tru-diem-phuc-hoi-diem-giay-phep-lai-xe/dieu-18",
+          "quote": "Phạt tiền từ 6.000.000 đồng đến 8.000.000 đồng đối với người điều khiển xe mô tô hai bánh"
+        }
+      ]
+    },
+    {
+      "key": "xm-nguong-cc",
+      "value": 125,
+      "unit": "cm³",
+      "note": "Ngưỡng dung tích xi-lanh chia mức phạt xe mô tô hai bánh trong Điều 18 NĐ 168/2024/NĐ-CP",
+      "checked": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://plo.vn/su-dung-giay-phep-lai-xe-may-bi-tru-het-diem-tai-xe-bi-phat-bao-nhieu-post844433.html",
+          "quote": "với xe máy có dung tích xi-lanh đến 125 cm3"
+        }
+      ]
+    },
+    {
+      "key": "xm-nguong-kw",
+      "value": 11,
+      "unit": "kW",
+      "note": "Ngưỡng công suất động cơ điện chia mức phạt xe mô tô hai bánh trong Điều 18 NĐ 168/2024/NĐ-CP",
+      "checked": "2026-12-20",
+      "sources": [
+        {
+          "url": "https://plo.vn/su-dung-giay-phep-lai-xe-may-bi-tru-het-diem-tai-xe-bi-phat-bao-nhieu-post844433.html",
+          "quote": "hoặc công suất động cơ điện đến 11 kW"
+        }
+      ]
     }
   ]
 }
