@@ -14,8 +14,8 @@ anh:
     alt: "Người đi xe máy dừng chờ đèn đỏ giữa dòng xe"
   - pexels: "27349707"
     alt: "Cảnh sát giao thông làm nhiệm vụ trên phố đông xe máy"
-  - tim: "vietnamese man scooter looking at smartphone"
-    alt: "Người đi xe máy dừng bên đường xem điện thoại"
+  - pexels: "17022280"
+    alt: "Người đàn ông ngồi trên xe máy xem điện thoại"
 summary: "Trừ điểm bằng lái xe máy đã áp dụng gần hai năm, nhưng nhiều người vẫn chưa biết bằng của mình còn bao nhiêu điểm, lỗi nào bị trừ và lỗi nào chỉ phạt tiền. Có lỗi quen tay chỉ cần lặp lại vài lần trong một năm là mất trắng cả bằng. Xem bảng lỗi bị trừ điểm, cách điểm được cộng lại và đường thi lại khi lỡ hết điểm."
 faq:
   - q: "Bằng lái xe máy có bao nhiêu điểm?"
@@ -123,7 +123,7 @@ Bạn tự xem được số điểm còn lại mà không cần đến cơ quan
 2. Chọn **Ví giấy tờ**, rồi **Giấy phép lái xe**, xác thực bằng mật mã hoặc vân tay.
 3. Màn hình hiện số điểm. Bằng chưa bị trừ thì hiện đủ 12 điểm; đã bị trừ thì hiện số điểm bị trừ, đơn vị xử lý, ngày và quyết định xử lý.
 
-![Người đi xe máy dừng bên đường xem điện thoại](anh-4)
+![Người đàn ông ngồi trên xe máy xem điện thoại](anh-4)
 
 Các bước trên theo hướng dẫn đăng trên Báo Luật sư Việt Nam (tháng 2/2025). Không thấy mục giấy phép lái xe thì cập nhật ứng dụng lên bản mới nhất và kiểm tra bằng đã được tích hợp vào tài khoản chưa.
 
