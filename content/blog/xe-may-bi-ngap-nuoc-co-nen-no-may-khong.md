@@ -54,7 +54,7 @@ Cùng một câu "xe bị ngập" nhưng mức nước quyết định gần h�
 
 ## 7 việc cần làm khi xe máy bị ngập nước
 
-Kỹ thuật viên Nguyễn Anh Tú ở một cửa hàng HEAD Honda (VietNamNet tháng 10/2025) liệt kê 7 hạng mục cần kiểm tra ngay, xử lý càng sớm càng tốt. Thứ tự dưới đây đi từ việc gấp nhất:
+Kỹ thuật viên Nguyễn Anh Tú ở một cửa hàng HEAD Honda (VietNamNet tháng 10/2025) liệt kê 7 hạng mục phải xem ngay, xử lý càng sớm càng tốt. Thứ tự dưới đây đi từ việc gấp nhất:
 
 1. **Ống xả**: nghiêng xe để nước trong ống xả chảy hết ra ngoài trước mọi việc khác.
 2. **Dầu nhớt động cơ**: rút que thăm dầu. Dầu nhiễm nước có màu trắng đục như cà phê sữa; gặp màu này phải thay ngay, chạy vài ngày sau thay thêm một lần nữa.
