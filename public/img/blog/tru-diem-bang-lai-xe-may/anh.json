@@ -1,5 +1,5 @@
 {
-  "hash": "14df9aec1783",
+  "hash": "de2b5c7af162",
   "cover": "cover.jpg",
   "items": [
     {
@@ -62,30 +62,13 @@
         800,
         1200
       ],
-      "spec": "tim:vietnamese man scooter looking at smartphone:1:",
+      "spec": "pexels:17022280",
       "nguon": "pexels",
-      "query": "vietnamese man scooter looking at smartphone",
-      "chon": 1,
-      "chosen": "pexels:6426067",
-      "ungVien": [
-        "pexels:6426067",
-        "pexels:18703299",
-        "pexels:17022280",
-        "pexels:26510616",
-        "pexels:34261035",
-        "pexels:34493849",
-        "pexels:40611616",
-        "pexels:32381153",
-        "pixabay:2507499",
-        "pixabay:1868730",
-        "pixabay:5207984",
-        "pixabay:8509637"
-      ],
-      "moTa": "Man sitting on a scooter parked by a city street, captured in a candid moment.",
-      "credit": "Ảnh: Lan Yao · Pexels",
-      "artist": "Lan Yao",
+      "moTa": "A man casually relaxes on a motorbike while using his smartphone on a bustling urban street.",
+      "credit": "Ảnh: Mariam Sakhokia · Pexels",
+      "artist": "Mariam Sakhokia",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/a-man-on-a-scooter-6426067/"
+      "source": "https://www.pexels.com/photo/man-resting-on-a-motorcycle-by-a-shop-17022280/"
     }
   ]
 }
