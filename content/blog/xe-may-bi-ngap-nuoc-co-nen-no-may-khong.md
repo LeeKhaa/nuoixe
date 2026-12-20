@@ -8,14 +8,14 @@ category: kien-thuc
 tool: /chi-phi-nuoi-xe
 cars: [vision, wave-alpha-110, air-blade-160]
 anh:
-  - tim: "motorbike flooded street vietnam"
+  - tim: "saigon flooded street motorbike"
     alt: "Xe máy lội qua đường ngập nước ở Việt Nam"
-  - tim: "people pushing motorbike through flood vietnam"
+  - tim: "hanoi flood motorbike water"
     alt: "Người dắt xe máy qua đoạn đường ngập sâu"
-  - tim: "motorbike mechanic repair shop vietnam"
-    alt: "Thợ kiểm tra xe máy sau khi bị ngập nước"
-  - tim: "motorbike riding rain vietnam street"
-    alt: "Người đi xe máy dưới mưa trên phố"
+  - pexels: "12741630"
+    alt: "Kỹ thuật viên HEAD kiểm tra xe máy sau ngập nước"
+  - pexels: "41067372"
+    alt: "Thợ sửa xe ven đường kiểm tra xe máy bị ngập"
 summary: "Xe máy bị ngập nước có nên nổ máy không là câu hỏi ai cũng gặp sau một trận mưa lớn, và phản xạ đề thêm vài lần chính là lúc chiếc xe hỏng nặng nhất. Cùng là chết máy nhưng ngập tới bugi khác hẳn ngập qua yên. Xem ngay cách phân biệt, thứ tự xử lý và bảng giá sửa từng hạng mục trước khi dắt xe ra tiệm."
 faq:
   - q: "Xe máy chết máy giữa đường ngập có nên đề lại ngay không?"
@@ -64,7 +64,7 @@ Kỹ thuật viên Nguyễn Anh Tú ở một cửa hàng HEAD Honda (VietNamNet
 6. **Truyền động**: vệ sinh xích xe số, kiểm tra dầu láp (dầu hộp số) xe tay ga.
 7. **Phanh và giảm xóc**: làm sạch heo dầu, đĩa và má phanh, lau phuộc.
 
-![Thợ kiểm tra xe máy sau khi bị ngập nước](anh-3)
+![Kỹ thuật viên HEAD kiểm tra xe máy sau ngập nước](anh-3)
 
 Kỹ thuật viên này cũng khuyên **không tự tháo lắp** khi không có chuyên môn. Một số thợ có đề máy và vít ga để thổi nước ra, nhưng chỉ làm sau khi đã xử lý dầu nhớt và động cơ, không phải ngay khi vừa dắt xe lên bờ.
 
@@ -82,7 +82,7 @@ Theo bảng giá thợ sửa xe ở Hà Nội đăng trên VietNamNet tháng 10/
 
 Nhìn bảng sẽ thấy khoản đáng sợ nhất không phải nhớt hay lọc gió mà là **IC**. Riêng mức thấp nhất của IC xe tay ga phổ biến ({{sl.ngap-ic-tay-ga-tu}}) đã gấp đôi trần tổng chi phí một ca ngập nhẹ ({{sl.ngap-tong-nhe-den}}). Đó là lý do với xe tay ga bị ngâm, đừng đề thử nhiều lần trước khi thợ xem.
 
-![Người đi xe máy dưới mưa trên phố](anh-4)
+![Thợ sửa xe ven đường kiểm tra xe máy bị ngập](anh-4)
 
 Thêm một bẫy nữa: **bảo hiểm xe máy bắt buộc không trả tiền sửa xe của bạn**, kể cả khi hỏng do ngập. Nó chỉ trả cho thiệt hại bạn gây ra cho người khác (xem [bảo hiểm xe máy bắt buộc trả cho những gì](/blog/bao-hiem-xe-may-bat-buoc)). Muốn được bồi thường xe ngập, bạn cần gói bảo hiểm vật chất xe tự nguyện và đọc kỹ điều khoản ngập nước.
 
