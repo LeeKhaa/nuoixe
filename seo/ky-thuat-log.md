@@ -20,6 +20,11 @@ Công cụ rà: `npm run build && node scripts/kiem-seo.js` (thêm `--chi-tiet` 
 
 ## Nhật ký
 
+### 2026-12-20 — NHANH (SEO Executive, Chủ nhật)
+- **Build/test**: `main` 7a9b1bb, `npm test` 281/281, build 752 trang + 404, 1.022 file HTML, sitemap 752 URL, sâu nhất 3 click.
+- **Trang đổi 24 giờ**: toàn bộ web chuyển sang bản React (19/12 tối, mọi trang dựng lại), trang 404 React, 3 bài mới, mốc quy định, bản thử tra phạt nguội đã gỡ. Rà toàn site trên `dist/` sau gộp React: P0 0 · P1 0 · P2 0. 4 check GitHub (Workers Builds, test, trinh-duyet, bao) của 7a9b1bb đều success.
+- **GSC** (Windsor, số đến 18/12, trước ngày chuyển React): chưa đo được ảnh hưởng của bản React; xem lại số 20–23/12 khi Windsor có (vị trí TB, hiển thị theo ngày).
+
 ### 2026-12-19 — NHANH (SEO Executive, thứ Bảy)
 - **Build/test**: `main` 4156b38, `npm test` 263/263, build 1.019 file HTML, sitemap 749 URL.
 - **Trang đổi 24 giờ**: bài `xe-may-bao-nhieu-kg` (18/12 chiều), `xe-so-hay-xe-ga-tiet-kiem-xang-hon` (19/12 sáng), ảnh/alt nhiều bài cũ, CSS link trang thi, mốc quy định. Rà: P0 0 · P1 0 · P2 1.
