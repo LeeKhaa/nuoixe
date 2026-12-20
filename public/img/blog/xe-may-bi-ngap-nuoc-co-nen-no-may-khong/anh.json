@@ -1,5 +1,5 @@
 {
-  "hash": "5a73c8237efe",
+  "hash": "4a0f2379ed9b",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,9 +11,9 @@
         800,
         1200
       ],
-      "spec": "ai:a scooter rider wearing a poncho slowly riding through a flooded street in Vietnam, water up to the exhaust pipe, blurred plain houses in background, rainy overcast day, documentary photo, plain scooter with no lettering or decals, no signboards, no text anywhere, no license plates:2",
+      "spec": "ai:wide shot from a distance, several small figures in colorful raincoats riding and pushing scooters through a flooded street in a Vietnamese town, brown water up to the wheels, overcast rainy sky, trees, documentary photo, no signboards, no text anywhere, no license plates:3",
       "nguon": "ai",
-      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): a scooter rider wearing a poncho slowly riding through a flooded street in Vietnam, water up to the exhaust pipe, blurred plain houses in background, rainy overcast day, documentary photo, plain scooter with no lettering or decals, no signboards, no text an",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): wide shot from a distance, several small figures in colorful raincoats riding and pushing scooters through a flooded street in a Vietnamese town, brown water up to the wheels, overcast rainy sky, trees, documentary photo, no signboards, no text anywhere, no",
       "credit": "Ảnh minh họa tạo bằng AI",
       "artist": "AI",
       "license": "Ảnh tạo bằng AI",
@@ -28,13 +28,13 @@
         800,
         1200
       ],
-      "spec": "ai:a Vietnamese man in a green raincoat walking beside and pushing a plain white scooter with the engine off through knee-deep muddy floodwater, background of blurred green trees and plain concrete walls, overcast, documentary photo, plain scooter with no lettering or decals, no shops, no signboards, no text anywhere, no license plates:2",
-      "nguon": "ai",
-      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): a Vietnamese man in a green raincoat walking beside and pushing a plain white scooter with the engine off through knee-deep muddy floodwater, background of blurred green trees and plain concrete walls, overcast, documentary photo, plain scooter with no lett",
-      "credit": "Ảnh minh họa tạo bằng AI",
-      "artist": "AI",
-      "license": "Ảnh tạo bằng AI",
-      "source": ""
+      "spec": "pexels:29461918",
+      "nguon": "pexels",
+      "moTa": "Six young individuals walk through a flooded street in Hoi An, showing resilience and togetherness.",
+      "credit": "Ảnh: Võ Văn Tiến · Pexels",
+      "artist": "Võ Văn Tiến",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/group-navigating-flooded-street-in-hoi-an-29461918/"
     },
     {
       "file": "3.jpg",
