@@ -46,11 +46,11 @@ Vì vậy, mọi con số giá trong bài này nên đọc là **giá dự kiế
 | Dòng xe | Bản xăng (giá niêm yết) | Bản điện (giá dự kiến, chưa chính thức) |
 |---|---|---|
 | Primavera | Primavera 125, Primavera S 125: {{sl.vespa-primavera-xang-tu}} đến {{sl.vespa-primavera-xang-den}} | {{sl.vespa-dien-primavera-tu}} đến {{sl.vespa-dien-primavera-den}} |
-| Sprint | Sprint 125: từ {{sl.vespa-sprint-xang-tu}}, tùy phiên bản | khoảng {{sl.vespa-dien-sprint}} |
+| Sprint | Sprint 125: {{sl.vespa-sprint-xang-tu}} đến {{sl.vespa-sprint-xang-den}} tùy phiên bản | khoảng {{sl.vespa-dien-sprint}} |
 
 ![Vespa xăng màu trắng chạy qua phố chợ Tết](anh-2)
 
-Đây không phải lần đầu Vespa nói chuyện xe điện ở châu Á. Vespa Elettrica thế hệ đầu lên kệ ở châu Âu từ cuối năm 2018, và Piaggio khi đó hẹn đưa xe sang châu Á từ đầu năm 2019 (Báo Pháp luật Việt Nam, tháng 11/2018). Lần này khác ở chỗ đã có xe về đại lý và có giá dự kiến cụ thể.
+Đây không phải lần đầu Vespa nói chuyện xe điện ở châu Á. Vespa Elettrica thế hệ đầu lên kệ ở châu Âu từ cuối năm 2018 với giá quy đổi khoảng **{{sl.vespa-elettrica-2018}}**, gấp đôi giá dự kiến lần này, và Piaggio khi đó hẹn đưa xe sang châu Á từ đầu năm 2019 (Báo Pháp luật Việt Nam, tháng 11/2018). Lần này khác ở chỗ đã có xe về đại lý và có giá dự kiến cụ thể.
 
 Có một điểm cần nhớ khi so: giá niêm yết bản xăng đã là giá hãng công bố, còn giá bản điện mới là lời của người bán xe. Mức chênh nhỏ trên giấy có thể đổi chiều khi giá chính thức ra, nhất là khi đợt đầu chỉ có khoảng {{sl.vespa-dien-dot-dau}} và đại lý dễ bán kèm chênh.
 
@@ -66,7 +66,7 @@ Vespa có nhiều phiên bản điện với tốc độ rất khác nhau, nên 
 | Phiên bản | Tốc độ tối đa | Theo luật Việt Nam (nếu bán đúng thông số này) |
 |---|---|---|
 | Primavera Elettrica, Sprint S Elettrica bản châu Âu | {{sl.vespa-dien-eu-vt}} | dưới ngưỡng {{sl.xe-gan-may-vt}}; là xe gắn máy nếu động cơ không quá {{sl.xe-gan-may-kw}} |
-| Primavera Tech Elettrica (châu Âu) | trên {{sl.xe-gan-may-vt}} | vượt ngưỡng tốc độ, là mô tô điện, cần bằng A1 |
+| Primavera Tech Elettrica (châu Âu) | {{sl.vespa-dien-tech-vt}} | vượt ngưỡng tốc độ, là mô tô điện, cần bằng A1 |
 | Bản sắp bán ở Việt Nam (theo website một đại lý ở Hà Nội, chưa xác nhận) | {{sl.vespa-dien-vn-vt}} | vượt ngưỡng tốc độ, là mô tô điện, cần bằng A1 |
 
 Nguồn tốc độ: Tuổi Trẻ ngày 19/12/2026 và trang moto.it (Ý) tháng 11/2026. Ở châu Âu, hai bản tốc độ thấp được đăng ký là xe máy loại nhẹ, tương tự xe gắn máy ở Việt Nam.
