@@ -2067,32 +2067,6 @@
       ]
     },
     {
-      "key": "ngap-loc-gio-tu",
-      "value": 95000,
-      "unit": "đ",
-      "note": "Giá thay lọc gió xe máy sau ngập, mức thấp (VietNamNet tháng 10/2025)",
-      "checked": "2026-12-20",
-      "sources": [
-        {
-          "url": "https://vietnamnet.vn/chi-phi-sua-xe-may-sau-khi-bi-ngap-nuoc-het-bao-nhieu-tien-2449864.html",
-          "quote": "Chi phí thay lọc gió động cơ từ 95.000-150.000 đồng."
-        }
-      ]
-    },
-    {
-      "key": "ngap-loc-gio-den",
-      "value": 150000,
-      "unit": "đ",
-      "note": "Giá thay lọc gió xe máy sau ngập, mức cao (VietNamNet tháng 10/2025)",
-      "checked": "2026-12-20",
-      "sources": [
-        {
-          "url": "https://vietnamnet.vn/chi-phi-sua-xe-may-sau-khi-bi-ngap-nuoc-het-bao-nhieu-tien-2449864.html",
-          "quote": "Chi phí thay lọc gió động cơ từ 95.000-150.000 đồng."
-        }
-      ]
-    },
-    {
       "key": "ngap-ic-xe-so-tu",
       "value": 600000,
       "unit": "đ",
@@ -2141,19 +2115,6 @@
         {
           "url": "https://vietnamnet.vn/chi-phi-sua-xe-may-sau-khi-bi-ngap-nuoc-het-bao-nhieu-tien-2449864.html",
           "quote": "Các dòng xe tay ga phổ biến hiện nay thì có mức giá thay IC từ 2.000.000-4.000.000 đồng."
-        }
-      ]
-    },
-    {
-      "key": "ngap-ic-tay-ga-cao-cap",
-      "value": 8000000,
-      "unit": "đ",
-      "note": "Giá IC một số xe tay ga cao cấp có thể lên tới (VietNamNet tháng 10/2025)",
-      "checked": "2026-12-20",
-      "sources": [
-        {
-          "url": "https://vietnamnet.vn/chi-phi-sua-xe-may-sau-khi-bi-ngap-nuoc-het-bao-nhieu-tien-2449864.html",
-          "quote": "Thậm chí, với một số dòng xe tay ga cao cấp, giá của IC cũng có thể lên đến 8.000.000 đồng."
         }
       ]
     },

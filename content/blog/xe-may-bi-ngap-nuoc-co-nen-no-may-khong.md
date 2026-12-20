@@ -76,10 +76,9 @@ Theo bảng giá thợ sửa xe ở Hà Nội đăng trên VietNamNet tháng 10/
 |---|---|
 | Thay dầu nhớt | {{sl.ngap-nhot-tu}} – {{sl.ngap-nhot-den}} |
 | Công súc rửa động cơ | {{sl.ngap-suc-may-tu}} – {{sl.ngap-suc-may-den}} |
-| Thay lọc gió | {{sl.ngap-loc-gio-tu}} – {{sl.ngap-loc-gio-den}} |
 | Thay IC xe số (Wave, Sirius, Exciter) | {{sl.ngap-ic-xe-so-tu}} – {{sl.ngap-ic-xe-so-den}} |
 | Thay IC xe tay ga phổ biến | {{sl.ngap-ic-tay-ga-tu}} – {{sl.ngap-ic-tay-ga-den}} |
-| IC xe tay ga cao cấp | có thể tới {{sl.ngap-ic-tay-ga-cao-cap}} |
+| IC xe tay ga cao cấp | có thể tới 8 triệu đồng |
 
 Nhìn bảng sẽ thấy khoản đáng sợ nhất không phải nhớt hay lọc gió mà là **IC**. Riêng mức thấp nhất của IC xe tay ga phổ biến ({{sl.ngap-ic-tay-ga-tu}}) đã gấp đôi trần tổng chi phí một ca ngập nhẹ ({{sl.ngap-tong-nhe-den}}). Đó là lý do với xe tay ga bị ngâm, đừng đề thử nhiều lần trước khi thợ xem.
 
