@@ -1,12 +1,12 @@
 ---
 title: "Vespa điện giá bao nhiêu ở Việt Nam? Có cần bằng lái không"
 description: "Vespa điện giá bao nhiêu khi về Việt Nam: giá dự kiến Primavera, Sprint bản điện so với bản xăng, tốc độ quyết định có cần bằng lái, chi phí lăn bánh."
-date: 2026-12-20T16:30
+date: 2026-12-20T16:25
 keyword: "vespa điện giá bao nhiêu"
 category: chon-xe
 tool: /xe-dien-hay-xe-xang
 cars: []
-draft: true
+reviewed: 2026-12-20
 anh:
   - pexels: "12164173"
     alt: "Xe Vespa đỗ trên phố, chờ giá bản điện ở Việt Nam"
