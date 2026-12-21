@@ -8,16 +8,16 @@ cum: thi-bang-lai
 tool: /le-phi-thi-bang-lai
 draft: true
 anh:
-  - ai: "A white compact sedan used as a learner car driving slowly between low orange traffic cones on an empty asphalt car driving test yard in Vietnam, tropical trees in background, wide shot, no signboards, no text anywhere, no license plate"
-    seed: 1
+  - ai: "A white compact hatchback learner car driving slowly between low orange traffic cones on a wide empty asphalt driving test yard with painted white lines, open cloudy sky, nothing else in the background, wide shot, no signs, no signboards, no text anywhere, no license plate"
+    seed: 2
     alt: "Xe tập lái chạy qua hàng cọc trên sân sát hạch ô tô"
   - ai: "Vietnamese adults sitting at desktop computers in a bright driving theory exam room in Vietnam, seen from behind at an angle, screens blurred, no text anywhere, no signboards"
     seed: 1
     alt: "Thí sinh làm bài lý thuyết trên máy tính tại phòng thi"
   - pexels: "31842974"
     alt: "Ô tô nối đuôi giữa dòng xe máy, phải giữ khoảng cách"
-  - ai: "A young Vietnamese learner driver gripping the steering wheel of a sedan while a middle-aged instructor in the passenger seat points ahead, view from the back seat through the windshield onto a quiet street in Vietnam, no text anywhere"
-    seed: 1
+  - ai: "Side view of a silver sedan on a quiet tree-lined street in Vietnam, through the open driver window a young Vietnamese woman drives with both hands on the steering wheel while an older male instructor sits in the passenger seat watching the road, natural daylight, no text anywhere, no license plate"
+    seed: 2
     alt: "Học viên tập lái ô tô cùng thầy trước kỳ thi"
 summary: "Nhiều người đang học bằng ô tô nghe tin đề thi sắp đổi mà chưa biết mình sẽ rơi vào đề nào, khó hơn bao nhiêu. Thi bằng lái B 2027 thay đổi ở cả phần lý thuyết lẫn phần lái trên đường, và có một quy định mới khiến trượt một phần là phải dừng lại. Xem bảng so sánh để biết nên thi trước hay sau mốc đổi đề."
 faq:
