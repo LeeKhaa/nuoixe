@@ -1,0 +1,74 @@
+{
+  "hash": "9310ddd276b4",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:36649339",
+      "nguon": "pexels",
+      "moTa": "City traffic on a busy urban street with high-rise buildings and a traffic light signal.",
+      "credit": "Ảnh: Thang Nguyen · Pexels",
+      "artist": "Thang Nguyen",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/urban-traffic-at-busy-intersection-during-daytime-36649339/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "ai:Vietnamese adults sitting at desktop computers in a bright driving theory exam room in Vietnam, seen from behind at an angle, screens blurred, no text anywhere, no signboards:1",
+      "nguon": "ai",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): Vietnamese adults sitting at desktop computers in a bright driving theory exam room in Vietnam, seen from behind at an angle, screens blurred, no text anywhere, no signboards",
+      "credit": "Ảnh minh họa tạo bằng AI",
+      "artist": "AI",
+      "license": "Ảnh tạo bằng AI",
+      "source": ""
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:31842974",
+      "nguon": "pexels",
+      "moTa": "Busy city street packed with cars and motorcycles during evening rush hour.",
+      "credit": "Ảnh: Nimit N · Pexels",
+      "artist": "Nimit N",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/evening-traffic-jam-in-urban-cityscape-31842974/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:34686854",
+      "nguon": "pexels",
+      "moTa": "A blue and white car on a scenic road lined with yellow flowers in Hà Nội.",
+      "credit": "Ảnh: Hồng Quang Official · Pexels",
+      "artist": "Hồng Quang Official",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/cars-on-a-scenic-road-in-ha-n-i-vi-t-nam-34686854/"
+    }
+  ]
+}
