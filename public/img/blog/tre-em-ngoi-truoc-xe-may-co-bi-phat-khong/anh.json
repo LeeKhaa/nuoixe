@@ -1,0 +1,142 @@
+{
+  "hash": "eb50615698dd",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:vietnamese mother child scooter street:1:",
+      "nguon": "pexels",
+      "query": "vietnamese mother child scooter street",
+      "chon": 1,
+      "chosen": "pexels:34959195",
+      "ungVien": [
+        "pexels:34959195",
+        "pexels:38926234",
+        "pexels:39274139",
+        "pexels:10287718",
+        "pexels:34280059",
+        "pexels:24205782",
+        "pexels:7904738",
+        "pexels:12746747",
+        "pixabay:9822301",
+        "pixabay:7776847",
+        "pixabay:2480361",
+        "pixabay:4983759"
+      ],
+      "moTa": "Locals in Phú Yên, Vietnam wearing raincoats and helmets during an overcast day, capturing a slice of everyday life.",
+      "credit": "Ảnh: Long Bà Mùi · Pexels",
+      "artist": "Long Bà Mùi",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/street-scene-in-phu-yen-vietnam-with-locals-34959195/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:child sitting front scooter vietnam:1:",
+      "nguon": "pexels",
+      "query": "child sitting front scooter vietnam",
+      "chon": 1,
+      "chosen": "pexels:7904738",
+      "ungVien": [
+        "pexels:7904738",
+        "pexels:38945104",
+        "pexels:30445096",
+        "pexels:15798177",
+        "pexels:28902773",
+        "pexels:35446062",
+        "pexels:16771273",
+        "pexels:41360650",
+        "pixabay:334802",
+        "pixabay:2099536",
+        "pixabay:8104131",
+        "pixabay:6753797"
+      ],
+      "moTa": "A woman sits on a parked motorcycle near a decorated wall in Ho Chi Minh City, Vietnam.",
+      "credit": "Ảnh: Dmax Tran · Pexels",
+      "artist": "Dmax Tran",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/man-sitting-on-one-of-motorbikes-standing-in-a-row-in-front-of-a-building-7904738/"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:vietnam children helmet motorbike:1:",
+      "nguon": "pexels",
+      "query": "vietnam children helmet motorbike",
+      "chon": 1,
+      "chosen": "pexels:16708313",
+      "ungVien": [
+        "pexels:16708313",
+        "pexels:38926234",
+        "pexels:30726394",
+        "pexels:30445096",
+        "pexels:14020941",
+        "pexels:29000160",
+        "pexels:30407660",
+        "pexels:32123175",
+        "pixabay:6950344",
+        "pixabay:5843476",
+        "pixabay:7379683",
+        "pixabay:8104131"
+      ],
+      "moTa": "A cheerful father and son enjoy a drive through Can Tho, Vietnam, in their truck.",
+      "credit": "Ảnh: Cao Huy · Pexels",
+      "artist": "Cao Huy",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/smiling-man-driving-a-truck-with-his-son-16708313/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:vietnam family motorbike street:1:",
+      "nguon": "pexels",
+      "query": "vietnam family motorbike street",
+      "chon": 1,
+      "chosen": "pexels:36677697",
+      "ungVien": [
+        "pexels:36677697",
+        "pexels:30445096",
+        "pexels:8154272",
+        "pexels:36503049",
+        "pexels:35299018",
+        "pexels:40505778",
+        "pexels:33921237",
+        "pexels:34021876",
+        "pixabay:1645471",
+        "pixabay:5843476",
+        "pixabay:7379683",
+        "pixabay:8104131"
+      ],
+      "moTa": "A family of four travels on a motorbike down a lively urban street, demonstrating local transportation methods.",
+      "credit": "Ảnh: Nimit N · Pexels",
+      "artist": "Nimit N",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/family-riding-motorbike-through-busy-urban-street-36677697/"
+    }
+  ]
+}
