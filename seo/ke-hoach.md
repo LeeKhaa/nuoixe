@@ -11,9 +11,9 @@ Site mới (Google bắt đầu hiển thị từ 8/12), nên tháng này lo **n
 3. Mỗi cụm: bài con ↔ trụ cột ↔ công cụ link đủ; công cụ nhận nhiều link nội bộ nhất.
 4. Từ 25/12: đủ dữ liệu GSC để chọn trang vị trí 5–20 làm mới; xin chủ web file "Lập chỉ mục trang" từ GSC.
 
-## Tuần 14–20/12/2026
+## Tuần 21–27/12/2026
 
-**Cụm ưu tiên**: Thi bằng lái, Luật xe máy (vẫn mỏng). Phụ: Mua xe trả góp (trụ cột /mua-xe-tra-gop đang có hiển thị nhưng vị trí 37–99 cho "trả góp xe máy", cần bài con mạnh hơn).
+**Cụm ưu tiên**: Luật xe máy (thời sự cuối năm: quy định mới từ 1/1/2027, vùng hạn chế xe xăng) và Sửa chữa/bảo dưỡng (mới 2 bài: thay nhớt, ngập nước). Phụ: Thi bằng lái (đã 6 bài, chỉ viết góc còn thiếu), Tết (đi xe về quê). Số GSC 12–18/12: 15 nhấp / 2.369 hiển thị; bài thi A1 bao nhiêu câu và /xe/* đang ở vị trí 6–10, cụm trả góp vẫn vị trí 30–70.
 
 ### Giao cho /dang-bai
 
@@ -39,21 +39,26 @@ Site mới (Google bắt đầu hiển thị từ 8/12), nên tháng này lo **n
 | an-toan-di-lai | trẻ em mấy tuổi được ngồi xe máy, chở trẻ phải đội mũ | Luật TTATGT 2024, NĐ 168/2024 |
 | o-to | thi bằng lái B từ 2027: số câu, thời gian, học phí | Thông tư mới về sát hạch (kiểm dữ liệu `data/thi-bang-lai-b.json`) |
 
-**Chủ đề ưu tiên** (theo thứ tự; vẫn chấm điểm và qua cổng chất lượng; 14 lượt trong tuần, còn lại tự chọn theo từ khóa hot):
+**Chủ đề ưu tiên tuần 21–27/12** (theo thứ tự; vẫn chấm điểm và qua cổng chất lượng; 14 lượt, mỗi ngày 3 nhóm khác nhau; nhóm xăng tối đa 1 bài/3 ngày, sớm nhất 23/12):
 
-| # | Từ khóa | Cụm | Công cụ dẫn tới | Vì sao |
+| # | Từ khóa | Nhóm / cụm | Công cụ dẫn tới | Vì sao |
 |---|---|---|---|---|
-| 1 | thi bằng lái A1 bao nhiêu tiền (tổng chi phí) | Thi bằng lái (`cum: thi-bang-lai`) | /le-phi-thi-bang-lai, /thi-bang-lai-xe-may | goiY 19; đã chọn cho chiều 14/12. Nhắm tổng chi phí, không lặp trang lệ phí. |
-| 2 | lãi suất mua xe máy trả góp 2026 | Mua xe trả góp | /tra-gop-xe-may | GSC: "lãi suất vay mua xe máy (trả góp)" 7 hiển thị nhưng chỉ có trang công cụ ở vị trí 91–99. Chỉ viết khi có lãi suất công bố của ≥ 2 công ty tài chính (nguồn https, ngày tra). |
-| 3 | biển số xe máy 5 số có từ khi nào | Luật xe máy | /luat-xe-may, /phi-sang-ten-xe | Giữ từ tuần trước; chỉ viết khi có nguồn văn bản. |
-| 4 | thi bằng lái A1 mấy câu đậu / đề mới 2027 | Thi bằng lái | /thi-bang-lai-xe-may/thi-thu | Ô `sl.*` đã có (25 câu/21 điểm đến 28/02/2027, 40 câu/36 điểm từ 01/03/2027). Kiểm trùng với trang trụ cột thi trước khi viết. |
-| 5 | dung tích bình xăng / đổ đầy bình bao nhiêu tiền (Wave, Sirius, Vision) | Nuôi xe máy | /gia-xang, /xe/* | GSC: "dung tích bình xăng xe wave/sirius", "xe vision đổ đầy bình xăng bao nhiêu tiền" vị trí 6–10 trên trang /xe/*. Một bài bảng tổng hợp, không viết từng xe. |
-| 6 | thi bằng lái A1 hay A (hạng mới theo Luật TTATGT 2024) | Thi bằng lái | /thi-bang-lai-xe-may, /le-phi-thi-bang-lai | goiY "thi bằng lái a1 hay a", "a1 hay a2" (16/12). Chỉ viết khi có văn bản luật (điều khoản hạng A1/A, dung tích, công suất xe điện); kiểm trùng với bài A1 đã có. |
-| 7 | phạt nguội xe máy: tra ở đâu, nộp thế nào | Luật xe máy | /muc-phat-xe-may | goiY "phạt nguội xe máy như thế nào / bao nhiêu tiền" (16/12). Không lặp bài sang tên (chỉ link). Nguồn: cổng CSGT/Bộ Công an, ngày tra. |
-| 9 | xe máy bao nhiêu kg: bảng khối lượng các mẫu phổ biến (Vario 160, Lead, Grande, Wave Alpha, Future 125…) | Chọn xe | /so-sanh-xe, /xe/* | goiY 18/12: "vario 160 bao nhiêu kg" 20, "honda lead bao nhiêu kg" 19, "yamaha grande bao nhiêu kg" 19, "wave alpha bao nhiêu ký" 19, "future 125 bao nhiêu kg" 16. Một bài bảng tổng hợp dùng ô `{xe}.kg` (29 xe có số hãng), ghi rõ trọng lượng ướt hay khối lượng bản thân; không viết từng xe. |
-| 8 | thi bằng lái A1 bao lâu thì có bằng | Thi bằng lái | /thi-bang-lai-xe-may/thi-thu | goiY "thi bằng lái a1 khi nào có" (16/12). Cần nguồn thời hạn cấp bằng theo thông tư hiện hành. |
+| 1 | quy định giao thông mới có hiệu lực từ 1/1/2027 (xe máy) | luat-giay-to / Luật xe máy | /luat-xe-may, /muc-phat-xe-may | Thời sự, người tìm tăng cuối năm. Chỉ đưa quy định có văn bản gốc; kiểm trùng bài cấm xe xăng Vành đai 1 (21/12). |
+| 2 | ắc quy xe máy bao lâu thay, bao nhiêu tiền | sua-chua-bao-duong / Nuôi xe | /chi-phi-nuoi-xe | theoNhom 21/12 ("ắc quy xe máy bao nhiêu tiền"). Giá phải có nguồn hãng/đại lý, ghi ngày tra. |
+| 3 | đi xe máy về quê Tết 2027: chuẩn bị xe, gửi xe theo tàu | an-toan-di-lai | /chi-phi-nuoi-xe, /gia-xang | Tết Đinh Mùi 2027 (đầu tháng 2). Giá gửi xe theo tàu chỉ viết khi ngành đường sắt công bố. |
+| 4 | mũ bảo hiểm xe máy loại nào đạt chuẩn, phạt không đội | an-toan-di-lai / Luật xe máy | /muc-phat-xe-may | theoNhom 21/12: "mũ bảo hiểm nào tốt", "mũ bảo hiểm bao nhiêu tiền". Nêu QCVN 2:2021/BKHCN, tem hợp quy; giá chỉ khi có nguồn. |
+| 5 | lốp xe máy bao lâu thay, dấu hiệu phải thay | sua-chua-bao-duong | /chi-phi-nuoi-xe | theoNhom 21/12. Mốc thay lấy từ sách hướng dẫn hãng / nhà sản xuất lốp. |
+| 6 | thuê pin VinFast bao nhiêu tiền / mua pin hay thuê pin | xe-dien / Chọn xe | /xe-dien-hay-xe-xang | theoNhom 21/12 "thuê pin vinfast bao nhiêu tiền". Lấy bảng giá trên trang VinFast, ghi ngày. |
+| 7 | camera phạt nguội: lỗi nào bị ghi, bao lâu có thông báo | luat-giay-to | /muc-phat-xe-may | theoNhom 21/12 "camera phạt nguội 2026". KHÔNG lặp bài phat-nguoi-xe-may (tra cứu, nộp phạt): nhắm góc camera ghi lỗi gì, thời hạn gửi thông báo. Kiểm trùng trước khi viết. |
+| 8 | xe máy bán chạy nhất 2026 | mua-ban-gia-xe / Chọn xe | /so-sanh-xe, /xe | Ngân hàng chủ đề (VnEconomy 11 tháng 2026); chờ số cả năm VAMM nếu ra trước 27/12. |
+| 9 | Honda ICON e: giá, đi bao xa, cần bằng không | xe-dien | /xe-dien-hay-xe-xang | theoNhom 21/12 "honda icon e giá". Thông số lấy trang Honda VN. |
+| 10 | đăng ký xe máy online 2026: các bước trên VNeID | luat-giay-to | /phi-sang-ten-xe | theoNhom 21/12. Kiểm trùng bài mua-xe-may-bao-nhieu-ngay-co-bien-so; nhắm thủ tục online. |
+| 11 | thi bằng lái B (ô tô) từ 2027: số câu, thời gian, điểm đạt | o-to / Thi bằng lái | /thi-bang-lai-o-to | Ngân hàng chủ đề. Dùng số đã có nguồn trong data (50 câu, 33 phút, đạt 45); hạng khác chưa có thì ghi rõ. |
+| 12 | xe máy nào hao xăng nhất (bảng theo số hãng) | xang-chi-phi | /chi-phi-nuoi-xe, /so-sanh-xe | Nhóm xăng, chỉ từ 23/12 và chỉ 1 bài trong 3 ngày. Dùng số L/100 km trong xe.json. |
+| 13 | bugi xe máy bao lâu thay | sua-chua-bao-duong | /chi-phi-nuoi-xe | theoNhom 21/12. Mốc theo sách hãng. |
+| 14 | giá xe ô tô rẻ nhất 2026 | o-to | /gia-lan-banh | theoNhom 21/12. Giá hãng công bố, ghi ngày tra; site chủ yếu xe máy nên chỉ 1 bài nhóm ô tô trong tuần. |
 
-**Tránh**: như tuần trước (sang tên, xe cho nữ, màu xe, xem ngày, trọng lượng đơn lẻ) + "xăng E10" (đã có bài 14/12) + "xe côn tay tiết kiệm xăng" (13/12) + "thi bằng lái A1 bao nhiêu tiền" (14/12) + "dung tích bình xăng / đổ đầy bình" (15/12) + "lãi suất trả góp" (15/12) + "thi A1 bao nhiêu câu / bao nhiêu điểm đậu" (16/12). + "xe số hay xe ga tiết kiệm xăng", "1 lít xăng đi bao nhiêu km", "xe máy điện bao nhiêu tuổi được đi" (19/12) + "trừ điểm bằng lái xe máy" (20/12). **Nhóm xăng/chi phí**: 19/12 đã có 2 bài (xe số hay xe ga, 1 lít xăng) → không viết bài nhóm xăng trước 23/12.
+**Tránh**: như tuần trước (sang tên, xe cho nữ, màu xe, xem ngày, trọng lượng đơn lẻ) + "xăng E10" (đã có bài 14/12) + "xe côn tay tiết kiệm xăng" (13/12) + "thi bằng lái A1 bao nhiêu tiền" (14/12) + "dung tích bình xăng / đổ đầy bình" (15/12) + "lãi suất trả góp" (15/12) + "thi A1 bao nhiêu câu / bao nhiêu điểm đậu" (16/12). + "xe số hay xe ga tiết kiệm xăng", "1 lít xăng đi bao nhiêu km", "xe máy điện bao nhiêu tuổi được đi" (19/12) + "trừ điểm bằng lái xe máy" (20/12) + "xe máy ngập nước", "Vespa điện giá" (20/12) + "cấm xe máy xăng Vành đai 1" (21/12) + "thi bằng A bao nhiêu điểm đậu" (đã thêm vào bài thi-bang-lai-a1-bao-nhieu-cau 21/12). **Nhóm xăng/chi phí**: 19/12 đã có 2 bài (xe số hay xe ga, 1 lít xăng) → không viết bài nhóm xăng trước 23/12.
 
 **Bài cũ cần cập nhật** (tính là 1 bài của ngày, giữ slug, giữ `date`, không ghi `updated:`):
 1. ~~`lai-phang-va-lai-giam-dan`~~, ~~`mua-xe-may-cho-sinh-vien`~~ — xong 14/12 (báo cáo tuần). Không sửa lại trước 28/12.
@@ -75,9 +80,17 @@ Site mới (Google bắt đầu hiển thị từ 8/12), nên tháng này lo **n
 - [x] 18/12: /dang-bai đã đăng #7 (phạt nguội, 17/12 trưa), #6 (A1 hay A, 17/12 chiều), đấu giá biển số (18/12 sáng). Thêm link về trụ cột /thi-bang-lai-xe-may cho bài A1 hay A. Cập nhật bài cũ `winner-x-hay-exciter-155` (ghi `seo/thu-nghiem.md`).
 - [x] 19/12: link ngữ cảnh từ `xe-con-tay-nao-tiet-kiem-xang-nhat` tới bài mới `xe-so-hay-xe-ga-tiet-kiem-xang-hon` (ghi `seo/thu-nghiem.md`). Kiểm hai bài mới 18–19/12: link trụ cột /chon-xe-may + công cụ đủ.
 - [x] 20/12: link ngữ cảnh tới 3 bài mới chưa có link vào từ thân bài: `phat-nguoi-xe-may` → `tru-diem-bang-lai-xe-may`, `thi-bang-lai-a1-hay-a` → `xe-may-dien-bao-nhieu-tuoi-duoc-di`, `xe-so-hay-xe-ga-tiet-kiem-xang-hon` → `1-lit-xang-xe-may-di-duoc-bao-nhieu-km` (ghi `seo/thu-nghiem.md`).
+- [x] 21/12 (thứ Hai): báo cáo tuần + làm mới `thi-bang-lai-a1-bao-nhieu-cau` cho nhóm query "thi bằng A/A1 bao nhiêu điểm đậu" (vị trí 9–10): thêm điểm đạt hạng A (ô `sl.gplx-a-dat` có sẵn), H2 trả lời thẳng, 1 FAQ, link sang bài A1 hay A (ghi `seo/thu-nghiem.md`). Không cập nhật thêm bài cũ: mọi bài < 1.100 chữ đều đang đo thử nghiệm đến 28/12–09/01.
 - [ ] Off-page: tìm 1–3 câu hỏi diễn đàn/báo về tiền xăng, trả góp mà công cụ trả lời trực tiếp; soạn sẵn cho chủ web
 
 ## Nhật ký điều hành (mới nhất ở trên)
+
+### 2026-12-21 (thứ Hai: /seo-ky-thuat SÂU + /bao-cao-tuan)
+- Sức khỏe: `main` 4ccb4f9, `npm test` 281/281, `npm run build` 755 trang + 404 (bản React 1.025 trang). /seo-ky-thuat SÂU: P0 0 · P1 0 · P2 0; mọi bài blog có link trụ cột trong thân bài.
+- /dang-bai: 20/12 trưa `xe-may-bi-ngap-nuoc-co-nen-no-may-khong`, 20/12 chiều `vespa-dien-gia-bao-nhieu`, 21/12 sáng `cam-xe-may-xang-vanh-dai-1`. Đọc lại: 1.390–1.590 chữ, 3 ảnh trong bài + thumbnail, kiem-bai đạt, link trụ cột + công cụ đúng. 3 nhóm khác nhau (sửa chữa, xe điện, luật): đúng luật đa dạng.
+- GSC (Windsor, số đến 19/12): tuần T 12–18/12 **15 nhấp / 2.369 hiển thị**, CTR 0,63%, vị trí TB 15,6; T−1 05–11/12 7 / 580 (site mới, không so % được). 19/12: 402 hiển thị (cao nhất) nhưng vị trí TB ngày 25,5 (từ ~14): đúng ngày chuyển bản React (tối 19/12) nhưng số 1 ngày chưa kết luận; xem lại 20–23/12. Không có biến động thật theo ngưỡng.
+- Đo thử nghiệm đến hạn: chưa có (sớm nhất 25/12 title trang thi/lăn bánh, 26/12 cach-tinh-tien-xang).
+- Tăng trưởng: làm mới bài thi A1 bao nhiêu câu (xem trên). Kế hoạch tuần 21–27/12 ở trên.
 
 ### 2026-12-20 (Chủ nhật, ngày thường)
 - Sức khỏe: `main` 7a9b1bb (web đã chạy bản React từ 19/12 tối, 4 check GitHub xanh). `npm test` 281/281, build 752 trang + 404 (1.022 file HTML). /seo-ky-thuat NHANH: P0 0, P1 0, P2 0.

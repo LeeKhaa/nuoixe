@@ -27,6 +27,8 @@ faq:
     a: "Hiện tại được sai tối đa 4 câu thường (đúng từ {{sl.gplx-a1-dat}}). Sai câu điểm liệt thì trượt ngay dù đúng hết các câu còn lại. Từ 1/3/2027 đề {{sl.gplx-2027-cau}} chỉ được sai tối đa 4 câu (đúng từ {{sl.gplx-2027-dat}})."
   - q: "Thi thực hành A1 bao nhiêu điểm thì đậu?"
     a: "Thực hành chấm trên thang {{sl.gplx-th-thang}}, đạt từ {{sl.gplx-th-dat}}. Mỗi lần đè vạch, chạm chân xuống đất hay chết máy bị trừ {{sl.gplx-th-tru}}; đổ xe, đi sai trình tự hoặc hai bánh ra ngoài hình là bị dừng thi."
+  - q: "Thi bằng A (xe trên 125 cc) bao nhiêu điểm thì đậu?"
+    a: "Hạng A làm cùng đề {{sl.gplx-a1-cau}} trong {{sl.gplx-a1-phut}} như A1 nhưng phải đúng từ {{sl.gplx-a-dat}}, tức chỉ được sai 2 câu thường. Từ 1/3/2027 cả A1 và A cùng mức đúng từ {{sl.gplx-2027-dat}}. Thực hành hạng A cũng đạt từ {{sl.gplx-th-dat}} trên thang {{sl.gplx-th-thang}}."
   - q: "Đề thi A1 từ 1/3/2027 còn câu điểm liệt không?"
     a: "Các bài báo và bài hỏi đáp pháp luật về Thông tư 108/2026/TT-BCA mà chúng tôi đọc chưa nói rõ điểm này. Ai thi sau 1/3/2027 nên hỏi lại cơ sở đào tạo khi nộp hồ sơ."
   - q: "Nên thi A1 trước hay sau 1/3/2027?"
@@ -44,8 +46,9 @@ Thông tư 108/2026/TT-BCA của Bộ Công an được ban hành cuối tháng 
 |---|---|---|
 | Số câu lý thuyết | {{sl.gplx-a1-cau}} | {{sl.gplx-2027-cau}} |
 | Thời gian làm bài | {{sl.gplx-a1-phut}} | {{sl.gplx-2027-phut}} |
-| Điểm đạt lý thuyết | từ {{sl.gplx-a1-dat}} | từ {{sl.gplx-2027-dat}} |
-| Số câu thường được sai | 4 | 4 |
+| Điểm đạt lý thuyết A1 | từ {{sl.gplx-a1-dat}} | từ {{sl.gplx-2027-dat}} |
+| Điểm đạt lý thuyết A (xe trên 125 cc) | từ {{sl.gplx-a-dat}} | từ {{sl.gplx-2027-dat}} |
+| Số câu thường được sai (A1) | 4 | 4 |
 | Câu điểm liệt | 1 câu, sai là trượt | chưa thấy nguồn nói rõ |
 | Thực hành | 4 hình trong sân, đạt từ {{sl.gplx-th-dat}} | bài số 1 (4 hình), đạt từ {{sl.gplx-th-dat}} |
 | Bài 11 tình huống | không có | áp dụng từ 1/1/2028 |
@@ -71,12 +74,14 @@ Mỗi câu tính 1 điểm, mỗi câu có từ 2 đến 4 đáp án. Câu đi�
 
 Hai nhóm nặng điểm nhất là **quy tắc giao thông** và **biển báo**, cộng lại chiếm hơn nửa đề, nên đây là hai phần nên học trước. Cách nhớ nhanh theo nhóm biển có trong bài [mẹo học biển báo giao thông thi A1](/blog/meo-hoc-bien-bao-giao-thong-thi-a1); muốn luyện riêng thì vào [chương biển báo của bộ đề A1](/thi-bang-lai-xe-may/bien-bao).
 
-## Thi lý thuyết A1 sai mấy câu thì trượt?
+## Thi lý thuyết A1, A bao nhiêu điểm là đậu, sai mấy câu thì trượt?
 
-Có hai cách trượt phần lý thuyết:
+Mỗi câu đúng được 1 điểm, nên "bao nhiêu điểm là đậu" cũng chính là "phải đúng bao nhiêu câu". Với hạng A1, có hai cách trượt phần lý thuyết:
 
 1. **Sai quá 4 câu thường.** Hiện tại phải đúng từ {{sl.gplx-a1-dat}}; từ 1/3/2027 phải đúng từ {{sl.gplx-2027-dat}}.
 2. **Sai câu điểm liệt.** Theo Thông tư 12/2025/TT-BCA, chỉ cần sai câu này là không đạt, kể cả khi đúng hết những câu khác.
+
+**Hạng A** (xe trên 125 cc như Air Blade 160, SH160i) thi cùng dạng đề {{sl.gplx-a1-cau}}, cùng {{sl.gplx-a1-phut}}, nhưng đến hết tháng 2/2027 phải **đúng từ {{sl.gplx-a-dat}}**, theo Tạp chí Luật sư Việt Nam (lsvn.vn). Nghĩa là thi bằng A chỉ được sai 2 câu thường, chặt hơn A1 hai câu, và vẫn trượt nếu sai câu điểm liệt. Từ 1/3/2027 khoảng cách này mất: cả A1 và A cùng phải đúng từ {{sl.gplx-2027-dat}}. Chưa chắc nên thi hạng nào thì xem bài [thi bằng lái A1 hay A](/blog/thi-bang-lai-a1-hay-a).
 
 Về câu điểm liệt từ 1/3/2027: Tiền Phong, Người Quan Sát và Thư Viện Pháp Luật khi tóm tắt Thông tư 108/2026/TT-BCA đều chỉ nêu số câu, thời gian và điểm đạt, **không nói câu điểm liệt còn hay bỏ**. Chúng tôi chưa đọc được nguyên văn phụ lục ở điểm này nên không khẳng định. Cách an toàn nhất là vẫn học kỹ nhóm tình huống nguy hiểm, vì đây là kiến thức lái xe thật chứ không chỉ để thi.
 
@@ -86,7 +91,7 @@ Người dân tộc thiểu số không biết đọc, viết tiếng Việt đ�
 
 ## Thi thực hành A1 gồm mấy bài, bao nhiêu điểm thì đậu?
 
-Thực hành A1 hiện có **4 hình**, thí sinh đi liền theo đúng thứ tự: hình số 8, vạch đường thẳng, đường có vạch cản, đường gồ ghề. Theo Tạp chí Luật sư Việt Nam (lsvn.vn), bài thi chấm trên thang **{{sl.gplx-th-thang}}**, đạt từ **{{sl.gplx-th-dat}}**, phải hoàn thành trong 10 phút.
+Thực hành A1 hiện có **4 hình**, thí sinh đi liền theo đúng thứ tự: hình số 8, vạch đường thẳng, đường có vạch cản, đường gồ ghề. Theo Tạp chí Luật sư Việt Nam (lsvn.vn), bài thi chấm trên thang **{{sl.gplx-th-thang}}**, đạt từ **{{sl.gplx-th-dat}}**, phải hoàn thành trong 10 phút. Mức đạt này áp dụng chung cho cả hạng A1 và A.
 
 | Lỗi khi thi thực hành | Hậu quả |
 |---|---|
