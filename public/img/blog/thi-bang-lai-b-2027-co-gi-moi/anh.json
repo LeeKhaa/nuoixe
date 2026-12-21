@@ -1,5 +1,5 @@
 {
-  "hash": "e9598767a8ea",
+  "hash": "9310ddd276b4",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,13 +11,13 @@
         800,
         1200
       ],
-      "spec": "ai:Side view of a white compact sedan learner car turning between low orange traffic cones on a wide empty asphalt driving test yard with painted white lines in Vietnam, a few palm trees far away, overcast sky, wide shot, front and rear of the car without any license plate, no signs, no text anywhere:3",
-      "nguon": "ai",
-      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): Side view of a white compact sedan learner car turning between low orange traffic cones on a wide empty asphalt driving test yard with painted white lines in Vietnam, a few palm trees far away, overcast sky, wide shot, front and rear of the car without any ",
-      "credit": "Ảnh minh họa tạo bằng AI",
-      "artist": "AI",
-      "license": "Ảnh tạo bằng AI",
-      "source": ""
+      "spec": "pexels:36649339",
+      "nguon": "pexels",
+      "moTa": "City traffic on a busy urban street with high-rise buildings and a traffic light signal.",
+      "credit": "Ảnh: Thang Nguyen · Pexels",
+      "artist": "Thang Nguyen",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/urban-traffic-at-busy-intersection-during-daytime-36649339/"
     },
     {
       "file": "2.jpg",
@@ -62,13 +62,13 @@
         800,
         1200
       ],
-      "spec": "pexels:36649339",
+      "spec": "pexels:34686854",
       "nguon": "pexels",
-      "moTa": "City traffic on a busy urban street with high-rise buildings and a traffic light signal.",
-      "credit": "Ảnh: Thang Nguyen · Pexels",
-      "artist": "Thang Nguyen",
+      "moTa": "A blue and white car on a scenic road lined with yellow flowers in Hà Nội.",
+      "credit": "Ảnh: Hồng Quang Official · Pexels",
+      "artist": "Hồng Quang Official",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/urban-traffic-at-busy-intersection-during-daytime-36649339/"
+      "source": "https://www.pexels.com/photo/cars-on-a-scenic-road-in-ha-n-i-vi-t-nam-34686854/"
     }
   ]
 }
