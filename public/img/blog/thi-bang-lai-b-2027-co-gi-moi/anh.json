@@ -1,5 +1,5 @@
 {
-  "hash": "f33c84a74297",
+  "hash": "c3a3a462e780",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,9 +11,9 @@
         800,
         1200
       ],
-      "spec": "ai:A white compact sedan used as a learner car driving slowly between low orange traffic cones on an empty asphalt car driving test yard in Vietnam, tropical trees in background, wide shot, no signboards, no text anywhere, no license plate:1",
+      "spec": "ai:A white compact hatchback learner car driving slowly between low orange traffic cones on a wide empty asphalt driving test yard with painted white lines, open cloudy sky, nothing else in the background, wide shot, no signs, no signboards, no text anywhere, no license plate:2",
       "nguon": "ai",
-      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): A white compact sedan used as a learner car driving slowly between low orange traffic cones on an empty asphalt car driving test yard in Vietnam, tropical trees in background, wide shot, no signboards, no text anywhere, no license plate",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): A white compact hatchback learner car driving slowly between low orange traffic cones on a wide empty asphalt driving test yard with painted white lines, open cloudy sky, nothing else in the background, wide shot, no signs, no signboards, no text anywhere, ",
       "credit": "Ảnh minh họa tạo bằng AI",
       "artist": "AI",
       "license": "Ảnh tạo bằng AI",
@@ -62,9 +62,9 @@
         800,
         1200
       ],
-      "spec": "ai:A young Vietnamese learner driver gripping the steering wheel of a sedan while a middle-aged instructor in the passenger seat points ahead, view from the back seat through the windshield onto a quiet street in Vietnam, no text anywhere:1",
+      "spec": "ai:Side view of a silver sedan on a quiet tree-lined street in Vietnam, through the open driver window a young Vietnamese woman drives with both hands on the steering wheel while an older male instructor sits in the passenger seat watching the road, natural daylight, no text anywhere, no license plate:2",
       "nguon": "ai",
-      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): A young Vietnamese learner driver gripping the steering wheel of a sedan while a middle-aged instructor in the passenger seat points ahead, view from the back seat through the windshield onto a quiet street in Vietnam, no text anywhere",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): Side view of a silver sedan on a quiet tree-lined street in Vietnam, through the open driver window a young Vietnamese woman drives with both hands on the steering wheel while an older male instructor sits in the passenger seat watching the road, natural da",
       "credit": "Ảnh minh họa tạo bằng AI",
       "artist": "AI",
       "license": "Ảnh tạo bằng AI",
