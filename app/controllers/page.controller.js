@@ -7,10 +7,9 @@ import * as moc from '../models/moc.model.js';
 import fees from '../../data/phi-lan-banh.json' with { type: 'json' };
 import * as xe from '../models/xe.model.js';
 import { formatSo, formatVND, formatTr } from '../models/so.js';
-import { meta, formatDate, organizationLd, ORG_ID } from './shared.js';
+import { meta, formatDate, organizationLd, websiteLd } from './shared.js';
 import { ICONS } from './blog.controller.js';
 import * as cum from '../models/cum.model.js';
-import { site } from '../config.js';
 
 const WEEKDAYS = ['Chủ nhật', 'Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sáu', 'Thứ Bảy'];
 const weekday = (iso) => WEEKDAYS[new Date(`${iso.slice(0, 10)}T00:00:00Z`).getUTCDay()];
@@ -111,7 +110,7 @@ export function home(today = moc.vnToday()) {
   const page = {
     view: 'pages/home',
     data: {
-      ...meta({ path: '/', ld: [{ '@context': 'https://schema.org', '@graph': [{ '@type': 'WebSite', '@id': `${site.url}/#website`, name: site.name, url: `${site.url}/`, publisher: { '@id': ORG_ID }, inLanguage: 'vi' }, organizationLd()] }], description: 'Nuôi xe máy mỗi tháng hết bao nhiêu? Tính tiền xăng, gửi xe, bảo dưỡng theo mẫu xe của bạn. Tính trả góp và lãi suất thật. Miễn phí, không cần đăng ký.' }),
+      ...meta({ path: '/', ld: [{ '@context': 'https://schema.org', '@graph': [websiteLd(), organizationLd({ full: true })] }], description: 'Nuôi xe máy mỗi tháng hết bao nhiêu? Tính tiền xăng, gửi xe, bảo dưỡng theo mẫu xe của bạn. Tính trả góp và lãi suất thật. Miễn phí, không cần đăng ký.' }),
       icons: ICONS,
       fuel: fuelBlock(today),
       quick: quickBlock(cars),

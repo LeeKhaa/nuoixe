@@ -4,6 +4,12 @@
 - Không có việc code nào dở. Commit gần nhất: rút 5 title > 60 ký tự, sửa mô tả /bang-so-lieu, xoá ảnh chụp thử ở gốc repo
   → `kiem-seo.js` P0/P1/P2 đều = 0.
 
+## Đổi 21/12: nhận diện thương hiệu (AI Overview đoán nhầm sang camnangxe.com)
+- `site.alternateName`, `site.about`, `site.founded` (config.js). `websiteLd()` + `organizationLd({ full })` ở shared.js:
+  trang chủ, Giới thiệu dùng bản đủ (mô tả, năm, knowsAbout, contactPoint); bài blog vẫn bản gọn.
+- /gioi-thieu: mục "Trên Cẩm Nang Xe Việt có gì", FAQ 5 câu ("là trang gì", "có phải camnangxe.com không"…) + AboutPage, FAQPage.
+- Ngoài site (chủ web tự làm): mô tả fanpage ghi link web, Google Business Profile nếu muốn, nhắc tên đầy đủ kèm link khi đăng ở nơi khác.
+
 ## Đổi 19/12 (tối): thiết lập bộ SEO `/seo` (seo-aeo-geo-ultimate)
 - Khu làm việc `seo/suite/` (index.md, sổ phủ 27 kỹ năng, kiểm kê 751 URL đủ điều kiện / 271 loại, bản đồ hệ SEO có sẵn).
 - Chờ chủ web: có làm hồ sơ Markdown công khai (/llms.txt, /sitemap.md, bản .md mỗi trang) không — xem `seo/suite/ho-so-markdown.md`.

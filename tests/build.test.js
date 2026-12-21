@@ -90,7 +90,9 @@ test('trang 404 không cho Google index', () => {
 });
 
 test('không còn sót thẻ {{ }} chưa thay trong HTML', () => {
-  for (const p of ['/index.html', '/404.html']) assert.doesNotMatch(read(p), /\{\{|\}\}/, p);
+  // Bỏ JSON-LD: JSON lồng nhau có "}}" hợp lệ
+  const html = (p) => read(p).replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g, '');
+  for (const p of ['/index.html', '/404.html']) assert.doesNotMatch(html(p), /\{\{|\}\}/, p);
 });
 
 test('view tự thoát ký tự HTML trong dữ liệu (chống chèn mã)', () => {
@@ -942,4 +944,22 @@ test('SEO: mô tả trang (trừ bài blog) dài 120–160 ký tự; không còn
   assert.deepEqual(bad.slice(0, 10), [], `${bad.length} trang`);
   assert.doesNotMatch(read('/index.html'), /href="\/chinh-sach-bao-mat[^"]*">chi tiết</);
   assert.doesNotMatch(read('/index.html'), /chat-panel__foot/); // khung trợ lý không còn dòng chữ nhỏ cuối khung
+});
+
+test('nhận diện thương hiệu: WebSite/Organization có alternateName, Giới thiệu có FAQ "là trang gì" khớp chữ trong trang', () => {
+  const ld = (p) => [...read(p).matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => JSON.parse(m[1]));
+  const graph = ld('/index.html')[0]['@graph'];
+  for (const t of ['WebSite', 'Organization']) {
+    const n = graph.find((g) => g['@type'] === t);
+    assert.equal(n.name, 'Cẩm Nang Xe Việt', t);
+    assert.ok(n.alternateName.includes('camnangxeviet.com'), t);
+  }
+  assert.deepEqual(graph.find((g) => g['@type'] === 'Organization').sameAs, ['https://www.facebook.com/camnangxeviet']);
+  const html = read('/gioi-thieu/index.html');
+  const all = ld('/gioi-thieu/index.html').flat();
+  assert.ok(all.some((x) => x['@type'] === 'AboutPage' && x.mainEntity['@id'] === 'https://camnangxeviet.com/#organization'));
+  const faq = all.find((x) => x['@type'] === 'FAQPage').mainEntity;
+  assert.equal(faq[0].name, 'Cẩm Nang Xe Việt là trang gì?');
+  // Câu hỏi trong dữ liệu có cấu trúc phải hiện trên trang
+  for (const q of faq) assert.ok(html.includes(`<h3>${q.name}</h3>`), q.name);
 });

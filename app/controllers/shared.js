@@ -77,16 +77,30 @@ export function pageTitle(title) {
 }
 
 // Dữ liệu có cấu trúc Organization dùng chung (trang chủ, bài blog). sameAs = các trang chính thức của site trên mạng xã hội.
+// full: thêm mô tả, năm bắt đầu, chủ đề, đầu mối liên hệ (trang chủ, Giới thiệu); bài blog dùng bản gọn vì lặp 2 lần mỗi bài.
 export const ORG_ID = `${site.url}/#organization`;
-export function organizationLd() {
+export function organizationLd({ full = false } = {}) {
   const sameAs = [site.facebookUrl].filter(Boolean);
   return {
-    '@type': 'Organization', '@id': ORG_ID, name: site.name, url: `${site.url}/`,
+    '@type': 'Organization', '@id': ORG_ID, name: site.name, alternateName: site.alternateName, url: `${site.url}/`,
     logo: { '@type': 'ImageObject', url: `${site.url}/img/app/icon-512.png`, width: 512, height: 512 },
     ...(site.contactEmail ? { email: site.contactEmail } : {}),
     ...(sameAs.length ? { sameAs } : {}),
+    ...(full ? {
+      description: `${site.name} (${new URL(site.url).hostname}) là ${site.about}.`,
+      foundingDate: site.founded,
+      areaServed: { '@type': 'Country', name: 'Việt Nam' },
+      knowsAbout: ['Chi phí nuôi xe máy', 'Trả góp xe máy', 'Giá lăn bánh xe', 'Giá xăng', 'Mức phạt giao thông', 'Thi bằng lái xe'],
+      ...(site.contactEmail ? { contactPoint: { '@type': 'ContactPoint', contactType: 'customer support', email: site.contactEmail, url: `${site.url}/lien-he`, availableLanguage: 'vi' } } : {}),
+    } : {}),
   };
 }
+
+// WebSite: tên web Google hiện trên kết quả tìm kiếm (name + alternateName), chỉ đặt ở trang chủ
+export const websiteLd = () => ({
+  '@type': 'WebSite', '@id': `${site.url}/#website`, name: site.name, alternateName: site.alternateName, url: `${site.url}/`,
+  description: `${site.name} là ${site.about}.`, publisher: { '@id': ORG_ID }, inLanguage: 'vi',
+});
 
 // crumbs: [{ name, path }] từ cấp trên xuống trang hiện tại (không gồm Trang chủ).
 // ld: dữ liệu có cấu trúc riêng của trang (Product, FAQPage…). BreadcrumbList tự thêm từ crumbs.

@@ -1,6 +1,11 @@
 // Thông tin chung của site. Đổi tên miền / tên web chỉ cần sửa ở đây.
 export const site = {
   name: 'Cẩm Nang Xe Việt',
+  // Tên khác người ta hay gõ (không dấu, viết liền, tên miền): đưa vào alternateName để Google gắn về cùng một thương hiệu
+  alternateName: ['camnangxeviet.com', 'Cam Nang Xe Viet', 'CamNangXeViet'],
+  // Một câu nói web là gì: dùng cho dữ liệu Organization/WebSite và câu trả lời "Cẩm Nang Xe Việt là trang gì"
+  about: 'trang web tiếng Việt miễn phí về xe máy và ô tô: công cụ tính chi phí nuôi xe, trả góp, giá lăn bánh, so sánh xe; tra giá xăng hôm nay, mức phạt giao thông; thi thử bằng lái A1, A, B1 và ô tô; blog hướng dẫn mua, dùng và giữ xe',
+  founded: '2026',
   tagline: 'Tính chi phí nuôi xe, trả góp và so sánh xe máy',
   url: 'https://camnangxeviet.com',
   // Địa chỉ cũ / phụ: mở ở đây thì tự chuyển về url (trang tĩnh không qua Worker nên chuyển bằng JS, kèm canonical)
