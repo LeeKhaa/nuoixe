@@ -2519,6 +2519,213 @@
           "quote": "người lái ô tô chở trẻ em dưới 10 tuổi và có chiều cao dưới 1,35m"
         }
       ]
+    },
+    {
+      "key": "gplx-b-cau",
+      "value": 30,
+      "unit": "câu",
+      "note": "Số câu đề lý thuyết hạng B hiện hành (Thông tư 12/2025/TT-BCA, áp dụng đến hết 28/02/2027)",
+      "checked": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://tienphong.vn/quy-dinh-moi-ve-sat-hach-lai-xe-tang-so-luong-cau-hoi-ly-thuyet-post1855861.tpo",
+          "quote": "Tăng số lượng câu hỏi từ 30 câu lên 50 câu"
+        },
+        {
+          "url": "https://hethongphapluat.com/phap-luat/tin-tuc-huong-dan/thi-bang-lai-xe-hang-b-tu-2025-nhung-thay-doi-sat-suon-ban-nhat-dinh-phai-biet.html",
+          "quote": "Đề thi gồm 30 câu hỏi trắc nghiệm thực hiện trong 20 phút."
+        }
+      ]
+    },
+    {
+      "key": "gplx-b-phut",
+      "value": 20,
+      "unit": "phút",
+      "note": "Thời gian làm bài lý thuyết hạng B hiện hành (Thông tư 12/2025/TT-BCA)",
+      "checked": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://tienphong.vn/quy-dinh-moi-ve-sat-hach-lai-xe-tang-so-luong-cau-hoi-ly-thuyet-post1855861.tpo",
+          "quote": "tăng thời gian làm bài từ 20 phút lên 33 phút"
+        },
+        {
+          "url": "https://hethongphapluat.com/phap-luat/tin-tuc-huong-dan/thi-bang-lai-xe-hang-b-tu-2025-nhung-thay-doi-sat-suon-ban-nhat-dinh-phai-biet.html",
+          "quote": "Đề thi gồm 30 câu hỏi trắc nghiệm thực hiện trong 20 phút."
+        }
+      ]
+    },
+    {
+      "key": "gplx-b-dat",
+      "value": 27,
+      "unit": "câu",
+      "note": "Số câu phải đúng để đạt lý thuyết hạng B hiện hành (Thông tư 12/2025/TT-BCA, Phụ lục IV mục A; bài 2024 nêu khi còn dự thảo, bản ban hành giữ nguyên)",
+      "checked": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://hethongphapluat.com/phap-luat/tin-tuc-huong-dan/thi-bang-lai-xe-hang-b-tu-2025-nhung-thay-doi-sat-suon-ban-nhat-dinh-phai-biet.html",
+          "quote": "Thí sinh cần đạt tối thiểu 27/30 câu."
+        }
+      ]
+    },
+    {
+      "key": "gplx-2027-b-cau",
+      "value": 50,
+      "unit": "câu",
+      "note": "Số câu đề lý thuyết hạng B từ 01/03/2027 (Thông tư 108/2026/TT-BCA)",
+      "checked": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://tienphong.vn/quy-dinh-moi-ve-sat-hach-lai-xe-tang-so-luong-cau-hoi-ly-thuyet-post1855861.tpo",
+          "quote": "Tăng số lượng câu hỏi từ 30 câu lên 50 câu"
+        },
+        {
+          "url": "https://www.vietnamplus.vn/quy-dinh-cap-giay-phep-lai-xe-bo-sat-hach-lai-xe-mo-phong-tu-ngay-17-post1120791.amp",
+          "quote": "Số câu lý thuyết tăng từ 30 lên 50"
+        }
+      ]
+    },
+    {
+      "key": "gplx-2027-b-phut",
+      "value": 33,
+      "unit": "phút",
+      "note": "Thời gian làm bài lý thuyết hạng B từ 01/03/2027 (Thông tư 108/2026/TT-BCA)",
+      "checked": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://tienphong.vn/quy-dinh-moi-ve-sat-hach-lai-xe-tang-so-luong-cau-hoi-ly-thuyet-post1855861.tpo",
+          "quote": "tăng thời gian làm bài từ 20 phút lên 33 phút"
+        }
+      ]
+    },
+    {
+      "key": "gplx-2027-b-dat",
+      "value": 45,
+      "unit": "câu",
+      "note": "Số câu phải đúng để đạt lý thuyết hạng B từ 01/03/2027 (Thông tư 108/2026/TT-BCA)",
+      "checked": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://tienphong.vn/quy-dinh-moi-ve-sat-hach-lai-xe-tang-so-luong-cau-hoi-ly-thuyet-post1855861.tpo",
+          "quote": "đạt khi trả lời đúng 45/50 câu)"
+        }
+      ]
+    },
+    {
+      "key": "gplx-2027-oto-bai-duong",
+      "value": 12,
+      "unit": "bài",
+      "note": "Số bài sát hạch thực hành ô tô trên đường từ 01/03/2027 (Thông tư 108/2026/TT-BCA)",
+      "checked": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://tienphong.vn/quy-dinh-moi-ve-sat-hach-lai-xe-tang-so-luong-cau-hoi-ly-thuyet-post1855861.tpo",
+          "quote": "Thực hiện 12 bài sát hạch, gồm: Kiểm tra an toàn xe và xuất phát"
+        }
+      ]
+    },
+    {
+      "key": "gplx-2027-oto-duong-km",
+      "value": 5,
+      "unit": "km",
+      "note": "Chiều dài tối thiểu đoạn đường sát hạch ô tô từ 01/03/2027 (Thông tư 108/2026/TT-BCA)",
+      "checked": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://tienphong.vn/quy-dinh-moi-ve-sat-hach-lai-xe-tang-so-luong-cau-hoi-ly-thuyet-post1855861.tpo",
+          "quote": "đoạn đường sát hạch tối thiểu 5km, phải có mật độ tham gia giao thông vừa phải"
+        }
+      ]
+    },
+    {
+      "key": "gplx-2027-b-th-dat",
+      "value": 80,
+      "unit": "điểm",
+      "note": "Điểm đạt thực hành trong hình và trên đường hạng B (thang 100) từ 01/03/2027, Phụ lục 3 Thông tư 108/2026/TT-BCA",
+      "checked": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://thuvienphapluat.vn/hoi-dap-phap-luat/tu-132027-thi-bang-lai-b-bao-nhieu-diem-dau-thuc-hanh-138098174.html",
+          "quote": "Điểm đạt: từ 80 điểm trở lên"
+        }
+      ]
+    },
+    {
+      "key": "oto-phi-ly-thuyet",
+      "value": 100000,
+      "unit": "đ",
+      "note": "Phí sát hạch lý thuyết ô tô (hạng B và các hạng ô tô) mỗi lần, Thông tư 154/2025/TT-BTC, từ 1/1/2026",
+      "checked": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://tuoitre.vn/thong-tin-ve-phi-sat-hach-lai-xe-moi-doi-voi-cac-hang-tu-ngay-1-1-2026-20260103120002755.htm",
+          "quote": "Sát hạch lý thuyết mức thu: 100.000 đồng/lần."
+        }
+      ]
+    },
+    {
+      "key": "oto-phi-mo-phong",
+      "value": 100000,
+      "unit": "đ",
+      "note": "Phí sát hạch mô phỏng ô tô mỗi lần theo Thông tư 154/2025/TT-BTC; phần thi mô phỏng bỏ từ 1/7/2026",
+      "checked": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://tuoitre.vn/thong-tin-ve-phi-sat-hach-lai-xe-moi-doi-voi-cac-hang-tu-ngay-1-1-2026-20260103120002755.htm",
+          "quote": "Sát hạch lái xe ô tô bằng phần mềm mô phỏng các tình huống giao thông: 100.000 đồng/lần."
+        }
+      ]
+    },
+    {
+      "key": "oto-phi-sa-hinh",
+      "value": 350000,
+      "unit": "đ",
+      "note": "Phí sát hạch thực hành trong hình ô tô mỗi lần, Thông tư 154/2025/TT-BTC",
+      "checked": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://tuoitre.vn/thong-tin-ve-phi-sat-hach-lai-xe-moi-doi-voi-cac-hang-tu-ngay-1-1-2026-20260103120002755.htm",
+          "quote": "Sát hạch thực hành trong hình mức thu: 350.000 đồng/lần."
+        }
+      ]
+    },
+    {
+      "key": "oto-phi-duong",
+      "value": 80000,
+      "unit": "đ",
+      "note": "Phí sát hạch thực hành trên đường ô tô mỗi lần, Thông tư 154/2025/TT-BTC",
+      "checked": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://tuoitre.vn/thong-tin-ve-phi-sat-hach-lai-xe-moi-doi-voi-cac-hang-tu-ngay-1-1-2026-20260103120002755.htm",
+          "quote": "Sát hạch thực hành trên đường giao thông mức thu: 80.000 đồng/lần."
+        }
+      ]
+    },
+    {
+      "key": "hoc-phi-b-2024-tu",
+      "value": 18,
+      "unit": "triệu đồng",
+      "note": "Học phí phổ biến trọn gói bằng B1, B2 (cũ) ở các trung tâm, VnExpress 21/1/2024 (chưa có số báo chính thống mới hơn)",
+      "checked": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://vnexpress.net/ton-20-trieu-dong-hoc-bang-lai-oto-4703012.html",
+          "quote": "Hiện tại mức học phí phổ biến cho bằng B1, B2 của các trung tâm đào tạo lái xe là khoảng từ 18-20 triệu đồng."
+        }
+      ]
+    },
+    {
+      "key": "hoc-phi-b-2024-den",
+      "value": 20,
+      "unit": "triệu đồng",
+      "note": "Học phí phổ biến trọn gói bằng B1, B2 (cũ), mức trên, VnExpress 21/1/2024",
+      "checked": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://vnexpress.net/ton-20-trieu-dong-hoc-bang-lai-oto-4703012.html",
+          "quote": "Hiện tại mức học phí phổ biến cho bằng B1, B2 của các trung tâm đào tạo lái xe là khoảng từ 18-20 triệu đồng."
+        }
+      ]
     }
   ]
 }
