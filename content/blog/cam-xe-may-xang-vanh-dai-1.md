@@ -8,14 +8,14 @@ category: luat-xe
 tool: /kiem-dinh-khi-thai
 cars: []
 anh:
-  - tim: "hanoi old quarter motorbikes street"
-    alt: "Xe máy chạy trong phố cổ Hà Nội, vùng cấm xe xăng"
-  - tim: "hoan kiem lake walking street hanoi night"
-    alt: "Phố đi bộ quanh hồ Hoàn Kiếm buổi tối"
-  - tim: "grab bike driver hanoi"
-    alt: "Tài xế xe ôm công nghệ chở khách trên phố Hà Nội"
-  - tim: "vinfast electric scooter vietnam"
-    alt: "Xe máy điện bày bán tại cửa hàng ở Việt Nam"
+  - pexels: "38540779"
+    alt: "Dòng xe máy đông đúc trên phố cổ Hà Nội, vùng cấm xe xăng"
+  - pexels: "19892915"
+    alt: "Hồ Hoàn Kiếm lên đèn, lõi vùng cấm xe theo giờ"
+  - pexels: "26806998"
+    alt: "Tài xế xe ôm công nghệ áo xanh chờ ở ngã tư"
+  - pexels: "33267414"
+    alt: "Xe máy điện VinFast nhiều màu bày bán ngoài trời"
 summary: "Cấm xe máy xăng Vành đai 1 được nhắc suốt cả năm, nhưng mỗi tin nói một mốc nên nhiều người vẫn không chắc xe mình còn được vào phố. Từ 1/1/2027 đã có một nhóm bị cấm thật, và chiếc xe đời cũ trong nhà bạn có thể là cái tiếp theo. Xem lộ trình từng giai đoạn và cách tự kiểm xe của mình."
 faq:
   - q: "Từ 1/1/2027 xe máy xăng cá nhân có bị cấm vào Vành đai 1 không?"
@@ -50,7 +50,7 @@ Vành đai 1 rộng hơn {{sl.lez-vd1-km2}}, khoảng {{sl.lez-vd1-dan}} sinh s�
 | 2 | 1/1/2027 – 31/12/2027 | Khu vực 1, 2, 3: toàn bộ phường Hoàn Kiếm và Cửa Nam, khoảng {{sl.lez-gd2-km2}}, gần {{sl.lez-gd2-dan}} | Thêm: xe máy xăng chạy ứng dụng gọi xe, giao hàng không được vào cả 3 khu vực |
 | 3 | 1/1/2028 – hết năm 2029 | Toàn bộ Vành đai 1 | Thêm: xe máy xăng không đạt khí thải mức 3 (QCVN 99:2025/BNNMT) không được vào |
 
-![Phố đi bộ quanh hồ Hoàn Kiếm buổi tối, nơi cấm xe theo giờ](anh-2)
+![Hồ Hoàn Kiếm lên đèn, lõi vùng cấm xe theo giờ](anh-2)
 
 Ba điểm trong bảng hay bị đọc nhầm:
 
@@ -62,7 +62,7 @@ Ba điểm trong bảng hay bị đọc nhầm:
 
 Từ 1/1/2027, **xe mô tô, xe gắn máy chạy nhiên liệu hóa thạch hoạt động qua ứng dụng kết nối vận tải không được lưu thông trong Khu vực 1, 2 và 3**. Đơn vị cung cấp ứng dụng phải điều hướng phương tiện để xe không chạy vào vùng này.
 
-![Tài xế xe ôm công nghệ chở khách trên phố Hà Nội](anh-3)
+![Tài xế xe ôm công nghệ áo xanh chờ ở ngã tư](anh-3)
 
 Điều này có hệ quả cho cả người không chạy xe ôm:
 
@@ -106,7 +106,7 @@ Hiện chỉ có **dự thảo**: Sở Xây dựng đã trình UBND Hà Nội qu
 - Xe cũ phải được chuyển nhượng hoặc đưa ra khỏi vùng phát thải thấp, rồi đăng ký xe điện mới.
 - Thời gian áp dụng từ 1/7/2026 đến hết 31/12/2027.
 
-![Xe máy điện bày bán tại cửa hàng ở Việt Nam](anh-4)
+![Xe máy điện VinFast nhiều màu bày bán ngoài trời](anh-4)
 
 Người không thuộc hộ nghèo **không có trong dự thảo này**, nên đừng chờ tiền hỗ trợ rồi mới tính đổi xe. Nếu đang phân vân, so tổng chi phí vài năm của xe điện với xe xăng bằng công cụ [xe điện hay xe xăng](/xe-dien-hay-xe-xang). Với học sinh, tuổi được đi từng loại xe điện có trong bài [xe máy điện bao nhiêu tuổi được đi](/blog/xe-may-dien-bao-nhieu-tuoi-duoc-di).
 
