@@ -2324,6 +2324,84 @@
           "quote": "Vespa Elettrica lên kệ tại Châu Âu với mức giá lên tới 6.390 EUR (tương đương 170 triệu đồng)."
         }
       ]
+    },
+    {
+      "key": "lez-vd1-km2",
+      "value": 26,
+      "unit": "km²",
+      "note": "Diện tích khu vực Vành đai 1 Hà Nội (9 phường) trong Đề án vùng phát thải thấp, HĐND Hà Nội thông qua 15/6/2026",
+      "checked": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://thuvienphapluat.vn/phap-luat/ho-tro-phap-luat/thong-qua-de-an-vung-phat-thai-thap-trong-vanh-dai-1-618031-274894.html",
+          "quote": "Khu vực này có diện tích hơn 26km² với khoảng 625.000 dân sinh sống"
+        }
+      ]
+    },
+    {
+      "key": "lez-vd1-dan",
+      "value": 625000,
+      "unit": "người",
+      "note": "Dân số khu vực Vành đai 1 Hà Nội trong Đề án vùng phát thải thấp",
+      "checked": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://thuvienphapluat.vn/phap-luat/ho-tro-phap-luat/thong-qua-de-an-vung-phat-thai-thap-trong-vanh-dai-1-618031-274894.html",
+          "quote": "Khu vực này có diện tích hơn 26km² với khoảng 625.000 dân sinh sống"
+        }
+      ]
+    },
+    {
+      "key": "lez-gd1-pho",
+      "value": 119,
+      "unit": "tuyến phố",
+      "note": "Phạm vi thí điểm giai đoạn 1 (1/7–31/12/2026) vùng phát thải thấp Hà Nội",
+      "checked": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://thuvienphapluat.vn/phap-luat/ho-tro-phap-luat/thong-qua-de-an-vung-phat-thai-thap-trong-vanh-dai-1-618031-274894.html",
+          "quote": "Phạm vi thí điểm gồm 119 tuyến phố và 5 ngõ, được chia thành hai khu vực."
+        }
+      ]
+    },
+    {
+      "key": "lez-gd2-km2",
+      "value": 5.7,
+      "unit": "km²",
+      "note": "Tổng diện tích vùng phát thải thấp giai đoạn 2 (từ 1/1/2027, Khu vực 1, 2, 3 thuộc phường Hoàn Kiếm và Cửa Nam), Người Đưa Tin 19/12/2026",
+      "checked": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://www.nguoiduatin.vn/tu-1-1-2027-vung-phat-thai-thap-o-ha-noi-mo-rong-xe-may-xang-chiu-tac-dong-ra-sao-20426191213500238.htm",
+          "quote": "vùng phát thải thấp thí điểm có tổng diện tích khoảng 5,7 km², với dân số gần 247.000 người"
+        }
+      ]
+    },
+    {
+      "key": "lez-gd2-dan",
+      "value": 247000,
+      "unit": "người",
+      "note": "Dân số vùng phát thải thấp giai đoạn 2 (từ 1/1/2027), Người Đưa Tin 19/12/2026",
+      "checked": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://www.nguoiduatin.vn/tu-1-1-2027-vung-phat-thai-thap-o-ha-noi-mo-rong-xe-may-xang-chiu-tac-dong-ra-sao-20426191213500238.htm",
+          "quote": "dân số gần 247.000 người tại hai phường Hoàn Kiếm và Cửa Nam."
+        }
+      ]
+    },
+    {
+      "key": "ho-tro-xe-dien-ho-ngheo",
+      "value": 20,
+      "unit": "triệu đồng",
+      "note": "Mức hỗ trợ tối đa dự kiến (dự thảo Sở Xây dựng trình UBND Hà Nội) cho người thuộc hộ nghèo đổi xe máy xăng sang xe điện, Sức khỏe & Đời sống 04/11/2026",
+      "checked": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://suckhoedoisong.vn/ha-noi-ho-tro-20-trieu-dong-doi-xe-dien-ai-duoc-huong-thu-tuc-ra-sao-169261104113632667.htm",
+          "quote": "Hà Nội dự kiến hỗ trợ tối đa 20 triệu đồng cho người thuộc hộ nghèo chuyển từ xe máy sử dụng xăng, dầu sang xe điện."
+        }
+      ]
     }
   ]
 }
