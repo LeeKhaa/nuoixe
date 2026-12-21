@@ -1,8 +1,8 @@
 ---
 title: "Cấm xe máy xăng Vành đai 1: từ 2027 xe nào bị cấm?"
 description: "Cấm xe máy xăng Vành đai 1 Hà Nội: lộ trình 2026–2029, từ 1/1/2027 xe nào không được vào, đời xe nào trượt chuẩn khí thải mức 3 và mức hỗ trợ đổi xe điện."
-date: 2026-12-21T08:40
-draft: true
+date: 2026-12-21T08:29
+reviewed: 2026-12-21
 keyword: "cấm xe máy xăng vành đai 1"
 category: luat-xe
 tool: /kiem-dinh-khi-thai
