@@ -8,17 +8,16 @@ cum: thi-bang-lai
 tool: /le-phi-thi-bang-lai
 draft: true
 anh:
-  - ai: "A white compact hatchback learner car driving slowly between low orange traffic cones on a wide empty asphalt driving test yard with painted white lines, open cloudy sky, nothing else in the background, wide shot, no signs, no signboards, no text anywhere, no license plate"
-    seed: 2
+  - ai: "Side view of a white compact sedan learner car turning between low orange traffic cones on a wide empty asphalt driving test yard with painted white lines in Vietnam, a few palm trees far away, overcast sky, wide shot, front and rear of the car without any license plate, no signs, no text anywhere"
+    seed: 3
     alt: "Xe tập lái chạy qua hàng cọc trên sân sát hạch ô tô"
   - ai: "Vietnamese adults sitting at desktop computers in a bright driving theory exam room in Vietnam, seen from behind at an angle, screens blurred, no text anywhere, no signboards"
     seed: 1
     alt: "Thí sinh làm bài lý thuyết trên máy tính tại phòng thi"
   - pexels: "31842974"
     alt: "Ô tô nối đuôi giữa dòng xe máy, phải giữ khoảng cách"
-  - ai: "Side view of a silver sedan on a quiet tree-lined street in Vietnam, through the open driver window a young Vietnamese woman drives with both hands on the steering wheel while an older male instructor sits in the passenger seat watching the road, natural daylight, no text anywhere, no license plate"
-    seed: 2
-    alt: "Học viên tập lái ô tô cùng thầy trước kỳ thi"
+  - pexels: "36649339"
+    alt: "Dòng ô tô dừng đèn đỏ, nơi nên tập lái trước khi thi"
 summary: "Nhiều người đang học bằng ô tô nghe tin đề thi sắp đổi mà chưa biết mình sẽ rơi vào đề nào, khó hơn bao nhiêu. Thi bằng lái B 2027 thay đổi ở cả phần lý thuyết lẫn phần lái trên đường, và có một quy định mới khiến trượt một phần là phải dừng lại. Xem bảng so sánh để biết nên thi trước hay sau mốc đổi đề."
 faq:
   - q: "Thi bằng lái B từ 1/3/2027 bao nhiêu câu?"
@@ -107,6 +106,6 @@ Không có câu trả lời chung, nhưng có thể chọn theo tình trạng c�
 - **Mới đăng ký học**: gần như chắc chắn thi theo đề mới, nên luyện ngay đề {{sl.gplx-2027-b-cau}} và tập lái nhiều trên đường đông xe, đừng chỉ luyện sa hình.
 - **Đã trượt một phần và đang bảo lưu**: cố thi lại trước mốc đổi đề nếu lịch cho phép, vì từ 1/3/2027 phần thi lại sẽ theo nội dung mới.
 
-![Học viên tập lái ô tô cùng thầy trước kỳ thi](anh-4)
+![Dòng ô tô dừng đèn đỏ, nơi nên tập lái trước khi thi](anh-4)
 
 Dù thi lúc nào, nên làm đủ các đề thử bấm giờ trước ngày thi. Trang [thi thử bằng lái ô tô](/thi-bang-lai-o-to/thi-thu) chấm ngay theo đề hạng B đang áp dụng, kèm [mẹo nhớ câu hỏi ô tô](/thi-bang-lai-o-to/meo-nho) để ôn nhóm biển báo và sa hình. Nếu bạn cũng đang tính thi bằng xe máy, đề A1 đổi cùng ngày, xem bài [thi bằng lái A1 bao nhiêu câu](/blog/thi-bang-lai-a1-bao-nhieu-cau). Các hạng bằng khác và lịch đổi đề xem ở trang [thi bằng lái](/thi-bang-lai); có bằng rồi thì nên xem trước [mức phạt ô tô](/muc-phat-o-to) với các lỗi hay gặp.
