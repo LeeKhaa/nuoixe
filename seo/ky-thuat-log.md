@@ -20,6 +20,13 @@ Công cụ rà: `npm run build && node scripts/kiem-seo.js` (thêm `--chi-tiet` 
 
 ## Nhật ký
 
+### 2026-12-21 — SÂU (SEO Executive, thứ Hai)
+- **Build/test**: `main` 4ccb4f9, `npm test` 281/281, `npm run build` (bản cũ + React) 755 trang + 404, 1.025 file HTML, sitemap 755 URL, 6 redirect, sâu nhất 3 click, 1.023 trang đi tới được từ trang chủ (2 còn lại là 404 và trang dự phòng SPA).
+- **Rà toàn site** (`kiem-seo.js` trên dist/ sau gộp React): P0 0 · P1 0 · P2 0.
+- **Kiến trúc cụm**: 37 bài blog, bài nào cũng có link trụ cột cụm (`/chon-xe-may`, `/mua-xe-tra-gop`, `/nuoi-xe-may`, `/luat-xe-may`, `/thi-bang-lai-xe-may`) trong thân bài. Cụm Sửa chữa/bảo dưỡng chưa có trụ cột riêng (bài vào /nuoi-xe-may qua chuyên mục kien-thuc); khi đủ ~5 bài thì cân nhắc trụ cột mới (giao diện → PR chờ duyệt).
+- **GSC** (Windsor, số đến 19/12): URL lạ chỉ còn bản `http://` 1 hiển thị/trang (dữ liệu cũ) và `/thi-thu?hang=A1` (canonical đúng). Vị trí TB ngày 19/12 25,5 (từ ~14) cùng ngày chuyển React: kiểm lại khi có số 20–23/12; nếu vị trí còn cao và hiển thị tụt thì so HTML trang chủ/bài cũ trước–sau React (title, canonical, JSON-LD).
+- **Đã sửa**: không có lỗi kỹ thuật cần sửa.
+
 ### 2026-12-20 — NHANH (SEO Executive, Chủ nhật)
 - **Build/test**: `main` 7a9b1bb, `npm test` 281/281, build 752 trang + 404, 1.022 file HTML, sitemap 752 URL, sâu nhất 3 click.
 - **Trang đổi 24 giờ**: toàn bộ web chuyển sang bản React (19/12 tối, mọi trang dựng lại), trang 404 React, 3 bài mới, mốc quy định, bản thử tra phạt nguội đã gỡ. Rà toàn site trên `dist/` sau gộp React: P0 0 · P1 0 · P2 0. 4 check GitHub (Workers Builds, test, trinh-duyet, bao) của 7a9b1bb đều success.
