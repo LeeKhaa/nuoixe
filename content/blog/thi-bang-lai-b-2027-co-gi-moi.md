@@ -8,14 +8,17 @@ cum: thi-bang-lai
 tool: /le-phi-thi-bang-lai
 draft: true
 anh:
-  - tim: "vietnam driving school car"
-    alt: "Xe tập lái ô tô hạng B của trung tâm đào tạo"
-  - tim: "people taking computer test exam room"
-    alt: "Thí sinh làm bài lý thuyết trên máy tính"
-  - tim: "student driver car instructor vietnam"
-    alt: "Học viên tập lái ô tô cùng thầy trên đường"
-  - tim: "hanoi traffic cars intersection"
-    alt: "Ô tô qua ngã tư đông xe, nơi bài thi đường trường diễn ra"
+  - ai: "A white compact sedan used as a learner car driving slowly between low orange traffic cones on an empty asphalt car driving test yard in Vietnam, tropical trees in background, wide shot, no signboards, no text anywhere, no license plate"
+    seed: 1
+    alt: "Xe tập lái chạy qua hàng cọc trên sân sát hạch ô tô"
+  - ai: "Vietnamese adults sitting at desktop computers in a bright driving theory exam room in Vietnam, seen from behind at an angle, screens blurred, no text anywhere, no signboards"
+    seed: 1
+    alt: "Thí sinh làm bài lý thuyết trên máy tính tại phòng thi"
+  - pexels: "31842974"
+    alt: "Ô tô nối đuôi giữa dòng xe máy, phải giữ khoảng cách"
+  - ai: "A young Vietnamese learner driver gripping the steering wheel of a sedan while a middle-aged instructor in the passenger seat points ahead, view from the back seat through the windshield onto a quiet street in Vietnam, no text anywhere"
+    seed: 1
+    alt: "Học viên tập lái ô tô cùng thầy trước kỳ thi"
 summary: "Nhiều người đang học bằng ô tô nghe tin đề thi sắp đổi mà chưa biết mình sẽ rơi vào đề nào, khó hơn bao nhiêu. Thi bằng lái B 2027 thay đổi ở cả phần lý thuyết lẫn phần lái trên đường, và có một quy định mới khiến trượt một phần là phải dừng lại. Xem bảng so sánh để biết nên thi trước hay sau mốc đổi đề."
 faq:
   - q: "Thi bằng lái B từ 1/3/2027 bao nhiêu câu?"
@@ -67,7 +70,7 @@ Thay đổi lớn nằm ở **thực hành trên đường**. Theo Tiền Phong 
 - Theo Cục CSGT (VTC News ngày 29/8/2026), thí sinh được đánh giá cả việc giữ khoảng cách an toàn với xe phía trước, chuyển làn và vượt xe khi đang chạy trên đường thật.
 - Thang điểm 100, đạt từ {{sl.gplx-2027-b-th-dat}} (Thư viện Pháp luật).
 
-![Học viên tập lái ô tô cùng thầy trên đường](anh-3)
+![Ô tô nối đuôi giữa dòng xe máy, phải giữ khoảng cách](anh-3)
 
 Nói gọn: bài đường trường không còn là chạy một đoạn ngắn, về số, dừng xe. Người học cần đủ giờ lái trên đường đông xe, quen nhìn gương khi chuyển làn và giữ khoảng cách, thay vì chỉ luyện thuộc sa hình.
 
@@ -96,8 +99,6 @@ Thi lại phần nào thì nộp lại phí phần đó, nên trượt sa hình 
 
 Phần lớn chi phí lại nằm ở **học phí**, do từng trung tâm tự định và không có mức chung. Theo VnExpress ngày 21/1/2024, học phí trọn gói phổ biến cho bằng B1, B2 cũ khoảng {{sl.hoc-phi-b-2024-tu}} đến {{sl.hoc-phi-b-2024-den}}; đây là số năm 2024, chưa có số liệu báo chí mới hơn. Khi so trung tâm, hỏi rõ đã gồm giờ chạy đường trường, xe tập sa hình, phí thi và lệ phí cấp bằng hay chưa.
 
-![Ô tô qua ngã tư đông xe, nơi bài thi đường trường diễn ra](anh-4)
-
 ## Nên thi bằng B trước hay sau 1/3/2027?
 
 Không có câu trả lời chung, nhưng có thể chọn theo tình trạng của bạn:
@@ -105,5 +106,7 @@ Không có câu trả lời chung, nhưng có thể chọn theo tình trạng c�
 - **Đã học gần xong, kịp có lịch thi trước 1/3/2027**: nên thi sớm. Đề lý thuyết ngắn hơn, bài đường trường theo quy định cũ quen thuộc với giáo viên và học viên.
 - **Mới đăng ký học**: gần như chắc chắn thi theo đề mới, nên luyện ngay đề {{sl.gplx-2027-b-cau}} và tập lái nhiều trên đường đông xe, đừng chỉ luyện sa hình.
 - **Đã trượt một phần và đang bảo lưu**: cố thi lại trước mốc đổi đề nếu lịch cho phép, vì từ 1/3/2027 phần thi lại sẽ theo nội dung mới.
+
+![Học viên tập lái ô tô cùng thầy trước kỳ thi](anh-4)
 
 Dù thi lúc nào, nên làm đủ các đề thử bấm giờ trước ngày thi. Trang [thi thử bằng lái ô tô](/thi-bang-lai-o-to/thi-thu) chấm ngay theo đề hạng B đang áp dụng, kèm [mẹo nhớ câu hỏi ô tô](/thi-bang-lai-o-to/meo-nho) để ôn nhóm biển báo và sa hình. Nếu bạn cũng đang tính thi bằng xe máy, đề A1 đổi cùng ngày, xem bài [thi bằng lái A1 bao nhiêu câu](/blog/thi-bang-lai-a1-bao-nhieu-cau). Các hạng bằng khác và lịch đổi đề xem ở trang [thi bằng lái](/thi-bang-lai); có bằng rồi thì nên xem trước [mức phạt ô tô](/muc-phat-o-to) với các lỗi hay gặp.
