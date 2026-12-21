@@ -13,9 +13,9 @@ anh:
   - pexels: "30445096"
     alt: "Bé đội mũ ngồi trước, người lớn vòng tay cầm lái"
   - pexels: "33921237"
-    alt: "Bé gái đội mũ bảo hiểm hồng ngồi sau lưng mẹ"
+    alt: "Bé ngồi sau mẹ đội mũ vải thay vì mũ bảo hiểm"
   - pexels: "36677697"
-    alt: "Bố mẹ chở hai con trên một xe máy giữa phố"
+    alt: "Một xe máy chở cả gia đình bốn người trên phố"
 summary: "Sáng nào cũng thấy cảnh bố mẹ để con ngồi phía trước xe máy cho dễ giữ, rồi lại nghe tin chở trẻ ngồi trước bị phạt rất nặng. Trẻ em ngồi trước xe máy có bị phạt không thật ra phụ thuộc vào một mốc tuổi rất cụ thể. Xem ngay bảng tình huống chở con hay gặp và mức phạt đúng theo văn bản."
 faq:
   - q: "Trẻ mấy tuổi được ngồi trước xe máy?"
@@ -74,7 +74,7 @@ Chỗ khác nằm ở nghị định xử phạt. Điểm i khoản 2 Điều 7 
 - **Trẻ dưới 6 tuổi không đội mũ:** người lái không bị phạt, nhưng vẫn là chưa làm đúng yêu cầu của luật.
 - **Trẻ từ 6 tuổi không đội mũ hoặc đội mà không cài quai:** người lái bị phạt {{sl.phat-xm-400-tu}} đến {{sl.phat-xm-400-den}}.
 
-![Bé gái đội mũ bảo hiểm hồng ngồi sau lưng mẹ](anh-3)
+![Bé ngồi sau mẹ đội mũ vải thay vì mũ bảo hiểm](anh-3)
 
 Khi mua mũ cho con, chọn mũ đúng cỡ đầu (đội vào không xoay, cài quai còn vừa một ngón tay dưới cằm) và có dấu hợp quy theo QCVN 2:2021/BKHCN, quy chuẩn quốc gia về mũ bảo hiểm cho người đi mô tô, xe máy. Mũ người lớn đội cho trẻ thường rộng, khi ngã dễ tuột hoặc lệch che mắt.
 
@@ -88,7 +88,7 @@ Ba điểm phụ huynh hay nhầm:
 - **Tối đa vẫn là 2 người được chở.** Bố chở mẹ cùng 2 con nhỏ là 3 người được chở, bị phạt {{sl.cho-3-nguoi-tu}} đến {{sl.cho-3-nguoi-den}} và trừ 2 điểm, dù hai bé mới 3, 4 tuổi.
 - **Mốc 12 tuổi tính theo tuổi, không theo chiều cao hay cân nặng.** Bé 12 tuổi đã cao lớn thì không còn được tính là trường hợp ngoại lệ.
 
-![Bố mẹ chở hai con trên một xe máy giữa phố](anh-4)
+![Một xe máy chở cả gia đình bốn người trên phố](anh-4)
 
 ## Chở trẻ dưới 6 tuổi thế nào cho đúng và an toàn?
 
