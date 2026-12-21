@@ -1,0 +1,142 @@
+{
+  "hash": "4adc66d6acae",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:hanoi old quarter motorbikes street:1:",
+      "nguon": "pexels",
+      "query": "hanoi old quarter motorbikes street",
+      "chon": 1,
+      "chosen": "pexels:38004013",
+      "ungVien": [
+        "pexels:38004013",
+        "pexels:35542944",
+        "pexels:38540779",
+        "pexels:40700985",
+        "pexels:35115392",
+        "pexels:31868582",
+        "pexels:33988569",
+        "pexels:40700989",
+        "pixabay:4176310",
+        "pixabay:6759684",
+        "pixabay:4559791",
+        "pixabay:6924909"
+      ],
+      "moTa": "Vibrant street life in Hanoi's Old Quarter with motorbikes and shops.",
+      "credit": "Ảnh: Valeria Drozdova · Pexels",
+      "artist": "Valeria Drozdova",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/bustling-street-scene-in-hanoi-s-old-quarter-38004013/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:hoan kiem lake walking street hanoi night:1:",
+      "nguon": "pexels",
+      "query": "hoan kiem lake walking street hanoi night",
+      "chon": 1,
+      "chosen": "pexels:19892915",
+      "ungVien": [
+        "pexels:19892915",
+        "pexels:19892916",
+        "pexels:29670142",
+        "pexels:25636876",
+        "pexels:18008782",
+        "pexels:32381205",
+        "pexels:5213911",
+        "pexels:34996962",
+        "pixabay:6520941",
+        "pixabay:2123648",
+        "pixabay:3609871",
+        "pixabay:6562995"
+      ],
+      "moTa": "Calm evening scene of Hoan Kiem Lake reflecting city lights with Turtle Tower in Hanoi, Vietnam.",
+      "credit": "Ảnh: Linh Tran · Pexels",
+      "artist": "Linh Tran",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/hoan-kiem-lake-in-hanoi-in-evening-19892915/"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:grab bike driver hanoi:1:",
+      "nguon": "pexels",
+      "query": "grab bike driver hanoi",
+      "chon": 1,
+      "chosen": "pexels:27863959",
+      "ungVien": [
+        "pexels:27863959",
+        "pexels:37375317",
+        "pexels:35774329",
+        "pexels:33837421",
+        "pexels:26806998",
+        "pexels:36115253",
+        "pexels:28123732",
+        "pexels:37059721",
+        "pixabay:1505039",
+        "pixabay:1283525",
+        "pixabay:10258355",
+        "pixabay:737190"
+      ],
+      "moTa": "Person resting on a scooter in sunny Ho Chi Minh City street.",
+      "credit": "Ảnh: Alex Nguyen · Pexels",
+      "artist": "Alex Nguyen",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/a-man-is-riding-a-motorcycle-with-a-stuffed-animal-on-it-27863959/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:vinfast electric scooter vietnam:1:",
+      "nguon": "pexels",
+      "query": "vinfast electric scooter vietnam",
+      "chon": 1,
+      "chosen": "pexels:33267414",
+      "ungVien": [
+        "pexels:33267414",
+        "pexels:6426067",
+        "pexels:34022690",
+        "pexels:39048219",
+        "pexels:33267582",
+        "pexels:29799285",
+        "pexels:36931044",
+        "pexels:34022689",
+        "pixabay:4983759",
+        "pixabay:6958508",
+        "pixabay:6572974",
+        "pixabay:7885965"
+      ],
+      "moTa": "A vibrant outdoor display of pink, blue, and yellow VinFast scooters. Eye-catching and modern.",
+      "credit": "Ảnh: Sóc Năng Động · Pexels",
+      "artist": "Sóc Năng Động",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/colorful-vinfast-scooters-display-outdoors-33267414/"
+    }
+  ]
+}
