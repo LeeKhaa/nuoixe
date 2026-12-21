@@ -1,8 +1,8 @@
 ---
 title: "Trẻ em ngồi trước xe máy có bị phạt không? Mốc 6 tuổi"
 description: "Trẻ em ngồi trước xe máy có bị phạt không: mốc 6 tuổi, mức phạt {{sl.vong-tay-tu}} đến {{sl.vong-tay-den}}, trẻ có phải đội mũ bảo hiểm, một xe được chở mấy bé."
-date: 2026-12-21T12:20
-draft: true
+date: 2026-12-21T12:28
+reviewed: 2026-12-21
 keyword: "trẻ em ngồi trước xe máy có bị phạt không"
 category: luat-xe
 tool: /muc-phat-xe-may
