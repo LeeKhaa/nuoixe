@@ -94,6 +94,7 @@ npx wrangler deploy --dry-run         # kiểm cấu hình Worker
   secret để ở Cloudflare (Worker nuoixe → Settings → Variables and Secrets) hoặc GitHub Secrets.
   CMS/công cụ đòi kết nối GitHub hoặc token → hỏi trước.
 - Không sao chép thiết kế VnExpress.
+- Màn hình /admin giữ JS cũ (public/js/admin/*.js), không viết lại sang React (chủ web chốt 21/12); chỉ khung là React.
 - Giữ nút "Hỏi trợ lý"; khung trợ lý không có dòng chữ nhỏ cuối khung (đã xoá theo yêu cầu).
 - Tác giả bài: "Admin". Không có nút "Báo sai số liệu". Đầu trang chỉ có tiêu đề.
 - Bài admin tự viết (tạo ở /admin → `tu_viet: true`) đăng thẳng, không qua bộ luật bài AI (`checkPost`), chỉ chặn
