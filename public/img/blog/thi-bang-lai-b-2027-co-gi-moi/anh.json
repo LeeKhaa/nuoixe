@@ -1,5 +1,5 @@
 {
-  "hash": "d996e51d94eb",
+  "hash": "f33c84a74297",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,30 +11,13 @@
         800,
         1200
       ],
-      "spec": "tim:vietnam driving school car:1:",
-      "nguon": "pexels",
-      "query": "vietnam driving school car",
-      "chon": 1,
-      "chosen": "pexels:28119455",
-      "ungVien": [
-        "pexels:28119455",
-        "pexels:37029501",
-        "pexels:34686854",
-        "pexels:41599469",
-        "pexels:34388567",
-        "pexels:19966296",
-        "pexels:37031534",
-        "pexels:37031610",
-        "pixabay:788747",
-        "pixabay:1835506",
-        "pixabay:7624025",
-        "pixabay:4394450"
-      ],
-      "moTa": "Busy street scene in Ho Chi Minh City featuring a red car, motorbikes, and urban traffic.",
-      "credit": "Ảnh: Anh lnarch · Pexels",
-      "artist": "Anh lnarch",
-      "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/street-photography-28119455/"
+      "spec": "ai:A white compact sedan used as a learner car driving slowly between low orange traffic cones on an empty asphalt car driving test yard in Vietnam, tropical trees in background, wide shot, no signboards, no text anywhere, no license plate:1",
+      "nguon": "ai",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): A white compact sedan used as a learner car driving slowly between low orange traffic cones on an empty asphalt car driving test yard in Vietnam, tropical trees in background, wide shot, no signboards, no text anywhere, no license plate",
+      "credit": "Ảnh minh họa tạo bằng AI",
+      "artist": "AI",
+      "license": "Ảnh tạo bằng AI",
+      "source": ""
     },
     {
       "file": "2.jpg",
@@ -45,30 +28,13 @@
         800,
         1200
       ],
-      "spec": "tim:people taking computer test exam room:1:",
-      "nguon": "pexels",
-      "query": "people taking computer test exam room",
-      "chon": 1,
-      "chosen": "pexels:6683887",
-      "ungVien": [
-        "pexels:6683887",
-        "pexels:6684150",
-        "pexels:6683886",
-        "pexels:6683673",
-        "pexels:7092572",
-        "pexels:6684067",
-        "pexels:6684047",
-        "pexels:31115182",
-        "pixabay:6128573",
-        "pixabay:6517476",
-        "pixabay:789631",
-        "pixabay:569153"
-      ],
-      "moTa": "Group of diverse students focusing on exam in classroom setting.",
-      "credit": "Ảnh: Andy Barbour · Pexels",
-      "artist": "Andy Barbour",
-      "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/students-sitting-in-the-room-6683887/"
+      "spec": "ai:Vietnamese adults sitting at desktop computers in a bright driving theory exam room in Vietnam, seen from behind at an angle, screens blurred, no text anywhere, no signboards:1",
+      "nguon": "ai",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): Vietnamese adults sitting at desktop computers in a bright driving theory exam room in Vietnam, seen from behind at an angle, screens blurred, no text anywhere, no signboards",
+      "credit": "Ảnh minh họa tạo bằng AI",
+      "artist": "AI",
+      "license": "Ảnh tạo bằng AI",
+      "source": ""
     },
     {
       "file": "3.jpg",
@@ -79,30 +45,13 @@
         800,
         1200
       ],
-      "spec": "tim:student driver car instructor vietnam:1:",
+      "spec": "pexels:31842974",
       "nguon": "pexels",
-      "query": "student driver car instructor vietnam",
-      "chon": 1,
-      "chosen": "pexels:34388567",
-      "ungVien": [
-        "pexels:34388567",
-        "pexels:11167425",
-        "pexels:3868711",
-        "pexels:19966295",
-        "pexels:10552760",
-        "pexels:8407213",
-        "pexels:20534203",
-        "pexels:36971432",
-        "pixabay:8136751",
-        "pixabay:887272",
-        "pixabay:7768120",
-        "pixabay:7417390"
-      ],
-      "moTa": "A man wearing a straw hat stands confidently beside a red and yellow taxi on an outdoor street.",
-      "credit": "Ảnh: dongfang xiaowu · Pexels",
-      "artist": "dongfang xiaowu",
+      "moTa": "Busy city street packed with cars and motorcycles during evening rush hour.",
+      "credit": "Ảnh: Nimit N · Pexels",
+      "artist": "Nimit N",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/man-standing-beside-red-taxi-with-straw-hat-34388567/"
+      "source": "https://www.pexels.com/photo/evening-traffic-jam-in-urban-cityscape-31842974/"
     },
     {
       "file": "4.jpg",
@@ -113,30 +62,13 @@
         800,
         1200
       ],
-      "spec": "tim:hanoi traffic cars intersection:1:",
-      "nguon": "pexels",
-      "query": "hanoi traffic cars intersection",
-      "chon": 1,
-      "chosen": "pexels:31842974",
-      "ungVien": [
-        "pexels:31842974",
-        "pexels:27997575",
-        "pexels:12527087",
-        "pexels:37031610",
-        "pexels:37031534",
-        "pexels:11167479",
-        "pexels:37018981",
-        "pexels:36649339",
-        "pixabay:995793",
-        "pixabay:599202",
-        "pixabay:6810885",
-        "pixabay:4582511"
-      ],
-      "moTa": "Busy city street packed with cars and motorcycles during evening rush hour.",
-      "credit": "Ảnh: Nimit N · Pexels",
-      "artist": "Nimit N",
-      "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/evening-traffic-jam-in-urban-cityscape-31842974/"
+      "spec": "ai:A young Vietnamese learner driver gripping the steering wheel of a sedan while a middle-aged instructor in the passenger seat points ahead, view from the back seat through the windshield onto a quiet street in Vietnam, no text anywhere:1",
+      "nguon": "ai",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): A young Vietnamese learner driver gripping the steering wheel of a sedan while a middle-aged instructor in the passenger seat points ahead, view from the back seat through the windshield onto a quiet street in Vietnam, no text anywhere",
+      "credit": "Ảnh minh họa tạo bằng AI",
+      "artist": "AI",
+      "license": "Ảnh tạo bằng AI",
+      "source": ""
     }
   ]
 }
