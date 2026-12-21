@@ -1,0 +1,142 @@
+{
+  "hash": "d996e51d94eb",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:vietnam driving school car:1:",
+      "nguon": "pexels",
+      "query": "vietnam driving school car",
+      "chon": 1,
+      "chosen": "pexels:28119455",
+      "ungVien": [
+        "pexels:28119455",
+        "pexels:37029501",
+        "pexels:34686854",
+        "pexels:41599469",
+        "pexels:34388567",
+        "pexels:19966296",
+        "pexels:37031534",
+        "pexels:37031610",
+        "pixabay:788747",
+        "pixabay:1835506",
+        "pixabay:7624025",
+        "pixabay:4394450"
+      ],
+      "moTa": "Busy street scene in Ho Chi Minh City featuring a red car, motorbikes, and urban traffic.",
+      "credit": "Ảnh: Anh lnarch · Pexels",
+      "artist": "Anh lnarch",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/street-photography-28119455/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:people taking computer test exam room:1:",
+      "nguon": "pexels",
+      "query": "people taking computer test exam room",
+      "chon": 1,
+      "chosen": "pexels:6683887",
+      "ungVien": [
+        "pexels:6683887",
+        "pexels:6684150",
+        "pexels:6683886",
+        "pexels:6683673",
+        "pexels:7092572",
+        "pexels:6684067",
+        "pexels:6684047",
+        "pexels:31115182",
+        "pixabay:6128573",
+        "pixabay:6517476",
+        "pixabay:789631",
+        "pixabay:569153"
+      ],
+      "moTa": "Group of diverse students focusing on exam in classroom setting.",
+      "credit": "Ảnh: Andy Barbour · Pexels",
+      "artist": "Andy Barbour",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/students-sitting-in-the-room-6683887/"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:student driver car instructor vietnam:1:",
+      "nguon": "pexels",
+      "query": "student driver car instructor vietnam",
+      "chon": 1,
+      "chosen": "pexels:34388567",
+      "ungVien": [
+        "pexels:34388567",
+        "pexels:11167425",
+        "pexels:3868711",
+        "pexels:19966295",
+        "pexels:10552760",
+        "pexels:8407213",
+        "pexels:20534203",
+        "pexels:36971432",
+        "pixabay:8136751",
+        "pixabay:887272",
+        "pixabay:7768120",
+        "pixabay:7417390"
+      ],
+      "moTa": "A man wearing a straw hat stands confidently beside a red and yellow taxi on an outdoor street.",
+      "credit": "Ảnh: dongfang xiaowu · Pexels",
+      "artist": "dongfang xiaowu",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/man-standing-beside-red-taxi-with-straw-hat-34388567/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:hanoi traffic cars intersection:1:",
+      "nguon": "pexels",
+      "query": "hanoi traffic cars intersection",
+      "chon": 1,
+      "chosen": "pexels:31842974",
+      "ungVien": [
+        "pexels:31842974",
+        "pexels:27997575",
+        "pexels:12527087",
+        "pexels:37031610",
+        "pexels:37031534",
+        "pexels:11167479",
+        "pexels:37018981",
+        "pexels:36649339",
+        "pixabay:995793",
+        "pixabay:599202",
+        "pixabay:6810885",
+        "pixabay:4582511"
+      ],
+      "moTa": "Busy city street packed with cars and motorcycles during evening rush hour.",
+      "credit": "Ảnh: Nimit N · Pexels",
+      "artist": "Nimit N",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/evening-traffic-jam-in-urban-cityscape-31842974/"
+    }
+  ]
+}
