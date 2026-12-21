@@ -93,7 +93,7 @@ Lịch kiểm định khí thải xe máy ở Hà Nội bắt đầu từ 1/7/20
 
 ## Đi vào vùng cấm sai giờ bị phạt thế nào?
 
-Khung giờ cấm ở Khu vực 1 được báo bằng biển ở các đầu đường. Theo Nghị định 168/2024/NĐ-CP (điểm b khoản 6 Điều 7), **người lái xe máy đi vào đường có biển cấm loại xe đang chạy bị phạt từ 2 đến 3 triệu đồng và trừ 2 điểm bằng lái**. Các văn bản về vùng phát thải thấp chưa đặt ra mức phạt riêng.
+Đề án và các bài báo về vùng phát thải thấp chưa nêu mức phạt riêng cho việc đi vào vùng cấm. Lỗi gần nhất trong Nghị định 168/2024/NĐ-CP là đi vào khu vực, tuyến đường có biển cấm loại xe đang chạy (điểm b khoản 6 Điều 7): **người lái xe máy bị phạt từ 2 đến 3 triệu đồng và trừ 2 điểm bằng lái**. Cách xử phạt cụ thể trong vùng phát thải thấp còn chờ hướng dẫn của thành phố.
 
 Xem các lỗi khác và mức tiền ở trang [mức phạt xe máy](/muc-phat-xe-may), cách điểm bị trừ và phục hồi ở bài [trừ điểm bằng lái xe máy](/blog/tru-diem-bang-lai-xe-may).
 
