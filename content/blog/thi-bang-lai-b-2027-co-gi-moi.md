@@ -1,12 +1,12 @@
 ---
 title: "Thi bằng lái B 2027 có gì mới? Đề thi, thực hành, lệ phí"
 description: "Thi bằng lái B 2027: đề lý thuyết {{sl.gplx-2027-b-cau}}, đúng {{sl.gplx-2027-b-dat}} là đậu, thi trên đường {{sl.gplx-2027-oto-bai-duong}}, bỏ mô phỏng, phải đỗ lần lượt. Kèm lệ phí và lúc nên thi."
-date: 2026-12-21T16:40
+date: 2026-12-21T16:35
 keyword: "thi bằng lái B 2027"
 category: kien-thuc
 cum: thi-bang-lai
 tool: /le-phi-thi-bang-lai
-draft: true
+reviewed: 2026-12-21
 anh:
   - pexels: "36649339"
     alt: "Từ ghế lái nhìn dòng ô tô chờ đèn đỏ, bài thi bằng B"
