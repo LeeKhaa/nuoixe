@@ -1,5 +1,5 @@
 {
-  "hash": "3028fc06e9d7",
+  "hash": "f2ea0b6858a0",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,26 +11,13 @@
         800,
         1200
       ],
-      "spec": "tim:motorbikes traffic vietnam city street:1:pexels",
+      "spec": "pexels:36243532",
       "nguon": "pexels",
-      "query": "motorbikes traffic vietnam city street",
-      "chon": 1,
-      "chosen": "pexels:33821467",
-      "ungVien": [
-        "pexels:33821467",
-        "pexels:14020941",
-        "pexels:5235168",
-        "pexels:30726385",
-        "pexels:3716667",
-        "pexels:19957304",
-        "pexels:37350267",
-        "pexels:37375272"
-      ],
-      "moTa": "A busy urban street in Hà Nội, Vietnam, filled with cars and motorbikes during sunset.",
-      "credit": "Ảnh: Thang Nguyen · Pexels",
-      "artist": "Thang Nguyen",
+      "moTa": "Vibrant street market in Vietnam with lined motorbikes and bustling activity.",
+      "credit": "Ảnh: Pham Huynh  Tuan Vy · Pexels",
+      "artist": "Pham Huynh  Tuan Vy",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/bustling-street-traffic-in-ha-n-i-at-sunset-33821467/"
+      "source": "https://www.pexels.com/photo/street-market-scene-with-motorbikes-in-vietnam-36243532/"
     },
     {
       "file": "2.jpg",
@@ -41,26 +28,13 @@
         800,
         1200
       ],
-      "spec": "tim:electric scooter vinfast vietnam:1:pexels",
+      "spec": "pexels:33267582",
       "nguon": "pexels",
-      "query": "electric scooter vinfast vietnam",
-      "chon": 1,
-      "chosen": "pexels:33267414",
-      "ungVien": [
-        "pexels:33267414",
-        "pexels:21528467",
-        "pexels:6426067",
-        "pexels:34022690",
-        "pexels:33267582",
-        "pexels:29799285",
-        "pexels:39048219",
-        "pexels:36931044"
-      ],
-      "moTa": "A vibrant outdoor display of pink, blue, and yellow VinFast scooters. Eye-catching and modern.",
+      "moTa": "Row of scooters adorned with Vietnamese flags, showcasing a vibrant street scene.",
       "credit": "Ảnh: Sóc Năng Động · Pexels",
       "artist": "Sóc Năng Động",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/colorful-vinfast-scooters-display-outdoors-33267414/"
+      "source": "https://www.pexels.com/photo/scooters-in-vietnam-with-flags-displayed-33267582/"
     },
     {
       "file": "3.jpg",
@@ -71,26 +45,13 @@
         800,
         1200
       ],
-      "spec": "tim:motorcycle shop vietnam:1:pexels",
+      "spec": "pexels:30407636",
       "nguon": "pexels",
-      "query": "motorcycle shop vietnam",
-      "chon": 1,
-      "chosen": "pexels:30026663",
-      "ungVien": [
-        "pexels:30026663",
-        "pexels:14024412",
-        "pexels:34181309",
-        "pexels:35458043",
-        "pexels:35458042",
-        "pexels:34744659",
-        "pexels:36243532",
-        "pexels:19592022"
-      ],
-      "moTa": "Bustling street view with motorcycles in Ho Chi Minh City, Vietnam.",
-      "credit": "Ảnh: Vung Nguyen · Pexels",
-      "artist": "Vung Nguyen",
+      "moTa": "Woman riding a motorcycle past a vibrant market in Saigon, Vietnam.",
+      "credit": "Ảnh: Kushie In Vietnam · Pexels",
+      "artist": "Kushie In Vietnam",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/busy-street-scene-in-ho-chi-minh-city-vietnam-30026663/"
+      "source": "https://www.pexels.com/photo/saigon-street-scene-woman-on-motorcycle-30407636/"
     },
     {
       "file": "4.jpg",
@@ -101,26 +62,13 @@
         800,
         1200
       ],
-      "spec": "tim:woman riding honda scooter vietnam:1:pexels",
+      "spec": "pexels:28899695",
       "nguon": "pexels",
-      "query": "woman riding honda scooter vietnam",
-      "chon": 1,
-      "chosen": "pexels:2044869",
-      "ungVien": [
-        "pexels:2044869",
-        "pexels:25533404",
-        "pexels:30407636",
-        "pexels:27349682",
-        "pexels:36677697",
-        "pexels:41352630",
-        "pexels:28899695",
-        "pexels:31169120"
-      ],
-      "moTa": "Speedometer view from a classic motorcycle on an empty road in Vietnam, focusing on travel and adventure.",
-      "credit": "Ảnh: Loifotos · Pexels",
-      "artist": "Loifotos",
+      "moTa": "A motorbike rider transported goods in sunny Ho Chi Minh City street scene.",
+      "credit": "Ảnh: Kushie In Vietnam · Pexels",
+      "artist": "Kushie In Vietnam",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/red-motorcycle-2044869/"
+      "source": "https://www.pexels.com/photo/daily-commute-in-ho-chi-minh-city-on-a-motorbike-28899695/"
     }
   ]
 }
