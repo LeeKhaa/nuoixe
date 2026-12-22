@@ -1,0 +1,79 @@
+// /bang-so-lieu: bảng ô {{khóa}} cho người viết bài (noindex). Giống app/views/pages/bang-so-lieu.html + public/js/bang-so-lieu.js.
+import { useMemo, useState } from 'react';
+import type { Route } from './+types/bang-so-lieu';
+import type { PageData } from '../types/page';
+import { blog } from '../lib/legacy';
+
+type Row = { key: string; tag: string; note: string; value: string | number };
+type Data = PageData & {
+  count: number; example: string; groups: { name: string; rows: Row[] }[];
+  cars: { slug: string; name: string }[]; firstRows: Row[]; carJson: string;
+};
+type Cars = { keys: string[]; notes: string[]; values: Record<string, (string | number)[]> };
+
+export const loader = () => blog.soLieu().data as unknown as Data;
+
+const fold = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').toLowerCase();
+
+function CopyBtn({ k }: { k: string }) {
+  const [done, setDone] = useState(false);
+  const copy = async () => {
+    try { await navigator.clipboard.writeText(`{{${k}}}`); } catch { /* trình duyệt chặn: vẫn hiện để chép tay */ }
+    setDone(true);
+    setTimeout(() => setDone(false), 1500);
+  };
+  return <button type="button" className="btn btn--secondary btn--sm" data-copy={k} onClick={copy}>{done ? 'Đã chép' : 'Chép'}</button>;
+}
+
+function Table({ rows, words }: { rows: Row[]; words: string[] }) {
+  return (
+    <div className="table-wrap"><table className="table sl-t">
+      <thead><tr><th scope="col">Ô</th><th scope="col">Ý nghĩa</th><th scope="col" className="is-num">Số hiện tại</th><th scope="col"><span className="visually-hidden">Chép</span></th></tr></thead>
+      <tbody>{rows.map((r) => {
+        const q = `${r.key} ${r.note}`;
+        return (
+          <tr key={r.key} data-q={q} hidden={!words.every((w) => fold(q).includes(w))}>
+            <td><code>{r.tag}</code></td><td>{r.note}</td><td className="is-num">{r.value}</td><td><CopyBtn k={r.key} /></td>
+          </tr>
+        );
+      })}</tbody>
+    </table></div>
+  );
+}
+
+export default function BangSoLieu({ loaderData: d }: Route.ComponentProps) {
+  const [car, setCar] = useState(d.cars[0]?.slug || '');
+  const [q, setQ] = useState('');
+  const words = fold(q).split(/\s+/).filter(Boolean);
+  // Số mọi xe gửi gọn 1 khối JSON; chỉ dựng bảng xe đang chọn
+  const data = useMemo(() => JSON.parse(d.carJson) as Cars, [d.carJson]);
+  const carRows: Row[] = car === d.cars[0]?.slug ? d.firstRows : data.keys.map((k, i) => {
+    const key = `${car}.${k}`;
+    return { key, tag: `{{${key}}}`, note: data.notes[i], value: String(data.values[car]?.[i] ?? '') };
+  });
+  return (
+    <div className="container sl-page">
+      <h1 className="sl-page__h">Bảng ô số liệu cho bài viết</h1>
+      <p className="sl-page__lead">Gõ ô vào bài, ví dụ <code>{d.example}</code>, web tự điền số mới nhất mỗi lần đăng. Bấm "Chép" để lấy ô. Có {d.count} ô.</p>
+      <p className="sl-page__ai"><a className="btn btn--secondary" href="/huong-dan-ai.md" download>Tải file hướng dẫn cho AI</a> <span>Gửi file này cho AI kèm chủ đề, AI sẽ viết bài đúng khuôn và dùng ô số.</span></p>
+      <label className="field sl-page__q"><span className="field__label">Tìm ô</span>
+        <span className="field__control"><input className="field__input" id="sl-q" type="search" placeholder="Ví dụ: xăng, trả góp, vision" autoComplete="off" value={q} onChange={(e) => setQ(e.target.value)} /></span></label>
+
+      <section className="sl-sec" aria-labelledby="sl-xe">
+        <h2 id="sl-xe">Theo mẫu xe</h2>
+        <div className="field sl-page__car"><label className="field__label" htmlFor="sl-car">Chọn xe</label>
+          <select className="select" id="sl-car" value={car} onChange={(e) => setCar(e.target.value)}>
+            {d.cars.map((c) => <option key={c.slug} value={c.slug}>{c.name}</option>)}
+          </select></div>
+        <Table rows={carRows} words={words} />
+      </section>
+
+      {d.groups.map((g) => (
+        <section className="sl-sec" key={g.name}>
+          <h2>{g.name}</h2>
+          <Table rows={g.rows} words={words} />
+        </section>
+      ))}
+    </div>
+  );
+}
