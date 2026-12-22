@@ -8,14 +8,14 @@ category: kien-thuc
 tool: /chi-phi-nuoi-xe
 cars: [vision, wave-alpha-110, air-blade-160]
 anh:
-  - tim: "mechanic repairing scooter vietnam"
-    alt: "Thợ kiểm tra ắc quy xe máy"
-  - tim: "motorbike repair shop vietnam street"
-    alt: "Thợ sửa xe máy ở tiệm ven đường"
-  - tim: "scooter dashboard key ignition vietnam"
-    alt: "Bảng đồng hồ xe máy"
-  - tim: "parked motorbikes alley vietnam"
-    alt: "Xe máy để lâu trong hẻm"
+  - pexels: "12741644"
+    alt: "Thợ kiểm tra xe tay ga trên bàn nâng trong xưởng"
+  - pexels: "37773385"
+    alt: "Cụm nút đề và công tắc trên tay lái xe máy"
+  - pexels: "12164172"
+    alt: "Chìa khóa cắm trên ổ khóa điện xe tay ga"
+  - pixabay: "5927265"
+    alt: "Xe tay ga dựng một chỗ bên đường quê"
 summary: "Sáng lạnh bấm đề chỉ nghe tạch tạch, và bạn không biết nên sạc, thay bình hay gọi thợ. Hỏi ắc quy xe máy bao lâu thay thì mỗi nơi nói một kiểu, có nơi còn hứa con số khó tin. Xem ngay cách tự kiểm tra trước khi móc ví, bảng giá đúng mã bình và thói quen khiến bình chết sớm."
 faq:
   - q: "Ắc quy xe máy hết điện có sạc lại được không?"
@@ -48,7 +48,7 @@ Yamaha liệt kê các dấu hiệu dưới đây. Càng nhiều dấu hiệu xu
 5. **Đèn báo lỗi động cơ nhấp nháy** khi bấm đề.
 6. **Vỏ bình phồng, có mùi khét.** Đây là dấu hiệu nặng nhất: ngừng dùng và thay luôn, đừng cố sạc lại.
 
-![Thợ sửa xe máy ở tiệm ven đường](anh-2)
+![Cụm nút đề và công tắc trên tay lái xe máy](anh-2)
 
 Đừng vội kết luận bình hỏng chỉ vì xe không đề được. Khi mô tơ đề không chạy, sách Honda yêu cầu xem lần lượt: thao tác khởi động đã đúng chưa, **cầu chì** có đứt không, **đầu cực bình** có lỏng hay mòn không, rồi mới tới bản thân bình điện. Đầu cực lỏng chỉ cần siết lại, không phải mua bình mới.
 
@@ -67,8 +67,6 @@ VietNamNet ngày 21/12/2026 dẫn chuyên trang Bennetts BikeSocial: bình 12V l
 | Bình mới thay mà vẫn nhanh cạn | Bộ sạc của xe hoặc đồ điện lắp thêm | Kiểm tra hệ thống sạc, tháo đồ độ điện |
 
 Hai dòng cuối là chỗ nhiều người mất tiền oan: **thay bình mới không chữa được xe bị rò điện hay hỏng bộ sạc**. Nguyên nhân còn đó thì bình mới cũng sẽ cạn như bình cũ.
-
-![Bảng đồng hồ xe máy](anh-3)
 
 ## Thay ắc quy xe máy bao nhiêu tiền?
 
@@ -97,6 +95,8 @@ Thủ phạm thường là thói quen, không phải chất lượng bình:
 - **Quên tắt khóa điện.** Honda ghi rõ để khóa ở vị trí On khi máy đã dừng sẽ làm hao điện bình.
 - **Lắp thêm đồ điện.** Đèn trợ sáng, còi to, sạc điện thoại lấy thêm điện từ bình; Yamaha khuyên không lắp thiết bị không cần thiết.
 
+![Chìa khóa cắm trên ổ khóa điện xe tay ga](anh-3)
+
 Điều nhiều người làm sai là lâu lâu dắt xe ra **nổ máy tại chỗ vài phút rồi tắt** để "nuôi bình". VietNamNet gọi đây là sai lầm phổ biến: lượng điện nạp vào khi chạy không tải ngắn có thể không bù nổi lượng điện vừa dùng để đề. Muốn nuôi bình thì chạy một chuyến đủ dài.
 
 ## Để xe lâu ngày dịp Tết, giữ bình thế nào?
@@ -108,7 +108,7 @@ Về quê ăn Tết và gửi xe lại thành phố là lúc bình dễ cạn nh
 
 Yamaha cũng khuyên tháo bình và nạp đầy nếu không dùng xe trên 1 tháng. Xe có khóa thông minh hoặc báo chống trộm cần nguồn điện liên tục, nên đọc sách hướng dẫn hoặc hỏi thợ trước khi ngắt cực.
 
-![Xe máy để lâu trong hẻm](anh-4)
+![Xe tay ga dựng một chỗ bên đường quê](anh-4)
 
 Khi quay lại, đừng bấm đề liên tục nếu máy không nổ. Hãy thử lần lượt: vặn khóa xem đèn có sáng rõ không, kiểm tra đầu cực, rồi mới sạc hoặc gọi thợ. Xe từng ngâm nước thì xử lý theo hướng khác, xem [xe máy bị ngập nước có nên nổ máy không](/blog/xe-may-bi-ngap-nuoc-co-nen-no-may-khong).
 
