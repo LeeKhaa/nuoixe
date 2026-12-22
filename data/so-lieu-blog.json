@@ -2726,6 +2726,84 @@
           "quote": "Hiện tại mức học phí phổ biến cho bằng B1, B2 của các trung tâm đào tạo lái xe là khoảng từ 18-20 triệu đồng."
         }
       ]
+    },
+    {
+      "key": "phat-xm-den-do-tu",
+      "value": 4,
+      "unit": "triệu đồng",
+      "note": "Mức phạt thấp nhất khi xe máy không chấp hành đèn tín hiệu (vượt đèn đỏ), NĐ 168/2024/NĐ-CP, An ninh Thủ đô 15/12/2026",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://anninhthudo.vn/nghien-cuu-sua-doi-quy-dinh-giam-nhe-muc-phat-vi-pham-giao-thong-do-vo-y-hoac-it-nghiem-trong-post679437.antd",
+          "quote": "người đi xe máy bị phạt 4-6 triệu đồng, đồng thời bị trừ 4 điểm giấy phép lái xe"
+        }
+      ]
+    },
+    {
+      "key": "phat-xm-den-do-den",
+      "value": 6,
+      "unit": "triệu đồng",
+      "note": "Mức phạt cao nhất khi xe máy không chấp hành đèn tín hiệu (vượt đèn đỏ), NĐ 168/2024/NĐ-CP, An ninh Thủ đô 15/12/2026",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://anninhthudo.vn/nghien-cuu-sua-doi-quy-dinh-giam-nhe-muc-phat-vi-pham-giao-thong-do-vo-y-hoac-it-nghiem-trong-post679437.antd",
+          "quote": "người đi xe máy bị phạt 4-6 triệu đồng, đồng thời bị trừ 4 điểm giấy phép lái xe"
+        }
+      ]
+    },
+    {
+      "key": "phat-xm-vach-tu",
+      "value": 200000,
+      "unit": "đ",
+      "note": "Mức phạt thấp nhất khi xe máy không chấp hành vạch kẻ đường (dừng đèn đỏ quá vạch), Tiền Phong 02/11/2026",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://tienphong.vn/dung-den-do-nhung-vuot-qua-vach-bi-phat-bao-nhieu-tien-post1890637.tpo",
+          "quote": "với người điều khiển xe máy là 200.000-400.000 đồng"
+        }
+      ]
+    },
+    {
+      "key": "phat-xm-vach-den",
+      "value": 400000,
+      "unit": "đ",
+      "note": "Mức phạt cao nhất khi xe máy không chấp hành vạch kẻ đường (dừng đèn đỏ quá vạch), Tiền Phong 02/11/2026",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://tienphong.vn/dung-den-do-nhung-vuot-qua-vach-bi-phat-bao-nhieu-tien-post1890637.tpo",
+          "quote": "với người điều khiển xe máy là 200.000-400.000 đồng"
+        }
+      ]
+    },
+    {
+      "key": "vi-pham-gt-11-thang-2026",
+      "value": 4714925,
+      "unit": "trường hợp",
+      "note": "Số vi phạm trật tự an toàn giao thông bị xử lý trong 11 tháng năm 2026, Cục CSGT, Tiền Phong 19/11/2026",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://tienphong.vn/hon-47-trieu-truong-hop-vi-pham-giao-thong-trong-11-thang-nam-2026-post1895744.tpo",
+          "quote": "lực lượng chức năng đã phát hiện, xử lý 4.714.925 trường hợp vi phạm"
+        }
+      ]
+    },
+    {
+      "key": "vi-pham-gt-11-thang-tang",
+      "value": 1581564,
+      "unit": "trường hợp",
+      "note": "Số vi phạm bị xử lý tăng so với cùng kỳ 2025, Cục CSGT, Tiền Phong 19/11/2026",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://tienphong.vn/hon-47-trieu-truong-hop-vi-pham-giao-thong-trong-11-thang-nam-2026-post1895744.tpo",
+          "quote": "số trường hợp vi phạm bị xử lý tăng 1.581.564 trường hợp"
+        }
+      ]
     }
   ]
 }
