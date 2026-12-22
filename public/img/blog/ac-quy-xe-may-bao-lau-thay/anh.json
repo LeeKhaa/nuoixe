@@ -1,0 +1,142 @@
+{
+  "hash": "e49b2d266f36",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:mechanic repairing scooter vietnam:1:",
+      "nguon": "pexels",
+      "query": "mechanic repairing scooter vietnam",
+      "chon": 1,
+      "chosen": "pexels:41067372",
+      "ungVien": [
+        "pexels:41067372",
+        "pexels:12741656",
+        "pexels:18715304",
+        "pexels:18652019",
+        "pexels:12741644",
+        "pexels:9919451",
+        "pexels:39015948",
+        "pexels:30946533",
+        "pixabay:6789287",
+        "pixabay:8104131",
+        "pixabay:6753797",
+        "pixabay:5927265"
+      ],
+      "moTa": "Candid street scene of a mechanic working on a motorcycle in Vietnam city street.",
+      "credit": "Ảnh: ORKUN SATICI · Pexels",
+      "artist": "ORKUN SATICI",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/motorcycle-repairs-on-vietnamese-street-41067372/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:motorbike repair shop vietnam street:1:",
+      "nguon": "pexels",
+      "query": "motorbike repair shop vietnam street",
+      "chon": 1,
+      "chosen": "pexels:41067372",
+      "ungVien": [
+        "pexels:41067372",
+        "pexels:12741656",
+        "pexels:37113632",
+        "pexels:34154740",
+        "pexels:37145330",
+        "pexels:19712906",
+        "pexels:34291299",
+        "pexels:34480899",
+        "pixabay:8104131",
+        "pixabay:5843476",
+        "pixabay:7379683",
+        "pixabay:4176310"
+      ],
+      "moTa": "Candid street scene of a mechanic working on a motorcycle in Vietnam city street.",
+      "credit": "Ảnh: ORKUN SATICI · Pexels",
+      "artist": "ORKUN SATICI",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/motorcycle-repairs-on-vietnamese-street-41067372/"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:scooter dashboard key ignition vietnam:1:",
+      "nguon": "pexels",
+      "query": "scooter dashboard key ignition vietnam",
+      "chon": 1,
+      "chosen": "pexels:12164172",
+      "ungVien": [
+        "pexels:12164172",
+        "pexels:37773430",
+        "pexels:37773385",
+        "pexels:37811508",
+        "pexels:2044869",
+        "pexels:16803656",
+        "pexels:12737467",
+        "pexels:14014350",
+        "pixabay:8104131",
+        "pixabay:6753797",
+        "pixabay:5927265",
+        "pixabay:6950344"
+      ],
+      "moTa": "Scooter dashboard with caution and freedom stickers in Vietnam street scene.",
+      "credit": "Ảnh: Anh Lưu · Pexels",
+      "artist": "Anh Lưu",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/stickers-and-key-on-scooter-12164172/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:parked motorbikes alley vietnam:1:",
+      "nguon": "pexels",
+      "query": "parked motorbikes alley vietnam",
+      "chon": 1,
+      "chosen": "pexels:28902773",
+      "ungVien": [
+        "pexels:28902773",
+        "pexels:14776498",
+        "pexels:1654328",
+        "pexels:20033276",
+        "pexels:5819718",
+        "pexels:15983054",
+        "pexels:27631867",
+        "pexels:32381153",
+        "pixabay:5843476",
+        "pixabay:4176310",
+        "pixabay:7379683",
+        "pixabay:8104131"
+      ],
+      "moTa": "A group of adults relaxing near parked scooters in an urban alleyway.",
+      "credit": "Ảnh: Lucas Tran · Pexels",
+      "artist": "Lucas Tran",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/people-relaxing-near-parked-scooters-in-alleyway-28902773/"
+    }
+  ]
+}
