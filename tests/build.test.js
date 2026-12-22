@@ -960,3 +960,8 @@ test('nhận diện thương hiệu: WebSite/Organization có alternateName, Gi�
   // Câu hỏi trong dữ liệu có cấu trúc phải hiện trên trang
   for (const q of faq) assert.ok(html.includes(`<h3>${q.name}</h3>`), q.name);
 });
+
+test('tìm xe và so sánh 2 xe dẫn qua lại', () => {
+  assert.match(read('/tim-xe/index.html'), /class="tk-next"><a [^>]*href="\/so-sanh-xe\?a=[a-z0-9-]+&amp;b=[a-z0-9-]+"/);
+  assert.match(read('/so-sanh-xe/index.html'), /href="\/tim-xe">Tìm xe theo ngân sách/);
+});

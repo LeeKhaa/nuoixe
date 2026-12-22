@@ -687,6 +687,7 @@ body.has-result-bar .chat-launcher { bottom: calc(76px + var(--space-3)); }
 .tk-sum b { display: block; font-size: 17px; font-variant-numeric: tabular-nums; }
 .tk-sum span { font-size: 13px; color: var(--muted); }
 .tk-empty { margin: 0; padding: 18px; color: var(--muted); }
+.tk-next { margin: 0; padding: var(--space-3) 18px; border-top: 1px solid var(--line); }
 .tk-empty[hidden] { display: none; }
 .tk-verdict { padding: 18px; display: flex; gap: 14px; align-items: flex-start; }
 .tk-ic { flex: none; width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: var(--primary-soft); color: var(--on-primary-soft); }

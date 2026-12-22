@@ -77,6 +77,7 @@ export default function SoSanh({ loaderData: d }: Route.ComponentProps) {
   return (
     <div className="container tool-page">
       <h1 className="pg-h1">So sánh 2 xe máy</h1>
+      <p className="t-small muted">Chưa biết chọn xe nào? <a href="/tim-xe">Tìm xe theo ngân sách và quãng đường</a> rồi so 2 xe đứng đầu.</p>
 
       <form id="sosanh" className="ss-form" noValidate onSubmit={(e) => e.preventDefault()}>
         <Select id="a" label="Xe thứ nhất" groups={d.carsA} value={f.a} onChange={(a) => set({ a })} />

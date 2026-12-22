@@ -49,6 +49,7 @@ export default function TimXe({ loaderData: d }: Route.ComponentProps) {
         <section className="tk-card" id="ket-qua" aria-labelledby="tx-title">
           <div className="tk-card__h"><h2 id="tx-title" aria-live="polite"><span data-r="count">{list.length}</span> xe hợp nhất</h2><span className="t-small muted">xếp theo tổng chi phí {d.years} năm</span></div>
           <ol className="tk-cars" data-r="list">{list.map((c, i) => <li className={`tk-car${i ? '' : ' is-top'}`} key={c.slug}><span className="tk-rank">{i + 1}</span><span className="tk-car__main"><a href={`/xe/${c.slug}`}>{c.name}</a>{c.method === 'udc' && <span className="badge badge--neutral">đo cách mới</span>}<span className="tk-car__meta">Lăn bánh {formatTr(c.rollon)} tr · xăng {formatVND(Math.round(c.fuelMonth / 1000) * 1000)}/tháng · {formatSo(c.l100, 2)} L/100 km</span></span><span className="tk-sum"><b>{formatTr(c.total)} tr</b><span>{YEARS} năm</span></span></li>)}</ol>
+          {list.length >= 2 && <p className="tk-next"><a className="btn btn--secondary btn--sm" href={`/so-sanh-xe?a=${list[0].slug}&b=${list[1].slug}`}>So sánh {list[0].name} và {list[1].name} →</a></p>}
           <p className="tk-empty" data-r="empty" hidden={list.length > 0}>Chưa có xe nào trong khoảng giá và loại xe này. Thử nới ngân sách hoặc chọn “Tất cả”.</p>
           <details className="tk-note">
             <summary>Cách xếp · Nguồn</summary>
