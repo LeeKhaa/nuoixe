@@ -7,7 +7,6 @@ import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { build } from '../scripts/build.js';
 import { routes } from '../app/routes.js';
-import { render } from '../app/core/render.js';
 import { ron95 } from '../app/models/xang.model.js';
 import { fuelMonthly } from '../app/models/chiphi.model.js';
 import { formatSo, formatVND } from '../app/models/so.js';
@@ -17,8 +16,12 @@ const PRICE = ron95().price;
 const re = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const fuelVnd = (km, l100) => formatSo(Math.round(fuelMonthly({ kmPerDay: km, daysPerMonth: 26, l100, fuelPrice: PRICE }).cost));
 
-const pages = await build();
-const read = (p) => fs.readFileSync(new URL(`../dist${p}`, import.meta.url), 'utf8');
+// Dựng đủ như Cloudflare (bản cũ + React gộp vào dist)
+const pages = await build({ react: true });
+// HTML do React dựng: bỏ <!-- --> React chèn giữa các đoạn chữ, thẻ tự đóng "/>" viết lại như HTML thường,
+// charSet → charset, &#x27; → ' để test đọc được như bản Mustache cũ
+const tidy = (s) => s.replace(/<!-- -->/g, '').replace(/\s*\/>/g, '>').replace(/&#x27;/g, "'").replace(/ (hidden|data-[a-z-]+)=""/g, ' $1');
+const read = (p) => { const s = fs.readFileSync(new URL(`../dist${p}`, import.meta.url), 'utf8'); return p.endsWith('.html') ? tidy(s) : s; };
 
 test('mỗi route có đường dẫn riêng, bắt đầu bằng /', () => {
   const paths = routes.map((r) => r.path);
@@ -28,7 +31,7 @@ test('mỗi route có đường dẫn riêng, bắt đầu bằng /', () => {
 
 test('build ra trang chủ, 404 và file tĩnh', () => {
   assert.deepEqual(pages, routes.filter((r) => !r.draft && !r.nositemap && !r.noindex).map((r) => r.path));
-  for (const f of ['/index.html', '/404.html', '/css/tokens.css', '/css/components.css', '/css/main.css', '/js/nuoixe.js', '/favicon.svg', '/_headers', '/robots.txt']) {
+  for (const f of ['/index.html', '/404.html', '/css/tokens.css', '/css/components.css', '/css/main.css', '/js/chat.js', '/favicon.svg', '/_headers', '/robots.txt']) {
     assert.ok(fs.existsSync(new URL(`../dist${f}`, import.meta.url)), `thiếu ${f}`);
   }
 });
@@ -91,14 +94,19 @@ test('trang 404 không cho Google index', () => {
 
 test('không còn sót thẻ {{ }} chưa thay trong HTML', () => {
   // Bỏ JSON-LD: JSON lồng nhau có "}}" hợp lệ
-  const html = (p) => read(p).replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g, '');
+  // Bỏ mọi <script> (JSON-LD, dữ liệu React: JSON lồng nhau có "}}" hợp lệ)
+  const html = (p) => read(p).replace(/<script[^>]*>[\s\S]*?<\/script>/g, '');
   for (const p of ['/index.html', '/404.html']) assert.doesNotMatch(html(p), /\{\{|\}\}/, p);
 });
 
-test('view tự thoát ký tự HTML trong dữ liệu (chống chèn mã)', () => {
-  const html = render('pages/404', { pageTitle: '<script>x</script>', site: { lang: 'vi', name: 'A' } });
-  assert.doesNotMatch(html, /<script>x<\/script>/);
-  assert.match(html, /&lt;script&gt;/);
+test('trang câu có giải thích và câu liên quan; ôn câu sai, lệ phí thi hiện đúng', () => {
+  for (const base of ['/thi-bang-lai-xe-may', '/thi-bang-lai-o-to']) {
+    const html = read(`${base}/cau-303/index.html`);
+    assert.match(html, /Vì sao đáp án 2 đúng\?/, base);
+    assert.match(html, /Câu hỏi liên quan/, base);
+    assert.match(read(`${base}/on-tap/index.html`), /data-v="sai" aria-pressed="true"/, base);
+  }
+  assert.match(read('/le-phi-thi-bang-lai/index.html'), /Thông tư 154\/2025\/TT-BTC/);
 });
 
 test('tokens.css sinh từ design/tokens.json, có theme sáng và tối', () => {
@@ -131,15 +139,11 @@ test('trang chi phí: thông số chung, chọn tới 4 xe, bảng so tính sẵ
   for (const id of ['km', 'days', 'weekend', 'price', 'parking', 'wash', 'oilCost', 'oilKm', 'service', 'insurance', 'l100', 'cp-add', 'cp-pick', 'cp-q', 'cp-table']) assert.match(html, new RegExp(`id="${id}"`), id);
   assert.equal((html.match(/class="cp-car"/g) || []).length, 1, 'mặc định 1 xe');
   // Hàng xăng và hàng tổng của bảng mặc định (Air Blade 160, 30 km/ngày) đã tính sẵn lúc build
-  assert.match(html, new RegExp(`cp-row--xang"><th scope="row">Xăng</th><td class="is-num"><span class="cp-v">${re(fuelVnd(30, 2.23))}\u00a0đ<`), 'tiền xăng mặc định');
-  assert.match(html, /cp-row--total cp-total"><th scope="row">Tổng mỗi tháng<\/th>/);
+  assert.match(html, new RegExp(`cp-row--xang"[^>]*><th scope="row">Xăng</th><td class="is-num"><span class="cp-v">${re(fuelVnd(30, 2.23))}\u00a0đ<`), 'tiền xăng mặc định');
+  assert.match(html, /cp-row--total cp-total"[^>]*><th scope="row">Tổng mỗi tháng<\/th>/);
   assert.doesNotMatch(html, /cp-row--diff/, '1 xe thì không có hàng chênh lệch');
   assert.match(html, /tối đa 4 xe · đã chọn 1/);
   for (const k of ['Honda', 'Yamaha']) assert.match(html, new RegExp(`data-brand="${k}">${k}</button>`), k);
-  const json = JSON.parse(html.match(/<script type="application\/json" id="chiphi-data">(.*?)<\/script>/s)[1]);
-  assert.equal(json.cars['air-blade-160'].l100, 2.23);
-  assert.equal(json.cars['air-blade-160'].brand, 'Honda');
-  assert.equal(json.cars['winner-150'], undefined, 'xe chưa có mức ăn xăng không có trong danh sách');
   assert.ok(html.includes(`<link rel="canonical" href="${site.url}/chi-phi-nuoi-xe">`));
 });
 
@@ -151,12 +155,10 @@ test('mọi ô nhập có nhãn, chỗ báo lỗi và gợi ý', () => {
   }
 });
 
-test('model cho trình duyệt được chép sang dist/js/models, script trang tồn tại', () => {
-  for (const f of ['so.js', 'chiphi.model.js', 'chiphi.fields.js', 'chiphi.table.js', 'tragop.model.js', 'tragop.fields.js']) {
-    const strip = (s) => s.replace(/\?v=[0-9a-f]{10}/g, ''); // bỏ mã phiên bản gắn lúc build
-    assert.equal(strip(read(`/js/models/${f}`)), fs.readFileSync(new URL(`../app/models/${f}`, import.meta.url), 'utf8'), f);
-  }
-  for (const js of ['chi-phi.js', 'tra-gop.js']) assert.ok(fs.existsSync(new URL(`../dist/js/${js}`, import.meta.url)), js);
+test('model cho trình duyệt: chỉ blog.rules.js (chat.js, trình soạn bài /admin); công cụ chạy trong bản React', () => {
+  const strip = (s) => s.replace(/\?v=[0-9a-f]{10}/g, '');
+  assert.equal(strip(read('/js/models/blog.rules.js')), fs.readFileSync(new URL('../app/models/blog.rules.js', import.meta.url), 'utf8'));
+  for (const js of ['chi-phi.js', 'tra-gop.js', 'nuoixe.js']) assert.ok(!fs.existsSync(new URL(`../dist/js/${js}`, import.meta.url)), `${js} đã bỏ`);
 });
 
 test('link nội bộ không gãy', () => {
@@ -184,10 +186,6 @@ test('trang trả góp: bảng nhập các gói (mỗi gói 1 cột), bảng so 
   assert.match(html, /Bảo hiểm khoản vay 1\.998\.150/);
   assert.match(html, /Hợp đồng thật có thể khác/);
   assert.match(html, /data-schedule="1"/);
-  const json = JSON.parse(html.match(/<script type="application\/json" id="tragop-data">(.*?)<\/script>/s)[1]);
-  assert.equal(json.prices['air-blade-160.0'], 57090000);
-  assert.equal(json.prices['winner-150.0'], undefined, 'xe ngừng bán không có giá tham khảo');
-  assert.equal(json.defaults.plans.length, 2);
 });
 
 test('menu và trang chủ dẫn tới trang trả góp', () => {
@@ -236,7 +234,7 @@ test('danh sách /xe: đủ xe, link tới từng trang; trang chủ và menu d�
   assert.match(read('/tra-gop-xe-may/index.html'), /class="site-nav__item" href="\/xe"/);
   assert.ok(!html.includes('Tiền xăng/tháng'), 'bỏ cột tiền xăng');
   assert.match(html, /Giá niêm yết hãng \(tr\)/);
-  for (const b of new Set(xe.withPage().map((m) => m.brand))) assert.match(html, new RegExp(`data-brand="${b}">${b} · <span data-n>\\d+</span>`), b);
+  for (const b of new Set(xe.withPage().map((m) => m.brand))) assert.match(html, new RegExp(`>${b} · <span[^>]*>\\d+</span>`), b);
   assert.match(html, /aria-label="Lọc theo loại xe và hãng"/);
 });
 
@@ -352,7 +350,6 @@ test('trang /blog kiểu báo: tab theo cụm chủ đề, khối nổi bật, x
   const { PER_PAGE } = await import('../app/controllers/blog.controller.js');
   assert.equal((html.match(/<article class="bn-item"/g) || []).length, Math.min(posts.length, PER_PAGE));
   assert.doesNotMatch(html, /phút đọc|\?muc=/);
-  assert.match(html, /src="\/js\/blog\.js/);
   // Bài mới cập nhật nhất nằm đầu danh sách
   const dates = [...html.matchAll(/<article class="bn-item" data-muc="[^"]*" data-find="[^"]*" data-date="([^"]+)"/g)].map((m) => m[1]);
   assert.deepEqual(dates, [...dates].sort().reverse());
@@ -366,9 +363,8 @@ test('trang /blog kiểu báo: tab theo cụm chủ đề, khối nổi bật, x
   assert.match(post, /class="bn-cta" href="\/tra-gop-xe-may"/);
   assert.match(post, /href="\/xe\/air-blade-160"/);
   assert.match(post, /Xem thêm/);
-  assert.match(post, /data-copy="https:/);
+  assert.match(post, />Sao chép link</);
   assert.doesNotMatch(post, /phút đọc/);
-  assert.ok(fs.existsSync(new URL('../dist/js/blog.js', import.meta.url)));
 });
 
 test('bài blog: chỉ cần tiêu đề, ngày, chuyên mục, mô tả (hai cái sau build tự lấy nếu thiếu)', async () => {
@@ -385,7 +381,8 @@ test('mọi link CSS/JS có mã phiên bản ?v= (vì CSS/JS được cache 1 n�
     const refs = [...fs.readFileSync(f, 'utf8').matchAll(/(?:href|src)="(\/(?:css|js)\/[^"]+)"/g)].map((m) => m[1]);
     for (const r of refs) assert.match(r, /\?v=[0-9a-f]{10}$/, `${f}: ${r}`);
   }
-  for (const f of files.filter((f) => f.endsWith('.js'))) {
+  // /assets của Vite: tên tệp đã có mã băm, không gắn ?v
+  for (const f of files.filter((f) => f.endsWith('.js') && !f.includes('/assets/'))) {
     const refs = [...fs.readFileSync(f, 'utf8').matchAll(/(?:from|import)\s*\(?\s*['"](\.{1,2}\/[^'"]+)['"]/g)].map((m) => m[1]);
     for (const r of refs) assert.match(r, /\.js\?v=[0-9a-f]{10}$/, `${f}: ${r}`);
   }
@@ -403,7 +400,6 @@ test('trang /so-sanh-xe: có kết quả dựng sẵn, nút So sánh trên trang
   assert.match(html, /honda\.com\.vn\/xe-may\/san-pham\/air-blade-160125/);
   assert.match(read('/index.html'), /href="\/so-sanh-xe"/);
   assert.match(read('/xe/air-blade-160/index.html'), /href="\/so-sanh-xe\?a=air-blade-160&amp;b=/);
-  assert.ok(fs.existsSync(new URL('../dist/js/models/sosanh.model.js', import.meta.url)));
 });
 
 test('3 trang công cụ có kết quả dựng sẵn, nguồn; trang chủ và trang xe dẫn tới', () => {
@@ -419,7 +415,6 @@ test('3 trang công cụ có kết quả dựng sẵn, nguồn; trang chủ và 
   const home = read('/index.html');
   for (const h of ['/gia-lan-banh', '/tim-xe', '/kiem-dinh-khi-thai']) assert.match(home, new RegExp(`href="${h}"`));
   assert.match(read('/xe/vision/index.html'), /href="\/gia-lan-banh\/vision"/);
-  for (const m of ['timxe.model.js', 'khithai.model.js']) assert.ok(fs.existsSync(new URL(`../dist/js/models/${m}`, import.meta.url)));
 });
 
 test('trang giá xăng, xe điện, phí sang tên: kết quả dựng sẵn, có nguồn; trang chủ dẫn tới', async () => {
@@ -440,7 +435,6 @@ test('trang giá xăng, xe điện, phí sang tên: kết quả dựng sẵn, c�
   assert.match(st, /Thông tư 155\/2025\/TT-BTC/);
   const home = read('/index.html');
   for (const h of ['/gia-xang', '/xe-dien-hay-xe-xang', '/phi-sang-ten-xe']) assert.match(home, new RegExp(`href="${h}"`));
-  for (const m of ['dien.model.js', 'sangten.model.js', 'mucphat.model.js']) assert.ok(fs.existsSync(new URL(`../dist/js/models/${m}`, import.meta.url)));
   const mp = read('/muc-phat-xe-may/index.html');
   assert.equal((mp.match(/<tr data-i>/g) || []).length, 36);
   assert.match(mp, /Vượt đèn đỏ[\s\S]*?4–6 triệu[\s\S]*?−4 điểm/);
@@ -532,12 +526,10 @@ test('thi bằng lái: tổng quan, thi thử, 6 chương, 250 trang câu; đáp
   const img = D.questions.find((q) => q.img);
   assert.ok(fs.existsSync(new URL(`../dist/img/thi-bang-lai/c${img.id}.webp`, import.meta.url)));
   const thi = read('/thi-bang-lai-xe-may/thi-thu/index.html');
-  assert.match(thi, /id="gx-data"/);
-  assert.ok(fs.existsSync(new URL('../dist/js/models/gplx.model.js', import.meta.url)));
-  for (const f of ['gplx-thi.js', 'gplx-hoc.js', 'gplx-hub.js', 'gplx-bo.js', 'gplx-store.js']) assert.ok(fs.existsSync(new URL(`../dist/js/${f}`, import.meta.url)), f);
+  assert.match(thi, /class="gx-intro"/);
 });
 
-test('thi bằng lái ô tô hạng B: 600 trang câu, 7 chương, quy tắc 30 câu/20 phút/đạt 27, nút chuyển xe máy – ô tô', () => {
+test('thi bằng lái ô tô hạng B: 600 trang câu, 7 chương, quy tắc 30 câu/20 phút/đạt 27, nút chuyển xe máy – ô tô', async () => {
   const D = JSON.parse(fs.readFileSync(new URL('../data/thi-bang-lai-b.json', import.meta.url), 'utf8'));
   assert.equal(D.questions.length, 600);
   for (const q of D.questions) assert.ok(fs.existsSync(new URL(`../dist/thi-bang-lai-o-to/cau-${q.id}/index.html`, import.meta.url)), `cau-${q.id}`);
@@ -553,7 +545,7 @@ test('thi bằng lái ô tô hạng B: 600 trang câu, 7 chương, quy tắc 30 
   assert.match(hub, /Từ 01\/03\/2027: đề 50 câu, 33 phút, đúng từ 45\/50 câu/);
   assert.match(hub, /data-gx-store="motomath:gplx-b"/);
   assert.match(hub, /href="\/thi-bang-lai-o-to\/thi-thu\?hang=B"/);
-  assert.match(hub, /<form class="gh-find" action="\/thi-bang-lai-o-to\/600-cau"/);
+  assert.match(hub, /<form class="gh-find"[^>]* action="\/thi-bang-lai-o-to\/600-cau"/);
   assert.doesNotMatch(hub, /Đề thi lý thuyết các hạng bằng/);
   for (const h of ['A1', 'B1', 'C1', 'DE']) assert.match(hub, new RegExp(`class="gh-hangs">.*>${h}</a>`, 's'));
   // Menu: vẫn sáng mục "Thi bằng lái"
@@ -579,7 +571,9 @@ test('thi bằng lái ô tô hạng B: 600 trang câu, 7 chương, quy tắc 30 
   assert.match(c, /href="\/thi-bang-lai-o-to\/cau-265"/);
   assert.match(c, /href="\/thi-bang-lai-o-to\/thi-thu"/);
   const thi = read('/thi-bang-lai-o-to/thi-thu/index.html');
-  const data = JSON.parse(thi.match(/id="gx-data">(.*?)<\/script>/s)[1]);
+  assert.match(thi, /class="gx-intro"/);
+  // Dữ liệu màn thi thử (bản React nhận qua loader): lấy thẳng từ controller
+  const data = JSON.parse((await routes.find((r) => r.path === '/thi-bang-lai-o-to/thi-thu').handler()).data.clientJson);
   assert.deepEqual(data.hangs, ['B', 'C1', 'C', 'D1', 'D2', 'D', 'BE', 'C1E', 'CE', 'D1E', 'D2E', 'DE']);
   assert.equal(data.base, '/thi-bang-lai-o-to');
   assert.equal(data.questions.length, 600);
@@ -606,8 +600,8 @@ test('trang ẩn /bang-so-lieu: đủ mọi ô số liệu, noindex, không vào
   const html = read('/bang-so-lieu/index.html');
   const { numbers } = await import('../app/models/blog.numbers.js');
   const n = numbers();
-  // Ô chung và xe đầu dựng sẵn; các xe khác nằm trong khối JSON (JS dựng bảng khi đổi xe), trang phải nhẹ
-  const car = JSON.parse(html.match(/<script type="application\/json" id="sl-car-data">([^<]*)<\/script>/)[1]);
+  // Ô chung và xe đầu dựng sẵn; số các xe khác nằm trong dữ liệu trang (carJson), dựng bảng khi đổi xe
+  const car = JSON.parse((await import('../app/controllers/blog.controller.js')).soLieu().data.carJson);
   for (const k of Object.keys(n)) {
     const [slug, ...rest] = k.split('.');
     const i = car.values[slug] ? car.keys.indexOf(rest.join('.')) : -1;
@@ -615,7 +609,8 @@ test('trang ẩn /bang-so-lieu: đủ mọi ô số liệu, noindex, không vào
     else assert.ok(html.includes(`data-copy="${k}"`), k);
   }
   // Mỗi số research mới (data/so-lieu-blog.json) thêm khoảng 0,7 KB và 2 dòng; trang ẩn, noindex, chỉ dùng khi viết bài
-  assert.ok(Buffer.byteLength(html) < 300_000, `trang nặng ${Buffer.byteLength(html)} byte`);
+  // Bản React gửi kèm dữ liệu trang để hydrate nên nặng gần gấp đôi HTML
+  assert.ok(Buffer.byteLength(html) < 600_000, `trang nặng ${Buffer.byteLength(html)} byte`);
   assert.ok((html.match(/<tr/g) || []).length < 900, 'trang ẩn quá nhiều dòng');
   assert.ok(html.includes('<meta name="robots" content="noindex">'));
   assert.doesNotMatch(fs.readFileSync(new URL('../dist/sitemap.xml', import.meta.url), 'utf8'), /bang-so-lieu/);
@@ -727,8 +722,8 @@ test('SEO kỹ thuật: title trang câu hỏi thi và giá lăn bánh ≤ 60 k�
 test('trang quản trị: noindex, không vào sitemap, robots chặn, có dữ liệu cho trình soạn bài', () => {
   const html = read('/admin/index.html');
   assert.match(html, /<meta name="robots" content="noindex, nofollow">/);
-  assert.match(html, /src="\/js\/admin\/app\.js\?v=/);
-  assert.match(html, /"marked": "\/js\/vendor\/marked\.js"/);
+  assert.match(html, /href="\/css\/admin\.css\?v=/);
+  assert.match(html, /"marked":"\/js\/vendor\/marked\.js"/);
   assert.ok(fs.existsSync(new URL('../dist/js/vendor/marked.js', import.meta.url)));
   assert.doesNotMatch(read('/sitemap.xml'), /\/admin/);
   assert.match(read('/robots.txt'), /^Disallow: \/admin$/m);
@@ -853,7 +848,9 @@ test('thi bằng lái khi mất mạng: sw.js liệt kê trang thi + CSS/JS/font
     assert.ok(fs.existsSync(local), `thiếu ${f}`);
   }
   // Mọi module JS trang thi thử import phải có trong danh sách (thiếu là mất mạng hỏng trang)
-  for (const js of ['/js/gplx-thi.js', '/js/thi-offline.js', '/js/models/gplx.model.js', '/js/gplx-store.js']) assert.ok(list.some((f) => f.startsWith(`${js}?v=`)), js);
+  // Bản React: mọi tệp /assets trang thi thử nạp (modulepreload) phải có trong danh sách
+  const thiHtml = fs.readFileSync('dist/thi-bang-lai-xe-may/thi-thu/index.html', 'utf8');
+  for (const [, a] of thiHtml.matchAll(/href="(\/assets\/[^"]+\.js)"/g)) assert.ok(list.includes(a), a);
   assert.match(read('/thi-bang-lai-xe-may/thi-thu/index.html'), /<link rel="manifest" href="\/thi-bang-lai.webmanifest">/);
   assert.match(read("/thi-bang-lai-xe-may/thi-thu/index.html"), /class="gx-off js-only" id="gx-off"/);
   assert.doesNotMatch(read('/xe/vision/index.html'), /rel="manifest"/);
@@ -862,7 +859,7 @@ test('thi bằng lái khi mất mạng: sw.js liệt kê trang thi + CSS/JS/font
   for (const i of man.icons) assert.ok(fs.existsSync(`dist${i.src}`), i.src);
   assert.match(fs.readFileSync('dist/_headers', 'utf8'), /\/sw\.js\n\s+Cache-Control: no-cache/);
   // Phạm vi service worker không vượt ra ngoài phần thi bằng lái
-  assert.match(read('/js/thi-offline.js'), /scope: '\/thi-bang-lai'/);
+  assert.match(fs.readFileSync(new URL('../web/app/lib/gplx-store.ts', import.meta.url), 'utf8'), /scope: '\/thi-bang-lai'/);
 });
 
 test('trang chọn hạng bằng /thi-bang-lai: 5 nhóm, 15 hạng, số liệu khớp quy định, link thi thử đúng hạng', async () => {
@@ -877,7 +874,7 @@ test('trang chọn hạng bằng /thi-bang-lai: 5 nhóm, 15 hạng, số liệu 
   for (const r of allHangs().flatMap((g) => g.rows)) {
     const i = html.indexOf(`<th scope="row" class="tb-h">${r.h}</th>`);
     const row = html.slice(i, html.indexOf('</tr>', i)).replace(/\s+/g, ' ');
-    assert.ok(row.includes(`<td class="is-num">${r.count}</td> <td class="is-num">${r.minutes} phút</td>`), `hạng ${r.h}: số câu, phút`);
+    assert.ok(row.includes(`<td class="is-num">${r.count}</td><td class="is-num">${r.minutes} phút</td>`), `hạng ${r.h}: số câu, phút`);
     assert.ok(row.includes(`<td class="is-num">${r.pass}/${r.count}</td>`), `hạng ${r.h}: điểm đạt`);
     assert.ok(row.includes(`href="${r.href}"`), `hạng ${r.h}: link thi thử`);
   }
@@ -919,7 +916,7 @@ test('điện thoại: CSS riêng chỉ nạp ở màn ≤ 899px, menu ☰ khóa
   const css = read('/css/mobile.css');
   assert.match(css, /\.site-nav\.is-open ?\{[^}]*position: fixed/);
   assert.match(css, /\.bl-search input[^{]*\{ ?font-size: 16px;? ?\}/);
-  const js = read('/js/nuoixe.js');
+  const js = fs.readFileSync(new URL('../web/app/hooks/useMobileMenu.ts', import.meta.url), 'utf8');
   assert.match(js, /el\.inert = open/, 'nền trang bị khóa khi mở menu');
   assert.match(js, /e\.key === 'Escape'/);
   // Ôn tập theo hạng: nút thi thử và xem bộ câu ngay dưới số liệu đề

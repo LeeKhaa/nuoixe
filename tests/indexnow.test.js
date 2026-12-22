@@ -18,11 +18,12 @@ function dist(pages) {
   return d;
 }
 
-test('IndexNow: chỉ báo trang mới, trang đổi nội dung và trang bị gỡ; bỏ qua mã ?v= của CSS/JS', () => {
-  const cu = dist({ '/': '<link href="/css/a.css?v=aaaaaaaaaa">A', '/x': 'X', '/go': 'G' });
-  const moi = dist({ '/': '<link href="/css/a.css?v=bbbbbbbbbb">A', '/x': 'X2', '/moi': 'M' });
+test('IndexNow: chỉ báo trang mới, trang đổi nội dung và trang bị gỡ; bỏ qua script, mã ?v=, tệp /assets', () => {
+  const page = (main, v) => `<title>T</title><link href="/css/a.css?v=${v}"><script src="/assets/x-${v}.js"></script><script>ctx(${v})</script><main>${main}</main>`;
+  const cu = dist({ '/': page('A', 'aaaaaaaaaa'), '/x': page('X', 'aaaaaaaaaa'), '/go': page('G', 'aaaaaaaaaa') });
+  const moi = dist({ '/': page('A', 'bbbbbbbbbb'), '/x': page('X2', 'bbbbbbbbbb'), '/moi': page('M', 'bbbbbbbbbb') });
   assert.deepEqual(changedUrls(cu, moi).sort(), [`${site.url}/go`, `${site.url}/moi`, `${site.url}/x`].sort());
-  assert.equal(normalize('a.js?v=0123456789"'), 'a.js"');
+  assert.equal(normalize('<main><a href="a.js?v=0123456789">x</a><!-- -->y</main>'), '\n\n<main><a href="a.js">x</a>y</main>');
   assert.equal(sitemapUrls(moi).length, 3);
 });
 

@@ -48,13 +48,12 @@ jobs:
           cache: npm
       - name: Build bản mới
         if: steps.moc.outputs.che_do != ''
-        # Chỉ cần sitemap (danh sách URL, ngày sửa): bỏ dựng bản React cho nhanh
-        run: npm ci --no-audit --no-fund && NO_REACT=1 npm run build
+        run: npm ci --no-audit --no-fund && npm run build
       - name: Build bản đã báo lần trước
         if: steps.moc.outputs.che_do == 'so-sanh'
         run: |
           git worktree add -q ../cu "${{ steps.moc.outputs.cu }}"
-          cd ../cu && npm ci --no-audit --no-fund && NO_REACT=1 npm run build
+          cd ../cu && npm ci --no-audit --no-fund && npm run build
       - name: Đợi Cloudflare deploy xong
         if: steps.moc.outputs.che_do != ''
         env:

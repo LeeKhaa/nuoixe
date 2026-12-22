@@ -6,7 +6,6 @@ import FEE from '../data/le-phi-thi-bang-lai.json' with { type: 'json' };
 import DA from '../data/thi-bang-lai.json' with { type: 'json' };
 import DB from '../data/thi-bang-lai-b.json' with { type: 'json' };
 import { KINDS, lePhi } from '../app/controllers/gplx.controller.js';
-import { render } from '../app/core/render.js';
 
 const B = Object.fromEntries(DB.questions.map((q) => [q.id, q]));
 const A = Object.fromEntries(DA.questions.map((q) => [q.id, q]));
@@ -44,9 +43,6 @@ test('ôn tập và luyện sa hình: đủ câu cho trình duyệt, đúng ch�
     assert.equal(d.questions.length, K.bankIds().length);
     assert.ok(d.questions.some((q) => q.group === 'sa-hinh'));
     assert.match(sa.data.pageTitle, /sa hình/);
-    const html = ((r) => render(r.view, r.data))(K.onTap('sai'));
-    assert.match(html, /gplx-on-tap\.js/);
-    assert.match(html, /data-v="sai" aria-pressed="true"/);
   }
 });
 
@@ -57,6 +53,4 @@ test('lệ phí thi: tổng tiền cộng đúng từ bảng mức thu', async (
   assert.equal(sum(FEE.oto.items) + FEE.license.vnd, 645000);
   assert.match(data.motoTotal, /245\.000/);
   assert.match(data.otoTotal, /645\.000/);
-  const html = ((r) => render(r.view, r.data))(lePhi());
-  assert.match(html, /Thông tư 154\/2025\/TT-BTC/);
 });

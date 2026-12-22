@@ -8,8 +8,7 @@ import crypto from 'node:crypto';
 import { execSync } from 'node:child_process';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { routes, notFound, browserModels } from '../app/routes.js';
-import { render } from '../app/core/render.js';
+import { routes, browserModels } from '../app/routes.js';
 import { tokensCss } from './tokens.js';
 import { site } from '../app/config.js';
 import { sitemap, robots, adsTxt } from '../app/controllers/seo.controller.js';
@@ -22,10 +21,6 @@ import { gopReact } from './gop-react.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
-
-function outFile(urlPath) {
-  return urlPath === '/' ? path.join(DIST, 'index.html') : path.join(DIST, urlPath, 'index.html');
-}
 
 function write(file, html) {
   fs.mkdirSync(path.dirname(file), { recursive: true });
@@ -46,7 +41,9 @@ export function minCss(css) {
     .trim();
 }
 
-export async function build({ react = false } = {}) {
+// HTML mọi trang do bản React dựng (web/, scripts/gop-react.js); ở đây: CSS, sitemap, RSS, dữ liệu /admin, kiểm bài…
+// react: false (NO_REACT=1) chỉ ra các tệp phụ, không có HTML (IndexNow chỉ cần sitemap)
+export async function build({ react = process.env.NO_REACT !== '1' } = {}) {
   fs.rmSync(DIST, { recursive: true, force: true });
   fs.cpSync(path.join(ROOT, 'public'), DIST, { recursive: true });
   write(path.join(DIST, 'css', 'tokens.css'), tokensCss());
@@ -66,12 +63,8 @@ export async function build({ react = false } = {}) {
 
   const pages = [];
   for (const route of routes) {
-    const { view, data } = await route.handler();
-    write(outFile(route.path), render(view, data));
     if (!route.draft && !route.nositemap && !route.noindex) pages.push(route.lastmod ? { path: route.path, lastmod: route.lastmod } : route.path); // bài nháp, trang trùng (canonical nơi khác), trang noindex không vào sitemap
   }
-  const { view, data } = await notFound();
-  write(path.join(DIST, '404.html'), render(view, data));
   write(path.join(DIST, 'sitemap.xml'), sitemap(pages));
   write(path.join(DIST, 'robots.txt'), robots());
   if (adsTxt()) write(path.join(DIST, 'ads.txt'), adsTxt());
@@ -80,15 +73,13 @@ export async function build({ react = false } = {}) {
   write(path.join(DIST, 'huong-dan-ai.md'), aiBrief());
   // Mã commit của bản đang chạy: Action IndexNow đọc file này để biết Cloudflare đã deploy xong chưa
   write(path.join(DIST, 'ban-dung.txt'), `${commitSha()}\n`);
-  // Trang quản trị: giao diện + dữ liệu cho trình soạn bài; marked chạy trên trình duyệt để xem trước bài
-  const ad = adminCtrl.page();
-  write(path.join(DIST, 'admin', 'index.html'), render(ad.view, ad.data, 'layouts/admin'));
+  // Trang quản trị: dữ liệu cho trình soạn bài; marked chạy trên trình duyệt để xem trước bài
   write(path.join(DIST, 'admin', 'meta.json'), JSON.stringify(adminMeta(paths)));
   fs.cpSync(path.join(ROOT, 'node_modules/marked/lib/marked.esm.js'), path.join(DIST, 'js/vendor/marked.js'));
   const v = assetVersion();
   if (react) console.log(`Bản React: ${gopReact(DIST, { v })} trang`);
   versionAssets(DIST, v);
-  writeServiceWorker(routes.map((r) => r.path));
+  if (react) writeServiceWorker(routes.map((r) => r.path)); // cần HTML trang thi
   addCsp();
   return pages.map((p) => p.path || p);
 }
@@ -235,7 +226,6 @@ export function versionAssets(dist = DIST, v = assetVersion(dist)) {
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const t = Date.now();
-  // Lệnh build (Cloudflare, CI) dựng cả bản React; test gọi build() chỉ dựng bản cũ. NO_REACT=1 để bỏ qua.
-  const pages = await build({ react: process.env.NO_REACT !== '1' });
+  const pages = await build();
   console.log(`Đã build ${pages.length} trang + 404 vào dist/ (${Date.now() - t} ms)`);
 }

@@ -15,13 +15,12 @@ npm test         # build + kiểm tra
 ```
 app/
   routes.js        Bảng URL → controller
-  controllers/     Nhận yêu cầu → gọi model → chọn view
+  controllers/     Gom dữ liệu cho trang (loader React gọi lúc dựng)
   models/          Dữ liệu + công thức (không biết gì về giao diện)
                    xe.model.js · chiphi.model.js · tragop.model.js
-  views/           Khuôn HTML (Mustache): layouts/, partials/, pages/
   services/        Gọi dịch vụ ngoài (AI)
-  core/render.js   Ghép view + dữ liệu
   config.js        Tên web, tên miền
+web/               Giao diện React Router + TypeScript (mọi trang dựng sẵn HTML)
 data/              Dữ liệu xe, giá xăng (JSON)
 design/tokens.json Màu, chữ, khoảng cách — nguồn duy nhất, build sinh ra css/tokens.css
 content/blog/      Bài viết (Markdown)
@@ -34,7 +33,7 @@ tests/             Kiểm tra tự động (node:test)
 
 **Quy tắc:** model không gọi view · view không chứa công thức · controller không tự tính · chỉ `services/ai.service.js` được gọi AI.
 
-**Thêm một trang:** viết hàm trong controller trả `{ view, data }` → tạo file view trong `app/views/pages/` → thêm 1 dòng vào `app/routes.js`.
+**Thêm một trang:** viết hàm trong controller trả `{ data }` → thêm 1 dòng vào `app/routes.js` → tạo `web/app/routes/<tên>.tsx` (loader gọi controller + component) và 1 dòng ở `web/app/routes.ts`.
 
 ## Giao diện
 

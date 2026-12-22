@@ -29,8 +29,14 @@ function htmlFile(dist, url) {
   return p === '/' ? path.join(dist, 'index.html') : path.join(dist, decodeURIComponent(p), 'index.html');
 }
 
-// Mã ?v=<băm CSS/JS> đổi khi sửa bất kỳ CSS/JS nào: bỏ đi để không coi mọi trang là "đổi nội dung"
-export const normalize = (html) => html.replace(/\?v=[0-9a-f]{6,}/g, '');
+// Chỉ so phần người đọc thấy: tiêu đề, mô tả, nội dung <main>. Bỏ script (dữ liệu React, mã băm CSP), mã ?v=<băm>
+// và tên tệp /assets của Vite: những thứ này đổi mỗi lần sửa CSS/JS, không phải trang đổi nội dung.
+export const normalize = (html) => {
+  const pick = (re) => html.match(re)?.[0] || '';
+  return [pick(/<title>[\s\S]*?<\/title>/), pick(/<meta name="description"[^>]*>/), pick(/<main[\s\S]*<\/main>/)].join('\n')
+    .replace(/<script[\s\S]*?<\/script>/g, '').replace(/<!-- -->/g, '')
+    .replace(/\?v=[0-9a-f]{6,}/g, '').replace(/\/assets\/[^"']+/g, '');
+};
 
 export function changedUrls(oldDist, newDist) {
   const oldUrls = new Set(sitemapUrls(oldDist));

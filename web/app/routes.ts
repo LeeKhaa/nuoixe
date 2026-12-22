@@ -1,5 +1,5 @@
 // Bảng đường dẫn của bản React. Thêm trang: tạo routes/<tên>.tsx (loader + component), thêm 1 dòng ở đây
-// và thêm đường dẫn vào MIGRATED ở web/prerender.ts (dựng sẵn HTML cho các trang này).
+// và thêm đường dẫn vào app/routes.js (controller + 1 dòng; web/prerender.ts tự dựng sẵn mọi đường dẫn ở đó).
 import { type RouteConfig, index, route } from '@react-router/dev/routes';
 import { pages as hubs } from '../../app/models/cum.model.js';
 
