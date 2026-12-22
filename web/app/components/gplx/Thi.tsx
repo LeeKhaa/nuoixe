@@ -44,7 +44,7 @@ export function Thi({ d }: { d: ViewData }) {
     setSeenN(D.questions.filter((q) => seen(store).has(q.id)).length);
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
-  const { rule: base, pending } = today ? ruleFor(D.rules, today, D.questions) as { rule: Rule; pending: unknown } : { rule: null, pending: null };
+  const { rule: base, pending } = today ? ruleFor(D.rules, today, D.questions, hang) as { rule: Rule; pending: unknown } : { rule: null, pending: null };
   const rule = base && forHang(base, hang) as Rule;
   const text = base ? describe(base, D.hangs, hang, D.groups, D.questions.length, pending as null) as Record<string, string> : d.r.text;
 

@@ -5,19 +5,20 @@
 // Quy tắc mới đã có số câu, thời gian, điểm đạt cho mọi hạng nhưng chưa công bố số câu từng chương:
 // thi thử theo quy tắc mới, số câu từng chương tạm chia theo tỉ lệ trong bộ câu hỏi (cờ provisional).
 // Cần `questions` để chia; không có, hoặc quy tắc mới còn thiếu số liệu, thì vẫn dùng quy tắc cũ kèm cờ pending.
-export function ruleFor(rules, iso, questions) {
+// `hang`: chỉ xét số liệu của hạng đó (ô tô: Thông tư 108 mới có số của hạng B, hạng B đổi đề, hạng khác giữ đề cũ).
+export function ruleFor(rules, iso, questions, hang) {
   const now = rules.find((r) => (!r.from || iso >= r.from) && (!r.until || iso <= r.until));
   if (now && now.structure) return { rule: now, pending: null };
   const last = rules.filter((r) => r.structure).at(-1);
-  if (now && questions && complete(now, last)) {
+  if (now && questions && complete(now, last, hang)) {
     return { rule: { ...now, liet: false, provisional: true, structure: provisional(questions, now.count, last) }, pending: null };
   }
   return { rule: last, pending: now || null };
 }
 
-// Quy tắc mới đủ số liệu để thi thử: có số câu, thời gian và điểm đạt của mọi hạng mà quy tắc cũ có
-function complete(r, old) {
-  return r.count > 0 && r.minutes > 0 && !r.hangs && Object.keys(old.pass).every((h) => r.pass?.[h] > 0);
+// Quy tắc mới đủ số liệu để thi thử: có số câu, thời gian và điểm đạt của mọi hạng mà quy tắc cũ có (hoặc của `hang`)
+function complete(r, old, hang) {
+  return r.count > 0 && r.minutes > 0 && !r.hangs && (hang ? [hang] : Object.keys(old.pass)).every((h) => r.pass?.[h] > 0);
 }
 
 // Chia n câu cho các chương theo tỉ lệ số câu của chương trong bộ (phương pháp số dư lớn nhất).

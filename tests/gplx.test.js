@@ -223,3 +223,14 @@ test('trang chương: liệt kê bài blog có link tới chương đó (link ng
     assert.ok(d.chapPosts.every((p) => linked.includes(p.href)), c);
   }
 });
+
+test('ô tô từ 01/03/2027: hạng B đổi đề mới (đủ số liệu), hạng khác giữ đề cũ', async () => {
+  const { ruleFor, forHang } = await import('../app/models/gplx.model.js');
+  const B = JSON.parse(fs.readFileSync(new URL('../data/thi-bang-lai-b.json', import.meta.url), 'utf8'));
+  const b = forHang(ruleFor(B.rules, '2027-03-01', B.questions, 'B').rule, 'B');
+  assert.equal(b.count, 50); assert.equal(b.minutes, 33); assert.equal(b.pass.B, 45); assert.ok(b.provisional);
+  assert.equal(b.structure.reduce((s, x) => s + x.n, 0), 50);
+  for (const h of ['C1', 'D', 'CE']) assert.equal(ruleFor(B.rules, '2027-03-01', B.questions, h).rule.id, 'tt12', h);
+  // trước ngày đổi: hạng B vẫn đề cũ
+  assert.equal(ruleFor(B.rules, '2027-02-28', B.questions, 'B').rule.id, 'tt12');
+});
