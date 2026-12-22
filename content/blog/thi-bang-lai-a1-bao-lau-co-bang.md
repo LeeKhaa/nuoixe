@@ -100,7 +100,7 @@ Phí từng phần và tổng chi phí khi thi lại có ở bài [thi bằng l�
 
 ## Thi sau 1/3/2027 có lâu hơn không?
 
-Mốc cấp bằng 2 giờ và ba ngày rưỡi làm việc đã áp dụng từ 1/7/2026, nên thi trước hay sau 1/3/2027 đều nhận bằng nhanh như nhau. Thứ thay đổi từ 1/3/2027 là **nội dung thi**: đề lý thuyết A1, A tăng lên {{sl.gplx-2027-cau}}, làm trong {{sl.gplx-2027-phut}}, phải đúng từ {{sl.gplx-2027-dat}}. Từ 1/1/2028, bài thực hành số 2 có thêm 11 tình huống.
+Mốc cấp bằng 2 giờ và ba ngày rưỡi làm việc đã áp dụng từ 1/7/2026, nên thi trước hay sau 1/3/2027 đều nhận bằng nhanh như nhau. Thứ thay đổi từ 1/3/2027 là **nội dung thi**: đề lý thuyết A1, A tăng lên {{sl.gplx-2027-cau}}, làm trong {{sl.gplx-2027-phut}}, phải đúng từ {{sl.gplx-2027-dat}}. Từ 1/1/2028, bài thực hành số 2 có thêm 11 tình huống. Đề ô tô cũng đổi cùng ngày, xem bài [thi bằng lái B 2027](/blog/thi-bang-lai-b-2027-co-gi-moi).
 
 Đề dài hơn đồng nghĩa với thời gian ôn lâu hơn một chút và khả năng trượt lý thuyết cao hơn nếu học qua loa, mà trượt lý thuyết thì phải chờ kỳ sau. Ai đã học xong và sẵn sàng thì nên thi trước mốc đó.
 

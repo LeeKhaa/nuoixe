@@ -61,7 +61,7 @@ Mốc trong sách là cho điều kiện đi bình thường. Sách hướng d�
 - Hay chạy **tốc độ cao**.
 - **Sau khi rửa xe** hoặc **sau khi xe bị đổ**.
 
-Ngoài ra, theo khuyến cáo của Honda mà CafeF tổng hợp, xe chạy **trên {{sl.nhot-honda-km-thang}}** nên rút ngắn chu kỳ thay dầu.
+Ngoài ra, theo khuyến cáo của Honda mà CafeF tổng hợp, xe chạy **trên {{sl.nhot-honda-km-thang}}** nên rút ngắn chu kỳ thay dầu. Riêng xe vừa lội nước sâu tới động cơ thì đừng chờ đủ km: xem cách xử lý ở bài [xe máy bị ngập nước](/blog/xe-may-bi-ngap-nuoc-co-nen-no-may-khong).
 
 ![Xe máy kẹt dưới cầu vượt, chạy kiểu này nên thay nhớt sớm](anh-2)
 

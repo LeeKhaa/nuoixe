@@ -20,6 +20,12 @@ Công cụ rà: `npm run build && node scripts/kiem-seo.js` (thêm `--chi-tiet` 
 
 ## Nhật ký
 
+### 2026-12-22 — NHANH (SEO Executive, thứ Ba)
+- **Build/test**: `main` fa26f04, `npm test` 282/282, build 758 trang + 404, 1.028 file HTML, sitemap 758 URL, 6 redirect, sâu nhất 3 click.
+- **Trang đổi 24 giờ**: 3 bài mới (trẻ em ngồi trước, bằng B 2027, sửa đổi NĐ 168), /gioi-thieu + JSON-LD thương hiệu, title /gia-xang, bài khối lượng xe, câu 376, giá xe, mốc quy định. Rà toàn site: P0 0 · P1 0 · P2 0.
+- **GSC** (Windsor, số đến 20/12): vị trí TB ngày 20/12 về 16,8 (19/12 là 25,5), hiển thị tăng lên 515: chưa thấy dấu hiệu bản React làm tụt hạng; tiếp tục xem số 21–23/12. URL lạ: chỉ bản `http://` cũ 1–2 hiển thị/trang.
+- **Đã sửa**: không có lỗi kỹ thuật. Thêm link ngữ cảnh tới 6 bài chưa có link vào (ghi `seo/thu-nghiem.md`).
+
 ### 2026-12-21 — SÂU (SEO Executive, thứ Hai)
 - **Build/test**: `main` 4ccb4f9, `npm test` 281/281, `npm run build` (bản cũ + React) 755 trang + 404, 1.025 file HTML, sitemap 755 URL, 6 redirect, sâu nhất 3 click, 1.023 trang đi tới được từ trang chủ (2 còn lại là 404 và trang dự phòng SPA).
 - **Rà toàn site** (`kiem-seo.js` trên dist/ sau gộp React): P0 0 · P1 0 · P2 0.

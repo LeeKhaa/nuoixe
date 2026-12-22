@@ -65,7 +65,7 @@ Từ 8/6/2026, Thông tư 37/2026/TT-BCA cho phép chọn nhận kết quả qua
 
 ![Xe Vespa đã gắn biển số trắng sau khi đăng ký xe](anh-2)
 
-Biển số hiện nay là **biển số định danh**, gắn với người chủ chứ không gắn với chiếc xe. Khi bạn bán xe và làm thủ tục thu hồi, biển số được giữ lại cho bạn 5 năm để gắn sang xe khác.
+Biển số hiện nay là **biển số định danh**, gắn với người chủ chứ không gắn với chiếc xe. Khi bạn bán xe và làm thủ tục thu hồi, biển số được giữ lại cho bạn 5 năm để gắn sang xe khác. Muốn tự chọn số thay vì nhận biển ngẫu nhiên thì phải qua đấu giá, chi phí và các bước có ở bài [đấu giá biển số xe máy](/blog/dau-gia-bien-so-xe-may).
 
 ## Cần mang những giấy tờ gì?
 
