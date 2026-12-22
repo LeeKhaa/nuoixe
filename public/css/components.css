@@ -224,9 +224,11 @@ html:not(.js) .js-only { display: none !important; }
 /* Logo: biển số xe, dải cam phía trên ghi "CẨM NANG", dưới là "Xe Việt" chữ có chân */
 .site-date { margin-left: calc(var(--space-6) * -1 + var(--space-4)); padding-left: var(--space-4); border-left: 1px solid var(--line); font-size: 13px; line-height: 20px; color: var(--muted); white-space: nowrap; }
 @media (max-width: 599px) { .site-date { display: none; } }
-.plate { display: inline-flex; flex-direction: column; align-items: stretch; border: 2px solid var(--ink); border-radius: 6px; overflow: hidden; line-height: 1; text-align: center; background: var(--raised); }
-.plate__t { background: var(--primary); color: var(--on-primary); font: 700 10px/1 var(--font-sans); letter-spacing: .16em; padding: 4px 10px 3px; }
-.plate__b { color: var(--ink); font: 700 21px/1 var(--font-serif); letter-spacing: -.005em; padding: 3px 10px 4px; white-space: nowrap; }
+.logo { display: inline-flex; align-items: center; gap: 10px; line-height: 1; }
+.logo__m { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 10px; background: var(--primary); color: var(--on-primary); font: 700 19px/1 var(--font-sans); letter-spacing: -.04em; }
+.logo__t { display: flex; flex-direction: column; gap: 4px; }
+.logo__t b { color: var(--ink); font: 700 22px/1 var(--font-sans); letter-spacing: -.01em; white-space: nowrap; }
+.logo__t small { color: var(--primary); font: 600 10px/1 var(--font-sans); letter-spacing: .14em; white-space: nowrap; }
 .site-nav { display: flex; align-items: center; gap: var(--space-1); margin-left: auto; }
 .site-nav__link { display: inline-flex; align-items: center; min-height: 40px; padding: 0 var(--space-3); border-radius: var(--radius-md); color: var(--ink); font-weight: 500; font-size: 15px; text-decoration: none; }
 .site-nav__link:hover { background: var(--surface); color: var(--ink); }

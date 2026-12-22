@@ -890,10 +890,10 @@ test('bài blog không có updated: sửa bài giữ nguyên ngày đăng hiển
   assert.deepEqual(bad, []);
 });
 
-// Giao diện "như người viết" (logo biển số, người viết Admin, nguồn số liệu)
-test('đầu trang: logo biển số, ngày nằm cùng hàng menu, không có dải phụ, không còn ghi chú báo sai số liệu', () => {
+// Giao diện "như người viết" (logo XV, người viết Admin, nguồn số liệu)
+test('đầu trang: logo XV, ngày nằm cùng hàng menu, không có dải phụ, không còn ghi chú báo sai số liệu', () => {
   const html = read('/index.html');
-  assert.match(html, /<span class="plate" aria-hidden="true"><span class="plate__t">CẨM NANG<\/span><span class="plate__b">Xe Việt<\/span><\/span>/);
+  assert.match(html, /<span class="logo" aria-hidden="true"><span class="logo__m">XV<\/span><span class="logo__t"><b>Xe Việt<\/b><small>CẨM NANG NUÔI XE<\/small><\/span><\/span>/);
   assert.match(html, /<\/a>\s*<time class="site-date" id="site-date" hidden><\/time>/, 'ngày ngay sau logo trong header');
   assert.doesNotMatch(html, /class="topbar/);
   assert.match(html, /href="\/gioi-thieu#so-lieu"/, 'link Cách lấy số liệu ở chân trang');
