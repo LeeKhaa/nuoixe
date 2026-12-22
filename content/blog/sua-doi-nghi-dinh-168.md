@@ -8,18 +8,15 @@ category: luat-xe
 tool: /muc-phat-xe-may
 cars: []
 anh:
-  - tim: "vietnam traffic police motorbike street"
-    nguon: pexels
-    alt: "Cảnh sát giao thông làm nhiệm vụ trên đường phố"
-  - tim: "motorbikes waiting red light intersection vietnam"
-    nguon: pexels
-    alt: "Xe máy dừng chờ đèn đỏ trước vạch dừng"
-  - tim: "vietnam man riding motorbike without helmet"
+  - pexels: "29952041"
+    alt: "Xe mô tô của cảnh sát giao thông trên phố"
+  - pexels: "30726394"
+    alt: "Hàng xe máy dừng chờ đèn đỏ sát vạch dừng"
+  - tim: "vietnam couple scooter no helmet street"
     nguon: pexels
     alt: "Người đi xe máy không đội mũ bảo hiểm trên phố"
-  - tim: "vietnam motorbikes rush hour helmets street"
-    nguon: pexels
-    alt: "Dòng xe máy đội mũ bảo hiểm giờ cao điểm"
+  - pexels: "36634656"
+    alt: "Dòng người đi xe máy đội mũ bảo hiểm trên phố"
 summary: "Tin sửa đổi Nghị định 168 theo hướng giảm phạt lỗi nhẹ khiến nhiều người đi xe máy thở phào, có người còn tính chờ quy định mới rồi mới nộp phạt. Nhưng phần giảm chỉ dành cho một nhóm lỗi hẹp, còn người phạm lại nhiều lần có thể trả nhiều hơn bây giờ. Xem lỗi của bạn nằm ở nhóm nào trước khi quyết định."
 faq:
   - q: "Nghị định 168 đã được giảm mức phạt chưa?"
@@ -64,7 +61,7 @@ Ngay trong quy định đang áp dụng, đây đã là **hai lỗi khác nhau v
 - **Dừng đèn đỏ nhưng bánh xe quá vạch**: lỗi không chấp hành vạch kẻ đường, xe máy bị phạt {{sl.phat-xm-vach-tu}} đến {{sl.phat-xm-vach-den}}, không trừ điểm.
 - **Đèn đã đỏ mà vẫn qua vạch, vào giao lộ và đi tiếp**: lỗi không chấp hành đèn tín hiệu, phạt {{sl.phat-xm-den-do-tu}} đến {{sl.phat-xm-den-do-den}} và trừ 4 điểm.
 
-![Xe máy dừng chờ đèn đỏ trước vạch dừng](anh-2)
+![Hàng xe máy dừng chờ đèn đỏ sát vạch dừng](anh-2)
 
 Vì vậy khi lỡ quá vạch, việc đúng nhất là **dừng lại ngay tại chỗ**, không cố chạy nốt qua ngã tư. Cũng đừng lùi xe khi phía sau đang có người. Cố đi tiếp là tự chuyển mình từ lỗi nhẹ sang lỗi nặng, cả theo quy định bây giờ lẫn theo hướng sửa đổi.
 
@@ -112,6 +109,6 @@ Việc xử phạt trên đường cũng không chững lại để chờ luật
 - **Bỏ hẳn các lỗi hay lặp lại.** Quên mũ, cố qua đèn đỏ là hai lỗi có thể đắt lên rõ nhất nếu cách tính theo số lần được thông qua.
 - **Xem điểm bằng lái trên VNeID** để biết mình còn bao nhiêu trước khi luật đổi.
 
-![Dòng xe máy đội mũ bảo hiểm giờ cao điểm](anh-4)
+![Dòng người đi xe máy đội mũ bảo hiểm trên phố](anh-4)
 
 Các quy định khác sắp chạm tới người đi xe máy, từ kiểm định khí thải tới giấy tờ, được gom ở trang [luật xe máy](/luat-xe-may). Khi dự thảo nghị định được công bố, việc đầu tiên nên xem là mức phạt cho lần vi phạm thứ hai, vì đó mới là phần thay đổi túi tiền của số đông.
