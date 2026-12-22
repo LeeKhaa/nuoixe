@@ -213,4 +213,13 @@ Thêm 1 khối lên **đầu** phần "Nhật ký" trong `seo/seo-log.md` (mới
 3. Title/meta đã sửa (nếu có).
 4. Việc cần chủ site quyết định (nếu có).
 
-Sau báo cáo, thêm mục **"Bài Facebook (copy dán)"** (không tính vào 10 dòng): khối văn bản tiếng Việt không Markdown cho trang Facebook **Cẩm Nang Xe Việt** (https://www.facebook.com/camnangxeviet): 1 câu mở chạm đúng thắc mắc của người đọc (không giật tít), 2–3 dòng ý chính lấy đúng số trong bản đã build, link bài trên dòng riêng, tuỳ chọn 2–3 hashtag (vd `#xemay #camnangxeviet`). Không tự đăng lên Facebook; chủ site tự dán.
+Sau báo cáo, thêm mục **"Bài Facebook (copy dán)"** (không tính vào 10 dòng) cho trang **Cẩm Nang Xe Việt** (https://www.facebook.com/camnangxeviet), tiếng Việt, không Markdown. Chủ web 22/12: bài phải gợi tò mò để người đọc bấm link, **không trả lời ngay trên Facebook**. Gồm 2 khối riêng:
+
+1. **Bài đăng** (không có link, 60–120 chữ, câu ngắn, xuống dòng thoáng):
+   - Mở bằng tình huống đời thường, nghịch lý hoặc câu hỏi khiến người đi xe thấy có mình trong đó.
+   - Hé một chi tiết bất ngờ có thật trong bài, dừng trước đáp án. Không lộ kết luận, bảng số, danh sách lỗi hay mức tiền chính xác.
+   - CTA vui, hợp chủ đề bài (đoán thử, tự kiểm, thách bạn bè…), mời mở **link dưới bình luận**, kèm lời rủ quay lại bình luận. Mỗi bài một kiểu mở và CTA, không lặp mẫu.
+   - 1–3 emoji, 2–3 hashtag (vd `#xemay #camnangxeviet`).
+2. **Bình luận đầu tiên**: 1 câu gợi mở + link bài.
+
+Tò mò nhưng không lừa: điều hé ra phải có lời giải trong bài, không dọa, không viết đề xuất/dự thảo như đã áp dụng. Không tự đăng lên Facebook; chủ site tự dán.
