@@ -10,10 +10,10 @@ cars: [vision, wave-alpha-110, air-blade-160]
 anh:
   - pexels: "12741644"
     alt: "Thợ kiểm tra xe tay ga trên bàn nâng trong xưởng"
+  - pexels: "37773430"
+    alt: "Mặt đồng hồ xe máy, nơi báo xăng và đèn lỗi"
   - pexels: "37773385"
-    alt: "Cụm nút đề và công tắc trên tay lái xe máy"
-  - pexels: "12164172"
-    alt: "Chìa khóa cắm trên ổ khóa điện xe tay ga"
+    alt: "Công tắc Idling Stop trên tay lái xe máy"
   - pixabay: "5927265"
     alt: "Xe tay ga dựng một chỗ bên đường quê"
 summary: "Sáng lạnh bấm đề chỉ nghe tạch tạch, và bạn không biết nên sạc, thay bình hay gọi thợ. Hỏi ắc quy xe máy bao lâu thay thì mỗi nơi nói một kiểu, có nơi còn hứa con số khó tin. Xem ngay cách tự kiểm tra trước khi móc ví, bảng giá đúng mã bình và thói quen khiến bình chết sớm."
@@ -48,7 +48,7 @@ Yamaha liệt kê các dấu hiệu dưới đây. Càng nhiều dấu hiệu xu
 5. **Đèn báo lỗi động cơ nhấp nháy** khi bấm đề.
 6. **Vỏ bình phồng, có mùi khét.** Đây là dấu hiệu nặng nhất: ngừng dùng và thay luôn, đừng cố sạc lại.
 
-![Cụm nút đề và công tắc trên tay lái xe máy](anh-2)
+![Mặt đồng hồ xe máy, nơi báo xăng và đèn lỗi](anh-2)
 
 Đừng vội kết luận bình hỏng chỉ vì xe không đề được. Khi mô tơ đề không chạy, sách Honda yêu cầu xem lần lượt: thao tác khởi động đã đúng chưa, **cầu chì** có đứt không, **đầu cực bình** có lỏng hay mòn không, rồi mới tới bản thân bình điện. Đầu cực lỏng chỉ cần siết lại, không phải mua bình mới.
 
@@ -84,6 +84,8 @@ Cột "thường lắp cho" chỉ để tham khảo, vì cùng tên xe nhưng kh
 
 **Bẫy hay gặp là đổi sang mã rẻ hơn.** GTZ5S rẻ hơn GTZ6V nhưng dung lượng cũng thấp hơn. Xe có Idling Stop phải đề lại sau mỗi lần dừng đèn đỏ, nên cần đúng loại bình hãng quy định. Tiết kiệm được một chút lúc mua dễ thành mua lại lần nữa.
 
+![Công tắc Idling Stop trên tay lái xe máy](anh-3)
+
 Trước khi trả tiền, hãy hỏi giá đã gồm công thay chưa, xem ngày sản xuất trên bình và gửi lại bình cũ cho cửa hàng. Bình cũ chứa chì và axit, sách Honda nhắc thải bỏ sai cách gây hại cho môi trường và sức khỏe, nên đừng vứt chung với rác nhà.
 
 ## Vì sao có xe mới đi mà bình đã yếu?
@@ -94,8 +96,6 @@ Thủ phạm thường là thói quen, không phải chất lượng bình:
 - **Chỉ đi quãng ngắn.** Mỗi lần đề tốn nhiều điện; đi vài phút rồi tắt thì bình có thể chưa kịp nạp lại.
 - **Quên tắt khóa điện.** Honda ghi rõ để khóa ở vị trí On khi máy đã dừng sẽ làm hao điện bình.
 - **Lắp thêm đồ điện.** Đèn trợ sáng, còi to, sạc điện thoại lấy thêm điện từ bình; Yamaha khuyên không lắp thiết bị không cần thiết.
-
-![Chìa khóa cắm trên ổ khóa điện xe tay ga](anh-3)
 
 Điều nhiều người làm sai là lâu lâu dắt xe ra **nổ máy tại chỗ vài phút rồi tắt** để "nuôi bình". VietNamNet gọi đây là sai lầm phổ biến: lượng điện nạp vào khi chạy không tải ngắn có thể không bù nổi lượng điện vừa dùng để đề. Muốn nuôi bình thì chạy một chuyến đủ dài.
 
