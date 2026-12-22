@@ -39,7 +39,9 @@ export function DocumentHead({ d }: { d: PageData }) {
     {d.jsonLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: d.jsonLd }} />}
     <meta name="theme-color" content="#ffffff" />
     <script dangerouslySetInnerHTML={{ __html: THEME }} />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/img/app/icon-96.png" sizes="96x96" type="image/png" />
     {/* Phần thi bằng lái cài được như ứng dụng, thi khi mất mạng */}
     {(d as { k?: { base?: string } }).k?.base && <>
       <link rel="manifest" href="/thi-bang-lai.webmanifest" />

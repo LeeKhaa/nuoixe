@@ -966,3 +966,11 @@ test('luồng Chọn xe: Tìm xe → So sánh 2 xe, chung thanh bước; menu 1 
   assert.match(read('/so-sanh-xe/index.html'), /class="cx-steps"[\s\S]*href="\/tim-xe"/);
   assert.match(read('/tim-xe/index.html'), /aria-current="step"><b>1<\/b>Tìm xe/);
 });
+
+test('favicon cho Google: .ico + PNG 96px (bội số 48) + SVG, khai trong <head>', () => {
+  const html = read('/index.html');
+  for (const f of ['/favicon.ico', '/img/app/icon-96.png', '/favicon.svg']) {
+    assert.ok(fs.existsSync(new URL(`../dist${f}`, import.meta.url)), f);
+    assert.match(html, new RegExp(`<link rel="icon" href="${f}"`), f);
+  }
+});
