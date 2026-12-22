@@ -1,5 +1,5 @@
 {
-  "hash": "73d56dda3872",
+  "hash": "d11de77143b3",
   "cover": "cover.jpg",
   "items": [
     {
@@ -45,26 +45,13 @@
         800,
         1200
       ],
-      "spec": "tim:vietnam couple scooter no helmet street:1:pexels",
+      "spec": "pexels:33771526",
       "nguon": "pexels",
-      "query": "vietnam couple scooter no helmet street",
-      "chon": 1,
-      "chosen": "pexels:34095207",
-      "ungVien": [
-        "pexels:34095207",
-        "pexels:33771526",
-        "pexels:36634553",
-        "pexels:40550792",
-        "pexels:30407615",
-        "pexels:5857004",
-        "pexels:2136763",
-        "pexels:30726385"
-      ],
-      "moTa": "A couple on a motorbike in the bustling streets of Bến Tre, Vietnam.",
-      "credit": "Ảnh: NGUYỄN THÀNH NHƠN · Pexels",
-      "artist": "NGUYỄN THÀNH NHƠN",
+      "moTa": "Two people riding a scooter at night on bustling streets of Hà Tĩnh, Vietnam.",
+      "credit": "Ảnh: Thành Văn Đình · Pexels",
+      "artist": "Thành Văn Đình",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/motorbike-ride-on-busy-vietnamese-street-34095207/"
+      "source": "https://www.pexels.com/photo/nighttime-scooter-ride-in-ha-tinh-vietnam-33771526/"
     },
     {
       "file": "4.jpg",
