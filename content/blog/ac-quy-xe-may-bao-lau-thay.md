@@ -1,8 +1,8 @@
 ---
 title: "Ắc quy xe máy bao lâu thay? Dấu hiệu và giá từng loại bình"
 description: "Ắc quy xe máy bao lâu thay, dấu hiệu nào báo bình sắp hỏng, xe Honda dùng mã bình gì, giá từng loại tháng 12/2026 và cách giữ bình khi để xe lâu ngày."
-date: 2026-12-22T12:30
-draft: true
+date: 2026-12-22T12:26
+reviewed: 2026-12-22
 keyword: "ắc quy xe máy bao lâu thay"
 category: kien-thuc
 tool: /chi-phi-nuoi-xe
