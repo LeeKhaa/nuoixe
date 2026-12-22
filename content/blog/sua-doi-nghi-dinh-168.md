@@ -12,8 +12,8 @@ anh:
     alt: "Xe mô tô của cảnh sát giao thông trên phố"
   - pexels: "30726394"
     alt: "Hàng xe máy dừng chờ đèn đỏ sát vạch dừng"
-  - pexels: "33771526"
-    alt: "Hai người đi xe máy không đội mũ bảo hiểm buổi tối"
+  - pexels: "40550792"
+    alt: "Người lái và người ngồi sau xe máy đều đội mũ bảo hiểm"
   - pexels: "36634656"
     alt: "Dòng người đi xe máy đội mũ bảo hiểm trên phố"
 summary: "Tin sửa đổi Nghị định 168 theo hướng giảm phạt lỗi nhẹ khiến nhiều người đi xe máy thở phào, có người còn tính chờ quy định mới rồi mới nộp phạt. Nhưng phần giảm chỉ dành cho một nhóm lỗi hẹp, còn người phạm lại nhiều lần có thể trả nhiều hơn bây giờ. Xem lỗi của bạn nằm ở nhóm nào trước khi quyết định."
@@ -76,7 +76,7 @@ Lý do Cục Cảnh sát giao thông đưa ra khá đời thường: khoản ti�
 2. **Lần hai**: phạt tiền kết hợp trừ điểm giấy phép lái xe.
 3. **Các lần sau**: tiền phạt cộng dồn, số điểm bị trừ tăng theo số lần vi phạm.
 
-![Hai người đi xe máy không đội mũ bảo hiểm buổi tối](anh-3)
+![Người lái và người ngồi sau xe máy đều đội mũ bảo hiểm](anh-3)
 
 Cách tính theo số lần làm được là vì vi phạm nay đã nằm trong dữ liệu điện tử, cơ quan chức năng đếm được mỗi người phạm lỗi mấy lần. Bằng lái có 12 điểm và chỉ được cộng lại đủ sau 12 tháng không bị trừ thêm, nên nếu phương án này thành luật, một lỗi tưởng nhỏ như quên mũ cũng ăn dần vào bằng. Cách điểm bị trừ và phục hồi có ở bài [trừ điểm bằng lái xe máy](/blog/tru-diem-bang-lai-xe-may).
 
