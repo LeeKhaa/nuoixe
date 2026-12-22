@@ -8,18 +8,14 @@ category: chon-xe
 tool: /so-sanh-xe
 cars: [wave-rsx, vision, wave-alpha-110]
 anh:
-  - tim: "motorbikes traffic vietnam city street"
-    nguon: pexels
-    alt: "Dòng xe máy trên phố Việt Nam"
-  - tim: "electric scooter vinfast vietnam"
-    nguon: pexels
-    alt: "Xe máy điện trên phố Việt Nam"
-  - tim: "motorcycle shop vietnam"
-    nguon: pexels
-    alt: "Cửa hàng xe máy ở Việt Nam"
-  - tim: "woman riding honda scooter vietnam"
-    nguon: pexels
-    alt: "Người đi xe tay ga ở Việt Nam"
+  - pexels: "36243532"
+    alt: "Dãy xe máy phổ biến dựng sát nhau trước khu chợ"
+  - pexels: "33267582"
+    alt: "Hàng xe máy điện cắm cờ đỏ sao vàng"
+  - pexels: "30407636"
+    alt: "Người phụ nữ đi xe số ngang sạp hoa quả"
+  - pexels: "28899695"
+    alt: "Người chở hàng mỗi ngày bằng xe số trên phố"
 summary: "Hỏi mẫu xe máy bán chạy nhất 2026, nhiều người sẽ đáp ngay một cái tên của Honda. Bảng doanh số lại kể một câu chuyện khác, và lý do các bài báo nói ngược nhau nằm ở cách họ đếm xe. Xem thứ hạng từng mẫu, giá đang bán thật ở đại lý và ba câu nên tự hỏi trước khi mua theo số đông."
 faq:
   - q: "Hãng xe máy nào bán chạy nhất Việt Nam năm 2026?"
@@ -64,7 +60,7 @@ Ngay trong nhà Honda, thứ hạng cũng đổi theo tháng. Tháng 3 Wave RSX 
 
 Gần một phần ba. Sau 10 tháng đầu năm 2026, xe máy điện đạt {{sl.bc-dien-10t}}, chiếm **{{sl.bc-dien-ty-trong}} tổng số xe máy bán ra**. Cùng kỳ năm trước, tỷ trọng này là {{sl.bc-dien-ty-trong-2025}}.
 
-![Xe máy điện trên phố Việt Nam](anh-2)
+![Hàng xe máy điện cắm cờ đỏ sao vàng](anh-2)
 
 Thứ tự ba hãng đầu bảng sau 10 tháng:
 
@@ -90,8 +86,6 @@ Giá hãng công bố và giá bạn trả ở cửa hàng có thể lệch nhau
 | Wave Alpha | từ {{wave-alpha-110.gia}} | {{sl.wave-dl-tu}} đến {{sl.wave-dl-den}} |
 | Vision | {{vision.gia}} đến {{vision.gia-cao}} | {{sl.vision-dl-tu}} đến {{sl.vision-dl-den}} |
 
-![Cửa hàng xe máy ở Việt Nam](anh-3)
-
 Giá xe VinFast áp dụng từ ngày 2/12/2026, theo Auto5. Giá đại lý của Wave Alpha và Vision do trang Doanh nghiệp Kinh tế xanh khảo sát, nên cửa hàng gần bạn có thể khác.
 
 Hai điều nên để ý khi cầm bảng giá:
@@ -103,7 +97,7 @@ Hai điều nên để ý khi cầm bảng giá:
 
 Không hẳn. Bán chạy cho biết nhiều người chọn, chứ không cho biết xe hợp với bạn. Lợi ích dễ thấy là xe phổ biến thường dễ hỏi thợ, dễ tìm người đang đi để hỏi kinh nghiệm. Cái giá là xe đắt khách có thể bị bán cao hơn niêm yết, như Vision ở bảng trên.
 
-![Người đi xe tay ga ở Việt Nam](anh-4)
+![Người phụ nữ đi xe số ngang sạp hoa quả](anh-3)
 
 Trước khi mua theo số đông, hãy tự hỏi ba câu:
 
@@ -116,5 +110,7 @@ Trước khi mua theo số đông, hãy tự hỏi ba câu:
 - **Cần xe giá mềm, chạy nhiều mỗi ngày:** xem Wave Alpha hoặc Wave RSX. Hai mẫu này có giá mua thấp nhất trong nhóm xe xăng ở bảng trên.
 - **Cần cốp, đi phố, dễ lái:** xem Vision, nhưng hỏi giá ít nhất 3 đại lý vì mức chênh giữa các nơi không giống nhau.
 - **Đi trong thành phố, có chỗ sạc tại nhà:** Evo và Feliz đáng đưa vào danh sách. Hãy so tiền điện với tiền xăng bằng [công cụ xe điện hay xe xăng](/xe-dien-hay-xe-xang).
+
+![Người chở hàng mỗi ngày bằng xe số trên phố](anh-4)
 
 Khi đã còn hai mẫu, đặt chúng cạnh nhau trong [công cụ so sánh 2 xe máy](/so-sanh-xe) để xem giá lăn bánh, mức ăn xăng và tổng chi phí sau 3 năm. Vẫn chưa biết bắt đầu từ đâu thì đọc [cẩm nang chọn xe máy](/chon-xe-may) trước. Thứ hạng bán chạy có thể đổi sau một tháng, còn chiếc xe thì theo bạn nhiều năm.
