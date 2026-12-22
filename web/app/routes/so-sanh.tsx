@@ -1,5 +1,6 @@
 // /so-sanh-xe: đặt 2 xe cạnh nhau (giá lăn bánh, thông số, tiền xăng, tổng chi phí). Cùng model với lúc build.
 // Đọc/ghi lựa chọn trong địa chỉ (?a=&b=&km=&nam=&kv=) để chia sẻ link so sánh.
+import { ChonXeSteps } from '../components/tool/ChonXeSteps';
 import { useEffect, useRef, useState } from 'react';
 import type { Route } from './+types/so-sanh';
 import type { ViewData } from '../types/page';
@@ -76,8 +77,8 @@ export default function SoSanh({ loaderData: d }: Route.ComponentProps) {
 
   return (
     <div className="container tool-page">
+      <ChonXeSteps at={1} />
       <h1 className="pg-h1">So sánh 2 xe máy</h1>
-      <p className="t-small muted">Chưa biết chọn xe nào? <a href="/tim-xe">Tìm xe theo ngân sách và quãng đường</a> rồi so 2 xe đứng đầu.</p>
 
       <form id="sosanh" className="ss-form" noValidate onSubmit={(e) => e.preventDefault()}>
         <Select id="a" label="Xe thứ nhất" groups={d.carsA} value={f.a} onChange={(a) => set({ a })} />

@@ -29,9 +29,8 @@ export const MENU = [
   { title: 'Tính toán', links: [
     { label: 'Chi phí nuôi xe', href: '/chi-phi-nuoi-xe' },
     { label: 'Trả góp xe máy', href: '/tra-gop-xe-may' },
-    { label: 'So sánh 2 xe', href: '/so-sanh-xe' },
     { label: 'Giá lăn bánh', href: '/gia-lan-banh' },
-    { label: 'Tìm xe hợp với bạn', href: '/tim-xe' },
+    { label: 'Chọn xe (tìm, so sánh 2 xe)', href: '/tim-xe' },
     { label: 'Xe điện hay xe xăng', href: '/xe-dien-hay-xe-xang' },
     { label: 'Phí sang tên xe cũ', href: '/phi-sang-ten-xe' },
   ] },

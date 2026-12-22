@@ -1,5 +1,6 @@
 // /tim-xe: chọn ngân sách, km/ngày, loại xe, nơi đăng ký → xếp xe theo tổng chi phí (cùng model với lúc build).
 // Lựa chọn giữ trong địa chỉ (?budget=&km=&type=&area=).
+import { ChonXeSteps } from '../components/tool/ChonXeSteps';
 import { useEffect, useState } from 'react';
 import type { Route } from './+types/tim-xe';
 import type { ViewData } from '../types/page';
@@ -38,6 +39,7 @@ export default function TimXe({ loaderData: d }: Route.ComponentProps) {
 
   return (
     <div className="container tool-page">
+      <ChonXeSteps at={0} />
       <h1 className="pg-h1">Tìm xe hợp với bạn</h1>
 
       <div className="tk-grid">

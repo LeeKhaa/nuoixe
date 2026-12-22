@@ -688,6 +688,7 @@ body.has-result-bar .chat-launcher { bottom: calc(76px + var(--space-3)); }
 .tk-sum span { font-size: 13px; color: var(--muted); }
 .tk-empty { margin: 0; padding: 18px; color: var(--muted); }
 .tk-next { margin: 0; padding: var(--space-3) 18px; border-top: 1px solid var(--line); }
+.tk-next .btn { max-width: 100%; height: auto; min-height: var(--control-h-sm); white-space: normal; text-align: left; }
 .tk-empty[hidden] { display: none; }
 .tk-verdict { padding: 18px; display: flex; gap: 14px; align-items: flex-start; }
 .tk-ic { flex: none; width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: var(--primary-soft); color: var(--on-primary-soft); }
@@ -1640,3 +1641,12 @@ a.bn-thumb { text-decoration: none; }
 
 /* Chân trang: đoạn giới thiệu dưới logo (bản React không dùng style viết trong thẻ) */
 .site-footer__about { margin: 12px 0 0; max-width: 340px; }
+/* Luồng chọn xe: thanh bước chung Tìm xe → So sánh */
+.cx-steps { display: flex; align-items: center; gap: var(--space-3); margin: var(--space-4) 0 var(--space-3); font-size: 14px; }
+.cx-steps a, .cx-steps [aria-current] { white-space: nowrap; }
+.cx-steps__t { font-weight: 600; color: var(--muted); }
+.cx-steps ol { display: flex; gap: var(--space-2); margin: 0; padding: 0; list-style: none; }
+.cx-steps a, .cx-steps [aria-current] { display: inline-flex; align-items: center; gap: var(--space-2); min-height: var(--control-h-sm); padding: 0 var(--space-3); border: 1px solid var(--line); border-radius: var(--radius-pill); color: var(--ink); text-decoration: none; }
+.cx-steps [aria-current] { border-color: var(--primary); background: var(--primary-soft); color: var(--on-primary-soft); font-weight: 600; }
+.cx-steps b { display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: var(--surface); font-size: 12px; }
+.cx-steps [aria-current] b { background: var(--primary); color: var(--on-primary); }

@@ -127,8 +127,7 @@ export function home(today = moc.vnToday()) {
         ] },
         { title: 'Tra cứu', items: [
           { name: 'Giá và ăn xăng các xe', note: `${cars.length} xe`, href: '/xe' },
-          { name: 'So sánh 2 xe', note: 'thông số, tiền xăng', href: '/so-sanh-xe' },
-          { name: 'Tìm xe hợp với bạn', note: 'theo ngân sách', href: '/tim-xe' },
+          { name: 'Chọn xe', note: 'tìm theo ngân sách, so 2 xe', href: '/tim-xe' },
           { name: 'Mức phạt xe máy', note: 'tiền phạt, trừ điểm', href: '/muc-phat-xe-may' },
           { name: 'Mức phạt ô tô', note: 'xe con, khách, tải', href: '/muc-phat-o-to' },
         ] },

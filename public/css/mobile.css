@@ -172,3 +172,9 @@ html.js .bl-rail { display: none; }
 }
 /* Mức phạt: danh sách vài trăm lỗi, chỉ vẽ phần đang xem */
 .mp-table tbody tr:nth-child(n+6) { content-visibility: auto; contain-intrinsic-size: auto 140px; }
+
+/* Thanh bước Chọn xe: bỏ chữ "Chọn xe", 2 bước chia đều một hàng */
+.cx-steps__t { display: none; }
+.cx-steps, .cx-steps ol { width: 100%; }
+.cx-steps li { flex: 1; }
+.cx-steps a, .cx-steps [aria-current] { width: 100%; justify-content: center; padding: 0 var(--space-2); font-size: 13px; }

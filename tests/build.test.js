@@ -398,7 +398,7 @@ test('trang /so-sanh-xe: có kết quả dựng sẵn, nút So sánh trên trang
   assert.match(html, /Chưa gồm chênh lệch giá đại lý/);
   assert.match(html, /Chưa gồm nhớt, bảo dưỡng/);
   assert.match(html, /honda\.com\.vn\/xe-may\/san-pham\/air-blade-160125/);
-  assert.match(read('/index.html'), /href="\/so-sanh-xe"/);
+  assert.match(read('/index.html'), /href="\/tim-xe"/);
   assert.match(read('/xe/air-blade-160/index.html'), /href="\/so-sanh-xe\?a=air-blade-160&amp;b=/);
 });
 
@@ -961,7 +961,8 @@ test('nhận diện thương hiệu: WebSite/Organization có alternateName, Gi�
   for (const q of faq) assert.ok(html.includes(`<h3>${q.name}</h3>`), q.name);
 });
 
-test('tìm xe và so sánh 2 xe dẫn qua lại', () => {
+test('luồng Chọn xe: Tìm xe → So sánh 2 xe, chung thanh bước; menu 1 mục', () => {
   assert.match(read('/tim-xe/index.html'), /class="tk-next"><a [^>]*href="\/so-sanh-xe\?a=[a-z0-9-]+&amp;b=[a-z0-9-]+"/);
-  assert.match(read('/so-sanh-xe/index.html'), /href="\/tim-xe">Tìm xe theo ngân sách/);
+  assert.match(read('/so-sanh-xe/index.html'), /class="cx-steps"[\s\S]*href="\/tim-xe"/);
+  assert.match(read('/tim-xe/index.html'), /aria-current="step"><b>1<\/b>Tìm xe/);
 });
