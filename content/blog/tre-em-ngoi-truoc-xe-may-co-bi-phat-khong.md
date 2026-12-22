@@ -74,6 +74,8 @@ Chỗ khác nằm ở nghị định xử phạt. Điểm i khoản 2 Điều 7 
 - **Trẻ dưới 6 tuổi không đội mũ:** người lái không bị phạt, nhưng vẫn là chưa làm đúng yêu cầu của luật.
 - **Trẻ từ 6 tuổi không đội mũ hoặc đội mà không cài quai:** người lái bị phạt {{sl.phat-xm-400-tu}} đến {{sl.phat-xm-400-den}}.
 
+Lỗi không đội mũ đang được nghiên cứu theo hướng chỉ cảnh cáo ở lần đầu, nhưng chưa có hiệu lực: xem bài [sửa đổi Nghị định 168](/blog/sua-doi-nghi-dinh-168).
+
 ![Bé ngồi sau mẹ đội mũ vải thay vì mũ bảo hiểm](anh-3)
 
 Khi mua mũ cho con, chọn mũ đúng cỡ đầu (đội vào không xoay, cài quai còn vừa một ngón tay dưới cằm) và có dấu hợp quy theo QCVN 2:2021/BKHCN, quy chuẩn quốc gia về mũ bảo hiểm cho người đi mô tô, xe máy. Mũ người lớn đội cho trẻ thường rộng, khi ngã dễ tuột hoặc lệch che mắt.

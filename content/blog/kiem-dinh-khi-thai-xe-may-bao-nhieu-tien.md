@@ -52,7 +52,7 @@ Lộ trình theo Điều 4 khoản 1 Quyết định 13/2026/QĐ-TTg:
 | Hải Phòng, Huế, Đà Nẵng, Cần Thơ | 01/07/2028 |
 | Các tỉnh còn lại | 01/07/2030 (địa phương có thể áp dụng sớm hơn) |
 
-Ngày bắt đầu không có nghĩa mọi xe phải kiểm ngay hôm đó. Điều 6 khoản 2 của quyết định cho **{{sl.kdkt-gia-han}}** kể từ ngày địa phương bắt đầu để xe hoàn thành kiểm định; sau thời hạn này lực lượng chức năng mới kiểm tra, xử lý. Riêng Hà Nội và TP.HCM còn một mốc nữa: từ **01/01/2028**, xe máy chạy trong hai thành phố phải đạt khí thải **Mức 2 trở lên** (Điều 4 khoản 9).
+Ngày bắt đầu không có nghĩa mọi xe phải kiểm ngay hôm đó. Điều 6 khoản 2 của quyết định cho **{{sl.kdkt-gia-han}}** kể từ ngày địa phương bắt đầu để xe hoàn thành kiểm định; sau thời hạn này lực lượng chức năng mới kiểm tra, xử lý. Riêng Hà Nội và TP.HCM còn một mốc nữa: từ **01/01/2028**, xe máy chạy trong hai thành phố phải đạt khí thải **Mức 2 trở lên** (Điều 4 khoản 9). Người hay đi vào trung tâm Hà Nội cần xem thêm lộ trình [cấm xe máy xăng Vành đai 1](/blog/cam-xe-may-xang-vanh-dai-1), vì vùng này dự kiến đòi mức cao hơn.
 
 Muốn biết xe của mình phải kiểm từ ngày nào và phải đạt mức nào, nhập nơi đăng ký và năm sản xuất ở [công cụ tra lịch kiểm định khí thải xe máy](/kiem-dinh-khi-thai).
 

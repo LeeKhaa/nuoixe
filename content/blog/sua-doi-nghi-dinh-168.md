@@ -51,7 +51,7 @@ Cột giữa là số tiền bạn phải nộp nếu bị xử phạt lúc này
 
 Nhìn theo hàng ngang mới thấy đây **không phải một đợt giảm phạt chung**. Người lỡ một lần được nhẹ đi, người quen vượt đèn đỏ thì nặng lên. Nếu lấy mức thấp nhất hiện nay làm gốc, vượt đèn đỏ lần hai sẽ từ 8 triệu đồng và lần ba từ 12 triệu đồng. Đó là phép nhân của chúng tôi để bạn dễ hình dung, không phải con số trong dự thảo.
 
-Lỗi không đội mũ cũng có một điểm dễ bỏ qua: hiện nay lỗi này **chỉ phạt tiền, không trừ điểm**. Theo hướng mới, từ lần hai sẽ có thêm trừ điểm bằng lái. Tiết kiệm được lần đầu nhưng lần sau mất cả tiền lẫn điểm.
+Lỗi không đội mũ cũng có một điểm dễ bỏ qua: hiện nay lỗi này **chỉ phạt tiền, không trừ điểm** (chở con nhỏ có ngoại lệ riêng, xem bài [trẻ em ngồi trước xe máy](/blog/tre-em-ngoi-truoc-xe-may-co-bi-phat-khong)). Theo hướng mới, từ lần hai sẽ có thêm trừ điểm bằng lái. Tiết kiệm được lần đầu nhưng lần sau mất cả tiền lẫn điểm.
 
 ## Quá vạch dừng và vượt đèn đỏ khác nhau thế nào?
 
