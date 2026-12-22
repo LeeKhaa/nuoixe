@@ -1,5 +1,5 @@
 {
-  "hash": "4a167f7f425f",
+  "hash": "73d56dda3872",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,26 +11,13 @@
         800,
         1200
       ],
-      "spec": "tim:vietnam traffic police motorbike street:1:pexels",
+      "spec": "pexels:29952041",
       "nguon": "pexels",
-      "query": "vietnam traffic police motorbike street",
-      "chon": 1,
-      "chosen": "pexels:28994779",
-      "ungVien": [
-        "pexels:28994779",
-        "pexels:32081868",
-        "pexels:27403219",
-        "pexels:27349707",
-        "pexels:35424595",
-        "pexels:35761236",
-        "pexels:30726420",
-        "pexels:29952041"
-      ],
-      "moTa": "Vietnamese traffic officer checks information on the street. Urban setting with graffiti.",
-      "credit": "Ảnh: Mehrajul Karim · Pexels",
-      "artist": "Mehrajul Karim",
+      "moTa": "Vietnamese traffic police on a Honda motorcycle in the city streets.",
+      "credit": "Ảnh: Gia Tuấn Nguyễn · Pexels",
+      "artist": "Gia Tuấn Nguyễn",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/urban-vietnamese-traffic-officer-in-action-28994779/"
+      "source": "https://www.pexels.com/photo/close-up-of-vietnamese-traffic-police-motorcycle-29952041/"
     },
     {
       "file": "2.jpg",
@@ -41,26 +28,13 @@
         800,
         1200
       ],
-      "spec": "tim:motorbikes waiting red light intersection vietnam:1:pexels",
+      "spec": "pexels:30726394",
       "nguon": "pexels",
-      "query": "motorbikes waiting red light intersection vietnam",
-      "chon": 1,
-      "chosen": "pexels:37350267",
-      "ungVien": [
-        "pexels:37350267",
-        "pexels:41778424",
-        "pexels:41766674",
-        "pexels:33125219",
-        "pexels:36660883",
-        "pexels:37985372",
-        "pexels:19957304",
-        "pexels:36913445"
-      ],
-      "moTa": "Motorbikes waiting at an intersection on a busy city road with traffic.",
-      "credit": "Ảnh: Pew Nguyen · Pexels",
-      "artist": "Pew Nguyen",
+      "moTa": "Busy street scene in an urban area with numerous motorbikes and riders at a traffic intersection.",
+      "credit": "Ảnh: Pham Huynh  Tuan Vy · Pexels",
+      "artist": "Pham Huynh  Tuan Vy",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/busy-urban-intersection-with-motorbikes-in-traffic-37350267/"
+      "source": "https://www.pexels.com/photo/dense-urban-traffic-with-motorbikes-in-city-street-30726394/"
     },
     {
       "file": "3.jpg",
@@ -71,26 +45,26 @@
         800,
         1200
       ],
-      "spec": "tim:vietnam man riding motorbike without helmet:1:pexels",
+      "spec": "tim:vietnam couple scooter no helmet street:1:pexels",
       "nguon": "pexels",
-      "query": "vietnam man riding motorbike without helmet",
+      "query": "vietnam couple scooter no helmet street",
       "chon": 1,
-      "chosen": "pexels:6426067",
+      "chosen": "pexels:34095207",
       "ungVien": [
-        "pexels:6426067",
-        "pexels:14020941",
-        "pexels:40664547",
-        "pexels:37098544",
-        "pexels:20881574",
-        "pexels:31549587",
-        "pexels:1066207",
+        "pexels:34095207",
+        "pexels:33771526",
+        "pexels:36634553",
+        "pexels:40550792",
+        "pexels:30407615",
+        "pexels:5857004",
+        "pexels:2136763",
         "pexels:30726385"
       ],
-      "moTa": "Man sitting on a scooter parked by a city street, captured in a candid moment.",
-      "credit": "Ảnh: Lan Yao · Pexels",
-      "artist": "Lan Yao",
+      "moTa": "A couple on a motorbike in the bustling streets of Bến Tre, Vietnam.",
+      "credit": "Ảnh: NGUYỄN THÀNH NHƠN · Pexels",
+      "artist": "NGUYỄN THÀNH NHƠN",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/a-man-on-a-scooter-6426067/"
+      "source": "https://www.pexels.com/photo/motorbike-ride-on-busy-vietnamese-street-34095207/"
     },
     {
       "file": "4.jpg",
@@ -101,26 +75,13 @@
         800,
         1200
       ],
-      "spec": "tim:vietnam motorbikes rush hour helmets street:1:pexels",
+      "spec": "pexels:36634656",
       "nguon": "pexels",
-      "query": "vietnam motorbikes rush hour helmets street",
-      "chon": 1,
-      "chosen": "pexels:36660890",
-      "ungVien": [
-        "pexels:36660890",
-        "pexels:30726394",
-        "pexels:30726385",
-        "pexels:36660883",
-        "pexels:36649327",
-        "pexels:33125219",
-        "pexels:36634656",
-        "pexels:41067366"
-      ],
-      "moTa": "Bustling evening street traffic in Hanoi featuring motorcyclists wearing helmets and colorful city lights.",
-      "credit": "Ảnh: Thang Nguyen · Pexels",
-      "artist": "Thang Nguyen",
+      "moTa": "Colorful scene of bustling motorbike traffic on a vibrant street in Vietnam.",
+      "credit": "Ảnh: Man Fong Wong · Pexels",
+      "artist": "Man Fong Wong",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/evening-traffic-scene-in-hanoi-with-motorcyclists-36660890/"
+      "source": "https://www.pexels.com/photo/busy-motorbike-traffic-on-vietnamese-street-36634656/"
     }
   ]
 }
