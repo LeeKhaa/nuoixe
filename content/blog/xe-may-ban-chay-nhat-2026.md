@@ -1,8 +1,8 @@
 ---
 title: "Xe máy bán chạy nhất 2026: mẫu nào dẫn đầu, nên mua không?"
 description: "Xe máy bán chạy nhất 2026 tại Việt Nam là mẫu nào? Doanh số Evo, Feliz, Wave RSX, Vision, giá thật ở đại lý tháng 12 và cách chọn xe hợp nhu cầu của bạn."
-date: 2026-12-22T16:40
-draft: true
+date: 2026-12-22T16:22
+reviewed: 2026-12-22
 keyword: "xe máy bán chạy nhất 2026"
 category: chon-xe
 tool: /so-sanh-xe
