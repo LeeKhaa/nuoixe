@@ -1,8 +1,8 @@
 ---
 title: "Sửa đổi Nghị định 168: lỗi xe máy nào có thể giảm phạt?"
 description: "Sửa đổi Nghị định 168: lỗi xe máy nào có thể chỉ bị cảnh cáo lần đầu, lỗi nào phạt nặng hơn khi tái phạm, khi nào áp dụng và mức phạt hiện hành ra sao."
-date: 2026-12-22T08:45
-draft: true
+date: 2026-12-22T08:26
+reviewed: 2026-12-22
 keyword: "sửa đổi nghị định 168"
 category: luat-xe
 tool: /muc-phat-xe-may
