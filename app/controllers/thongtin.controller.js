@@ -42,7 +42,7 @@ export function giaXang(today = vnToday()) {
     view: 'pages/gia-xang',
     data: {
       ...meta({
-        title: 'Giá xăng hôm nay và lịch sử điều chỉnh giá xăng E10 RON 95',
+        title: `Giá xăng hôm nay: E10 RON 95 ${formatVND(x.price)}/lít (từ ${formatDate(x.effective.slice(0, 10))})`,
         description: `Giá xăng E10 RON 95-III kỳ này ${formatVND(x.price)}/lít (vùng 1, Petrolimex, từ ${formatDate(x.effective.slice(0, 10))}). Biểu đồ và bảng giá qua từng kỳ điều chỉnh, mỗi kỳ có link thông cáo gốc.`,
         path: '/gia-xang',
         current: '/gia-xang',

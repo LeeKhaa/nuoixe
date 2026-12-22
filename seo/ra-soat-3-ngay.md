@@ -4,6 +4,33 @@
 
 ## Các lần rà
 
+### 2026-12-22 (D = 20/12)
+
+Nguồn: Search Console qua Windsor.ai (`sc-domain:camnangxeviet.com`), số mới nhất đến 20/12. Vị trí TB tính trung bình theo hiển thị.
+
+| Kỳ | Nhấp | Hiển thị | CTR | Vị trí TB |
+|---|---|---|---|---|
+| 3 ngày 18–20/12 | 8 | 1.299 | 0,62% | 18,6 |
+| 3 ngày trước 15–17/12 | 8 | 1.037 | 0,77% | 14,3 |
+| 7 ngày 14–20/12 | 19 | 2.640 | 0,72% | 16,7 |
+| 7 ngày trước 07–13/12 | 10 | 1.226 | 0,82% | 16,6 (Google mới thấy site từ 08/12, không so % được) |
+
+- 3 ngày: nhấp đi ngang, hiển thị +25%, 20/12 cao nhất từ trước tới nay (515 hiển thị, 4 nhấp).
+- **Vị trí TB 19/12 = 25,5 không phải tụt hạng.** Ngày đó 348 URL có hiển thị (ngày thường 66–93), phần lớn đúng 1 hiển thị, vị trí rải tới ~325, đa số là trang câu hỏi thi. Dạng này giống một lượt tìm liệt kê gần hết trang của site (kiểu `site:`, suy đoán, GSC không ghi query). 20/12 về 16,8. Các trang chính giữ hạng, chưa thấy dấu hiệu bản React (lên tối 19/12) làm mất hạng.
+- **Top trang 3 ngày** (nhấp / hiển thị / vị trí): /blog/cach-tinh-tien-xang-di-lam 1 / 389 / 7,1 · /blog/thi-bang-lai-a1-bao-nhieu-cau 0 / 73 / 12,4 · /tra-gop-xe-may 0 / 57 / 27,5 · /blog/xe-may-bao-nhieu-kg 0 / 53 / 6,7 · /blog/1-lit-xang-xe-may-di-duoc-bao-nhieu-km 1 / 52 / 9,7.
+- **Top query không thương hiệu 28 ngày**: "cửa chui" 24 hiển thị vt 19,0 · "trả góp xe máy" 23 vt 64,1 (/mua-xe-tra-gop) · "mua xe máy trả góp" 20 vt 73,8 · "xe máy trả góp" 20 vt 73,8.
+- **Biến động thật** (≥ 20% và ≥ 30 nhấp hoặc ≥ 300 hiển thị): /blog/cach-tinh-tien-xang-di-lam 290 → 389 hiển thị (+34%), vị trí giữ 7,1, nhấp 2 → 1. Đang đo title đến 31/12, chưa sửa.
+- **Thử nghiệm đến hạn**: không có (sớm nhất 25/12 title trang thi/lăn bánh, 26/12 cach-tinh-tien-xang-di-lam). Đọc sớm: từ 18/12 CTR cach-tinh-tien-xang-di-lam 0,26% (1/389), title mới chưa cho thấy cải thiện; chờ đủ hạn.
+- **CTR thấp** (vt ≤ 10, ≥ 50 hiển thị 28 ngày, CTR < 2%): cach-tinh-tien-xang-di-lam (1.147, 0,44%), /xe/vision (92, 1,09%), /xe/vario-125 (59, 0%) đang đo đến 31/12; **/gia-xang (66, 0%, vt 9,9)** và **xe-may-bao-nhieu-kg (53, 0%, vt 6,7)** sửa lần này; 1-lit-xang (52, 1,92%, vt 9,7) sát ngưỡng, mới có số 2 ngày: để lần sau.
+- **Gần trang 1**: "cửa chui" 24 hiển thị vt 19,0 (/thi-bang-lai-xe-may/cau-376): sửa lần này.
+- **Ăn thịt từ khóa**: "tính trả góp xe máy" /tra-gop-xe-may 49,8 trên /mua-xe-tra-gop 67,5; "tính lãi suất trả góp xe máy" 47 trên 78,7: trang đúng đứng trên. "1 lít xăng xe sirius…": bài blog 10, /xe/sirius 13, mỗi trang 1 hiển thị, chưa đáng xử lý.
+- **Bài mới** (3–21 ngày): lên nhanh: xe-may-bao-nhieu-kg 53, 1-lit-xang 52, mua-xe-may-bao-nhieu-ngay-co-bien-so 27 (vt 8,2), thi-bang-lai-a1-hay-a 26 (vt 7,8), thi-bang-lai-a1-bao-lau-co-bang 15 (vt 6,8). Còn 0 hiển thị: dung-tich-binh-xang-xe-may (7 ngày), xe-may-dien-bao-nhieu-tuoi-duoc-di (3 ngày). Bài ≥ 14 ngày: chi-phi-nuoi-xe-may-1-thang 4 hiển thị (vt 83), lai-phang-va-lai-giam-dan 1 (vt 69): đã được index, có trong sitemap, 11 và 7 trang link vào; lãi phẳng đang đo đến 28/12.
+- **Trang rơi** (mất ≥ 50%, kỳ trước ≥ 100 hiển thị): không.
+- **Đã hiệu chỉnh** (PR "Rà soát 3 ngày 22/12", đo lại 05/01): title /gia-xang có giá và ngày kỳ; title + description xe-may-bao-nhieu-kg nêu tên xe; giải thích câu 376 "Cửa chui" thêm số hiệu và ý nghĩa biển.
+- **Chờ duyệt**: không.
+- **Dữ liệu thiếu**: Lượt dùng (/admin, sau Cloudflare Access) chưa có số; Windsor chỉ nối searchconsole, chưa nối GA4.
+- Lần sau (25/12) xem: 1-lit-xang còn CTR < 2% không; dung-tich-binh-xang-xe-may có hiển thị chưa; title trang thi/lăn bánh đến hạn đo; /thi-bang-lai-xe-may (41 hiển thị ngày 20/12, vt 68).
+
 ### 2026-12-19 (D = 17/12)
 
 Nguồn: Search Console qua Windsor.ai (`sc-domain:camnangxeviet.com`), số mới nhất đến 17/12. Vị trí TB tính trung bình theo hiển thị.
