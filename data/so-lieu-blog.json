@@ -2908,6 +2908,266 @@
           "quote": "Bình ắc quy GS GTZ5S 12V-3,5Ah"
         }
       ]
+    },
+    {
+      "key": "bc-evo-t3",
+      "value": 52000,
+      "unit": "xe",
+      "note": "Doanh số VinFast Evo tháng 3/2026 (khoảng), CafeF 09/04/2026",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://cafef.vn/vinfast-ban-bao-nhieu-xe-may-dien-mot-thang-ma-phai-day-cong-suat-nha-may-len-toi-da-18826040910311716.chn",
+          "quote": "Evo với khoảng 52.000 xe - đứng đầu toàn thị trường xe máy Việt Nam"
+        }
+      ]
+    },
+    {
+      "key": "bc-feliz-t3",
+      "value": 24000,
+      "unit": "xe",
+      "note": "Doanh số VinFast Feliz tháng 3/2026 (hơn), CafeF 09/04/2026",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://cafef.vn/vinfast-ban-bao-nhieu-xe-may-dien-mot-thang-ma-phai-day-cong-suat-nha-may-len-toi-da-18826040910311716.chn",
+          "quote": "Feliz với hơn 24.000 xe - đứng thứ hai toàn thị trường"
+        }
+      ]
+    },
+    {
+      "key": "bc-rsx-t3",
+      "value": 18532,
+      "unit": "xe",
+      "note": "Doanh số Honda Wave RSX tháng 3/2026, CafeF 09/04/2026",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://cafef.vn/vinfast-ban-bao-nhieu-xe-may-dien-mot-thang-ma-phai-day-cong-suat-nha-may-len-toi-da-18826040910311716.chn",
+          "quote": "mẫu xe xăng bán chạy nhất của Honda là Wave RSX đạt 18.532 xe"
+        }
+      ]
+    },
+    {
+      "key": "bc-vision-t3",
+      "value": 15433,
+      "unit": "xe",
+      "note": "Doanh số Honda Vision tháng 3/2026, CafeF 09/04/2026",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://cafef.vn/vinfast-ban-bao-nhieu-xe-may-dien-mot-thang-ma-phai-day-cong-suat-nha-may-len-toi-da-18826040910311716.chn",
+          "quote": "Honda Vision với 15.433 xe xếp thứ tư"
+        }
+      ]
+    },
+    {
+      "key": "bc-honda-t11",
+      "value": 201544,
+      "unit": "xe",
+      "note": "Doanh số xe máy Honda Việt Nam tháng 11/2026, Dân Trí 09/12/2026",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://dantri.com.vn/o-to-xe-may/honda-ban-hon-200000-xe-may-trong-thang-11-truoc-ap-luc-cua-xe-dien-hoa-20261209105537444.htm",
+          "quote": "trong tháng 11, doanh số của mảng kinh doanh xe máy của HVN đạt 201.544 xe"
+        }
+      ]
+    },
+    {
+      "key": "bc-toan-tt-10t",
+      "value": 3382799,
+      "unit": "xe",
+      "note": "Tổng doanh số xe máy tại Việt Nam 10 tháng 2026 (McD), CafeF 26/11/2026",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://cafef.vn/honda-tang-doanh-so-xe-may-dien-481-selex-motors-tang-nhanh-gap-13-lan-dat-bike-cu-3-xe-may-ban-ra-o-viet-nam-co-1-xe-may-dien-188261126214920611.chn",
+          "quote": "tổng doanh số xe máy tại Việt Nam trong 10 tháng đầu năm 2026 đạt 3.382.799 chiếc"
+        }
+      ]
+    },
+    {
+      "key": "bc-dien-10t",
+      "value": 1078723,
+      "unit": "xe",
+      "note": "Doanh số xe máy điện tại Việt Nam 10 tháng 2026 (McD), CafeF 26/11/2026",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://cafef.vn/honda-tang-doanh-so-xe-may-dien-481-selex-motors-tang-nhanh-gap-13-lan-dat-bike-cu-3-xe-may-ban-ra-o-viet-nam-co-1-xe-may-dien-188261126214920611.chn",
+          "quote": "doanh số xe máy điện tại Việt Nam đạt 1.078.723 chiếc, tăng 77,8% so với cùng kỳ"
+        }
+      ]
+    },
+    {
+      "key": "bc-dien-ty-trong",
+      "value": 31.9,
+      "unit": "%",
+      "note": "Tỷ trọng xe máy điện trong tổng doanh số 10 tháng 2026, CafeF 26/11/2026",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://cafef.vn/honda-tang-doanh-so-xe-may-dien-481-selex-motors-tang-nhanh-gap-13-lan-dat-bike-cu-3-xe-may-ban-ra-o-viet-nam-co-1-xe-may-dien-188261126214920611.chn",
+          "quote": "Tỷ trọng xe máy điện trong tổng doanh số xe máy cũng tăng từ khoảng 22,3% lên 31,9%."
+        }
+      ]
+    },
+    {
+      "key": "bc-dien-ty-trong-2025",
+      "value": 22.3,
+      "unit": "%",
+      "note": "Tỷ trọng xe máy điện cùng kỳ năm 2025, CafeF 26/11/2026",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://cafef.vn/honda-tang-doanh-so-xe-may-dien-481-selex-motors-tang-nhanh-gap-13-lan-dat-bike-cu-3-xe-may-ban-ra-o-viet-nam-co-1-xe-may-dien-188261126214920611.chn",
+          "quote": "Tỷ trọng xe máy điện trong tổng doanh số xe máy cũng tăng từ khoảng 22,3% lên 31,9%."
+        }
+      ]
+    },
+    {
+      "key": "bc-vinfast-tang",
+      "value": 123.5,
+      "unit": "%",
+      "note": "Mức tăng doanh số xe máy VinFast 10 tháng 2026 so với cùng kỳ, CafeF 26/11/2026",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://cafef.vn/honda-tang-doanh-so-xe-may-dien-481-selex-motors-tang-nhanh-gap-13-lan-dat-bike-cu-3-xe-may-ban-ra-o-viet-nam-co-1-xe-may-dien-188261126214920611.chn",
+          "quote": "Với mức tăng trưởng 123,5%, VinFast là thương hiệu duy nhất trong nhóm 15 hãng"
+        }
+      ]
+    },
+    {
+      "key": "bc-yamaha-tang",
+      "value": 27.7,
+      "unit": "%",
+      "note": "Mức tăng doanh số xe máy Yamaha 10 tháng 2026 so với cùng kỳ, CafeF 26/11/2026",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://cafef.vn/honda-tang-doanh-so-xe-may-dien-481-selex-motors-tang-nhanh-gap-13-lan-dat-bike-cu-3-xe-may-ban-ra-o-viet-nam-co-1-xe-may-dien-188261126214920611.chn",
+          "quote": "Đứng thứ ba là Yamaha với mức tăng trưởng 27,7%, cao hơn tốc độ tăng chung của thị trường."
+        }
+      ]
+    },
+    {
+      "key": "bc-vamm-q3",
+      "value": 686661,
+      "unit": "xe",
+      "note": "Doanh số 5 thành viên VAMM quý III/2026, Báo Công Thương 09/10/2026",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://congthuong.vn/hon-686-000-xe-may-duoc-ban-ra-trong-quy-iii-2026-476242.html",
+          "quote": "doanh số bán hàng của các thành viên đạt 686.661 xe trong quý III/2026"
+        }
+      ]
+    },
+    {
+      "key": "evo-gia-tu",
+      "value": 14.5,
+      "unit": "triệu đồng",
+      "note": "Giá VinFast Evo kèm pin thấp nhất, áp dụng từ 02/12/2026, Auto5 03/12/2026",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://auto5.vn/344-loat-xe-may-dien-vinfast-cap-nhat-gia-ban-tu-thang-12-2026-khach-viet-co-them-lua-chon-duoi-15-trieu-dong-d184151.html",
+          "quote": "Đối với dòng Evo, giá mua xe kèm pin dao động từ 14,5 - 26,9 triệu đồng, tùy mẫu."
+        }
+      ]
+    },
+    {
+      "key": "evo-gia-den",
+      "value": 26.9,
+      "unit": "triệu đồng",
+      "note": "Giá VinFast Evo kèm pin cao nhất, áp dụng từ 02/12/2026, Auto5 03/12/2026",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://auto5.vn/344-loat-xe-may-dien-vinfast-cap-nhat-gia-ban-tu-thang-12-2026-khach-viet-co-them-lua-chon-duoi-15-trieu-dong-d184151.html",
+          "quote": "Đối với dòng Evo, giá mua xe kèm pin dao động từ 14,5 - 26,9 triệu đồng, tùy mẫu."
+        }
+      ]
+    },
+    {
+      "key": "feliz-gia-tu",
+      "value": 23,
+      "unit": "triệu đồng",
+      "note": "Giá VinFast Feliz kèm pin thấp nhất, áp dụng từ 02/12/2026, Auto5 03/12/2026",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://auto5.vn/344-loat-xe-may-dien-vinfast-cap-nhat-gia-ban-tu-thang-12-2026-khach-viet-co-them-lua-chon-duoi-15-trieu-dong-d184151.html",
+          "quote": "các mẫu thuộc dòng Feliz có giá từ 23 - 24,7 triệu đồng"
+        }
+      ]
+    },
+    {
+      "key": "feliz-gia-den",
+      "value": 24.7,
+      "unit": "triệu đồng",
+      "note": "Giá VinFast Feliz kèm pin cao nhất, áp dụng từ 02/12/2026, Auto5 03/12/2026",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://auto5.vn/344-loat-xe-may-dien-vinfast-cap-nhat-gia-ban-tu-thang-12-2026-khach-viet-co-them-lua-chon-duoi-15-trieu-dong-d184151.html",
+          "quote": "các mẫu thuộc dòng Feliz có giá từ 23 - 24,7 triệu đồng"
+        }
+      ]
+    },
+    {
+      "key": "vision-dl-tu",
+      "value": 33000000,
+      "unit": "đ",
+      "note": "Giá đại lý Honda Vision bản Tiêu chuẩn, khảo sát tháng 12/2026",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://doanhnghiepkinhtexanh.vn/bang-gia-xe-honda-vision-thang-122026-dai-ly-cao-hon-niem-yet-34-trieu-a57260.html",
+          "quote": "Vision đang được bán với giá từ 33.000.000 đồng ở bản Tiêu chuẩn đến 40.000.000 đồng ở bản Thể thao"
+        }
+      ]
+    },
+    {
+      "key": "vision-dl-den",
+      "value": 40000000,
+      "unit": "đ",
+      "note": "Giá đại lý Honda Vision bản Thể thao, khảo sát tháng 12/2026",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://doanhnghiepkinhtexanh.vn/bang-gia-xe-honda-vision-thang-122026-dai-ly-cao-hon-niem-yet-34-trieu-a57260.html",
+          "quote": "Vision đang được bán với giá từ 33.000.000 đồng ở bản Tiêu chuẩn đến 40.000.000 đồng ở bản Thể thao"
+        }
+      ]
+    },
+    {
+      "key": "wave-dl-tu",
+      "value": 18000000,
+      "unit": "đ",
+      "note": "Giá đại lý Honda Wave Alpha thấp nhất, khảo sát 10/12/2026",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://doanhnghiepkinhtexanh.vn/bang-gia-xe-honda-wave-alpha-thang-122026-dai-ly-tu-18-trieu-dong-a57327.html",
+          "quote": "niêm yết từ 17.957.455 đồng, giá đại lý 18.000.000-21.000.000 đồng"
+        }
+      ]
+    },
+    {
+      "key": "wave-dl-den",
+      "value": 21000000,
+      "unit": "đ",
+      "note": "Giá đại lý Honda Wave Alpha cao nhất, khảo sát 10/12/2026",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://doanhnghiepkinhtexanh.vn/bang-gia-xe-honda-wave-alpha-thang-122026-dai-ly-tu-18-trieu-dong-a57327.html",
+          "quote": "niêm yết từ 17.957.455 đồng, giá đại lý 18.000.000-21.000.000 đồng"
+        }
+      ]
     }
   ]
 }
