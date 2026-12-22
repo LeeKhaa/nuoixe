@@ -40,6 +40,11 @@ export function DocumentHead({ d }: { d: PageData }) {
     <meta name="theme-color" content="#ffffff" />
     <script dangerouslySetInnerHTML={{ __html: THEME }} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    {/* Phần thi bằng lái cài được như ứng dụng, thi khi mất mạng */}
+    {(d as { k?: { base?: string } }).k?.base && <>
+      <link rel="manifest" href="/thi-bang-lai.webmanifest" />
+      <link rel="apple-touch-icon" href="/img/app/apple-touch-icon.png" />
+    </>}
     {FONTS.map((f) => <link rel="preload" href={`/fonts/${f}-normal.woff2`} as="font" type="font/woff2" crossOrigin="" key={f} />)}
     <link rel="stylesheet" href={asset('/css/fonts.css')} />
     <link rel="stylesheet" href={asset('/css/tokens.css')} />
