@@ -2804,6 +2804,110 @@
           "quote": "số trường hợp vi phạm bị xử lý tăng 1.581.564 trường hợp"
         }
       ]
+    },
+    {
+      "key": "acquy-gt5a",
+      "value": 290000,
+      "unit": "đ",
+      "note": "Giá bình ắc quy xe máy GS GT5A 12V-5Ah, bảng giá Shop2banh cập nhật 21/12/2026, chưa kể công thay",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://shop2banh.vn/tu-van/bang-gia-binh-ac-quy-gs-chinh-hang-cho-xe-may-moi-nhat-2023-2406.html",
+          "quote": "Giá: 290.000 đ"
+        }
+      ]
+    },
+    {
+      "key": "acquy-gtz5s",
+      "value": 320000,
+      "unit": "đ",
+      "note": "Giá bình ắc quy xe máy GS GTZ5S 12V-3,5Ah, bảng giá Shop2banh cập nhật 21/12/2026, chưa kể công thay",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://shop2banh.vn/tu-van/bang-gia-binh-ac-quy-gs-chinh-hang-cho-xe-may-moi-nhat-2023-2406.html",
+          "quote": "Bình ắc quy GS GTZ5S 12V-3,5Ah | 320.000"
+        }
+      ]
+    },
+    {
+      "key": "acquy-gtz6v",
+      "value": 375000,
+      "unit": "đ",
+      "note": "Giá bình ắc quy xe máy GS GTZ6V 12V-5Ah, bảng giá Shop2banh cập nhật 21/12/2026, chưa kể công thay",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://shop2banh.vn/tu-van/bang-gia-binh-ac-quy-gs-chinh-hang-cho-xe-may-moi-nhat-2023-2406.html",
+          "quote": "Giá: 375.000 đ"
+        }
+      ]
+    },
+    {
+      "key": "acquy-gt7ah",
+      "value": 525000,
+      "unit": "đ",
+      "note": "Giá bình ắc quy xe máy GS GT7A-H 12V-7Ah, bảng giá Shop2banh cập nhật 21/12/2026, chưa kể công thay",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://shop2banh.vn/tu-van/bang-gia-binh-ac-quy-gs-chinh-hang-cho-xe-may-moi-nhat-2023-2406.html",
+          "quote": "Bình ắc quy GS GT7A-H 12V-7Ah | 525.000"
+        }
+      ]
+    },
+    {
+      "key": "acquy-gt9a",
+      "value": 550000,
+      "unit": "đ",
+      "note": "Giá bình ắc quy xe máy GS GT9A 12V-9Ah, bảng giá Shop2banh cập nhật 21/12/2026, chưa kể công thay",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://shop2banh.vn/tu-van/bang-gia-binh-ac-quy-gs-chinh-hang-cho-xe-may-moi-nhat-2023-2406.html",
+          "quote": "Bình ắc quy GS GT9A 12V-9Ah | 550.000"
+        }
+      ]
+    },
+    {
+      "key": "acquy-v-tu",
+      "value": 12.5,
+      "unit": "V",
+      "note": "Điện áp nghỉ thấp nhất của bình ắc quy xe máy 12V loại AGM còn tốt (Bennetts BikeSocial, VietNamNet 21/12/2026)",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://vietnamnet.vn/xe-may-it-su-dung-mua-dong-cach-tranh-het-dien-chet-ac-quy-2587228.html",
+          "quote": "một bình ắc quy xe máy 12V còn tốt thường có điện áp nghỉ khoảng 12,5-12,9V đối với loại AGM"
+        }
+      ]
+    },
+    {
+      "key": "acquy-v-den",
+      "value": 12.9,
+      "unit": "V",
+      "note": "Điện áp nghỉ cao nhất của bình ắc quy xe máy 12V loại AGM còn tốt (Bennetts BikeSocial, VietNamNet 21/12/2026)",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://vietnamnet.vn/xe-may-it-su-dung-mua-dong-cach-tranh-het-dien-chet-ac-quy-2587228.html",
+          "quote": "một bình ắc quy xe máy 12V còn tốt thường có điện áp nghỉ khoảng 12,5-12,9V đối với loại AGM"
+        }
+      ]
+    },
+    {
+      "key": "acquy-gtz5s-ah",
+      "value": 3.5,
+      "unit": "Ah",
+      "note": "Dung lượng bình ắc quy xe máy GS GTZ5S 12V (Shop2banh, 21/12/2026)",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://shop2banh.vn/tu-van/bang-gia-binh-ac-quy-gs-chinh-hang-cho-xe-may-moi-nhat-2023-2406.html",
+          "quote": "Bình ắc quy GS GTZ5S 12V-3,5Ah"
+        }
+      ]
     }
   ]
 }
