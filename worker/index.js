@@ -5,6 +5,7 @@ import { admin, publishScheduled } from './admin.js';
 import { dem } from './so-lieu.js';
 import { saoLuu } from './sao-luu.js';
 import { zaloWebhook, zaloCron } from './zalo.js';
+import { botCron } from './bot-viec.js';
 
 // Durable Object đếm lượt dùng (wrangler.jsonc → durable_objects)
 export { SoLieu } from './so-lieu.js';
@@ -29,6 +30,7 @@ export default {
     // Bài hẹn giờ đăng xong (hoặc lỗi) thì bot Zalo báo chủ web
     const hen = publishScheduled(now, env).catch((e) => { console.log('hen-dang lỗi', e?.stack || e); return []; });
     ctx.waitUntil(hen.then((r) => zaloCron(now, env, r)).catch((e) => console.log('zalo lỗi', e?.stack || e)));
+    ctx.waitUntil(botCron(now, env).catch((e) => console.log('giao bot lỗi', e?.stack || e)));
     ctx.waitUntil(saoLuu(now, env).catch((e) => console.log('sao-luu lỗi', e?.stack || e)));
   },
 };

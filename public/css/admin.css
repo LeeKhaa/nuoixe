@@ -473,3 +473,15 @@ button.stat:hover { box-shadow: inset 0 0 0 1px var(--line-strong); }
   .ad-log__row .ad-ext { grid-column: 3; grid-row: 1; }
   .ad-alerts__i { flex-wrap: wrap; }
 }
+
+/* Giao bot (Kế hoạch bài) và màn duyệt */
+.ad-giao { display: grid; gap: var(--space-4); }
+.ad-field { display: grid; gap: var(--space-1); }
+.ad-field > span { font-weight: 600; }
+.ad-err { color: var(--danger); margin: 0; }
+.ad-plan__bot { white-space: nowrap; }
+.ad-plan__bot a { display: inline-flex; align-items: center; gap: var(--space-1); }
+.ad-plan__bot .btn { margin-left: var(--space-1); }
+.ad-review__head { display: grid; gap: var(--space-2); margin-bottom: var(--space-4); }
+.ad-review__head p { margin: 0; }
+.ad-review__act { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-2); }

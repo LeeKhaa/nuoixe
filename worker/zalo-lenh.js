@@ -6,6 +6,7 @@ import { gh, mainHead, commitFiles, toB64, vnNow, tokenInfo } from './admin-core
 import { slugify } from '../app/models/blog.rules.js';
 import { ron95 } from '../app/models/xang.model.js';
 import { list as mocList, vnToday } from '../app/models/moc.model.js';
+import { decide } from './bot-viec.js';
 
 export const SITE = 'https://camnangxeviet.com';
 const CHO = 'zalo:cho'; // KV: lệnh đang chờ "có"
@@ -25,7 +26,7 @@ const CMDS = [
   ['cap nhat gia xang', 'cao-xang'], ['gia xang', 'xang'], ['tinh hinh', 'tinh-hinh'], ['luot dung', 'luot'],
   ['google', 'google'], ['bai moi', 'bai-moi'], ['bai nhap', 'nhap'], ['dung lai web', 'dung-lai'],
   ['them viec', 'them-viec'], ['ke hoach', 'ke-hoach'], ['bat tom tat', 'bat-tt'], ['tat tom tat', 'tat-tt'],
-  ['dang', 'dang'], ['hen', 'hen'], ['an', 'an'],
+  ['duyet', 'duyet'], ['tu choi', 'tu-choi'], ['dang', 'dang'], ['hen', 'hen'], ['an', 'an'],
 ];
 export function parseLenh(text) {
   const raw = String(text || '').normalize('NFC').trim();
@@ -164,7 +165,7 @@ async function lam(env, act) {
 export async function lenh(env, chat, text, now = new Date()) {
   const c = parseLenh(text);
   if (!c) return null;
-  const needGh = ['dang', 'hen', 'an', 'dung-lai', 'cao-xang', 'bai-moi', 'nhap'];
+  const needGh = ['duyet', 'tu-choi', 'dang', 'hen', 'an', 'dung-lai', 'cao-xang', 'bai-moi', 'nhap'];
   if (needGh.includes(c.cmd) && !env.GH_TOKEN) return 'Web chưa có GH_TOKEN nên chưa làm được việc này.';
   switch (c.cmd) {
     case 'co': {
@@ -174,6 +175,10 @@ export async function lenh(env, chat, text, now = new Date()) {
       return lam(env, act);
     }
     case 'huy': await env.CHAT_KV.delete(CHO); return 'Đã huỷ.';
+    case 'duyet': case 'tu-choi': {
+      if (c.arg && !/^#?\d+$/.test(c.arg)) return `Ghi số việc, vd. "${c.cmd === 'duyet' ? 'duyệt' : 'từ chối'} 12".`;
+      return (await decide(env, c.arg.replace('#', ''), c.cmd === 'duyet', now)).text;
+    }
     case 'xang': { const x = ron95(); return `Giá xăng trên web: ${x.product}\n${money(x.price)} (vùng 1), ${money(x.priceRegion2)} (vùng 2)\nÁp dụng từ ${x.effective.replace('T', ' ')}. Nguồn: ${x.source?.name || 'Petrolimex'}`; }
     case 'cao-xang': return caoXang(env, chat, now);
     case 'tinh-hinh': return tinhHinh(env);

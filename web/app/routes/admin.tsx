@@ -14,6 +14,7 @@ const S = {
   overview: lazy(() => import('../admin/screens/Overview')),
   posts: lazy(() => import('../admin/screens/Posts')),
   editor: lazy(() => import('../admin/screens/Editor')),
+  review: lazy(() => import('../admin/screens/Review')),
   data: lazy(() => import('../admin/screens/Data')),
   chat: lazy(() => import('../admin/screens/Chat')),
   seo: lazy(() => import('../admin/screens/Seo')),

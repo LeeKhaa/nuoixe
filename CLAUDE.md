@@ -93,6 +93,9 @@ npx wrangler deploy --dry-run         # kiểm cấu hình Worker
 - **Không bịa số liệu.** Không bịa câu hỏi/cấu trúc đề thi. Chưa có nguồn thì để trống/null và ghi rõ.
 - Không tự đề xuất AI viết nháp bài. Ngoại lệ chủ web chốt 19/12: lệnh "viết bài" qua bot Zalo (`worker/zalo.js`)
   → `viet-nhap.yml` (Gemini/Groq) với `dang_luon`: đạt `checkDraft` thì đẩy thẳng main, bot nhắn link bài.
+  Chủ web chốt 23/12: nút "Giao bot" ở Kế hoạch bài (`worker/bot-viec.js`, cron 5 phút, ≤ 5 việc/ngày) → viết bài mới
+  hoặc thêm đoạn cho bài cũ (`scripts/sua-bai.js`) vào nhánh `nhap/…`, luôn để nháp; bot Zalo nhắn link #/duyet/<số>,
+  chủ web trả lời "duyệt <số>" / "từ chối <số>" (hoặc bấm ở /admin). Chữ hiển thị dùng "bot", không ghi "AI".
 - Bảo mật: không nhập mật khẩu hộ (chủ web tự đăng nhập); không xin/dán secret, token, private key trong chat;
   secret để ở Cloudflare (Worker nuoixe → Settings → Variables and Secrets) hoặc GitHub Secrets.
   CMS/công cụ đòi kết nối GitHub hoặc token → hỏi trước.

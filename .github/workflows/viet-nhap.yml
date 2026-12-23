@@ -4,7 +4,7 @@
 # Cần GitHub Secrets: GEMINI_API_KEY và/hoặc GROQ_API_KEY (Settings → Secrets and variables → Actions).
 # Bot Zalo (worker/zalo.js) gọi với tieu_de + dang_luon: đạt kiểm tra thì đẩy thẳng lên main (đăng luôn), không mở PR.
 name: Viết nháp bài blog
-run-name: "${{ inputs.tu_khoa && format('Viết bài: {0}', inputs.tu_khoa) || 'Viết nháp bài blog' }}"
+run-name: "${{ inputs.ma && format('Giao bot {0}: {1}', inputs.ma, inputs.tu_khoa) || inputs.tu_khoa && format('Viết bài: {0}', inputs.tu_khoa) || 'Viết nháp bài blog' }}"
 on:
   workflow_dispatch:
     inputs:
@@ -34,6 +34,15 @@ on:
         description: 'Đạt kiểm tra thì đăng luôn lên web (không mở PR)'
         type: boolean
         default: false
+      che_do:
+        description: 'Giao bot từ /admin: nhap-bot (bài mới) hoặc sua-bot (thêm đoạn cho bài cũ). Chỉ đẩy nhánh nhap/…, không mở PR'
+        required: false
+      bai:
+        description: 'Mã bài cần sửa (che_do = sua-bot)'
+        required: false
+      ma:
+        description: 'Số việc giao bot (vd. #12), để /admin tìm lại lần chạy'
+        required: false
 permissions:
   contents: write
   pull-requests: write
@@ -61,7 +70,13 @@ jobs:
           CONG_CU: ${{ inputs.cong_cu }}
           TIEU_DE: ${{ inputs.tieu_de }}
           DANG_LUON: ${{ inputs.dang_luon }}
+          CHE_DO: ${{ inputs.che_do }}
+          BAI: ${{ inputs.bai }}
         run: |
+          if [ "$CHE_DO" = "sua-bot" ]; then
+            node scripts/sua-bai.js --bai "$BAI" --tu-khoa "$TU_KHOA"
+            exit 0
+          fi
           # Bỏ qua chủ đề đang có bài nháp chờ duyệt (nhánh nhap/…)
           skip=$(git ls-remote --heads origin 'nhap/*' | sed 's#.*refs/heads/nhap/##' | tr '\n' ' ')
           args=(--pr-body "$RUNNER_TEMP/pr.md" --bo-qua "$skip")
@@ -86,7 +101,7 @@ jobs:
           git commit -m "blog: $TITLE" -m "AI viết theo lệnh từ bot Zalo, đạt kiểm tra, đăng luôn."
           for i in 1 2 3 4; do git pull --rebase -q origin main && git push origin HEAD:main && break; [ "$i" = 4 ] && exit 1; sleep $((i * 15)); done
       - name: Mở Pull Request
-        if: ${{ !inputs.dang_luon }}
+        if: ${{ !inputs.dang_luon && !inputs.che_do }}
         env:
           GH_TOKEN: ${{ github.token }}
           SLUG: ${{ steps.viet.outputs.slug }}
@@ -100,3 +115,17 @@ jobs:
           git commit -m "Bài nháp: $TITLE"
           git push origin "$branch"
           gh api "repos/$GITHUB_REPOSITORY/pulls" -f title="Bài nháp: $TITLE" -f head="$branch" -f base=main -F body=@"$RUNNER_TEMP/pr.md" --jq .html_url
+      - name: Đẩy nhánh nháp (giao bot, chờ duyệt ở /admin hoặc Zalo)
+        if: ${{ inputs.che_do }}
+        env:
+          SLUG: ${{ steps.viet.outputs.slug }}
+          CHE_DO: ${{ inputs.che_do }}
+          MA: ${{ inputs.ma }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          branch="nhap/$SLUG"; [ "$CHE_DO" = "sua-bot" ] && branch="nhap/sua-$SLUG"
+          git checkout -b "$branch"
+          git add "content/blog/$SLUG.md"
+          git commit -m "Bài nháp bot viết $MA: $SLUG"
+          git push -f origin "$branch"

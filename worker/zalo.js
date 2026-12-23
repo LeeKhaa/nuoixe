@@ -67,6 +67,7 @@ export function checkCommand({ key, title }) {
 
 const HELP_THEM = `• Xem: tình hình · lượt dùng · google · giá xăng · bài mới · bài nháp · kế hoạch
 • Làm: cập nhật giá xăng · thêm việc: <việc>
+• Bài bot viết (giao ở Kế hoạch bài): duyệt <số> · từ chối <số>
 • Đổi web (hỏi lại "có"): đăng <tên bài> · hẹn <tên bài> 20:00 · ẩn <tên bài> · dựng lại web
 • Tóm tắt 8:00 sáng: bật tóm tắt / tắt tóm tắt`;
 const HELP = `Lệnh cho bot Cẩm Nang Xe Việt:

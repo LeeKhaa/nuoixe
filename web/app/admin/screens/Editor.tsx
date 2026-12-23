@@ -16,7 +16,7 @@ import { HenBadge, henDefault, henMin, henQuick, untilText } from './hen';
 
 type Faq = { q: string; a: string };
 type Post = { title: string; category: string; description: string; summary: string; trai_nghiem: string; tool: string; cars: string[]; faq: Faq[]; draft: boolean; tu_viet: boolean; date: string; updated: string; reviewed: string; anh: any[]; body: string };
-const EMPTY: Post = { title: '', category: '', description: '', summary: '', trai_nghiem: '', tool: '', cars: [], faq: [], draft: true, tu_viet: false, date: '', updated: '', reviewed: '', anh: [], body: '' };
+export const EMPTY: Post = { title: '', category: '', description: '', summary: '', trai_nghiem: '', tool: '', cars: [], faq: [], draft: true, tu_viet: false, date: '', updated: '', reviewed: '', anh: [], body: '' };
 const vnNow = () => new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 16);
 const OK = <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10" /></svg>;
 
@@ -52,7 +52,7 @@ export function check(post: Post, slug: string, m: Meta, { publish, manifest = m
 type Result = ReturnType<typeof check>;
 
 // Xem trước đúng khung bài blog
-function Preview({ r, p, m, local }: { r: Result; p: Post; m: Meta; local: Record<string, string> }) {
+export function Preview({ r, p, m, local }: { r: Result; p: Post; m: Meta; local: Record<string, string> }) {
   const ref = useRef<HTMLDivElement>(null);
   useEffect(() => {
     // Ảnh vừa tải lên chưa có trên web (đợi dựng lại): xem bằng bản trong máy

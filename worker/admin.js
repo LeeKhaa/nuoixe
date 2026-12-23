@@ -21,6 +21,7 @@ import {
   json, fail, GhError, gh, tokenInfo, graphql, toB64, fromB64, meta, vnNow, SLUG, mainHead, commitFiles, readText, listDir, commitInfo, sign,
 } from './admin-core.js';
 import { logRoute } from './admin-log.js';
+import { botRoute } from './bot-viec.js';
 import { dataRoute } from './admin-data.js';
 import { seoRoute } from './admin-seo.js';
 import { luotRoute } from './admin-luot.js';
@@ -578,6 +579,13 @@ async function adminRoute(request, env, url, auth) {
   if (route === 'plan') {
     try { return await planRoute(route, request, env); } catch (e) { console.log('plan lỗi', e?.stack || e); return fail(500, 'Lỗi máy chủ.'); }
   }
+  // Giao bot (Kế hoạch bài): KV + GitHub
+  if (route.startsWith('bot/')) {
+    try { return await botRoute(route, request, env, async () => (await meta(env)).posts || {}); } catch (e) {
+      if (e instanceof GhError) return fail(e.status === 409 ? 409 : 502, e.message);
+      console.log('bot lỗi', e?.stack || e); return fail(500, 'Lỗi máy chủ.');
+    }
+  }
   // Lượt dùng, link 404, sao lưu: Durable Object + KV (thêm chuyển hướng thì cần GitHub, tự kiểm trong luotRoute)
   try { const r = await luotRoute(route, request, env, url); if (r) return r; } catch (e) {
     if (e instanceof GhError) return fail(e.status === 409 ? 409 : 502, e.message);
@@ -599,7 +607,7 @@ async function adminRoute(request, env, url, auth) {
     if (route === 'posts' && request.method === 'GET') return await posts(env);
     if (route === 'post' && request.method === 'GET' && slug) {
       const ref = url.searchParams.get('ref') || 'main';
-      if (!/^(main|[0-9a-f]{7,40})$/.test(ref)) return fail(400, 'Phiên bản không hợp lệ.');
+      if (!/^(main|[0-9a-f]{7,40}|nhap\/[a-z0-9-]+)$/.test(ref)) return fail(400, 'Phiên bản không hợp lệ.');
       const [{ raw, sha }, man] = await Promise.all([readPost(env, slug, ref), readText(env, `${imgDir(slug)}/anh.json`, ref).catch(() => null)]);
       return json({ slug, sha, post: editable(raw), images: man ? JSON.parse(man.text) : null });
     }
