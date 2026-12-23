@@ -65,6 +65,7 @@ Site mới (Google bắt đầu hiển thị từ 8/12), nên tháng này lo **n
 2. ~~`tra-gop-0-phan-tram-co-that-khong`~~ — xong 17/12 (/seo-executive: mức phí bảo hiểm, chênh giá trả góp, phí tất toán có nguồn Home Credit + mục đọc hợp đồng 5 dòng). Không sửa lại trước 31/12.
 3. ~~`winner-x-hay-exciter-155`~~ — xong 18/12 (Winner X ngừng bán, thêm Winner R, thông số, bằng lái, phí sang tên xe cũ). Không sửa lại trước 08/01.
 4. `gui-xe-may-o-ha-noi-moi-thang-het-bao-nhieu` — đang lên (89 hiển thị, vt 6,3 tuần 10–16/12, 2 nhấp): KHÔNG sửa nội dung lớn lúc này; để `/ra-soat-3-ngay` theo dõi.
+5. `tra-gop-xe-may-12-thang-hay-24-thang`, `tra-truoc-bao-nhieu-khi-mua-xe-tra-gop` — E-E-A-T (rà 23/12): bài về tiền vay nhưng chưa nói mức lãi giả định lấy từ đâu, chưa có thời điểm. Khi cập nhật: nêu tên nơi công bố lãi + ngày tra (ô có sẵn ở bài `lai-suat-mua-xe-may-tra-gop`), thêm ngoại lệ, theo mục "Chuẩn E-E-A-T" của `viet-bai.md`.
 
 ## Việc của /seo-executive (việc tăng trưởng, mỗi ngày 1 việc)
 

@@ -50,6 +50,19 @@ test('bắt số AI tự viết, khóa lạ, link ngoài, thiếu từ khóa, tr
   has(checkDraft(draft({ extra: ' Hạn chót 31/12, hỗ trợ 450.000 xe.' }), { keyword: 'vision hay lead', existing, nums }), 'số tự viết');
 });
 
+test('E-E-A-T: bắt nguồn mơ hồ, giả trải nghiệm, thiếu tên nguồn, số research thiếu ngày', () => {
+  const run = (d) => checkDraft(d, { keyword: 'vision hay lead', existing, nums });
+  const has = (d, s) => { const errs = run(d); assert.ok(errs.some((e) => e.includes(s)), `${s} ∉ ${errs.join(' | ')}`); };
+  for (const x of ['Theo các chuyên gia, nên chọn Vision.', 'Nhiều nghiên cứu cho thấy xe ga tốn xăng hơn.']) has(draft({ extra: ` ${x}` }), 'nguồn mơ hồ');
+  for (const x of ['Mình đã chạy thử cả hai xe.', 'Chúng tôi đã khảo sát vài cửa hàng.']) has(draft({ extra: ` ${x}` }), 'tự nhận trải nghiệm');
+  has(draft().replace('category:', 'trai_nghiem: "Mình đi Vision."\ncategory:'), 'trai_nghiem');
+  has(draft().replaceAll('hãng công bố', 'thông thường'), 'chưa nêu tên nguồn');
+  const sl = Object.keys(nums).find((k) => k.startsWith('sl.') && !k.endsWith('.ngay'));
+  has(draft({ extra: ` Mức này là {{${sl}}}.` }), 'chưa ghi thời điểm');
+  // Câu đúng chuẩn không bị bắt nhầm
+  for (const x of [`Mức này là {{${sl}}}, tra ngày {{${sl}.ngay}}.`, 'Báo Hà Tĩnh tháng 8/2025 dẫn các chuyên gia kỹ thuật của hãng.', 'Theo thống kê của Cục CSGT, lỗi này rất phổ biến.', 'Ít ai nhớ xe mình đã chạy bao nhiêu.']) assert.deepEqual(run(draft({ extra: ` ${x}` })), [], x);
+});
+
 test('viết nháp: AI sai thì được báo lỗi để sửa, code tự gắn nháp + ngày', async () => {
   const topic = { tu_khoa: 'vision hay lead', chu_de: 'Vision hay Lead', chuyen_muc: 'chon-xe', xe: 'vision lead-125', cong_cu: '/chi-phi-nuoi-xe' };
   const strip = (s) => s.replace(/^date:.*\ndraft:.*\nkeyword:.*\n/m, '');
