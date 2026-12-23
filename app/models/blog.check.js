@@ -61,6 +61,28 @@ const toNum = (t) => Number(t.replace(/\.(?=\d{3}\b)/g, '').replace(',', '.'));
 
 export const LIMITS = { title: [30, 60], description: [140, 155], sapo: [140, 320], words: [1000, 2000], blogLinks: 2, placeholders: 3, faq: 2, h2: 3 };
 
+// "mình" chỉ tính khi làm chủ ngữ đầu câu/vế ("xe mình đã chạy" là nói người đọc).
+// E-E-A-T (chủ web 23/12): bài phải nêu tên nguồn, không nguồn mơ hồ, không giả trải nghiệm, số research có ngày.
+// Chỉ xét bài nháp do bot viết; bài chủ web tự viết đi qua checkPost nên không bị luật này.
+const NAMED_SOURCE = /(?:[Tt]heo|[Dd]ẫn|[Nn]guồn:?)\s+(?:(?:báo|trang|sách|bảng giá|số liệu|hãng|điểm|khoản|điều|của|từ)\s+)*\p{Lu}|(?:hãng|nhà sản xuất)\s+(?:công bố|đề xuất)|sách hướng dẫn|\p{Lu}[\p{L}\d]*\*{0,2}\s+(?:\([^)]*\)\s+)?(?:viết|công bố|niêm yết|cho biết|khuyên|khuyến nghị|quảng cáo)(?!\p{L})|(?:Nghị định|Thông tư|Quyết định|Luật)\s+(?:số\s+)?[\d\p{Lu}]|Petrolimex/u;
+const VAGUE_SOURCE = /(?:theo|dẫn lời)\s+(?:(?:các|một số|nhiều|giới)\s+)?(?:chuyên gia|nghiên cứu|nguồn tin|khảo sát|thống kê)(?=\s*(?:[,.:;]|cho|thì|nên|khuyên|$))|(?:các|nhiều|một số)?\s*(?:nghiên cứu|chuyên gia|thống kê)\s+(?:cho thấy|chỉ ra|cho rằng|khuyên)/giu;
+const FAKE_EXP = /(?<=^|[\n.!?:;,(*]\s*|\b(?:và|nhưng|khi)\s)(?:tôi|mình|chúng tôi|chúng mình)\s+(?:đã\s+|từng\s+|vừa\s+|có\s+)+(?:tự\s+|trực tiếp\s+)?(?:đi|chạy|lái|thử|dùng|mua|đo|thi|thay|sửa|khảo sát|phỏng vấn|trải nghiệm|kiểm nghiệm)(?![\p{L}])/giu;
+const HAS_DATE = /\.ngay\s*\}\}|\b\d{1,2}\/\d{4}\b/;
+export function checkTrust(front, bodyRaw) {
+  const e = [];
+  const text = [bodyRaw, ...(Array.isArray(front.faq) ? front.faq.map((f) => f?.a || '') : [])].join('\n').normalize('NFC');
+  const hits = (re) => [...new Set((text.match(re) || []).map((x) => x.trim()))].slice(0, 3).join('", "');
+  const noAlt = bodyRaw.replace(/^!\[.*$/gm, '').normalize('NFC'); // tên trong chú thích ảnh không phải nguồn
+  if (!NAMED_SOURCE.test(noAlt)) e.push('thân bài chưa nêu tên nguồn nào: ghi bằng chữ ngay chỗ có số, vd "theo Thanh Niên ngày 22/12/2026", "số hãng công bố", "theo Nghị định …"');
+  const vague = hits(VAGUE_SOURCE);
+  if (vague) e.push(`nguồn mơ hồ: "${vague}". Ghi tên người hoặc đơn vị cụ thể, không có thì bỏ câu đó.`);
+  const fake = hits(FAKE_EXP);
+  if (fake) e.push(`câu tự nhận trải nghiệm: "${fake}". Bot không có trải nghiệm thật; dẫn lời người có tên trong nguồn hoặc bỏ câu đó.`);
+  if (String(front.trai_nghiem || '').trim()) e.push('không tự điền trai_nghiem: khung "Trải nghiệm của mình" chỉ chủ web viết ở /admin');
+  if (/\{\{\s*sl\./.test(bodyRaw) && !HAS_DATE.test(bodyRaw)) e.push('bài dùng số research {{sl.…}} nhưng chưa ghi thời điểm: thêm "tra ngày {{sl.<key>.ngay}}" hoặc tháng/năm của nguồn');
+  return e;
+}
+
 // paths: tập đường dẫn route thật của web (kiem-bai.js truyền vào); có thì link tới mọi trang con có thật (vd /thi-bang-lai-xe-may/bien-bao) đều hợp lệ
 export function checkDraft(raw, { keyword = '', existing = [], nums = numbers(), images = true, paths = null } = {}) {
   const e = [];
@@ -140,6 +162,7 @@ export function checkDraft(raw, { keyword = '', existing = [], nums = numbers(),
   // Link nội bộ tới bài/trang khác (không tính công cụ): bài blog, trang trụ cột, trang xe
   const pages = new Set(links.map((h) => h.split(/[?#]/)[0]).filter((p) => !TOOLS[p] && !badLinks.includes(p) && (p.startsWith('/blog/') || p.startsWith('/xe/') || cum.all().some((h) => h.path === p))));
   if (pages.size < LIMITS.blogLinks) e.push(`cần ít nhất ${LIMITS.blogLinks} link nội bộ tới bài blog, trang trụ cột (${cum.all().map((h) => h.path).join(', ')}) hoặc trang xe /xe/... (đang có ${pages.size})`);
+  e.push(...checkTrust(front, bodyRaw));
   if (images) e.push(...checkImages(front, bodyRaw));
   for (const c of front.cars || []) if (!slugs.has(c)) e.push(`cars có xe không tồn tại: ${c}`);
 

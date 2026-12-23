@@ -111,6 +111,7 @@ Lập brief bằng `seo-aeo-geo-ultimate:seo-content`, rồi viết theo `viet-b
 
 - **Sapo (`summary`) không trả lời thẳng**: 2–3 câu chạm đúng băn khoăn của người đọc, kết bằng lời mời đọc tiếp (CTA) hấp dẫn, không giật tít. Sapo chứa nguyên từ khóa. **Sapo xong là tới mục `##` ngay**, không đoạn mở bài nào chen giữa (build chặn). **Câu đầu tiên dưới mục `##` đầu tiên trả lời thẳng** câu hỏi chính (đoạn trích cho Google/AI). Chi tiết và ví dụ: `viet-bai.md` Bước 3.
 - **Insight cho người đọc**: ít nhất 1 điều top 3 Google chưa nói rõ (bảng tính theo xe, chỗ hay hiểu sai, bẫy chi phí, điều khoản ít ai đọc), có nguồn.
+- **E-E-A-T** (chủ web 23/12): theo mục "Chuẩn E-E-A-T" trong `viet-bai.md`. Tóm tắt: nguồn có tên + thời điểm ngay tại câu có số (bằng chữ, không link); không nguồn mơ hồ; không giả trải nghiệm; có lý do và ngoại lệ; có đóng góp riêng, không chỉ tóm tắt báo; bài về tiền, luật, an toàn thì đối chiếu nguồn gốc.
 - **1.000–2.000 chữ**, viết đủ ý thì dừng, không độn. 1 H1 (là `title`, trong bài chỉ dùng `##`/`###`), ít nhất 3 mục `##`.
 - **Bảng** khi so sánh hoặc liệt kê số (giá, mức phạt, chi phí theo quãng đường…).
 - **FAQ 3–5 câu** ở phần đầu bài (`faq:`), câu hỏi người dùng thật sự hỏi (lấy từ Bước 3.3), trả lời 1–2 câu.
@@ -137,6 +138,13 @@ Build bản đã điền số (`BLOG_DRAFTS=1 npm run build`, đọc `dist/blog/
 3. Mọi con số có link nguồn (1 nguồn báo chính thống là đủ)? Số đề xuất/dự kiến đã ghi rõ là đề xuất chưa?
 4. Thông tin pháp luật còn hiệu lực chưa (văn bản chưa bị thay thế, mức phạt đúng văn bản hiện hành)? Chính sách đang dự thảo thì ghi rõ "dự thảo", ngày tin.
 4b. Bài có thuộc nhóm chủ đề khác 2 bài còn lại của ngày, và đúng giới hạn nhóm `xang-chi-phi`?
+4c. **E-E-A-T**, trả lời từng ý kèm dẫn chứng là câu nào trong bài:
+   - Chỉ vào từng số quan trọng: người đọc có thấy ngay tên nguồn và thời điểm ở cùng câu, cùng đoạn hoặc cùng bảng không?
+   - Đóng góp riêng của bài là gì? Bỏ nó ra bài có thành bản tóm tắt báo không?
+   - Kết luận chính có lý do và ít nhất 1 ngoại lệ chưa?
+   - Có câu nào giả trải nghiệm, nói quá nguồn, hoặc biến "đề xuất" thành "quy định" không? Mở lại nguồn, so từng câu có số.
+   - Bài về tiền, luật, an toàn: ý chính đã đối chiếu nguồn gốc, hoặc đã viết rõ "theo <báo>"?
+   - Đọc xong người đọc có làm được việc cần làm mà không phải tìm Google lần nữa không?
 5. Không trùng từ khóa với bài cũ?
 6. Có link nội bộ và link công cụ?
 7. Title chứa nguyên cụm từ người dùng gõ ở đầu, ngắn, hook gây tò mò + CTA, **không lộ đáp án**, đúng nội dung bài (không câu view sai sự thật), 30–60 ký tự? Description 140–155 ký tự, không lộ đáp án, có CTA?

@@ -4,6 +4,11 @@
 - Không có việc code nào dở. Commit gần nhất: rút 5 title > 60 ký tự, sửa mô tả /bang-so-lieu, xoá ảnh chụp thử ở gốc repo
   → `kiem-seo.js` P0/P1/P2 đều = 0.
 
+## Đổi 23/12: chuẩn E-E-A-T cho bài viết
+- `viet-bai.md` mục "Chuẩn E-E-A-T" + cổng chất lượng 4c ở `dang-bai.md`; nguồn nêu bằng chữ, không link (chủ web chốt 23/12).
+- `checkTrust()` trong blog.check.js chặn bài nháp của bot: không nêu tên nguồn, nguồn mơ hồ, giả trải nghiệm, tự điền `trai_nghiem`,
+  số research thiếu ngày. Bài chủ web tự viết không bị xét. Prompt viet-nhap.js, sua-bai.js thêm cùng luật.
+
 ## Đổi 21/12: nhận diện thương hiệu (AI Overview đoán nhầm sang camnangxe.com)
 - `site.alternateName`, `site.about`, `site.founded` (config.js). `websiteLd()` + `organizationLd({ full })` ở shared.js:
   trang chủ, Giới thiệu dùng bản đủ (mô tả, năm, knowsAbout, contactPoint); bài blog vẫn bản gọn.

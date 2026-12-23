@@ -69,10 +69,45 @@ Chủ web 19/12: **nới lỏng rà soát số liệu** để bài phong phú, c
 - **Link nội bộ:** ít nhất 1 link tới công cụ (`/chi-phi-nuoi-xe` hoặc `/tra-gop-xe-may`) đặt ở chỗ người đọc muốn tự tính; link trang xe dạng `/xe/<slug>` khi nhắc tới xe; 1–2 link bài liên quan `/blog/<slug>` nếu có. Chữ trên link mô tả nội dung đích (không viết "bấm vào đây"). **Không link ra ngoài.**
 - Cuối bài: 1 đoạn "nên làm gì tiếp" (ví dụ tự tính với xe của mình), không viết "Kết luận:" sáo rỗng.
 
-**Độ tin cậy (E-E-A-T)**
-- Nói rõ số lấy từ đâu: số hãng công bố, giá xăng Petrolimex theo kỳ, giả định 26 ngày/tháng.
-- Giải thích cách tính để người đọc tự kiểm được.
-- Không hứa hẹn, không khuyên vay ở công ty hay cửa hàng cụ thể.
+**Độ tin cậy (E-E-A-T)**: làm theo mục "Chuẩn E-E-A-T" ngay dưới.
+
+## Chuẩn E-E-A-T (chủ web yêu cầu 23/12/2026)
+
+E-E-A-T = trải nghiệm, chuyên môn, thẩm quyền, tin cậy; **tin cậy là gốc**. Đây không phải điểm xếp hạng riêng, mà là cách Google mô tả nội dung tốt (tài liệu "Creating helpful, reliable, people-first content" và "Using generative AI content", bản 10/2026; hướng dẫn chấm chất lượng tìm kiếm, bản 10/12/2026). Google xếp loại thấp nhất trang gần như chỉ diễn đạt lại nguồn khác mà không thêm giá trị, **kể cả khi có ghi nguồn**.
+
+**1. Tin cậy: người đọc biết từng ý từ đâu ra**
+- Nêu nguồn bằng chữ **ngay tại câu hoặc bảng có số**, gồm tên nơi công bố + thời điểm: "Theo Thanh Niên ngày 22/12/2026, …", "Yamaha Motor Việt Nam ghi …". Chủ web đã chốt mức này là đủ: **không chèn link nguồn trong bài**.
+- Chỉ dẫn nguồn đã mở đọc tận nơi. Báo dẫn lại hãng hay cơ quan khác thì nói đủ hai lớp ("Cục CSGT, theo VnExpress ngày …").
+- **Cấm nguồn mơ hồ**: "theo chuyên gia", "nghiên cứu cho thấy", "nhiều nguồn tin". Phải có tên người/đơn vị, không có thì bỏ câu đó.
+- Tách rõ ba loại: **số của nguồn**, **số bài tự tính** (nói cách tính, giả định), **nhận định của bài** ("có thể", "thường"). Đề xuất, dự thảo ghi rõ là chưa áp dụng.
+- Các nguồn lệch nhau thì đưa cả hai và giải thích vì sao lệch. Phần chưa tìm được nguồn thì nói thẳng là chưa có, không lấp bằng câu chung chung.
+- Title, sapo hứa gì thì thân bài phải trả lời đúng điều đó.
+
+**2. Trải nghiệm: chỉ dùng trải nghiệm có thật**
+- **Không viết như thể mình đã đi, đã thử, đã khảo sát** ("mình đã chạy thử", "chúng tôi khảo sát 5 tiệm"). Không điền `trai_nghiem:`: ô đó chỉ chủ web tự viết.
+- Thay vào đó lấy trải nghiệm thật của người có tên hoặc vai trò rõ trong nguồn: thợ sửa xe, kỹ thuật viên HEAD, chủ xe được báo phỏng vấn. Kể lại đúng ý, nói ai nói và ở đâu.
+- Viết chi tiết người dùng xe thật sự cần: nhìn chỗ nào, nghe tiếng gì, hỏi thợ câu nào, giấy tờ nào hay thiếu.
+
+**3. Chuyên môn: giải thích được "vì sao" và "khi nào không đúng"**
+- Sau kết luận chính phải có lý do, và ít nhất 1 **ngoại lệ hoặc điều kiện** (đời xe, cách đi, địa phương, ngày hiệu lực).
+- Dùng đúng tên bộ phận, loại giấy tờ, điều khoản; từ khó giải thích ngay lần đầu.
+- **Đóng góp riêng của bài**: ít nhất 1 thứ không nguồn nào có sẵn (bảng tính theo quãng đường, đối chiếu nhiều nguồn, cây quyết định, danh sách câu cần hỏi). Bỏ phần đó ra mà bài chỉ còn là tóm tắt báo thì chưa đạt.
+
+**4. Thẩm quyền: chọn đúng nơi có quyền nói về ý đó**
+- Luật, mức phạt, thủ tục → văn bản và cơ quan ban hành. Thông số, mốc bảo dưỡng → hãng, sách hướng dẫn. Lãi, phí vay → ngân hàng, công ty tài chính. Giá bán, tin mới → báo, đại lý lớn. Diễn đàn chỉ dùng để biết người ta hỏi gì.
+- Không dựng tên tác giả, chức danh, bằng cấp, "đội ngũ chuyên gia". Tác giả hiển thị là "Admin".
+
+**5. Chủ đề ảnh hưởng tiền bạc, pháp lý, an toàn** (vay trả góp, bảo hiểm, mức phạt, bằng lái, phanh, lốp, chở trẻ em): sai là người đọc mất tiền hoặc gặp nguy hiểm, nên chặt hơn:
+- Ý chính nên đối chiếu nguồn gốc (văn bản, hãng, tổ chức cho vay). 1 báo chính thống vẫn dùng được (nới 19/12), nhưng khi không đọc được bản gốc thì viết "theo <báo> ngày …", không viết như tự đọc văn bản.
+- Nêu ngày áp dụng và đối tượng áp dụng. Việc sửa chữa có thể gây nguy hiểm thì nói rõ lúc nào phải mang ra thợ.
+
+**6. Ngày tháng thật**: sửa bài cũ giữ nguyên `date`, không thêm `updated:`. Bài có số research (`{{sl.*}}`) phải ghi ngày tra ở thân bài (`{{sl.<key>.ngay}}`) hoặc tháng/năm của nguồn.
+
+Ví dụ:
+- ✗ "Theo các chuyên gia, dây curoa nên thay định kỳ để đảm bảo an toàn." (không ai nói, không có mốc, không giúp được gì)
+- ✓ "Yamaha Motor Việt Nam khuyên kiểm tra dây mỗi {{sl.curoa-kiem}}. Chở nặng hằng ngày thì nên xem sớm hơn, vì bộ nồi nóng làm cao su nhanh chai."
+
+`kiem-bai.js` tự bắt: bài không nêu tên nguồn nào, nguồn mơ hồ, câu tự nhận trải nghiệm, `trai_nghiem:` tự điền, số research thiếu ngày. Phần còn lại tự soi ở cổng chất lượng (`dang-bai.md` Bước 6).
 
 # Bước 4. Tạo file
 

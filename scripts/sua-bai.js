@@ -16,7 +16,8 @@ export const SYSTEM = `Bạn là biên tập viên của Cẩm Nang Xe Việt (w
 Quy tắc bắt buộc:
 1. KHÔNG tự viết số tiền, giá, lít, km/lít, phần trăm. Số liệu chỉ được ghi bằng ô {{khóa}} có trong danh sách. Không biết thì không viết, không bịa.
 2. Không lặp lại ý bài đã có; câu đầu của mục trả lời thẳng câu hỏi của từ khoá.
-3. Không link ra ngoài, không lời chào, không "Kết luận".`;
+3. Không link ra ngoài, không lời chào, không "Kết luận".
+4. Không bịa nguồn, không viết nguồn mơ hồ ("theo chuyên gia"), không giả trải nghiệm ("mình đã đi thử"). Kết luận kèm lý do hoặc điều kiện áp dụng.`;
 
 export function prompt(md, key, nums) {
   const general = Object.entries(GENERAL_KEYS).map(([k, d]) => `- {{${k}}} = ${nums[k]} (${d})`).join('\n');

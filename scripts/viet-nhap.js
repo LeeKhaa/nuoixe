@@ -97,7 +97,9 @@ Quy tắc bắt buộc:
 2. Không viết số bằng chữ ("vài triệu", "cả trăm nghìn"). Không gọi xe nào trên site là "phân khối lớn". Không bịa thông tin kỹ thuật, khuyến mãi, chính sách cửa hàng hay số liệu không có trong danh sách. Không biết thì không viết.
 3. Thân bài bắt đầu thẳng bằng mục ##, không có đoạn nào trước mục ## đầu; câu đầu dưới mục ## đầu trả lời ngay câu hỏi chính. Dùng ít nhất ${LIMITS.h2} mục ## (có thể thêm ###), có ít nhất một bảng Markdown so sánh bằng ô số khi hợp lý.
 4. Trong thân bài có ít nhất 1 link Markdown tới công cụ [${'…'}](/chi-phi-nuoi-xe) hoặc [${'…'}](/tra-gop-xe-may); link trang xe dạng /xe/<slug>. Không có link ra ngoài.
-5. Nhắc người đọc số là tham khảo, số hãng công bố, giá xăng thay đổi. Không khuyên vay ở công ty hay cửa hàng cụ thể. Không dùng tiêu đề cấp 1 (#). Không viết lời chào, không viết "Kết luận:" sáo rỗng.`;
+5. Nhắc người đọc số là tham khảo, số hãng công bố, giá xăng thay đổi. Không khuyên vay ở công ty hay cửa hàng cụ thể. Không dùng tiêu đề cấp 1 (#). Không viết lời chào, không viết "Kết luận:" sáo rỗng.
+6. Độ tin cậy: nêu nguồn bằng chữ ngay chỗ có số ("theo số hãng công bố", "theo giá Petrolimex"), không link. Chỉ nêu nguồn mà danh sách khóa cho biết, không tự nghĩ ra tên báo, tên người hay ngày. Không viết nguồn mơ hồ ("theo chuyên gia", "nghiên cứu cho thấy"). Không giả trải nghiệm ("mình đã đi thử"), không thêm dòng trai_nghiem.
+7. Kết luận chính phải kèm lý do và ít nhất một ngoại lệ (cách đi, đời xe, nơi ở). Bài dùng ô {{sl.…}} thì ghi "tra ngày {{sl.<key>.ngay}}".`;
 
 // Vòng viết → kiểm → gửi lỗi cho AI sửa. Trả { md, provider }; không đạt sau MAX_TRIES lần thì ném lỗi.
 export async function compose(topic, { nums = numbers(), existing = index(), writeFn = write, env = process.env, log = console.log } = {}) {
