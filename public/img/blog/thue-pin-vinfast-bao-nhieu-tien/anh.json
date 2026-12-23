@@ -1,5 +1,5 @@
 {
-  "hash": "368e9742284c",
+  "hash": "e9c591dadc9b",
   "cover": "cover.jpg",
   "items": [
     {
@@ -45,9 +45,9 @@
         800,
         1200
       ],
-      "spec": "ai:an electric scooter parked in the tiled front yard of a Vietnamese tube house, a black charging cable running from under the seat to a wall socket, side view, potted plants, soft morning light, no signboards, no text anywhere, no people:1",
+      "spec": "ai:close-up of a black power adapter brick on a tiled floor, its cable plugged into a white wall socket, the other end of the cable plugged into the side of a small electric moped, only the rear wheel of the moped visible, inside a Vietnamese home, daylight, no text anywhere, no people:2",
       "nguon": "ai",
-      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): an electric scooter parked in the tiled front yard of a Vietnamese tube house, a black charging cable running from under the seat to a wall socket, side view, potted plants, soft morning light, no signboards, no text anywhere, no people",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): close-up of a black power adapter brick on a tiled floor, its cable plugged into a white wall socket, the other end of the cable plugged into the side of a small electric moped, only the rear wheel of the moped visible, inside a Vietnamese home, daylight, n",
       "credit": "Ảnh minh họa tạo bằng AI",
       "artist": "AI",
       "license": "Ảnh tạo bằng AI",
