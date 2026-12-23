@@ -173,7 +173,7 @@ export async function botCron(now, env) {
     const fresh = await load(env);
     const j = fresh.findIndex((x) => x.id === id);
     if (j < 0) return;
-    fresh[j] = { ...fresh[j], updated: now.toISOString(), bot: { ...fresh[j].bot, ...patch, since: now.toISOString() } };
+    fresh[j] = { ...fresh[j], updated: now.toISOString(), bot: { ...fresh[j].bot, since: now.toISOString(), ...patch } };
     if (patch.state === 'loi') fresh[j].status = 'can-lam';
     await save(env, fresh);
     return fresh[j].bot;
@@ -209,6 +209,8 @@ export async function botCron(now, env) {
       await tell(`Việc #${b.so} "${b.title || b.key}" chạy quá 40 phút, đã dừng theo dõi. Xem tab Actions trên GitHub.`);
       return 'loi';
     }
+    // Thấy lần chạy rồi thì ghi lại, để Kế hoạch bài mở bảng theo dõi đúng lần chạy
+    if (run && !b.run) await set(lam.id, { run: run.html_url, since: b.since });
     return 'dang-lam';
   }
   const next = items.filter((x) => x.bot?.state === 'cho').sort((a, b) => a.bot.at.localeCompare(b.bot.at))[0];

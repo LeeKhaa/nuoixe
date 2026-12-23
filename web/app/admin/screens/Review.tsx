@@ -30,7 +30,7 @@ export default function Review({ arg }: ScreenProps) {
       <p><span className={`badge badge--${BOT_BADGE[b.state] || 'neutral'}`}>{v.states[b.state]}</span>{' '}
         <b>{b.loai === 'sua' ? 'Thêm đoạn cho bài cũ' : 'Bài mới'}</b> · từ khoá “{b.key}” · giao {ago(b.at)}</p>
       {b.loai === 'sua' ? <p className="ad-muted">Bot thêm 1 mục trả lời đúng từ khoá và 1–2 câu hỏi đáp vào bài <a href={`#/bai/${b.slug}`}>{b.title}</a>. Bản dưới là cả bài sau khi thêm.</p> : null}
-      {b.state === 'loi' ? <p className="ad-muted">{b.loi} {b.run ? <a href={b.run} target="_blank" rel="noopener">Xem chi tiết ↗</a> : null}</p> : null}
+      {b.state === 'loi' ? <p className="ad-muted">{b.loi} {b.run ? <a href={`#/viec/${String(b.run).split('/runs/')[1]?.split('/')[0]}?tu=plan`}>Theo dõi lần chạy →</a> : null}</p> : null}
       {b.state === 'xong' ? <p><a href={`/blog/${b.slug}`} target="_blank" rel="noopener">Xem bài trên web ↗</a></p> : null}
       {b.state === 'duyet' ? <div className="ad-review__act">
         <Busy className="btn btn--primary" run={() => go(true)} busyText="Đang đăng…">Duyệt (đăng lên web)</Busy>

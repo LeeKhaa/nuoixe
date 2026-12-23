@@ -14,6 +14,8 @@ const keyOf = (s: string) => String(s || '').trim().toLowerCase();
 const KEY_NAME: Record<string, string> = { 'ke-hoach': 'Kế hoạch bài', 'hen-dang': 'Lịch hẹn giờ đăng' };
 const dmy = (d: string) => d.split('-').reverse().join('/');
 
+// Link GitHub của lần chạy → bảng theo dõi trong /admin
+const runHref = (u: string) => { const m = String(u || '').match(/\/runs\/(\d+)/); return m ? `#/viec/${m[1]}?tu=plan` : u; };
 const BOT_TEXT: Record<string, string> = { cho: 'Chờ bot', lam: 'Bot đang làm', duyet: 'Chờ duyệt', xong: 'Đã đăng', 'tu-choi': 'Đã từ chối', loi: 'Lỗi' };
 
 // Giao bot: viết bài mới, hoặc thêm đoạn trả lời từ khoá cho bài cũ. Bot làm xong để nháp, nhắn Zalo chờ duyệt.
@@ -72,7 +74,7 @@ function BotStats() {
     <div className="table-wrap"><table className="table ad-table"><thead><tr><th>#</th><th>Việc</th><th>Kết quả</th><th>Lỗi lần thử cuối</th></tr></thead>
       <tbody>{list.map((x: any) => <tr key={x.so}><td>{x.so}</td><td><b>{x.key}</b><br /><small className="ad-muted">{x.loai === 'sua' ? 'Sửa bài cũ' : 'Bài mới'} · {ago(x.at)}{x.provider ? ` · ${x.provider}` : ''}{x.tries ? ` · ${x.tries} lần thử` : ''}</small></td>
         <td><span className={`badge badge--${KQ[x.kq]?.[1] || 'neutral'}`}>{KQ[x.kq]?.[0] || x.kq}</span>{x.duyet ? <small className="ad-muted"> · {x.duyet === 'duyet' ? 'đã duyệt' : 'từ chối'}</small> : null}</td>
-        <td><small>{(x.errors || []).slice(0, 3).join(' · ')}</small>{x.run ? <> <a href={x.run} target="_blank" rel="noopener">chi tiết ↗</a></> : null}</td></tr>)}</tbody></table></div>
+        <td><small>{(x.errors || []).slice(0, 3).join(' · ')}</small>{x.run ? <> <a href={runHref(x.run)}>theo dõi →</a></> : null}</td></tr>)}</tbody></table></div>
   </>;
 }
 
@@ -150,9 +152,10 @@ export default function Plan({ q }: ScreenProps) {
             <td><select className="select ad-select ad-select--sm" aria-label="Trạng thái" value={x.status} onChange={(e) => send({ op: 'update', id: x.id, status: e.target.value }, e.target.value === 'xong' ? 'Đã đánh dấu xong.' : 'Đã đổi trạng thái.')}>
               {Object.entries<string>(plan.statuses).map(([k, t]) => <option key={k} value={k}>{t}</option>)}</select></td>
             <td className="ad-plan__bot">{x.bot && x.bot.state !== 'tu-choi' && x.bot.state !== 'loi'
-              ? <a href={`#/duyet/${x.bot.so}`}><span className={`badge badge--${BOT_BADGE[x.bot.state]}`}>{BOT_TEXT[x.bot.state]}</span> #{x.bot.so}</a>
+              ? <><a href={x.bot.state === 'lam' || x.bot.state === 'cho' ? (x.bot.run ? runHref(x.bot.run) : '#/viec?wf=viet-nhap.yml&tu=plan') : `#/duyet/${x.bot.so}`}><span className={`badge badge--${BOT_BADGE[x.bot.state]}`}>{BOT_TEXT[x.bot.state]}</span> #{x.bot.so}</a>
+                {x.bot.run && x.bot.state !== 'lam' ? <a className="ad-muted ad-plan__run" href={runHref(x.bot.run)}>theo dõi</a> : null}</>
               : x.status === 'xong' || x.status === 'bo-qua' ? null
-              : <>{x.bot ? <a className="ad-muted" href={`#/duyet/${x.bot.so}`}>{BOT_TEXT[x.bot.state]} #{x.bot.so}</a> : null}
+              : <>{x.bot ? <a className="ad-muted" href={x.bot.run ? runHref(x.bot.run) : `#/duyet/${x.bot.so}`}>{BOT_TEXT[x.bot.state]} #{x.bot.so}</a> : null}
                 <button className="btn btn--secondary btn--sm" type="button" onClick={() => setGiao(x)}>Giao bot</button></>}</td>
             <td><input className="ad-input ad-input--sm" defaultValue={x.note} maxLength={500} placeholder="Thêm ghi chú" aria-label="Ghi chú"
               onBlur={(e) => { if (e.target.value !== (x.note || '')) send({ op: 'update', id: x.id, note: e.target.value }, 'Đã lưu ghi chú.'); }} /></td>

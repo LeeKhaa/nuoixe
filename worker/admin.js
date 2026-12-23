@@ -23,6 +23,7 @@ import {
 import { logRoute } from './admin-log.js';
 import { botRoute } from './bot-viec.js';
 import { noiDungRoute } from './admin-noidung.js';
+import { actionsRoute } from './admin-actions.js';
 import { dataRoute } from './admin-data.js';
 import { seoRoute } from './admin-seo.js';
 import { luotRoute } from './admin-luot.js';
@@ -167,7 +168,7 @@ async function overview(env) {
       file: f, name: w.name, state: w.state,
       schedule: sched.length ? `${sched.map((j) => vn(j.at)).join(', ')}${sched[0].days ? ' thứ Hai' : ' mỗi ngày'}` : '',
       runnable: f in RUNNABLE, inputs: RUNNABLE[f] || [],
-      last: last ? { status: last.status, conclusion: last.conclusion, at: last.run_started_at || last.created_at, event: last.event, url: last.html_url } : null,
+      last: last ? { id: last.id, status: last.status, conclusion: last.conclusion, at: last.run_started_at || last.created_at, event: last.event, url: last.html_url } : null,
     };
   }).sort((a, b) => (b.runnable - a.runnable) || a.name.localeCompare(b.name, 'vi'));
   return {
@@ -618,6 +619,8 @@ async function adminRoute(request, env, url, auth) {
     if (route === 'restore' && request.method === 'POST') return await restorePost(env, await request.json());
     if (route === 'image' && request.method === 'POST') return await addImage(env, await request.json());
     if (route === 'image/remove' && request.method === 'POST') return await removeImage(env, await request.json());
+    const ac = await actionsRoute(route, request, env);
+    if (ac) return ac;
     const nd = await noiDungRoute(route, request, env);
     if (nd) return nd;
     const log = await logRoute(route, request, env, url);

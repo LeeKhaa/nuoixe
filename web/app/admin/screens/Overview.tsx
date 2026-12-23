@@ -74,14 +74,14 @@ export default function Overview() {
     </div>
 
     <section className="ad-card">
-      <div className="ad-card__head"><h2>Việc tự động</h2><span className="ad-muted">Giờ Việt Nam. Bấm “Chạy lại” để chạy ngay trên GitHub.</span></div>
+      <div className="ad-card__head"><h2>Việc tự động</h2><span className="ad-muted">Giờ Việt Nam. Bấm tên việc để xem các lần chạy, bấm kết quả để xem từng bước.</span></div>
       <div className="table-wrap"><table className="table ad-table">
         <thead><tr><th>Việc</th><th>Lịch</th><th>Lần chạy gần nhất</th><th>Kết quả</th><th></th></tr></thead>
         <tbody>{o.jobs.map((j: any) => <tr key={j.file}>
-          <td><b>{j.name}</b><small className="ad-sub">{j.file}</small></td>
+          <td><a className="ad-run-link" href={`#/viec?wf=${j.file}`}><b>{j.name}</b></a><small className="ad-sub">{j.file}</small></td>
           <td>{j.schedule || <span className="ad-muted">Không hẹn giờ</span>}</td>
           <td>{j.last ? <><span title={when(j.last.at)}>{ago(j.last.at)}</span><small className="ad-sub">{EVENT[j.last.event] || j.last.event}</small></> : <span className="ad-muted">—</span>}</td>
-          <td>{j.last ? <a className="ad-badge-link" href={j.last.url} target="_blank" rel="noopener"><RunBadge r={j.last} /></a> : <RunBadge r={null} />}</td>
+          <td>{j.last ? <a className="ad-badge-link" href={j.last.id ? `#/viec/${j.last.id}` : j.last.url}><RunBadge r={j.last} /></a> : <RunBadge r={null} />}</td>
           <td className="ad-cell-act">{j.runnable ? <RunBtn file={j.file} after={() => { if (!location.hash.replace(/^#\/?/, '')) L.reload(); }} /> : null}</td>
         </tr>)}</tbody>
       </table></div>

@@ -10,6 +10,7 @@ export function parseHash(hash: string): Route {
   const [a, b] = h.split('/');
   const q = new URLSearchParams(qs || '');
   if (a === 'bai' && b) return { nav: 'posts', screen: 'editor', arg: b === 'moi' ? null : decodeURIComponent(b), q };
+  if (a === 'viec') return { nav: q.get('tu') || 'overview', screen: 'runs', arg: b || null, q };
   if (a === 'duyet' && b) return { nav: 'plan', screen: 'review', arg: b, q };
   const map: Record<string, [string, string]> = {
     bai: ['posts', 'posts'], 'so-lieu': ['data', 'data'], 'tro-ly': ['chat', 'chat'], 'hieu-qua': ['seo', 'seo'], 'ke-hoach': ['plan', 'plan'],
