@@ -49,6 +49,33 @@ function GiaoDialog({ x, titles, cars, onDone, onClose }: { x: any; titles: Reco
   </Dialog>;
 }
 
+// Bot viết bài làm tốt đến đâu: đạt / trượt / lỗi, lỗi kiểm bài hay gặp (worker/bot-viec.js, bot:nhat-ky)
+function BotStats() {
+  const L = useLoad(() => api('bot/thong-ke'));
+  if (L.error) return <p className="ad-muted">Chưa tải được: {L.error.message}</p>;
+  if (!L.data) return <p className="ad-muted">Đang tải…</p>;
+  const { kq, tbLanThu, nhom, list } = L.data;
+  if (!list.length) return <p className="ad-muted">Chưa có lần chạy nào được ghi (bắt đầu ghi từ 23/12). Giao bot một việc để có số liệu.</p>;
+  const tong = kq.dat + kq.truot + kq.loi;
+  const KQ: Record<string, [string, string]> = { dat: ['Đạt', 'success'], truot: ['Trượt kiểm bài', 'warning'], loi: ['Lỗi', 'danger'] };
+  return <>
+    <div className="ad-stats">
+      <div><b>{tong}</b><span>lần chạy</span></div>
+      <div><b>{Math.round((kq.dat / tong) * 100)}%</b><span>đạt ({kq.dat})</span></div>
+      <div><b>{kq.truot}</b><span>trượt kiểm bài</span></div>
+      <div><b>{kq.loi}</b><span>lỗi khác</span></div>
+      <div><b>{tbLanThu ?? '–'}</b><span>lần thử trung bình khi đạt</span></div>
+      <div><b>{kq.duyet}/{kq['tu-choi']}</b><span>duyệt / từ chối</span></div>
+    </div>
+    {nhom.length ? <><h3 className="ad-sub">Lỗi kiểm bài hay gặp (lần thử cuối của bài trượt)</h3>
+      <ul className="ad-bars">{nhom.map(([g, n]: [string, number]) => <li key={g}><span>{g}</span><i style={{ width: `${(n / nhom[0][1]) * 100}%` }} /><b>{n}</b></li>)}</ul></> : null}
+    <div className="table-wrap"><table className="table ad-table"><thead><tr><th>#</th><th>Việc</th><th>Kết quả</th><th>Lỗi lần thử cuối</th></tr></thead>
+      <tbody>{list.map((x: any) => <tr key={x.so}><td>{x.so}</td><td><b>{x.key}</b><br /><small className="ad-muted">{x.loai === 'sua' ? 'Sửa bài cũ' : 'Bài mới'} · {ago(x.at)}{x.provider ? ` · ${x.provider}` : ''}{x.tries ? ` · ${x.tries} lần thử` : ''}</small></td>
+        <td><span className={`badge badge--${KQ[x.kq]?.[1] || 'neutral'}`}>{KQ[x.kq]?.[0] || x.kq}</span>{x.duyet ? <small className="ad-muted"> · {x.duyet === 'duyet' ? 'đã duyệt' : 'từ chối'}</small> : null}</td>
+        <td><small>{(x.errors || []).slice(0, 3).join(' · ')}</small>{x.run ? <> <a href={x.run} target="_blank" rel="noopener">chi tiết ↗</a></> : null}</td></tr>)}</tbody></table></div>
+  </>;
+}
+
 function Backups({ after }: { after: () => void }) {
   const L = useLoad(() => api('backup'));
   if (L.error) return <p className="ad-empty">Chưa tải được: {L.error.message}</p>;
@@ -135,6 +162,10 @@ export default function Plan({ q }: ScreenProps) {
         </table></div>
         {giao ? <GiaoDialog x={giao} titles={titles} cars={m.cars || []} onDone={setItems} onClose={() => setGiao(null)} /> : null}
         {list.length ? null : <p className="ad-empty">{items.length ? 'Không có việc nào ở mục này.' : 'Chưa có việc nào. Thêm ý tưởng ở ô trên, hoặc bấm “Thêm vào kế hoạch” ở gợi ý từ Google bên dưới.'}</p>}
+      </section>
+      <section className="ad-card">
+        <div className="ad-card__head"><h2>Bot viết bài</h2><span className="ad-muted">30 lần chạy gần nhất · trượt nhiều ở nhóm nào thì báo để chỉnh lời dặn bot</span></div>
+        <BotStats />
       </section>
       <section className="ad-card">
         <div className="ad-card__head"><h2>Gợi ý từ Google</h2><span className="ad-muted">Từ khoá sắp lên trang 1 · 28 ngày</span></div>

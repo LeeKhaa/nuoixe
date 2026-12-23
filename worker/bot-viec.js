@@ -5,12 +5,64 @@ import { gh, json, fail, readText, mainHead, commitFiles, toB64, SLUG } from './
 import { PLAN_KEY } from './admin-flow.js';
 import { approve, slugify, guessCategory } from '../app/models/blog.rules.js';
 import { send, SITE } from './zalo.js';
+import { REPO } from './nhac-gio.js';
 
 const WORKFLOW = 'viet-nhap.yml';
 const SO = 'bot:so'; // số thứ tự việc giao bot (để nhắn "duyệt 12")
 export const PER_DAY = 5; // giữ trong hạn mức miễn phí của Gemini/Groq
 const WAIT_RUN = 40 * 60e3;
 export const BOT_STATE = { cho: 'Chờ bot', lam: 'Bot đang làm', duyet: 'Chờ duyệt', xong: 'Đã đăng', 'tu-choi': 'Đã từ chối', loi: 'Lỗi' };
+// ---------- Thống kê bot: mỗi lần chạy một dòng (KV, giữ 200 dòng gần nhất) ----------
+const NK = 'bot:nhat-ky';
+const NK_MAX = 200;
+// Nhóm lỗi kiểm bài (chữ lỗi ở app/models/blog.check.js, scripts/sua-bai.js) để đếm
+export const NHOM = [
+  [/bài dài \d+ chữ|body \d+–\d+ chữ/, 'Độ dài bài'], [/số tự viết|số tiền tự viết/i, 'Số tự viết (không qua ô)'],
+  [/link nội bộ|link/i, 'Link'], [/tiêu đề|title|heading/i, 'Tiêu đề'], [/mô tả|description|sapo|summary/i, 'Mô tả / sapo'],
+  [/từ khóa|từ khoá/i, 'Từ khoá'], [/faq|câu hỏi/i, 'Câu hỏi thường gặp'], [/\{\{|ô /, 'Ô số sai'], [/JSON/, 'Sai định dạng'],
+];
+export const nhomLoi = (e) => (NHOM.find(([re]) => re.test(e)) || [0, 'Khác'])[1];
+// Đọc nhật ký lần chạy GitHub: số lần thử, AI nào, lỗi của lần thử cuối (thuần, có test)
+export function docLog(text) {
+  const lines = String(text || '').split('\n').map((l) => l.replace(/^\S+Z /, ''));
+  let tries = 0, provider = '', errors = [];
+  for (const l of lines) {
+    const m = l.match(/Lần (\d+) \(([^)]+)\): (đạt|\d+ lỗi)/);
+    if (m) { tries = Number(m[1]); provider = m[2]; errors = []; continue; }
+    const e = l.match(/^\s{4}- (.+)$/);
+    if (e && tries) errors.push(e[1].trim());
+  }
+  return { tries, provider, errors: errors.slice(0, 10) };
+}
+async function runLog(env, run) {
+  try {
+    const jobs = await gh(env, `/actions/runs/${run.id}/jobs`);
+    const id = jobs.jobs?.[0]?.id;
+    if (!id) return {};
+    const r = await fetch(`https://api.github.com/repos/${REPO}/actions/jobs/${id}/logs`, { headers: { authorization: `Bearer ${env.GH_TOKEN}`, 'user-agent': 'nuoixe-admin' } });
+    return r.ok ? docLog(await r.text()) : {};
+  } catch { return {}; }
+}
+async function ghiNhatKy(env, so, patch) {
+  const list = (await env.CHAT_KV.get(NK, 'json')) || [];
+  const i = list.findIndex((x) => x.so === so);
+  if (i >= 0) list[i] = { ...list[i], ...patch }; else list.unshift({ so, ...patch });
+  await env.CHAT_KV.put(NK, JSON.stringify(list.slice(0, NK_MAX)));
+}
+// Gom thống kê (thuần, có test)
+export function thongKe(list) {
+  const kq = { dat: 0, truot: 0, loi: 0, duyet: 0, 'tu-choi': 0 };
+  const nhom = {};
+  let tries = 0, ok = 0;
+  for (const x of list) {
+    kq[x.kq] = (kq[x.kq] || 0) + 1;
+    if (x.duyet) kq[x.duyet] += 1;
+    if (x.kq === 'dat' && x.tries) { tries += x.tries; ok += 1; }
+    if (x.kq === 'truot') for (const g of new Set((x.errors || []).map(nhomLoi))) nhom[g] = (nhom[g] || 0) + 1;
+  }
+  return { kq, tbLanThu: ok ? Math.round((tries / ok) * 10) / 10 : null, nhom: Object.entries(nhom).sort((a, b) => b[1] - a[1]) };
+}
+
 const vnDay = (now) => new Date(now.getTime() + 7 * 3600e3).toISOString().slice(0, 10);
 const clean = (s, n) => String(s || '').replace(/\s+/g, ' ').trim().slice(0, n);
 
@@ -67,6 +119,7 @@ export async function decide(env, so, ok, now = new Date()) {
     await commitFiles(env, await mainHead(env), `${b.loai === 'sua' ? 'Sửa bài' : 'Đăng bài'}: ${b.title || b.key}\n\nBot viết (giao từ Kế hoạch bài #${b.so}), chủ web đã duyệt.`, [{ path, content: toB64(out) }]);
   }
   await deleteBranch(env, branch);
+  await ghiNhatKy(env, b.so, { duyet: ok ? 'duyet' : 'tu-choi' });
   // Đọc lại trước khi ghi: lúc commit có thể đã có thay đổi khác trong kế hoạch
   const fresh = await load(env);
   const j = fresh.findIndex((x) => x.id === it.id);
@@ -80,6 +133,10 @@ export async function botRoute(route, request, env, posts) {
   if (!route.startsWith('bot/')) return null;
   if (!env.CHAT_KV) return fail(503, 'Chưa gắn Cloudflare KV (CHAT_KV).');
   const url = new URL(request.url);
+  if (route === 'bot/thong-ke' && request.method === 'GET') {
+    const list = (await env.CHAT_KV.get(NK, 'json')) || [];
+    return json({ ...thongKe(list), list: list.slice(0, 30) });
+  }
   if (route === 'bot/viec' && request.method === 'GET') {
     const it = (await load(env)).find((x) => x.bot?.so === Number(url.searchParams.get('so')));
     return it ? json({ item: it, branch: branchOf(it.bot), states: BOT_STATE }) : fail(404, 'Không thấy việc này.');
@@ -128,11 +185,18 @@ export async function botCron(now, env) {
     const r = await gh(env, `/actions/workflows/${WORKFLOW}/runs?event=workflow_dispatch&per_page=20&created=${encodeURIComponent(`>=${created}Z`)}`).catch(() => null);
     const run = (r?.workflow_runs || []).find((x) => String(x.display_title || '').includes(`#${b.so}:`));
     if (run?.status === 'completed') {
+      const log = await runLog(env, run);
+      const base = { key: b.key, loai: b.loai, at: now.toISOString(), run: run.html_url, tries: log.tries || 0, provider: log.provider || '' };
       if (run.conclusion !== 'success') {
-        await set(lam.id, { state: 'loi', loi: 'Bot viết chưa đạt kiểm tra hoặc việc bị lỗi.', run: run.html_url });
-        await tell(`Bot chưa làm được việc #${b.so} "${b.title || b.key}": bài chưa đạt kiểm tra hoặc bị lỗi. Giao lại ở Kế hoạch bài. Chi tiết: ${run.html_url}`);
+        // Có dòng "Lần N" = AI viết được nhưng trượt kiểm bài; không có = lỗi khác (mạng, khoá AI, build)
+        const truot = !!log.tries;
+        await ghiNhatKy(env, b.so, { ...base, kq: truot ? 'truot' : 'loi', errors: log.errors || [] });
+        const why = truot && log.errors.length ? `bài chưa đạt kiểm tra:\n- ${log.errors.slice(0, 3).join('\n- ')}` : 'việc bị lỗi (không phải lỗi kiểm bài)';
+        await set(lam.id, { state: 'loi', loi: truot ? `Chưa đạt kiểm tra: ${log.errors.slice(0, 3).join('; ')}` : 'Việc bị lỗi (không phải lỗi kiểm bài).', run: run.html_url });
+        await tell(`Bot chưa làm được việc #${b.so} "${b.title || b.key}": ${why}\nGiao lại ở Kế hoạch bài. Chi tiết: ${run.html_url}`);
         return 'loi';
       }
+      await ghiNhatKy(env, b.so, { ...base, kq: 'dat', errors: [] });
       const md = (await readText(env, `content/blog/${b.slug}.md`, branchOf(b)).catch(() => null))?.text;
       const title = (md?.match(/^title:\s*"?(.*?)"?\s*$/m) || [])[1] || b.title;
       const nb = await set(lam.id, { state: 'duyet', title, run: run.html_url });
@@ -140,6 +204,7 @@ export async function botCron(now, env) {
       return 'duyet';
     }
     if (now.getTime() - Date.parse(b.since) > WAIT_RUN) {
+      await ghiNhatKy(env, b.so, { key: b.key, loai: b.loai, at: now.toISOString(), kq: 'loi', errors: ['Chạy quá 40 phút'] });
       await set(lam.id, { state: 'loi', loi: 'Chạy quá 40 phút.', run: run?.html_url || '' });
       await tell(`Việc #${b.so} "${b.title || b.key}" chạy quá 40 phút, đã dừng theo dõi. Xem tab Actions trên GitHub.`);
       return 'loi';

@@ -79,3 +79,15 @@ test('bot sửa bài cũ: kiểm phần thêm và chèn trước mục cuối', 
   assert.match(out, /q: Hỏi mới\?|q: "Hỏi mới\?"/);
   assert.match(out, /Hỏi cũ/);
 });
+
+test('thống kê bot: đọc nhật ký lần chạy, nhóm lỗi, đếm', async () => {
+  const { docLog, thongKe, nhomLoi } = await import('../worker/bot-viec.js');
+  const log = '2026-12-23T09:00:01.1Z   Lần 1 (gemini): 2 lỗi\n2026-12-23T09:00:01.1Z     - có số tự viết không qua ô {{khóa}}: 95.\n2026-12-23T09:00:01.1Z     - x\n2026-12-23T09:00:02.1Z   Lần 2 (groq): 1 lỗi\n2026-12-23T09:00:02.1Z     - bài dài 954 chữ, cần 1000–2000\n';
+  assert.deepEqual(docLog(log), { tries: 2, provider: 'groq', errors: ['bài dài 954 chữ, cần 1000–2000'] });
+  assert.equal(nhomLoi('có số tự viết không qua ô {{khóa}}: 95.'), 'Số tự viết (không qua ô)');
+  assert.equal(nhomLoi('cần ít nhất 2 link nội bộ'), 'Link');
+  const t = thongKe([{ kq: 'truot', errors: ['bài dài 9 chữ, cần 1000–2000'] }, { kq: 'dat', tries: 3, duyet: 'duyet' }, { kq: 'dat', tries: 1, duyet: 'tu-choi' }, { kq: 'loi' }]);
+  assert.deepEqual(t.kq, { dat: 2, truot: 1, loi: 1, duyet: 1, 'tu-choi': 1 });
+  assert.equal(t.tbLanThu, 2);
+  assert.deepEqual(t.nhom, [['Độ dài bài', 1]]);
+});
