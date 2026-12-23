@@ -1,5 +1,5 @@
 {
-  "hash": "ba556468ca18",
+  "hash": "816d020d8820",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,30 +11,13 @@
         800,
         1200
       ],
-      "spec": "tim:scooter rear wheel engine close up vietnam:1:",
+      "spec": "pexels:10030491",
       "nguon": "pexels",
-      "query": "scooter rear wheel engine close up vietnam",
-      "chon": 1,
-      "chosen": "pexels:37780224",
-      "ungVien": [
-        "pexels:37780224",
-        "pexels:10030491",
-        "pexels:30092164",
-        "pexels:37802925",
-        "pexels:32187142",
-        "pexels:32683778",
-        "pexels:37811590",
-        "pexels:12164176",
-        "pixabay:7737073",
-        "pixabay:8104131",
-        "pixabay:6753797",
-        "pixabay:5927265"
-      ],
-      "moTa": "Detailed close-up of a motorcycle rear suspension highlighting metallic and rubber components.",
-      "credit": "Ảnh: Long Canon · Pexels",
-      "artist": "Long Canon",
+      "moTa": "Detailed view of a motorcycle's rear wheel and suspension system on a city street.",
+      "credit": "Ảnh: Quốc Bùi · Pexels",
+      "artist": "Quốc Bùi",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/close-up-of-a-motorcycle-rear-suspension-37780224/"
+      "source": "https://www.pexels.com/photo/back-of-parked-motorcycle-10030491/"
     },
     {
       "file": "2.jpg",
@@ -45,30 +28,30 @@
         800,
         1200
       ],
-      "spec": "tim:honda scooter handlebar digital display vietnam:1:",
+      "spec": "tim:yamaha nvx honda sh scooter dashboard close up:1:",
       "nguon": "pexels",
-      "query": "honda scooter handlebar digital display vietnam",
+      "query": "yamaha nvx honda sh scooter dashboard close up",
       "chon": 1,
-      "chosen": "pexels:2044869",
+      "chosen": "pexels:37773433",
       "ungVien": [
+        "pexels:37773433",
+        "pexels:37787492",
         "pexels:2044869",
-        "pexels:2044873",
-        "pexels:6762742",
-        "pexels:5991556",
-        "pexels:41352630",
-        "pexels:12522419",
-        "pexels:32644936",
-        "pexels:40890665",
-        "pixabay:334802",
-        "pixabay:2792992",
-        "pixabay:8104131",
-        "pixabay:6753797"
+        "pexels:25533404",
+        "pexels:37773430",
+        "pexels:37811508",
+        "pexels:8771997",
+        "pexels:27362264",
+        "pixabay:9726929",
+        "pixabay:6958508",
+        "pixabay:4983759",
+        "pixabay:8031261"
       ],
-      "moTa": "Speedometer view from a classic motorcycle on an empty road in Vietnam, focusing on travel and adventure.",
-      "credit": "Ảnh: Loifotos · Pexels",
-      "artist": "Loifotos",
+      "moTa": "Close-up view of a red motorcycle speedometer displaying km/h and fuel gauge.",
+      "credit": "Ảnh: Long Canon · Pexels",
+      "artist": "Long Canon",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/red-motorcycle-2044869/"
+      "source": "https://www.pexels.com/photo/close-up-of-a-red-motorcycle-speedometer-37773433/"
     },
     {
       "file": "3.jpg",
@@ -79,25 +62,8 @@
         800,
         1200
       ],
-      "spec": "tim:motorbike repair shop hanoi street mechanic scooter:1:",
+      "spec": "pexels:12741656",
       "nguon": "pexels",
-      "query": "motorbike repair shop hanoi street mechanic scooter",
-      "chon": 1,
-      "chosen": "pexels:12741656",
-      "ungVien": [
-        "pexels:12741656",
-        "pexels:41067372",
-        "pexels:18652019",
-        "pexels:18715304",
-        "pexels:9919451",
-        "pexels:34480899",
-        "pexels:12741644",
-        "pexels:34181787",
-        "pixabay:6753797",
-        "pixabay:8104131",
-        "pixabay:407186",
-        "pixabay:6958508"
-      ],
       "moTa": "Mechanic performing maintenance on a scooter in an indoor repair shop setting.",
       "credit": "Ảnh: Quang Nguyen Vinh · Pexels",
       "artist": "Quang Nguyen Vinh",
