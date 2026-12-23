@@ -52,8 +52,8 @@ Chủ web 19/12: **nới lỏng rà soát số liệu** để bài phong phú, c
 # Bước 3. Chuẩn SEO của bài
 
 **Phần đầu (frontmatter)**
-- `title`: 30–60 ký tự, **hay, chuẩn từ khóa, hook mạnh** (chủ web 23/12/2026): mở đầu bằng nguyên cụm từ người dùng gõ (query GSC/gợi ý Google), nửa sau là hook đúng nội dung bài (con số có nguồn, điều hay hiểu sai, cái giá của việc làm sai, lợi ích rõ). Không câu view sai sự thật. Chi tiết và ví dụ: `dang-bai.md` Bước 5.
-- `description`: 140–155 ký tự **sau khi điền số**, chứa từ khóa, nói rõ người đọc nhận được gì.
+- `title`: 30–60 ký tự (gọn 40–55), mở đầu bằng nguyên cụm từ người dùng gõ, nửa sau là hook gây tò mò + CTA, **không trả lời/lộ đáp án trên title** (chủ web 23/12/2026). Chi tiết và ví dụ: `dang-bai.md` Bước 5.
+- `description`: 140–155 ký tự **sau khi điền số**, chứa từ khóa, **không đưa câu trả lời**, gợi tò mò + CTA hấp dẫn (chủ web 23/12/2026, xem `dang-bai.md` Bước 5).
 - `summary` = **sapo** (đoạn dưới tiêu đề, chữ thường không in đậm, chủ web 18/12): 2–3 câu, 140–320 ký tự. **Không trả lời thẳng**, không ô số, không in đậm. Chạm đúng điều người đọc đang băn khoăn (tình huống, nỗi lo, cái giá của việc làm sai), hé lộ thứ bài sẽ cho họ mà nơi khác không có, rồi **kết bằng một lời mời đọc tiếp đủ hấp dẫn** (CTA). Không giật tít, không hứa điều bài không có.
   - Ví dụ (thay nhớt): "Thay nhớt sớm thì tốn tiền, thay muộn thì máy mòn mà không hay. Mốc đúng cho xe của bạn đã nằm sẵn trong sách của hãng, chỉ là ít ai mở ra đọc. Xem ngay bảng mốc theo từng dòng xe và ba dấu hiệu báo bạn nên thay sớm hơn."
   - Sai: "Xe Honda thay nhớt lần đầu ở 1.000 km, sau đó mỗi 4.000 km." (trả lời thẳng, đó là việc của mục `##` đầu tiên).

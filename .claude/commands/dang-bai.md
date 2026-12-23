@@ -117,13 +117,14 @@ Lập brief bằng `seo-aeo-geo-ultimate:seo-content`, rồi viết theo `viet-b
 - **Mọi con số có nguồn** (rà soát đã nới 19/12, chi tiết `viet-bai.md` Bước 2): số trên site lấy từ ô `{{khóa}}` (`node scripts/kiem-bai.js --khoa`); số bên ngoài thêm vào `data/so-lieu-blog.json` với link + đoạn trích chứa số + ngày tra, **1 nguồn báo chính thống là đủ**, số mới nhất được ưu tiên (doanh số, thị phần, giá xe tháng này, mức hỗ trợ đề xuất, số vụ vi phạm…). Trong bài nêu nguồn bằng chữ ("theo VnExpress ngày 17/12/2026", "theo Nghị định 168/2024/NĐ-CP"). Số đề xuất/dự kiến ghi rõ là đề xuất. **Không có nguồn thì không đưa số.**
 - **Link nội bộ 2–4 cái** tới bài blog, trang trụ cột hoặc trang xe `/xe/<slug>`, **và ít nhất 1 link tới Công cụ/Tra cứu** (chi phí, trả góp, giá lăn bánh, giá xăng, mức phạt, so sánh…). Không link ra ngoài.
 - **Từ khóa chính** ở `title`, đoạn đầu và 1–2 mục `##`, không nhồi.
-- `title` (chủ web 23/12/2026): **hay, chuẩn từ khóa, hook mạnh** (hook là quan trọng nhất), viết đúng chữ người dùng gõ. 30–60 ký tự.
+- `title` (chủ web 23/12/2026, bổ sung cùng ngày): **ngắn, chuẩn từ khóa, gây tò mò, hook + CTA mạnh**. **Không trả lời, không lộ đáp án trên title.** 30–60 ký tự, nên gọn khoảng 40–55.
   - **Đúng chữ người dùng tìm**: lấy nguyên cụm từ trong query GSC/gợi ý Google (Bước 3), kể cả cách nói thường ngày ("có cần… không", "hết bao nhiêu tiền", "bao lâu có"), đặt **ở đầu** title. Không đổi sang từ "văn vẻ" người ta không gõ.
-  - **Hook mạnh** ở nửa sau (sau dấu `?` hoặc `:`), chọn 1 kiểu hợp nhất: con số cụ thể có trong bài ("tiết kiệm tới 300k/tháng", "7 mẫu"), điều bất ngờ/hay hiểu sai ("nhiều người vẫn đóng thừa"), cái giá của việc làm sai ("phạt tới 1 triệu"), lợi ích rõ ("tính trong 1 phút", "có bảng theo xe"), mốc thời sự ("từ 1/1/2027").
-  - Hook phải **đúng với nội dung bài** (con số có trong bài, có nguồn). Không câu view sai sự thật, không "sốc", "không thể tin", không viết hoa cả câu, không hứa điều bài không có.
-  - Viết 3 phương án, chọn cái vừa chứa nguyên cụm từ tìm kiếm vừa khiến người lướt kết quả Google muốn bấm nhất; ghi 3 phương án và lý do chọn vào nhật ký.
-  - Ví dụ: ~~"Chi phí nuôi xe máy 1 tháng"~~ → "Nuôi xe máy 1 tháng hết bao nhiêu? Nhiều người tính thiếu 30%" (chỉ khi bài có số đó, có nguồn); "Mua xe máy cũ có cần sang tên không? Không làm bị phạt 1 triệu".
-- `description` **140–155 ký tự** sau khi điền số, mở đầu bằng đúng câu người dùng tìm, nói rõ người đọc nhận được gì.
+  - **Hook ở nửa sau** (sau `?` hoặc `:`) tạo khoảng trống tò mò, **không** đưa con số đáp án hay kết luận: gợi điều nhiều người làm sai ("nhiều người vẫn làm sai"), cái giá nếu bỏ qua mà không nói giá ("coi chừng mất tiền oan"), điều ít ai biết ("điều ít ai để ý"), lời mời ("xem trước khi mua", "đọc trước khi ký"), mốc thời sự ("trước 1/1/2027").
+  - Hook phải **đúng với nội dung bài** (bài thật sự có điều được hứa). Không câu view sai sự thật, không "sốc", "không thể tin", không viết hoa cả câu.
+  - Viết 3 phương án, chọn cái vừa chứa nguyên cụm từ tìm kiếm vừa khiến người lướt kết quả Google muốn bấm nhất mà không lộ đáp án; ghi 3 phương án và lý do chọn vào nhật ký.
+  - Ví dụ: ✗ "Mua xe máy cũ có cần sang tên không? Không làm bị phạt 1 triệu" (lộ đáp án) → ✓ "Mua xe máy cũ có cần sang tên không? Đừng ký trước khi đọc"; ✗ "Bảo hiểm xe máy có bắt buộc không? Có, 66.000 đ/năm" → ✓ "Bảo hiểm xe máy có bắt buộc không? Nhiều người vẫn hiểu sai".
+- `description` (meta Google) **140–155 ký tự** sau khi điền số, cùng tinh thần: mở đầu bằng đúng câu người dùng tìm, **không đưa câu trả lời hay con số đáp án**, gợi tò mò bằng 1–2 điều bài sẽ cho biết (dạng câu hỏi hoặc "khi nào…", "bao nhiêu…", "điều gì…"), kết bằng **CTA hấp dẫn** ("Xem bảng tính theo xe của bạn", "Kiểm tra ngay trước khi ra đường"). Không hứa điều bài không có.
+  - Ví dụ: ✓ "Bảo hiểm xe máy có bắt buộc không khi thông tư cũ vừa bị bãi bỏ? Không có thì bị phạt thế nào, mua ở đâu cho đúng? Xem ngay trước khi ra đường."
 
 `node scripts/kiem-bai.js content/blog/<slug>.md` kiểm tự động: độ dài title/description, 1.000–2.000 chữ, ≥ 2 link nội bộ + ≥ 1 link công cụ, số tự viết, ảnh, trùng bài. Link nội bộ tới mọi trang có thật đều hợp lệ, kể cả trang con như `/thi-bang-lai-xe-may/bien-bao`, `/thi-bang-lai-xe-may/meo-nho` (nên link thẳng trang con đúng ý thay vì trang gốc). Sửa tới khi đạt.
 
@@ -138,7 +139,7 @@ Build bản đã điền số (`BLOG_DRAFTS=1 npm run build`, đọc `dist/blog/
 4b. Bài có thuộc nhóm chủ đề khác 2 bài còn lại của ngày, và đúng giới hạn nhóm `xang-chi-phi`?
 5. Không trùng từ khóa với bài cũ?
 6. Có link nội bộ và link công cụ?
-7. Title chứa nguyên cụm từ người dùng gõ ở đầu, có hook mạnh mà đúng nội dung bài (không câu view sai sự thật), 30–60 ký tự? Description đúng độ dài?
+7. Title chứa nguyên cụm từ người dùng gõ ở đầu, ngắn, hook gây tò mò + CTA, **không lộ đáp án**, đúng nội dung bài (không câu view sai sự thật), 30–60 ký tự? Description 140–155 ký tự, không lộ đáp án, có CTA?
 8. Đọc lại toàn bài: chính tả, câu cụt, lặp ý?
 
 Mục nào trượt thì sửa rồi kiểm lại. **Sửa 2 lần vẫn trượt thì KHÔNG đăng bài đó**: không merge, ghi lý do vào nhật ký (mục "Bài không đăng"), để nhánh `nhap/<slug>` lại (không mở PR, hoặc đóng PR nếu đã mở) và sang việc khác.
@@ -201,7 +202,7 @@ Cập nhật bài cũ (Bước 4): làm trên nhánh `nhap/<slug-bai-cu>` như t
 
 Từ Bước 2b, chọn tối đa **2 bài blog** (chỉ sửa được `title`/`description` trong `content/blog/<slug>.md`; trang công cụ là code, chỉ ghi đề xuất vào "Việc cần quyết định"). Bỏ trang đã sửa title/meta trong 14 ngày qua (xem nhật ký).
 
-- Title mới theo quy tắc title ở Bước 5 (nguyên cụm từ query thật đang có hiển thị ở đầu + hook mạnh đúng nội dung, ≤ 60 ký tự); description 140–155 ký tự nói rõ người đọc nhận được gì. Giữ slug; giữ nguyên `date`, **không thêm/sửa `updated:`** (chủ web 14/12: sửa bài không đổi ngày đăng/cập nhật hiển thị).
+- Title và description mới theo quy tắc ở Bước 5 (nguyên cụm từ query thật đang có hiển thị ở đầu, hook gây tò mò + CTA, không lộ đáp án; title ≤ 60, description 140–155 ký tự). Giữ slug; giữ nguyên `date`, **không thêm/sửa `updated:`** (chủ web 14/12: sửa bài không đổi ngày đăng/cập nhật hiển thị).
 - Ghi vào nhật ký **cũ → mới**, kèm vị trí, hiển thị, CTR lúc sửa (để thứ Hai đo lại sau ≥ 14 ngày).
 - Đăng: nhánh `seo/ctr-<yyyy-mm-dd>` (không dùng `nhap/`, vì workflow duyệt bài sẽ tìm bài theo tên nhánh), PR tiêu đề `blog: sửa title/meta <slug>`; `kiem-bai.js` không áp dụng cho bài đã đăng, chạy `npm test` và `npm run build`, rồi tự merge như trên. Có thể gộp vào PR của bài trong cùng lần chạy.
 
