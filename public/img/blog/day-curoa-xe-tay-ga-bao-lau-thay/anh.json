@@ -1,0 +1,142 @@
+{
+  "hash": "8f3ad073eb18",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:mechanic repairing scooter vietnam:1:",
+      "nguon": "pexels",
+      "query": "mechanic repairing scooter vietnam",
+      "chon": 1,
+      "chosen": "pexels:41067372",
+      "ungVien": [
+        "pexels:41067372",
+        "pexels:12741656",
+        "pexels:18715304",
+        "pexels:18652019",
+        "pexels:12741644",
+        "pexels:9919451",
+        "pexels:39015948",
+        "pexels:30946533",
+        "pixabay:6789287",
+        "pixabay:8104131",
+        "pixabay:6753797",
+        "pixabay:5927265"
+      ],
+      "moTa": "Candid street scene of a mechanic working on a motorcycle in Vietnam city street.",
+      "credit": "Ảnh: ORKUN SATICI · Pexels",
+      "artist": "ORKUN SATICI",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/motorcycle-repairs-on-vietnamese-street-41067372/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:scooter dashboard speedometer vietnam:1:",
+      "nguon": "pexels",
+      "query": "scooter dashboard speedometer vietnam",
+      "chon": 1,
+      "chosen": "pexels:2044869",
+      "ungVien": [
+        "pexels:2044869",
+        "pexels:37773433",
+        "pexels:37773430",
+        "pexels:15893692",
+        "pexels:37811508",
+        "pexels:9384423",
+        "pexels:17406443",
+        "pexels:30369510",
+        "pixabay:2667434",
+        "pixabay:1249610",
+        "pixabay:4190813",
+        "pixabay:1281640"
+      ],
+      "moTa": "Speedometer view from a classic motorcycle on an empty road in Vietnam, focusing on travel and adventure.",
+      "credit": "Ảnh: Loifotos · Pexels",
+      "artist": "Loifotos",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/red-motorcycle-2044869/"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:scooter engine repair workshop vietnam:1:",
+      "nguon": "pexels",
+      "query": "scooter engine repair workshop vietnam",
+      "chon": 1,
+      "chosen": "pexels:41067372",
+      "ungVien": [
+        "pexels:41067372",
+        "pexels:12741656",
+        "pexels:18652019",
+        "pexels:12741644",
+        "pexels:9919451",
+        "pexels:30946533",
+        "pexels:12741638",
+        "pexels:39015948",
+        "pixabay:1868726",
+        "pixabay:8499928",
+        "pixabay:8499959",
+        "pixabay:8445458"
+      ],
+      "moTa": "Candid street scene of a mechanic working on a motorcycle in Vietnam city street.",
+      "credit": "Ảnh: ORKUN SATICI · Pexels",
+      "artist": "ORKUN SATICI",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/motorcycle-repairs-on-vietnamese-street-41067372/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:overloaded motorbike delivery vietnam street:1:",
+      "nguon": "pexels",
+      "query": "overloaded motorbike delivery vietnam street",
+      "chon": 1,
+      "chosen": "pexels:37098544",
+      "ungVien": [
+        "pexels:37098544",
+        "pexels:34971524",
+        "pexels:37098547",
+        "pexels:39325575",
+        "pexels:34971522",
+        "pexels:33470146",
+        "pexels:37451823",
+        "pexels:28137396",
+        "pixabay:5036506",
+        "pixabay:5826421",
+        "pixabay:6753797",
+        "pixabay:5843476"
+      ],
+      "moTa": "A man rides an overloaded scooter with cardboard boxes down a tree-lined city street.",
+      "credit": "Ảnh: Thang Nguyen · Pexels",
+      "artist": "Thang Nguyen",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/man-riding-overloaded-scooter-on-city-street-37098544/"
+    }
+  ]
+}
