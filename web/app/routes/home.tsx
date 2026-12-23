@@ -1,5 +1,5 @@
 // Trang chủ: tính nhanh tiền xăng, giá xăng hôm nay, bài mới, công cụ, thuế phí mua xe, mốc quy định, chủ đề.
-import { useEffect, useState } from 'react';
+import { Fragment, useEffect, useState } from 'react';
 import type { Route } from './+types/home';
 import type { ViewData } from '../types/page';
 import type { PostCard } from '../types/blog';
@@ -123,6 +123,7 @@ export default function Home({ loaderData: d }: Route.ComponentProps) {
 
           <section className="hm-tools" aria-labelledby="cong-cu">
             <h2 className="hm-h2" id="cong-cu">Công cụ</h2>
+            <div className="hm-tlist">{(d.toolGroups as { title: string; items: { href: string; name: string; note: string }[] }[]).map((g) => <Fragment key={g.title}><h3>{g.title}</h3><ul>{g.items.map((it) => <li key={it.href}><a href={it.href}>{it.name}</a><span>{it.note}</span></li>)}</ul></Fragment>)}</div>
             <ul className="hm-tgrid">{(d.tools as { short: string; name: string; icon: string; href: string }[]).map((t) => <li key={t.href}>
               <a href={t.href} title={t.name} aria-label={t.name}><span className="hm-tgrid__i" aria-hidden="true"><ToolIcon name={t.icon} /></span><span>{t.short}</span></a></li>)}</ul>
           </section>

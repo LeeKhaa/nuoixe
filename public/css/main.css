@@ -1661,3 +1661,5 @@ a.bn-thumb { text-decoration: none; }
 .hm-tools .hm-tgrid a span { font-size: inherit; color: inherit; text-align: center; }
 .hm-tools .hm-tgrid .hm-tgrid__i { color: var(--primary); }
 .hm-tools .hm-tgrid a:hover span { text-decoration: none; }
+/* Máy tính giữ danh sách chữ; lưới chỉ hiện trên điện thoại (chủ web duyệt 24/12) */
+.hm-tgrid { display: none; }

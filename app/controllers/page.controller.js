@@ -118,7 +118,28 @@ export function home(today = moc.vnToday()) {
       ...postsBlock(),
       topics: topicsBlock(),
       milestones: milestonesBlock(today),
-      // Lưới 4×4 công cụ ở trang chủ: tên ngắn trong ô, tên đầy đủ khi rê chuột / đọc màn hình
+      // Máy tính: danh sách chữ chia nhóm (tên đầy đủ + ghi chú)
+      toolGroups: [
+        { title: 'Tính tiền', items: [
+          { name: 'Chi phí nuôi xe', note: 'so tối đa 4 xe', href: '/chi-phi-nuoi-xe' },
+          { name: 'Trả góp xe máy', note: 'tiền mỗi tháng, lãi thật', href: '/tra-gop-xe-may' },
+          { name: 'Xe điện hay xe xăng', note: 'giá điện bậc thang', href: '/xe-dien-hay-xe-xang' },
+          { name: 'Giá lăn bánh', note: 'trước bạ, biển số, bảo hiểm', href: '/gia-lan-banh' },
+        ] },
+        { title: 'Tra cứu', items: [
+          { name: 'Giá và ăn xăng các xe', note: `${cars.length} xe`, href: '/xe' },
+          { name: 'Chọn xe', note: 'tìm theo ngân sách, so 2 xe', href: '/tim-xe' },
+          { name: 'Mức phạt xe máy', note: 'tiền phạt, trừ điểm', href: '/muc-phat-xe-may' },
+          { name: 'Mức phạt ô tô', note: 'xe con, khách, tải', href: '/muc-phat-o-to' },
+        ] },
+        { title: 'Thủ tục', items: [
+          { name: 'Thi thử bằng lái', note: 'A1, A, B1, B, C, D, E', href: '/thi-bang-lai' },
+          { name: 'Lệ phí thi bằng lái', note: 'sát hạch, cấp bằng', href: '/le-phi-thi-bang-lai' },
+          { name: 'Phí sang tên xe cũ', note: 'trước bạ 1%, lệ phí đăng ký', href: '/phi-sang-ten-xe' },
+          { name: 'Kiểm định khí thải', note: 'khi nào phải làm', href: '/kiem-dinh-khi-thai' },
+        ] },
+      ],
+      // Điện thoại: lưới 4×4 công cụ: tên ngắn trong ô, tên đầy đủ khi rê chuột / đọc màn hình
       tools: [
         { short: 'Nuôi xe', name: 'Chi phí nuôi xe', icon: 'coin', href: '/chi-phi-nuoi-xe' },
         { short: 'Trả góp', name: 'Tính trả góp xe máy', icon: 'calendar', href: '/tra-gop-xe-may' },
