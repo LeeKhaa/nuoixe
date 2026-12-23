@@ -1,0 +1,142 @@
+{
+  "hash": "30a4be0c1c8a",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:vinfast electric scooter vietnam:1:",
+      "nguon": "pexels",
+      "query": "vinfast electric scooter vietnam",
+      "chon": 1,
+      "chosen": "pexels:33267414",
+      "ungVien": [
+        "pexels:33267414",
+        "pexels:6426067",
+        "pexels:34022690",
+        "pexels:33267582",
+        "pexels:39048219",
+        "pexels:36931044",
+        "pexels:29799285",
+        "pexels:34022689",
+        "pixabay:4983759",
+        "pixabay:6958508",
+        "pixabay:6572974",
+        "pixabay:7885965"
+      ],
+      "moTa": "A vibrant outdoor display of pink, blue, and yellow VinFast scooters. Eye-catching and modern.",
+      "credit": "Ảnh: Sóc Năng Động · Pexels",
+      "artist": "Sóc Năng Động",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/colorful-vinfast-scooters-display-outdoors-33267414/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:electric scooter showroom vietnam:1:",
+      "nguon": "pexels",
+      "query": "electric scooter showroom vietnam",
+      "chon": 1,
+      "chosen": "pexels:33267414",
+      "ungVien": [
+        "pexels:33267414",
+        "pexels:6426067",
+        "pexels:33267442",
+        "pexels:33267420",
+        "pexels:38935130",
+        "pexels:1474235",
+        "pexels:29799285",
+        "pexels:39048219",
+        "pixabay:4983759",
+        "pixabay:6958508",
+        "pixabay:6572974",
+        "pixabay:7885965"
+      ],
+      "moTa": "A vibrant outdoor display of pink, blue, and yellow VinFast scooters. Eye-catching and modern.",
+      "credit": "Ảnh: Sóc Năng Động · Pexels",
+      "artist": "Sóc Năng Động",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/colorful-vinfast-scooters-display-outdoors-33267414/"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:electric motorbike charging station vietnam:1:",
+      "nguon": "pexels",
+      "query": "electric motorbike charging station vietnam",
+      "chon": 1,
+      "chosen": "pexels:37807346",
+      "ungVien": [
+        "pexels:37807346",
+        "pexels:37851831",
+        "pexels:34263122",
+        "pexels:6426067",
+        "pexels:33046834",
+        "pexels:29799285",
+        "pexels:19059918",
+        "pexels:33267414",
+        "pixabay:5212924",
+        "pixabay:5843476",
+        "pixabay:4632700",
+        "pixabay:2301604"
+      ],
+      "moTa": "Electric scooter plugged into a charging station in a city environment, showcasing eco-friendly urban transportation.",
+      "credit": "Ảnh: panumas nikhomkhai · Pexels",
+      "artist": "panumas nikhomkhai",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/electric-scooter-charging-at-urban-station-37807346/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:delivery rider scooter ho chi minh city street:1:",
+      "nguon": "pexels",
+      "query": "delivery rider scooter ho chi minh city street",
+      "chon": 1,
+      "chosen": "pexels:26806998",
+      "ungVien": [
+        "pexels:26806998",
+        "pexels:31593298",
+        "pexels:30726385",
+        "pexels:7906136",
+        "pexels:32877202",
+        "pexels:29725933",
+        "pexels:33470146",
+        "pexels:36503048",
+        "pixabay:3989110",
+        "pixabay:9944334",
+        "pixabay:4131606",
+        "pixabay:9069634"
+      ],
+      "moTa": "Motorbike rider in green jacket waits at a bustling urban intersection, surrounded by traffic.",
+      "credit": "Ảnh: Lê Quốc Hùng · Pexels",
+      "artist": "Lê Quốc Hùng",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/man-in-jacket-sitting-with-motor-scooters-on-street-26806998/"
+    }
+  ]
+}
