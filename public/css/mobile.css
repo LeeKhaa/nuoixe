@@ -182,3 +182,13 @@ html.js .bl-rail { display: none; }
 /* Trang chủ: điện thoại bỏ khối "Tiền xăng mỗi tháng của bạn" (chủ web 24/12), giá xăng lên đầu */
 .hm-quick { display: none; }
 .hm-fuel { border-top: 0; padding-top: 0; }
+/* Khung giá xăng gọn (chủ web 24/12): "Lịch sử giá" cùng hàng tiêu đề, chỉ Vùng 1, giá + chênh lệch trên một dòng */
+.hm-fuel .hm-panel__h { flex-wrap: nowrap; align-items: center; margin-bottom: var(--space-2); }
+.hm-fuel .hm-panel__h h2 { flex: 1 1 auto; }
+.hm-fuel__g { grid-template-columns: minmax(0, 1fr); border-bottom: 0; }
+.hm-fuel__g > div + div { display: none; }
+.hm-fuel__g > div { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: baseline; column-gap: var(--space-3); row-gap: 2px; padding: var(--space-2) 0 0; }
+.hm-fuel__g dt { grid-column: 1 / -1; }
+.hm-fuel__price strong { font-size: 30px; line-height: 36px; }
+.hm-fuel__row { font-size: 13px; }
+.hm-fuel__foot { margin-top: var(--space-1); font-size: 12px; }
