@@ -50,6 +50,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 | 2026-12-22 | sua-doi-nghi-dinh-168 | sửa đổi nghị định 168 |
 | 2026-12-22 | ac-quy-xe-may-bao-lau-thay | ắc quy xe máy bao lâu thay |
 | 2026-12-22 | xe-may-ban-chay-nhat-2026 | xe máy bán chạy nhất 2026 |
+| 2026-12-23 | gui-xe-may-bang-tau-hoa | gửi xe máy bằng tàu hỏa |
 
 ## Title/meta đã sửa (để đo lại sau ≥ 14 ngày)
 
@@ -75,6 +76,15 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 - **Việc dở**: …
 - **Việc cần quyết định**: …
 -->
+
+### 2026-12-23
+- **GSC** (28 ngày; gói trial không đọc được kỳ trước nên không so sánh): ngày đủ số mới nhất vẫn là 20/12 (515 hiển thị, 4 nhấp); 21/12 mới có 19 hiển thị, chưa đủ số. Tổng 08–21/12: 29 nhấp / 3.885 hiển thị. Cặp query×trang ≥ 8 hiển thị: 24 cặp, 0 nhấp; nhiều nhất "cẩm nang xe" (trang chủ 37, vị trí 6,3), "cửa chui" (/cau-376 24, vị trí 19), "trả góp xe máy" (/mua-xe-tra-gop 23, vị trí 64). Không cặp nào ≥ 50 hiển thị: không sửa title/meta. Dữ liệu chưa đủ để kết luận.
+- **Kế hoạch**: (1) sáng, **thời sự**, an-toan-di-lai: "gửi xe máy bằng tàu hỏa" (ưu tiên #3, mùa Tết 2027) — nhu cầu 4 / thời sự 5 / thắng 4 / đa dạng 3 / không trùng 5 = 21/25. (2) trưa, sua-chua-bao-duong: "dây curoa xe tay ga bao lâu thay", gồm đèn V-BELT (Thanh Niên 22/12/2026 có mốc km của NMAX, PCX) — 4 / 5 / 4 / 1 / 5 = 19/25. (3) chiều, xe-dien: "thuê pin VinFast bao nhiêu tiền" (ưu tiên #6, theoNhom) — 5 / 2 / 4 / 1 / 5 = 17/25; giá lấy trang VinFast, ghi ngày tra.
+- **Sáng (8:13)**: đăng gui-xe-may-bang-tau-hoa (từ khóa "gửi xe máy bằng tàu hỏa", https://camnangxeviet.com/blog/gui-xe-may-bang-tau-hoa, PR #103), cụm Nuôi xe. 20 số mới, tra 23/12/2026: tau-* (ghn.vn, trang cập nhật 22/12/2026), gui-xe-tet-them-tu/den (kimtin365.vn 14/09/2026). Cước chỉ có nguồn từ đơn vị vận chuyển, chưa thấy báo hay ngành đường sắt công bố cước gửi xe Tết 2027: bài ghi rõ là giá tham khảo và khuyên gọi ga.
+  - Cổng chất lượng 8/8: (1) sapo nêu chuyện gửi trễ là ăn Tết không có xe + CTA, không lộ số; mục đầu trả lời thẳng cước đi Hà Nội; (2) góc mới: cước theo ga đặt cạnh tiền xăng Vision/Wave Alpha, tính lùi ngày gửi, khoản ngoài cước, ai ký biên nhận thì người đó đền; (3) số có nguồn, bỏ dòng Đà Nẵng của GHN vì có vẻ nhầm số; (4) Thông tư 33/2025/TT-BXD còn hiệu lực (sửa bởi TT 24/2026 và 86/2026), chỉ nêu Điều 88, 89, 91, 94, chưa đọc được Điều 156 nên không nêu mức đền; (4b) nhóm an toàn đi lại, khác 2 bài còn lại; (5) không trùng từ khóa; (6) link /chi-phi-nuoi-xe, /muc-phat-xe-may, /nuoi-xe-may, 2 trang xe, 3 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: mở seo-research; các skill còn lại rà theo tiêu chí trong dang-bai.md, không chạy gói.
+  - Ảnh (chụp ở Việt Nam, xem lưới rồi ghim): Pexels 31196463 (thumbnail, đầu máy Đường sắt Việt Nam), Pixabay 2720759 (toa hàng ở ga), Pexels 16112869 (sân ga), 27054236 (xe máy chở đồ, Quảng Ngãi).
+  - Sửa kèm (giữ `date`): thi-bang-lai-a1-bao-nhieu-cau và thi-bang-lai-b-2027-co-gi-moi, thêm tin bỏ câu điểm liệt từ 1/3/2027 (Tuổi Trẻ 21/12/2026); trước đó bài A1 ghi "chưa thấy nguồn nói rõ".
+- **Title/meta đã sửa**: không có.
 
 ### 2026-12-22
 - **GSC** (28 ngày; gói trial không đọc được kỳ trước nên không so sánh): 08–20/12 có 29 nhấp / 3.866 hiển thị; 20/12 cao nhất từ trước tới nay (515 hiển thị, 4 nhấp), vị trí TB ngày 16,8 (19/12 là 25,5, nay đã về lại mức cũ). Lọc cặp query×trang ≥ 8 hiển thị: 24 cặp, 0 nhấp; nhiều nhất "cẩm nang xe" (trang chủ 36, vị trí 6,4), "cửa chui" (/cau-376 24, vị trí 19), "trả góp xe máy" (/mua-xe-tra-gop 23, vị trí 64). Không cặp nào ≥ 50 hiển thị: không có ứng viên sắp lên top hay sửa CTR. Dữ liệu chưa đủ để kết luận.
