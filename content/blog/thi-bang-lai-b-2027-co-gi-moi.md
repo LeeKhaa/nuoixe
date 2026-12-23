@@ -55,7 +55,7 @@ Nhìn bảng dễ tưởng đề mới khó hơn hẳn, nhưng có hai điều �
 1. **Tỉ lệ phải đúng không đổi.** Đề cũ cần {{sl.gplx-b-dat}} trên {{sl.gplx-b-cau}}, đề mới cần {{sl.gplx-2027-b-dat}} trên {{sl.gplx-2027-b-cau}}: cả hai đều là 9 phần 10 số câu. Số câu được sai tăng từ 3 lên 5, nên một câu lỡ tay ở đề mới đỡ "đau" hơn đề cũ.
 2. **Nhịp làm bài gần như giữ nguyên.** Thời gian tăng gần đúng theo tỉ lệ số câu, nên trung bình mỗi câu vẫn có khoảng chừng ấy thời gian như trước. Cái khó thật sự là đề dài hơn thì phải giữ tập trung lâu hơn, và đề lấy ngẫu nhiên nhiều câu hơn từ bộ {{sl.gplx-bo-600}}, nên học tủ một phần bộ câu hỏi sẽ dễ lộ.
 
-Về câu điểm liệt: đề hiện hành có 1 câu về tình huống mất an toàn giao thông nghiêm trọng, chọn sai câu này là trượt lý thuyết dù đúng hết các câu khác (Báo Thế giới và Việt Nam ngày 14/5/2025). Các báo đưa tin đề mới chỉ nêu số câu và điểm đạt; Báo Lào Cai ngày 19/10/2026 viết thí sinh "còn phải đáp ứng điều kiện đối với câu hỏi về tình huống mất an toàn giao thông nghiêm trọng". Cách an toàn là vẫn ôn kỹ nhóm câu điểm liệt như hiện nay.
+Về câu điểm liệt: đề hiện hành có 1 câu về tình huống mất an toàn giao thông nghiêm trọng, chọn sai câu này là trượt lý thuyết dù đúng hết các câu khác (Báo Thế giới và Việt Nam ngày 14/5/2025). Với đề mới, các báo đang viết khác nhau: Tuổi Trẻ ngày 21/12/2026 cho biết bài thi **bỏ câu hỏi điểm liệt**, còn Báo Lào Cai ngày 19/10/2026 viết thí sinh "còn phải đáp ứng điều kiện đối với câu hỏi về tình huống mất an toàn giao thông nghiêm trọng". Cách an toàn là vẫn ôn kỹ nhóm câu điểm liệt như hiện nay.
 
 ## Thi thực hành bằng B 2027: sa hình và lái trên đường
 

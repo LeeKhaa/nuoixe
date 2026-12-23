@@ -30,7 +30,7 @@ faq:
   - q: "Thi bằng A (xe trên 125 cc) bao nhiêu điểm thì đậu?"
     a: "Hạng A làm cùng đề {{sl.gplx-a1-cau}} trong {{sl.gplx-a1-phut}} như A1 nhưng phải đúng từ {{sl.gplx-a-dat}}, tức chỉ được sai 2 câu thường. Từ 1/3/2027 cả A1 và A cùng mức đúng từ {{sl.gplx-2027-dat}}. Thực hành hạng A cũng đạt từ {{sl.gplx-th-dat}} trên thang {{sl.gplx-th-thang}}."
   - q: "Đề thi A1 từ 1/3/2027 còn câu điểm liệt không?"
-    a: "Các bài báo và bài hỏi đáp pháp luật về Thông tư 108/2026/TT-BCA mà chúng tôi đọc chưa nói rõ điểm này. Ai thi sau 1/3/2027 nên hỏi lại cơ sở đào tạo khi nộp hồ sơ."
+    a: "Theo Tuổi Trẻ ngày 21/12/2026, đề mới bỏ câu hỏi điểm liệt, thay vào đó tăng số câu và số câu phải đúng. Ai thi sau 1/3/2027 vẫn nên hỏi lại cơ sở đào tạo khi nộp hồ sơ."
   - q: "Nên thi A1 trước hay sau 1/3/2027?"
     a: "Nếu đã sẵn sàng, thi trước 1/3/2027 sẽ gặp đề ngắn hơn ({{sl.gplx-a1-cau}} thay vì {{sl.gplx-2027-cau}}). Thi sau mốc đó thì đề dài hơn nhưng số câu được sai vẫn là 4, nên điều quan trọng nhất vẫn là ôn đều."
 ---
@@ -49,7 +49,7 @@ Thông tư 108/2026/TT-BCA của Bộ Công an được ban hành cuối tháng 
 | Điểm đạt lý thuyết A1 | từ {{sl.gplx-a1-dat}} | từ {{sl.gplx-2027-dat}} |
 | Điểm đạt lý thuyết A (xe trên 125 cc) | từ {{sl.gplx-a-dat}} | từ {{sl.gplx-2027-dat}} |
 | Số câu thường được sai (A1) | 4 | 4 |
-| Câu điểm liệt | 1 câu, sai là trượt | chưa thấy nguồn nói rõ |
+| Câu điểm liệt | 1 câu, sai là trượt | bỏ câu điểm liệt (Tuổi Trẻ, 21/12/2026) |
 | Thực hành | 4 hình trong sân, đạt từ {{sl.gplx-th-dat}} | bài số 1 (4 hình), đạt từ {{sl.gplx-th-dat}} |
 | Bài 11 tình huống | không có | áp dụng từ 1/1/2028 |
 
@@ -83,7 +83,7 @@ Mỗi câu đúng được 1 điểm, nên "bao nhiêu điểm là đậu" cũng
 
 **Hạng A** (xe trên 125 cc như Air Blade 160, SH160i) thi cùng dạng đề {{sl.gplx-a1-cau}}, cùng {{sl.gplx-a1-phut}}, nhưng đến hết tháng 2/2027 phải **đúng từ {{sl.gplx-a-dat}}**, theo Tạp chí Luật sư Việt Nam (lsvn.vn). Nghĩa là thi bằng A chỉ được sai 2 câu thường, chặt hơn A1 hai câu, và vẫn trượt nếu sai câu điểm liệt. Từ 1/3/2027 khoảng cách này mất: cả A1 và A cùng phải đúng từ {{sl.gplx-2027-dat}}. Chưa chắc nên thi hạng nào thì xem bài [thi bằng lái A1 hay A](/blog/thi-bang-lai-a1-hay-a).
 
-Về câu điểm liệt từ 1/3/2027: Tiền Phong, Người Quan Sát và Thư Viện Pháp Luật khi tóm tắt Thông tư 108/2026/TT-BCA đều chỉ nêu số câu, thời gian và điểm đạt, **không nói câu điểm liệt còn hay bỏ**. Chúng tôi chưa đọc được nguyên văn phụ lục ở điểm này nên không khẳng định. Cách an toàn nhất là vẫn học kỹ nhóm tình huống nguy hiểm, vì đây là kiến thức lái xe thật chứ không chỉ để thi.
+Về câu điểm liệt từ 1/3/2027: **Tuổi Trẻ ngày 21/12/2026 cho biết bài thi mới bãi bỏ câu hỏi điểm liệt**, đồng thời tăng số câu hỏi. Chúng tôi chưa đọc được nguyên văn phụ lục Thông tư 108/2026/TT-BCA ở điểm này. Dù vậy vẫn nên học kỹ nhóm tình huống nguy hiểm, vì đây là kiến thức lái xe thật chứ không chỉ để thi.
 
 ![Nữ sinh làm bài trên máy tính, sai quá số câu là trượt](anh-4)
 
