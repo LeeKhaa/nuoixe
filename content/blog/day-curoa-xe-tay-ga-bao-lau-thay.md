@@ -8,13 +8,13 @@ category: kien-thuc
 tool: /chi-phi-nuoi-xe
 cars: [vision, air-blade-160]
 anh:
-  - tim: "mechanic repairing scooter vietnam"
+  - tim: "scooter rear wheel engine close up vietnam"
     alt: "Thợ sửa xe tay ga trong tiệm"
-  - tim: "scooter dashboard speedometer vietnam"
+  - tim: "honda scooter handlebar digital display vietnam"
     alt: "Mặt đồng hồ xe tay ga"
-  - tim: "scooter engine repair workshop vietnam"
+  - tim: "motorbike repair shop hanoi street mechanic scooter"
     alt: "Thợ tháo máy xe tay ga"
-  - tim: "overloaded motorbike delivery vietnam street"
+  - pexels: "39325575"
     alt: "Xe tay ga chở nặng trên phố"
 summary: "Dây curoa nằm kín trong lốc máy, không nhìn thấy, không kêu ca, cho tới hôm nó đứt giữa đường. Hỏi dây curoa xe tay ga bao lâu thay thì ngay trang của một hãng cũng đưa ra ba con số khác nhau. Xem ngay cách chọn đúng mốc cho xe của bạn và những dấu hiệu nên ghé tiệm trước khi về quê ăn Tết."
 faq:
