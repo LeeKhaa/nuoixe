@@ -30,7 +30,7 @@ export const MENU = [
     { label: 'Chi phí nuôi xe', href: '/chi-phi-nuoi-xe' },
     { label: 'Trả góp xe máy', href: '/tra-gop-xe-may' },
     { label: 'Giá lăn bánh', href: '/gia-lan-banh' },
-    { label: 'Chọn xe (tìm, so sánh 2 xe)', href: '/tim-xe' },
+    { label: 'Chọn xe', href: '/tim-xe' },
     { label: 'Xe điện hay xe xăng', href: '/xe-dien-hay-xe-xang' },
     { label: 'Phí sang tên xe cũ', href: '/phi-sang-ten-xe' },
   ] },
