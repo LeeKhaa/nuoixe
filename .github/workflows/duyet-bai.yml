@@ -17,6 +17,8 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci   # duyet-bai.js dùng blog.rules.js, cần gói marked và yaml
       - name: Ghi ngày duyệt và đẩy lên main
         env:
           HEAD_REF: ${{ github.event.pull_request.head.ref }}
