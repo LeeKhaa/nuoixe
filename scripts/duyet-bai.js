@@ -2,7 +2,7 @@
 //   node scripts/duyet-bai.js <slug>
 import fs from 'node:fs';
 
-import { approve } from '../app/models/blog.rules.js';
+import { approve } from '../app/models/approve.js';
 export { approve };
 
 if (import.meta.url === `file://${process.argv[1]}`) {
