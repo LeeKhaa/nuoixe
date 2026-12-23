@@ -1,5 +1,5 @@
 {
-  "hash": "03b3b7b3c67f",
+  "hash": "c1d574462827",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,25 +11,8 @@
         800,
         1200
       ],
-      "spec": "tim:vietnam railway station train:1:",
+      "spec": "pexels:31196463",
       "nguon": "pexels",
-      "query": "vietnam railway station train",
-      "chon": 1,
-      "chosen": "pexels:31196463",
-      "ungVien": [
-        "pexels:31196463",
-        "pexels:3193322",
-        "pexels:32884610",
-        "pexels:36315215",
-        "pexels:31196460",
-        "pexels:24604382",
-        "pexels:38951801",
-        "pexels:16112869",
-        "pixabay:2720760",
-        "pixabay:2720759",
-        "pixabay:619082",
-        "pixabay:1853976"
-      ],
       "moTa": "A red train parked at a Vietnamese urban station under a covered platform. Industrial and urban feel.",
       "credit": "Ảnh: 🇻🇳🇻🇳 Việt Anh Nguyễn 🇻🇳🇻🇳 · Pexels",
       "artist": "🇻🇳🇻🇳 Việt Anh Nguyễn 🇻🇳🇻🇳",
@@ -45,30 +28,13 @@
         800,
         1200
       ],
-      "spec": "tim:vietnam train platform passengers luggage:1:",
-      "nguon": "pexels",
-      "query": "vietnam train platform passengers luggage",
-      "chon": 1,
-      "chosen": "pexels:41001376",
-      "ungVien": [
-        "pexels:41001376",
-        "pexels:37164527",
-        "pexels:4901963",
-        "pexels:16112869",
-        "pexels:1170187",
-        "pexels:12068745",
-        "pexels:8973669",
-        "pexels:31804744",
-        "pixabay:3384786",
-        "pixabay:4971800",
-        "pixabay:5237269",
-        "pixabay:3169964"
-      ],
-      "moTa": "People waiting at a train station platform with a passing green train.",
-      "credit": "Ảnh: Saad Bin  Hasan · Pexels",
-      "artist": "Saad Bin  Hasan",
-      "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/busy-train-station-scene-with-passengers-41001376/"
+      "spec": "pixabay:2720759",
+      "nguon": "pixabay",
+      "moTa": "thanh hoa train station, thanh hoa vietnam, train station, ga thanh hoa, train, public, summer, buy he, rail, big sat, vietnam, thanh hoa provine, travel, move, di chuyen, landscape, feng shui, sky, pregnant sex, beauty scene, canh dep, view, ship",
+      "credit": "Ảnh: maihoanang · Pixabay",
+      "artist": "maihoanang",
+      "license": "Giấy phép Pixabay",
+      "source": "https://pixabay.com/photos/thanh-hoa-train-station-2720759/"
     },
     {
       "file": "3.jpg",
@@ -79,30 +45,13 @@
         800,
         1200
       ],
-      "spec": "tim:vietnam motorbike luggage highway travel:1:",
+      "spec": "pexels:16112869",
       "nguon": "pexels",
-      "query": "vietnam motorbike luggage highway travel",
-      "chon": 1,
-      "chosen": "pexels:37981415",
-      "ungVien": [
-        "pexels:37981415",
-        "pexels:20256226",
-        "pexels:18038726",
-        "pexels:38336909",
-        "pexels:1190869",
-        "pexels:27054236",
-        "pexels:4858445",
-        "pexels:9153151",
-        "pixabay:3373277",
-        "pixabay:3373278",
-        "pixabay:5843476",
-        "pixabay:8104131"
-      ],
-      "moTa": "Motorcycle ready for adventure on the Hà Giang Loop in Vietnam.",
-      "credit": "Ảnh: Duong Nguyen · Pexels",
-      "artist": "Duong Nguyen",
+      "moTa": "A bustling railway platform with a passenger train and commuters under a cloudy sky.",
+      "credit": "Ảnh: Pew Nguyen · Pexels",
+      "artist": "Pew Nguyen",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/motorcycle-adventure-on-ha-giang-loop-37981415/"
+      "source": "https://www.pexels.com/photo/a-passenger-train-on-the-train-station-16112869/"
     },
     {
       "file": "4.jpg",
@@ -113,30 +62,13 @@
         800,
         1200
       ],
-      "spec": "tim:vietnam mechanic motorbike check:1:",
+      "spec": "pexels:27054236",
       "nguon": "pexels",
-      "query": "vietnam mechanic motorbike check",
-      "chon": 1,
-      "chosen": "pexels:12741656",
-      "ungVien": [
-        "pexels:12741656",
-        "pexels:12741644",
-        "pexels:5184911",
-        "pexels:41067372",
-        "pexels:5803328",
-        "pexels:1878211",
-        "pexels:5803332",
-        "pexels:3855335",
-        "pixabay:407186",
-        "pixabay:5843476",
-        "pixabay:7379683",
-        "pixabay:8104131"
-      ],
-      "moTa": "Mechanic performing maintenance on a scooter in an indoor repair shop setting.",
-      "credit": "Ảnh: Quang Nguyen Vinh · Pexels",
-      "artist": "Quang Nguyen Vinh",
+      "moTa": "A parked motorbike on a rural road against lush green hills in Quang Ngai, Vietnam.",
+      "credit": "Ảnh: kittbui · Pexels",
+      "artist": "kittbui",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/a-mechanic-checking-the-gray-motorcycle-12741656/"
+      "source": "https://www.pexels.com/photo/motorbike-parked-on-road-near-field-27054236/"
     }
   ]
 }
