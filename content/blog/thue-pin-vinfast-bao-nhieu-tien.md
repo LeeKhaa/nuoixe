@@ -1,8 +1,8 @@
 ---
 title: "Thuê pin VinFast bao nhiêu tiền? Tính kỹ trước khi ký"
 description: "Thuê pin VinFast bao nhiêu tiền một tháng, đi mấy năm thì mua đứt lợi hơn, trễ phí thì xe ra sao? Xem bảng tính từng mẫu xe trước khi ký hợp đồng."
-date: 2026-12-23T16:50
-draft: true
+date: 2026-12-23T16:29
+reviewed: 2026-12-23
 keyword: "thuê pin VinFast bao nhiêu tiền"
 category: chon-xe
 tool: /xe-dien-hay-xe-xang
