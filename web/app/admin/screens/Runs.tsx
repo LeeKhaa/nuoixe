@@ -69,25 +69,27 @@ function Log({ job }: { job: number }) {
     <pre ref={ref} className="ad-log">{L.data.lines.map((l: string, i: number) => <span key={i} className={/##\[error\]|Error|Lỗi|lỗi:|not ok/.test(l) ? 'is-err' : /^##\[group\]/.test(l) ? 'is-group' : ''}>{l.replace(/^##\[(group|endgroup|error)\]/, '')}{'\n'}</span>)}</pre></>;
 }
 
-function Detail({ id }: { id: string }) {
+// bare: nhúng trong bảng theo dõi ở Kế hoạch bài (không tiêu đề trang, không link sang danh sách)
+export function Detail({ id, bare }: { id: string | number; bare?: boolean }) {
   const L = useLoad(() => api(`viec/chi-tiet?id=${id}`), [id]);
   const [open, setOpen] = useState<number | null>(null);
   useLive(!!L.data && running(L.data.run), () => L.reload(true));
   // Mở sẵn job lỗi đầu tiên
   useEffect(() => { if (L.data && open == null) { const f = L.data.jobs.find((j: any) => j.conclusion === 'failure'); if (f) setOpen(f.id); } }, [L.data]);
-  if (L.error) return <><Head title="Lần chạy" /><ErrorBox e={L.error} /></>;
-  if (!L.data) return <><Head title="Lần chạy" /><Loading /></>;
+  if (L.error) return <>{bare ? null : <Head title="Lần chạy" />}<ErrorBox e={L.error} /></>;
+  if (!L.data) return <>{bare ? null : <Head title="Lần chạy" />}<Loading /></>;
   const { run, jobs } = L.data;
   const act = async (path: string, msg: string) => {
     try { await api(`viec/${path}?id=${run.id}`, { method: 'POST' }); toast(msg, 'success'); setTimeout(() => L.reload(true), 2000); } catch (e: any) { toast(e.message, 'danger'); }
   };
-  return <>
-    <Head title={<><Dot x={run} /> {run.title}</>} sub={<>{run.name} · {EVENT[run.event] || run.event} · nhánh {run.branch} · <code>{run.sha}</code> · <a href={`#/viec?wf=${run.workflow}`}>← Các lần chạy</a></>}>
+  const buttons = <>
       {running(run) ? <Busy className="btn btn--secondary btn--sm" run={() => act('huy', 'Đã gửi lệnh huỷ.')}>Huỷ</Busy>
         : <>{run.conclusion !== 'success' ? <Busy className="btn btn--primary btn--sm" run={() => act('chay-lai', 'Đã chạy lại phần lỗi.')}>Chạy lại phần lỗi</Busy> : null}
           <Busy className="btn btn--secondary btn--sm" run={() => act('chay-lai-het', 'Đã chạy lại.')}>Chạy lại</Busy></>}
-      <a className="btn btn--ghost btn--sm" href={run.url} target="_blank" rel="noopener">GitHub ↗</a>
-    </Head>
+      <a className="btn btn--ghost btn--sm" href={run.url} target="_blank" rel="noopener">GitHub ↗</a></>;
+  return <>
+    {bare ? <div className="ad-review__act">{buttons}</div>
+      : <Head title={<><Dot x={run} /> {run.title}</>} sub={<>{run.name} · {EVENT[run.event] || run.event} · nhánh {run.branch} · <code>{run.sha}</code> · <a href={`#/viec?wf=${run.workflow}`}>← Các lần chạy</a></>}>{buttons}</Head>}
     <div className="ad-stats">
       <div><b>{STATE[key(run)]?.[1]}</b><span>trạng thái</span></div>
       <div><b>{ago(run.at)}</b><span>{when(run.at)}</span></div>

@@ -127,7 +127,7 @@ npx wrangler deploy --dry-run         # kiểm cấu hình Worker
   Nội dung (#/noi-dung, `worker/admin-noidung.js`): thêm/sửa xe (data/xe.json, bắt buộc link nguồn), sửa 4 trang trụ cột
   (content/cum, kiểm ô số theo `hubNumbers` trong meta.json), mốc quy định (sửa tay = đã duyệt), thêm/sửa/xoá dòng mức phạt
   (chỉ viết lại khối items, mỗi dòng một lỗi).
-  Bảng theo dõi việc tự động (#/viec?wf=<tệp.yml>, #/viec/<mã lần chạy>, `worker/admin-actions.js`): giống tab Actions
+  Bảng theo dõi việc tự động (#/viec?wf=<tệp.yml>, #/viec/<mã lần chạy>, `worker/admin-actions.js`; ở Kế hoạch bài: bấm Giao bot hoặc ô Bot mở bảng theo dõi tại chỗ, bot nhận việc ngay): giống tab Actions
   (lần chạy, job, bước, nhật ký, chạy lại / huỷ), không có trên menu, mở khi bấm việc ở Tổng quan hoặc việc giao bot.
 - Bot Zalo (Zalo Bot Platform, `worker/zalo.js`): POST /api/zalo (header X-Bot-Api-Secret-Token), chỉ nghe ZALO_ADMIN_ID;
   secret Cloudflare: ZALO_BOT_TOKEN, ZALO_WEBHOOK_SECRET, ZALO_ADMIN_ID; nối webhook: mở /api/admin/zalo/ket-noi.

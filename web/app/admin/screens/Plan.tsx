@@ -1,9 +1,10 @@
 // Màn Kế hoạch bài: việc cần làm cho blog. Nguồn: từ khoá Google sắp lên trang 1 (trang Hiệu quả) + ý tưởng tự ghi.
 // Mỗi việc có trạng thái và ghi chú; lưu ở Cloudflare KV (worker/admin-flow.js). Có bản sao lưu hằng ngày.
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { api, ago, meta, money, setHashQuiet, toast, useLoad, type ApiError, type ScreenProps } from '../lib';
 import { Busy, Dialog, DlgHead, ErrorBox, Head, Loading, ReloadBtn, TrashIcon } from '../ui';
 import { BOT_BADGE } from './Review';
+import { Detail as RunDetail } from './Runs';
 import { pos } from './Seo';
 
 const FILTERS: [string, string][] = [['mo', 'Chưa xong'], ['xong', 'Xong'], ['bo-qua', 'Bỏ qua'], ['', 'Tất cả']];
@@ -19,7 +20,7 @@ const runHref = (u: string) => { const m = String(u || '').match(/\/runs\/(\d+)/
 const BOT_TEXT: Record<string, string> = { cho: 'Chờ bot', lam: 'Bot đang làm', duyet: 'Chờ duyệt', xong: 'Đã đăng', 'tu-choi': 'Đã từ chối', loi: 'Lỗi' };
 
 // Giao bot: viết bài mới, hoặc thêm đoạn trả lời từ khoá cho bài cũ. Bot làm xong để nháp, nhắn Zalo chờ duyệt.
-function GiaoDialog({ x, titles, cars, onDone, onClose }: { x: any; titles: Record<string, string>; cars: any[]; onDone: (items: any[]) => void; onClose: () => void }) {
+function GiaoDialog({ x, titles, cars, onDone, onClose }: { x: any; titles: Record<string, string>; cars: any[]; onDone: (items: any[], so: number) => void; onClose: () => void }) {
   const [loai, setLoai] = useState<'viet' | 'sua'>(x.slug ? 'sua' : 'viet');
   const [key, setKey] = useState(x.text);
   const [title, setTitle] = useState('');
@@ -44,7 +45,7 @@ function GiaoDialog({ x, titles, cars, onDone, onClose }: { x: any; titles: Reco
       <div className="ad-dlg__foot"><button className="btn btn--ghost btn--sm" type="button" data-close>Huỷ</button>
         <Busy className="btn btn--primary btn--sm" run={async () => {
           setErr('');
-          try { const r = await api('bot/giao', { method: 'POST', body: { id: x.id, loai, key, title, xe, slug, yeu_cau: yc } }); toast(`Đã giao bot (#${r.so}). Xong bot nhắn Zalo.`, 'success'); onDone(r.items); onClose(); }
+          try { const r = await api('bot/giao', { method: 'POST', body: { id: x.id, loai, key, title, xe, slug, yeu_cau: yc } }); toast(`Đã giao bot (#${r.so}).`, 'success'); onClose(); onDone(r.items, r.so); }
           catch (e: any) { setErr(e.message); }
         }}>Giao bot</Busy></div>
     </form>
@@ -74,8 +75,41 @@ function BotStats() {
     <div className="table-wrap"><table className="table ad-table"><thead><tr><th>#</th><th>Việc</th><th>Kết quả</th><th>Lỗi lần thử cuối</th></tr></thead>
       <tbody>{list.map((x: any) => <tr key={x.so}><td>{x.so}</td><td><b>{x.key}</b><br /><small className="ad-muted">{x.loai === 'sua' ? 'Sửa bài cũ' : 'Bài mới'} · {ago(x.at)}{x.provider ? ` · ${x.provider}` : ''}{x.tries ? ` · ${x.tries} lần thử` : ''}</small></td>
         <td><span className={`badge badge--${KQ[x.kq]?.[1] || 'neutral'}`}>{KQ[x.kq]?.[0] || x.kq}</span>{x.duyet ? <small className="ad-muted"> · {x.duyet === 'duyet' ? 'đã duyệt' : 'từ chối'}</small> : null}</td>
-        <td><small>{(x.errors || []).slice(0, 3).join(' · ')}</small>{x.run ? <> <a href={runHref(x.run)}>theo dõi →</a></> : null}</td></tr>)}</tbody></table></div>
+        <td><small>{(x.errors || []).slice(0, 3).join(' · ')}</small>{x.run ? <> <a href={runHref(x.run)}>lần chạy →</a></> : null}</td></tr>)}</tbody></table></div>
   </>;
+}
+
+// Bảng theo dõi việc giao bot, mở ngay trong Kế hoạch bài: các bước của việc + lần chạy trên GitHub (từng bước, nhật ký).
+// Chưa xong thì tự làm mới mỗi 10 giây.
+const TRACK = [['cho', 'Đã giao, chờ bot nhận'], ['lam', 'Bot đang viết'], ['duyet', 'Xong, chờ bạn duyệt'], ['xong', 'Đã đăng']] as const;
+function TrackDialog({ so, onClose, onChange }: { so: number; onClose: () => void; onChange: () => void }) {
+  const L = useLoad(() => api(`bot/theo-doi?so=${so}`), [so]);
+  const b = L.data?.item.bot;
+  const live = !!b && (b.state === 'cho' || b.state === 'lam');
+  const prev = useRef('');
+  useEffect(() => {
+    if (!live) return;
+    const t = setInterval(() => { if (document.visibilityState === 'visible') L.reload(true); }, 10e3);
+    return () => clearInterval(t);
+  }, [live]);
+  useEffect(() => { if (b && prev.current && prev.current !== b.state) onChange(); if (b) prev.current = b.state; }, [b?.state]);
+  const at = b ? (b.state === 'loi' ? (b.run ? 1 : 0) : b.state === 'tu-choi' ? 2 : TRACK.findIndex(([k]) => k === b.state)) : -1;
+  return <Dialog wide onClose={onClose} label={`Theo dõi việc bot #${so}`}>
+    <DlgHead>Theo dõi việc bot #{so}{b ? ` · ${b.title || b.key}` : ''}</DlgHead>
+    {L.error ? <ErrorBox e={L.error} /> : !b ? <Loading /> : <div className="ad-track">
+      <ol className="ad-track__steps">{TRACK.map(([k, t], i) => {
+        const cls = b.state === 'loi' && i === at ? 'is-fail' : i < at || (i === at && (k === 'xong' || b.state === 'tu-choi')) ? 'is-done' : i === at ? 'is-now' : '';
+        return <li key={k} className={cls}><span className="ad-track__n">{cls === 'is-done' ? '✓' : cls === 'is-fail' ? '✕' : i + 1}</span>{t}</li>;
+      })}</ol>
+      {b.state === 'cho' ? <p className="ad-muted">{L.data.busy ? `Bot đang làm việc khác, việc này xếp thứ ${L.data.queue} trong hàng chờ.` : 'Bot sẽ nhận việc trong ít phút (mỗi ngày tối đa 5 việc; hết lượt thì làm hôm sau).'}</p> : null}
+      {b.state === 'lam' && !L.data.runId ? <p className="ad-muted">GitHub đang khởi động lần chạy…</p> : null}
+      {b.state === 'loi' ? <p className="ad-err">{b.loi}</p> : null}
+      {b.state === 'tu-choi' ? <p className="ad-muted">Bạn đã từ chối bản nháp này. Có thể bấm Giao bot lại.</p> : null}
+      {b.state === 'duyet' ? <p><a className="btn btn--primary btn--sm" href={`#/duyet/${so}`}>Xem bài nháp và duyệt →</a></p> : null}
+      {b.state === 'xong' ? <p><a href={`/blog/${b.slug}`} target="_blank" rel="noopener">Xem bài trên web ↗</a></p> : null}
+      {L.data.runId ? <div className="ad-track__run"><h3 className="ad-sub">Lần chạy trên GitHub</h3><RunDetail id={L.data.runId} bare /></div> : null}
+    </div>}
+  </Dialog>;
 }
 
 function Backups({ after }: { after: () => void }) {
@@ -108,6 +142,7 @@ export default function Plan({ q }: ScreenProps) {
   const [text, setText] = useState(''); const [slug, setSlug] = useState('');
   const [seo, setSeo] = useState<{ d?: any; e?: ApiError }>({});
   const [giao, setGiao] = useState<any>(null);
+  const [track, setTrack] = useState<number | null>(null);
   useEffect(() => { setHashQuiet(`#/ke-hoach${f !== 'mo' ? `?loc=${f}` : ''}`); }, [f]);
   useEffect(() => { if (L.data) setItems(L.data[0].items); }, [L.data]);
   useEffect(() => { api('seo?days=28').then((d) => setSeo({ d }), (e) => setSeo({ e })); }, []);
@@ -152,10 +187,9 @@ export default function Plan({ q }: ScreenProps) {
             <td><select className="select ad-select ad-select--sm" aria-label="Trạng thái" value={x.status} onChange={(e) => send({ op: 'update', id: x.id, status: e.target.value }, e.target.value === 'xong' ? 'Đã đánh dấu xong.' : 'Đã đổi trạng thái.')}>
               {Object.entries<string>(plan.statuses).map(([k, t]) => <option key={k} value={k}>{t}</option>)}</select></td>
             <td className="ad-plan__bot">{x.bot && x.bot.state !== 'tu-choi' && x.bot.state !== 'loi'
-              ? <><a href={x.bot.state === 'lam' || x.bot.state === 'cho' ? (x.bot.run ? runHref(x.bot.run) : '#/viec?wf=viet-nhap.yml&tu=plan') : `#/duyet/${x.bot.so}`}><span className={`badge badge--${BOT_BADGE[x.bot.state]}`}>{BOT_TEXT[x.bot.state]}</span> #{x.bot.so}</a>
-                {x.bot.run && x.bot.state !== 'lam' ? <a className="ad-muted ad-plan__run" href={runHref(x.bot.run)}>theo dõi</a> : null}</>
+              ? <button type="button" className="ad-plan__track" onClick={() => setTrack(x.bot.so)} title="Mở bảng theo dõi"><span className={`badge badge--${BOT_BADGE[x.bot.state]}`}>{BOT_TEXT[x.bot.state]}</span> #{x.bot.so}</button>
               : x.status === 'xong' || x.status === 'bo-qua' ? null
-              : <>{x.bot ? <a className="ad-muted" href={x.bot.run ? runHref(x.bot.run) : `#/duyet/${x.bot.so}`}>{BOT_TEXT[x.bot.state]} #{x.bot.so}</a> : null}
+              : <>{x.bot ? <button type="button" className="ad-plan__track ad-muted" onClick={() => setTrack(x.bot.so)}>{BOT_TEXT[x.bot.state]} #{x.bot.so}</button> : null}
                 <button className="btn btn--secondary btn--sm" type="button" onClick={() => setGiao(x)}>Giao bot</button></>}</td>
             <td><input className="ad-input ad-input--sm" defaultValue={x.note} maxLength={500} placeholder="Thêm ghi chú" aria-label="Ghi chú"
               onBlur={(e) => { if (e.target.value !== (x.note || '')) send({ op: 'update', id: x.id, note: e.target.value }, 'Đã lưu ghi chú.'); }} /></td>
@@ -163,7 +197,8 @@ export default function Plan({ q }: ScreenProps) {
               onClick={() => { if (confirm(`Xoá việc “${x.text}” khỏi kế hoạch?`)) send({ op: 'remove', id: x.id }, 'Đã xoá việc.'); }}><TrashIcon /></button></td>
           </tr>)}</tbody>
         </table></div>
-        {giao ? <GiaoDialog x={giao} titles={titles} cars={m.cars || []} onDone={setItems} onClose={() => setGiao(null)} /> : null}
+        {giao ? <GiaoDialog x={giao} titles={titles} cars={m.cars || []} onDone={(items, so) => { setItems(items); setTrack(so); }} onClose={() => setGiao(null)} /> : null}
+        {track ? <TrackDialog so={track} onClose={() => setTrack(null)} onChange={() => api('plan').then((r) => setItems(r.items), () => {})} /> : null}
         {list.length ? null : <p className="ad-empty">{items.length ? 'Không có việc nào ở mục này.' : 'Chưa có việc nào. Thêm ý tưởng ở ô trên, hoặc bấm “Thêm vào kế hoạch” ở gợi ý từ Google bên dưới.'}</p>}
       </section>
       <section className="ad-card">

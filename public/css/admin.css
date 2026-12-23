@@ -538,3 +538,20 @@ button.stat:hover { box-shadow: inset 0 0 0 1px var(--line-strong); }
 .ad-log .is-group { opacity: .7; }
 .ad-plan__run { margin-left: var(--space-2); font-size: 13px; }
 @media (max-width: 899px) { .ad-runlist a { padding: var(--space-3); } .ad-runlist__m small { display: none; } }
+
+/* Bảng theo dõi việc giao bot (Kế hoạch bài) */
+.ad-plan__track { display: inline-flex; align-items: center; gap: var(--space-1); padding: 0; background: none; border: 0; font: inherit; color: inherit; cursor: pointer; }
+.ad-plan__track:hover { text-decoration: underline; }
+.ad-track { display: grid; gap: var(--space-3); }
+.ad-track__steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-2); }
+.ad-track__steps li { display: flex; align-items: center; gap: var(--space-2); padding: var(--space-2) var(--space-3); border: 1px solid var(--line); border-radius: var(--radius-md); color: var(--muted); font-size: 14px; }
+.ad-track__n { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--raised); font-weight: 700; font-size: 13px; flex: none; }
+.ad-track__steps .is-done { color: var(--ink); }
+.ad-track__steps .is-done .ad-track__n { background: var(--success-soft); color: var(--success); }
+.ad-track__steps .is-now { color: var(--ink); border-color: var(--primary); font-weight: 600; }
+.ad-track__steps .is-now .ad-track__n { background: var(--primary); color: var(--on-primary); animation: ad-pulse 1.2s var(--ease-standard) infinite; }
+.ad-track__steps .is-fail { color: var(--danger); border-color: var(--danger); }
+.ad-track__steps .is-fail .ad-track__n { background: var(--danger-soft); color: var(--danger); }
+.ad-track__run { border-top: 1px solid var(--line); padding-top: var(--space-3); }
+@media (max-width: 899px) { .ad-track__steps { grid-template-columns: 1fr 1fr; } }
+@media (prefers-reduced-motion: reduce) { .ad-track__steps .is-now .ad-track__n { animation: none; } }

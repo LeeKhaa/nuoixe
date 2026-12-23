@@ -137,6 +137,22 @@ export async function botRoute(route, request, env, posts) {
     const list = (await env.CHAT_KV.get(NK, 'json')) || [];
     return json({ ...thongKe(list), list: list.slice(0, 30) });
   }
+  // Bảng theo dõi ở Kế hoạch bài: trạng thái việc + mã lần chạy GitHub (đang chạy mà chưa ghi thì tìm và ghi luôn)
+  if (route === 'bot/theo-doi' && request.method === 'GET') {
+    const items = await load(env);
+    const it = items.find((x) => x.bot?.so === Number(url.searchParams.get('so')));
+    if (!it) return fail(404, 'Không thấy việc này.');
+    let b = it.bot;
+    if (b.state === 'lam' && !b.run && env.GH_TOKEN) {
+      const created = new Date(Date.parse(b.since) - 2 * 60e3).toISOString().slice(0, 19);
+      const r = await gh(env, `/actions/workflows/${WORKFLOW}/runs?event=workflow_dispatch&per_page=20&created=${encodeURIComponent(`>=${created}Z`)}`).catch(() => null);
+      const run = (r?.workflow_runs || []).find((x) => String(x.display_title || '').includes(`#${b.so}:`));
+      if (run) { b = { ...b, run: run.html_url }; it.bot = b; await save(env, items); }
+    }
+    const runId = Number((String(b.run || '').match(/\/runs\/(\d+)/) || [])[1]) || null;
+    const queue = items.filter((x) => x.bot?.state === 'cho').sort((x, y) => x.bot.at.localeCompare(y.bot.at)).map((x) => x.bot.so);
+    return json({ item: it, runId, states: BOT_STATE, queue: queue.indexOf(b.so) + 1, busy: items.some((x) => x.bot?.state === 'lam' && x.bot.so !== b.so) });
+  }
   if (route === 'bot/viec' && request.method === 'GET') {
     const it = (await load(env)).find((x) => x.bot?.so === Number(url.searchParams.get('so')));
     return it ? json({ item: it, branch: branchOf(it.bot), states: BOT_STATE }) : fail(404, 'Không thấy việc này.');
@@ -154,7 +170,9 @@ export async function botRoute(route, request, env, posts) {
     const now = new Date().toISOString();
     items[i] = { ...items[i], status: 'dang-lam', updated: now, bot: { ...r.bot, so, state: 'cho', at: now, since: now } };
     await save(env, items);
-    return json({ items, so });
+    // Chạy luôn nếu bot đang rảnh, khỏi đợi cron 5 phút (bận hoặc hết lượt ngày thì cron làm sau)
+    await botCron(new Date(), env).catch((e) => console.log('giao bot chạy ngay lỗi', e?.stack || e));
+    return json({ items: await load(env), so });
   }
   if (route === 'bot/duyet') {
     if (!env.GH_TOKEN) return fail(503, 'Web chưa có GH_TOKEN.');
