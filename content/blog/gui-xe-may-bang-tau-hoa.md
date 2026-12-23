@@ -8,14 +8,14 @@ category: chi-phi
 tool: /chi-phi-nuoi-xe
 cars: [vision, wave-alpha-110, air-blade-160]
 anh:
-  - tim: "vietnam railway station train"
-    alt: "Tàu hỏa dừng ở ga"
-  - tim: "vietnam train platform passengers luggage"
-    alt: "Hành khách ở sân ga"
-  - tim: "vietnam motorbike luggage highway travel"
-    alt: "Người đi xe máy chở đồ đường dài"
-  - tim: "vietnam mechanic motorbike check"
-    alt: "Thợ kiểm tra xe máy"
+  - pexels: "31196463"
+    alt: "Tàu hỏa kéo toa hàng ở ga, nơi nhận gửi xe máy về quê"
+  - pixabay: "2720759"
+    alt: "Toa tàu chở hàng đỗ trên đường ray ở ga"
+  - pexels: "16112869"
+    alt: "Hành khách chờ trên sân ga cạnh đoàn tàu"
+  - pexels: "27054236"
+    alt: "Xe máy chở đồ dừng bên quốc lộ qua đồng lúa"
 summary: "Vé tàu về Tết đã đặt xong, còn chiếc xe máy thì vẫn chưa biết tính sao. Gửi xe máy bằng tàu hỏa nghe nhàn, nhưng giá báo mỗi nơi một kiểu và gửi trễ vài ngày là ăn Tết không có xe đi. Xem ngay bảng giá theo từng ga, ngày nên mang xe ra ga và phép so với tự chạy về."
 faq:
   - q: "Gửi xe máy bằng tàu hỏa có phải rút hết xăng không?"
@@ -54,7 +54,7 @@ Con số quảng cáo thường chỉ là tiền chở. Tới ga, bạn còn có
 
 Một điểm dễ nhầm: không phải trang nào có chữ "đường sắt" trong tên cũng là ngành đường sắt. Có nơi là công ty vận tải tư nhân đứng ra nhận xe. Dùng dịch vụ của họ không sao, nhưng bạn cần biết **ai ký biên nhận**, vì đó là bên phải trả lời khi xe trầy xước hay tới trễ.
 
-![Hành khách ở sân ga](anh-2)
+![Toa tàu chở hàng đỗ trên đường ray ở ga](anh-2)
 
 ## Nên mang xe ra ga ngày nào để kịp Tết?
 
@@ -67,6 +67,8 @@ Cách tính lùi như sau:
 3. Bạn cần chừa ít nhất một hai ngày để ra ga nhận xe, đổ xăng, kiểm tra lại.
 
 Theo Kim Tín, các nơi thường ngừng nhận xe từ khoảng Tết ông Công ông Táo (30/1/2027) đến vài ngày sau đó. Đừng lấy mốc đó làm hạn của mình: gửi sát ngày đóng sổ thì chỉ cần tàu chậm một chuyến là xe nằm ở ga qua Tết. Cũng nên giữ chỗ trước 1–2 tuần, và hỏi luôn **ga đến làm việc tới ngày nào** để còn ra lấy xe.
+
+![Hành khách chờ trên sân ga cạnh đoàn tàu](anh-3)
 
 Lúc quay lại thành phố cũng vậy. Nếu định gửi xe vào lại, hãy hỏi lịch chiều về ngay khi gửi chiều đi.
 
@@ -118,7 +120,7 @@ Phần chưa có trong bảng: gửi xe thì bạn vẫn phải mua vé cho mìn
 - **Quê phải chạy hơn một ngày, đi cùng trẻ nhỏ hoặc nhiều đồ:** gửi xe, người đi tàu hoặc xe khách.
 - **Chỉ về vài ngày và ở quê có xe mượn:** để xe lại thành phố, khỏi tốn cước hai chiều.
 
-![Người đi xe máy chở đồ đường dài](anh-3)
+![Xe máy chở đồ dừng bên quốc lộ qua đồng lúa](anh-4)
 
 ## Nếu tự chạy về, kiểm tra những gì trước?
 
@@ -130,8 +132,6 @@ Phần chưa có trong bảng: gửi xe thì bạn vẫn phải mua vé cho mìn
 - **Đèn, còi, xi-nhan**, vì nhiều đoạn quốc lộ rất tối.
 
 Làm sớm một tuần để còn kịp chạy thử và sửa lại nếu có gì chưa ổn, thay vì ra tiệm đúng hôm trước Tết. Trên đường, nghỉ đều đặn và dừng hẳn khi buồn ngủ. Đã uống rượu bia thì không cầm lái, mức phạt từng lỗi có ở [bảng mức phạt xe máy](/muc-phat-xe-may).
-
-![Thợ kiểm tra xe máy](anh-4)
 
 ## Để xe lại thành phố thì cần làm gì?
 
