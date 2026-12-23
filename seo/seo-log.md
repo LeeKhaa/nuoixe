@@ -51,6 +51,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 | 2026-12-22 | ac-quy-xe-may-bao-lau-thay | ắc quy xe máy bao lâu thay |
 | 2026-12-22 | xe-may-ban-chay-nhat-2026 | xe máy bán chạy nhất 2026 |
 | 2026-12-23 | gui-xe-may-bang-tau-hoa | gửi xe máy bằng tàu hỏa |
+| 2026-12-23 | day-curoa-xe-tay-ga-bao-lau-thay | dây curoa xe tay ga bao lâu thay |
 
 ## Title/meta đã sửa (để đo lại sau ≥ 14 ngày)
 
@@ -84,6 +85,9 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
   - Cổng chất lượng 8/8: (1) sapo nêu chuyện gửi trễ là ăn Tết không có xe + CTA, không lộ số; mục đầu trả lời thẳng cước đi Hà Nội; (2) góc mới: cước theo ga đặt cạnh tiền xăng Vision/Wave Alpha, tính lùi ngày gửi, khoản ngoài cước, ai ký biên nhận thì người đó đền; (3) số có nguồn, bỏ dòng Đà Nẵng của GHN vì có vẻ nhầm số; (4) Thông tư 33/2025/TT-BXD còn hiệu lực (sửa bởi TT 24/2026 và 86/2026), chỉ nêu Điều 88, 89, 91, 94, chưa đọc được Điều 156 nên không nêu mức đền; (4b) nhóm an toàn đi lại, khác 2 bài còn lại; (5) không trùng từ khóa; (6) link /chi-phi-nuoi-xe, /muc-phat-xe-may, /nuoi-xe-may, 2 trang xe, 3 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: mở seo-research; các skill còn lại rà theo tiêu chí trong dang-bai.md, không chạy gói.
   - Ảnh (chụp ở Việt Nam, xem lưới rồi ghim): Pexels 31196463 (thumbnail, đầu máy Đường sắt Việt Nam), Pixabay 2720759 (toa hàng ở ga), Pexels 16112869 (sân ga), 27054236 (xe máy chở đồ, Quảng Ngãi).
   - Sửa kèm (giữ `date`): thi-bang-lai-a1-bao-nhieu-cau và thi-bang-lai-b-2027-co-gi-moi, thêm tin bỏ câu điểm liệt từ 1/3/2027 (Tuổi Trẻ 21/12/2026); trước đó bài A1 ghi "chưa thấy nguồn nói rõ".
+- **Trưa (12:13)**: đăng day-curoa-xe-tay-ga-bao-lau-thay (từ khóa "dây curoa xe tay ga bao lâu thay", https://camnangxeviet.com/blog/day-curoa-xe-tay-ga-bao-lau-thay, PR #106), chủ đề 2 của kế hoạch, cụm Nuôi xe. 18 số mới `curoa-*`, tra 23/12/2026: Yamaha Việt Nam (3 trang nêu 3 mốc khác nhau, giá đề xuất dây và bộ dây + con lăn), Thanh Niên 22/12/2026 (đèn V-BELT), HEAD Phát Tiến (sách Vario 125), HEAD Khánh An (mốc chở nặng, giá dây Lead/Vario), Shop2banh (giá dây Air Blade 125).
+  - Cổng chất lượng 8/8: (1) sapo nêu chuyện cùng một hãng có ba con số + CTA, không lộ mốc; mục đầu trả lời thẳng; (2) góc mới: đặt các mốc trái nhau của Yamaha cạnh nhau và cách chọn, đèn V-BELT của PCX trùng mốc kiểm tra chứ không phải mốc thay, bảng đổi km ra thời gian theo quãng đường mỗi ngày; (3) số có nguồn, tiền công chưa có nguồn chính thống nên không ghi; (4) không có nội dung luật; (4b) nhóm sửa chữa, khác 2 bài còn lại; (5) không trùng từ khóa; (6) link /chi-phi-nuoi-xe, /nuoi-xe-may, 2 trang xe, 3 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Chưa đọc được ký hiệu mốc thay trong bảng lịch của sách Vision, Air Blade (PDF mất ký hiệu): bài chỉ dẫn người đọc tự dò. Skill: mở seo-research; các skill còn lại rà theo tiêu chí trong dang-bai.md, không chạy gói.
+  - Ảnh (Pexels, chụp ở Việt Nam, xem lưới rồi ghim): 10030491 (thumbnail, lốc nồi Honda SH), 37773433 (số km trên đồng hồ), 12741656 (thợ và xe tay ga trên bàn nâng), 39325575 (xe máy chở hàng ở chợ Hà Nội). 37773433 và 12741656 đã dùng ở bài khác. Kho không có ảnh cận dây curoa chụp ở Việt Nam.
 - **Title/meta đã sửa**: không có.
 
 ### 2026-12-22

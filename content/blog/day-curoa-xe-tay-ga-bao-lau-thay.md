@@ -9,13 +9,13 @@ tool: /chi-phi-nuoi-xe
 cars: [vision, air-blade-160]
 anh:
   - pexels: "10030491"
-    alt: "Thợ sửa xe tay ga trong tiệm"
-  - tim: "yamaha nvx honda sh scooter dashboard close up"
-    alt: "Mặt đồng hồ xe tay ga"
+    alt: "Lốc nồi chứa dây curoa bên trái xe tay ga Honda SH"
+  - pexels: "37773433"
+    alt: "Số km đã chạy trên mặt đồng hồ xe máy Yamaha"
   - pexels: "12741656"
-    alt: "Thợ tháo máy xe tay ga"
+    alt: "Thợ kiểm tra xe tay ga trên bàn nâng trong xưởng"
   - pexels: "39325575"
-    alt: "Xe tay ga chở nặng trên phố"
+    alt: "Người chạy xe máy chở hàng nặng qua khu chợ Hà Nội"
 summary: "Dây curoa nằm kín trong lốc máy, không nhìn thấy, không kêu ca, cho tới hôm nó đứt giữa đường. Hỏi dây curoa xe tay ga bao lâu thay thì ngay trang của một hãng cũng đưa ra ba con số khác nhau. Xem ngay cách chọn đúng mốc cho xe của bạn và những dấu hiệu nên ghé tiệm trước khi về quê ăn Tết."
 faq:
   - q: "Đèn V-BELT sáng có chạy tiếp được không?"
@@ -57,8 +57,6 @@ Cách dùng bảng: **ưu tiên sách hướng dẫn của đúng đời xe**, r
 
 **Đèn V-BELT là đèn nhắc theo số km, không phải đèn báo dây sắp đứt.** Thanh Niên ngày 22/12/2026 giải thích đây không phải cảm biến đo độ mòn. Xe chạy đủ quãng đường đã cài sẵn thì đèn sáng, dù dây còn tốt hay đã nứt. Ký hiệu này có trên Yamaha NVX, Honda PCX và một số mẫu khác.
 
-![Mặt đồng hồ xe tay ga](anh-2)
-
 Từ đó có hai điều dễ hiểu sai:
 
 - **Đèn sáng chưa chắc phải thay.** Honda PCX đời 2023 sáng đèn mỗi {{sl.curoa-pcx}}. Con số này trùng với mốc *kiểm tra* trong sách Vario 125, chứ không phải mốc thay. Vì vậy hãy yêu cầu thợ mở ra xem trước, đừng gật đầu thay ngay.
@@ -78,7 +76,7 @@ Nhiều xe tay ga phổ thông không có đèn này. Khi đó, người nhớ m
 
 Cùng một chiếc xe, người đi gần có thể 5 năm mới chạm mốc thay, còn người chạy giao hàng chở nặng có thể phải thay trong chưa đầy 1 năm. Vì vậy câu "dây curoa vài năm thay một lần" không đúng cho tất cả mọi người.
 
-![Xe tay ga chở nặng trên phố](anh-4)
+![Người chạy xe máy chở hàng nặng qua khu chợ Hà Nội](anh-4)
 
 Nhiệt cũng làm dây xuống cấp nhanh. Yamaha lưu ý dây làm bằng cao su nên nhiệt độ càng cao càng nhanh hỏng. Chở nặng, leo dốc và nhích ga liên tục khi kẹt xe đều khiến bộ nồi nóng hơn đi đường thoáng.
 
@@ -98,7 +96,7 @@ Các biểu hiện này không chỉ đích danh dây curoa. Bi nồi mòn, bố
 - Lưng dây chai cứng, bóng như nhựa.
 - Bề rộng dây nhỏ hơn mức giới hạn của hãng. Chỗ này cần thước đo, nhìn mắt thường không thấy.
 
-![Thợ tháo máy xe tay ga](anh-3)
+![Thợ kiểm tra xe tay ga trên bàn nâng trong xưởng](anh-3)
 
 Thấy nứt hoặc sờn mép thì thay luôn, không cần chờ đủ km. Xe vừa lội nước sâu mà lên ga bị trượt cũng nên mở lốc nồi kiểm tra, xem thêm [cách xử lý xe máy bị ngập nước](/blog/xe-may-bi-ngap-nuoc-co-nen-no-may-khong).
 
@@ -131,6 +129,8 @@ Dấu hiệu điển hình là xe đang chạy bỗng mất sức kéo, vặn ga
 ## Nên làm gì trước chuyến về quê Tết?
 
 Mở đồng hồ xem số km, nhớ lại lần thay dây gần nhất. Đã quá {{sl.curoa-kiem}} mà chưa ai mở lốc nồi, hoặc mua xe cũ mà không rõ lịch sử, thì nên kiểm tra trước khi đi xa. Làm sớm vài tuần cũng đỡ cảnh chờ thợ sát Tết.
+
+![Số km đã chạy trên mặt đồng hồ xe máy Yamaha](anh-2)
 
 Có thể gộp luôn một buổi với [thay nhớt đúng mốc km](/blog/thay-nhot-xe-may-bao-nhieu-km) và [đo bình ắc quy](/blog/ac-quy-xe-may-bao-lau-thay). Sau khi thay, chụp lại mặt đồng hồ để lần sau khỏi đoán.
 
