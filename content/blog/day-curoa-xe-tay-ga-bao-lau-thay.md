@@ -8,11 +8,11 @@ category: kien-thuc
 tool: /chi-phi-nuoi-xe
 cars: [vision, air-blade-160]
 anh:
-  - tim: "scooter rear wheel engine close up vietnam"
+  - pexels: "10030491"
     alt: "Thợ sửa xe tay ga trong tiệm"
-  - tim: "honda scooter handlebar digital display vietnam"
+  - tim: "yamaha nvx honda sh scooter dashboard close up"
     alt: "Mặt đồng hồ xe tay ga"
-  - tim: "motorbike repair shop hanoi street mechanic scooter"
+  - pexels: "12741656"
     alt: "Thợ tháo máy xe tay ga"
   - pexels: "39325575"
     alt: "Xe tay ga chở nặng trên phố"
