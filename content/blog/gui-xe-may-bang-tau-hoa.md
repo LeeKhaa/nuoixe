@@ -1,8 +1,8 @@
 ---
 title: "Gửi xe máy bằng tàu hỏa về quê Tết 2027: giá và thủ tục"
 description: "Gửi xe máy bằng tàu hỏa về quê Tết 2027 giá bao nhiêu, cần giấy tờ gì, gửi trước mấy ngày để kịp Tết, và khi nào nên tự chạy xe về, có bảng so tiền."
-date: 2026-12-23T08:40
-draft: true
+date: 2026-12-23T08:25
+reviewed: 2026-12-23
 keyword: "gửi xe máy bằng tàu hỏa"
 category: chi-phi
 tool: /chi-phi-nuoi-xe
