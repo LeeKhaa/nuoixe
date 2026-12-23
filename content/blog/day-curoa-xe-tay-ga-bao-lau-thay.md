@@ -1,8 +1,8 @@
 ---
 title: "Dây curoa xe tay ga bao lâu thay? Mốc km từng hãng, giá"
 description: "Dây curoa xe tay ga bao lâu thay: mốc km của Honda, Yamaha, đèn V-BELT nghĩa là gì, dấu hiệu dây sắp đứt và giá dây chính hãng tra tháng 12/2026."
-date: 2026-12-23T12:30
-draft: true
+date: 2026-12-23T12:25
+reviewed: 2026-12-23
 keyword: "dây curoa xe tay ga bao lâu thay"
 category: kien-thuc
 tool: /chi-phi-nuoi-xe
