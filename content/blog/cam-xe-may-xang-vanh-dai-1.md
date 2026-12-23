@@ -108,7 +108,7 @@ Hiện chỉ có **dự thảo**: Sở Xây dựng đã trình UBND Hà Nội qu
 
 ![Xe máy điện VinFast nhiều màu bày bán ngoài trời](anh-4)
 
-Người không thuộc hộ nghèo **không có trong dự thảo này**, nên đừng chờ tiền hỗ trợ rồi mới tính đổi xe. Nếu đang phân vân, so tổng chi phí vài năm của xe điện với xe xăng bằng công cụ [xe điện hay xe xăng](/xe-dien-hay-xe-xang). Với học sinh, tuổi được đi từng loại xe điện có trong bài [xe máy điện bao nhiêu tuổi được đi](/blog/xe-may-dien-bao-nhieu-tuoi-duoc-di).
+Người không thuộc hộ nghèo **không có trong dự thảo này**, nên đừng chờ tiền hỗ trợ rồi mới tính đổi xe. Nếu đang phân vân, so tổng chi phí vài năm của xe điện với xe xăng bằng công cụ [xe điện hay xe xăng](/xe-dien-hay-xe-xang), rồi xem các mẫu điện đang đứng đâu trong bảng [xe máy bán chạy nhất 2026](/blog/xe-may-ban-chay-nhat-2026). Với học sinh, tuổi được đi từng loại xe điện có trong bài [xe máy điện bao nhiêu tuổi được đi](/blog/xe-may-dien-bao-nhieu-tuoi-duoc-di).
 
 ## Người đi xe máy ở Hà Nội nên làm gì bây giờ?
 

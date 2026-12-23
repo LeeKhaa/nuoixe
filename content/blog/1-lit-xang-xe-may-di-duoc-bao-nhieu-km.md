@@ -96,7 +96,7 @@ Theo từng nhóm, xe hao nhất là:
 
 - **Xe số**: {{sirius.ten}} bản thường, {{sirius.l100}} lít/100 km, hao hơn cả {{vision.ten}} và {{grande.ten}}. Bản phun xăng {{sirius-fi.ten}} chỉ {{sirius-fi.l100}}.
 - **Xe tay ga**: {{sh160i.ten}} ({{sh160i.l100}}), sát sau là {{nmax.ten}} ({{nmax.l100}}) và {{air-blade-160.ten}} ({{air-blade-160.l100}}).
-- **Xe côn tay**: {{cbr150r.ten}} ({{cbr150r.l100}}). {{winner-r.ten}} ghi {{winner-r.l100}} nhưng đo theo cách khác nên không xếp chung.
+- **Xe côn tay**: {{cbr150r.ten}} ({{cbr150r.l100}}). {{winner-r.ten}} ghi {{winner-r.l100}} nhưng đo theo cách khác nên không xếp chung. So riêng nhóm này ở bài [xe côn tay nào tiết kiệm xăng nhất](/blog/xe-con-tay-nao-tiet-kiem-xang-nhat).
 
 ![Xe côn tay đỗ thành hàng trên phố TP.HCM](anh-2)
 

@@ -94,7 +94,7 @@ Nhiều bạn sinh viên, người mới đi làm chọn trả góp. Với trả
 | {{vision.ten}} | {{vision.tra-truoc}} | {{vision.gop12}} | {{vision.gop12-lai}} |
 | {{lead-125.ten}} | {{lead-125.tra-truoc}} | {{lead-125.gop12}} | {{lead-125.gop12-lai}} |
 
-Đây là ví dụ để so sánh, lãi suất thật tùy công ty tài chính. Nhập gói vay cụ thể ở [công cụ tính trả góp](/tra-gop-xe-may) để biết lãi suất thật mỗi năm.
+Đây là ví dụ để so sánh, [lãi suất mua xe máy trả góp](/blog/lai-suat-mua-xe-may-tra-gop) thật tùy công ty tài chính. Nhập gói vay cụ thể ở [công cụ tính trả góp](/tra-gop-xe-may) để biết lãi suất thật mỗi năm.
 
 ## Lưu ý khi thử xe
 

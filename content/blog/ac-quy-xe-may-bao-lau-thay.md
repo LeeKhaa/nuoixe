@@ -101,7 +101,7 @@ Thủ phạm thường là thói quen, không phải chất lượng bình:
 
 ## Để xe lâu ngày dịp Tết, giữ bình thế nào?
 
-Về quê ăn Tết và gửi xe lại thành phố là lúc bình dễ cạn nhất. Sách hướng dẫn Honda Vision đưa ra hai cách:
+Về quê ăn Tết và gửi xe lại thành phố là lúc bình dễ cạn nhất. Nếu tính mang xe về cùng, xem trước giá và hạn [gửi xe máy bằng tàu hỏa](/blog/gui-xe-may-bang-tau-hoa). Sách hướng dẫn Honda Vision đưa ra hai cách:
 
 1. **Tháo bình ra**, sạc đầy, cất ở nơi râm mát và thoáng khí.
 2. **Không tháo bình** thì ngắt dây cực âm để bình không tự phóng điện.

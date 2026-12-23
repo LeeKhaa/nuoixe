@@ -20,6 +20,12 @@ Công cụ rà: `npm run build && node scripts/kiem-seo.js` (thêm `--chi-tiet` 
 
 ## Nhật ký
 
+### 2026-12-23 — NHANH (SEO Executive, thứ Tư)
+- **Build/test**: `main` f621d7f, `npm test` 288/288, 1.031 file HTML, sitemap 761 URL, 6 redirect, sâu nhất 3 click.
+- **Trang đổi 24 giờ**: 3 bài mới (ắc quy, bán chạy 2026, gửi xe tàu hỏa), logo + favicon mới, luồng Tìm xe ↔ So sánh, /admin sang React, mốc quy định. Rà toàn site: P0 0 · P1 0 · P2 0.
+- **GSC** (Windsor, đủ số đến 20/12): URL lạ chỉ còn 3 bản `http://` của trang câu hỏi (dữ liệu cũ). Chưa có số 21–23/12 nên chưa kết luận thêm về bản React.
+- **Đã sửa**: không có lỗi kỹ thuật. Thêm link ngữ cảnh tới 6 bài còn 0 link vào (ghi `seo/thu-nghiem.md`).
+
 ### 2026-12-22 — NHANH (SEO Executive, thứ Ba)
 - **Build/test**: `main` fa26f04, `npm test` 282/282, build 758 trang + 404, 1.028 file HTML, sitemap 758 URL, 6 redirect, sâu nhất 3 click.
 - **Trang đổi 24 giờ**: 3 bài mới (trẻ em ngồi trước, bằng B 2027, sửa đổi NĐ 168), /gioi-thieu + JSON-LD thương hiệu, title /gia-xang, bài khối lượng xe, câu 376, giá xe, mốc quy định. Rà toàn site: P0 0 · P1 0 · P2 0.
