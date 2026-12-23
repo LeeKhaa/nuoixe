@@ -108,8 +108,8 @@ Trước khi mua theo số đông, hãy tự hỏi ba câu:
 ## Chọn mẫu nào theo nhu cầu?
 
 - **Cần xe giá mềm, chạy nhiều mỗi ngày:** xem Wave Alpha hoặc Wave RSX. Hai mẫu này có giá mua thấp nhất trong nhóm xe xăng ở bảng trên.
-- **Cần cốp, đi phố, dễ lái:** xem Vision, nhưng hỏi giá ít nhất 3 đại lý vì mức chênh giữa các nơi không giống nhau.
-- **Đi trong thành phố, có chỗ sạc tại nhà:** Evo và Feliz đáng đưa vào danh sách. Hãy so tiền điện với tiền xăng bằng [công cụ xe điện hay xe xăng](/xe-dien-hay-xe-xang).
+- **Cần cốp, đi phố, dễ lái:** xem Vision, nhưng hỏi giá ít nhất 3 đại lý vì mức chênh giữa các nơi không giống nhau. Ngại dắt xe nặng thì xem thêm [xe máy bao nhiêu kg](/blog/xe-may-bao-nhieu-kg).
+- **Đi trong thành phố, có chỗ sạc tại nhà:** Evo và Feliz đáng đưa vào danh sách. Hãy so tiền điện với tiền xăng bằng [công cụ xe điện hay xe xăng](/xe-dien-hay-xe-xang). Thích dáng xe Ý thì xem [Vespa điện giá bao nhiêu](/blog/vespa-dien-gia-bao-nhieu).
 
 ![Người chở hàng mỗi ngày bằng xe số trên phố](anh-4)
 
