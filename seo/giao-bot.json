@@ -1,4 +1,16 @@
 {
   "ghi_chu": "Hàng chờ Giao bot (Kế hoạch bài trong /admin). Lượt viết bài theo lịch đọc tệp này: xem .claude/commands/dang-bai.md mục Bước 0b.",
-  "viec": []
+  "viec": [
+    {
+      "so": 4,
+      "loai": "viet",
+      "tu_khoa": "cửa chui",
+      "slug_goi_y": "cua-chui",
+      "tieu_de": "",
+      "xe": "",
+      "yeu_cau": "biển báo cửa chui",
+      "giao": "2026-12-23T14:24:00.123Z",
+      "trang_thai": "cho"
+    }
+  ]
 }
