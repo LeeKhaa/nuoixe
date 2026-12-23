@@ -1,5 +1,5 @@
 // Trang chủ: tính nhanh tiền xăng, giá xăng hôm nay, bài mới, công cụ, thuế phí mua xe, mốc quy định, chủ đề.
-import { Fragment, useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import type { Route } from './+types/home';
 import type { ViewData } from '../types/page';
 import type { PostCard } from '../types/blog';
@@ -50,6 +50,27 @@ function QuickFuel({ q }: { q: Quick }) {
     </section>
   );
 }
+
+// Biểu tượng nét (24×24) cho lưới công cụ
+const ICON: Record<string, string> = {
+  coin: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM14.5 9.5c-.4-.9-1.4-1.5-2.5-1.5-1.5 0-2.5.8-2.5 2s1 1.7 2.5 2 2.5.8 2.5 2-1 2-2.5 2c-1.1 0-2.1-.6-2.5-1.5M12 6.5V8M12 16v1.5',
+  calendar: 'M4 6h16v14H4zM4 10h16M8 3v4M16 3v4M8 14h2M14 14h2',
+  receipt: 'M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6M9 16h3',
+  bolt: 'M13 2L4 14h7l-1 8 9-12h-7z',
+  fuel: 'M4 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M3 21h12M4 10h10M14 8l3 3v6a2 2 0 0 0 4 0V9l-3-3',
+  bike: 'M5 17a3 3 0 1 0 0-.01M19 17a3 3 0 1 0 0-.01M8 17h7l-3-6H8M14 7h3l2 10M12 11l2-4',
+  search: 'M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM20 20l-4-4',
+  scale: 'M12 3v18M7 21h10M5 7h14M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z',
+  ticket: 'M4 6h16v4a2 2 0 0 0 0 4v4H4v-4a2 2 0 0 0 0-4zM10 6v12',
+  car: 'M5 16V11l2-5h10l2 5v5M3 16h18v3H3zM7 19v1M17 19v1M5 11h14',
+  check: 'M9 11l3 3 8-8M20 12v7a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h11',
+  wheel: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 10a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM3.5 10.5l6.5 1M20.5 10.5l-6.5 1M12 14v7',
+  card: 'M3 6h18v12H3zM3 10h18M7 15h4',
+  swap: 'M7 7h13l-4-4M17 17H4l4 4',
+  leaf: 'M5 19c0-8 5-14 15-14 0 10-6 15-14 15M5 19l7-7',
+  table: 'M4 5h16v14H4zM4 10h16M4 14h16M10 5v14',
+};
+const ToolIcon = ({ name }: { name: string }) => <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d={ICON[name]} /></svg>;
 
 export default function Home({ loaderData: d }: Route.ComponentProps) {
   // Trang dựng sẵn: mốc đã tới ngày (giờ Việt Nam lúc xem) thì ghi "đã áp dụng"
@@ -102,7 +123,8 @@ export default function Home({ loaderData: d }: Route.ComponentProps) {
 
           <section className="hm-tools" aria-labelledby="cong-cu">
             <h2 className="hm-h2" id="cong-cu">Công cụ</h2>
-            {(d.toolGroups as { title: string; items: { href: string; name: string; note: string }[] }[]).map((g) => <Fragment key={g.title}><h3>{g.title}</h3><ul>{g.items.map((it) => <li key={it.href}><a href={it.href}>{it.name}</a><span>{it.note}</span></li>)}</ul></Fragment>)}
+            <ul className="hm-tgrid">{(d.tools as { short: string; name: string; icon: string; href: string }[]).map((t) => <li key={t.href}>
+              <a href={t.href} title={t.name} aria-label={t.name}><span className="hm-tgrid__i" aria-hidden="true"><ToolIcon name={t.icon} /></span><span>{t.short}</span></a></li>)}</ul>
           </section>
         </div>
 

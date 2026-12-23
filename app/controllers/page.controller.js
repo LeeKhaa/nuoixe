@@ -118,25 +118,24 @@ export function home(today = moc.vnToday()) {
       ...postsBlock(),
       topics: topicsBlock(),
       milestones: milestonesBlock(today),
-      toolGroups: [
-        { title: 'Tính tiền', items: [
-          { name: 'Chi phí nuôi xe', note: 'so tối đa 4 xe', href: '/chi-phi-nuoi-xe' },
-          { name: 'Trả góp xe máy', note: 'tiền mỗi tháng, lãi thật', href: '/tra-gop-xe-may' },
-          { name: 'Xe điện hay xe xăng', note: 'giá điện bậc thang', href: '/xe-dien-hay-xe-xang' },
-          { name: 'Giá lăn bánh', note: 'trước bạ, biển số, bảo hiểm', href: '/gia-lan-banh' },
-        ] },
-        { title: 'Tra cứu', items: [
-          { name: 'Giá và ăn xăng các xe', note: `${cars.length} xe`, href: '/xe' },
-          { name: 'Chọn xe', note: 'tìm theo ngân sách, so 2 xe', href: '/tim-xe' },
-          { name: 'Mức phạt xe máy', note: 'tiền phạt, trừ điểm', href: '/muc-phat-xe-may' },
-          { name: 'Mức phạt ô tô', note: 'xe con, khách, tải', href: '/muc-phat-o-to' },
-        ] },
-        { title: 'Thủ tục', items: [
-          { name: 'Thi thử bằng lái', note: 'A1, A, B1, B, C, D, E', href: '/thi-bang-lai' },
-          { name: 'Lệ phí thi bằng lái', note: 'sát hạch, cấp bằng', href: '/le-phi-thi-bang-lai' },
-          { name: 'Phí sang tên xe cũ', note: 'trước bạ 1%, lệ phí đăng ký', href: '/phi-sang-ten-xe' },
-          { name: 'Kiểm định khí thải', note: 'khi nào phải làm', href: '/kiem-dinh-khi-thai' },
-        ] },
+      // Lưới 4×4 công cụ ở trang chủ: tên ngắn trong ô, tên đầy đủ khi rê chuột / đọc màn hình
+      tools: [
+        { short: 'Nuôi xe', name: 'Chi phí nuôi xe', icon: 'coin', href: '/chi-phi-nuoi-xe' },
+        { short: 'Trả góp', name: 'Tính trả góp xe máy', icon: 'calendar', href: '/tra-gop-xe-may' },
+        { short: 'Lăn bánh', name: 'Giá lăn bánh', icon: 'receipt', href: '/gia-lan-banh' },
+        { short: 'Điện hay xăng', name: 'Xe điện hay xe xăng', icon: 'bolt', href: '/xe-dien-hay-xe-xang' },
+        { short: 'Giá xăng', name: 'Giá xăng hôm nay', icon: 'fuel', href: '/gia-xang' },
+        { short: 'Giá xe', name: `Giá và ăn xăng ${cars.length} xe`, icon: 'bike', href: '/xe' },
+        { short: 'Tìm xe', name: 'Tìm xe theo ngân sách', icon: 'search', href: '/tim-xe' },
+        { short: 'So sánh xe', name: 'So sánh 2 xe', icon: 'scale', href: '/so-sanh-xe' },
+        { short: 'Phạt xe máy', name: 'Mức phạt xe máy', icon: 'ticket', href: '/muc-phat-xe-may' },
+        { short: 'Phạt ô tô', name: 'Mức phạt ô tô', icon: 'car', href: '/muc-phat-o-to' },
+        { short: 'Thi xe máy', name: 'Thi thử bằng lái xe máy A1, A', icon: 'check', href: '/thi-bang-lai-xe-may' },
+        { short: 'Thi ô tô', name: 'Thi thử bằng lái ô tô B, C, D, E', icon: 'wheel', href: '/thi-bang-lai-o-to' },
+        { short: 'Lệ phí thi', name: 'Lệ phí thi bằng lái', icon: 'card', href: '/le-phi-thi-bang-lai' },
+        { short: 'Sang tên', name: 'Phí sang tên xe cũ', icon: 'swap', href: '/phi-sang-ten-xe' },
+        { short: 'Khí thải', name: 'Kiểm định khí thải', icon: 'leaf', href: '/kiem-dinh-khi-thai' },
+        { short: 'Số liệu', name: 'Bảng số liệu dùng trên web', icon: 'table', href: '/bang-so-lieu' },
       ],
     },
   };
