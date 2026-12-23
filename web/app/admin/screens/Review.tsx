@@ -4,7 +4,7 @@ import { api, ago, meta, toast, useLoad, type ScreenProps } from '../lib';
 import { Busy, ErrorBox, Head, Loading } from '../ui';
 import { EMPTY, Preview, check } from './Editor';
 
-export const BOT_BADGE: Record<string, string> = { cho: 'neutral', lam: 'primary', duyet: 'warning', xong: 'success', 'tu-choi': 'neutral', loi: 'danger' };
+export const BOT_BADGE: Record<string, string> = { claude: 'neutral', cho: 'neutral', lam: 'primary', duyet: 'warning', xong: 'success', 'tu-choi': 'neutral', loi: 'danger' };
 
 export default function Review({ arg }: ScreenProps) {
   const L = useLoad(async () => {

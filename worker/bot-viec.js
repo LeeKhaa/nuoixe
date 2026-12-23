@@ -11,7 +11,26 @@ const WORKFLOW = 'viet-nhap.yml';
 const SO = 'bot:so'; // số thứ tự việc giao bot (để nhắn "duyệt 12")
 export const PER_DAY = 5; // giữ trong hạn mức miễn phí của Gemini/Groq
 const WAIT_RUN = 40 * 60e3;
-export const BOT_STATE = { cho: 'Chờ bot', lam: 'Bot đang làm', duyet: 'Chờ duyệt', xong: 'Đã đăng', 'tu-choi': 'Đã từ chối', loi: 'Lỗi' };
+// Hàng chờ cho lượt viết bài theo lịch (Claude, 8:13 · 12:13 · 16:13 giờ VN, quy trình .claude/commands/dang-bai.md).
+// Giao bot ghi việc vào tệp này trên main; lượt viết làm xong thì ghi trang_thai + nhánh vào đây, cron đọc lại.
+export const HANG_CHO = 'seo/giao-bot.json';
+const LUOT = ['08:13', '12:13', '16:13'];
+const QUA_HAN = 30 * 3600e3; // chờ quá 30 tiếng thì chuyển cho bot nhanh (Gemini/Groq) viết thay
+// Lượt viết kế tiếp, giờ VN (thuần, có test)
+export function luotKe(now) {
+  const vn = new Date(now.getTime() + 7 * 3600e3);
+  const hm = vn.toISOString().slice(11, 16);
+  const t = LUOT.find((x) => x > hm);
+  return t ? `${t} hôm nay` : `${LUOT[0]} sáng mai`;
+}
+const docHang = async (env) => {
+  const f = await readText(env, HANG_CHO, 'main').catch(() => null);
+  try { return { list: JSON.parse(f?.text || '{}').viec || [], sha: f?.sha }; } catch { return { list: [], sha: f?.sha }; }
+};
+async function ghiHang(env, list, msg) {
+  await commitFiles(env, await mainHead(env), msg, [{ path: HANG_CHO, content: toB64(JSON.stringify({ ghi_chu: 'Hàng chờ Giao bot (Kế hoạch bài trong /admin). Lượt viết bài theo lịch đọc tệp này: xem .claude/commands/dang-bai.md mục Bước 0b.', viec: list }, null, 2) + '\n') }]);
+}
+export const BOT_STATE = { claude: 'Chờ lượt viết', cho: 'Chờ bot', lam: 'Bot đang làm', duyet: 'Chờ duyệt', xong: 'Đã đăng', 'tu-choi': 'Đã từ chối', loi: 'Lỗi' };
 // ---------- Thống kê bot: mỗi lần chạy một dòng (KV, giữ 200 dòng gần nhất) ----------
 const NK = 'bot:nhat-ky';
 const NK_MAX = 200;
@@ -73,7 +92,7 @@ export const branchOf = (b) => `nhap/${b.loai === 'sua' ? `sua-${b.slug}` : b.sl
 // Kiểm yêu cầu giao bot (thuần, có test). Trả { bot } hoặc { error }
 export function makeJob(item, body, posts = {}) {
   if (!item) return { error: 'Không thấy việc này (có thể vừa bị xoá).' };
-  if (item.bot && ['cho', 'lam', 'duyet'].includes(item.bot.state)) return { error: 'Việc này đang giao bot rồi.' };
+  if (item.bot && ['claude', 'cho', 'lam', 'duyet'].includes(item.bot.state)) return { error: 'Việc này đang giao bot rồi.' };
   const loai = body.loai === 'sua' ? 'sua' : 'viet';
   const key = clean(body.key || item.text, 100);
   if (key.length < 6) return { error: 'Từ khoá quá ngắn.' };
@@ -109,9 +128,15 @@ export async function decide(env, so, ok, now = new Date()) {
   const b = it.bot;
   if (b.state !== 'duyet') return { ok: false, text: `Việc #${b.so} đang ở trạng thái "${BOT_STATE[b.state]}", không duyệt được.` };
   const branch = branchOf(b);
+  if (ok && b.nguon === 'claude') {
+    // Lượt viết theo lịch đổi nhiều tệp (ảnh, so-lieu-blog.json, chu-de.csv, nhật ký): gộp cả nhánh rồi mới bỏ draft
+    try { await gh(env, '/merges', { method: 'POST', body: JSON.stringify({ base: 'main', head: branch, commit_message: `Gộp nhánh ${branch} (giao bot #${b.so})` }) }); } catch (e) {
+      return { ok: false, text: e.status === 409 ? `Nhánh ${branch} xung đột với main, cần gộp tay.` : `Không gộp được nhánh ${branch}: ${e.message}` };
+    }
+  }
   if (ok) {
     const path = `content/blog/${b.slug}.md`;
-    const text = (await readText(env, path, branch))?.text;
+    const text = (await readText(env, path, b.nguon === 'claude' ? 'main' : branch))?.text;
     if (!text) return { ok: false, text: `Không thấy bản nháp trên nhánh ${branch} (có thể đã bị xoá).` };
     const vn = new Date(now.getTime() + 7 * 3600e3).toISOString();
     const out = b.loai === 'sua' ? text.replace(/^reviewed:.*$/m, `reviewed: ${vn.slice(0, 10)}`) : approve(text, vn.slice(0, 10), vn.slice(0, 16));
@@ -151,7 +176,7 @@ export async function botRoute(route, request, env, posts) {
     }
     const runId = Number((String(b.run || '').match(/\/runs\/(\d+)/) || [])[1]) || null;
     const queue = items.filter((x) => x.bot?.state === 'cho').sort((x, y) => x.bot.at.localeCompare(y.bot.at)).map((x) => x.bot.so);
-    return json({ item: it, runId, states: BOT_STATE, queue: queue.indexOf(b.so) + 1, busy: items.some((x) => x.bot?.state === 'lam' && x.bot.so !== b.so) });
+    return json({ item: it, runId, states: BOT_STATE, queue: queue.indexOf(b.so) + 1, busy: items.some((x) => x.bot?.state === 'lam' && x.bot.so !== b.so), luot: b.state === 'claude' ? luotKe(new Date()) : '' });
   }
   if (route === 'bot/viec' && request.method === 'GET') {
     const it = (await load(env)).find((x) => x.bot?.so === Number(url.searchParams.get('so')));
@@ -168,10 +193,17 @@ export async function botRoute(route, request, env, posts) {
     const so = Number((await env.CHAT_KV.get(SO)) || 0) + 1;
     await env.CHAT_KV.put(SO, String(so));
     const now = new Date().toISOString();
-    items[i] = { ...items[i], status: 'dang-lam', updated: now, bot: { ...r.bot, so, state: 'cho', at: now, since: now } };
+    // Mặc định: xếp cho lượt viết bài theo lịch (đủ quy trình chuẩn). cach = 'nhanh': bot Gemini/Groq viết ngay.
+    const nhanh = body.cach === 'nhanh';
+    if (!nhanh) {
+      const { list } = await docHang(env);
+      list.push({ so, loai: r.bot.loai, tu_khoa: r.bot.key, ...(r.bot.loai === 'sua' ? { bai: r.bot.slug } : { slug_goi_y: r.bot.slug }), tieu_de: r.bot.title || '', xe: r.bot.xe || '', yeu_cau: clean(r.bot.yeu_cau || items[i].note, 300), giao: now, trang_thai: 'cho' });
+      await ghiHang(env, list, `Giao bot #${so}: ${r.bot.key}\n\nXếp vào hàng chờ cho lượt viết bài theo lịch (${HANG_CHO}).`);
+    }
+    items[i] = { ...items[i], status: 'dang-lam', updated: now, bot: { ...r.bot, so, state: nhanh ? 'cho' : 'claude', at: now, since: now, luot: nhanh ? '' : luotKe(new Date()) } };
     await save(env, items);
-    // Chạy luôn nếu bot đang rảnh, khỏi đợi cron 5 phút (bận hoặc hết lượt ngày thì cron làm sau)
-    await botCron(new Date(), env).catch((e) => console.log('giao bot chạy ngay lỗi', e?.stack || e));
+    // Bot nhanh: chạy luôn nếu đang rảnh, khỏi đợi cron 5 phút
+    if (nhanh) await botCron(new Date(), env).catch((e) => console.log('giao bot chạy ngay lỗi', e?.stack || e));
     return json({ items: await load(env), so });
   }
   if (route === 'bot/duyet') {
@@ -196,7 +228,33 @@ export async function botCron(now, env) {
     await save(env, fresh);
     return fresh[j].bot;
   };
-  const lam = items.find((x) => x.bot?.state === 'lam');
+  // Việc xếp cho lượt viết theo lịch: đọc hàng chờ xem lượt viết đã làm xong chưa
+  const doiClaude = items.filter((x) => x.bot?.state === 'claude');
+  if (doiClaude.length) {
+    const { list } = await docHang(env);
+    for (const it of doiClaude) {
+      const b = it.bot;
+      const q = list.find((x) => x.so === b.so);
+      if (q?.trang_thai === 'xong' && q.slug) {
+        const slug = q.slug;
+        const md = (await readText(env, `content/blog/${slug}.md`, branchOf({ ...b, slug })).catch(() => null))?.text;
+        if (!md) continue; // nhánh chưa lên kịp, lần cron sau xem lại
+        const title = (md.match(/^title:\s*"?(.*?)"?\s*$/m) || [])[1] || b.title;
+        await ghiNhatKy(env, b.so, { key: b.key, loai: b.loai, at: now.toISOString(), kq: 'dat', tries: 1, provider: 'lượt viết theo lịch', errors: [] });
+        const nb = await set(it.id, { state: 'duyet', slug, title, nguon: 'claude', run: q.pr || '' });
+        if (nb) await tell(tinDuyet(nb));
+      } else if (q?.trang_thai === 'khong-dat') {
+        await ghiNhatKy(env, b.so, { key: b.key, loai: b.loai, at: now.toISOString(), kq: 'truot', provider: 'lượt viết theo lịch', errors: [clean(q.ly_do, 200)] });
+        await set(it.id, { state: 'loi', loi: `Lượt viết theo lịch không đăng: ${clean(q.ly_do, 200)}` });
+        await tell(`Việc #${b.so} "${b.title || b.key}" chưa đạt cổng chất lượng: ${clean(q.ly_do, 200)}\nGiao lại ở Kế hoạch bài.`);
+      } else if (!q || (q.trang_thai === 'cho' && now.getTime() - Date.parse(b.at) > QUA_HAN)) {
+        // Mất khỏi hàng chờ, hoặc chờ quá lâu: chuyển bot nhanh viết thay
+        await set(it.id, { state: 'cho', luot: '' });
+        await tell(`Việc #${b.so} "${b.title || b.key}" chờ lượt viết quá 30 tiếng, chuyển bot nhanh viết thay.`);
+      } else if (q.trang_thai === 'cho' && b.luot !== luotKe(now)) await set(it.id, { luot: luotKe(now), since: b.since });
+    }
+  }
+  const lam = (await load(env)).find((x) => x.bot?.state === 'lam');
   if (lam) {
     const b = lam.bot;
     const created = new Date(Date.parse(b.since) - 2 * 60e3).toISOString().slice(0, 19);
@@ -231,7 +289,7 @@ export async function botCron(now, env) {
     if (run && !b.run) await set(lam.id, { run: run.html_url, since: b.since });
     return 'dang-lam';
   }
-  const next = items.filter((x) => x.bot?.state === 'cho').sort((a, b) => a.bot.at.localeCompare(b.bot.at))[0];
+  const next = (await load(env)).filter((x) => x.bot?.state === 'cho').sort((a, b) => a.bot.at.localeCompare(b.bot.at))[0];
   if (!next) return null;
   const dayKey = `bot:ngay:${vnDay(now)}`;
   const n = Number((await env.CHAT_KV.get(dayKey)) || 0);

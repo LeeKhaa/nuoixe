@@ -95,7 +95,9 @@ npx wrangler deploy --dry-run         # kiểm cấu hình Worker
   → `viet-nhap.yml` (Gemini/Groq) với `dang_luon`: đạt `checkDraft` thì đẩy thẳng main, bot nhắn link bài.
   Chủ web chốt 23/12: nút "Giao bot" ở Kế hoạch bài (`worker/bot-viec.js`, cron 5 phút, ≤ 5 việc/ngày) → viết bài mới
   hoặc thêm đoạn cho bài cũ (`scripts/sua-bai.js`) vào nhánh `nhap/…`, luôn để nháp; bot Zalo nhắn link #/duyet/<số>,
-  chủ web trả lời "duyệt <số>" / "từ chối <số>" (hoặc bấm ở /admin). Chữ hiển thị dùng "bot", không ghi "AI".
+  chủ web trả lời "duyệt <số>" / "từ chối <số>" (hoặc bấm ở /admin).
+  Chủ web chốt 23/12: Giao bot mặc định "Quy trình chuẩn SEO" = xếp vào `seo/giao-bot.json`, lượt viết theo lịch
+  (dang-bai.md Bước 0b) làm đủ quy trình, đẩy nhánh nháp, ghi trạng thái lại; duyệt thì web gộp cả nhánh. "Viết nhanh" = Gemini/Groq. Chữ hiển thị dùng "bot", không ghi "AI".
 - Bảo mật: không nhập mật khẩu hộ (chủ web tự đăng nhập); không xin/dán secret, token, private key trong chat;
   secret để ở Cloudflare (Worker nuoixe → Settings → Variables and Secrets) hoặc GitHub Secrets.
   CMS/công cụ đòi kết nối GitHub hoặc token → hỏi trước.

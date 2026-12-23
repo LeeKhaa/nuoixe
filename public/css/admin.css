@@ -555,3 +555,8 @@ button.stat:hover { box-shadow: inset 0 0 0 1px var(--line-strong); }
 .ad-track__run { border-top: 1px solid var(--line); padding-top: var(--space-3); }
 @media (max-width: 899px) { .ad-track__steps { grid-template-columns: 1fr 1fr; } }
 @media (prefers-reduced-motion: reduce) { .ad-track__steps .is-now .ad-track__n { animation: none; } }
+.ad-cach { border: 0; padding: 0; margin: 0; display: grid; gap: var(--space-2); }
+.ad-cach legend { padding: 0; margin-bottom: var(--space-1); font-weight: 600; }
+.ad-cach label { display: block; padding: var(--space-2) var(--space-3); border: 1px solid var(--line); border-radius: var(--radius-md); cursor: pointer; }
+.ad-cach label:has(input:checked) { border-color: var(--primary); }
+.ad-cach small { display: block; margin-top: 2px; }

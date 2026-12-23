@@ -17,11 +17,12 @@ const dmy = (d: string) => d.split('-').reverse().join('/');
 
 // Link GitHub của lần chạy → bảng theo dõi trong /admin
 const runHref = (u: string) => { const m = String(u || '').match(/\/runs\/(\d+)/); return m ? `#/viec/${m[1]}?tu=plan` : u; };
-const BOT_TEXT: Record<string, string> = { cho: 'Chờ bot', lam: 'Bot đang làm', duyet: 'Chờ duyệt', xong: 'Đã đăng', 'tu-choi': 'Đã từ chối', loi: 'Lỗi' };
+const BOT_TEXT: Record<string, string> = { claude: 'Chờ lượt viết', cho: 'Chờ bot', lam: 'Bot đang làm', duyet: 'Chờ duyệt', xong: 'Đã đăng', 'tu-choi': 'Đã từ chối', loi: 'Lỗi' };
 
 // Giao bot: viết bài mới, hoặc thêm đoạn trả lời từ khoá cho bài cũ. Bot làm xong để nháp, nhắn Zalo chờ duyệt.
 function GiaoDialog({ x, titles, cars, onDone, onClose }: { x: any; titles: Record<string, string>; cars: any[]; onDone: (items: any[], so: number) => void; onClose: () => void }) {
   const [loai, setLoai] = useState<'viet' | 'sua'>(x.slug ? 'sua' : 'viet');
+  const [cach, setCach] = useState<'chuan' | 'nhanh'>('chuan');
   const [key, setKey] = useState(x.text);
   const [title, setTitle] = useState('');
   const [xe, setXe] = useState('');
@@ -39,13 +40,17 @@ function GiaoDialog({ x, titles, cars, onDone, onClose }: { x: any; titles: Reco
         <label className="ad-field"><span>Xe liên quan (không bắt buộc)</span><select className="select ad-select" value={xe} onChange={(e) => setXe(e.target.value)}><option value="">Không chọn</option>{cars.map((c) => <option key={c.slug} value={c.slug}>{c.name}</option>)}</select></label>
       </> : <label className="ad-field"><span>Bài cần sửa</span><select className="select ad-select" value={slug} onChange={(e) => setSlug(e.target.value)}><option value="">Chọn bài</option>
         {Object.entries(titles).sort((a, b) => a[1].localeCompare(b[1], 'vi')).map(([k, t]) => <option key={k} value={k}>{t}</option>)}</select></label>}
+      <fieldset className="ad-field ad-cach"><legend>Cách viết</legend>
+        <label><input type="radio" name="cach" checked={cach === 'chuan'} onChange={() => setCach('chuan')} /> <b>Quy trình chuẩn SEO</b> <small className="ad-muted">như 3 bài mỗi ngày: tra từ khóa, số liệu báo kèm nguồn, 4 ảnh, cổng chất lượng. Viết ở lượt kế tiếp (8:13 · 12:13 · 16:13), chiếm 1 trong 3 bài của ngày.</small></label>
+        <label><input type="radio" name="cach" checked={cach === 'nhanh'} onChange={() => setCach('nhanh')} /> <b>Viết nhanh</b> <small className="ad-muted">bot Gemini/Groq viết ngay, xong trong vài phút, không ảnh, chỉ dùng số có sẵn trên web.</small></label>
+      </fieldset>
       <label className="ad-field"><span>Yêu cầu thêm cho bot (không bắt buộc)</span><textarea className="ad-input" rows={2} maxLength={300} value={yc} onChange={(e) => setYc(e.target.value)} placeholder="vd. tập trung vào biển báo cửa chui, lỗi hay bị phạt" /><small className="ad-muted">Lấy sẵn từ ô Ghi chú. Bot viết theo hướng này.</small></label>
       <p className="ad-muted">{loai === 'viet' ? 'Bot viết cả bài (khoảng 5–10 phút), số liệu lấy từ ô tự cập nhật.' : 'Bot thêm 1 mục trả lời đúng từ khoá và 1–2 câu hỏi đáp, không sửa phần đã có.'} Xong bot để nháp và nhắn Zalo kèm link xem trước; bạn duyệt thì mới lên web. Mỗi ngày tối đa 5 việc.</p>
       {err ? <p className="ad-err" role="alert">{err}</p> : null}
       <div className="ad-dlg__foot"><button className="btn btn--ghost btn--sm" type="button" data-close>Huỷ</button>
         <Busy className="btn btn--primary btn--sm" run={async () => {
           setErr('');
-          try { const r = await api('bot/giao', { method: 'POST', body: { id: x.id, loai, key, title, xe, slug, yeu_cau: yc } }); toast(`Đã giao bot (#${r.so}).`, 'success'); onClose(); onDone(r.items, r.so); }
+          try { const r = await api('bot/giao', { method: 'POST', body: { id: x.id, loai, key, title, xe, slug, yeu_cau: yc, cach } }); toast(`Đã giao bot (#${r.so}).`, 'success'); onClose(); onDone(r.items, r.so); }
           catch (e: any) { setErr(e.message); }
         }}>Giao bot</Busy></div>
     </form>
@@ -81,7 +86,7 @@ function BotStats() {
 
 // Bảng theo dõi việc giao bot, mở ngay trong Kế hoạch bài: các bước của việc + lần chạy trên GitHub (từng bước, nhật ký).
 // Chưa xong thì tự làm mới mỗi 10 giây.
-const TRACK = [['cho', 'Đã giao, chờ bot nhận'], ['lam', 'Bot đang viết'], ['duyet', 'Xong, chờ bạn duyệt'], ['xong', 'Đã đăng']] as const;
+const TRACK = [['cho', 'Đã giao, chờ nhận việc'], ['lam', 'Bot đang viết'], ['duyet', 'Xong, chờ bạn duyệt'], ['xong', 'Đã đăng']] as const;
 function TrackDialog({ so, onClose, onChange }: { so: number; onClose: () => void; onChange: () => void }) {
   const L = useLoad(() => api(`bot/theo-doi?so=${so}`), [so]);
   const b = L.data?.item.bot;
@@ -93,7 +98,7 @@ function TrackDialog({ so, onClose, onChange }: { so: number; onClose: () => voi
     return () => clearInterval(t);
   }, [live]);
   useEffect(() => { if (b && prev.current && prev.current !== b.state) onChange(); if (b) prev.current = b.state; }, [b?.state]);
-  const at = b ? (b.state === 'loi' ? (b.run ? 1 : 0) : b.state === 'tu-choi' ? 2 : TRACK.findIndex(([k]) => k === b.state)) : -1;
+  const at = b ? (b.state === 'claude' ? 0 : b.state === 'loi' ? (b.run ? 1 : 0) : b.state === 'tu-choi' ? 2 : TRACK.findIndex(([k]) => k === b.state)) : -1;
   return <Dialog wide onClose={onClose} label={`Theo dõi việc bot #${so}`}>
     <DlgHead>Theo dõi việc bot #{so}{b ? ` · ${b.title || b.key}` : ''}</DlgHead>
     {L.error ? <ErrorBox e={L.error} /> : !b ? <Loading /> : <div className="ad-track">
@@ -101,6 +106,7 @@ function TrackDialog({ so, onClose, onChange }: { so: number; onClose: () => voi
         const cls = b.state === 'loi' && i === at ? 'is-fail' : i < at || (i === at && (k === 'xong' || b.state === 'tu-choi')) ? 'is-done' : i === at ? 'is-now' : '';
         return <li key={k} className={cls}><span className="ad-track__n">{cls === 'is-done' ? '✓' : cls === 'is-fail' ? '✕' : i + 1}</span>{t}</li>;
       })}</ol>
+      {b.state === 'claude' ? <p className="ad-muted">Xếp cho lượt viết bài theo quy trình chuẩn lúc <b>{L.data.luot}</b>. Viết xong (khoảng 30–60 phút sau giờ đó) bot Zalo nhắn link duyệt. Chờ quá 30 tiếng thì bot nhanh viết thay.</p> : null}
       {b.state === 'cho' ? <p className="ad-muted">{L.data.busy ? `Bot đang làm việc khác, việc này xếp thứ ${L.data.queue} trong hàng chờ.` : 'Bot sẽ nhận việc trong ít phút (mỗi ngày tối đa 5 việc; hết lượt thì làm hôm sau).'}</p> : null}
       {b.state === 'lam' && !L.data.runId ? <p className="ad-muted">GitHub đang khởi động lần chạy…</p> : null}
       {b.state === 'loi' ? <p className="ad-err">{b.loi}</p> : null}

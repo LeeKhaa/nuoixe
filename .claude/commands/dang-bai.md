@@ -58,6 +58,21 @@ Quy tắc repo thắng gợi ý của skill (số là ô `{{khóa}}`, không lin
 
 `git fetch origin main && git checkout -B main origin/main`, `npm ci`. Nếu có nhánh `nhap/*` do lần chạy trước bỏ dở (`git ls-remote --heads origin 'nhap/*'`) mà bài gần xong, ưu tiên hoàn tất bài đó (Bước 6–7) thay vì viết bài mới.
 
+# Bước 0b. Hàng chờ Giao bot (chủ web 23/12)
+
+Chủ web giao việc từ /admin → Kế hoạch bài → **Giao bot**, chọn "Quy trình chuẩn SEO". Việc được ghi vào `seo/giao-bot.json` (mục `viec`) trên main. **Mỗi lượt (sáng, trưa, chiều) đọc tệp này trước khi chọn chủ đề:**
+
+1. Lấy việc `trang_thai: "cho"` có `so` nhỏ nhất (mỗi lượt **đúng 1 việc**). Không có việc chờ → làm như thường từ Bước 1.
+2. Có việc: đánh dấu nhận bằng commit thẳng lên main sửa `trang_thai` thành `"dang-viet"` (tránh lượt khác làm trùng), rồi làm việc đó **thay cho chủ đề của lượt này** (chủ đề trong kế hoạch dời sang lượt sau hoặc hôm sau, ghi nhật ký). Theo đủ quy trình: Bước 1, 3 (tra từ khóa quanh `tu_khoa`), 4 (kiểm trùng, ăn thịt từ khóa; **không bỏ việc vì điểm thấp**, chủ web đã chọn), 5, 6, 7a ảnh, 8. Bỏ qua luật đa dạng nhóm cho bài này.
+   - `loai: "viet"`: bài mới, từ khóa chính = `tu_khoa`. `tieu_de` có chữ thì dùng nguyên làm title. `yeu_cau` là hướng chủ web muốn (bám theo). `xe` là mã xe nên nhắc. Slug: `slug_goi_y` (đổi được nếu trùng).
+   - `loai: "sua"`: cập nhật bài `content/blog/<bai>.md` theo `tu_khoa` + `yeu_cau` (thêm mục, số mới, FAQ; giữ slug, `date`, không thêm `updated:`).
+3. **Khác bài thường ở bước đăng: KHÔNG merge, KHÔNG mở PR.** Bài giữ `draft: true`, đẩy lên nhánh **`nhap/<slug>`** (bài mới) hoặc **`nhap/sua-<bai>`** (sửa bài cũ), chờ workflow ảnh và chọn ảnh như 7a bước 1–5. Chủ web duyệt trong /admin hoặc qua Zalo ("duyệt <so>"); khi duyệt, web tự gộp cả nhánh vào main.
+4. Xong: commit thẳng lên main sửa việc trong `seo/giao-bot.json`: `"trang_thai": "xong"`, `"slug": "<slug>"` (với `sua` là tên bài), `"nhanh": "<tên nhánh>"`, `"xong_luc": "<ISO>"`. Cron web 5 phút đọc thấy, bot Zalo nhắn link duyệt cho chủ web.
+   Trượt cổng chất lượng sau 2 lần sửa: `"trang_thai": "khong-dat"`, `"ly_do": "<1–2 câu>"`, xoá nhánh dở.
+5. Báo cáo cuối và nhật ký ghi "Giao bot #<so>" cùng link `https://camnangxeviet.com/admin/#/duyet/<so>`. Vẫn viết khối "Bài Facebook" (chủ web dùng khi bài được duyệt).
+
+Ngoài các tệp ở "Luật không được vi phạm", lượt viết được sửa `seo/giao-bot.json` (chỉ các trường trên).
+
 # Bước 1. Đọc nhật ký và danh sách bài
 
 1. Đọc `seo/seo-log.md`: các lần chạy trước, kế hoạch hôm nay (nếu có), việc dở, các lần sửa title/meta.

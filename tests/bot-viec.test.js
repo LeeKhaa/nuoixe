@@ -91,3 +91,10 @@ test('thống kê bot: đọc nhật ký lần chạy, nhóm lỗi, đếm', asy
   assert.equal(t.tbLanThu, 2);
   assert.deepEqual(t.nhom, [['Độ dài bài', 1]]);
 });
+
+test('lượt viết theo lịch kế tiếp (giờ VN)', async () => {
+  const { luotKe } = await import('../worker/bot-viec.js');
+  assert.equal(luotKe(new Date('2026-12-23T00:00:00Z')), '08:13 hôm nay'); // 7:00 VN
+  assert.equal(luotKe(new Date('2026-12-23T06:00:00Z')), '16:13 hôm nay'); // 13:00 VN
+  assert.equal(luotKe(new Date('2026-12-23T10:00:00Z')), '08:13 sáng mai'); // 17:00 VN
+});
