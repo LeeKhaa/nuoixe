@@ -178,3 +178,7 @@ html.js .bl-rail { display: none; }
 .cx-steps, .cx-steps ol { width: 100%; }
 .cx-steps li { flex: 1; }
 .cx-steps a, .cx-steps [aria-current] { width: 100%; justify-content: center; padding: 0 var(--space-2); font-size: 13px; }
+
+/* Trang chủ: điện thoại bỏ khối "Tiền xăng mỗi tháng của bạn" (chủ web 24/12), giá xăng lên đầu */
+.hm-quick { display: none; }
+.hm-fuel { border-top: 0; padding-top: 0; }
