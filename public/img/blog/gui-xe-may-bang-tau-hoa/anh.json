@@ -1,0 +1,142 @@
+{
+  "hash": "03b3b7b3c67f",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:vietnam railway station train:1:",
+      "nguon": "pexels",
+      "query": "vietnam railway station train",
+      "chon": 1,
+      "chosen": "pexels:31196463",
+      "ungVien": [
+        "pexels:31196463",
+        "pexels:3193322",
+        "pexels:32884610",
+        "pexels:36315215",
+        "pexels:31196460",
+        "pexels:24604382",
+        "pexels:38951801",
+        "pexels:16112869",
+        "pixabay:2720760",
+        "pixabay:2720759",
+        "pixabay:619082",
+        "pixabay:1853976"
+      ],
+      "moTa": "A red train parked at a Vietnamese urban station under a covered platform. Industrial and urban feel.",
+      "credit": "Ảnh: 🇻🇳🇻🇳 Việt Anh Nguyễn 🇻🇳🇻🇳 · Pexels",
+      "artist": "🇻🇳🇻🇳 Việt Anh Nguyễn 🇻🇳🇻🇳",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/red-vietnamese-train-at-urban-station-platform-31196463/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:vietnam train platform passengers luggage:1:",
+      "nguon": "pexels",
+      "query": "vietnam train platform passengers luggage",
+      "chon": 1,
+      "chosen": "pexels:41001376",
+      "ungVien": [
+        "pexels:41001376",
+        "pexels:37164527",
+        "pexels:4901963",
+        "pexels:16112869",
+        "pexels:1170187",
+        "pexels:12068745",
+        "pexels:8973669",
+        "pexels:31804744",
+        "pixabay:3384786",
+        "pixabay:4971800",
+        "pixabay:5237269",
+        "pixabay:3169964"
+      ],
+      "moTa": "People waiting at a train station platform with a passing green train.",
+      "credit": "Ảnh: Saad Bin  Hasan · Pexels",
+      "artist": "Saad Bin  Hasan",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/busy-train-station-scene-with-passengers-41001376/"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:vietnam motorbike luggage highway travel:1:",
+      "nguon": "pexels",
+      "query": "vietnam motorbike luggage highway travel",
+      "chon": 1,
+      "chosen": "pexels:37981415",
+      "ungVien": [
+        "pexels:37981415",
+        "pexels:20256226",
+        "pexels:18038726",
+        "pexels:38336909",
+        "pexels:1190869",
+        "pexels:27054236",
+        "pexels:4858445",
+        "pexels:9153151",
+        "pixabay:3373277",
+        "pixabay:3373278",
+        "pixabay:5843476",
+        "pixabay:8104131"
+      ],
+      "moTa": "Motorcycle ready for adventure on the Hà Giang Loop in Vietnam.",
+      "credit": "Ảnh: Duong Nguyen · Pexels",
+      "artist": "Duong Nguyen",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/motorcycle-adventure-on-ha-giang-loop-37981415/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:vietnam mechanic motorbike check:1:",
+      "nguon": "pexels",
+      "query": "vietnam mechanic motorbike check",
+      "chon": 1,
+      "chosen": "pexels:12741656",
+      "ungVien": [
+        "pexels:12741656",
+        "pexels:12741644",
+        "pexels:5184911",
+        "pexels:41067372",
+        "pexels:5803328",
+        "pexels:1878211",
+        "pexels:5803332",
+        "pexels:3855335",
+        "pixabay:407186",
+        "pixabay:5843476",
+        "pixabay:7379683",
+        "pixabay:8104131"
+      ],
+      "moTa": "Mechanic performing maintenance on a scooter in an indoor repair shop setting.",
+      "credit": "Ảnh: Quang Nguyen Vinh · Pexels",
+      "artist": "Quang Nguyen Vinh",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/a-mechanic-checking-the-gray-motorcycle-12741656/"
+    }
+  ]
+}
