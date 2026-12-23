@@ -12,9 +12,9 @@ anh:
     alt: "Dãy xe máy điện VinFast nhiều màu, có mẫu cho thuê pin"
   - pexels: "33267442"
     alt: "Xe máy điện VinFast bày bán ngoài trời, treo thẻ ưu đãi"
-  - ai: "an electric scooter parked in the tiled front yard of a Vietnamese tube house, a black charging cable running from under the seat to a wall socket, side view, potted plants, soft morning light, no signboards, no text anywhere, no people"
-    seed: 1
-    alt: "Xe máy điện cắm sạc trong sân nhà"
+  - ai: "close-up of a black power adapter brick on a tiled floor, its cable plugged into a white wall socket, the other end of the cable plugged into the side of a small electric moped, only the rear wheel of the moped visible, inside a Vietnamese home, daylight, no text anywhere, no people"
+    seed: 2
+    alt: "Bộ sạc xe máy điện cắm vào ổ điện trong nhà"
   - pexels: "33470146"
     alt: "Người chạy xe máy chở nhiều thùng hàng trên phố TP.HCM"
 summary: "Cùng một chiếc xe, chọn thuê pin thì giá trên bảng thấp hơn hẳn, nên nhiều người gật đầu ngay tại quầy. Nhưng thuê pin VinFast bao nhiêu tiền mỗi tháng, và đi tới năm thứ mấy thì phần rẻ ban đầu biến mất? Xem bảng tính theo từng mẫu xe và những dòng nên đọc trong hợp đồng trước khi đặt bút."
@@ -66,7 +66,7 @@ Các mẫu khác trong bảng giá tháng 12/2026, như Evo Grand hay Feliz 2025
 
 **Có, nhưng chỉ với người đổi pin đều.** Xe đang thuê pin được miễn phí đổi {{sl.pin-doi-mien-phi}} mỗi tháng đến hết 30/06/2028, theo trang tủ đổi pin của VinFast. Vượt số lượt đó thì trả {{sl.pin-doi-phi}} cho mỗi pin.
 
-![Xe máy điện cắm sạc trong sân nhà](anh-3)
+![Bộ sạc xe máy điện cắm vào ổ điện trong nhà](anh-3)
 
 Mỗi viên pin 1,5 kWh, nên dùng hết lượt miễn phí là được khoảng 30 kWh điện một tháng. Nếu sạc lượng điện đó ở nhà, gia đình đang dùng điện bậc 3 trả gần 100 nghìn đồng, tính theo biểu giá điện sinh hoạt từ 01/11/2026 và thuế VAT 10%.
 
