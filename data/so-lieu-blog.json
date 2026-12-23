@@ -3168,6 +3168,266 @@
           "quote": "niêm yết từ 17.957.455 đồng, giá đại lý 18.000.000-21.000.000 đồng"
         }
       ]
+    },
+    {
+      "key": "tau-nt-km",
+      "value": 411,
+      "unit": "km",
+      "note": "Cự ly đường sắt Sài Gòn – Nha Trang trong bảng cước gửi xe máy (GHN)",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://ghn.vn/blogs/thong-tin-giao-hang/gui-xe-may-bang-tau-hoa",
+          "quote": "Nha Trang | 411 | 203.000 đồng | 423.000 đồng | 484.000 đồng"
+        }
+      ]
+    },
+    {
+      "key": "tau-nt-dien",
+      "value": 203000,
+      "unit": "đ",
+      "note": "Cước tham khảo gửi xe máy điện bằng tàu hỏa Sài Gòn – Nha Trang (GHN, cập nhật 22/12/2026)",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://ghn.vn/blogs/thong-tin-giao-hang/gui-xe-may-bang-tau-hoa",
+          "quote": "Nha Trang | 411 | 203.000 đồng | 423.000 đồng | 484.000 đồng"
+        }
+      ]
+    },
+    {
+      "key": "tau-nt-duoi125",
+      "value": 423000,
+      "unit": "đ",
+      "note": "Cước tham khảo gửi xe máy dưới 125 cc bằng tàu hỏa Sài Gòn – Nha Trang (GHN, cập nhật 22/12/2026)",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://ghn.vn/blogs/thong-tin-giao-hang/gui-xe-may-bang-tau-hoa",
+          "quote": "Nha Trang | 411 | 203.000 đồng | 423.000 đồng | 484.000 đồng"
+        }
+      ]
+    },
+    {
+      "key": "tau-nt-tu125",
+      "value": 484000,
+      "unit": "đ",
+      "note": "Cước tham khảo gửi xe máy 125 đến dưới 150 cc bằng tàu hỏa Sài Gòn – Nha Trang (GHN, cập nhật 22/12/2026)",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://ghn.vn/blogs/thong-tin-giao-hang/gui-xe-may-bang-tau-hoa",
+          "quote": "Nha Trang | 411 | 203.000 đồng | 423.000 đồng | 484.000 đồng"
+        }
+      ]
+    },
+    {
+      "key": "tau-qn-km",
+      "value": 798,
+      "unit": "km",
+      "note": "Cự ly đường sắt Sài Gòn – Quảng Ngãi trong bảng cước gửi xe máy (GHN)",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://ghn.vn/blogs/thong-tin-giao-hang/gui-xe-may-bang-tau-hoa",
+          "quote": "Quảng Ngãi | 798 | 395.000 đồng | 576.000 đồng | 658.000 đồng"
+        }
+      ]
+    },
+    {
+      "key": "tau-qn-dien",
+      "value": 395000,
+      "unit": "đ",
+      "note": "Cước tham khảo gửi xe máy điện bằng tàu hỏa Sài Gòn – Quảng Ngãi (GHN, cập nhật 22/12/2026)",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://ghn.vn/blogs/thong-tin-giao-hang/gui-xe-may-bang-tau-hoa",
+          "quote": "Quảng Ngãi | 798 | 395.000 đồng | 576.000 đồng | 658.000 đồng"
+        }
+      ]
+    },
+    {
+      "key": "tau-qn-duoi125",
+      "value": 576000,
+      "unit": "đ",
+      "note": "Cước tham khảo gửi xe máy dưới 125 cc bằng tàu hỏa Sài Gòn – Quảng Ngãi (GHN, cập nhật 22/12/2026)",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://ghn.vn/blogs/thong-tin-giao-hang/gui-xe-may-bang-tau-hoa",
+          "quote": "Quảng Ngãi | 798 | 395.000 đồng | 576.000 đồng | 658.000 đồng"
+        }
+      ]
+    },
+    {
+      "key": "tau-qn-tu125",
+      "value": 658000,
+      "unit": "đ",
+      "note": "Cước tham khảo gửi xe máy 125 đến dưới 150 cc bằng tàu hỏa Sài Gòn – Quảng Ngãi (GHN, cập nhật 22/12/2026)",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://ghn.vn/blogs/thong-tin-giao-hang/gui-xe-may-bang-tau-hoa",
+          "quote": "Quảng Ngãi | 798 | 395.000 đồng | 576.000 đồng | 658.000 đồng"
+        }
+      ]
+    },
+    {
+      "key": "tau-vinh-km",
+      "value": 1407,
+      "unit": "km",
+      "note": "Cự ly đường sắt Sài Gòn – Vinh trong bảng cước gửi xe máy (GHN)",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://ghn.vn/blogs/thong-tin-giao-hang/gui-xe-may-bang-tau-hoa",
+          "quote": "Vinh | 1407 | 696.000 đồng | 817.000 đồng | 931.000 đồng"
+        }
+      ]
+    },
+    {
+      "key": "tau-vinh-dien",
+      "value": 696000,
+      "unit": "đ",
+      "note": "Cước tham khảo gửi xe máy điện bằng tàu hỏa Sài Gòn – Vinh (GHN, cập nhật 22/12/2026)",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://ghn.vn/blogs/thong-tin-giao-hang/gui-xe-may-bang-tau-hoa",
+          "quote": "Vinh | 1407 | 696.000 đồng | 817.000 đồng | 931.000 đồng"
+        }
+      ]
+    },
+    {
+      "key": "tau-vinh-duoi125",
+      "value": 817000,
+      "unit": "đ",
+      "note": "Cước tham khảo gửi xe máy dưới 125 cc bằng tàu hỏa Sài Gòn – Vinh (GHN, cập nhật 22/12/2026)",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://ghn.vn/blogs/thong-tin-giao-hang/gui-xe-may-bang-tau-hoa",
+          "quote": "Vinh | 1407 | 696.000 đồng | 817.000 đồng | 931.000 đồng"
+        }
+      ]
+    },
+    {
+      "key": "tau-vinh-tu125",
+      "value": 931000,
+      "unit": "đ",
+      "note": "Cước tham khảo gửi xe máy 125 đến dưới 150 cc bằng tàu hỏa Sài Gòn – Vinh (GHN, cập nhật 22/12/2026)",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://ghn.vn/blogs/thong-tin-giao-hang/gui-xe-may-bang-tau-hoa",
+          "quote": "Vinh | 1407 | 696.000 đồng | 817.000 đồng | 931.000 đồng"
+        }
+      ]
+    },
+    {
+      "key": "tau-hn-km",
+      "value": 1726,
+      "unit": "km",
+      "note": "Cự ly đường sắt Sài Gòn – Hà Nội trong bảng cước gửi xe máy (GHN)",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://ghn.vn/blogs/thong-tin-giao-hang/gui-xe-may-bang-tau-hoa",
+          "quote": "Hà Nội | 1726 | 854.000 đồng | 943.000 đồng | 1.075.000 đồng"
+        }
+      ]
+    },
+    {
+      "key": "tau-hn-dien",
+      "value": 854000,
+      "unit": "đ",
+      "note": "Cước tham khảo gửi xe máy điện bằng tàu hỏa Sài Gòn – Hà Nội (GHN, cập nhật 22/12/2026)",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://ghn.vn/blogs/thong-tin-giao-hang/gui-xe-may-bang-tau-hoa",
+          "quote": "Hà Nội | 1726 | 854.000 đồng | 943.000 đồng | 1.075.000 đồng"
+        }
+      ]
+    },
+    {
+      "key": "tau-hn-duoi125",
+      "value": 943000,
+      "unit": "đ",
+      "note": "Cước tham khảo gửi xe máy dưới 125 cc bằng tàu hỏa Sài Gòn – Hà Nội (GHN, cập nhật 22/12/2026)",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://ghn.vn/blogs/thong-tin-giao-hang/gui-xe-may-bang-tau-hoa",
+          "quote": "Hà Nội | 1726 | 854.000 đồng | 943.000 đồng | 1.075.000 đồng"
+        }
+      ]
+    },
+    {
+      "key": "tau-hn-tu125",
+      "value": 1075000,
+      "unit": "đ",
+      "note": "Cước tham khảo gửi xe máy 125 đến dưới 150 cc bằng tàu hỏa Sài Gòn – Hà Nội (GHN, cập nhật 22/12/2026)",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://ghn.vn/blogs/thong-tin-giao-hang/gui-xe-may-bang-tau-hoa",
+          "quote": "Hà Nội | 1726 | 854.000 đồng | 943.000 đồng | 1.075.000 đồng"
+        }
+      ]
+    },
+    {
+      "key": "tau-goi-xe-tu",
+      "value": 100000,
+      "unit": "đ",
+      "note": "Phí đóng gói xe máy tại ga, mức thấp",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://ghn.vn/blogs/thong-tin-giao-hang/gui-xe-may-bang-tau-hoa",
+          "quote": "Nếu muốn gói xe tại chỗ, shop cần trả thêm 100.000 - 150.000 đồng cho mỗi chiếc."
+        }
+      ]
+    },
+    {
+      "key": "tau-goi-xe-den",
+      "value": 150000,
+      "unit": "đ",
+      "note": "Phí đóng gói xe máy tại ga, mức cao",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://ghn.vn/blogs/thong-tin-giao-hang/gui-xe-may-bang-tau-hoa",
+          "quote": "Nếu muốn gói xe tại chỗ, shop cần trả thêm 100.000 - 150.000 đồng cho mỗi chiếc."
+        }
+      ]
+    },
+    {
+      "key": "gui-xe-tet-them-tu",
+      "value": 150000,
+      "unit": "đ",
+      "note": "Mức cước gửi xe máy tăng thêm dịp Tết, thấp nhất (Kim Tín 365, 14/09/2026)",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://kimtin365.vn/dich-vu-gui-xe-may-bac-nam-tet-2027-bang-gia/",
+          "quote": "Cước phí dịp Tết thường đắt hơn ngày thường từ 150.000 đến 300.000 đồng/xe tùy loại xe số hay xe ga."
+        }
+      ]
+    },
+    {
+      "key": "gui-xe-tet-them-den",
+      "value": 300000,
+      "unit": "đ",
+      "note": "Mức cước gửi xe máy tăng thêm dịp Tết, cao nhất (Kim Tín 365, 14/09/2026)",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://kimtin365.vn/dich-vu-gui-xe-may-bac-nam-tet-2027-bang-gia/",
+          "quote": "Cước phí dịp Tết thường đắt hơn ngày thường từ 150.000 đến 300.000 đồng/xe tùy loại xe số hay xe ga."
+        }
+      ]
     }
   ]
 }
