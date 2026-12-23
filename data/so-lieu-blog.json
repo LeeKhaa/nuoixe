@@ -3662,6 +3662,318 @@
           "quote": "Dây curoa zin Honda AB 125 4Val (2022 - 2025): 410.000 đ"
         }
       ]
+    },
+    {
+      "key": "pin-thue-1",
+      "value": 175000,
+      "unit": "đ",
+      "note": "Phí thuê 1 pin xe máy điện VinFast dòng MAX mỗi tháng, gồm VAT, từ 3/2026 (VinFast)",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://vinfastauto.com/vn_vi/dich-vu-pin-xe-may-dien",
+          "quote": "175.000 VNĐ/tháng"
+        }
+      ]
+    },
+    {
+      "key": "pin-thue-2",
+      "value": 300000,
+      "unit": "đ",
+      "note": "Phí thuê 2 pin xe máy điện VinFast dòng MAX mỗi tháng, gồm VAT, từ 3/2026 (VinFast)",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://vinfastauto.com/vn_vi/dich-vu-pin-xe-may-dien",
+          "quote": "300.000 VNĐ/tháng"
+        }
+      ]
+    },
+    {
+      "key": "pin-doi-phi",
+      "value": 9000,
+      "unit": "đ",
+      "note": "Phí đổi 1 pin một lượt tại tủ đổi pin VinFast, gồm VAT (VinFast)",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://vinfastauto.com/vn_vi/tu-doi-pin-xe-may-dien",
+          "quote": "9.000 VND/pin/lượt"
+        }
+      ]
+    },
+    {
+      "key": "pin-doi-mien-phi",
+      "value": 20,
+      "unit": "lần",
+      "note": "Số lần đổi pin miễn phí mỗi tháng cho mỗi xe, đến 30/06/2028 (VinFast)",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://vinfastauto.com/vn_vi/tu-doi-pin-xe-may-dien",
+          "quote": "Miễn phí đổi pin 20 lần/tháng/VIN xe"
+        }
+      ]
+    },
+    {
+      "key": "pin-doi-km",
+      "value": 800,
+      "unit": "km",
+      "note": "Quãng đường tối thiểu mỗi tháng tương đương 20 lần đổi pin, Tuổi Trẻ 09/02/2026",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://tuoitre.vn/vinfast-mien-phi-sac-pin-o-to-den-dau-nam-2029-xe-may-dien-mien-phi-doi-pin-den-giua-nam-2028-20260209080709921.htm",
+          "quote": "miễn phí đổi pin 20 lần mỗi tháng, tương đương quãng đường tối thiểu khoảng 800km/tháng"
+        }
+      ]
+    },
+    {
+      "key": "pin-evo-km-1",
+      "value": 85,
+      "unit": "km",
+      "note": "Quãng đường VinFast Evo với 1 pin ở điều kiện tiêu chuẩn, Báo Hà Tĩnh 27/02/2026",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://baohatinh.vn/tv/vinfast-evo-phien-ban-doi-pin-gia-tu-1999-trieu-dong-va-hanh-trinh-165-km-31903.html",
+          "quote": "khoảng 85 km"
+        }
+      ]
+    },
+    {
+      "key": "pin-evo-km-2",
+      "value": 165,
+      "unit": "km",
+      "note": "Quãng đường VinFast Evo với 2 pin ở điều kiện tiêu chuẩn, Báo Hà Tĩnh 27/02/2026",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://baohatinh.vn/tv/vinfast-evo-phien-ban-doi-pin-gia-tu-1999-trieu-dong-va-hanh-trinh-165-km-31903.html",
+          "quote": "hành trình 165 km"
+        }
+      ]
+    },
+    {
+      "key": "pin-coc-1",
+      "value": 500000,
+      "unit": "đ",
+      "note": "Tiền cọc thuê 1 pin dòng MAX theo đại lý (cập nhật 03/10/2026), VinFast không ghi trên trang",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://xemaydienvinfasttphcm.com/thue-pin-xe-may-dien-vinfast-gia-bao-nhieu/",
+          "quote": "175.000đ mỗi tháng, khoảng 6.000đ mỗi ngày, tiền cọc 500.000đ"
+        }
+      ]
+    },
+    {
+      "key": "pin-goi-cu-tu",
+      "value": 150000,
+      "unit": "đ",
+      "note": "Gói thuê pin LFP đời cũ thấp nhất, xe đặt cọc từ 26/11/2024 (VinFast)",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://vinfastauto.com/vn_vi/thue-pin-xe-may-dien",
+          "quote": "Gói 1: Phí Dịch Vụ 150.000 VND/tháng cho quãng đường nhỏ hơn hoặc bằng 500km."
+        }
+      ]
+    },
+    {
+      "key": "pin-goi-cu-den",
+      "value": 990000,
+      "unit": "đ",
+      "note": "Gói thuê pin LFP đời cũ cao nhất, không giới hạn km (VinFast)",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://vinfastauto.com/vn_vi/thue-pin-xe-may-dien",
+          "quote": "Gói 4: Phí Dịch Vụ cố định: 990.000 VND/tháng không giới hạn số km."
+        }
+      ]
+    },
+    {
+      "key": "pin-flazz-max-kem",
+      "value": 15.3,
+      "unit": "triệu đồng",
+      "note": "Giá VinFast Flazz Max mua kèm pin, từ 02/12/2026, Auto5 03/12/2026",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://auto5.vn/344-loat-xe-may-dien-vinfast-cap-nhat-gia-ban-tu-thang-12-2026-khach-viet-co-them-lua-chon-duoi-15-trieu-dong-d184151.html",
+          "quote": "Flazz Max | 15,3 | 10,5"
+        }
+      ]
+    },
+    {
+      "key": "pin-flazz-max-thue",
+      "value": 10.5,
+      "unit": "triệu đồng",
+      "note": "Giá VinFast Flazz Max khi thuê pin (chưa gồm phí thuê), từ 02/12/2026, Auto5 03/12/2026",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://auto5.vn/344-loat-xe-may-dien-vinfast-cap-nhat-gia-ban-tu-thang-12-2026-khach-viet-co-them-lua-chon-duoi-15-trieu-dong-d184151.html",
+          "quote": "Flazz Max | 15,3 | 10,5"
+        }
+      ]
+    },
+    {
+      "key": "pin-evo-lite-kem",
+      "value": 17.8,
+      "unit": "triệu đồng",
+      "note": "Giá VinFast Evo Lite mua kèm pin, từ 02/12/2026, Auto5 03/12/2026",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://auto5.vn/344-loat-xe-may-dien-vinfast-cap-nhat-gia-ban-tu-thang-12-2026-khach-viet-co-them-lua-chon-duoi-15-trieu-dong-d184151.html",
+          "quote": "Evo Lite | 17,8 | 13,2"
+        }
+      ]
+    },
+    {
+      "key": "pin-evo-lite-thue",
+      "value": 13.2,
+      "unit": "triệu đồng",
+      "note": "Giá VinFast Evo Lite khi thuê pin (chưa gồm phí thuê), từ 02/12/2026, Auto5 03/12/2026",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://auto5.vn/344-loat-xe-may-dien-vinfast-cap-nhat-gia-ban-tu-thang-12-2026-khach-viet-co-them-lua-chon-duoi-15-trieu-dong-d184151.html",
+          "quote": "Evo Lite | 17,8 | 13,2"
+        }
+      ]
+    },
+    {
+      "key": "pin-evo-kem",
+      "value": 21.1,
+      "unit": "triệu đồng",
+      "note": "Giá VinFast Evo mua kèm pin, từ 02/12/2026, Auto5 03/12/2026",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://auto5.vn/344-loat-xe-may-dien-vinfast-cap-nhat-gia-ban-tu-thang-12-2026-khach-viet-co-them-lua-chon-duoi-15-trieu-dong-d184151.html",
+          "quote": "Evo | 21,1 | 15,8"
+        }
+      ]
+    },
+    {
+      "key": "pin-evo-thue",
+      "value": 15.8,
+      "unit": "triệu đồng",
+      "note": "Giá VinFast Evo khi thuê pin (chưa gồm phí thuê), từ 02/12/2026, Auto5 03/12/2026",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://auto5.vn/344-loat-xe-may-dien-vinfast-cap-nhat-gia-ban-tu-thang-12-2026-khach-viet-co-them-lua-chon-duoi-15-trieu-dong-d184151.html",
+          "quote": "Evo | 21,1 | 15,8"
+        }
+      ]
+    },
+    {
+      "key": "pin-feliz2-kem",
+      "value": 24.7,
+      "unit": "triệu đồng",
+      "note": "Giá VinFast Feliz II mua kèm pin, từ 02/12/2026, Auto5 03/12/2026",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://auto5.vn/344-loat-xe-may-dien-vinfast-cap-nhat-gia-ban-tu-thang-12-2026-khach-viet-co-them-lua-chon-duoi-15-trieu-dong-d184151.html",
+          "quote": "Feliz II | 24,7 | 19"
+        }
+      ]
+    },
+    {
+      "key": "pin-feliz2-thue",
+      "value": 19,
+      "unit": "triệu đồng",
+      "note": "Giá VinFast Feliz II khi thuê pin (chưa gồm phí thuê), từ 02/12/2026, Auto5 03/12/2026",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://auto5.vn/344-loat-xe-may-dien-vinfast-cap-nhat-gia-ban-tu-thang-12-2026-khach-viet-co-them-lua-chon-duoi-15-trieu-dong-d184151.html",
+          "quote": "Feliz II | 24,7 | 19"
+        }
+      ]
+    },
+    {
+      "key": "pin-kyo-kem",
+      "value": 30.3,
+      "unit": "triệu đồng",
+      "note": "Giá VinFast Kyo mua kèm pin, từ 02/12/2026, Auto5 03/12/2026",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://auto5.vn/344-loat-xe-may-dien-vinfast-cap-nhat-gia-ban-tu-thang-12-2026-khach-viet-co-them-lua-chon-duoi-15-trieu-dong-d184151.html",
+          "quote": "Kyo | 30,3 | 25"
+        }
+      ]
+    },
+    {
+      "key": "pin-kyo-thue",
+      "value": 25,
+      "unit": "triệu đồng",
+      "note": "Giá VinFast Kyo khi thuê pin (chưa gồm phí thuê), từ 02/12/2026, Auto5 03/12/2026",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://auto5.vn/344-loat-xe-may-dien-vinfast-cap-nhat-gia-ban-tu-thang-12-2026-khach-viet-co-them-lua-chon-duoi-15-trieu-dong-d184151.html",
+          "quote": "Kyo | 30,3 | 25"
+        }
+      ]
+    },
+    {
+      "key": "pin-viper-kem",
+      "value": 34.6,
+      "unit": "triệu đồng",
+      "note": "Giá VinFast Viper mua kèm pin, từ 02/12/2026, Auto5 03/12/2026",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://auto5.vn/344-loat-xe-may-dien-vinfast-cap-nhat-gia-ban-tu-thang-12-2026-khach-viet-co-them-lua-chon-duoi-15-trieu-dong-d184151.html",
+          "quote": "Viper | 34,6 | 29"
+        }
+      ]
+    },
+    {
+      "key": "pin-viper-thue",
+      "value": 29,
+      "unit": "triệu đồng",
+      "note": "Giá VinFast Viper khi thuê pin (chưa gồm phí thuê), từ 02/12/2026, Auto5 03/12/2026",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://auto5.vn/344-loat-xe-may-dien-vinfast-cap-nhat-gia-ban-tu-thang-12-2026-khach-viet-co-them-lua-chon-duoi-15-trieu-dong-d184151.html",
+          "quote": "Viper | 34,6 | 29"
+        }
+      ]
+    },
+    {
+      "key": "pin-kinet-kem",
+      "value": 43.9,
+      "unit": "triệu đồng",
+      "note": "Giá VinFast Kinet (2 pin) mua kèm pin, từ 02/12/2026, Auto5 03/12/2026",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://auto5.vn/344-loat-xe-may-dien-vinfast-cap-nhat-gia-ban-tu-thang-12-2026-khach-viet-co-them-lua-chon-duoi-15-trieu-dong-d184151.html",
+          "quote": "Kinet (2 pin) | 43,9 | 34"
+        }
+      ]
+    },
+    {
+      "key": "pin-kinet-thue",
+      "value": 34,
+      "unit": "triệu đồng",
+      "note": "Giá VinFast Kinet (2 pin) khi thuê pin (chưa gồm phí thuê), từ 02/12/2026, Auto5 03/12/2026",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://auto5.vn/344-loat-xe-may-dien-vinfast-cap-nhat-gia-ban-tu-thang-12-2026-khach-viet-co-them-lua-chon-duoi-15-trieu-dong-d184151.html",
+          "quote": "Kinet (2 pin) | 43,9 | 34"
+        }
+      ]
     }
   ]
 }
