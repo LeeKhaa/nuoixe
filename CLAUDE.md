@@ -124,6 +124,9 @@ npx wrangler deploy --dry-run         # kiểm cấu hình Worker
   lượt dùng công cụ + link 404, Search Console, trạng thái bản dựng và việc tự động; Việc cần xử lý (gom lỗi ở Tổng quan),
   sửa nhanh giá (#/so-lieu?sua=xang|<mã xe>), Kiểm bài cũ (> 6 tháng, số tiền gõ tay, link hỏng), Nhật ký (commit theo nguồn:
   trang quản trị, bot Zalo, AI, việc tự động, Claude), Sổ tay vận hành (#/so-tay: tự chạy web không cần Claude).
+  Nội dung (#/noi-dung, `worker/admin-noidung.js`): thêm/sửa xe (data/xe.json, bắt buộc link nguồn), sửa 4 trang trụ cột
+  (content/cum, kiểm ô số theo `hubNumbers` trong meta.json), mốc quy định (sửa tay = đã duyệt), thêm/sửa/xoá dòng mức phạt
+  (chỉ viết lại khối items, mỗi dòng một lỗi).
 - Bot Zalo (Zalo Bot Platform, `worker/zalo.js`): POST /api/zalo (header X-Bot-Api-Secret-Token), chỉ nghe ZALO_ADMIN_ID;
   secret Cloudflare: ZALO_BOT_TOKEN, ZALO_WEBHOOK_SECRET, ZALO_ADMIN_ID; nối webhook: mở /api/admin/zalo/ket-noi.
   Lệnh xem/quản lý + tin tự báo (giá xăng đổi, cào lỗi, bản dựng lỗi, web sập, bài hẹn giờ, mốc mới, tóm tắt 8:00) ở

@@ -9,6 +9,7 @@ export const NAV: { key: string; href: string; label: string; icon: ReactNode }[
   { key: 'usage', href: '#/luot-dung', label: 'Lượt dùng', icon: <I d="M3 12h4l3 8 4-16 3 8h4" /> },
   { key: 'plan', href: '#/ke-hoach', label: 'Kế hoạch bài', icon: <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11" /><path d="M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2" /></svg> },
   { key: 'data', href: '#/so-lieu', label: 'Số liệu', icon: <I d="M4 20V10M10 20V4M16 20v-7M22 20H2" /> },
+  { key: 'content', href: '#/noi-dung', label: 'Nội dung', icon: <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 10h16M4 15h10M4 20h7" /></svg> },
   { key: 'audit', href: '#/kiem-bai', label: 'Kiểm bài cũ', icon: <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v6" /><path d="M6 3v18h6" /><circle cx="17" cy="17" r="3" /><path d="M20 20l2 2" /></svg> },
   { key: 'log', href: '#/nhat-ky', label: 'Nhật ký', icon: <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg> },
   { key: 'chat', href: '#/tro-ly', label: 'Trợ lý', icon: <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z" /><path d="M8 10h8M8 13h5" /></svg> },

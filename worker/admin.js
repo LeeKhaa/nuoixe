@@ -22,6 +22,7 @@ import {
 } from './admin-core.js';
 import { logRoute } from './admin-log.js';
 import { botRoute } from './bot-viec.js';
+import { noiDungRoute } from './admin-noidung.js';
 import { dataRoute } from './admin-data.js';
 import { seoRoute } from './admin-seo.js';
 import { luotRoute } from './admin-luot.js';
@@ -617,6 +618,8 @@ async function adminRoute(request, env, url, auth) {
     if (route === 'restore' && request.method === 'POST') return await restorePost(env, await request.json());
     if (route === 'image' && request.method === 'POST') return await addImage(env, await request.json());
     if (route === 'image/remove' && request.method === 'POST') return await removeImage(env, await request.json());
+    const nd = await noiDungRoute(route, request, env);
+    if (nd) return nd;
     const log = await logRoute(route, request, env, url);
     if (log) return log;
     const data = await dataRoute(route, request, env, url);

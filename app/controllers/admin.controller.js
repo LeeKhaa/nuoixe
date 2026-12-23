@@ -8,6 +8,7 @@ import { POST_LIMITS } from '../models/blog.rules.js';
 import { soLieu } from './blog.controller.js';
 import * as cum from '../models/cum.model.js';
 import { numbers as allNumbers } from '../models/blog.numbers.js';
+import { hubNumbers } from './cum.controller.js';
 
 export const page = () => ({ view: 'admin/index', data: { site, pageTitle: `Quản trị · ${site.name}` } });
 
@@ -42,6 +43,7 @@ export function meta(paths) {
   return {
     builtAt: new Date().toISOString(),
     numbers,
+    hubNumbers: hubNumbers(), // ô số trang trụ cột (thêm top.*, phat.*, khithai.*): màn Nội dung kiểm trước khi lưu
     groups,
     carKeys: sl.carKeys,
     cars: xe.withPage().map((c) => ({ slug: c.slug, name: c.fullName })),

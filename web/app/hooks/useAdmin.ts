@@ -13,7 +13,7 @@ export function parseHash(hash: string): Route {
   if (a === 'duyet' && b) return { nav: 'plan', screen: 'review', arg: b, q };
   const map: Record<string, [string, string]> = {
     bai: ['posts', 'posts'], 'so-lieu': ['data', 'data'], 'tro-ly': ['chat', 'chat'], 'hieu-qua': ['seo', 'seo'], 'ke-hoach': ['plan', 'plan'],
-    'luot-dung': ['usage', 'usage'], 'kiem-bai': ['audit', 'audit'], 'nhat-ky': ['log', 'log'], 'so-tay': ['guide', 'guide'],
+    'luot-dung': ['usage', 'usage'], 'kiem-bai': ['audit', 'audit'], 'nhat-ky': ['log', 'log'], 'so-tay': ['guide', 'guide'], 'noi-dung': ['content', 'content'],
   };
   const [nav, screen] = map[a] || ['overview', 'overview'];
   return { nav, screen, q };
