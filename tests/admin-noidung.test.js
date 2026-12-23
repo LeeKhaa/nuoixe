@@ -2,6 +2,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import { hubNumbers } from '../app/controllers/cum.controller.js';
 import { mergeXe, editHub, readHub, editMoc, editPhat, writeItems, HUBS, PHAT } from '../worker/admin-noidung.js';
 
 const read = (p) => fs.readFileSync(new URL(`../${p}`, import.meta.url), 'utf8');
@@ -40,7 +41,7 @@ test('xe: sửa giữ thông số cũ, thêm xe mới cần đủ số, bắt tr
 });
 
 test('trang trụ cột: đọc rồi ghi lại không đổi nội dung, bắt ô số sai và mô tả', () => {
-  const meta = JSON.parse(read('dist/admin/meta.json'));
+  const meta = { hubNumbers: hubNumbers() };
   for (const id of HUBS) {
     const raw = read(`content/cum/${id}.md`);
     const h = readHub(raw);
