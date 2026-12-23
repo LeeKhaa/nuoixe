@@ -15,7 +15,7 @@ import * as xe from '../app/models/xe.model.js';
 
 const ROOT = new URL('../', import.meta.url);
 const CSV = new URL('content/chu-de.csv', ROOT);
-const MAX_TRIES = 3;
+const MAX_TRIES = 4;
 const today = () => new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10); // giờ Việt Nam
 
 // CSV đơn giản: dấu phẩy, ô có phẩy thì bọc "…"
@@ -88,7 +88,7 @@ faq:
     a: "…"
   (ít nhất ${LIMITS.faq} câu hỏi người dùng hay tìm trên Google)
 ---
-(thân bài ${LIMITS.words[0]}–${LIMITS.words[1]} chữ)`;
+(thân bài ${LIMITS.words[0]}–${LIMITS.words[1]} chữ, nhắm khoảng ${LIMITS.words[0] + 300} chữ: AI hay viết thiếu, dưới ${LIMITS.words[0]} chữ là bị loại)`;
 }
 
 export const SYSTEM = `Bạn là biên tập viên của Cẩm Nang Xe Việt, web tính chi phí nuôi xe máy và trả góp ở Việt Nam. Viết tiếng Việt tự nhiên, rõ ràng, như người hiểu xe nói với người mua xe bình thường.
@@ -121,7 +121,10 @@ export async function compose(topic, { nums = numbers(), existing = index(), wri
     errors = checkDraft(text + '\n', { keyword: topic.tu_khoa, existing, nums, images: false }); // AI API không chọn ảnh: người duyệt thêm anh: trước khi merge
     log(`  Lần ${i} (${provider}): ${errors.length ? `${errors.length} lỗi\n    - ${errors.join('\n    - ')}` : 'đạt'}`);
     if (!errors.length) return { md: text + '\n', provider };
-    messages.push({ role: 'assistant', content: out.text }, { role: 'user', content: `Bài chưa đạt, sửa các lỗi sau rồi trả lại TOÀN BỘ file:\n- ${errors.join('\n- ')}` });
+    // Thiếu chữ: nói rõ cần thêm bao nhiêu, AI hay chỉ thêm vài câu rồi vẫn thiếu
+    const short = errors.map((e) => e.match(/bài dài (\d+) chữ/)).find(Boolean);
+    const more = short && Number(short[1]) < LIMITS.words[0] ? `\nThân bài đang ${short[1]} chữ: viết thêm ít nhất ${LIMITS.words[0] + 200 - Number(short[1])} chữ bằng 1–2 mục ## mới (ví dụ thực tế, lưu ý, câu hỏi hay gặp), giữ nguyên phần đã đạt.` : '';
+    messages.push({ role: 'assistant', content: out.text }, { role: 'user', content: `Bài chưa đạt, sửa các lỗi sau rồi trả lại TOÀN BỘ file:\n- ${errors.join('\n- ')}${more}` });
   }
   throw new Error(`Sau ${MAX_TRIES} lần bài vẫn chưa đạt kiểm tra. Không lưu bài. Lỗi cuối:\n- ${errors.join('\n- ')}`);
 }
