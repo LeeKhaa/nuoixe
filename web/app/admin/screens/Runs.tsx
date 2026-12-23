@@ -66,7 +66,7 @@ function Log({ job }: { job: number }) {
   if (L.error) return <p className="ad-muted">{L.error.message}</p>;
   if (!L.data) return <p className="ad-muted">Đang tải nhật ký…</p>;
   return <>{L.data.cut ? <p className="ad-muted">Bỏ {L.data.cut} dòng đầu, chỉ hiện phần cuối.</p> : null}
-    <pre ref={ref} className="ad-log">{L.data.lines.map((l: string, i: number) => <span key={i} className={/##\[error\]|Error|Lỗi|lỗi:|not ok/.test(l) ? 'is-err' : /^##\[group\]/.test(l) ? 'is-group' : ''}>{l.replace(/^##\[(group|endgroup|error)\]/, '')}{'\n'}</span>)}</pre></>;
+    <pre ref={ref} className="ad-runlog">{L.data.lines.map((l: string, i: number) => <span key={i} className={/##\[error\]|Error|Lỗi|lỗi:|not ok/.test(l) ? 'is-err' : /^##\[group\]/.test(l) ? 'is-group' : ''}>{l.replace(/^##\[(group|endgroup|error)\]/, '')}{'\n'}</span>)}</pre></>;
 }
 
 // bare: nhúng trong bảng theo dõi ở Kế hoạch bài (không tiêu đề trang, không link sang danh sách)
@@ -90,18 +90,18 @@ export function Detail({ id, bare }: { id: string | number; bare?: boolean }) {
   return <>
     {bare ? <div className="ad-review__act">{buttons}</div>
       : <Head title={<><Dot x={run} /> {run.title}</>} sub={<>{run.name} · {EVENT[run.event] || run.event} · nhánh {run.branch} · <code>{run.sha}</code> · <a href={`#/viec?wf=${run.workflow}`}>← Các lần chạy</a></>}>{buttons}</Head>}
-    <div className="ad-stats">
+    <div className="ad-mini">
       <div><b>{STATE[key(run)]?.[1]}</b><span>trạng thái</span></div>
       <div><b>{ago(run.at)}</b><span>{when(run.at)}</span></div>
       <div><b>{running(run) ? '…' : secs(run.secs)}</b><span>thời gian chạy</span></div>
       <div><b>{run.attempt}</b><span>lần thử</span></div>
     </div>
-    {jobs.map((j: any) => <section key={j.id} className="ad-card ad-card--flush ad-job">
-      <button type="button" className="ad-job__head" aria-expanded={open === j.id} onClick={() => setOpen(open === j.id ? null : j.id)}>
+    {jobs.map((j: any) => <section key={j.id} className="ad-card ad-card--flush ad-rjob">
+      <button type="button" className="ad-rjob__head" aria-expanded={open === j.id} onClick={() => setOpen(open === j.id ? null : j.id)}>
         <Dot x={j} /><b>{j.name}</b><span className="ad-muted">{running(j) ? STATE[key(j)]?.[1] : secs(j.secs)}</span></button>
       <ol className="ad-steps">{j.steps.map((s: any) => <li key={s.n} className={s.conclusion === 'failure' ? 'is-fail' : ''}><Dot x={s} /><span>{s.name}</span><small className="ad-muted">{secs(s.secs)}</small></li>)}</ol>
-      {open === j.id ? <div className="ad-job__log">{j.status === 'completed' ? <Log job={j.id} /> : <p className="ad-muted">Nhật ký có khi job chạy xong. Trang tự làm mới.</p>}</div>
-        : <button type="button" className="btn btn--ghost btn--sm ad-job__more" onClick={() => setOpen(j.id)}>Xem nhật ký</button>}
+      {open === j.id ? <div className="ad-rjob__log">{j.status === 'completed' ? <Log job={j.id} /> : <p className="ad-muted">Nhật ký có khi job chạy xong. Trang tự làm mới.</p>}</div>
+        : <button type="button" className="btn btn--ghost btn--sm ad-rjob__more" onClick={() => setOpen(j.id)}>Xem nhật ký</button>}
     </section>)}
   </>;
 }

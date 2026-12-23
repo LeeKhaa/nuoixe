@@ -67,7 +67,7 @@ function BotStats() {
   const tong = kq.dat + kq.truot + kq.loi;
   const KQ: Record<string, [string, string]> = { dat: ['Đạt', 'success'], truot: ['Trượt kiểm bài', 'warning'], loi: ['Lỗi', 'danger'] };
   return <>
-    <div className="ad-stats">
+    <div className="ad-mini">
       <div><b>{tong}</b><span>lần chạy</span></div>
       <div><b>{Math.round((kq.dat / tong) * 100)}%</b><span>đạt ({kq.dat})</span></div>
       <div><b>{kq.truot}</b><span>trượt kiểm bài</span></div>
@@ -75,7 +75,7 @@ function BotStats() {
       <div><b>{tbLanThu ?? '–'}</b><span>lần thử trung bình khi đạt</span></div>
       <div><b>{kq.duyet}/{kq['tu-choi']}</b><span>duyệt / từ chối</span></div>
     </div>
-    {nhom.length ? <><h3 className="ad-sub">Lỗi kiểm bài hay gặp (lần thử cuối của bài trượt)</h3>
+    {nhom.length ? <><h3 className="ad-h3">Lỗi kiểm bài hay gặp (lần thử cuối của bài trượt)</h3>
       <ul className="ad-bars">{nhom.map(([g, n]: [string, number]) => <li key={g}><span>{g}</span><i style={{ width: `${(n / nhom[0][1]) * 100}%` }} /><b>{n}</b></li>)}</ul></> : null}
     <div className="table-wrap"><table className="table ad-table"><thead><tr><th>#</th><th>Việc</th><th>Kết quả</th><th>Lỗi lần thử cuối</th></tr></thead>
       <tbody>{list.map((x: any) => <tr key={x.so}><td>{x.so}</td><td><b>{x.key}</b><br /><small className="ad-muted">{x.loai === 'sua' ? 'Sửa bài cũ' : 'Bài mới'} · {ago(x.at)}{x.provider ? ` · ${x.provider}` : ''}{x.tries ? ` · ${x.tries} lần thử` : ''}</small></td>
@@ -113,7 +113,7 @@ function TrackDialog({ so, onClose, onChange }: { so: number; onClose: () => voi
       {b.state === 'tu-choi' ? <p className="ad-muted">Bạn đã từ chối bản nháp này. Có thể bấm Giao bot lại.</p> : null}
       {b.state === 'duyet' ? <p><a className="btn btn--primary btn--sm" href={`#/duyet/${so}`}>Xem bài nháp và duyệt →</a></p> : null}
       {b.state === 'xong' ? <p><a href={`/blog/${b.slug}`} target="_blank" rel="noopener">Xem bài trên web ↗</a></p> : null}
-      {L.data.runId ? <div className="ad-track__run"><h3 className="ad-sub">Lần chạy trên GitHub</h3><RunDetail id={L.data.runId} bare /></div> : null}
+      {L.data.runId ? <div className="ad-track__run"><h3 className="ad-h3">Lần chạy trên GitHub</h3><RunDetail id={L.data.runId} bare /></div> : null}
     </div>}
   </Dialog>;
 }
