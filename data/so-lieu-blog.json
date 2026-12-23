@@ -3428,6 +3428,240 @@
           "quote": "Cước phí dịp Tết thường đắt hơn ngày thường từ 150.000 đến 300.000 đồng/xe tùy loại xe số hay xe ga."
         }
       ]
+    },
+    {
+      "key": "curoa-kiem",
+      "value": 8000,
+      "unit": "km",
+      "note": "Mốc kiểm tra, bảo trì dây curoa xe tay ga (Yamaha Motor Việt Nam)",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://yamaha-motor.com.vn/dich-vu/cach-bao-duong-xe-may-xe-tay-ga-yamaha/",
+          "quote": "Theo khuyến nghị của nhà sản xuất, dây curoa phải được bảo trì mỗi 8.000 km và thay thế sau 20.000 km."
+        }
+      ]
+    },
+    {
+      "key": "curoa-yamaha-thay",
+      "value": 20000,
+      "unit": "km",
+      "note": "Mốc thay dây curoa trong bài bảo dưỡng xe tay ga của Yamaha Motor Việt Nam",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://yamaha-motor.com.vn/dich-vu/cach-bao-duong-xe-may-xe-tay-ga-yamaha/",
+          "quote": "Theo khuyến nghị của nhà sản xuất, dây curoa phải được bảo trì mỗi 8.000 km và thay thế sau 20.000 km."
+        }
+      ]
+    },
+    {
+      "key": "curoa-yamaha-2021-tu",
+      "value": 9000,
+      "unit": "km",
+      "note": "Mốc thay dây curoa thấp nhất, bài Yamaha Motor Việt Nam 11/10/2021",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://yamaha-motor.com.vn/tin-tuc/day-curoa-xe-may/",
+          "quote": "Các chuyên gia khuyến cáo người dùng nên thay dây curoa khi xe chạy được 9.000 – 15.000 km."
+        }
+      ]
+    },
+    {
+      "key": "curoa-yamaha-2021-den",
+      "value": 15000,
+      "unit": "km",
+      "note": "Mốc thay dây curoa cao nhất, bài Yamaha Motor Việt Nam 11/10/2021",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://yamaha-motor.com.vn/tin-tuc/day-curoa-xe-may/",
+          "quote": "Các chuyên gia khuyến cáo người dùng nên thay dây curoa khi xe chạy được 9.000 – 15.000 km."
+        }
+      ]
+    },
+    {
+      "key": "curoa-yamaha-bo",
+      "value": 25000,
+      "unit": "km",
+      "note": "Mốc thay bộ dây curoa và con lăn, trang phụ tùng Yamaha Motor Việt Nam",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://yamaha-motor.com.vn/phu-tung/bo-day-curoa-va-con-lan/",
+          "quote": "Khi dây curoa và con lăn đi được 25 000Km"
+        }
+      ]
+    },
+    {
+      "key": "curoa-nmax",
+      "value": 18000,
+      "unit": "km",
+      "note": "Chu kỳ đèn V-BELT nhắc thay dây trên Yamaha NMAX 155 (Thanh Niên 22/12/2026)",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://thanhnien.vn/giai-ma-ky-hieu-v-belt-tren-dong-ho-xe-tay-ga-canh-bao-dieu-gi-185261221151654741.htm",
+          "quote": "đèn báo V-BELT được thiết lập nhắc thay dây đai truyền động sau mỗi 18.000 km"
+        }
+      ]
+    },
+    {
+      "key": "curoa-pcx",
+      "value": 12000,
+      "unit": "km",
+      "note": "Chu kỳ đèn V-BELT trên Honda PCX đời 2023 (Thanh Niên 22/12/2026)",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://thanhnien.vn/giai-ma-ky-hieu-v-belt-tren-dong-ho-xe-tay-ga-canh-bao-dieu-gi-185261221151654741.htm",
+          "quote": "đèn báo V-BELT xuất hiện khi xe đạt chu kỳ bảo dưỡng 12.000 km"
+        }
+      ]
+    },
+    {
+      "key": "curoa-vario-kiem",
+      "value": 12000,
+      "unit": "km",
+      "note": "Mốc kiểm tra đai truyền động Honda Vario 125 theo sách hướng dẫn (HEAD Phát Tiến)",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://phattien.com/lich-bao-duong-xe-may-honda-theo-km.html/",
+          "quote": "Kiểm 12.000 km; thay 24.000 km; kiểm lại 36.000 km"
+        }
+      ]
+    },
+    {
+      "key": "curoa-vario-thay",
+      "value": 24000,
+      "unit": "km",
+      "note": "Mốc thay đai truyền động Honda Vario 125 theo sách hướng dẫn (HEAD Phát Tiến)",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://phattien.com/lich-bao-duong-xe-may-honda-theo-km.html/",
+          "quote": "Đai truyền động không phải hạng mục “thấy cũ mới thay”: sách Vario 125 ghi rõ mốc thay ở 24.000 km."
+        }
+      ]
+    },
+    {
+      "key": "curoa-cho-nang-tu",
+      "value": 12000,
+      "unit": "km",
+      "note": "Mốc thay sớm khi chở nặng, đi đèo dốc, thấp nhất (HEAD Khánh An 10/08/2026)",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://www.headkhanhan.vn/blogs/bao-duong-xe/day-curoa-xe-tay-ga-khi-nao-can-thay-va-dau-hieu-nhan-biet",
+          "quote": "thời điểm thay thế có thể đến sớm hơn, khoảng 12.000 km - 15.000 km."
+        }
+      ]
+    },
+    {
+      "key": "curoa-cho-nang-den",
+      "value": 15000,
+      "unit": "km",
+      "note": "Mốc thay sớm khi chở nặng, đi đèo dốc, cao nhất (HEAD Khánh An 10/08/2026)",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://www.headkhanhan.vn/blogs/bao-duong-xe/day-curoa-xe-tay-ga-khi-nao-can-thay-va-dau-hieu-nhan-biet",
+          "quote": "thời điểm thay thế có thể đến sớm hơn, khoảng 12.000 km - 15.000 km."
+        }
+      ]
+    },
+    {
+      "key": "curoa-gia-yamaha-tu",
+      "value": 330873,
+      "unit": "đ",
+      "note": "Giá bán lẻ đề xuất dây đai xe tay ga Yamaha, thấp nhất",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://yamaha-motor.com.vn/phu-tung/day-cu-roa-day-dai/",
+          "quote": "từ 330.873 đến 486.000"
+        }
+      ]
+    },
+    {
+      "key": "curoa-gia-yamaha-den",
+      "value": 486000,
+      "unit": "đ",
+      "note": "Giá bán lẻ đề xuất dây đai xe tay ga Yamaha, cao nhất",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://yamaha-motor.com.vn/phu-tung/day-cu-roa-day-dai/",
+          "quote": "từ 330.873 đến 486.000"
+        }
+      ]
+    },
+    {
+      "key": "curoa-gia-bo-tu",
+      "value": 406473,
+      "unit": "đ",
+      "note": "Giá bán lẻ đề xuất bộ dây curoa và con lăn Yamaha, thấp nhất",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://yamaha-motor.com.vn/phu-tung/bo-day-curoa-va-con-lan/",
+          "quote": "từ 406.473 đến 594.981"
+        }
+      ]
+    },
+    {
+      "key": "curoa-gia-bo-den",
+      "value": 594981,
+      "unit": "đ",
+      "note": "Giá bán lẻ đề xuất bộ dây curoa và con lăn Yamaha, cao nhất",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://yamaha-motor.com.vn/phu-tung/bo-day-curoa-va-con-lan/",
+          "quote": "từ 406.473 đến 594.981"
+        }
+      ]
+    },
+    {
+      "key": "curoa-gia-lead-tu",
+      "value": 450000,
+      "unit": "đ",
+      "note": "Giá dây curoa Honda Lead, Vario tham khảo tại HEAD, thấp nhất (HEAD Khánh An 23/04/2026)",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://www.headkhanhan.vn/blogs/bao-duong-xe/phu-tung-xe-may-honda-chinh-hang-bang-gia-dia-chi-mua-uy-tin",
+          "quote": "Dây curoa | Lead, Vario | 450.000 - 650.000"
+        }
+      ]
+    },
+    {
+      "key": "curoa-gia-lead-den",
+      "value": 650000,
+      "unit": "đ",
+      "note": "Giá dây curoa Honda Lead, Vario tham khảo tại HEAD, cao nhất (HEAD Khánh An 23/04/2026)",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://www.headkhanhan.vn/blogs/bao-duong-xe/phu-tung-xe-may-honda-chinh-hang-bang-gia-dia-chi-mua-uy-tin",
+          "quote": "Dây curoa | Lead, Vario | 450.000 - 650.000"
+        }
+      ]
+    },
+    {
+      "key": "curoa-gia-ab",
+      "value": 410000,
+      "unit": "đ",
+      "note": "Giá dây curoa Honda Air Blade 125 4 van đời 2022-2025 (Shop2banh)",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://shop2banh.vn/day-curoa-xe-air-blade.html",
+          "quote": "Dây curoa zin Honda AB 125 4Val (2022 - 2025): 410.000 đ"
+        }
+      ]
     }
   ]
 }
