@@ -8,14 +8,15 @@ category: chon-xe
 tool: /xe-dien-hay-xe-xang
 cars: []
 anh:
-  - tim: "vinfast electric scooter vietnam"
-    alt: "Xe máy điện VinFast, mẫu có thể thuê pin theo tháng"
-  - tim: "electric scooter showroom vietnam"
-    alt: "Xe máy điện bày bán trong cửa hàng ở Việt Nam"
-  - tim: "electric motorbike charging station vietnam"
-    alt: "Xe máy điện tại điểm sạc ở Việt Nam"
-  - tim: "delivery rider scooter ho chi minh city street"
-    alt: "Tài xế giao hàng chạy xe máy trên phố TP.HCM"
+  - pexels: "33267420"
+    alt: "Dãy xe máy điện VinFast nhiều màu, có mẫu cho thuê pin"
+  - pexels: "33267442"
+    alt: "Xe máy điện VinFast bày bán ngoài trời, treo thẻ ưu đãi"
+  - ai: "an electric scooter parked in the tiled front yard of a Vietnamese tube house, a black charging cable running from under the seat to a wall socket, side view, potted plants, soft morning light, no signboards, no text anywhere, no people"
+    seed: 1
+    alt: "Xe máy điện cắm sạc trong sân nhà"
+  - pexels: "33470146"
+    alt: "Người chạy xe máy chở nhiều thùng hàng trên phố TP.HCM"
 summary: "Cùng một chiếc xe, chọn thuê pin thì giá trên bảng thấp hơn hẳn, nên nhiều người gật đầu ngay tại quầy. Nhưng thuê pin VinFast bao nhiêu tiền mỗi tháng, và đi tới năm thứ mấy thì phần rẻ ban đầu biến mất? Xem bảng tính theo từng mẫu xe và những dòng nên đọc trong hợp đồng trước khi đặt bút."
 faq:
   - q: "VinFast có cho thuê pin xe máy điện nữa không?"
@@ -53,7 +54,7 @@ Câu trả lời nằm ở khoản chênh giữa hai giá bán. Bảng dưới l
 | Viper | {{sl.pin-viper-thue}} | {{sl.pin-viper-kem}} | khoảng 2 năm 8 tháng |
 | Kinet (2 pin) | {{sl.pin-kinet-thue}} | {{sl.pin-kinet-kem}} | khoảng 2 năm 9 tháng |
 
-![Xe máy điện bày bán trong cửa hàng ở Việt Nam](anh-2)
+![Xe máy điện VinFast bày bán ngoài trời, treo thẻ ưu đãi](anh-2)
 
 Kinet tính theo phí thuê 2 pin, các mẫu còn lại theo phí 1 pin. Phép tính chưa gồm tiền cọc, tiền điện, giá bán lại và giả định phí thuê giữ nguyên.
 
@@ -65,7 +66,7 @@ Các mẫu khác trong bảng giá tháng 12/2026, như Evo Grand hay Feliz 2025
 
 **Có, nhưng chỉ với người đổi pin đều.** Xe đang thuê pin được miễn phí đổi {{sl.pin-doi-mien-phi}} mỗi tháng đến hết 30/06/2028, theo trang tủ đổi pin của VinFast. Vượt số lượt đó thì trả {{sl.pin-doi-phi}} cho mỗi pin.
 
-![Xe máy điện tại điểm sạc ở Việt Nam](anh-3)
+![Xe máy điện cắm sạc trong sân nhà](anh-3)
 
 Mỗi viên pin 1,5 kWh, nên dùng hết lượt miễn phí là được khoảng 30 kWh điện một tháng. Nếu sạc lượng điện đó ở nhà, gia đình đang dùng điện bậc 3 trả gần 100 nghìn đồng, tính theo biểu giá điện sinh hoạt từ 01/11/2026 và thuế VAT 10%.
 
@@ -109,7 +110,7 @@ Cách nhận ra giá cũ rất nhanh: thấy bảng chia bậc theo km hoặc t�
 | Có chỗ sạc ở nhà, đi 3 năm trở lên | Mua kèm pin | Tổng tiền thấp hơn, không lo hạn đóng phí |
 | Cả tháng đi rất ít | Mua kèm pin | Xe để không vẫn phải đóng đủ phí thuê |
 
-![Tài xế giao hàng chạy xe máy trên phố TP.HCM](anh-4)
+![Người chạy xe máy chở nhiều thùng hàng trên phố TP.HCM](anh-4)
 
 Đang phân vân giữa xe điện và xe xăng thì đặt hai khoản cạnh nhau. Một chiếc [Honda Vision](/xe/vision) đi 30 km mỗi ngày tốn khoảng {{vision.xang30}} tiền xăng một tháng, {{xang.ghi-chu}}. Phí thuê 1 pin là {{sl.pin-thue-1}}, chưa kể tiền điện nếu bạn sạc ở nhà. Khoảng cách không lớn như nhiều người tưởng, và đi càng ít thì lợi thế của xe thuê pin càng nhỏ.
 
