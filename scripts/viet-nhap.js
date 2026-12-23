@@ -38,7 +38,7 @@ export function parseCsv(text) {
 // Chủ đề tiếp theo: dòng đầu tiên chưa có bài (content/blog/<slug từ khóa>.md), chưa có nhánh nháp đang chờ duyệt,
 // và cột trang_thai để trống (ghi "bo" để bỏ hẳn chủ đề).
 export function pickTopic(args, { csv = fs.readFileSync(CSV, 'utf8'), existing = index() } = {}) {
-  if (args['tu-khoa']) return { tu_khoa: args['tu-khoa'], tieu_de: args['tieu-de'] || '', chu_de: args['chu-de'] || args['tieu-de'] || args['tu-khoa'], chuyen_muc: args['chuyen-muc'] || 'chon-xe', xe: args.xe || '', cong_cu: args['cong-cu'] || '/chi-phi-nuoi-xe' };
+  if (args['tu-khoa']) return { tu_khoa: args['tu-khoa'], tieu_de: args['tieu-de'] || '', chu_de: args['chu-de'] || args['tieu-de'] || args['tu-khoa'], chuyen_muc: args['chuyen-muc'] || 'chon-xe', xe: args.xe || '', cong_cu: args['cong-cu'] || '/chi-phi-nuoi-xe', yeu_cau: args['yeu-cau'] || '' };
   const [head, ...rows] = parseCsv(csv);
   const skip = new Set(String(args['bo-qua'] || '').split(/\s+/).filter(Boolean));
   const done = new Set(existing.map((p) => p.slug));
@@ -59,7 +59,7 @@ export function prompt(topic, nums, existing) {
 
 Từ khóa chính: "${topic.tu_khoa}"
 ${topic.tieu_de ? `Tiêu đề bắt buộc (title, giữ nguyên từng chữ): "${topic.tieu_de}"` : `Chủ đề gợi ý: ${topic.chu_de}`}
-Chuyên mục (category): ${topic.chuyen_muc}
+${topic.yeu_cau ? `Yêu cầu của chủ web (bám sát, nhưng vẫn không bịa số): ${topic.yeu_cau}\n` : ''}Chuyên mục (category): ${topic.chuyen_muc}
 Công cụ liên quan (tool): ${topic.cong_cu}
 Xe liên quan (cars): ${cars.join(', ') || '(không có)'}
 
@@ -130,7 +130,7 @@ export async function compose(topic, { nums = numbers(), existing = index(), wri
 }
 
 async function main() {
-  const { values: args } = parseArgs({ options: { 'tu-khoa': { type: 'string' }, 'chu-de': { type: 'string' }, 'chuyen-muc': { type: 'string' }, xe: { type: 'string' }, 'cong-cu': { type: 'string' }, 'pr-body': { type: 'string' }, 'bo-qua': { type: 'string' }, 'tieu-de': { type: 'string' }, dang: { type: 'boolean' } } });
+  const { values: args } = parseArgs({ options: { 'tu-khoa': { type: 'string' }, 'chu-de': { type: 'string' }, 'chuyen-muc': { type: 'string' }, xe: { type: 'string' }, 'cong-cu': { type: 'string' }, 'pr-body': { type: 'string' }, 'bo-qua': { type: 'string' }, 'tieu-de': { type: 'string' }, 'yeu-cau': { type: 'string' }, dang: { type: 'boolean' } } });
   const topic = pickTopic(args);
   if (!CATEGORIES[topic.chuyen_muc]) throw new Error(`chuyen_muc phải là ${Object.keys(CATEGORIES).join(', ')}`);
   const nums = numbers();

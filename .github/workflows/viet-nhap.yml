@@ -40,6 +40,9 @@ on:
       bai:
         description: 'Mã bài cần sửa (che_do = sua-bot)'
         required: false
+      yeu_cau:
+        description: 'Yêu cầu thêm cho bot (hướng nội dung, ý cần có)'
+        required: false
       ma:
         description: 'Số việc giao bot (vd. #12), để /admin tìm lại lần chạy'
         required: false
@@ -72,9 +75,10 @@ jobs:
           DANG_LUON: ${{ inputs.dang_luon }}
           CHE_DO: ${{ inputs.che_do }}
           BAI: ${{ inputs.bai }}
+          YEU_CAU: ${{ inputs.yeu_cau }}
         run: |
           if [ "$CHE_DO" = "sua-bot" ]; then
-            node scripts/sua-bai.js --bai "$BAI" --tu-khoa "$TU_KHOA"
+            node scripts/sua-bai.js --bai "$BAI" --tu-khoa "$TU_KHOA" --yeu-cau "$YEU_CAU"
             exit 0
           fi
           # Bỏ qua chủ đề đang có bài nháp chờ duyệt (nhánh nhap/…)
@@ -84,6 +88,7 @@ jobs:
             args+=(--tu-khoa "$TU_KHOA" --chu-de "$CHU_DE" --chuyen-muc "$CHUYEN_MUC" --xe "$XE" --cong-cu "$CONG_CU" --tieu-de "$TIEU_DE")
           fi
           [ "$DANG_LUON" = "true" ] && args+=(--dang)
+          [ -n "$YEU_CAU" ] && args+=(--yeu-cau "$YEU_CAU")
           node scripts/viet-nhap.js "${args[@]}"
       - name: Kiểm tra build (cả bản có bài nháp)
         run: |

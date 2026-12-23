@@ -23,6 +23,7 @@ function GiaoDialog({ x, titles, cars, onDone, onClose }: { x: any; titles: Reco
   const [title, setTitle] = useState('');
   const [xe, setXe] = useState('');
   const [slug, setSlug] = useState(x.slug || '');
+  const [yc, setYc] = useState(x.note || '');
   const [err, setErr] = useState('');
   return <Dialog mid onClose={onClose} label="Giao bot">
     <DlgHead>Giao bot</DlgHead>
@@ -35,12 +36,13 @@ function GiaoDialog({ x, titles, cars, onDone, onClose }: { x: any; titles: Reco
         <label className="ad-field"><span>Xe liên quan (không bắt buộc)</span><select className="select ad-select" value={xe} onChange={(e) => setXe(e.target.value)}><option value="">Không chọn</option>{cars.map((c) => <option key={c.slug} value={c.slug}>{c.name}</option>)}</select></label>
       </> : <label className="ad-field"><span>Bài cần sửa</span><select className="select ad-select" value={slug} onChange={(e) => setSlug(e.target.value)}><option value="">Chọn bài</option>
         {Object.entries(titles).sort((a, b) => a[1].localeCompare(b[1], 'vi')).map(([k, t]) => <option key={k} value={k}>{t}</option>)}</select></label>}
+      <label className="ad-field"><span>Yêu cầu thêm cho bot (không bắt buộc)</span><textarea className="ad-input" rows={2} maxLength={300} value={yc} onChange={(e) => setYc(e.target.value)} placeholder="vd. tập trung vào biển báo cửa chui, lỗi hay bị phạt" /><small className="ad-muted">Lấy sẵn từ ô Ghi chú. Bot viết theo hướng này.</small></label>
       <p className="ad-muted">{loai === 'viet' ? 'Bot viết cả bài (khoảng 5–10 phút), số liệu lấy từ ô tự cập nhật.' : 'Bot thêm 1 mục trả lời đúng từ khoá và 1–2 câu hỏi đáp, không sửa phần đã có.'} Xong bot để nháp và nhắn Zalo kèm link xem trước; bạn duyệt thì mới lên web. Mỗi ngày tối đa 5 việc.</p>
       {err ? <p className="ad-err" role="alert">{err}</p> : null}
       <div className="ad-dlg__foot"><button className="btn btn--ghost btn--sm" type="button" data-close>Huỷ</button>
         <Busy className="btn btn--primary btn--sm" run={async () => {
           setErr('');
-          try { const r = await api('bot/giao', { method: 'POST', body: { id: x.id, loai, key, title, xe, slug } }); toast(`Đã giao bot (#${r.so}). Xong bot nhắn Zalo.`, 'success'); onDone(r.items); onClose(); }
+          try { const r = await api('bot/giao', { method: 'POST', body: { id: x.id, loai, key, title, xe, slug, yeu_cau: yc } }); toast(`Đã giao bot (#${r.so}). Xong bot nhắn Zalo.`, 'success'); onDone(r.items); onClose(); }
           catch (e: any) { setErr(e.message); }
         }}>Giao bot</Busy></div>
     </form>

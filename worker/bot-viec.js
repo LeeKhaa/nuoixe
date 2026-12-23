@@ -28,14 +28,14 @@ export function makeJob(item, body, posts = {}) {
   if (loai === 'sua') {
     const slug = body.slug || item.slug;
     if (!slug || !SLUG.test(slug) || !posts[slug]) return { error: 'Chọn bài cần sửa.' };
-    return { bot: { loai, key, slug, title: posts[slug].title } };
+    return { bot: { loai, key, slug, title: posts[slug].title, yeu_cau: clean(body.yeu_cau, 300) } };
   }
   const slug = slugify(key).slice(0, 80).replace(/-$/, '');
   if (posts[slug]) return { error: `Đã có bài /blog/${slug}. Đổi từ khoá hoặc chọn "Sửa bài cũ".` };
   const title = clean(body.title, 70);
   if (title && (title.length < 30 || title.length > 60)) return { error: 'Tiêu đề 30–60 ký tự (hoặc để trống cho bot tự đặt).' };
   const xe = clean(body.xe, 80).split(/\s+/).filter((x) => SLUG.test(x)).join(' ');
-  return { bot: { loai, key, slug, title, xe } };
+  return { bot: { loai, key, slug, title, xe, yeu_cau: clean(body.yeu_cau, 300) } };
 }
 
 // Tin Zalo khi có bản nháp chờ duyệt
@@ -153,7 +153,8 @@ export async function botCron(now, env) {
   if (n >= PER_DAY) return 'het-luot';
   const b = next.bot;
   const category = guessCategory(`${b.title} ${b.key}`);
-  const inputs = { tu_khoa: b.key, ma: `#${b.so}`, che_do: b.loai === 'sua' ? 'sua-bot' : 'nhap-bot' };
+  // Yêu cầu thêm: ô trong hộp Giao bot, chưa ghi thì lấy ghi chú của việc (ghi chú sửa sau khi giao vẫn kịp nếu bot chưa chạy)
+  const inputs = { tu_khoa: b.key, ma: `#${b.so}`, che_do: b.loai === 'sua' ? 'sua-bot' : 'nhap-bot', yeu_cau: clean(b.yeu_cau || next.note, 300) };
   if (b.loai === 'sua') inputs.bai = b.slug;
   else Object.assign(inputs, { tieu_de: b.title || '', chu_de: b.title || b.key, chuyen_muc: category, xe: b.xe || '', cong_cu: category === 'tra-gop' ? '/tra-gop-xe-may' : '/chi-phi-nuoi-xe' });
   await gh(env, `/actions/workflows/${WORKFLOW}/dispatches`, { method: 'POST', body: JSON.stringify({ ref: 'main', inputs }) });

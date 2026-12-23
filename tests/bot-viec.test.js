@@ -15,7 +15,7 @@ test('giao bot: kiểm từ khoá, bài trùng, tiêu đề, bài cần sửa', 
   assert.match(makeJob(item(null), { key: 'thay nhot' }, posts).error, /Đã có bài/);
   assert.match(makeJob(item(null), { title: 'ngắn' }, posts).error, /30–60/);
   assert.match(makeJob(item(null), { loai: 'sua' }, posts).error, /Chọn bài/);
-  assert.deepEqual(makeJob(item(null), { loai: 'sua', slug: 'thay-nhot' }, posts).bot, { loai: 'sua', key: 'thay lốp xe máy bao nhiêu tiền', slug: 'thay-nhot', title: 'Thay nhớt xe máy' });
+  assert.deepEqual(makeJob(item(null), { loai: 'sua', slug: 'thay-nhot' }, posts).bot, { loai: 'sua', key: 'thay lốp xe máy bao nhiêu tiền', slug: 'thay-nhot', title: 'Thay nhớt xe máy', yeu_cau: '' });
   assert.match(makeJob(item({ state: 'lam' }), {}, posts).error, /đang giao/);
   assert.equal(branchOf({ loai: 'sua', slug: 'x' }), 'nhap/sua-x');
   assert.match(tinDuyet({ so: 7, loai: 'viet', key: 'k', title: 'T' }), /duyệt 7.*từ chối 7/s);
@@ -31,11 +31,11 @@ test('cron: rảnh thì chạy việc chờ (tối đa mỗi ngày), xong thì c
     if (String(url).includes('sendMessage')) return Response.json({ ok: true, result: {} });
     return new Response('{}', { status: 404 });
   });
-  const env = { GH_TOKEN: 't', ZALO_BOT_TOKEN: 'z', ZALO_ADMIN_ID: '1', CHAT_KV: kv({ [PLAN_KEY]: [item({ so: 3, loai: 'viet', key: 'thay lốp', slug: 'thay-lop', state: 'cho', at: '2026-12-20T00:00:00Z', since: '2026-12-20T00:00:00Z' })] }) };
+  const env = { GH_TOKEN: 't', ZALO_BOT_TOKEN: 'z', ZALO_ADMIN_ID: '1', CHAT_KV: kv({ [PLAN_KEY]: [item({ so: 3, loai: 'viet', key: 'thay lốp', slug: 'thay-lop', state: 'cho', at: '2026-12-20T00:00:00Z', since: '2026-12-20T00:00:00Z' }, { note: 'biển báo' })] }) };
   const now = new Date('2026-12-23T02:00:00Z');
   assert.equal(await botCron(now, env), 'bat-dau');
   const body = JSON.parse(calls.find((c) => c[0].includes('/dispatches'))[2]);
-  assert.deepEqual([body.inputs.ma, body.inputs.che_do, body.inputs.tu_khoa], ['#3', 'nhap-bot', 'thay lốp']);
+  assert.deepEqual([body.inputs.ma, body.inputs.che_do, body.inputs.tu_khoa, body.inputs.yeu_cau], ['#3', 'nhap-bot', 'thay lốp', 'biển báo']);
   assert.equal((await env.CHAT_KV.get(PLAN_KEY, 'json'))[0].bot.state, 'lam');
   assert.equal(await botCron(now, env), 'duyet');
   const b = (await env.CHAT_KV.get(PLAN_KEY, 'json'))[0].bot;

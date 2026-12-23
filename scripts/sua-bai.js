@@ -19,12 +19,12 @@ Quy tắc bắt buộc:
 3. Không link ra ngoài, không lời chào, không "Kết luận".
 4. Không bịa nguồn, không viết nguồn mơ hồ ("theo chuyên gia"), không giả trải nghiệm ("mình đã đi thử"). Kết luận kèm lý do hoặc điều kiện áp dụng.`;
 
-export function prompt(md, key, nums) {
+export function prompt(md, key, nums, yeuCau = '') {
   const general = Object.entries(GENERAL_KEYS).map(([k, d]) => `- {{${k}}} = ${nums[k]} (${d})`).join('\n');
   const cars = [...new Set([...md.matchAll(/\{\{([a-z0-9-]+)\.[a-z0-9]+\}\}/g)].map((m) => m[1]))].filter((c) => nums[`${c}.ten`]);
   const carLines = cars.map((c) => `- ${c}: ${Object.keys(CAR_KEYS).map((k) => `{{${c}.${k}}} = ${nums[`${c}.${k}`]}`).join(' · ')}`).join('\n');
   return `Từ khoá cần trả lời: "${key}"
-
+${yeuCau ? `Yêu cầu của chủ web (bám sát, nhưng vẫn không bịa số): ${yeuCau}\n` : ''}
 BÀI HIỆN TẠI:
 ${md}
 
@@ -77,13 +77,13 @@ export function insert(md, { heading, body, faq }) {
 }
 
 async function main() {
-  const { values: a } = parseArgs({ options: { bai: { type: 'string' }, 'tu-khoa': { type: 'string' } } });
+  const { values: a } = parseArgs({ options: { bai: { type: 'string' }, 'tu-khoa': { type: 'string' }, 'yeu-cau': { type: 'string' } } });
   if (!/^[a-z0-9-]+$/.test(a.bai || '') || !a['tu-khoa']) throw new Error('Cần --bai <mã bài> và --tu-khoa "…"');
   const file = new URL(`../content/blog/${a.bai}.md`, import.meta.url);
   if (!fs.existsSync(file)) throw new Error(`Không có content/blog/${a.bai}.md`);
   const md = fs.readFileSync(file, 'utf8');
   const nums = numbers();
-  const messages = [{ role: 'user', content: prompt(md, a['tu-khoa'], nums) }];
+  const messages = [{ role: 'user', content: prompt(md, a['tu-khoa'], nums, a['yeu-cau'] || '') }];
   let errors = [];
   for (let i = 1; i <= MAX_TRIES; i++) {
     const out = await write(process.env, { system: SYSTEM, messages });
