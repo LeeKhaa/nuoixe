@@ -1,5 +1,5 @@
 // So sánh 2 xe: thông số hãng công bố, giá lăn bánh ước tính và tiền xăng sau N năm.
-// Chạy cả lúc build lẫn trên trình duyệt (build chép sang /js/models/).
+// Chạy cả lúc build lẫn trên trình duyệt (bản React import thẳng).
 // Chỉ dùng số có nguồn: giá đề xuất, thông số trên trang sản phẩm của hãng, biểu thuế phí nhà nước.
 // Nhớt, bảo dưỡng, chênh giá đại lý… KHÔNG tính vì chưa có nguồn đáng tin; trang ghi rõ điều này.
 import { fuelMonthly } from './chiphi.model.js';

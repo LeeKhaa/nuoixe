@@ -1,5 +1,5 @@
 // Đọc và viết số kiểu Việt Nam: "20.000" = hai mươi nghìn, "2,23" = hai phẩy hai ba.
-// Dùng chung cho build (Node) và trình duyệt (chép sang dist/js/models/).
+// Dùng chung cho build (Node) và trình duyệt (bản React import thẳng).
 
 // Trả { value, error }: ô trống → value null; chữ/không hợp lệ → error.
 export function parseSo(input) {

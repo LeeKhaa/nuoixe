@@ -1,6 +1,6 @@
 // Tìm xe hợp với người dùng: lọc theo ngân sách (giá đề xuất bản rẻ nhất) và loại xe,
 // xếp theo tổng chi phí N năm = giá lăn bánh bản rẻ nhất + tiền xăng.
-// Chạy được cả lúc build lẫn trên trình duyệt (build chép sang /js/models/).
+// Chạy được cả lúc build lẫn trên trình duyệt (bản React import thẳng).
 import { rollOn } from './lanbanh.model.js';
 
 export const BUDGETS = [

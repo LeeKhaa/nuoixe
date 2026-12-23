@@ -258,3 +258,17 @@ export function humanChecks(post, front = post) {
   out.push({ ok: ownPhoto, text: ownPhoto ? 'Có ảnh tự tải lên.' : 'Chưa có ảnh tự chụp (ảnh tải lên). Ảnh thật đáng tin hơn ảnh mạng.' });
   return out;
 }
+
+// Rà bài cũ (/admin → Kiểm bài): link trong bài và số tiền viết tay (không qua ô {{khóa}} nên không tự cập nhật)
+const MD_LINK = /\]\(\s*<?([^)\s>]+)>?(?:\s+"[^"]*")?\s*\)/g;
+const MONEY = /(\d{1,3}(?:[.,]\d{3})+|\d+(?:,\d+)?)\s?(đồng|đ|vnđ|triệu|nghìn|ngàn|tỷ)(?![\p{L}])/giu;
+export function auditText(raw) {
+  const text = String(raw || '');
+  const urls = [...new Set([...text.matchAll(MD_LINK)].map((m) => m[1]).filter((u) => !/^anh-\d+$/.test(u)))];
+  const plain = text.replace(KEY, ' ');
+  const fixed = [...plain.matchAll(MONEY)].map((m) => m[0].trim());
+  return {
+    links: { in: urls.filter((u) => u.startsWith('/')).slice(0, 60), out: urls.filter((u) => /^https?:\/\//.test(u)).slice(0, 40) },
+    fixed: { n: fixed.length, sample: [...new Set(fixed)].slice(0, 4) },
+  };
+}

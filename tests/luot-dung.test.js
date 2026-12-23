@@ -5,7 +5,7 @@ import { DatabaseSync } from 'node:sqlite';
 import { Store, SoLieu, parseHit, dem, vnDay, MAX_NAMES_PER_DAY } from '../worker/so-lieu.js';
 import { summarize } from '../worker/admin-luot.js';
 import { saoLuu, listBackups, backupKey } from '../worker/sao-luu.js';
-import { suggest, pathOf } from '../public/js/admin/luot-util.js';
+import { suggest, pathOf } from '../web/app/admin/luot-util.js';
 
 // Lớp giống state.storage.sql của Durable Object, chạy bằng node:sqlite
 function fakeSql() {

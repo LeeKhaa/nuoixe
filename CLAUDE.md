@@ -20,8 +20,8 @@ data/*.json              số liệu (xe, xăng, phạt, đề thi, mốc quy đ
 content/blog/*.md        bài blog (chủ web viết); content/cum/*.md trang trụ cột chủ đề
 design/tokens.json       màu/chữ/khoảng cách → build sinh dist/css/tokens.css
 public/css               components.css (design system), main.css (trang), mobile.css (≤ 899px)
-public/js                JS trình duyệt còn lại: chat.js (trợ lý), admin/*.js (màn hình /admin)
-worker/                  index.js (cửa vào), admin*.js, nhac-gio.js (nhắc chạy workflow), sao-luu.js, so-lieu.js
+public/js                JS trình duyệt còn lại: chat.js (trợ lý)
+worker/                  index.js (cửa vào), admin*.js (admin-log.js: nhật ký, dò link), nhac-gio.js (nhắc chạy workflow), sao-luu.js, so-lieu.js
 scripts/                 build.js, serve.js, kiem-seo.js, kiem-trinh-duyet.mjs, cap-nhat-*.js, doi-ngay.js
 tests/                   node:test (~283 test)
 .github/workflows/       ci.yml + việc tự động (giá xăng, giá xe, mốc quy định, dựng lại ngày đổi, IndexNow…)
@@ -42,6 +42,8 @@ web/app/components/layout/  SiteHeader, SiteFooter, DocumentHead, ChatWidget…
 web/app/hooks/              hành vi giao diện (menu ☰, thả xuống, đếm lượt dùng…)
 web/app/lib/legacy.ts       cầu nối tới controller/model cũ (app/), chỉ chạy lúc build
 web/app/types/              kiểu dữ liệu dùng chung
+web/app/admin/              /admin: lib.ts (api, toast, chặn rời trang), ui.tsx, status.tsx, soan.js (Markdown ↔ khung soạn),
+                            screens/*.tsx (mỗi màn một tệp, tải khi mở)
 ```
 - `npm run web:build`, `npm run web:typecheck`. Test nội dung trang đọc `dist/` sau khi gộp (tests/build.test.js).
 - Không dùng Tailwind (đã có tokens.json + CSS). DOM do React quản (không có JS trang riêng).
@@ -49,8 +51,9 @@ web/app/types/              kiểu dữ liệu dùng chung
   (chi phí, trả góp, so sánh, lăn bánh, tìm xe, xe điện, sang tên, khí thải). Hành vi chung của công cụ (đếm lượt dùng,
   thanh kết quả điện thoại, gập nguồn) ở hooks/useToolPage.ts, components/tool/. Thi bằng lái (~900 trang):
   1 route `routes/gplx.tsx` tìm trang trong app/routes.js rồi chọn giao diện ở components/gplx/; tiến độ lưu máy
-  ở lib/gplx-store.ts (cùng khóa bản cũ), thi khi mất mạng ở hooks/useOffline.ts. /admin: khung React
-  (routes/admin.tsx, hooks/useAdmin.ts), màn hình vẫn là mô-đun public/js/admin/*.js tải lúc chạy, dùng chung core.js.
+  ở lib/gplx-store.ts (cùng khóa bản cũ), thi khi mất mạng ở hooks/useOffline.ts. /admin: React hết (routes/admin.tsx,
+  hooks/useAdmin.ts điều hướng #/…, web/app/admin/screens/*), chỉ chạy trên trình duyệt, gọi /api/admin/* của Worker;
+  trình soạn import thẳng app/models/blog.rules.js (không còn /js/models, /js/vendor/marked.js, importmap).
   404: routes/not-found.tsx (route `*`, dựng ở /404 → dist/404.html; trang trụ cột khai từng đường dẫn, không dùng
   :hub). Worker không đổi (chỉ /api/*).
 - Trang controller cũ chưa khai kiểu: loader trả `ViewData` (types/page.ts), khai kiểu cục bộ khi dùng.
@@ -94,7 +97,7 @@ npx wrangler deploy --dry-run         # kiểm cấu hình Worker
   secret để ở Cloudflare (Worker nuoixe → Settings → Variables and Secrets) hoặc GitHub Secrets.
   CMS/công cụ đòi kết nối GitHub hoặc token → hỏi trước.
 - Không sao chép thiết kế VnExpress.
-- Màn hình /admin giữ JS cũ (public/js/admin/*.js), không viết lại sang React (chủ web chốt 21/12); chỉ khung là React.
+- /admin là React hết (chủ web chốt 23/12, đổi quyết định 21/12). Giữ nguyên lớp CSS ad-* (public/css/admin.css) và API Worker.
 - Giữ nút "Hỏi trợ lý"; khung trợ lý không có dòng chữ nhỏ cuối khung (đã xoá theo yêu cầu).
 - Tác giả bài: "Admin". Không có nút "Báo sai số liệu". Đầu trang chỉ có tiêu đề.
 - Bài admin tự viết (tạo ở /admin → `tu_viet: true`) đăng thẳng, không qua bộ luật bài AI (`checkPost`), chỉ chặn
@@ -114,8 +117,10 @@ npx wrangler deploy --dry-run         # kiểm cấu hình Worker
   sa hình, mẹo nhớ, thi thử như thật, thi khi mất mạng (service worker), tự đổi đề theo ngày.
 - Blog + 4 trang trụ cột (nuôi xe, trả góp, chọn xe, luật xe máy); số trong bài điền từ `{{khóa}}`.
 - Trợ lý chat (Gemini/Groq, giới hạn lượt, Turnstile), 👍/👎.
-- /admin (Cloudflare Access): soạn bài trực quan kiểu Word (`public/js/admin/soan.js`, lưu xuống vẫn là Markdown; tab "Mã" sửa thẳng Markdown), viết/sửa/xoá/khôi phục bài, ảnh, hẹn giờ đăng, kế hoạch bài, số liệu,
-  lượt dùng công cụ + link 404, Search Console, trạng thái bản dựng và việc tự động.
+- /admin (Cloudflare Access): soạn bài trực quan kiểu Word (`web/app/admin/screens/Editor.tsx` + `soan.js`, lưu xuống vẫn là Markdown; tab "Mã" sửa thẳng Markdown), viết/sửa/xoá/khôi phục bài, ảnh, hẹn giờ đăng, kế hoạch bài, số liệu,
+  lượt dùng công cụ + link 404, Search Console, trạng thái bản dựng và việc tự động; Việc cần xử lý (gom lỗi ở Tổng quan),
+  sửa nhanh giá (#/so-lieu?sua=xang|<mã xe>), Kiểm bài cũ (> 6 tháng, số tiền gõ tay, link hỏng), Nhật ký (commit theo nguồn:
+  trang quản trị, bot Zalo, AI, việc tự động, Claude), Sổ tay vận hành (#/so-tay: tự chạy web không cần Claude).
 - Bot Zalo (Zalo Bot Platform, `worker/zalo.js`): POST /api/zalo (header X-Bot-Api-Secret-Token), chỉ nghe ZALO_ADMIN_ID;
   secret Cloudflare: ZALO_BOT_TOKEN, ZALO_WEBHOOK_SECRET, ZALO_ADMIN_ID; nối webhook: mở /api/admin/zalo/ket-noi.
   Lệnh xem/quản lý + tin tự báo (giá xăng đổi, cào lỗi, bản dựng lỗi, web sập, bài hẹn giờ, mốc mới, tóm tắt 8:00) ở

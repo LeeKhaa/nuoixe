@@ -75,7 +75,10 @@ export const vnNow = (now = Date.now()) => new Date(now + 7 * 3600e3).toISOStrin
 // changes: [{ path, content }] (base64) | [{ path, sha }] (blob có sẵn, vd. khôi phục) | [{ path, delete: true }]
 // Nhánh main đã đổi từ lúc đọc (có commit khác chen vào) thì GitHub từ chối → báo 409, không ghi đè thay đổi của người khác.
 export const mainHead = async (env) => (await gh(env, '/git/ref/heads/main')).object.sha;
+// Lệnh từ bot Zalo (adminCall) chạy chung code với trang quản trị: ghi rõ nguồn vào commit để nhật ký phân biệt được
+export const sign = (env, message) => (env?.VIA_BOT ? `${message}\n\nQua bot Zalo.` : message);
 export async function commitFiles(env, head, message, changes) {
+  message = sign(env, message);
   const base = await gh(env, `/git/commits/${head}`);
   const tree = await Promise.all(changes.map(async (c) => {
     if (c.delete) return { path: c.path, mode: '100644', type: 'blob', sha: null };

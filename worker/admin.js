@@ -14,12 +14,13 @@
 import { parse as parseYaml, parseDocument, Document } from 'yaml';
 import {
   fillSafe, unknownKeys, splitPost, cleanPasted, autoDescription, guessCategory, validate, slugify, render, placeImages,
-  postImages, checkPost, dropImageRef, CATEGORIES, TOOLS,
+  postImages, checkPost, dropImageRef, auditText, CATEGORIES, TOOLS,
 } from '../app/models/blog.rules.js';
 import { REPO, JOBS } from './nhac-gio.js';
 import {
-  json, fail, GhError, gh, tokenInfo, graphql, toB64, fromB64, meta, vnNow, SLUG, mainHead, commitFiles, readText, listDir, commitInfo,
+  json, fail, GhError, gh, tokenInfo, graphql, toB64, fromB64, meta, vnNow, SLUG, mainHead, commitFiles, readText, listDir, commitInfo, sign,
 } from './admin-core.js';
+import { logRoute } from './admin-log.js';
 import { dataRoute } from './admin-data.js';
 import { seoRoute } from './admin-seo.js';
 import { luotRoute } from './admin-luot.js';
@@ -124,7 +125,7 @@ export function summarize(raw, slug, m) {
     slug, title: String(post.title || slug), category: post.category, categoryLabel: CATEGORIES[post.category] || '',
     draft: !!post.draft, date: String(post.date || ''), updated: String(post.updated || post.date || ''), reviewed: String(post.reviewed || ''),
     words: post.words, descriptionLength: String(post.description || '').length, faq: post.faq.length,
-    anhCount: Array.isArray(post.anh) ? post.anh.length : 0, errors,
+    anhCount: Array.isArray(post.anh) ? post.anh.length : 0, errors, ...auditText(raw),
   };
 }
 
@@ -330,7 +331,7 @@ async function savePost(env, body) {
   }
   const put = await gh(env, `/contents/${path(slug)}`, {
     method: 'PUT',
-    body: JSON.stringify({ message, content: toB64(raw), branch: 'main', ...(old ? { sha: old.sha } : {}) }),
+    body: JSON.stringify({ message: sign(env, message), content: toB64(raw), branch: 'main', ...(old ? { sha: old.sha } : {}) }),
   }).catch((e) => { if (e.status === 409 || e.status === 422) throw new GhError(409, 'Bài vừa được sửa ở nơi khác. Tải lại bài để xem bản mới rồi sửa tiếp.'); throw e; });
   // Đăng tay bài đang hẹn giờ thì bỏ lịch hẹn
   if (action === 'publish') await unschedule(env, slug);
@@ -562,7 +563,7 @@ export async function admin(request, env) {
 export async function adminCall(env, path, { method = 'GET', body } = {}) {
   const url = new URL(`https://camnangxeviet.com/api/admin/${path}`);
   const request = new Request(url, { method, ...(body ? { body: JSON.stringify(body), headers: { 'content-type': 'application/json' } } : {}) });
-  const r = await adminRoute(request, env, url, { email: 'zalo-bot' });
+  const r = await adminRoute(request, { ...env, VIA_BOT: '1' }, url, { email: 'zalo-bot' });
   return { status: r.status, data: await r.json().catch(() => ({})) };
 }
 
@@ -608,6 +609,8 @@ async function adminRoute(request, env, url, auth) {
     if (route === 'restore' && request.method === 'POST') return await restorePost(env, await request.json());
     if (route === 'image' && request.method === 'POST') return await addImage(env, await request.json());
     if (route === 'image/remove' && request.method === 'POST') return await removeImage(env, await request.json());
+    const log = await logRoute(route, request, env, url);
+    if (log) return log;
     const data = await dataRoute(route, request, env, url);
     if (data) return data;
     return fail(404, 'Không có');

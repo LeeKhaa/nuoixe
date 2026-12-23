@@ -65,6 +65,3 @@ export const routes = [
 // Trang lỗi 404 (xuất ra dist/404.html, Cloudflare tự dùng)
 export const notFound = page.notFound;
 
-// Model dùng chung cho trình duyệt: build chép sang dist/js/models/
-// Mô-đun model chép sang /js/models cho JS trình duyệt còn lại (chat.js, trình soạn bài /admin)
-export const browserModels = ['blog.rules.js'];

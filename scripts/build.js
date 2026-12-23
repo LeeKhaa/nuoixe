@@ -8,7 +8,7 @@ import crypto from 'node:crypto';
 import { execSync } from 'node:child_process';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { routes, browserModels } from '../app/routes.js';
+import { routes } from '../app/routes.js';
 import { tokensCss } from './tokens.js';
 import { site } from '../app/config.js';
 import { sitemap, robots, adsTxt } from '../app/controllers/seo.controller.js';
@@ -52,7 +52,6 @@ export async function build({ react = process.env.NO_REACT !== '1' } = {}) {
     fs.writeFileSync(file, minCss(fs.readFileSync(file, 'utf8')));
   }
   // Model thuần dùng lại trên trình duyệt: một công thức, không chép tay
-  for (const f of browserModels) fs.cpSync(path.join(ROOT, 'app/models', f), path.join(DIST, 'js/models', f));
 
   // Bài blog sai (tiêu đề, mô tả, link, xe) thì dừng build: web giữ bản cũ, bài lỗi không lên
   const paths = new Set(routes.map((r) => r.path));
@@ -73,9 +72,8 @@ export async function build({ react = process.env.NO_REACT !== '1' } = {}) {
   write(path.join(DIST, 'huong-dan-ai.md'), aiBrief());
   // Mã commit của bản đang chạy: Action IndexNow đọc file này để biết Cloudflare đã deploy xong chưa
   write(path.join(DIST, 'ban-dung.txt'), `${commitSha()}\n`);
-  // Trang quản trị: dữ liệu cho trình soạn bài; marked chạy trên trình duyệt để xem trước bài
+  // Trang quản trị: dữ liệu cho trình soạn bài (ô số, xe, đường dẫn, tóm tắt từng bài)
   write(path.join(DIST, 'admin', 'meta.json'), JSON.stringify(adminMeta(paths)));
-  fs.cpSync(path.join(ROOT, 'node_modules/marked/lib/marked.esm.js'), path.join(DIST, 'js/vendor/marked.js'));
   const v = assetVersion();
   if (react) console.log(`Bản React: ${gopReact(DIST, { v })} trang`);
   versionAssets(DIST, v);

@@ -155,9 +155,9 @@ test('mọi ô nhập có nhãn, chỗ báo lỗi và gợi ý', () => {
   }
 });
 
-test('model cho trình duyệt: chỉ blog.rules.js (chat.js, trình soạn bài /admin); công cụ chạy trong bản React', () => {
-  const strip = (s) => s.replace(/\?v=[0-9a-f]{10}/g, '');
-  assert.equal(strip(read('/js/models/blog.rules.js')), fs.readFileSync(new URL('../app/models/blog.rules.js', import.meta.url), 'utf8'));
+test('không còn JS trang cũ: công cụ, trình soạn bài /admin chạy trong bản React', () => {
+  assert.ok(!fs.existsSync(new URL('../dist/js/models', import.meta.url)), 'không chép model ra /js/models');
+  assert.ok(!fs.existsSync(new URL('../dist/js/admin', import.meta.url)), 'màn hình /admin đã là React');
   for (const js of ['chi-phi.js', 'tra-gop.js', 'nuoixe.js']) assert.ok(!fs.existsSync(new URL(`../dist/js/${js}`, import.meta.url)), `${js} đã bỏ`);
 });
 
@@ -723,8 +723,7 @@ test('trang quản trị: noindex, không vào sitemap, robots chặn, có dữ 
   const html = read('/admin/index.html');
   assert.match(html, /<meta name="robots" content="noindex, nofollow">/);
   assert.match(html, /href="\/css\/admin\.css\?v=/);
-  assert.match(html, /"marked":"\/js\/vendor\/marked\.js"/);
-  assert.ok(fs.existsSync(new URL('../dist/js/vendor/marked.js', import.meta.url)));
+  assert.doesNotMatch(html, /importmap|\/js\/vendor\//);
   assert.doesNotMatch(read('/sitemap.xml'), /\/admin/);
   assert.match(read('/robots.txt'), /^Disallow: \/admin$/m);
   const m = JSON.parse(read('/admin/meta.json'));
@@ -732,8 +731,9 @@ test('trang quản trị: noindex, không vào sitemap, robots chặn, có dữ 
   assert.ok(m.paths.includes('/chi-phi-nuoi-xe') && m.paths.includes('/blog'));
   assert.ok(m.cars.some((c) => c.slug === 'vision'));
   assert.deepEqual(Object.keys(m.categories), ['chi-phi', 'tra-gop', 'chon-xe', 'kien-thuc', 'luat-xe']);
-  // Model luật bài chạy được trên trình duyệt (không dùng node:)
-  assert.doesNotMatch(read('/js/models/blog.rules.js'), /from 'node:/);
+  // Kiểm bài cũ: link + số tiền gõ tay của từng bài tính sẵn lúc dựng
+  const one = Object.values(m.posts)[0];
+  assert.ok(Array.isArray(one.links.in) && Array.isArray(one.links.out) && typeof one.fixed.n === 'number');
 });
 
 test('fuelTables: số lít = tiền ÷ giá, tiền đổ đầy = bình × giá làm tròn 100 đ', async () => {

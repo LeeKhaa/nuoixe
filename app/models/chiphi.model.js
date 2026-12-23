@@ -1,5 +1,5 @@
 // Model chi phí nuôi xe. Hàm thuần: nhận số, trả số. Không làm tròn ở giữa, chỉ làm tròn khi hiển thị.
-// Dùng chung cho build (Node) và trình duyệt (chép sang dist/js/models/): không import gì từ Node.
+// Dùng chung cho build (Node) và trình duyệt (bản React import thẳng): không import gì từ Node.
 
 const pos = (n) => (Number.isFinite(n) && n > 0 ? n : 0);
 export const WEEKS_PER_MONTH = 4.33;

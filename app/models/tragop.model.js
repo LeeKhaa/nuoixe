@@ -1,5 +1,5 @@
 // Model trả góp. r = lãi theo tháng dạng số thập phân (1,5%/tháng → 0.015), n = số tháng.
-// Dùng chung cho build (Node) và trình duyệt (chép sang dist/js/models/): không import gì từ Node.
+// Dùng chung cho build (Node) và trình duyệt (bản React import thẳng): không import gì từ Node.
 
 // Lãi giảm dần (niên kim): trả đều M = P·r / (1 − (1+r)^−n)
 export function annuityPayment(P, r, n) {
