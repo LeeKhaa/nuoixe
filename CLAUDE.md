@@ -66,7 +66,7 @@ npm run build                         # ~1030 trang (React) + 404 vào dist/
 npm run dev                           # build + http://localhost:8080
 npm test                              # toàn bộ test (tự build)
 node scripts/kiem-seo.js              # P0/P1 phải = 0
-node scripts/kiem-trinh-duyet.mjs     # 81 trang điện thoại + máy tính + 3 luồng (~145 s, Playwright)
+node scripts/kiem-trinh-duyet.mjs     # 81 trang điện thoại 390/360 + máy tính + 3 luồng (~230 s): tràn, vùng chạm, cỡ chữ
 npx wrangler deploy --dry-run         # kiểm cấu hình Worker
 ```
 - **Deploy = push lên `main`.** Cloudflare Workers Builds tự build + deploy. Chủ web cho phép đẩy thẳng main không cần hỏi.

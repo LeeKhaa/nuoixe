@@ -371,3 +371,12 @@ form.mp-filter.tk-card {
 .bl-now__list a { display: flex; align-items: center; min-height: 44px; padding: var(--space-1) var(--m-gutter); color: var(--ink); text-decoration: none; font-size: 15px; line-height: 20px; border-left: 3px solid transparent; }
 .bl-now__list a.is-on { border-left-color: var(--primary); font-weight: 600; }
 .post__body h2, .bl-faq h2, .cm .cm-main h2 { scroll-margin-top: calc(var(--header-h) + 44px + var(--space-4)); }
+
+/* ---------- Vùng chạm còn sót (bộ kiểm tự động tìm ra) ---------- */
+.tk-links a { display: flex; align-items: center; min-height: 44px; }
+.gh-hangs a, .gb-hangs a { height: 44px; }
+.gx-meo__refs a { min-width: 44px; height: 44px; }
+.gx5 .gx-chaps .chip { min-height: 44px; }
+/* Link nhỏ đứng cạnh chữ: nới vùng chạm bằng padding âm, không đổi bố cục */
+.gx-q small a, .bn-meta a { display: inline-block; padding: 10px 6px; margin: -10px -6px; }
+.mp-filter .chips { margin-inline: calc(var(--m-gutter) * -1); padding-left: var(--m-gutter); }

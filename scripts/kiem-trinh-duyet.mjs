@@ -1,6 +1,7 @@
 // Kiểm tra bản build (dist/) bằng trình duyệt thật (Chromium qua Playwright), chạy trong CI sau npm run build.
-// Mỗi trang: lỗi JavaScript, vi phạm CSP (đọc từ dist/_headers như Cloudflare), tràn ngang trên điện thoại,
-// xê dịch bố cục (CLS) quá 0,1, link nội bộ trỏ tới trang không có. Thêm vài luồng chính: thi thử, thi khi mất mạng.
+// Mỗi trang: lỗi JavaScript, vi phạm CSP (đọc từ dist/_headers như Cloudflare), xê dịch bố cục (CLS) quá 0,1,
+// link nội bộ trỏ tới trang không có. Điện thoại (390 và 360 px): tràn ngang, vùng chạm < 40 px, chữ < 12 px,
+// nút nổi chồng nhau. Thêm vài luồng chính: thi thử, thi khi mất mạng, menu ☰.
 // Chạy: node scripts/kiem-trinh-duyet.mjs   (cần gói playwright và Chromium: npx playwright install chromium)
 import http from 'node:http';
 import fs from 'node:fs';
@@ -69,6 +70,37 @@ const INIT = () => {
   new PerformanceObserver((l) => { for (const e of l.getEntries()) if (!e.hadRecentInput) window.__cls += e.value; }).observe({ type: 'layout-shift', buffered: true });
 };
 
+// Điện thoại: vùng chạm < 40px (trừ link nằm trong dòng chữ), chữ < 12px (logo 11px), nút nổi chồng nhau
+export const MOBILE_UI = () => {
+  const vis = (el) => { const r = el.getBoundingClientRect(); return r.width > 2 && r.height > 2 && getComputedStyle(el).visibility !== 'hidden' && !el.closest('[hidden], .visually-hidden, [aria-hidden="true"], .site-nav:not(.is-open)'); };
+  const name = (el) => `${el.tagName.toLowerCase()}${el.className && typeof el.className === 'string' ? '.' + el.className.trim().split(/\s+/)[0] : ''} "${(el.textContent || el.getAttribute('aria-label') || '').trim().slice(0, 24)}"`;
+  const tap = [];
+  for (const el of document.querySelectorAll('a[href], button, select, input:not([type=hidden]), summary, [role=button]')) {
+    if (!vis(el) || el.disabled) continue;
+    const cs = getComputedStyle(el);
+    if (el.tagName === 'A' && cs.display === 'inline') continue; // link trong câu chữ (WCAG 2.5.8 cho phép)
+    if (el.tagName === 'INPUT' && /checkbox|radio/.test(el.type) && el.closest('label')) continue; // bấm cả nhãn
+    const r = el.getBoundingClientRect();
+    const after = parseFloat(getComputedStyle(el, '::after').getPropertyValue('inset')) || 0; // vùng chạm nới bằng ::after
+    if (Math.min(r.height, r.width) - 2 * after < 40) tap.push(`${name(el)} ${Math.round(r.width)}×${Math.round(r.height)}`);
+  }
+  const small = [];
+  const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, { acceptNode: (n) => (n.textContent.trim() ? 1 : 2) });
+  for (let n; (n = walk.nextNode());) {
+    const el = n.parentElement;
+    if (!el || !vis(el) || el.closest('svg, script, style, noscript')) continue;
+    const fs = parseFloat(getComputedStyle(el).fontSize);
+    if (fs < (el.closest('.logo__t') ? 11 : 12)) small.push(`${name(el)} ${fs}px`);
+  }
+  const fixed = [...document.querySelectorAll('.chat-launcher, .to-top.is-on, .result-bar')].filter(vis).map((el) => [el, el.getBoundingClientRect()]);
+  const overlap = [];
+  for (let i = 0; i < fixed.length; i++) for (let j = i + 1; j < fixed.length; j++) {
+    const [a, A] = fixed[i], [b, B] = fixed[j];
+    if (A.left < B.right && B.left < A.right && A.top < B.bottom && B.top < A.bottom) overlap.push(`${name(a)} chồng ${name(b)}`);
+  }
+  return { tap: [...new Set(tap)], small: [...new Set(small)], overlap };
+};
+
 async function checkPage(ctx, base, p, mobile, problems, links) {
   const pg = await ctx.newPage();
   const err = [];
@@ -82,11 +114,17 @@ async function checkPage(ctx, base, p, mobile, problems, links) {
     over: document.documentElement.scrollWidth - document.documentElement.clientWidth,
     links: [...document.querySelectorAll('a[href^="/"]')].map((a) => a.getAttribute('href')),
   })).catch(() => ({ csp: [], cls: 0, over: 0, links: [] }));
-  const where = `${p} (${mobile ? 'điện thoại' : 'máy tính'})`;
+  const where = `${p} (${mobile ? `điện thoại ${ctx.__w || ''}`.trim() : 'máy tính'})`;
   if (p === '/khong-co-trang-nay' ? status !== 404 : status !== 200) err.push(`mã trả về ${status}`);
   for (const c of info.csp) err.push(`CSP chặn: ${c}`);
   if (mobile && info.over > 1) err.push(`tràn ngang ${info.over}px`);
   if (mobile && info.cls > 0.1) err.push(`xê dịch bố cục CLS ${info.cls.toFixed(3)}`);
+  if (mobile) {
+    const ui = await pg.evaluate(MOBILE_UI).catch(() => ({ tap: [], small: [], overlap: [] }));
+    if (ui.tap.length) err.push(`vùng chạm < 40px: ${ui.tap.slice(0, 4).join(', ')}${ui.tap.length > 4 ? ` (+${ui.tap.length - 4})` : ''}`);
+    if (ui.small.length) err.push(`chữ < 12px: ${ui.small.slice(0, 4).join(', ')}`);
+    for (const o of ui.overlap) err.push(`nút nổi chồng nhau: ${o}`);
+  }
   for (const e of err) problems.push(`${where}: ${e}`);
   for (const l of info.links) links.add(l);
   await pg.close();
@@ -158,8 +196,11 @@ export async function main() {
   const browser = await chromium.launch();
   const problems = [], links = new Set();
   const t = Date.now();
-  for (const [w, h, mobile, list] of [[390, 844, true, pages], [1440, 900, false, pages.filter((p) => !p.startsWith('/blog/') && !/\/cau-\d+$/.test(p))]]) {
+  const main = pages.filter((p) => !p.startsWith('/blog/') && !/\/cau-\d+$/.test(p));
+  // Điện thoại 390 (mọi trang) + 360 (máy nhỏ, trang chính) + máy tính 1440
+  for (const [w, h, mobile, list] of [[390, 844, true, pages], [360, 740, true, main], [1440, 900, false, main]]) {
     const ctx = await browser.newContext({ viewport: { width: w, height: h } });
+    ctx.__w = w;
     await ctx.addInitScript(INIT);
     await ctx.route((u) => !u.href.startsWith(base), (r) => r.abort()); // không gọi ra ngoài (Cloudflare Analytics, Turnstile)
     for (const p of list) await checkPage(ctx, base, p, mobile, problems, links);
@@ -174,7 +215,7 @@ export async function main() {
     if (!resolveFile(p) && !redirects.has(p.replace(/\/+$/, ''))) problems.push(`Link hỏng: ${p}`);
   }
   await browser.close(); server.close();
-  console.log(`Đã kiểm ${pages.length} trang (điện thoại + máy tính), ${links.size} link nội bộ, 3 luồng, trong ${Math.round((Date.now() - t) / 1000)} giây.`);
+  console.log(`Đã kiểm ${pages.length} trang (điện thoại 390 + 360, máy tính), ${links.size} link nội bộ, 3 luồng, trong ${Math.round((Date.now() - t) / 1000)} giây.`);
   if (problems.length) { console.log(`\n${problems.length} lỗi:\n- ${[...new Set(problems)].join('\n- ')}`); process.exitCode = 1; } else console.log('Không có lỗi.');
 }
 
