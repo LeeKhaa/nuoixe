@@ -6,6 +6,7 @@ import { DocumentHead } from './components/layout/DocumentHead';
 import { SiteHeader } from './components/layout/SiteHeader';
 import { SiteFooter } from './components/layout/SiteFooter';
 import { ChatWidget } from './components/layout/ChatWidget';
+import { ToTop } from './components/layout/ToTop';
 import { ToolPosts } from './components/layout/ToolPosts';
 import { useToolPage } from './hooks/useToolPage';
 import { ResultBar } from './components/tool/ResultBar';
@@ -36,6 +37,7 @@ export function Layout({ children }: { children: ReactNode }) {
         {d && <SiteFooter site={d.site} menu={d.menu} hubs={d.hubs} />}
         {d && <ResultBar />}
         {d?.site.chatEnabled && !d.noindex && <ChatWidget turnstile={d.site.turnstileSiteKey} />}
+        {d && <ToTop />}
         {d?.site.analyticsToken && <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: d.site.analyticsToken })} />}
         <ScrollRestoration />
         <Scripts />

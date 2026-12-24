@@ -229,3 +229,67 @@ section[aria-labelledby="thue-phi"] .hm-scroll { display: none; }
 .xd-table td[data-l="Giá"] { grid-column: 3; grid-row: 1; text-align: right; line-height: 40px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .xd-table td[data-l]:not([data-l="Giá"])::before { content: attr(data-l); display: block; font-size: 12px; color: var(--muted); }
 .xd-spec summary { min-height: 40px; display: flex; align-items: center; gap: var(--space-2); }
+
+/* =====================================================================
+   Giai đoạn 7 (24/12/2026): chuẩn điện thoại
+   Vùng chạm ≥ 44 px (Apple HIG, WCAG 2.5.5), chữ ≥ 11 px, không vật nổi che nội dung.
+   ===================================================================== */
+
+/* ---------- Vùng chạm ≥ 44 px ---------- */
+.btn, .btn--sm, .chip, .chips .chip, .gb-row .chip, .gx-chaps .chip, .field__action, .select, .field__input,
+.hm-fees__seg button, .bn-tabs a, .bn-pager__step, .gb-sw, .gx-grid a, .gx-jump a { min-height: 44px; }
+.gx-grid a, .gx-jump a { min-width: 44px; height: 44px; }
+.brand { min-height: 44px; }
+.site-footer__grid li a { min-height: 44px; }
+.mp-veh a { min-height: 44px; }
+/* Nút gập "Nguồn và cách tính", mục lục, liên kết đứng riêng một dòng */
+details > summary { min-height: 44px; display: flex; align-items: center; }
+.tk-note > summary, .nx-src > summary, .xe-page__sources > summary { padding-block: 0; }
+.rp__h a, .hm-panel__h a, .hm-h2 a, .hm-fees__cta, .xe-rollon a, .gx-back, .peer__name a, .tk-car__main a, .bn-hub a {
+  display: inline-flex; align-items: center; min-height: 44px;
+}
+/* Danh sách link (nguồn, câu liên quan, tiện ích): mỗi link đủ một vùng chạm */
+:is(ul, ol):not(.hm-tgrid):not(.site-nav__list) > li > a:not(.btn):not(.chip) { display: flex; align-items: center; min-height: 44px; }
+.pg-list a { padding-block: 0; }
+.pg-list li { padding-block: 0; }
+.cm-qa dd > a { display: inline-flex; align-items: center; min-height: 44px; }
+/* Link trong ô bảng: nới vùng chạm lên trên/dưới, không làm cao hàng */
+:is(td, th) > a { display: inline-block; padding-block: 12px; margin-block: -12px; }
+.xd-pick { min-height: 44px; }
+.chat-panel__close { width: 44px; height: 44px; }
+
+/* ---------- Chữ phụ logo: 10 → 11 px ---------- */
+.logo__t small { font-size: 11px; letter-spacing: .12em; }
+
+/* ---------- Hàng chip cuộn ngang: mép phải mờ báo còn nữa ---------- */
+.mp-filter .chips, .xe-list__tools .chips, .gb-row .chips {
+  -webkit-mask-image: linear-gradient(to right, black calc(100% - var(--space-8)), transparent);
+  mask-image: linear-gradient(to right, black calc(100% - var(--space-8)), transparent);
+  padding-right: var(--space-8); scroll-padding-inline: var(--m-gutter);
+}
+
+/* ---------- Nút lên đầu trang: trên nút trợ lý, hiện khi cuộn lên ở trang dài ---------- */
+.to-top {
+  display: inline-flex; align-items: center; justify-content: center; position: fixed; z-index: var(--z-chat);
+  right: var(--m-gutter); bottom: calc(var(--space-4) + 48px + var(--space-3) + env(safe-area-inset-bottom));
+  width: 44px; height: 44px; border: 1px solid var(--line-strong); border-radius: var(--radius-pill);
+  background: var(--bg); color: var(--ink); box-shadow: var(--shadow-md);
+  opacity: 0; transform: translateY(var(--space-3)); pointer-events: none;
+  transition: opacity var(--duration-base) var(--ease-standard), transform var(--duration-base) var(--ease-standard);
+}
+.to-top.is-on { opacity: 1; transform: none; pointer-events: auto; }
+body.has-result-bar .to-top { bottom: calc(76px + var(--space-3) + 48px + var(--space-3) + env(safe-area-inset-bottom)); }
+html.nav-open .to-top { visibility: hidden; }
+
+/* ---------- Nút trợ lý: chừa chỗ cuối trang để không che dòng cuối ---------- */
+main { padding-bottom: var(--space-6); }
+/* Các chỗ quy tắc riêng đang đè */
+.btn-row .btn, .field__row .field__action, .xe-list__sort .select, .nx-src > summary, .xd-spec > summary, .bl-art > .bl-coll > summary { min-height: 44px; }
+.bl-toc a, .xd-spec > a, .hm-kick { display: inline-flex; align-items: center; min-height: 44px; }
+.bl-art > .bl-coll { padding-block: 0; }
+.cpn .btn-row .btn, .tg-tab, .tb-t .tb-act a, .tb-t .tb-act a:last-child, .field__unit-select { min-height: 44px; }
+.tb-t .tb-act a:last-child { line-height: 44px; }
+/* Nút ✕ bỏ xe: giữ hình tròn 32px nhưng vùng chạm 44px */
+.cp-car__x { position: relative; }
+.cp-car__x::after { content: ""; position: absolute; inset: -6px; }
+.cp-link { display: inline-block; padding-block: 13px; margin-block: -13px; }

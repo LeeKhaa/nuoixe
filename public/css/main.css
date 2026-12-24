@@ -1683,3 +1683,6 @@ a.bn-thumb { text-decoration: none; }
 .xd-spec dt { color: var(--muted); }
 .xd-spec dd { margin: 0; }
 .xd-spec a { font-size: 13px; }
+
+/* Nút lên đầu trang: chỉ dùng trên điện thoại (mobile.css bật) */
+.to-top { display: none; }
