@@ -4078,6 +4078,71 @@
           "quote": "Quay đầu xe trong hầm đường bộ | Phạt tiền từ 800.000 đồng - 01 triệu đồng (điểm d khoản 4 Điều 7)"
         }
       ]
+    },
+    {
+      "key": "xang-2027-pa1",
+      "value": 1900,
+      "unit": "đ/lít",
+      "note": "Mức tăng giá xăng dự kiến theo phương án 1 (dự thảo Bộ Tài chính, thu lại VAT 10% từ 1/1/2027), Thanh Niên 24/12/2026",
+      "checked": "2026-12-24",
+      "sources": [
+        {
+          "url": "https://thanhnien.vn/de-xuat-thu-thue-gia-tri-gia-tang-tu-2027-xang-co-the-tang-gan-2000-dong-lit-185261223165117905.htm",
+          "quote": "giá xăng dự kiến tăng khoảng 1.900 đồng/lít"
+        }
+      ]
+    },
+    {
+      "key": "xang-2027-pa2",
+      "value": 3000,
+      "unit": "đ/lít",
+      "note": "Mức tăng giá xăng dự kiến theo phương án 2 (dự thảo Bộ Tài chính, thêm thuế bảo vệ môi trường 1.000 đồng/lít), Thanh Niên 24/12/2026",
+      "checked": "2026-12-24",
+      "sources": [
+        {
+          "url": "https://thanhnien.vn/de-xuat-thu-thue-gia-tri-gia-tang-tu-2027-xang-co-the-tang-gan-2000-dong-lit-185261223165117905.htm",
+          "quote": "phương án này có thể khiến giá xăng tăng khoảng 3.000 đồng/lít"
+        }
+      ]
+    },
+    {
+      "key": "vat-2025-wave",
+      "value": 350000,
+      "unit": "đ",
+      "note": "Mức tăng giá Honda Wave Alpha dự kiến khi VAT từ 8% về 10% từ 1/1/2025, Thanh Niên 18/12/2024",
+      "checked": "2026-12-24",
+      "sources": [
+        {
+          "url": "https://thanhnien.vn/hang-loat-mau-ma-xe-may-tai-viet-nam-ruc-rich-tang-gia-ban-185241218124354357.htm",
+          "quote": "Tương tự giá bán Honda Wave Alpha cũng sẽ tăng thêm khoảng 350.000 đồng bắt đầu từ ngày 1.1.2025."
+        }
+      ]
+    },
+    {
+      "key": "vat-2025-vision-tu",
+      "value": 579818,
+      "unit": "đ",
+      "note": "Mức tăng giá thấp nhất Honda Vision dự kiến khi VAT từ 8% về 10% từ 1/1/2025, Thanh Niên 18/12/2024",
+      "checked": "2026-12-24",
+      "sources": [
+        {
+          "url": "https://thanhnien.vn/hang-loat-mau-ma-xe-may-tai-viet-nam-ruc-rich-tang-gia-ban-185241218124354357.htm",
+          "quote": "giá bán Honda Vision sẽ tăng lên mức 31.890.000 - 37.290.000 đồng, tức tăng thêm 579.818 - 678.000 đồng"
+        }
+      ]
+    },
+    {
+      "key": "vat-2025-vision-den",
+      "value": 678000,
+      "unit": "đ",
+      "note": "Mức tăng giá cao nhất Honda Vision dự kiến khi VAT từ 8% về 10% từ 1/1/2025, Thanh Niên 18/12/2024",
+      "checked": "2026-12-24",
+      "sources": [
+        {
+          "url": "https://thanhnien.vn/hang-loat-mau-ma-xe-may-tai-viet-nam-ruc-rich-tang-gia-ban-185241218124354357.htm",
+          "quote": "giá bán Honda Vision sẽ tăng lên mức 31.890.000 - 37.290.000 đồng, tức tăng thêm 579.818 - 678.000 đồng"
+        }
+      ]
     }
   ]
 }
