@@ -135,9 +135,6 @@ export function splitPost(raw) {
   return m ? { front: m[1], body: m[2] } : null;
 }
 
-// Tên cột làm nhãn ô (thuộc tính data-l): bỏ thẻ, giữ chữ thường
-export const cellLabel = (html) => String(html).replace(/<[^>]+>/g, '').replace(/"/g, '&quot;').trim();
-
 export function render(md) {
   const toc = [];
   const marked = new Marked({
@@ -149,13 +146,11 @@ export function render(md) {
         return `<h${depth} id="${id}">${html}</h${depth}>\n`;
       },
       table(token) {
-        // Bảng theo design system: cột số căn phải. Từ 3 cột: điện thoại xếp mỗi hàng thành thẻ, ô ghi tên cột (data-l)
-        const cards = token.header.length >= 3;
-        const labels = token.header.map((c) => cellLabel(this.parser.parseInline(c.tokens)));
-        const cell = (c, tag, i) => `<${tag}${c.align === 'right' ? ' class="is-num"' : ''}${cards && tag === 'td' && i ? ` data-l="${labels[i]}"` : ''}>${this.parser.parseInline(c.tokens)}</${tag}>`;
-        const head = `<tr>${token.header.map((c, i) => cell(c, 'th', i)).join('')}</tr>`;
-        const body = token.rows.map((r) => `<tr>${r.map((c, i) => cell(c, 'td', i)).join('')}</tr>`).join('');
-        return `<div class="table-wrap"><table class="table${cards ? ' t-cards' : ''}"><thead>${head}</thead><tbody>${body}</tbody></table></div>\n`;
+        // Bảng theo design system: cột số căn phải
+        const cell = (c, tag) => `<${tag}${c.align === 'right' ? ' class="is-num"' : ''}>${this.parser.parseInline(c.tokens)}</${tag}>`;
+        const head = `<tr>${token.header.map((c) => cell(c, 'th')).join('')}</tr>`;
+        const body = token.rows.map((r) => `<tr>${r.map((c) => cell(c, 'td')).join('')}</tr>`).join('');
+        return `<div class="table-wrap"><table class="table"><thead>${head}</thead><tbody>${body}</tbody></table></div>\n`;
       },
     },
   });

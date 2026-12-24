@@ -6,7 +6,6 @@ import * as blog from '../models/blog.model.js';
 import * as xe from '../models/xe.model.js';
 import { numbers, fill } from '../models/blog.numbers.js';
 import { money } from '../models/mucphat.model.js';
-import { cellLabel } from '../models/blog.rules.js';
 import { formatSo, formatVND } from '../models/so.js';
 import { site } from '../config.js';
 import { meta, formatDate, organizationLd } from './shared.js';
@@ -81,12 +80,7 @@ export function hubNumbers() {
 }
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-// Từ 3 cột: điện thoại xếp mỗi hàng thành thẻ, ô ghi tên cột (data-l)
-const table = (head, rows, numCols = []) => {
-  const cards = head.length >= 3;
-  const lab = (i) => (cards && i ? ` data-l="${cellLabel(head[i])}"` : '');
-  return `<div class="table-wrap"><table class="dt${cards ? ' t-cards' : ''}"><thead><tr>${head.map((h, i) => `<th${numCols.includes(i) ? ' class="is-num"' : ''}>${h}</th>`).join('')}</tr></thead><tbody>${rows.map((r) => `<tr>${r.map((c, i) => `<td${numCols.includes(i) ? ' class="is-num"' : ''}${lab(i)}>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
-};
+const table = (head, rows, numCols = []) => `<div class="table-wrap"><table class="dt"><thead><tr>${head.map((h, i) => `<th${numCols.includes(i) ? ' class="is-num"' : ''}>${h}</th>`).join('')}</tr></thead><tbody>${rows.map((r) => `<tr>${r.map((c, i) => `<td${numCols.includes(i) ? ' class="is-num"' : ''}>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 const carLink = (m) => `<a href="/xe/${m.slug}">${esc(m.fullName)}</a>`;
 
 // Bảng dữ liệu chèn vào nội dung bằng dòng [[tên]]

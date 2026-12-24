@@ -312,7 +312,8 @@ form.mp-filter.tk-card {
 .mp-table tbody tr[data-over] { display: none; }
 .mp-more { display: flex; justify-content: center; gap: var(--space-2); width: calc(100% - var(--space-6)); margin: var(--space-4) auto var(--space-2); }
 
-/* ---------- Bảng từ 3 cột (class t-cards): mỗi hàng thành một thẻ ----------
+/* ---------- Bảng công cụ từ 3 cột (class t-cards: giá xăng, bảng số liệu): mỗi hàng thành một thẻ ----------
+   Bảng trong bài viết, trụ cột giữ kiểu cũ: cuộn ngang, cột đầu đứng yên (chủ web chốt 24/12). ----------
    Ô đầu là tiêu đề thẻ; ô số xếp cạnh nhau (nhãn ở trên, lấy từ data-l); ô chữ chiếm cả hàng. */
 .table-wrap:has(> .t-cards) { overflow: visible; margin-inline: 0; }
 .t-cards thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
@@ -339,9 +340,6 @@ form.mp-filter.tk-card {
 .sl-grp > summary h2 { flex: 1; font-size: 18px; }
 .sl-grp > summary::after { content: "+"; font-size: 22px; color: var(--muted); }
 .sl-grp[open] > summary::after { content: "−"; }
-/* Bảng 2 cột trong bài (không thành thẻ): cho xuống dòng, vừa màn hình */
-.post__body .table:not(.t-cards) :is(th, td) { white-space: normal; }
-.post__body .table:not(.t-cards) :is(th, td):first-child { min-width: 0; max-width: 40vw; }
 .sl-t code { white-space: normal; overflow-wrap: anywhere; }
 
 /* ---------- Thi thử: đồng hồ + hàng số câu dính trên cùng khi cuộn, ý trả lời ≥ 48px ---------- */
