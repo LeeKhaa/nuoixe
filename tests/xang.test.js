@@ -18,7 +18,7 @@ test('xăng: lấy ảnh bảng giá sau "mức giá mới như sau"', () => {
   assert.equal(priceImage(html), 'https://files.petrolimex.com.vn/jpgs/a/b/2026-12-03.jpg');
   assert.equal(priceImage('<img src="/a.jpg">'), null);
   // 24/12/2026: logo nhỏ chen trước bảng giá
-  const moi = '<p>mức giá mới như sau:</p><img src="https://files.petrolimex.com.vn/images/x/y/petrolimex-s256.png.webp"><img src="https://files.petrolimex.com.vn/images/x/y/bang-gia-24-12.jpg.webp">';
+  const moi = '<head><meta name="description" content="… mức giá mới như sau:"></head><body><header><img src="//files.petrolimex.com.vn/images/x/y/petrolimex-s256.png.webp"></header><p>mức giá mới như sau:</p><img src="https://files.petrolimex.com.vn/images/x/y/petrolimex-s256.png.webp"><img src="https://files.petrolimex.com.vn/images/x/y/bang-gia-24-12.jpg.webp">';
   assert.equal(priceImage(moi), 'https://files.petrolimex.com.vn/images/x/y/bang-gia-24-12.jpg.webp');
 });
 

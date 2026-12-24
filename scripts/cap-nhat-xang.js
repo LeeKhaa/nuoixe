@@ -47,11 +47,13 @@ export function notices(html) {
   return parsed.sort((a, b) => b.effective.localeCompare(a.effective));
 }
 
-// Ảnh bảng giá: các ảnh sau câu "mức giá mới như sau", bỏ logo/biểu tượng (24/12/2026 trang thông cáo
-// chèn logo petrolimex-s256.png.webp ngay sau câu đó, lấy ảnh đầu tiên thành đọc nhầm logo)
+// Ảnh bảng giá: các ảnh sau câu "mức giá mới như sau" trong thân bài, bỏ logo/biểu tượng
 const LOGO = /logo|icon|avatar|sprite|banner|[-_]s\d{2,3}\.(?:png|jpe?g|webp)/i;
+// Chỉ tìm trong <body>: 24/12/2026 mô tả trang (meta trong <head>) cũng chứa câu "mức giá mới như sau"
 export function priceImages(html) {
-  const i = html.search(/mức giá mới như sau/i);
+  const b = Math.max(0, html.search(/<body[\s>]/i));
+  const k = html.slice(b).search(/mức giá mới như sau/i);
+  const i = k < 0 ? -1 : b + k;
   if (i < 0) return [];
   const abs = (u) => (u.startsWith('//') ? `https:${u}` : u.startsWith('/') ? SITE + u : u);
   const all = [...html.slice(i, i + 12000).matchAll(/<img[^>]+src="([^"]+\.(?:jpe?g|png|webp))"/gi)].map((m) => abs(m[1]));
@@ -208,7 +210,7 @@ async function probe() {
   console.log('Kỳ mới nhất:', n);
   if (!n) return;
   const page = (await get(n.url)).body;
-  const at = page.search(/mức giá mới như sau/i);
+  const bd = Math.max(0, page.search(/<body[\s>]/i)), k = page.slice(bd).search(/mức giá mới như sau/i), at = k < 0 ? -1 : bd + k;
   // In đoạn thông cáo quanh bảng giá (thẻ img/table giữ nguyên, bỏ script/style) để xem trang đổi cách trình bày ra sao
   console.log('--- Đoạn sau "mức giá mới như sau" ---\n' + (at < 0 ? '(không thấy câu này)' : page.slice(at, at + 6000).replace(/<(script|style)[\s\S]*?<\/\1>/gi, '').replace(/\s+/g, ' ')));
   const imgs = priceImages(page);
