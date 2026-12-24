@@ -47,13 +47,17 @@ export function notices(html) {
   return parsed.sort((a, b) => b.effective.localeCompare(a.effective));
 }
 
-// Ảnh bảng giá: ảnh đầu tiên sau câu "mức giá mới như sau"
-export function priceImage(html) {
+// Ảnh bảng giá: các ảnh sau câu "mức giá mới như sau", bỏ logo/biểu tượng (24/12/2026 trang thông cáo
+// chèn logo petrolimex-s256.png.webp ngay sau câu đó, lấy ảnh đầu tiên thành đọc nhầm logo)
+const LOGO = /logo|icon|avatar|sprite|banner|[-_]s\d{2,3}\.(?:png|jpe?g|webp)/i;
+export function priceImages(html) {
   const i = html.search(/mức giá mới như sau/i);
-  if (i < 0) return null;
-  const m = html.slice(i, i + 4000).match(/<img[^>]+src="([^"]+\.(?:jpe?g|png|webp))"/i);
-  return m ? (m[1].startsWith('//') ? `https:${m[1]}` : m[1].startsWith('/') ? SITE + m[1] : m[1]) : null;
+  if (i < 0) return [];
+  const abs = (u) => (u.startsWith('//') ? `https:${u}` : u.startsWith('/') ? SITE + u : u);
+  const all = [...html.slice(i, i + 12000).matchAll(/<img[^>]+src="([^"]+\.(?:jpe?g|png|webp))"/gi)].map((m) => abs(m[1]));
+  return [...new Set(all.filter((u) => !LOGO.test(u.split('/').pop())))];
 }
+export const priceImage = (html) => priceImages(html)[0] || null;
 
 const toNum = (s) => Number(String(s).replace(/[.,\s]/g, ''));
 
@@ -203,8 +207,9 @@ async function probe() {
   const n = latestNotice((await get(LIST)).body);
   console.log('Kỳ mới nhất:', n);
   if (!n) return;
-  const img = priceImage((await get(n.url)).body);
-  console.log('Ảnh bảng giá:', img);
+  const imgs = priceImages((await get(n.url)).body);
+  console.log('Ảnh sau câu "mức giá mới như sau" (đã bỏ logo):', imgs);
+  const img = imgs[0];
   if (!img) return;
   const buf = (await get(img, { binary: true })).body;
   fs.writeFileSync('bang-gia.jpg', buf); // Action tải lên làm artifact để người xem đối chiếu
@@ -218,13 +223,18 @@ async function probe() {
 
 // Đọc giá trong ảnh bảng giá của một kỳ bằng 2 cách; không khớp hoặc bất thường thì ném lỗi
 async function readNotice(notice, prev) {
-  const img = priceImage((await get(notice.url)).body);
-  if (!img) throw Object.assign(new Error(`Không thấy ảnh bảng giá trong ${notice.url}`), { code: 2 });
-  const buf = (await get(img, { binary: true })).body;
-  let ocr = null, ai = null;
-  for (const psm of ['4', '6']) {
-    try { const o = ocrImage(buf, psm); ocr = parseOcr(o); console.log(`OCR psm ${psm}:`, ocr || o.slice(0, 800)); } catch (e) { console.log('OCR lỗi:', e.message); }
-    if (ocr) break;
+  const imgs = priceImages((await get(notice.url)).body);
+  if (!imgs.length) throw Object.assign(new Error(`Không thấy ảnh bảng giá trong ${notice.url}`), { code: 2 });
+  // Thử từng ảnh (tối đa 3): ảnh nào OCR thấy dòng RON 95-III thì dùng; không ảnh nào thấy thì để AI đọc ảnh đầu
+  let img = imgs[0], buf = null, ocr = null, ai = null;
+  for (const u of imgs.slice(0, 3)) {
+    const b = (await get(u, { binary: true })).body;
+    buf ||= b;
+    for (const psm of ['4', '6']) {
+      try { const o = ocrImage(b, psm); ocr = parseOcr(o); console.log(`OCR ${u.split('/').pop()} psm ${psm}:`, ocr || o.slice(0, 800)); } catch (e) { console.log('OCR lỗi:', e.message); }
+      if (ocr) break;
+    }
+    if (ocr) { img = u; buf = b; break; }
   }
   ai = await aiRead(buf);
   console.log('AI đọc ảnh:', ai);
