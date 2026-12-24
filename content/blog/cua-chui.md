@@ -9,8 +9,6 @@ tool: /muc-phat-xe-may
 anh:
   - pexels: "38004009"
     alt: "Xe máy chui qua cổng vòm Ô Quan Chưởng, Hà Nội"
-  - pexels: "6415997"
-    alt: "Xe máy trước miệng hầm vòm tròn, khác cửa chui"
   - pexels: "32331813"
     alt: "Xe máy và ô tô chạy trong hầm đường bộ ở TP.HCM"
   - pexels: "37098544"
@@ -46,7 +44,6 @@ Có năm biển cùng dính tới chuyện "chui" hoặc "cao thấp". Đặt c�
 | Chiều cao tĩnh không thực tế | Tam giác vàng, có ghi số mét | Khoảng trống thật từ mặt đường lên tới vật chắn |
 | Hạn chế chiều cao | **Hình tròn** viền đỏ, có ghi số mét | Xe cao hơn số này, tính cả hàng, **bị cấm** đi qua |
 
-![Xe máy trước miệng hầm vòm tròn, khác cửa chui](anh-2)
 
 Từ bảng này rút ra điều đáng nhớ nhất: **biển cửa chui không cho bạn biết cổng cao bao nhiêu**. Nó chỉ nói phía trước có cổng. Con số nằm ở biển tam giác có ghi mét hoặc biển tròn viền đỏ, thường gắn ngay trên cổng hay trên thanh giới hạn. Thấy biển cửa chui thì việc tiếp theo là tìm con số đó, nhất là khi xe đang chở đồ.
 
@@ -69,7 +66,7 @@ Giờ đặt con số 2 mét ấy cạnh vài hầm chui có thật:
 
 Chồng hàng cao đúng mức luật cho phép thì **ở hai chỗ này không còn dư chút nào**. Mặt đường gồ, bánh xe nảy lên hay thùng hàng nghiêng là chạm trần. Cả hai bài báo trên đều nói về xe tải vướng hoặc không chui lọt, nhưng cách tính với xe máy thồ hàng thì y hệt.
 
-![Xe máy chở bìa các tông xếp cao hơn đầu người lái](anh-4)
+![Xe máy chở bìa các tông xếp cao hơn đầu người lái](anh-3)
 
 Cách tự kiểm mất chưa đến một phút: dựng xe trên nền phẳng, đo từ **mặt đất** (không phải từ yên) lên điểm cao nhất của hàng, rồi so với số ghi trên biển. Hai số sát nhau thì hạ bớt hàng hoặc đi đường khác. Hàng mềm như bao tải, thùng xốp buộc dây còn có thể trồi lên khi xe chạy, nên đo sau khi đã buộc chặt.
 
@@ -93,7 +90,7 @@ Mức phạt tổng hợp từ LuatVietnam và VOV, tra ngày {{sl.cua-chui-den-
 
 Cổng và gầm cầu thường hẹp hơn đoạn đường trước đó, lại tối. Mắt đang quen nắng cần chút thời gian mới nhìn rõ bên trong, đúng lúc xe ngược chiều có thể ló ra. Khoản 3 Điều 12 của luật cũng xếp cầu, cống hẹp, hầm chui, hầm đường bộ vào những nơi phải quan sát, giảm tốc độ hoặc dừng lại.
 
-![Xe máy và ô tô chạy trong hầm đường bộ ở TP.HCM](anh-3)
+![Xe máy và ô tô chạy trong hầm đường bộ ở TP.HCM](anh-2)
 
 Làm theo thứ tự này:
 
