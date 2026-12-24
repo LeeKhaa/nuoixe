@@ -1,8 +1,8 @@
 ---
 title: "Quy định giao thông mới từ 1/1/2027: xe máy dễ hiểu sai gì?"
 description: "Quy định giao thông mới từ 1/1/2027 có thật sự đụng tới người đi xe máy? Điều gì đã chốt, điều gì còn là đề xuất, việc nào nên làm trước Tết? Xem ngay."
-date: 2026-12-24T12:40
-draft: true
+date: 2026-12-24T12:28
+reviewed: 2026-12-24
 keyword: "quy định giao thông mới từ 1/1/2027"
 category: luat-xe
 tool: /gia-lan-banh
