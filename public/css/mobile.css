@@ -194,4 +194,7 @@ html.js .bl-rail { display: none; }
 .hm-fuel__foot { margin-top: var(--space-1); font-size: 12px; }
 /* Công cụ trang chủ: lưới 4×4 thay danh sách chữ */
 .hm-tlist { display: none; }
-.hm-tools .hm-tgrid { display: grid; }
+.hm-tools .hm-tgrid { display: grid; grid-auto-rows: 1fr; }
+.hm-tgrid a { justify-content: flex-start; }
+.hm-tgrid a > span:last-child { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+@media (max-width: 379px) { .hm-tools .hm-tgrid { gap: 6px; } .hm-tgrid a { padding-inline: 2px; letter-spacing: -.01em; } }

@@ -144,7 +144,7 @@ export function home(today = moc.vnToday()) {
         { short: 'Nuôi xe', name: 'Chi phí nuôi xe', icon: 'coin', href: '/chi-phi-nuoi-xe' },
         { short: 'Trả góp', name: 'Tính trả góp xe máy', icon: 'calendar', href: '/tra-gop-xe-may' },
         { short: 'Lăn bánh', name: 'Giá lăn bánh', icon: 'receipt', href: '/gia-lan-banh' },
-        { short: 'Điện hay xăng', name: 'Xe điện hay xe xăng', icon: 'bolt', href: '/xe-dien-hay-xe-xang' },
+        { short: 'Xe điện', name: 'Xe điện hay xe xăng', icon: 'bolt', href: '/xe-dien-hay-xe-xang' },
         { short: 'Giá xăng', name: 'Giá xăng hôm nay', icon: 'fuel', href: '/gia-xang' },
         { short: 'Giá xe', name: `Giá và ăn xăng ${cars.length} xe`, icon: 'bike', href: '/xe' },
         { short: 'Tìm xe', name: 'Tìm xe theo ngân sách', icon: 'search', href: '/tim-xe' },
