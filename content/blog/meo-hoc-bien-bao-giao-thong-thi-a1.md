@@ -95,6 +95,7 @@ Phần lớn câu sai ở phần biển báo đến từ vài cặp biển trôn
 | Nhường đường qua đường hẹp và Được ưu tiên qua đường hẹp | Biển tròn viền đỏ (nhóm cấm): bạn phải nhường xe ngược chiều. Biển vuông xanh (nhóm chỉ dẫn): bạn được đi trước |
 | Giao nhau với đường ưu tiên và với đường không ưu tiên | Tam giác lộn ngược: đường bạn sắp vào là đường ưu tiên, bạn phải nhường. Tam giác thường có vạch đậm: bạn đang ở đường ưu tiên |
 | Tốc độ tối đa và tốc độ tối thiểu | Tròn viền đỏ: tối đa. Tròn nền xanh: tối thiểu |
+| Cửa chui và Đường hầm | Cửa chui: khối đen nhọn đầu, lỗ vòm trống. Đường hầm: vòm tròn, có mặt đường chạy vào trong. Xem kỹ hơn ở bài [biển báo cửa chui](/blog/cua-chui) |
 
 Thêm hai điểm hay bị hỏi kèm hình:
 

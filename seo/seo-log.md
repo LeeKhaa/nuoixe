@@ -53,6 +53,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 | 2026-12-23 | gui-xe-may-bang-tau-hoa | gửi xe máy bằng tàu hỏa |
 | 2026-12-23 | day-curoa-xe-tay-ga-bao-lau-thay | dây curoa xe tay ga bao lâu thay |
 | 2026-12-23 | thue-pin-vinfast-bao-nhieu-tien | thuê pin VinFast bao nhiêu tiền |
+| 2026-12-24 | cua-chui | cửa chui |
 
 ## Title/meta đã sửa (để đo lại sau ≥ 14 ngày)
 
@@ -87,7 +88,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
   - Kiểm trùng: /cau-376 chỉ trả lời một câu thi; bài trả lời cả việc đi đường, có link sang câu đó.
   - Cổng chất lượng: (1) sapo dẫn dắt + CTA, không lộ đáp án, mục đầu trả lời thẳng; (2) góc mới: bảng 5 biển dễ nhầm, biển cửa chui không ghi chiều cao, giới hạn hàng 2 m của xe máy đúng bằng giới hạn 2 m của hai hầm chui có thật (Tiền Phong 12/7/2026, Báo Pháp luật Việt Nam 24/9/2026), mẹo nhớ hình cho câu 376 và 400; (3) số có nguồn; (4) QCVN 41:2024, Luật TTATGT (bản hợp nhất 2026), NĐ 168 còn hiệu lực, QCVN mới ghi rõ là dự thảo; (4b) việc giao nên bỏ qua luật nhóm; (4c) phần ý nghĩa biển lấy qua LuatVietnam vì chưa đọc được Phụ lục C bản gốc, bài ghi rõ; (5) không trùng; (6) link /muc-phat-xe-may, /luat-xe-may, câu 376, chương biển báo, 2 bài blog; (7) kiem-bai đạt, npm test 302/302; (8) đã đọc lại. Skill: mở seo-research, seo-content; các skill còn lại rà theo tiêu chí trong dang-bai.md, không chạy gói.
   - Ảnh (Pexels, xem lưới rồi ghim): 38004009 (thumbnail, Ô Quan Chưởng), 6415997 (miệng hầm vòm tròn), 32331813 (hầm đường bộ TP.HCM), 37098544 (xe máy chở bìa các tông, Hà Nội).
-- **Việc cần quyết định**: `kiem-bai.js` coi số hiệu biển báo (W.218, P.117…) là số tự viết nên bài phải bỏ số hiệu W.218, dù đây là cụm người dùng có tìm. Đề xuất thêm mẫu số hiệu biển vào `LEGAL_REF` trong `app/models/blog.check.js`.
+- **Việc cần quyết định**: `kiem-bai.js` coi số hiệu biển báo (W.218, P.117…) là số tự viết nên bài phải bỏ số hiệu W.218, dù đây là cụm người dùng có tìm. → /seo-executive đã thêm mẫu số hiệu biển vào `app/models/blog.check.js` cùng ngày, bài đã được duyệt đăng và có lại W.218. Không còn việc chờ.
 
 ### 2026-12-23
 - **GSC** (28 ngày; gói trial không đọc được kỳ trước nên không so sánh): ngày đủ số mới nhất vẫn là 20/12 (515 hiển thị, 4 nhấp); 21/12 mới có 19 hiển thị, chưa đủ số. Tổng 08–21/12: 29 nhấp / 3.885 hiển thị. Cặp query×trang ≥ 8 hiển thị: 24 cặp, 0 nhấp; nhiều nhất "cẩm nang xe" (trang chủ 37, vị trí 6,3), "cửa chui" (/cau-376 24, vị trí 19), "trả góp xe máy" (/mua-xe-tra-gop 23, vị trí 64). Không cặp nào ≥ 50 hiển thị: không sửa title/meta. Dữ liệu chưa đủ để kết luận.

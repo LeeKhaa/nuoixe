@@ -30,7 +30,7 @@ faq:
 
 Biển báo cửa chui là **biển cảnh báo cho biết phía trước sắp có cổng chắn ngang kiểu cổng thành hoặc cầu vượt dạng vòm**, để bạn giảm tốc độ và nhìn trước khi chui qua. Biển hình tam giác, viền đỏ, nền vàng, ở giữa là khối đen nhọn đầu có khoét một lỗ vòm.
 
-Tên "Cửa chui" nằm trong nhóm biển báo nguy hiểm và cảnh báo của QCVN 41:2024/BGTVT, quy chuẩn báo hiệu đường bộ đang dùng. Phần ý nghĩa ở trên theo bài giải thích quy chuẩn của LuatVietnam, tra ngày {{sl.cua-chui-quay-dau-tu.ngay}}. Bộ Xây dựng đang soạn quy chuẩn mới; bản dự thảo đăng trên Cổng Thông tin điện tử Chính phủ tháng 9/2026 vẫn giữ biển này với đúng tên "Cửa chui". Dự thảo thì chưa áp dụng và còn có thể sửa.
+Biển này có số hiệu W.218, tên "Cửa chui", nằm trong nhóm biển báo nguy hiểm và cảnh báo của QCVN 41:2024/BGTVT, quy chuẩn báo hiệu đường bộ đang dùng. Phần ý nghĩa ở trên theo bài giải thích quy chuẩn của LuatVietnam, tra ngày {{sl.cua-chui-quay-dau-tu.ngay}}. Bộ Xây dựng đang soạn quy chuẩn mới; bản dự thảo đăng trên Cổng Thông tin điện tử Chính phủ tháng 9/2026 vẫn giữ biển này với đúng tên "Cửa chui". Dự thảo thì chưa áp dụng và còn có thể sửa.
 
 Điều hay bị hiểu sai là coi đây như một biển cấm. Biển tam giác nền vàng chỉ **cảnh báo**. Theo Điều 27 của quy chuẩn, gặp nhóm biển này người lái phải giảm tốc độ đến mức cần thiết. Còn xe nào được đi, xe nào không thì phải nhìn các biển khác đặt cùng chỗ.
 

@@ -20,6 +20,12 @@ Công cụ rà: `npm run build && node scripts/kiem-seo.js` (thêm `--chi-tiet` 
 
 ## Nhật ký
 
+### 2026-12-24 — NHANH (SEO Executive, thứ Năm)
+- **Build/test**: `main` 75014a9, `npm test` 302/302, 1.034 file HTML, sitemap 764 URL, 6 redirect, sâu nhất 3 click.
+- **Trang đổi 24 giờ**: 3 bài mới (dây curoa, thuê pin VinFast, cửa chui), footer, mốc quy định. Rà toàn site: P0 0 · P1 0 · P2 0.
+- **GSC** (Windsor): số vẫn dừng ở 20/12, ba ngày liền không thêm (21/12 mới 19 hiển thị). Chưa kết luận được về bản React; URL lạ chỉ là bản `http://` cũ.
+- **Đã sửa**: `blog.check.js` không còn coi số hiệu biển báo (W.218, P.117…) là số tự viết, có test. Thêm link ngữ cảnh tới 3 bài mới còn 0 link vào (ghi `seo/thu-nghiem.md`).
+
 ### 2026-12-23 — NHANH (SEO Executive, thứ Tư)
 - **Build/test**: `main` f621d7f, `npm test` 288/288, 1.031 file HTML, sitemap 761 URL, 6 redirect, sâu nhất 3 click.
 - **Trang đổi 24 giờ**: 3 bài mới (ắc quy, bán chạy 2026, gửi xe tàu hỏa), logo + favicon mới, luồng Tìm xe ↔ So sánh, /admin sang React, mốc quy định. Rà toàn site: P0 0 · P1 0 · P2 0.
