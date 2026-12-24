@@ -1,0 +1,142 @@
+{
+  "hash": "182765b6e998",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:hanoi motorbikes traffic street:1:",
+      "nguon": "pexels",
+      "query": "hanoi motorbikes traffic street",
+      "chon": 1,
+      "chosen": "pexels:5235168",
+      "ungVien": [
+        "pexels:5235168",
+        "pexels:39014977",
+        "pexels:37045909",
+        "pexels:36660890",
+        "pexels:36714004",
+        "pexels:39325575",
+        "pexels:38004013",
+        "pexels:37881464",
+        "pixabay:599202",
+        "pixabay:1642999",
+        "pixabay:6924909",
+        "pixabay:2681607"
+      ],
+      "moTa": "Vibrant Hanoi street scene with motorbikes, trees, and urban life in Vietnam.",
+      "credit": "Ảnh: Markus Winkler · Pexels",
+      "artist": "Markus Winkler",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/city-street-in-summer-5235168/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:delivery rider motorbike hanoi:1:",
+      "nguon": "pexels",
+      "query": "delivery rider motorbike hanoi",
+      "chon": 1,
+      "chosen": "pexels:37059721",
+      "ungVien": [
+        "pexels:37059721",
+        "pexels:39325575",
+        "pexels:37059837",
+        "pexels:33411898",
+        "pexels:37098544",
+        "pexels:13311393",
+        "pexels:37047922",
+        "pexels:35774329",
+        "pixabay:6753797",
+        "pixabay:599202",
+        "pixabay:6674136",
+        "pixabay:4176310"
+      ],
+      "moTa": "A delivery driver transports goods on a motorcycle in a bustling city street scene.",
+      "credit": "Ảnh: Thang Nguyen · Pexels",
+      "artist": "Thang Nguyen",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/delivery-driver-on-motorcycle-in-urban-street-37059721/"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:honda motorbike shop vietnam:1:",
+      "nguon": "pexels",
+      "query": "honda motorbike shop vietnam",
+      "chon": 1,
+      "chosen": "pexels:40890665",
+      "ungVien": [
+        "pexels:40890665",
+        "pexels:12741630",
+        "pexels:2044869",
+        "pexels:37981415",
+        "pexels:34884118",
+        "pexels:2830762",
+        "pexels:2044868",
+        "pexels:2044873",
+        "pixabay:8104131",
+        "pixabay:5843476",
+        "pixabay:7379683",
+        "pixabay:4559795"
+      ],
+      "moTa": "A vintage Honda motorcycle on display in a garage shop in Vietnam, exuding retro charm and nostalgia.",
+      "credit": "Ảnh: 🇻🇳🇻🇳 Việt Anh Nguyễn 🇻🇳🇻🇳 · Pexels",
+      "artist": "🇻🇳🇻🇳 Việt Anh Nguyễn 🇻🇳🇻🇳",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/vintage-honda-motorcycle-display-in-vietnamese-shop-40890665/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:petrol station vietnam motorbike:1:",
+      "nguon": "pexels",
+      "query": "petrol station vietnam motorbike",
+      "chon": 1,
+      "chosen": "pexels:33046834",
+      "ungVien": [
+        "pexels:33046834",
+        "pexels:19059918",
+        "pexels:21930909",
+        "pexels:19708425",
+        "pexels:35022880",
+        "pexels:14024410",
+        "pexels:5594382",
+        "pexels:36853485",
+        "pixabay:1839760",
+        "pixabay:1914310",
+        "pixabay:7908694",
+        "pixabay:5843476"
+      ],
+      "moTa": "Night view of a Petrolimex gas station illuminated by neon lights with people and motorbikes.",
+      "credit": "Ảnh: meomupmofilm · Pexels",
+      "artist": "meomupmofilm",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/petrolimex-gas-station-at-night-with-neon-lights-33046834/"
+    }
+  ]
+}
