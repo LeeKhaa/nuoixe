@@ -1,8 +1,8 @@
 ---
 title: "Biển báo cửa chui là gì? Đừng nhầm với biển đường hầm"
 description: "Biển báo cửa chui là gì, khác biển đường hầm và biển hạn chế chiều cao ở đâu? Xe máy chở đồ cao có lọt không? Xem bảng phân biệt trước khi ra đường."
-date: 2026-12-24T08:40
-draft: true
+date: 2026-12-24T08:25
+reviewed: 2026-12-24
 keyword: "cửa chui"
 category: luat-xe
 tool: /muc-phat-xe-may
