@@ -89,6 +89,10 @@ npx wrangler deploy --dry-run         # kiểm cấu hình Worker
 - Commit: tiếng Việt, không email, không tên model. Kết thúc bằng 2 dòng:
   `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>` và dòng `Claude-Session: …` của phiên.
 
+## Mốc quay lại
+- Trước giai đoạn 7 (chuẩn hoá giao diện điện thoại, 24/12/2026): commit `bc4a1a3`. Chủ web không ưng bản giai đoạn 7 →
+  `git revert --no-edit bc4a1a3..<commit cuối GĐ7>` rồi đẩy main (giữ lịch sử, các commit bot/bài viết xen giữa vẫn còn).
+
 ## Quyết định đã chốt (không làm ngược lại)
 - Mọi thứ miễn phí; không dùng Claude API.
 - **Không bịa số liệu.** Không bịa câu hỏi/cấu trúc đề thi. Chưa có nguồn thì để trống/null và ghi rõ.
