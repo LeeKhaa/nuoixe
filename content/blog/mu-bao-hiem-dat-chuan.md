@@ -1,8 +1,8 @@
 ---
 title: "Mũ bảo hiểm đạt chuẩn là loại nào? Lật mũ ra xem ngay"
 description: "Mũ bảo hiểm đạt chuẩn nhìn vào đâu để biết, vì sao có tem CR vẫn chưa chắc, loại mũ nào đội rồi vẫn bị phạt? Lật mũ của bạn ra và kiểm theo bảng này."
-date: 2026-12-24T16:40
-draft: true
+date: 2026-12-24T16:25
+reviewed: 2026-12-24
 keyword: "mũ bảo hiểm đạt chuẩn"
 category: luat-xe
 tool: /muc-phat-xe-may
