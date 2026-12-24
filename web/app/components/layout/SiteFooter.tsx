@@ -1,7 +1,7 @@
 import type { PageData } from '../../types/page';
 import { Logo } from './Logo';
 
-export function SiteFooter({ site, menu, hubs, dataUpdated }: Pick<PageData, 'site' | 'menu' | 'hubs' | 'dataUpdated'>) {
+export function SiteFooter({ site, menu, hubs }: Pick<PageData, 'site' | 'menu' | 'hubs'>) {
   return (
     <footer className="site-footer">
       <div className="container">
@@ -29,7 +29,6 @@ export function SiteFooter({ site, menu, hubs, dataUpdated }: Pick<PageData, 'si
         </div>
         <div className="site-footer__legal">
           <span>© {site.year} {site.name}.</span>
-          {dataUpdated && <span>Dữ liệu xe cập nhật {dataUpdated}</span>}
         </div>
       </div>
     </footer>
