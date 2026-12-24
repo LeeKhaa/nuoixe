@@ -23,6 +23,7 @@ public/css               components.css (design system), main.css (trang), mobil
 public/js                JS trình duyệt còn lại: chat.js (trợ lý)
 worker/                  index.js (cửa vào), admin*.js (admin-log.js: nhật ký, dò link), nhac-gio.js (nhắc chạy workflow), sao-luu.js, so-lieu.js
 scripts/                 build.js, serve.js, kiem-seo.js, kiem-trinh-duyet.mjs, cap-nhat-*.js, doi-ngay.js
+                         (trang hãng chặn máy chủ: workflow tay "Dò trang hãng xe" tải HTML về nhánh do/trang-hang)
 tests/                   node:test (~283 test)
 .github/workflows/       ci.yml + việc tự động (giá xăng, giá xe, mốc quy định, dựng lại ngày đổi, IndexNow…)
 ```
@@ -114,7 +115,8 @@ npx wrangler deploy --dry-run         # kiểm cấu hình Worker
   hạng ô tô khác và B1 giữ đề cũ + báo chờ (ruleFor xét theo từng hạng).
 
 ## Tính năng đã xong
-- Công cụ: chi phí nuôi xe, trả góp, so sánh 2 xe, giá lăn bánh, tìm xe, xe điện hay xăng, phí sang tên,
+- Công cụ: chi phí nuôi xe, trả góp, so sánh 2 xe, giá lăn bánh, tìm xe, xe điện hay xăng (kèm bảng giá + cấu hình xe máy điện
+  Yamaha, Yadea; Yadea đọc từ yadea.com.vn mỗi thứ Hai bằng `scripts/cap-nhat-xe-dien.js`, Wh/km chỉ khi hãng ghi), phí sang tên,
   kiểm định khí thải, lệ phí thi bằng lái. Trang xe `/xe/<mã>` (giá, ăn xăng, xe cùng tầm giá).
 - Tra cứu: giá xăng hôm nay (tự cập nhật từ Petrolimex), mức phạt xe máy / ô tô (NĐ 168 + sửa đổi NĐ 238),
   mốc quy định trên trang chủ (tự dò tin, cần ≥ 2 báo).

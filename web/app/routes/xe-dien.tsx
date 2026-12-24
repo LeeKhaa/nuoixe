@@ -9,7 +9,8 @@ import { formatVND, formatSo } from '../../../app/models/so.js';
 
 type Opt = { slug: string; label: string; selected: boolean };
 type Src = { url: string; name: string; date?: string };
-type ECar = { name: string; whkm: number; price: number | null };
+type ECar = { name: string; whkm: number; price: number | null; src?: Src; range?: string; charge?: string };
+type ERow = { slug: string; name: string; price: string; speed: string; range: string; whkm: string; url: string; date: string; specs: [string, string][] };
 type GCar = { name: string; l100: number; price: number };
 const r1k = (n: number) => Math.round(n / 1000) * 1000;
 
@@ -20,7 +21,9 @@ export const loader = () => {
 
 export default function XeDien({ loaderData: d }: Route.ComponentProps) {
   const D = d.xd;
-  const eCars = d.eCars as Opt[];
+  const eGroups = d.eCars as { brand: string; cars: Opt[] }[];
+  const eCars = eGroups.flatMap((g) => g.cars);
+  const eList = d.eList as ERow[];
   const gCars = d.gCars as { brand: string; cars: Opt[] }[];
   const kms = d.kms as { value: number; on: boolean }[];
   const [f, setF] = useState({
@@ -64,7 +67,7 @@ export default function XeDien({ loaderData: d }: Route.ComponentProps) {
         <form id="xe-dien" className="tk-form" noValidate onSubmit={(ev) => ev.preventDefault()}>
           <div className="field">
             <label className="field__label" htmlFor="dien">Xe điện</label>
-            <select className="select" id="dien" name="dien" value={f.dien} onChange={set('dien')}>{eCars.map((o) => <option value={o.slug} key={o.slug}>{o.label}</option>)}<option value="tu-nhap">Xe khác: tự nhập Wh/km</option></select>
+            <select className="select" id="dien" name="dien" value={f.dien} onChange={set('dien')}>{eGroups.map((gr) => <optgroup label={gr.brand} key={gr.brand}>{gr.cars.map((o) => <option value={o.slug} key={o.slug}>{o.label}</option>)}</optgroup>)}<option value="tu-nhap">Xe khác: tự nhập Wh/km</option></select>
           </div>
           <div className={errCls(own ? w.err : '')} data-r="whkm-field" hidden={!own}>
             <label className="field__label" htmlFor="whkm">Mức tiêu thụ điện của xe</label>
@@ -97,12 +100,33 @@ export default function XeDien({ loaderData: d }: Route.ComponentProps) {
               <p><b>Tiền sạc ở nhà</b> = tiền điện cả nhà khi cộng điện sạc xe − tiền điện khi chưa có xe, theo giá bậc thang của EVN (từ {d.effective}), cộng VAT {d.vatPct}%. Điện sạc = km/ngày × {d.days} ngày × mức tiêu thụ hãng công bố. Chưa gồm hao hụt khi sạc, thay pin; sạc ở trạm công cộng có bảng giá riêng.</p>
               <table className="table tk-mini"><thead><tr><th>Bậc</th><th>Điện mỗi tháng</th><th className="is-num">đ/kWh (chưa VAT)</th></tr></thead><tbody>{(d.tiers as { n: number; range: string; price: string }[]).map((t) => <tr key={t.n}><td>{t.n}</td><td>{t.range}</td><td className="is-num">{t.price}</td></tr>)}</tbody></table>
               <p>{d.vatRule} Nguồn VAT: <a href={d.vatSource.url} rel="noopener" target="_blank">{d.vatSource.name}</a>.</p>
-              <p>Giá điện: {(d.dienSources as Src[]).map((s) => <span key={s.url}><a href={s.url} rel="noopener" target="_blank">{s.name}</a> (tra {s.date}) · </span>)}Xe điện: <a href={d.e.src.url} rel="noopener" target="_blank">{d.e.src.name}</a> (tra {d.e.src.date}): {d.e.range}, sạc {d.e.charge}. Tiền xăng: mức hãng công bố, xăng {d.fuelPrice}/lít.</p>
+              <p>Giá điện: {(d.dienSources as Src[]).map((s) => <span key={s.url}><a href={s.url} rel="noopener" target="_blank">{s.name}</a> (tra {s.date}) · </span>)}{e.src ? <>Xe điện: <a href={e.src.url} rel="noopener" target="_blank">{e.src.name}</a> (tra {e.src.date}){e.range ? `: ${e.range}` : ''}{e.charge ? `, sạc ${e.charge}` : ''}. </> : null}Tiền xăng: mức hãng công bố, xăng {d.fuelPrice}/lít.</p>
             </details>
           </section>
-          <p className="tk-links"><a href="/kiem-dinh-khi-thai">Xe xăng của bạn kiểm định khí thải khi nào</a><a href="/gia-xang">Giá xăng các kỳ</a></p>
+          <p className="tk-links"><a href="#bang-gia-xe-dien">Bảng giá {eList.length} mẫu xe máy điện</a><a href="/kiem-dinh-khi-thai">Xe xăng của bạn kiểm định khí thải khi nào</a><a href="/gia-xang">Giá xăng các kỳ</a></p>
         </div>
       </div>
+
+      <section className="xd-list" aria-labelledby="bang-gia-xe-dien">
+        <h2 id="bang-gia-xe-dien">Giá xe máy điện chính hãng</h2>
+        <p className="xd-list__lead">Giá bán lẻ đề xuất, tốc độ và quãng đường mỗi lần sạc theo trang hãng (quãng đường đo ở điều kiện thử của hãng, đi thật thường ngắn hơn). Mức tiêu thụ điện chỉ ghi khi hãng công bố; mẫu không ghi thì chọn "Xe khác: tự nhập Wh/km" ở trên nếu bạn biết số.</p>
+        <div className="hm-scroll">
+          <table className="table xd-table">
+            <thead><tr><th>Mẫu xe</th><th className="is-num">Giá đề xuất</th><th className="is-num">Tốc độ tối đa</th><th>Quãng đường mỗi lần sạc</th><th className="is-num">Tiêu thụ điện</th></tr></thead>
+            <tbody>{eList.map((m) => (
+              <tr key={m.slug}>
+                <td><details className="xd-spec"><summary>{m.name}</summary>
+                  <dl>{m.specs.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
+                  <a href={m.url} rel="noopener" target="_blank">Trang hãng (tra {m.date})</a></details></td>
+                <td className="is-num" data-l="Giá">{m.price}</td>
+                <td className="is-num" data-l="Tốc độ">{m.speed || '–'}</td>
+                <td data-l="Mỗi lần sạc">{m.range || '–'}</td>
+                <td className="is-num" data-l="Tiêu thụ">{m.whkm ? (eCars.some((c) => c.slug === m.slug) ? <button type="button" className="xd-pick" onClick={() => { setF({ ...f, dien: m.slug }); document.getElementById('xe-dien')?.scrollIntoView({ behavior: 'smooth' }); }}>{m.whkm}</button> : m.whkm) : <span className="xd-none">Chưa công bố</span>}</td>
+              </tr>))}</tbody>
+          </table>
+        </div>
+        <p className="xd-list__src">Bấm tên xe để xem cấu hình. Nguồn: trang chính thức YADEA Việt Nam, Yamaha Motor Việt Nam. Giá Yadea tự cập nhật mỗi tuần.</p>
+      </section>
     </div>
   );
 }

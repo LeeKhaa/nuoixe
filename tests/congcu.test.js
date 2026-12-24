@@ -71,7 +71,7 @@ test('tiền sạc xe = phần tiền điện tăng thêm; vượt bậc thì ch
   assert.deepEqual([b.fromTier, b.toTier], [2, 3]);
   assert.equal(Math.round(b.withVat), Math.round(b.extra * (1 + dien.vat)));
   assert.equal(monthKwh(30, 31.24), 30 * 26 * 31.24 / 1000);
-  for (const m of xeDien.models) assert.ok(m.whkm > 0 && m.source.url.startsWith('https://') && m.source.accessed);
+  for (const m of xeDien.models) assert.ok((m.whkm == null || m.whkm > 0) && m.price > 0 && m.source.url.startsWith('https://') && m.source.accessed);
   for (const s of [...dien.sources, dien.vatSource]) assert.ok(s.url.startsWith('https://') && s.accessed);
 });
 

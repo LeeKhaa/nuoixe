@@ -105,6 +105,8 @@ export function xdView(e, g, km, kwh, fuelPrice = ron95().price) {
   };
 }
 
+const eCalc = () => xeDienData.models.filter((m) => m.whkm > 0);
+
 export function xeDien() {
   const d = XD_DEFAULT;
   const e = { ...xeDienData.models.find((m) => m.slug === d.dien) };
@@ -116,12 +118,18 @@ export function xeDien() {
     data: {
       ...meta({
         title: 'Xe máy điện hay xe xăng: tiền sạc điện, tiền xăng mỗi tháng',
-        description: 'So tiền sạc xe máy điện ở nhà (giá điện bậc thang EVN từ 01/11/2026) với tiền xăng xe máy Honda, Yamaha mỗi tháng và sau 3 năm. Nhập số kWh để tính đúng bậc.',
+        description: 'So tiền sạc xe máy điện Yamaha, Yadea ở nhà (giá điện bậc thang EVN) với tiền xăng xe Honda, Yamaha mỗi tháng, sau 3 năm. Kèm bảng giá xe máy điện chính hãng.',
         path: '/xe-dien-hay-xe-xang',
         current: '/xe-dien-hay-xe-xang',
         crumbs: [{ name: 'Xe điện hay xe xăng', path: '/xe-dien-hay-xe-xang' }],
       }),
-      eCars: xeDienData.models.map((m) => ({ slug: m.slug, label: `${m.brand} ${m.name} · ${formatSo(m.whkm, 2)} Wh/km`, selected: m.slug === d.dien })),
+      // Ô chọn xe chỉ có mẫu hãng công bố Wh/km; bảng giá liệt kê mọi mẫu
+      eCars: [...new Set(eCalc().map((m) => m.brand))].map((brand) => ({ brand, cars: eCalc().filter((m) => m.brand === brand).map((m) => ({ slug: m.slug, label: `${m.name} · ${formatSo(m.whkm, 2)} Wh/km`, selected: m.slug === d.dien })) })),
+      eList: [...xeDienData.models].sort((a, b) => a.brand.localeCompare(b.brand) || a.price - b.price).map((m) => ({
+        slug: m.slug, name: `${m.brand} ${m.name}`, price: formatVND(m.price), speed: m.speed ? `${m.speed} km/h` : '', range: m.range || '',
+        whkm: m.whkm ? `${formatSo(m.whkm, 2)} Wh/km` : '', url: m.source.url, date: formatDate(m.source.accessed),
+        specs: [['Ắc quy', m.battery], ['Thời gian sạc', m.charge], ['Công suất', [m.power, m.maxPower && `tối đa ${m.maxPower}`].filter(Boolean).join(', ')], ['Khối lượng', m.weight], ['Phanh', m.brake]].filter(([, v]) => v) })),
+      eCount: xeDienData.models.length,
       gCars: [...new Set(cars.map((c) => c.name.split(' ')[0]))].map((brand) => ({ brand, cars: cars.filter((c) => c.name.startsWith(brand)).map((c) => ({ slug: c.slug, label: `${c.name.replace(`${brand} `, '')} · ${formatSo(c.l100, 2)} L/100 km`, selected: c.slug === d.xang })) })),
       kms: KMS.map((k) => ({ value: k, on: k === d.km })),
       kwh: d.kwh, defaultNote: dien.defaultNote,
@@ -131,7 +139,7 @@ export function xeDien() {
       vatPct: formatSo(dien.vat * 100), vatRule: dien.vatRule, vatSource: src(dien.vatSource),
       dienSources: dien.sources.map(src), effective: formatDate(dien.effective), days: DAYS,
       fuelPrice: formatVND(ron95().price),
-      clientJson: json({ dien, eCars: Object.fromEntries(xeDienData.models.map((m) => [m.slug, { name: `${m.brand} ${m.name}`, whkm: m.whkm, price: m.price }])), gCars: Object.fromEntries(cars.map((c) => [c.slug, c])), fuelPrice: ron95().price }),
+      clientJson: json({ dien, eCars: Object.fromEntries(eCalc().map((m) => [m.slug, { name: `${m.brand} ${m.name}`, whkm: m.whkm, price: m.price, src: src(m.source), range: m.range || '', charge: m.charge || '' }])), gCars: Object.fromEntries(cars.map((c) => [c.slug, c])), fuelPrice: ron95().price }),
     },
   };
 }

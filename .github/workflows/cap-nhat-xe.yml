@@ -1,4 +1,4 @@
-# Cập nhật giá niêm yết từng phiên bản + thông số xe từ trang chính thức Honda / Yamaha Việt Nam, mỗi tuần 1 lần (thứ Hai).
+# Cập nhật giá niêm yết từng phiên bản + thông số xe từ trang chính thức Honda / Yamaha Việt Nam và xe máy điện YADEA, mỗi tuần 1 lần (thứ Hai).
 # Giá đổi (đã qua kiểm tra) → ghi data/xe.json → Cloudflare build lại. Bất thường → giữ số cũ, mở Issue.
 name: Cập nhật giá xe
 on:
@@ -25,29 +25,34 @@ jobs:
           node-version-file: .nvmrc
       - name: Dò
         if: ${{ inputs.do_thu }}
-        run: node scripts/cap-nhat-xe.js --do
+        run: node scripts/cap-nhat-xe.js --do && node scripts/cap-nhat-xe-dien.js --do
       - name: Cập nhật
         id: xe
         if: ${{ !inputs.do_thu }}
         run: node scripts/cap-nhat-xe.js
+      - name: Cập nhật xe máy điện Yadea
+        id: dien
+        if: ${{ always() && !inputs.do_thu }}
+        run: node scripts/cap-nhat-xe-dien.js
       - name: Kiểm tra và đẩy lên
-        if: ${{ always() && steps.xe.outputs.changed == 'true' }}
+        if: ${{ always() && (steps.xe.outputs.changed == 'true' || steps.dien.outputs.changed == 'true') }}
         env:
           SUMMARY: ${{ steps.xe.outputs.summary }}
+          SUMMARY_DIEN: ${{ steps.dien.outputs.summary }}
         run: |
           npm ci --no-audit --no-fund
           npm test
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/xe.json
-          git commit -m "Cập nhật giá xe theo trang hãng" -m "$SUMMARY"
+          git add data/xe.json data/xe-dien.json
+          git commit -m "Cập nhật giá xe theo trang hãng" -m "$SUMMARY" -m "$SUMMARY_DIEN"
           # Có commit khác vừa lên (bài viết, giá xăng...): lấy về rồi đẩy lại, tối đa 4 lần
           for i in 1 2 3 4; do git pull --rebase -q origin main && git push origin HEAD:main && break; [ "$i" = 4 ] && exit 1; sleep $((i * 15)); done
       - name: Báo bằng Issue
-        if: ${{ always() && steps.xe.outputs.error != '' }}
+        if: ${{ always() && (steps.xe.outputs.error != '' || steps.dien.outputs.error != '') }}
         env:
           GH_TOKEN: ${{ github.token }}
-          ERR: ${{ steps.xe.outputs.error }}
+          ERR: ${{ steps.xe.outputs.error }}${{ steps.dien.outputs.error }}
           RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           TITLE="Cập nhật giá xe cần xem lại ($(date -u +%Y-%m-%d))"

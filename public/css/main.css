@@ -1667,3 +1667,19 @@ a.bn-thumb { text-decoration: none; }
 /* Footer: dòng © ở giữa, sát mép dưới (chủ web 24/12) */
 .site-footer { padding-bottom: var(--space-3); }
 .site-footer__legal { justify-content: center; text-align: center; padding-top: var(--space-3); }
+
+/* Xe điện hay xe xăng: bảng giá xe máy điện */
+.xd-list { margin-top: var(--space-8); }
+.xd-list h2 { margin-bottom: var(--space-2); }
+.xd-list__lead, .xd-list__src { color: var(--muted); max-width: 72ch; }
+.xd-list__src { font-size: 13px; margin-top: var(--space-3); }
+.xd-table td:first-child a { font-weight: 600; }
+.xd-none { color: var(--muted); font-size: 13px; }
+.xd-pick { background: none; border: 0; padding: 0; font: inherit; color: var(--primary); text-decoration: underline; cursor: pointer; }
+.xd-spec summary { font-weight: 600; cursor: pointer; color: var(--primary); }
+.xd-spec[open] summary { margin-bottom: var(--space-2); }
+.xd-spec dl { display: grid; gap: var(--space-1); margin: 0 0 var(--space-2); font-size: 13px; min-width: 240px; }
+.xd-spec dl > div { display: grid; grid-template-columns: 96px 1fr; gap: var(--space-2); }
+.xd-spec dt { color: var(--muted); }
+.xd-spec dd { margin: 0; }
+.xd-spec a { font-size: 13px; }

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07",
-  "note": "Xe máy điện có mức tiêu thụ điện (Wh/km) do hãng công bố trên trang chính thức. Honda Việt Nam chưa bán xe điện; trang VinFast chặn truy cập tự động nên chưa có số.",
+  "updated": "2026-12-24",
+  "note": "Xe máy điện có giá, tốc độ, quãng đường lấy từ trang chính thức của hãng. Mức tiêu thụ điện (Wh/km) chỉ ghi khi hãng công bố; hãng chưa công bố thì để trống (không tự tính từ dung lượng pin). Yadea tự cập nhật mỗi tuần (scripts/cap-nhat-xe-dien.js). Honda Việt Nam chưa bán xe điện; trang VinFast chặn truy cập tự động nên chưa có số.",
   "models": [
     {
       "slug": "neos",
@@ -11,7 +11,683 @@
       "range": "Trên 60 km mỗi lần sạc (chế độ tiết kiệm ECO)",
       "charge": "9 tiếng",
       "battery": "51,1 V, 23,2 Ah",
-      "source": { "name": "Yamaha Motor Việt Nam", "url": "https://yamaha-motor.com.vn/xe/neos-2026-bfmg/", "accessed": "2026-12-07" }
+      "source": {
+        "name": "Yamaha Motor Việt Nam",
+        "url": "https://yamaha-motor.com.vn/xe/neos-2026-bfmg/",
+        "accessed": "2026-12-07"
+      }
+    },
+    {
+      "slug": "yadea-x-sky",
+      "brand": "Yadea",
+      "name": "X-SKY",
+      "whkm": 35.03,
+      "price": 11990000,
+      "speed": 35,
+      "range": "Trên 60 km",
+      "battery": "48V22Ah",
+      "charge": "8-10 tiếng",
+      "power": "350 W",
+      "maxPower": "700 W",
+      "weight": "73 kg",
+      "brake": "Phanh tang trống/ Phanh tang trống",
+      "source": {
+        "name": "YADEA Việt Nam",
+        "url": "https://www.yadea.com.vn/thong-tin-san-pham/x-sky/",
+        "accessed": "2026-12-24"
+      },
+      "priceSource": "https://www.yadea.com.vn/danh-muc-san-pham/xe-may-dien/"
+    },
+    {
+      "slug": "yadea-x-sky-h",
+      "brand": "Yadea",
+      "name": "X-SKY H",
+      "whkm": null,
+      "price": 11990000,
+      "speed": 38,
+      "range": "65 km",
+      "battery": "48V20Ah",
+      "charge": "8-10 tiếng",
+      "power": "350 W",
+      "maxPower": "1000 W",
+      "weight": "73 kg",
+      "brake": "Tang trống / Tang trống",
+      "source": {
+        "name": "YADEA Việt Nam",
+        "url": "https://www.yadea.com.vn/thong-tin-san-pham/xe-may-dien-yadea-x-sky-h/",
+        "accessed": "2026-12-24"
+      },
+      "priceSource": "https://www.yadea.com.vn/danh-muc-san-pham/xe-may-dien/"
+    },
+    {
+      "slug": "yadea-x-sky-lite",
+      "brand": "Yadea",
+      "name": "X-SKY Lite",
+      "whkm": null,
+      "price": 11990000,
+      "speed": 25,
+      "range": "65 km",
+      "battery": "48V20Ah",
+      "charge": "7-8 tiếng",
+      "power": "240 W",
+      "maxPower": "680 W",
+      "weight": "73 kg",
+      "brake": "Tang trống / Tang trống",
+      "source": {
+        "name": "YADEA Việt Nam",
+        "url": "https://www.yadea.com.vn/thong-tin-san-pham/xe-may-dien-yadea-x-sky-lite/",
+        "accessed": "2026-12-24"
+      },
+      "priceSource": "https://www.yadea.com.vn/danh-muc-san-pham/xe-may-dien/"
+    },
+    {
+      "slug": "yadea-xbull",
+      "brand": "Yadea",
+      "name": "XBULL",
+      "whkm": null,
+      "price": 13990000,
+      "speed": 41,
+      "range": "60 km",
+      "battery": "48V22Ah",
+      "charge": "7-8 tiếng",
+      "power": "400 W",
+      "maxPower": "1000 W",
+      "weight": "79 kg",
+      "brake": "Phanh tang trống/ Phanh tang trống",
+      "source": {
+        "name": "YADEA Việt Nam",
+        "url": "https://www.yadea.com.vn/thong-tin-san-pham/yadea-xbull/",
+        "accessed": "2026-12-24"
+      },
+      "priceSource": "https://www.yadea.com.vn/danh-muc-san-pham/xe-may-dien/"
+    },
+    {
+      "slug": "yadea-xbull-h",
+      "brand": "Yadea",
+      "name": "XBULL H",
+      "whkm": null,
+      "price": 13990000,
+      "speed": 40,
+      "range": "70 km",
+      "battery": "48V22Ah",
+      "charge": "8-10 tiếng",
+      "power": "400 W",
+      "maxPower": "1000 W",
+      "weight": "79 kg",
+      "brake": "Phanh tang trống/ Phanh tang trống",
+      "source": {
+        "name": "YADEA Việt Nam",
+        "url": "https://www.yadea.com.vn/thong-tin-san-pham/yadea-xbull-h/",
+        "accessed": "2026-12-24"
+      },
+      "priceSource": "https://www.yadea.com.vn/danh-muc-san-pham/xe-may-dien/"
+    },
+    {
+      "slug": "yadea-icandy",
+      "brand": "Yadea",
+      "name": "iCANDY",
+      "whkm": null,
+      "price": 14790000,
+      "speed": 39,
+      "range": "70 km",
+      "battery": "Ắc quy Thiên Năng 48V20Ah",
+      "charge": null,
+      "power": "350 W",
+      "maxPower": "1000 W",
+      "weight": "83 kg",
+      "brake": "Tang trống",
+      "source": {
+        "name": "YADEA Việt Nam",
+        "url": "https://www.yadea.com.vn/thong-tin-san-pham/yadea-icandy/",
+        "accessed": "2026-12-24"
+      },
+      "priceSource": "https://www.yadea.com.vn/danh-muc-san-pham/xe-may-dien/"
+    },
+    {
+      "slug": "yadea-icandy-lite",
+      "brand": "Yadea",
+      "name": "iCANDY Lite",
+      "whkm": null,
+      "price": 14790000,
+      "speed": 24,
+      "range": "65 km",
+      "battery": "Ắc quy Thiên Năng 48V20Ah",
+      "charge": "7-8 tiếng",
+      "power": "240 W",
+      "maxPower": "680 W",
+      "weight": "83 kg",
+      "brake": "Tang trống (Thủ công)",
+      "source": {
+        "name": "YADEA Việt Nam",
+        "url": "https://www.yadea.com.vn/thong-tin-san-pham/yadea-icandy-lite/",
+        "accessed": "2026-12-24"
+      },
+      "priceSource": "https://www.yadea.com.vn/danh-muc-san-pham/xe-may-dien/"
+    },
+    {
+      "slug": "yadea-icute",
+      "brand": "Yadea",
+      "name": "iCUTE",
+      "whkm": 33.5,
+      "price": 15490000,
+      "speed": 30,
+      "range": "77 km",
+      "battery": "48V22Ah",
+      "charge": "7-8 tiếng",
+      "power": "400 W",
+      "maxPower": "1050 W",
+      "weight": "80 kg",
+      "brake": "Tang trống/ Tang trống",
+      "source": {
+        "name": "YADEA Việt Nam",
+        "url": "https://www.yadea.com.vn/thong-tin-san-pham/yadea-icute/",
+        "accessed": "2026-12-24"
+      },
+      "priceSource": "https://www.yadea.com.vn/danh-muc-san-pham/xe-may-dien/"
+    },
+    {
+      "slug": "yadea-icute-h",
+      "brand": "Yadea",
+      "name": "iCUTE H",
+      "whkm": null,
+      "price": 15490000,
+      "speed": 38,
+      "range": "70 km",
+      "battery": "48V22Ah",
+      "charge": "7-8 tiếng",
+      "power": "350 W",
+      "maxPower": "1000 W",
+      "weight": "80 kg",
+      "brake": "Tang trống/ Tang trống",
+      "source": {
+        "name": "YADEA Việt Nam",
+        "url": "https://www.yadea.com.vn/thong-tin-san-pham/yadea-icute-h/",
+        "accessed": "2026-12-24"
+      },
+      "priceSource": "https://www.yadea.com.vn/danh-muc-san-pham/xe-may-dien/"
+    },
+    {
+      "slug": "yadea-omee",
+      "brand": "Yadea",
+      "name": "OMEE",
+      "whkm": null,
+      "price": 15990000,
+      "speed": 48,
+      "range": "89 km",
+      "battery": "48V30Ah",
+      "charge": "6-8h",
+      "power": "1000 W",
+      "maxPower": "1350 W",
+      "weight": "68 kg",
+      "brake": "Trước đĩa sau tang trống",
+      "source": {
+        "name": "YADEA Việt Nam",
+        "url": "https://www.yadea.com.vn/thong-tin-san-pham/yadea-omee/",
+        "accessed": "2026-12-24"
+      },
+      "priceSource": "https://www.yadea.com.vn/danh-muc-san-pham/xe-may-dien/"
+    },
+    {
+      "slug": "yadea-vekoo",
+      "brand": "Yadea",
+      "name": "VEKOO",
+      "whkm": 37.62,
+      "price": 15990000,
+      "speed": 38,
+      "range": "65 km",
+      "battery": "Graphene TTFAR 48V22Ah",
+      "charge": "8-10h",
+      "power": "400 W",
+      "maxPower": "1000 W",
+      "weight": "82 kg",
+      "brake": "Tang trống/ Tang trống",
+      "source": {
+        "name": "YADEA Việt Nam",
+        "url": "https://www.yadea.com.vn/thong-tin-san-pham/vekoo/",
+        "accessed": "2026-12-24"
+      },
+      "priceSource": "https://www.yadea.com.vn/danh-muc-san-pham/xe-may-dien/"
+    },
+    {
+      "slug": "yadea-xzone",
+      "brand": "Yadea",
+      "name": "X-ZONE",
+      "whkm": null,
+      "price": 15990000,
+      "speed": 41,
+      "range": "65 km",
+      "battery": "48V22Ah",
+      "charge": "8-10 tiếng",
+      "power": "400 W",
+      "maxPower": "1,050 W",
+      "weight": null,
+      "brake": "Phanh tang trống/ Phanh tang trống",
+      "source": {
+        "name": "YADEA Việt Nam",
+        "url": "https://www.yadea.com.vn/thong-tin-san-pham/zxone/",
+        "accessed": "2026-12-24"
+      },
+      "priceSource": "https://www.yadea.com.vn/danh-muc-san-pham/xe-may-dien/"
+    },
+    {
+      "slug": "yadea-vigor-nang-cap",
+      "brand": "Yadea",
+      "name": "VIGOR NÂNG CẤP",
+      "whkm": 37.41,
+      "price": 16190000,
+      "speed": 46,
+      "range": "70 km",
+      "battery": "60V22Ah TTFAR – 60V20Ah Thiên Năng",
+      "charge": "7-8 tiếng",
+      "power": "800 W",
+      "maxPower": "1500 W",
+      "weight": "93 kg",
+      "brake": "Phanh đĩa/ Tang trống",
+      "source": {
+        "name": "YADEA Việt Nam",
+        "url": "https://www.yadea.com.vn/thong-tin-san-pham/yadea-vigor-2025/",
+        "accessed": "2026-12-24"
+      },
+      "priceSource": "https://www.yadea.com.vn/danh-muc-san-pham/xe-may-dien/"
+    },
+    {
+      "slug": "yadea-vigor-h",
+      "brand": "Yadea",
+      "name": "VIGOR H",
+      "whkm": null,
+      "price": 16490000,
+      "speed": 46,
+      "range": "80 km",
+      "battery": "60V22Ah hoặc 60V20Ah",
+      "charge": "7-8 tiếng",
+      "power": "800 W",
+      "maxPower": "1500 W",
+      "weight": "91 kg",
+      "brake": "Phanh đĩa/ Tang trống",
+      "source": {
+        "name": "YADEA Việt Nam",
+        "url": "https://www.yadea.com.vn/thong-tin-san-pham/yadea-vigor-h/",
+        "accessed": "2026-12-24"
+      },
+      "priceSource": "https://www.yadea.com.vn/danh-muc-san-pham/xe-may-dien/"
+    },
+    {
+      "slug": "yadea-odora-s2",
+      "brand": "Yadea",
+      "name": "ODORA S2",
+      "whkm": null,
+      "price": 16500000,
+      "speed": 46,
+      "range": "80 km",
+      "battery": "60V22Ah & 60V20Ah",
+      "charge": "7-8 tiếng",
+      "power": "600 W",
+      "maxPower": "1500 W",
+      "weight": "99 kg",
+      "brake": "Phanh đĩa/ Tang trống",
+      "source": {
+        "name": "YADEA Việt Nam",
+        "url": "https://www.yadea.com.vn/thong-tin-san-pham/yadea-odora-s2/",
+        "accessed": "2026-12-24"
+      },
+      "priceSource": "https://www.yadea.com.vn/danh-muc-san-pham/xe-may-dien/"
+    },
+    {
+      "slug": "yadea-odora-h",
+      "brand": "Yadea",
+      "name": "ODORA H",
+      "whkm": null,
+      "price": 16690000,
+      "speed": 49,
+      "range": "85 km",
+      "battery": "60V22Ah",
+      "charge": "7-8 tiếng",
+      "power": "800 W",
+      "maxPower": "1500 W",
+      "weight": "91 kg",
+      "brake": "Phanh đĩa/ Tang trống",
+      "source": {
+        "name": "YADEA Việt Nam",
+        "url": "https://www.yadea.com.vn/thong-tin-san-pham/yadea-odora-h/",
+        "accessed": "2026-12-24"
+      },
+      "priceSource": "https://www.yadea.com.vn/danh-muc-san-pham/xe-may-dien/"
+    },
+    {
+      "slug": "yadea-ocean",
+      "brand": "Yadea",
+      "name": "OCEAN",
+      "whkm": 47.54,
+      "price": 18190000,
+      "speed": 46,
+      "range": "76 km",
+      "battery": "60V22Ah",
+      "charge": "7-8 tiếng",
+      "power": "800 W",
+      "maxPower": "1600 W",
+      "weight": "93 kg",
+      "brake": "Phanh đĩa/ Tang trống",
+      "source": {
+        "name": "YADEA Việt Nam",
+        "url": "https://www.yadea.com.vn/thong-tin-san-pham/yadea-ocean/",
+        "accessed": "2026-12-24"
+      },
+      "priceSource": "https://www.yadea.com.vn/danh-muc-san-pham/xe-may-dien/"
+    },
+    {
+      "slug": "yadea-ova",
+      "brand": "Yadea",
+      "name": "OVA",
+      "whkm": null,
+      "price": 18190000,
+      "speed": 44,
+      "range": "80 km",
+      "battery": "60V22Ah",
+      "charge": "7-8 tiếng",
+      "power": "350 W",
+      "maxPower": "1450 W",
+      "weight": "88 kg",
+      "brake": null,
+      "source": {
+        "name": "YADEA Việt Nam",
+        "url": "https://www.yadea.com.vn/thong-tin-san-pham/yadea-ova/",
+        "accessed": "2026-12-24"
+      },
+      "priceSource": "https://www.yadea.com.vn/danh-muc-san-pham/xe-may-dien/"
+    },
+    {
+      "slug": "yadea-vekoo-h",
+      "brand": "Yadea",
+      "name": "VEKOO H",
+      "whkm": null,
+      "price": 18990000,
+      "speed": 47,
+      "range": "85 km",
+      "battery": "48V30Ah",
+      "charge": "8 – 10 tiếng",
+      "power": "1000 W",
+      "maxPower": "1400 W",
+      "weight": "66 kg",
+      "brake": "Tang trống / Tang trống",
+      "source": {
+        "name": "YADEA Việt Nam",
+        "url": "https://www.yadea.com.vn/thong-tin-san-pham/yadea-vekoo-h/",
+        "accessed": "2026-12-24"
+      },
+      "priceSource": "https://www.yadea.com.vn/danh-muc-san-pham/xe-may-dien/"
+    },
+    {
+      "slug": "yadea-orla-h",
+      "brand": "Yadea",
+      "name": "Orla H",
+      "whkm": null,
+      "price": 21690000,
+      "speed": 48,
+      "range": "80 km",
+      "battery": "Ắc quy 60V22Ah",
+      "charge": null,
+      "power": "800 W",
+      "maxPower": "1700 W",
+      "weight": "108 kg",
+      "brake": "Phanh đĩa trước, phanh tang trống sau",
+      "source": {
+        "name": "YADEA Việt Nam",
+        "url": "https://www.yadea.com.vn/thong-tin-san-pham/yadea-orla-h/",
+        "accessed": "2026-12-24"
+      },
+      "priceSource": "https://www.yadea.com.vn/danh-muc-san-pham/xe-may-dien/"
+    },
+    {
+      "slug": "yadea-orla",
+      "brand": "Yadea",
+      "name": "ORLA P",
+      "whkm": null,
+      "price": 21690000,
+      "speed": 48,
+      "range": "65 km",
+      "battery": "60V22Ah",
+      "charge": "7-8 tiếng",
+      "power": "800 W",
+      "maxPower": "1700 W",
+      "weight": "108 kg",
+      "brake": "Trước đĩa/ Sau tang trống",
+      "source": {
+        "name": "YADEA Việt Nam",
+        "url": "https://www.yadea.com.vn/thong-tin-san-pham/yadea-orla-2024/",
+        "accessed": "2026-12-24"
+      },
+      "priceSource": "https://www.yadea.com.vn/danh-muc-san-pham/xe-may-dien/"
+    },
+    {
+      "slug": "yadea-ossy",
+      "brand": "Yadea",
+      "name": "OSSY",
+      "whkm": 44.55,
+      "price": 23190000,
+      "speed": 46,
+      "range": "80 km",
+      "battery": "Graphene TTFAR 72V22Ah",
+      "charge": "7~8h",
+      "power": "1200 W",
+      "maxPower": "2500 W",
+      "weight": null,
+      "brake": "trước sau phanh đĩa",
+      "source": {
+        "name": "YADEA Việt Nam",
+        "url": "https://www.yadea.com.vn/thong-tin-san-pham/yadea-ossy/",
+        "accessed": "2026-12-24"
+      },
+      "priceSource": "https://www.yadea.com.vn/danh-muc-san-pham/xe-may-dien/"
+    },
+    {
+      "slug": "yadea-oris-h",
+      "brand": "Yadea",
+      "name": "ORIS H",
+      "whkm": null,
+      "price": 27490000,
+      "speed": 50,
+      "range": "120 km",
+      "battery": "72V30Ah",
+      "charge": "5-6h",
+      "power": "1200 W",
+      "maxPower": "2450 W",
+      "weight": "88 kg",
+      "brake": "Trước đĩa/ Sau tang trống",
+      "source": {
+        "name": "YADEA Việt Nam",
+        "url": "https://www.yadea.com.vn/thong-tin-san-pham/yadea-oris-h/",
+        "accessed": "2026-12-24"
+      },
+      "priceSource": "https://www.yadea.com.vn/danh-muc-san-pham/xe-may-dien/"
+    },
+    {
+      "slug": "yadea-osta",
+      "brand": "Yadea",
+      "name": "OSTA",
+      "whkm": null,
+      "price": 28990000,
+      "speed": 63,
+      "range": "180 km",
+      "battery": "Pin Lithium 72V30Ah",
+      "charge": null,
+      "power": "1500 W",
+      "maxPower": "2750 W",
+      "weight": "107 kg",
+      "brake": "Phanh đĩa trước và sau",
+      "source": {
+        "name": "YADEA Việt Nam",
+        "url": "https://www.yadea.com.vn/thong-tin-san-pham/yadea-osta-2026/",
+        "accessed": "2026-12-24"
+      },
+      "priceSource": "https://www.yadea.com.vn/danh-muc-san-pham/xe-may-dien/"
+    },
+    {
+      "slug": "yadea-voltguad-p-l",
+      "brand": "Yadea",
+      "name": "VOLTGUARD P-L",
+      "whkm": null,
+      "price": 29490000,
+      "speed": 60,
+      "range": "120 km",
+      "battery": "72V30Ah",
+      "charge": "5-6h",
+      "power": "1500 W",
+      "maxPower": "2800 W",
+      "weight": "105 kg",
+      "brake": "Phanh đĩa trước sau an toàn",
+      "source": {
+        "name": "YADEA Việt Nam",
+        "url": "https://www.yadea.com.vn/thong-tin-san-pham/yadea-voltguard-p-l/",
+        "accessed": "2026-12-24"
+      },
+      "priceSource": "https://www.yadea.com.vn/danh-muc-san-pham/xe-may-dien/"
+    },
+    {
+      "slug": "yadea-velax",
+      "brand": "Yadea",
+      "name": "VELAX",
+      "whkm": null,
+      "price": 31490000,
+      "speed": 64,
+      "range": "80 km",
+      "battery": "72V30Ah",
+      "charge": null,
+      "power": "2000 W",
+      "maxPower": null,
+      "weight": null,
+      "brake": "Phanh đĩa trước & sau + CBS",
+      "source": {
+        "name": "YADEA Việt Nam",
+        "url": "https://www.yadea.com.vn/thong-tin-san-pham/yadea-velax/",
+        "accessed": "2026-12-24"
+      },
+      "priceSource": "https://www.yadea.com.vn/danh-muc-san-pham/xe-may-dien/"
+    },
+    {
+      "slug": "yadea-velax-p",
+      "brand": "Yadea",
+      "name": "VELAX P",
+      "whkm": null,
+      "price": 33990000,
+      "speed": 68,
+      "range": "190 km",
+      "battery": "Pin Lithium 72V30Ah (Tùy chọn lên 72V60Ah)",
+      "charge": "6 – 8h",
+      "power": "2000 W",
+      "maxPower": "3050 W",
+      "weight": "111 kg hoặc 121 kg",
+      "brake": "Phanh đĩa + CBS trước sau",
+      "source": {
+        "name": "YADEA Việt Nam",
+        "url": "https://www.yadea.com.vn/thong-tin-san-pham/yadea-velax-p/",
+        "accessed": "2026-12-24"
+      },
+      "priceSource": "https://www.yadea.com.vn/danh-muc-san-pham/xe-may-dien/"
+    },
+    {
+      "slug": "yadea-velax-h-plus",
+      "brand": "Yadea",
+      "name": "VELAX H PLUS",
+      "whkm": null,
+      "price": 38990000,
+      "speed": 68,
+      "range": "163 km",
+      "battery": "72V45Ah",
+      "charge": "6-8h",
+      "power": "2000 W",
+      "maxPower": "3050 W",
+      "weight": "121 kg",
+      "brake": "Phanh đĩa + CBS trước sau",
+      "source": {
+        "name": "YADEA Việt Nam",
+        "url": "https://www.yadea.com.vn/thong-tin-san-pham/yadea-velax-h-plus/",
+        "accessed": "2026-12-24"
+      },
+      "priceSource": "https://www.yadea.com.vn/danh-muc-san-pham/xe-may-dien/"
+    },
+    {
+      "slug": "yadea-voltguard-u50",
+      "brand": "Yadea",
+      "name": "VOLTGUARD U50",
+      "whkm": null,
+      "price": 38990000,
+      "speed": 63,
+      "range": "200 km",
+      "battery": "72V50Ah",
+      "charge": "5-6h",
+      "power": "1500 W",
+      "maxPower": "2800 W",
+      "weight": "118 kg",
+      "brake": "Phanh đĩa trước sau an toàn",
+      "source": {
+        "name": "YADEA Việt Nam",
+        "url": "https://www.yadea.com.vn/thong-tin-san-pham/yadea-voltguard-u50/",
+        "accessed": "2026-12-24"
+      },
+      "priceSource": "https://www.yadea.com.vn/danh-muc-san-pham/xe-may-dien/"
+    },
+    {
+      "slug": "yadea-voltguard-u80",
+      "brand": "Yadea",
+      "name": "VOLTGUARD U80",
+      "whkm": null,
+      "price": 38990000,
+      "speed": 64,
+      "range": "280 km",
+      "battery": "LFP 72V50Ah (có thể lắp thêm pin phụ 72V30Ah)",
+      "charge": "5-6 tiếng",
+      "power": "1500 W",
+      "maxPower": "2800 W",
+      "weight": "112 kg",
+      "brake": "Phanh đĩa trước/sau",
+      "source": {
+        "name": "YADEA Việt Nam",
+        "url": "https://www.yadea.com.vn/thong-tin-san-pham/yadea-voltguard-u80-2pin/",
+        "accessed": "2026-12-24"
+      },
+      "priceSource": "https://www.yadea.com.vn/danh-muc-san-pham/xe-may-dien/"
+    },
+    {
+      "slug": "yadea-vora",
+      "brand": "Yadea",
+      "name": "VORA",
+      "whkm": null,
+      "price": 42990000,
+      "speed": 60,
+      "range": "200-280 km",
+      "battery": "Tiêu chuẩn 72V50Ah – Pin phụ 72V30Ah",
+      "charge": "6-8 tiếng",
+      "power": "1500 W",
+      "maxPower": "2630 W",
+      "weight": "114 kg",
+      "brake": null,
+      "source": {
+        "name": "YADEA Việt Nam",
+        "url": "https://www.yadea.com.vn/thong-tin-san-pham/yadea-vora/",
+        "accessed": "2026-12-24"
+      },
+      "priceSource": "https://www.yadea.com.vn/danh-muc-san-pham/xe-may-dien/"
+    },
+    {
+      "slug": "yadea-velax-u",
+      "brand": "Yadea",
+      "name": "VELAX U",
+      "whkm": null,
+      "price": 52990000,
+      "speed": 94,
+      "range": "173 km",
+      "battery": "74V27Ah × 2",
+      "charge": null,
+      "power": "3000 W",
+      "maxPower": "4737 W",
+      "weight": "121 kg",
+      "brake": "Phanh đĩa trước & sau + CBS",
+      "source": {
+        "name": "YADEA Việt Nam",
+        "url": "https://www.yadea.com.vn/thong-tin-san-pham/yadea-velax-u-2026/",
+        "accessed": "2026-12-24"
+      },
+      "priceSource": "https://www.yadea.com.vn/danh-muc-san-pham/xe-may-dien/"
     }
   ]
 }
