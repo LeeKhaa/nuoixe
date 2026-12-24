@@ -12,7 +12,7 @@ export default function Audit() {
   const L = useLoad(() => Promise.all([api('posts'), meta()]));
   const [only, setOnly] = useState<'cu' | 'so' | ''>('cu');
   const [probe, setProbe] = useState<{ done: number; total: number; res: Record<string, Probe> } | null>(null);
-  const head = <Head title="Kiểm bài cũ" sub="Bài lâu chưa xem lại, số tiền gõ tay (không tự cập nhật như ô {{khóa}}) và link hỏng. Mở bài, sửa rồi bấm Cập nhật: ngày cập nhật của bài đổi theo."><ReloadBtn reload={() => L.reload()} /></Head>;
+  const head = <Head title="Kiểm bài cũ" sub="Bài lâu chưa xem lại, số tiền gõ tay (không tự cập nhật như ô {{khóa}}) và link hỏng. Mở bài, sửa rồi bấm Cập nhật: bài được tính là đã xem lại, ngày đăng giữ nguyên."><ReloadBtn reload={() => L.reload()} /></Head>;
   if (L.error) return <>{head}<ErrorBox e={L.error} /></>;
   if (!L.data) return <>{head}<Loading /></>;
   const [p, m] = L.data;

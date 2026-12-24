@@ -4,6 +4,10 @@
 - Không có việc code nào dở. Commit gần nhất: rút 5 title > 60 ký tự, sửa mô tả /bang-so-lieu, xoá ảnh chụp thử ở gốc repo
   → `kiem-seo.js` P0/P1/P2 đều = 0.
 
+## Sửa 24/12: /admin sửa bài làm CI đỏ
+- `finish()` trong worker/admin.js từng ghi `updated:` khi sửa bài đã đăng, trái quy tắc giữ ngày gốc (chủ web 14/12) nên test đỏ.
+  Nay không ghi `updated`, chỉ cập nhật `reviewed`; bài cũ còn `updated` thì lần lưu sau tự bỏ.
+
 ## Đổi 23/12: chuẩn E-E-A-T cho bài viết
 - `viet-bai.md` mục "Chuẩn E-E-A-T" + cổng chất lượng 4c ở `dang-bai.md`; nguồn nêu bằng chữ, không link (chủ web chốt 23/12).
 - `checkTrust()` trong blog.check.js chặn bài nháp của bot: không nêu tên nguồn, nguồn mơ hồ, giả trải nghiệm, tự điền `trai_nghiem`,

@@ -285,8 +285,10 @@ export function compose(oldRaw, input, action, now = vnNow()) {
 }
 function finish(doc, body, action, wasDraft, now) {
   const today = now.slice(0, 10);
+  // Sửa bài giữ ngày đăng gốc (chủ web 14/12): không ghi updated, ngày xem lại nằm ở reviewed
+  doc.delete('updated');
   if (action === 'publish') {
-    if (wasDraft) { doc.set('date', now); doc.delete('updated'); } else doc.set('updated', now);
+    if (wasDraft) doc.set('date', now);
     doc.set('reviewed', today);
     doc.delete('draft');
   } else {

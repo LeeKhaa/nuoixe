@@ -26,7 +26,6 @@ faq:
     a: Biển cửa chui vẽ một khối đen nhọn đầu, khoét lỗ vòm trống ở giữa. Biển đường hầm vẽ miệng hầm vòm tròn, bên trong có mặt đường chạy sâu vào.
   - q: Dưới gầm cầu vượt có được quay đầu xe không?
     a: Không, trừ khi có người điều khiển giao thông hướng dẫn hoặc biển báo tạm thời cho phép, theo khoản 4 Điều 15 Luật Trật tự, an toàn giao thông đường bộ.
-updated: 2026-12-24T12:52
 ---
 ## Biển báo cửa chui là gì?
 

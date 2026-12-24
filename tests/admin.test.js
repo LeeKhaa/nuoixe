@@ -158,15 +158,15 @@ test('bài tự viết: chỉ chặn ô số sai (làm hỏng bản dựng); ti�
   assert.equal(r2.status, 200);
 });
 
-test('ghép bài: giữ khóa không sửa được (ảnh, từ khóa), cập nhật bài đã đăng ghi updated, ẩn bài = về nháp', () => {
-  const raw = '---\ntitle: "Cũ"\ndate: 2026-12-06T09:04\nkeyword: "từ khóa"\ncategory: chi-phi\nanh:\n  - commons: "File:A.jpg"\n    alt: "mô tả ảnh đủ dài để đạt"\n---\nThân bài cũ.\n';
+test('ghép bài: giữ khóa không sửa được (ảnh, từ khóa), cập nhật bài đã đăng giữ ngày gốc (không ghi updated), ẩn bài = về nháp', () => {
+  const raw = '---\ntitle: "Cũ"\ndate: 2026-12-06T09:04\nupdated: 2026-12-08T09:00\nkeyword: "từ khóa"\ncategory: chi-phi\nanh:\n  - commons: "File:A.jpg"\n    alt: "mô tả ảnh đủ dài để đạt"\n---\nThân bài cũ.\n';
   const out = compose(raw, { ...editable(raw), title: 'Tiêu đề mới', body: 'Thân bài mới.\n' }, 'publish', '2026-12-11T10:00');
   const front = parseYaml(out.split('\n---\n')[0].slice(4));
   assert.equal(front.title, 'Tiêu đề mới');
   assert.equal(front.keyword, 'từ khóa');
   assert.equal(front.anh[0].commons, 'File:A.jpg');
   assert.equal(front.date, '2026-12-06T09:04', 'giữ ngày đăng đầu');
-  assert.equal(front.updated, '2026-12-11T10:00');
+  assert.equal(front.updated, undefined, 'updated làm hỏng CI và đổi ngày hiển thị');
   assert.equal(front.reviewed, '2026-12-11');
   assert.ok(out.endsWith('---\nThân bài mới.\n'));
   const hid = parseYaml(compose(out, editable(out), 'hide').split('\n---\n')[0].slice(4));
