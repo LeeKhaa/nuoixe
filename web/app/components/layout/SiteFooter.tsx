@@ -28,7 +28,7 @@ export function SiteFooter({ site, menu, hubs }: Pick<PageData, 'site' | 'menu' 
           </ul></nav>
         </div>
         <div className="site-footer__legal">
-          <span>© {site.year} {site.name}.</span>
+          <span>© {site.year} {site.name}</span>
         </div>
       </div>
     </footer>

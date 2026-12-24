@@ -215,3 +215,5 @@ section[aria-labelledby="thue-phi"] .hm-scroll { display: none; }
 .hm-fees__grp li { display: flex; justify-content: space-between; gap: var(--space-3); font-size: 15px; color: var(--muted); }
 .hm-fees__grp li b { color: var(--ink); font-size: 16px; font-variant-numeric: tabular-nums; }
 .hm-fees__cta { display: block; margin-top: var(--space-3); font-weight: 600; }
+.site-footer { padding-bottom: calc(var(--space-3) + env(safe-area-inset-bottom)); }
+.site-footer__legal { align-items: center; }

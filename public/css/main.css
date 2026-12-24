@@ -1664,3 +1664,6 @@ a.bn-thumb { text-decoration: none; }
 /* Máy tính giữ danh sách chữ; lưới chỉ hiện trên điện thoại (chủ web duyệt 24/12) */
 .hm-tgrid { display: none; }
 .hm-fees { display: none; }
+/* Footer: dòng © ở giữa, sát mép dưới (chủ web 24/12) */
+.site-footer { padding-bottom: var(--space-3); }
+.site-footer__legal { justify-content: center; text-align: center; padding-top: var(--space-3); }
