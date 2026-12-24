@@ -8,14 +8,14 @@ category: luat-xe
 tool: /gia-lan-banh
 cars: [vision, wave-alpha-110]
 anh:
-  - tim: "hanoi motorbikes traffic street"
-    alt: "Dòng xe máy trên phố Hà Nội trước ngày quy định mới"
-  - tim: "delivery rider motorbike hanoi"
-    alt: "Tài xế giao hàng đi xe máy trên phố Hà Nội"
-  - tim: "honda motorbike shop vietnam"
+  - pexels: "36714004"
+    alt: "Hàng xe máy chờ đèn đỏ trước ngày có quy định mới"
+  - pexels: "37059721"
+    alt: "Người giao hàng đi xe máy trên phố Trần Hưng Đạo, Hà Nội"
+  - tim: "motorcycle dealership showroom vietnam scooters"
     alt: "Xe máy bày bán tại cửa hàng ở Việt Nam"
-  - tim: "petrol station vietnam motorbike"
-    alt: "Người đi xe máy đổ xăng tại cây xăng Việt Nam"
+  - pexels: "19059918"
+    alt: "Xe máy chờ đổ xăng buổi tối tại cây xăng Petrolimex"
 summary: "Quy định giao thông mới từ 1/1/2027 đang được chia sẻ dày đặc: bỏ tem, siết khí thải, cấm xe xăng, tăng thuế. Đọc lướt thì tưởng việc nào cũng tới lượt xe máy, trong khi vài thay đổi chạm thẳng vào ví bạn lại ít ai nhắc. Xem bảng phân loại để biết việc nào của mình, việc nào chưa cần lo."
 faq:
   - q: "Từ 1/1/2027 xe máy có phải kiểm định khí thải không?"
@@ -45,14 +45,14 @@ Bảng gom từ Nhân Dân và VnExpress ngày 22/12/2026, Thanh Niên và Thư�
 
 ## Hà Nội cấm xe ôm công nghệ chạy xăng: cấm ai, ở đâu?
 
-Theo Nhân Dân ngày 22/12/2026, từ 1/1/2027 đến hết 31/12/2027, **xe mô tô, xe gắn máy chạy xăng dùng để chở khách, giao hàng qua ứng dụng không được lưu thông trong vùng phát thải thấp** thuộc phường Hoàn Kiếm và Cửa Nam. Hãng ứng dụng phải điều hướng để không xếp xe thuộc diện cấm vào vùng.
+Theo Nhân Dân ngày 22/12/2026, từ 1/1/2027 đến hết 31/12/2027, **xe mô tô, xe gắn máy chạy xăng dùng để chở khách, giao hàng qua ứng dụng không được lưu thông trong vùng phát thải thấp** thuộc phường Hoàn Kiếm và Cửa Nam. Hãng ứng dụng phải điều hướng để không xếp xe thuộc diện cấm vào vùng. Dân trí cùng ngày chỉ nhắc lệnh cấm này ở Khu vực 3 (quanh Nguyễn Du, Trần Hưng Đạo, Lê Duẩn), nên tài xế cẩn thận thì cứ coi cả hai phường là vùng không nhận cuốc bằng xe xăng.
 
 Xe máy cá nhân không bị áp lệnh cấm này. Có hai điều người đi xe cá nhân vẫn cần nhớ:
 
 - **Khu vực 1**, phần lõi quanh phố đi bộ hồ Hoàn Kiếm và chợ đêm, cấm mọi xe từ 19h đến 24h thứ Sáu, thứ Bảy, Chủ nhật. Đi xe điện cũng không được miễn.
 - Thành phố mới **khuyến khích** hạn chế đi xe mô tô sản xuất trước 2008, xe gắn máy sản xuất trước 2016 trong vùng. Khuyến khích thì chưa phải cấm. Mốc cấm theo mức khí thải với xe cá nhân là 1/1/2028.
 
-![Tài xế giao hàng đi xe máy trên phố Hà Nội](anh-2)
+![Người giao hàng đi xe máy trên phố Trần Hưng Đạo, Hà Nội](anh-2)
 
 Các bài báo chúng tôi đọc chưa nêu mức phạt riêng cho xe ứng dụng đi vào vùng cấm. Ranh giới từng khu vực và cách tự xem xe mình có qua được mốc 2028 hay không nằm ở bài [cấm xe máy xăng Vành đai 1](/blog/cam-xe-may-xang-vanh-dai-1).
 
@@ -99,7 +99,7 @@ Vì vậy **đừng vội xuống tiền chỉ vì sợ thuế**. Giá đại l�
 - **Phương án 1 (Bộ Tài chính nghiêng về phương án này)**: thu lại VAT 10%, giữ thuế bảo vệ môi trường ở mức 0 đồng tới hết 31/3/2027. Giá xăng dự kiến tăng khoảng {{sl.xang-2027-pa1}}.
 - **Phương án 2**: ngoài VAT còn thu lại một phần thuế bảo vệ môi trường với xăng. Giá dự kiến tăng khoảng {{sl.xang-2027-pa2}}.
 
-![Người đi xe máy đổ xăng tại cây xăng Việt Nam](anh-4)
+![Xe máy chờ đổ xăng buổi tối tại cây xăng Petrolimex](anh-4)
 
 Quy ra tiền của một người đi {{vision.ten}} 30 km mỗi ngày, 26 ngày mỗi tháng, tiền xăng tăng thêm **chưa tới 30 nghìn đồng một tháng** ở phương án 1 và chưa tới 50 nghìn đồng ở phương án 2. Chúng tôi tính theo mức ăn xăng hãng công bố ({{vision.l100}} L/100 km), đi phố đông sẽ cao hơn. Người chạy xe cả ngày thì khoản này đáng kể hơn nhiều.
 
