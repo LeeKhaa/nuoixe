@@ -1,0 +1,142 @@
+{
+  "hash": "8017bfdca697",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:Hanoi old city gate motorbike:1:",
+      "nguon": "pexels",
+      "query": "Hanoi old city gate motorbike",
+      "chon": 1,
+      "chosen": "pexels:38004009",
+      "ungVien": [
+        "pexels:38004009",
+        "pexels:38126180",
+        "pexels:38004013",
+        "pexels:35542938",
+        "pexels:38095524",
+        "pexels:6468231",
+        "pexels:38015799",
+        "pexels:38540779",
+        "pixabay:4176310",
+        "pixabay:599202",
+        "pixabay:6753797",
+        "pixabay:6674136"
+      ],
+      "moTa": "Bustling street scene at a historic gate in Hanoi, Vietnam, featuring motorbikes and vibrant flags.",
+      "credit": "Ảnh: Valeria Drozdova · Pexels",
+      "artist": "Valeria Drozdova",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/historic-gate-in-hanoi-vietnam-at-sunset-38004009/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:Hue citadel gate motorbikes:1:",
+      "nguon": "pexels",
+      "query": "Hue citadel gate motorbikes",
+      "chon": 1,
+      "chosen": "pexels:26195284",
+      "ungVien": [
+        "pexels:26195284",
+        "pexels:34861581",
+        "pexels:37552214",
+        "pexels:34571815",
+        "pexels:28999543",
+        "pexels:39315652",
+        "pexels:28999541",
+        "pexels:38568330",
+        "pixabay:5151869",
+        "pixabay:4495221",
+        "pixabay:4495220",
+        "pixabay:4591109"
+      ],
+      "moTa": "Explore the historic beauty of the Meridian Gate in Hue, a testament to Vietnam's rich cultural heritage.",
+      "credit": "Ảnh: Thi Đoàn · Pexels",
+      "artist": "Thi Đoàn",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/meridian-gate-in-hue-in-vietnam-26195284/"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:Vietnam tunnel road motorbikes:1:",
+      "nguon": "pexels",
+      "query": "Vietnam tunnel road motorbikes",
+      "chon": 1,
+      "chosen": "pexels:32331813",
+      "ungVien": [
+        "pexels:32331813",
+        "pexels:6415997",
+        "pexels:27966519",
+        "pexels:27966524",
+        "pexels:5237581",
+        "pexels:40511695",
+        "pexels:27296897",
+        "pexels:14020941",
+        "pixabay:599202",
+        "pixabay:5927265",
+        "pixabay:6674136",
+        "pixabay:6950344"
+      ],
+      "moTa": "Dynamic scene in a Hồ Chí Minh City tunnel featuring cars and motorbikes under warm lights.",
+      "credit": "Ảnh: Nguyên Đoàn · Pexels",
+      "artist": "Nguyên Đoàn",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/vibrant-night-traffic-in-saigon-tunnel-32331813/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:Vietnam motorbike overloaded cargo street:1:",
+      "nguon": "pexels",
+      "query": "Vietnam motorbike overloaded cargo street",
+      "chon": 1,
+      "chosen": "pexels:34971524",
+      "ungVien": [
+        "pexels:34971524",
+        "pexels:37098544",
+        "pexels:37098547",
+        "pexels:34971522",
+        "pexels:39325575",
+        "pexels:33470146",
+        "pexels:37451823",
+        "pexels:28137396",
+        "pixabay:5036506",
+        "pixabay:5826421",
+        "pixabay:4780853",
+        "pixabay:5843476"
+      ],
+      "moTa": "Motorbike overloaded with colorful cargo bags on a sunny street with green helmeted rider.",
+      "credit": "Ảnh: Nguyen Ngoc Tien · Pexels",
+      "artist": "Nguyen Ngoc Tien",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/motorbike-hauling-oversized-cargo-on-street-34971524/"
+    }
+  ]
+}
