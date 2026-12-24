@@ -1686,3 +1686,9 @@ a.bn-thumb { text-decoration: none; }
 
 /* Nút lên đầu trang: chỉ dùng trên điện thoại (mobile.css bật) */
 .to-top { display: none; }
+/* Mức phạt: nút "Xem thêm" chỉ dùng trên điện thoại (máy tính hiện hết) */
+.mp-more { display: none; }
+/* Bảng số liệu: nhóm gập được (máy tính mở sẵn, trông như tiêu đề thường) */
+.sl-grp > summary { list-style: none; cursor: pointer; }
+.sl-grp > summary::-webkit-details-marker { display: none; }
+.sl-n { font-size: 15px; font-weight: 400; color: var(--muted); }

@@ -1,5 +1,5 @@
 // /bang-so-lieu: bảng ô {{khóa}} cho người viết bài (noindex). Giống app/views/pages/bang-so-lieu.html + public/js/bang-so-lieu.js.
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import type { Route } from './+types/bang-so-lieu';
 import type { PageData } from '../types/page';
 import { blog } from '../lib/legacy';
@@ -27,13 +27,13 @@ function CopyBtn({ k }: { k: string }) {
 
 function Table({ rows, words }: { rows: Row[]; words: string[] }) {
   return (
-    <div className="table-wrap"><table className="table sl-t">
+    <div className="table-wrap"><table className="table sl-t t-cards">
       <thead><tr><th scope="col">Ô</th><th scope="col">Ý nghĩa</th><th scope="col" className="is-num">Số hiện tại</th><th scope="col"><span className="visually-hidden">Chép</span></th></tr></thead>
       <tbody>{rows.map((r) => {
         const q = `${r.key} ${r.note}`;
         return (
           <tr key={r.key} data-q={q} hidden={!words.every((w) => fold(q).includes(w))}>
-            <td><code>{r.tag}</code></td><td>{r.note}</td><td className="is-num">{r.value}</td><td><CopyBtn k={r.key} /></td>
+            <td><code>{r.tag}</code></td><td data-l="">{r.note}</td><td className="is-num" data-l="Số hiện tại">{r.value}</td><td className="is-num" data-l=""><CopyBtn k={r.key} /></td>
           </tr>
         );
       })}</tbody>
@@ -45,6 +45,11 @@ export default function BangSoLieu({ loaderData: d }: Route.ComponentProps) {
   const [car, setCar] = useState(d.cars[0]?.slug || '');
   const [q, setQ] = useState('');
   const words = fold(q).split(/\s+/).filter(Boolean);
+  // Điện thoại: các nhóm gập sẵn (trang dài hơn 100 màn), đang tìm thì mở hết
+  useEffect(() => {
+    if (!matchMedia('(max-width: 899px)').matches) return;
+    document.querySelectorAll<HTMLDetailsElement>('details.sl-grp').forEach((el) => { el.open = words.length > 0; });
+  }, [words.length > 0]); // eslint-disable-line react-hooks/exhaustive-deps
   // Số mọi xe gửi gọn 1 khối JSON; chỉ dựng bảng xe đang chọn
   const data = useMemo(() => JSON.parse(d.carJson) as Cars, [d.carJson]);
   const carRows: Row[] = car === d.cars[0]?.slug ? d.firstRows : data.keys.map((k, i) => {
@@ -69,10 +74,10 @@ export default function BangSoLieu({ loaderData: d }: Route.ComponentProps) {
       </section>
 
       {d.groups.map((g) => (
-        <section className="sl-sec" key={g.name}>
-          <h2>{g.name}</h2>
+        <details className="sl-sec sl-grp" key={g.name} open>
+          <summary><h2>{g.name} <span className="sl-n">{g.rows.length} ô</span></h2></summary>
           <Table rows={g.rows} words={words} />
-        </section>
+        </details>
       ))}
     </div>
   );

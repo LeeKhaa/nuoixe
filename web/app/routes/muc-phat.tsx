@@ -1,5 +1,5 @@
 // /muc-phat-xe-may, /muc-phat-o-to: bảng lỗi dựng sẵn, lọc theo loại xe, nhóm lỗi, chữ tìm (hàm match của model)
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import type { Route } from './+types/muc-phat';
 import type { ViewData } from '../types/page';
 import { thongtin } from '../lib/legacy';
@@ -21,6 +21,11 @@ export default function MucPhat({ loaderData: d }: Route.ComponentProps) {
   const items = d.items as Item[];
   const on = useMemo(() => items.map((it) => match(it, pick.g, q, pick.xe)), [items, pick, q]);
   const n = on.filter(Boolean).length;
+  // Điện thoại: hiện 20 lỗi đầu, bấm "Xem thêm" để mở tiếp (mobile.css ẩn dòng data-over; máy tính hiện hết)
+  const STEP = 20;
+  const [limit, setLimit] = useState(STEP);
+  useEffect(() => setLimit(STEP), [pick, q]);
+  const rank = useMemo(() => { let k = 0; return on.map((x) => (x ? k++ : -1)); }, [on]);
   const chip = (k: 'g' | 'xe', c: Chip) => <button className="chip" type="button" key={c.v} aria-pressed={pick[k] === c.v} onClick={() => setPick({ ...pick, [k]: c.v })}>{c.label}</button>;
   return (
     <div className="container tool-page">
@@ -44,7 +49,7 @@ export default function MucPhat({ loaderData: d }: Route.ComponentProps) {
           <div className="tk-card__h"><h2 id="mp-title"><span data-r="count" aria-live="polite">{n}</span> {d.countLabel}</h2><span className="t-small muted">{d.countSub}</span></div>
           <div className="table-wrap"><table className="table mp-table"><colgroup><col /><col className="mp-c-tien" /><col className="mp-c-diem" /><col className="mp-c-them" /><col className="mp-c-cc" /></colgroup>
             <thead><tr><th scope="col">Lỗi</th><th scope="col" className="is-num">Phạt tiền</th><th scope="col" className="is-num">Trừ điểm bằng</th><th scope="col">Phạt thêm</th><th scope="col">Căn cứ (NĐ 168)</th></tr></thead>
-            <tbody>{items.map((it, i) => <tr data-i="" key={i} hidden={!on[i]}>
+            <tbody>{items.map((it, i) => <tr data-i="" key={i} hidden={!on[i]} data-over={rank[i] >= limit ? '' : undefined}>
               <th scope="row">{it.name}{it.nd238 && <> <span className="mp-tag">Sửa theo NĐ 238</span></>}{it.from && <> <span className="mp-tag mp-tag--soon">Áp dụng từ {it.from}</span></>}{it.note && <span className="mp-note">{it.note}</span>}</th>
               <td className="is-num mp-money">{it.money}</td>
               <td className="is-num mp-pts">{it.points ? <span className="badge badge--warning">−{it.points} điểm</span> : <span className="mp-none">–</span>}</td>
@@ -52,6 +57,7 @@ export default function MucPhat({ loaderData: d }: Route.ComponentProps) {
               <td className="mp-ref">{it.ref}</td>
             </tr>)}</tbody>
           </table></div>
+          {n > limit && <button type="button" className="btn btn--secondary mp-more" onClick={() => setLimit(limit + STEP * 2)}>Xem thêm {Math.min(STEP * 2, n - limit)} lỗi <span className="muted">(còn {n - limit})</span></button>}
           <p className="mp-empty" data-r="empty" hidden={n > 0}>Không thấy lỗi nào khớp. Thử từ khác, ví dụ {d.emptyHint}.</p>
           <p className="pg-src">{d.lead}</p>
           <details className="tk-note">

@@ -31,33 +31,33 @@ export default function GiaXang({ loaderData: d }: Route.ComponentProps) {
           <div className="tk-card__h"><h2 id="gx-chart">Giá qua các kỳ</h2><span className="t-small muted">vùng 1, đ/lít</span></div>
           {d.chartD && <PriceChart c={d.chartD} kind="d" />}
           {d.chartM && <PriceChart c={d.chartM} kind="m" />}
-          <div className="table-wrap"><table className="table">
+          <div className="table-wrap"><table className="table t-cards">
             <caption className="visually-hidden">Giá xăng E10 RON 95-III các kỳ điều chỉnh</caption>
             <thead><tr><th scope="col">Kỳ áp dụng</th><th scope="col" className="is-num">Vùng 1</th><th scope="col" className="is-num">Vùng 2</th><th scope="col" className="is-num">So kỳ trước</th></tr></thead>
             <tbody>{(d.rows as Row[]).map((r) => <tr key={r.iso + r.time}>
               <th scope="row"><a href={r.url} rel="noopener" target="_blank"><time dateTime={r.iso}>{r.time} {r.date}</time></a></th>
-              <td className="is-num">{r.v1}</td><td className="is-num">{r.v2}</td>
-              <td className={`is-num${r.down ? ' gx-down' : ''}${r.up ? ' gx-up' : ''}`}>{r.delta}</td>
+              <td className="is-num" data-l="Vùng 1">{r.v1}</td><td className="is-num" data-l="Vùng 2">{r.v2}</td>
+              <td className={`is-num${r.down ? ' gx-down' : ''}${r.up ? ' gx-up' : ''}`} data-l="So kỳ trước">{r.delta}</td>
             </tr>)}</tbody>
           </table></div>
           <p className="tk-note">Lịch sử giá lưu từ kỳ {d.since}, mỗi kỳ mới tự thêm vào. Giá xăng điều chỉnh vào thứ Năm hằng tuần, áp dụng từ 15:00.</p>
         </section>
         <section className="tk-card" aria-labelledby="gx-lit">
           <div className="tk-card__h"><h2 id="gx-lit">Đổ xăng bao nhiêu tiền được bao nhiêu lít?</h2><span className="t-small muted">giá {d.price}/lít</span></div>
-          <div className="table-wrap"><table className="table">
+          <div className="table-wrap"><table className="table t-cards">
             <caption className="visually-hidden">Số lít xăng và quãng đường đi được theo số tiền đổ, giá vùng 1 kỳ này</caption>
             <thead><tr><th scope="col">Đổ</th><th scope="col" className="is-num">Được (lít)</th>{(d.popular as { name: string }[]).map((p) => <th scope="col" className="is-num" key={p.name}>{p.name} đi được</th>)}</tr></thead>
-            <tbody>{(d.byAmount as Amount[]).map((a) => <tr key={a.money}><th scope="row">{a.money}</th><td className="is-num">{a.lit}</td>{a.km?.map((k, i) => <td className="is-num" key={i}>khoảng {k.v} km</td>)}</tr>)}</tbody>
+            <tbody>{(d.byAmount as Amount[]).map((a) => <tr key={a.money}><th scope="row">{a.money}</th><td className="is-num" data-l="Được (lít)">{a.lit}</td>{a.km?.map((k, i) => <td className="is-num" key={i} data-l={`${(d.popular as { name: string }[])[i]?.name} đi được`}>khoảng {k.v} km</td>)}</tr>)}</tbody>
           </table></div>
           <p className="tk-note">Số lít = tiền đổ ÷ giá vùng 1 kỳ này. Số km tính theo mức tiêu hao nhiên liệu hãng công bố, đi thực tế trong phố thường được ít hơn. Xem cách tính chi tiết ở bài <a href="/blog/cach-tinh-tien-xang-di-lam">cách tính tiền xăng đi làm</a>.</p>
         </section>
 
         <section className="tk-card" aria-labelledby="gx-tank">
           <div className="tk-card__h"><h2 id="gx-tank">Đổ đầy bình xăng xe máy hết bao nhiêu tiền?</h2><span className="t-small muted">giá {d.price}/lít</span></div>
-          <div className="table-wrap"><table className="table">
+          <div className="table-wrap"><table className="table t-cards">
             <caption className="visually-hidden">Tiền đổ đầy bình xăng từng mẫu xe máy theo giá vùng 1 kỳ này</caption>
             <thead><tr><th scope="col">Xe</th><th scope="col" className="is-num">Bình xăng (lít)</th><th scope="col" className="is-num">Đổ đầy hết</th></tr></thead>
-            <tbody>{(d.fullTank as Tank[]).map((t) => <tr key={t.slug}><th scope="row"><a href={`/xe/${t.slug}`}>{t.name}</a></th><td className="is-num">{t.tank}</td><td className="is-num">khoảng {t.money}</td></tr>)}</tbody>
+            <tbody>{(d.fullTank as Tank[]).map((t) => <tr key={t.slug}><th scope="row"><a href={`/xe/${t.slug}`}>{t.name}</a></th><td className="is-num" data-l="Bình xăng (lít)">{t.tank}</td><td className="is-num" data-l="Đổ đầy hết">khoảng {t.money}</td></tr>)}</tbody>
           </table></div>
           <p className="tk-note">Dung tích bình theo thông số của hãng; tiền đổ đầy làm tròn 100 đ, tính khi bình cạn hẳn nên đổ thực tế thường ít hơn.</p>
         </section>

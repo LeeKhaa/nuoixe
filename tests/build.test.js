@@ -423,9 +423,9 @@ test('trang giá xăng, xe điện, phí sang tên: kết quả dựng sẵn, c�
   assert.match(gx, /petrolimex\.com\.vn\/ndi\/thong-cao-bao-chi/);
   // Bảng đổ N nghìn được bao nhiêu lít, đổ đầy bình từng xe (link tới trang xe)
   assert.match(gx, /id="gx-lit"/);
-  assert.match(gx, /<th scope="row">20\.000\sđ<\/th><td class="is-num">[\d,]+<\/td>/);
+  assert.match(gx, /<th scope="row">20\.000\sđ<\/th><td class="is-num"[^>]*>[\d,]+<\/td>/);
   assert.match(gx, /id="gx-tank"/);
-  assert.match(gx, /<a href="\/xe\/vision">Honda Vision<\/a><\/th><td class="is-num">4,8<\/td><td class="is-num">khoảng [\d.]+\s?đ</);
+  assert.match(gx, /<a href="\/xe\/vision">Honda Vision<\/a><\/th><td class="is-num"[^>]*>4,8<\/td><td class="is-num"[^>]*>khoảng [\d.]+\s?đ</);
   const xd = read('/xe-dien-hay-xe-xang/index.html');
   assert.match(xd, /data-r="save"[^>]*>[\d.]+\sđ</);
   assert.match(xd, /yamaha-motor\.com\.vn\/xe\/neos/);
@@ -436,13 +436,13 @@ test('trang giá xăng, xe điện, phí sang tên: kết quả dựng sẵn, c�
   const home = read('/index.html');
   for (const h of ['/gia-xang', '/xe-dien-hay-xe-xang', '/phi-sang-ten-xe']) assert.match(home, new RegExp(`href="${h}"`));
   const mp = read('/muc-phat-xe-may/index.html');
-  assert.equal((mp.match(/<tr data-i>/g) || []).length, 36);
+  assert.equal((mp.match(/<tr data-i[ >]/g) || []).length, 36);
   assert.match(mp, /Vượt đèn đỏ[\s\S]*?4–6 triệu[\s\S]*?−4 điểm/);
   assert.match(mp, /congbao\.chinhphu\.vn\/van-ban\/nghi-dinh-so-168-2024/);
   // Ô tô: đủ mọi lỗi trong tệp, nút chuyển Xe máy | Ô tô ở cả 2 trang, lọc loại xe chỉ có ở trang ô tô
   const oto = read('/muc-phat-o-to/index.html');
   const otoData = JSON.parse(fs.readFileSync(new URL('../data/phat-o-to.json', import.meta.url)));
-  assert.equal((oto.match(/<tr data-i>/g) || []).length, otoData.items.length);
+  assert.equal((oto.match(/<tr data-i[ >]/g) || []).length, otoData.items.length);
   assert.ok(otoData.items.length > 200);
   for (const [page, on] of [[mp, '/muc-phat-xe-may'], [oto, '/muc-phat-o-to']]) {
     const tabs = [...page.matchAll(/<nav class="mp-veh"[\s\S]*?<\/nav>/g)][0][0];

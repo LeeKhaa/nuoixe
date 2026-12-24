@@ -35,7 +35,7 @@ export function giaXang(today = vnToday()) {
   const x = ron95();
   const items = fuelHistory(x);
   const old = [...items].reverse(); // cũ → mới cho biểu đồ
-  const chart = (n, w) => lineChart(old.slice(-n).map((i) => ({ label: dm(i.effective), value: i.price, text: formatSo(i.price) })), { w });
+  const chart = (n, w, labelAll) => lineChart(old.slice(-n).map((i) => ({ label: dm(i.effective), value: i.price, text: formatSo(i.price) })), { w, labelAll });
   const prev = items[1];
   const next = nextAdjustment(x.effective, today);
   return {
@@ -53,7 +53,7 @@ export function giaXang(today = vnToday()) {
       product: x.product, source: x.source,
       change: prev ? { down: x.price < prev.price, same: x.price === prev.price, diff: formatVND(Math.abs(x.price - prev.price)), date: formatDate(prev.effective.slice(0, 10)) } : null,
       next: next ? formatDate(next) : null,
-      chartD: chart(12, 1160), chartM: chart(8, 360),
+      chartD: chart(12, 1160), chartM: chart(8, 360, 4), // điện thoại: chỉ ghi số ở điểm cao, thấp, kỳ mới nhất (khỏi đè chữ)
       count: items.length,
       rows: items.map((i, k) => {
         const p = items[k + 1];

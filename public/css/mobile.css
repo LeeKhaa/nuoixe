@@ -299,3 +299,47 @@ main { padding-bottom: var(--space-6); }
 .cp-grid .field__label { text-wrap: balance; }
 /* Thanh kết quả chữ (khí thải, tìm xe): cho xuống 2 dòng thay vì cắt */
 .result-bar__item:only-child .result-bar__value { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; font-size: 16px; line-height: 22px; }
+
+/* ---------- Mức phạt: bộ lọc dính dưới đầu trang, 20 lỗi đầu + "Xem thêm" ---------- */
+form.mp-filter.tk-card {
+  position: sticky; top: calc(var(--header-h) + env(safe-area-inset-top)); z-index: 5;
+  gap: var(--space-2); margin-inline: calc(var(--m-gutter) * -1); padding: var(--space-3) var(--m-gutter);
+  border-radius: 0; border-inline: 0; background: var(--bg); box-shadow: 0 1px 0 var(--line);
+}
+.mp-filter .mp-q { width: 100%; max-width: none; padding-inline: var(--space-3); }
+.mp-row { display: block; }
+.mp-row__h { display: none; }
+.mp-table tbody tr[data-over] { display: none; }
+.mp-more { display: flex; justify-content: center; gap: var(--space-2); width: calc(100% - var(--space-6)); margin: var(--space-4) auto var(--space-2); }
+
+/* ---------- Bảng từ 3 cột (class t-cards): mỗi hàng thành một thẻ ----------
+   Ô đầu là tiêu đề thẻ; ô số xếp cạnh nhau (nhãn ở trên, lấy từ data-l); ô chữ chiếm cả hàng. */
+.table-wrap:has(> .t-cards) { overflow: visible; margin-inline: 0; }
+.t-cards thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.t-cards, .t-cards tbody { display: block; width: 100%; }
+.t-cards tbody tr {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 6em), 1fr)); gap: var(--space-1) var(--space-4);
+  padding: var(--space-3) 0; border-bottom: 1px solid var(--line);
+}
+.t-cards tbody tr:hover { background: none; }
+.t-cards tbody tr[hidden] { display: none; }
+.t-cards tbody :is(th, td) {
+  display: block; min-width: 0 !important; max-width: none !important; padding: 0 !important; border: 0 !important;
+  position: static !important; background: none !important; box-shadow: none !important; text-align: left !important; white-space: normal !important;
+}
+.t-cards tbody :is(th, td):first-child, .t-cards tbody td:not(.is-num) { grid-column: 1 / -1; }
+.t-cards tbody :is(th, td):first-child { font-weight: 600; font-size: 16px; line-height: 24px; color: var(--ink); }
+.t-cards tbody td[data-l]::before { content: attr(data-l); display: block; font-size: 13px; line-height: 18px; color: var(--muted); font-weight: 400; }
+.t-cards tbody td[data-l=""]::before { display: none; }
+.t-cards tbody td.is-num { font-size: 16px; line-height: 24px; }
+/* Bảng số liệu: nút Chép nằm cuối hàng, bên phải */
+.sl-t.t-cards tbody td:last-child { justify-self: end; align-self: end; }
+.sl-grp { gap: 0; border-top: 1px solid var(--line); }
+.sl-grp > summary { display: flex; align-items: center; min-height: 52px; }
+.sl-grp > summary h2 { flex: 1; font-size: 18px; }
+.sl-grp > summary::after { content: "+"; font-size: 22px; color: var(--muted); }
+.sl-grp[open] > summary::after { content: "−"; }
+/* Bảng 2 cột trong bài (không thành thẻ): cho xuống dòng, vừa màn hình */
+.post__body .table:not(.t-cards) :is(th, td) { white-space: normal; }
+.post__body .table:not(.t-cards) :is(th, td):first-child { min-width: 0; max-width: 40vw; }
+.sl-t code { white-space: normal; overflow-wrap: anywhere; }
