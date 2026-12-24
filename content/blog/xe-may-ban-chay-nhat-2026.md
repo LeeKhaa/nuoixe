@@ -90,7 +90,7 @@ Giá xe VinFast áp dụng từ ngày 2/12/2026, theo Auto5. Giá đại lý c�
 
 Hai điều nên để ý khi cầm bảng giá:
 
-- **Giá xe điện có hai kiểu.** Một số bản Evo, Feliz bán rẻ hơn nếu bạn thuê pin, nhưng tiền thuê pin chưa nằm trong giá đó. So với xe xăng thì phải dùng giá kèm pin, hoặc cộng thêm tiền thuê hằng tháng.
+- **Giá xe điện có hai kiểu.** Một số bản Evo, Feliz bán rẻ hơn nếu bạn thuê pin, nhưng tiền thuê pin chưa nằm trong giá đó. So với xe xăng thì phải dùng giá kèm pin, hoặc cộng thêm tiền thuê hằng tháng. Mức phí và điểm hòa vốn từng mẫu có trong bài [thuê pin VinFast bao nhiêu tiền](/blog/thue-pin-vinfast-bao-nhieu-tien).
 - **Giá đại lý chưa phải số tiền cuối.** Còn lệ phí trước bạ, biển số và bảo hiểm. Bạn có thể cộng đủ bằng [công cụ tính giá lăn bánh](/gia-lan-banh).
 
 ## Xe bán chạy có đáng mua hơn không?

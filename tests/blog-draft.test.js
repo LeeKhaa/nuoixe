@@ -47,6 +47,9 @@ test('bắt số AI tự viết, khóa lạ, link ngoài, thiếu từ khóa, tr
   has(checkDraft(draft({ extra: ' Phạt từ 400.000 đồng.' }), { keyword: 'vision hay lead', existing, nums }), 'số tự viết');
   // Ngày, giờ, số hiệu tiêu chuẩn cũng không phải số liệu (bài tin tức hay có)
   assert.deepEqual(checkDraft(draft({ extra: ' Hạn chót 31/12/2026, cấm từ 18h30 đến 21:00 ngày 17/12, theo QCVN 14:2024/BGTVT.' }), { keyword: 'vision hay lead', existing, nums }), []);
+  // Số hiệu biển báo cũng vậy, nhưng số tiền đứng cạnh vẫn bị bắt
+  assert.deepEqual(checkDraft(draft({ extra: ' Gặp biển W.218 hoặc P.117 thì đi chậm.' }), { keyword: 'vision hay lead', existing, nums }), []);
+  has(checkDraft(draft({ extra: ' Bỏ qua biển P.117 bị phạt 450.000 đồng.' }), { keyword: 'vision hay lead', existing, nums }), 'số tự viết');
   has(checkDraft(draft({ extra: ' Hạn chót 31/12, hỗ trợ 450.000 xe.' }), { keyword: 'vision hay lead', existing, nums }), 'số tự viết');
 });
 

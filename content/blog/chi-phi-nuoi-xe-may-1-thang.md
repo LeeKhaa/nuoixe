@@ -37,7 +37,7 @@ Có thể chia làm hai nhóm:
 
 - **Xăng**: khoản lớn nhất với hầu hết mọi người.
 - **Nhớt**: thay theo số km, mỗi lần một khoản.
-- **Bảo dưỡng, hao mòn**: lốp, má phanh, dây curoa (xe tay ga), nhông xích (xe số), bugi, lọc gió.
+- **Bảo dưỡng, hao mòn**: lốp, má phanh, dây curoa (xem [dây curoa xe tay ga bao lâu thay](/blog/day-curoa-xe-tay-ga-bao-lau-thay)), nhông xích (xe số), bugi, lọc gió.
 
 **Khoản cố định** (không đi vẫn mất):
 
