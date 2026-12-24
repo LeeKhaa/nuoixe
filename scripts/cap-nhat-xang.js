@@ -207,7 +207,11 @@ async function probe() {
   const n = latestNotice((await get(LIST)).body);
   console.log('Kỳ mới nhất:', n);
   if (!n) return;
-  const imgs = priceImages((await get(n.url)).body);
+  const page = (await get(n.url)).body;
+  const at = page.search(/mức giá mới như sau/i);
+  // In đoạn thông cáo quanh bảng giá (thẻ img/table giữ nguyên, bỏ script/style) để xem trang đổi cách trình bày ra sao
+  console.log('--- Đoạn sau "mức giá mới như sau" ---\n' + (at < 0 ? '(không thấy câu này)' : page.slice(at, at + 6000).replace(/<(script|style)[\s\S]*?<\/\1>/gi, '').replace(/\s+/g, ' ')));
+  const imgs = priceImages(page);
   console.log('Ảnh sau câu "mức giá mới như sau" (đã bỏ logo):', imgs);
   const img = imgs[0];
   if (!img) return;
