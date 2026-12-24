@@ -18,18 +18,21 @@ anh:
     chu_thich: Ảnh biển báo cửa chui
 summary: "Tấm biển tam giác vàng có hình vòm đen này trông rất giống biển đường hầm, và phòng thi bằng lái hay đặt hai biển cạnh nhau. Ngoài đường, nhầm biển cửa chui còn phiền hơn: thứ bạn cần biết nhất lại không ghi trên biển. Xem bảng phân biệt và cách tự kiểm trước khi chui qua."
 faq:
-  - q: "Biển cửa chui có cấm xe máy không?"
-    a: "Không. Biển cửa chui thuộc nhóm biển nguy hiểm và cảnh báo, chỉ báo trước để bạn giảm tốc độ. Xe máy chỉ bị cấm khi tại đó có thêm biển cấm riêng."
-  - q: "Biển cửa chui thuộc nhóm biển báo nào?"
-    a: "Nhóm biển báo nguy hiểm và cảnh báo theo QCVN 41:2024/BGTVT, nhận ra nhờ hình tam giác, viền đỏ, nền vàng. Đây không phải biển cấm."
-  - q: "Biển cửa chui và biển đường hầm khác nhau thế nào?"
-    a: "Biển cửa chui vẽ một khối đen nhọn đầu, khoét lỗ vòm trống ở giữa. Biển đường hầm vẽ miệng hầm vòm tròn, bên trong có mặt đường chạy sâu vào."
-  - q: "Dưới gầm cầu vượt có được quay đầu xe không?"
-    a: "Không, trừ khi có người điều khiển giao thông hướng dẫn hoặc biển báo tạm thời cho phép, theo khoản 4 Điều 15 Luật Trật tự, an toàn giao thông đường bộ."
+  - q: Biển cửa chui có cấm xe máy không?
+    a: Không. Biển cửa chui thuộc nhóm biển nguy hiểm và cảnh báo, chỉ báo trước để bạn giảm tốc độ. Xe máy chỉ bị cấm khi tại đó có thêm biển cấm riêng.
+  - q: Biển cửa chui thuộc nhóm biển báo nào?
+    a: Nhóm biển báo nguy hiểm và cảnh báo theo QCVN 41:2024/BGTVT, nhận ra nhờ hình tam giác, viền đỏ, nền vàng. Đây không phải biển cấm.
+  - q: Biển cửa chui và biển đường hầm khác nhau thế nào?
+    a: Biển cửa chui vẽ một khối đen nhọn đầu, khoét lỗ vòm trống ở giữa. Biển đường hầm vẽ miệng hầm vòm tròn, bên trong có mặt đường chạy sâu vào.
+  - q: Dưới gầm cầu vượt có được quay đầu xe không?
+    a: Không, trừ khi có người điều khiển giao thông hướng dẫn hoặc biển báo tạm thời cho phép, theo khoản 4 Điều 15 Luật Trật tự, an toàn giao thông đường bộ.
+updated: 2026-12-24T12:52
 ---
 ## Biển báo cửa chui là gì?
 
 Biển báo cửa chui là **biển cảnh báo cho biết phía trước sắp có cổng chắn ngang kiểu cổng thành hoặc cầu vượt dạng vòm**, để bạn giảm tốc độ và nhìn trước khi chui qua. Biển hình tam giác, viền đỏ, nền vàng, ở giữa là khối đen nhọn đầu có khoét một lỗ vòm.
+
+![Ảnh biển báo cửa chui](anh-4)
 
 Biển này có số hiệu W.218, tên "Cửa chui", nằm trong nhóm biển báo nguy hiểm và cảnh báo của QCVN 41:2024/BGTVT, quy chuẩn báo hiệu đường bộ đang dùng. Phần ý nghĩa ở trên theo bài giải thích quy chuẩn của LuatVietnam, tra ngày {{sl.cua-chui-quay-dau-tu.ngay}}. Bộ Xây dựng đang soạn quy chuẩn mới; bản dự thảo đăng trên Cổng Thông tin điện tử Chính phủ tháng 9/2026 vẫn giữ biển này với đúng tên "Cửa chui". Dự thảo thì chưa áp dụng và còn có thể sửa.
 
@@ -46,7 +49,6 @@ Có năm biển cùng dính tới chuyện "chui" hoặc "cao thấp". Đặt c�
 | Cầu vồng | Tam giác vàng, mặt cầu gồ lên ở giữa | Sắp lên cầu cong, bên kia bị khuất |
 | Chiều cao tĩnh không thực tế | Tam giác vàng, có ghi số mét | Khoảng trống thật từ mặt đường lên tới vật chắn |
 | Hạn chế chiều cao | **Hình tròn** viền đỏ, có ghi số mét | Xe cao hơn số này, tính cả hàng, **bị cấm** đi qua |
-
 
 Từ bảng này rút ra điều đáng nhớ nhất: **biển cửa chui không cho bạn biết cổng cao bao nhiêu**. Nó chỉ nói phía trước có cổng. Con số nằm ở biển tam giác có ghi mét hoặc biển tròn viền đỏ, thường gắn ngay trên cổng hay trên thanh giới hạn. Thấy biển cửa chui thì việc tiếp theo là tìm con số đó, nhất là khi xe đang chở đồ.
 
