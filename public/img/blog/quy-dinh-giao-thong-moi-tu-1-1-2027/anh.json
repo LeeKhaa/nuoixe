@@ -1,5 +1,5 @@
 {
-  "hash": "182765b6e998",
+  "hash": "004541a74449",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,30 +11,13 @@
         800,
         1200
       ],
-      "spec": "tim:hanoi motorbikes traffic street:1:",
+      "spec": "pexels:36714004",
       "nguon": "pexels",
-      "query": "hanoi motorbikes traffic street",
-      "chon": 1,
-      "chosen": "pexels:5235168",
-      "ungVien": [
-        "pexels:5235168",
-        "pexels:39014977",
-        "pexels:37045909",
-        "pexels:36660890",
-        "pexels:36714004",
-        "pexels:39325575",
-        "pexels:38004013",
-        "pexels:37881464",
-        "pixabay:599202",
-        "pixabay:1642999",
-        "pixabay:6924909",
-        "pixabay:2681607"
-      ],
-      "moTa": "Vibrant Hanoi street scene with motorbikes, trees, and urban life in Vietnam.",
-      "credit": "Ảnh: Markus Winkler · Pexels",
-      "artist": "Markus Winkler",
+      "moTa": "Crowded street in Vietnam with numerous motorbikes and a bicyclist wearing a conical hat.",
+      "credit": "Ảnh: Vitaly Gariev · Pexels",
+      "artist": "Vitaly Gariev",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/city-street-in-summer-5235168/"
+      "source": "https://www.pexels.com/photo/busy-vietnamese-intersection-with-motorbikes-36714004/"
     },
     {
       "file": "2.jpg",
@@ -45,25 +28,8 @@
         800,
         1200
       ],
-      "spec": "tim:delivery rider motorbike hanoi:1:",
+      "spec": "pexels:37059721",
       "nguon": "pexels",
-      "query": "delivery rider motorbike hanoi",
-      "chon": 1,
-      "chosen": "pexels:37059721",
-      "ungVien": [
-        "pexels:37059721",
-        "pexels:39325575",
-        "pexels:37059837",
-        "pexels:33411898",
-        "pexels:37098544",
-        "pexels:13311393",
-        "pexels:37047922",
-        "pexels:35774329",
-        "pixabay:6753797",
-        "pixabay:599202",
-        "pixabay:6674136",
-        "pixabay:4176310"
-      ],
       "moTa": "A delivery driver transports goods on a motorcycle in a bustling city street scene.",
       "credit": "Ảnh: Thang Nguyen · Pexels",
       "artist": "Thang Nguyen",
@@ -79,30 +45,30 @@
         800,
         1200
       ],
-      "spec": "tim:honda motorbike shop vietnam:1:",
+      "spec": "tim:motorcycle dealership showroom vietnam scooters:1:",
       "nguon": "pexels",
-      "query": "honda motorbike shop vietnam",
+      "query": "motorcycle dealership showroom vietnam scooters",
       "chon": 1,
-      "chosen": "pexels:40890665",
+      "chosen": "pexels:38935130",
       "ungVien": [
-        "pexels:40890665",
-        "pexels:12741630",
-        "pexels:2044869",
-        "pexels:37981415",
-        "pexels:34884118",
-        "pexels:2830762",
-        "pexels:2044868",
-        "pexels:2044873",
-        "pixabay:8104131",
-        "pixabay:5843476",
-        "pixabay:7379683",
-        "pixabay:4559795"
+        "pexels:38935130",
+        "pexels:5622296",
+        "pexels:33267420",
+        "pexels:5622286",
+        "pexels:33267442",
+        "pexels:5622294",
+        "pexels:28655133",
+        "pexels:7509255",
+        "pixabay:5927265",
+        "pixabay:6950344",
+        "pixabay:7776847",
+        "pixabay:6958508"
       ],
-      "moTa": "A vintage Honda motorcycle on display in a garage shop in Vietnam, exuding retro charm and nostalgia.",
-      "credit": "Ảnh: 🇻🇳🇻🇳 Việt Anh Nguyễn 🇻🇳🇻🇳 · Pexels",
-      "artist": "🇻🇳🇻🇳 Việt Anh Nguyễn 🇻🇳🇻🇳",
+      "moTa": "Image of vintage motorcycles and scooters in a classic indoor garage setting with retro vibes.",
+      "credit": "Ảnh: Dale  Olivier · Pexels",
+      "artist": "Dale  Olivier",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/vintage-honda-motorcycle-display-in-vietnamese-shop-40890665/"
+      "source": "https://www.pexels.com/photo/vintage-motorcycles-and-scooters-in-classic-garage-38935130/"
     },
     {
       "file": "4.jpg",
@@ -113,30 +79,13 @@
         800,
         1200
       ],
-      "spec": "tim:petrol station vietnam motorbike:1:",
+      "spec": "pexels:19059918",
       "nguon": "pexels",
-      "query": "petrol station vietnam motorbike",
-      "chon": 1,
-      "chosen": "pexels:33046834",
-      "ungVien": [
-        "pexels:33046834",
-        "pexels:19059918",
-        "pexels:21930909",
-        "pexels:19708425",
-        "pexels:35022880",
-        "pexels:14024410",
-        "pexels:5594382",
-        "pexels:36853485",
-        "pixabay:1839760",
-        "pixabay:1914310",
-        "pixabay:7908694",
-        "pixabay:5843476"
-      ],
-      "moTa": "Night view of a Petrolimex gas station illuminated by neon lights with people and motorbikes.",
-      "credit": "Ảnh: meomupmofilm · Pexels",
-      "artist": "meomupmofilm",
+      "moTa": "Motorcycles at a Petrolimex gas station in Vietnam at night with vibrant lighting.",
+      "credit": "Ảnh: Bui Van Dong · Pexels",
+      "artist": "Bui Van Dong",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/petrolimex-gas-station-at-night-with-neon-lights-33046834/"
+      "source": "https://www.pexels.com/photo/gas-station-in-vietnam-at-night-19059918/"
     }
   ]
 }
