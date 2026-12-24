@@ -51,6 +51,24 @@ function QuickFuel({ q }: { q: Quick }) {
   );
 }
 
+// Điện thoại: thuế phí mua xe dạng thẻ, chọn khu vực rồi xem từng khoản (bảng 3 cột quá chật)
+type Fees = { kv1: string; kv2: string; rate: string; insurance: string; updated: string; plates: { label: string; fee1: string; fee2: string }[] };
+function FeesMobile({ fees }: { fees: Fees }) {
+  const [kv, setKv] = useState<1 | 2>(1);
+  return <div className="hm-fees">
+    <div className="hm-fees__seg" role="group" aria-label="Khu vực">
+      {([1, 2] as const).map((k) => <button key={k} type="button" aria-pressed={kv === k} onClick={() => setKv(k)}>{k === 1 ? fees.kv1 : fees.kv2}</button>)}
+    </div>
+    <dl className="hm-fees__list">
+      <div><dt>Lệ phí trước bạ<small>cả nước từ 01/07/2025</small></dt><dd>{fees.rate}</dd></div>
+      <div className="hm-fees__grp"><dt>Biển số<small>từ 01/01/2026, theo giá xe</small></dt><dd>
+        <ul>{fees.plates.map((p) => <li key={p.label}><span>Xe {p.label}</span><b>{kv === 1 ? p.fee1 : p.fee2}</b></li>)}</ul></dd></div>
+      <div><dt>Bảo hiểm TNDS bắt buộc<small>xe trên 50 cc, 1 năm, gồm VAT</small></dt><dd>{fees.insurance}</dd></div>
+    </dl>
+    <a className="hm-fees__cta" href="/gia-lan-banh">Tính tổng giá lăn bánh xe của bạn →</a>
+  </div>;
+}
+
 // Biểu tượng nét (24×24) cho lưới công cụ
 const ICON: Record<string, string> = {
   wallet: 'M4 7a2 2 0 0 1 2-2h12v3M4 7v11a2 2 0 0 0 2 2h14V9H6a2 2 0 0 1-2-2zM16 14.5h1',
@@ -140,6 +158,7 @@ export default function Home({ loaderData: d }: Route.ComponentProps) {
                 <tr><th scope="row">Bảo hiểm TNDS bắt buộc<small>xe trên 50 cc, 1 năm, gồm VAT</small></th><td className="is-num">{fees.insurance}</td><td className="is-num">{fees.insurance}</td></tr>
               </tbody>
             </table></div>
+            <FeesMobile fees={fees} />
           </section>}
 
           <section aria-labelledby="moc">

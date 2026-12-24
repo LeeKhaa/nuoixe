@@ -198,3 +198,20 @@ html.js .bl-rail { display: none; }
 .hm-tgrid a { justify-content: flex-start; }
 .hm-tgrid a > span:last-child { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
 @media (max-width: 379px) { .hm-tools .hm-tgrid { gap: 6px; } .hm-tgrid a { padding-inline: 2px; letter-spacing: -.01em; } }
+/* Thuế phí mua xe (chủ web 24/12): bỏ bảng 3 cột, chọn khu vực rồi xem từng khoản */
+section[aria-labelledby="thue-phi"] .hm-scroll { display: none; }
+.hm-fees { display: block; }
+.hm-fees__seg { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px; margin: var(--space-3) 0; border-radius: var(--radius-pill); background: var(--surface); }
+.hm-fees__seg button { min-height: 40px; border: 0; border-radius: var(--radius-pill); background: transparent; font: inherit; font-size: 14px; font-weight: 600; color: var(--muted); }
+.hm-fees__seg button[aria-pressed="true"] { background: var(--bg); color: var(--ink); box-shadow: 0 1px 2px var(--line-strong); }
+.hm-fees__list { margin: 0; }
+.hm-fees__list > div { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-3); padding: var(--space-3) 0; border-bottom: 1px solid var(--line); }
+.hm-fees__list dt { font-size: 15px; font-weight: 600; }
+.hm-fees__list dt small { display: block; font-size: 12px; font-weight: 400; color: var(--muted); }
+.hm-fees__list dd { margin: 0; font-size: 16px; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.hm-fees__grp { flex-direction: column; align-items: stretch !important; }
+.hm-fees__grp dd { font-weight: 400; white-space: normal; }
+.hm-fees__grp ul { list-style: none; margin: var(--space-2) 0 0; padding: 0; display: grid; gap: 6px; }
+.hm-fees__grp li { display: flex; justify-content: space-between; gap: var(--space-3); font-size: 15px; color: var(--muted); }
+.hm-fees__grp li b { color: var(--ink); font-size: 16px; font-variant-numeric: tabular-nums; }
+.hm-fees__cta { display: block; margin-top: var(--space-3); font-weight: 600; }
