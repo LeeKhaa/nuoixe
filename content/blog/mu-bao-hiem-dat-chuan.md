@@ -8,14 +8,14 @@ category: luat-xe
 tool: /muc-phat-xe-may
 cars: []
 anh:
-  - tim: "helmets for sale street shop vietnam"
-    alt: "Quầy bán mũ bảo hiểm xe máy bên đường"
-  - tim: "motorbike helmet closeup vietnam"
-    alt: "Mũ bảo hiểm xe máy đặt trên yên xe"
-  - tim: "vietnam motorcyclists wearing helmets traffic"
-    alt: "Người đi xe máy đội nhiều kiểu mũ bảo hiểm trên phố"
-  - tim: "woman fastening helmet strap scooter vietnam"
-    alt: "Người đi xe máy cài quai mũ bảo hiểm dưới cằm"
+  - pexels: "36649327"
+    alt: "Người đi xe máy đội mũ bảo hiểm chờ đèn đỏ trên phố"
+  - pexels: "11569243"
+    alt: "Hai mũ bảo hiểm ba phần tư, thấy rõ lớp đệm và quai"
+  - pexels: "30407660"
+    alt: "Người đi xe máy đội nhiều kiểu mũ bảo hiểm ở TP.HCM"
+  - pexels: "36622786"
+    alt: "Người đi xe máy ở Hà Nội cài quai mũ bảo hiểm dưới cằm"
 summary: "Mũ nào ngoài tiệm cũng dán tem, người bán nào cũng nói hàng chuẩn, còn bạn thì chỉ biết nhìn giá mà đoán. Mũ bảo hiểm đạt chuẩn thật ra để lại dấu vết ngay trên thân mũ, có cả dòng chữ nhỏ mà nhiều người đội mấy năm chưa từng đọc. Lấy chiếc mũ của bạn ra, kiểm cùng bài này trước khi ra đường."
 faq:
   - q: "Mũ bảo hiểm có tem CR là đạt chuẩn chưa?"
@@ -52,7 +52,7 @@ Bạn chỉ cần một cây thước và một chiếc cân bếp. Bảng dư�
 
 Mức khối lượng lấy theo bài tóm tắt quy chuẩn của trang Hệ thống Pháp luật, tra ngày {{sl.mu-kg-nho.ngay}}. Mũ cả đầu không bị giới hạn khối lượng.
 
-![Mũ bảo hiểm xe máy đặt trên yên xe](anh-2)
+![Hai mũ bảo hiểm ba phần tư, thấy rõ lớp đệm và quai](anh-2)
 
 Hai dòng đầu là quan trọng nhất, và cũng là nơi dễ bị lừa nhất.
 
@@ -80,7 +80,7 @@ Bây giờ là cuối năm 2026. Nếu cửa hàng đưa bạn một chiếc "m�
 | Mũ nhựa kiểu thời trang, không có lớp đệm | Có, nếu bị xác định không phải mũ cho người đi xe máy |
 | Mũ kiểu xe máy nhưng giả, kém chất lượng | Trái luật, việc phạt trên đường chưa rõ (xem ngay dưới) |
 
-![Người đi xe máy đội nhiều kiểu mũ bảo hiểm trên phố](anh-3)
+![Người đi xe máy đội nhiều kiểu mũ bảo hiểm ở TP.HCM](anh-3)
 
 Dòng cuối cần nói kỹ, vì trên mạng nói rất khác nhau:
 
@@ -117,7 +117,7 @@ Mũ đạt chuẩn chỉ bảo vệ được khi còn nằm trên đầu lúc ng
 3. Luồn ngón tay dưới quai: không lọt quá hai ngón.
 4. Đội thử 5 đến 10 phút. Đau nhói ở một điểm thì đổi cỡ hoặc đổi kiểu.
 
-![Người đi xe máy cài quai mũ bảo hiểm dưới cằm](anh-4)
+![Người đi xe máy ở Hà Nội cài quai mũ bảo hiểm dưới cằm](anh-4)
 
 Mua qua mạng thì đo vòng đầu trước rồi so với cỡ ghi trên nhãn, và chọn nơi cho đổi cỡ. Với trẻ em, đừng mua mũ rộng "để dành năm sau": quy định đội mũ và chỗ ngồi của trẻ có trong bài [trẻ em ngồi trước xe máy](/blog/tre-em-ngoi-truoc-xe-may-co-bi-phat-khong).
 
