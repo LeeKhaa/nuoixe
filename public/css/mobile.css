@@ -343,3 +343,11 @@ form.mp-filter.tk-card {
 .post__body .table:not(.t-cards) :is(th, td) { white-space: normal; }
 .post__body .table:not(.t-cards) :is(th, td):first-child { min-width: 0; max-width: 40vw; }
 .sl-t code { white-space: normal; overflow-wrap: anywhere; }
+
+/* ---------- Thi thử: đồng hồ + hàng số câu dính trên cùng khi cuộn, ý trả lời ≥ 48px ---------- */
+.gx-exam:not([hidden]) { overflow: visible; }
+.gx-top { position: sticky; top: calc(var(--header-h) + env(safe-area-inset-top)); z-index: 4; height: 44px; white-space: nowrap; border-radius: var(--radius-sm) var(--radius-sm) 0 0; }
+.gx-side { position: sticky; top: calc(var(--header-h) + env(safe-area-inset-top) + 44px); z-index: 4; background: var(--bg); }
+.gx-grid button { height: 44px; width: 44px; }
+.gx-side .btn { min-height: 44px; }
+.gx-opt { min-height: 48px; align-items: center; }

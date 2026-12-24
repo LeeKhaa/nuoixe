@@ -104,6 +104,25 @@ export function Thi({ d }: { d: ViewData }) {
     return () => { document.removeEventListener('keydown', on); removeEventListener('beforeunload', leave); };
   }, []);
   useEffect(() => { document.body.classList.toggle('gx-focus', phase === 'exam'); }, [phase]);
+  // Đổi câu: ô số câu hiện tại luôn trong hàng số; đã cuộn xuống thì đưa đầu câu hỏi lên lại
+  useEffect(() => {
+    if (phase !== 'exam') return;
+    const b = document.querySelector<HTMLElement>('.gx-grid .is-cur'), grid = b?.parentElement;
+    if (b && grid && grid.scrollWidth > grid.clientWidth) grid.scrollTo({ left: b.offsetLeft - grid.clientWidth / 2 + b.offsetWidth / 2 });
+    const head = document.querySelector('.site-header')?.getBoundingClientRect().height || 0;
+    const top = document.getElementById('gx-exam')!.getBoundingClientRect().top + scrollY - head;
+    if (scrollY > top + 1) scrollTo(0, top);
+  }, [cur, phase]);
+
+  // Điện thoại: vuốt ngang ở phần câu hỏi để chuyển câu (vuốt trái = câu sau)
+  const touch = useRef<{ x: number; y: number } | null>(null);
+  const onTouchStart = (e: React.TouchEvent) => { const p = e.touches[0]; touch.current = { x: p.clientX, y: p.clientY }; };
+  const onTouchEnd = (e: React.TouchEvent) => {
+    const s0 = touch.current; touch.current = null;
+    if (!s0) return;
+    const p = e.changedTouches[0], dx = p.clientX - s0.x, dy = p.clientY - s0.y;
+    if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 2) go(cur + (dx < 0 ? 1 : -1));
+  };
 
   const q = phase === 'exam' ? byId[ids[cur]] : null;
   const done = Object.keys(answers).length;
@@ -145,7 +164,7 @@ export function Thi({ d }: { d: ViewData }) {
           <p className="gx-legend"><span data-r="count">{q ? `Đã trả lời ${done}/${ids.length}` : ''}</span><span>Phím 1–4: chọn ý · ← →: chuyển câu</span></p>
           <button className="btn btn--secondary btn--block" type="button" data-r="submit" onClick={() => submit()}>Nộp bài</button>
         </div>
-        <div className="gx-main" data-r="main" aria-live="polite">{q && <>
+        <div className="gx-main" data-r="main" aria-live="polite" onTouchStart={onTouchStart} onTouchEnd={onTouchEnd}>{q && <>
           <p className="gx-q"><small>Câu {cur + 1}/{ids.length} · {D.groups[q.group]}</small>{q.q}</p>
           {q.img && <Img q={q} />}
           <ol className="gx-opts">{q.opts.map((o, i) => <li key={i}><button className="gx-opt" type="button" data-v={i + 1} aria-pressed={answers[q.id] === i + 1} onClick={() => choose(i + 1)}><kbd>{i + 1}</kbd><span>{o}</span></button></li>)}</ol>
