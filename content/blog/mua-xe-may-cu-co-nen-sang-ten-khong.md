@@ -64,7 +64,7 @@ Tiền sang tên gồm 2 khoản nhà nước thu:
 1. **Lệ phí trước bạ lần 2**: {{sangten.truoc-ba}} nhân với giá tính lệ phí. Giá tính lệ phí bằng giá xe mới trong bảng giá của Bộ Tài chính nhân tỷ lệ chất lượng còn lại theo số năm đã dùng.
 2. **Lệ phí cấp đổi đăng ký**: {{sangten.giu-bien}} nếu giữ biển cũ, {{sangten.doi-bien}} nếu cấp kèm biển mới.
 
-**Đang có ưu đãi tới hết 28/2/2027**: theo LuatVietnam và Dân trí, người mua xe máy cũ có định danh điện tử mức 2, nộp trực tuyến và đủ giấy tờ trên VNeID được miễn 100% khoản lệ phí trước bạ này. Điều kiện cụ thể ở bài [quy định mới từ 1/1/2027](/blog/quy-dinh-giao-thong-moi-tu-1-1-2027).
+**Đang có ưu đãi tới hết 28/2/2027**: theo LuatVietnam và Dân trí, người mua xe máy cũ có định danh điện tử mức 2, nộp trực tuyến và đủ giấy tờ trên VNeID được miễn 100% khoản lệ phí trước bạ này. Xe và quyền sở hữu của bên bán cũng phải có trên VNeID, mỗi người được hưởng một lần trong một năm.
 
 Tỷ lệ chất lượng còn lại theo Thông tư 13/2022/TT-BTC:
 
