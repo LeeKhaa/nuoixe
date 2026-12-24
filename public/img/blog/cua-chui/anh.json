@@ -52,6 +52,18 @@
       "artist": "Thang Nguyen",
       "license": "Giấy phép Pexels",
       "source": "https://www.pexels.com/photo/man-riding-overloaded-scooter-on-city-street-37098544/"
+    },
+    {
+      "file": "tai-acc81f09.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "tai_len": true,
+      "credit": "Ảnh: Cẩm Nang Xe Việt"
     }
   ]
 }

@@ -13,6 +13,9 @@ anh:
     alt: "Xe máy và ô tô chạy trong hầm đường bộ ở TP.HCM"
   - pexels: "37098544"
     alt: "Xe máy chở bìa các tông xếp cao hơn đầu người lái"
+  - tai_len: tai-acc81f09.jpg
+    alt: Ảnh biển báo cửa chui
+    chu_thich: Ảnh biển báo cửa chui
 summary: "Tấm biển tam giác vàng có hình vòm đen này trông rất giống biển đường hầm, và phòng thi bằng lái hay đặt hai biển cạnh nhau. Ngoài đường, nhầm biển cửa chui còn phiền hơn: thứ bạn cần biết nhất lại không ghi trên biển. Xem bảng phân biệt và cách tự kiểm trước khi chui qua."
 faq:
   - q: "Biển cửa chui có cấm xe máy không?"
