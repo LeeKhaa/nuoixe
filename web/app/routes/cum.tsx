@@ -2,7 +2,10 @@
 import type { Route } from './+types/cum';
 import type { PageData } from '../types/page';
 import type { PostCard, TocItem } from '../types/blog';
+import { useMemo } from 'react';
 import { cum, cumModel } from '../lib/legacy';
+import { useReading } from '../hooks/useReading';
+import { ReadingBar } from '../components/layout/ReadingBar';
 
 type Link = { href: string; title: string; desc: string };
 type Data = PageData & {
@@ -21,11 +24,18 @@ export const loader = ({ request }: Route.LoaderArgs) => {
 };
 
 export default function Cum({ loaderData: d }: Route.ComponentProps) {
+  const items = useMemo(() => [
+    ...(d.hoi.length ? [{ id: 'cm-hoi', title: 'Trả lời nhanh' }] : []), ...d.toc,
+    ...(d.posts.length ? [{ id: 'cm-posts', title: 'Bài viết' }] : []),
+  ], [d]);
+  const ids = useMemo(() => items.map((t) => t.id), [items]);
+  const r = useReading(ids);
   return (
     <div className="container pg cm">
+      <ReadingBar items={items} r={r} />
       <h1 className="pg-h1">{d.hub.h1}</h1>
       <div className="pg-grid">
-        <div className="cm-main">
+        <div className="cm-main" ref={r.art as React.RefObject<HTMLDivElement>}>
           {d.intro && <div className="post__body cm-guide cm-intro" dangerouslySetInnerHTML={{ __html: d.intro }} />}
           {d.hoi.length > 0 && <section className="cm-sec" aria-labelledby="cm-hoi">
             <h2 id="cm-hoi">Trả lời nhanh</h2>

@@ -1,4 +1,5 @@
 // /blog/:slug. Loader = controller, component = view (giống app/views/pages/blog-post.html).
+import { ReadingBar } from '../components/layout/ReadingBar';
 import { useMemo } from 'react';
 import type { Route } from './+types/blog-post';
 import type { PageData } from '../types/page';
@@ -43,8 +44,10 @@ export default function BlogPost({ loaderData: d }: Route.ComponentProps) {
       </nav>
     </details>
   );
+  const items = [...post.toc, ...(post.faq.length ? [{ id: 'hoi-dap', title: 'Câu hỏi thường gặp' }] : [])];
   return <>
     <div className="bl-progress" aria-hidden="true"><i id="bl-bar" ref={r.bar} /></div>
+    <ReadingBar items={items} r={r} />
     <div className="container bn-post">
       <article className="bl-art" ref={r.art}>
         {post.draft && <div className="alert alert--warning" role="note"><p><b>Bản nháp chờ duyệt.</b> Trang này chỉ có ở link xem trước, chưa lên web thật.</p></div>}

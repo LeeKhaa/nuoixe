@@ -20,9 +20,12 @@ export function useReading(ids: string[]) {
   const [cur, setCur] = useState<string | null>(null);
   const wide = useMedia('(min-width: 1100px)');
   const narrow = useMedia('(max-width: 899px)');
+  // Điện thoại: thanh "Đang đọc" hiện khi cuộn lên (muốn chuyển mục), ẩn khi cuộn xuống đọc tiếp
+  const [up, setUp] = useState(false);
+  const [menu, setMenu] = useState(false);
 
   useEffect(() => {
-    let ticking = false;
+    let ticking = false, last = scrollY;
     const heads = ids.map((id) => document.getElementById(id)).filter((h): h is HTMLElement => !!h);
     const update = () => {
       ticking = false;
@@ -36,6 +39,8 @@ export function useReading(ids: string[]) {
       for (const h of heads) if (h.getBoundingClientRect().top <= line) c = h;
       if (innerHeight + scrollY >= document.body.scrollHeight - 4 && heads.length) c = heads[heads.length - 1];
       setCur(c?.id ?? null);
+      const y = scrollY;
+      if (Math.abs(y - last) > 8) { setUp(y < last && !!c); if (y > last) setMenu(false); last = y; }
     };
     const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } };
     addEventListener('scroll', onScroll, { passive: true });
@@ -44,5 +49,5 @@ export function useReading(ids: string[]) {
     return () => { removeEventListener('scroll', onScroll); removeEventListener('resize', update); };
   }, [ids]);
 
-  return { art, bar, cur, wide, narrow };
+  return { art, bar, cur, wide, narrow, up, menu, setMenu };
 }
