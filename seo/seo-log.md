@@ -54,6 +54,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 | 2026-12-23 | day-curoa-xe-tay-ga-bao-lau-thay | dây curoa xe tay ga bao lâu thay |
 | 2026-12-23 | thue-pin-vinfast-bao-nhieu-tien | thuê pin VinFast bao nhiêu tiền |
 | 2026-12-24 | cua-chui | cửa chui |
+| 2026-12-24 | quy-dinh-giao-thong-moi-tu-1-1-2027 | quy định giao thông mới từ 1/1/2027 |
 
 ## Title/meta đã sửa (để đo lại sau ≥ 14 ngày)
 
@@ -88,6 +89,14 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
   - Kiểm trùng: /cau-376 chỉ trả lời một câu thi; bài trả lời cả việc đi đường, có link sang câu đó.
   - Cổng chất lượng: (1) sapo dẫn dắt + CTA, không lộ đáp án, mục đầu trả lời thẳng; (2) góc mới: bảng 5 biển dễ nhầm, biển cửa chui không ghi chiều cao, giới hạn hàng 2 m của xe máy đúng bằng giới hạn 2 m của hai hầm chui có thật (Tiền Phong 12/7/2026, Báo Pháp luật Việt Nam 24/9/2026), mẹo nhớ hình cho câu 376 và 400; (3) số có nguồn; (4) QCVN 41:2024, Luật TTATGT (bản hợp nhất 2026), NĐ 168 còn hiệu lực, QCVN mới ghi rõ là dự thảo; (4b) việc giao nên bỏ qua luật nhóm; (4c) phần ý nghĩa biển lấy qua LuatVietnam vì chưa đọc được Phụ lục C bản gốc, bài ghi rõ; (5) không trùng; (6) link /muc-phat-xe-may, /luat-xe-may, câu 376, chương biển báo, 2 bài blog; (7) kiem-bai đạt, npm test 302/302; (8) đã đọc lại. Skill: mở seo-research, seo-content; các skill còn lại rà theo tiêu chí trong dang-bai.md, không chạy gói.
   - Ảnh (Pexels, xem lưới rồi ghim): 38004009 (thumbnail, Ô Quan Chưởng), 6415997 (miệng hầm vòm tròn), 32331813 (hầm đường bộ TP.HCM), 37098544 (xe máy chở bìa các tông, Hà Nội).
+- **Trưa (12:13)**: đăng quy-dinh-giao-thong-moi-tu-1-1-2027 (từ khóa "quy định giao thông mới từ 1/1/2027", https://camnangxeviet.com/blog/quy-dinh-giao-thong-moi-tu-1-1-2027, PR #113), chủ đề 2 của kế hoạch, cụm Luật xe máy. 5 số mới `xang-2027-*`, `vat-2025-*`, tra 24/12/2026 (Thanh Niên 24/12/2026 và 18/12/2024).
+  - Title, 3 phương án: "…: xe máy dễ hiểu sai gì?" (chọn: nguyên cụm tìm kiếm, đúng điều bài làm là gỡ nhầm ô tô với xe máy); "…: đi xe máy cần xem ngay"; "…: việc nào của xe máy?".
+  - Kiểm trùng: cam-xe-may-xang-vanh-dai-1 giữ lộ trình vùng phát thải thấp, sua-doi-nghi-dinh-168 giữ mức phạt; bài mới chỉ tóm tắt và dẫn link sang.
+  - Cổng chất lượng 8/8: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: bảng đã chốt/đề xuất, xe nào chịu ảnh hưởng khi hết giảm VAT (đến 125 cc) và xe nào không, hạn 28/2/2027 miễn lệ phí trước bạ xe máy cũ; (3) số có nguồn, phần tự tính ghi rõ giả định; (4) VAT chưa gia hạn và thuế xăng còn là dự thảo tính tới 24/12, bài ghi rõ; Nhân Dân và Dân trí nêu khác nhau về khu vực cấm xe ứng dụng, bài đưa cả hai; (4b) nhóm luật, cùng nhóm với cua-chui (việc giao, bỏ qua luật nhóm); (4c) mức cấm và VAT dẫn theo báo, chưa đọc được bản gốc Quyết định 3273; (5) không trùng từ khóa; (6) link /gia-lan-banh, /gia-xang, /kiem-dinh-khi-thai, /thi-bang-lai-xe-may, /luat-xe-may, 2 trang xe, 3 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: mở seo-research; các skill còn lại rà theo tiêu chí trong dang-bai.md, không chạy gói.
+  - Ảnh (chụp ở Việt Nam, xem lưới rồi ghim): Pexels 36714004 (thumbnail), 37059721 (giao hàng trên phố Trần Hưng Đạo, Hà Nội), 19059918 (cây xăng Petrolimex, đã dùng ở bài khác), Commons "Honda dealer, Au Co, West Lake" (đã dùng ở bài khác).
+  - Sửa kèm (giữ `date`): mua-xe-may-cu-co-nen-sang-ten-khong, thêm đoạn miễn lệ phí trước bạ tới hết 28/2/2027.
+- **Việc dở**: đọc lại bài quy-dinh-giao-thong-moi-tu-1-1-2027 trong các ngày 30/12–2/1: sửa phần VAT và thuế xăng khi có văn bản chính thức. Sau 28/2/2027 bỏ đoạn miễn lệ phí trước bạ ở 2 bài.
+- **Việc cần quyết định (kỹ thuật)**: công cụ /phi-sang-ten-xe chưa nói tới ưu đãi miễn lệ phí trước bạ xe máy cũ (15/8/2026–28/2/2027); đề xuất /seo-executive thêm ghi chú.
 - **Việc cần quyết định**: `kiem-bai.js` coi số hiệu biển báo (W.218, P.117…) là số tự viết nên bài phải bỏ số hiệu W.218, dù đây là cụm người dùng có tìm. → /seo-executive đã thêm mẫu số hiệu biển vào `app/models/blog.check.js` cùng ngày, bài đã được duyệt đăng và có lại W.218. Không còn việc chờ.
 
 ### 2026-12-23

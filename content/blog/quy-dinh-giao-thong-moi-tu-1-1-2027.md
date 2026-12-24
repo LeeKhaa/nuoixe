@@ -12,8 +12,8 @@ anh:
     alt: "Hàng xe máy chờ đèn đỏ trước ngày có quy định mới"
   - pexels: "37059721"
     alt: "Người giao hàng đi xe máy trên phố Trần Hưng Đạo, Hà Nội"
-  - tim: "motorcycle dealership showroom vietnam scooters"
-    alt: "Xe máy bày bán tại cửa hàng ở Việt Nam"
+  - commons: "File:Honda dealer, Au Co, West Lake (6923130608).jpg"
+    alt: "Cửa hàng bán xe máy Honda trên đường Âu Cơ, Hà Nội"
   - pexels: "19059918"
     alt: "Xe máy chờ đổ xăng buổi tối tại cây xăng Petrolimex"
 summary: "Quy định giao thông mới từ 1/1/2027 đang được chia sẻ dày đặc: bỏ tem, siết khí thải, cấm xe xăng, tăng thuế. Đọc lướt thì tưởng việc nào cũng tới lượt xe máy, trong khi vài thay đổi chạm thẳng vào ví bạn lại ít ai nhắc. Xem bảng phân loại để biết việc nào của mình, việc nào chưa cần lo."
@@ -84,7 +84,7 @@ Không phải xe máy nào cũng dính. Mức 8% loại trừ hàng chịu thu�
 | {{air-blade-160.ten}} | {{air-blade-160.gia}} | 10% | Không đổi vì VAT |
 | {{exciter-155-vva.ten}} | {{exciter-155-vva.gia}} | 10% | Không đổi vì VAT |
 
-![Xe máy bày bán tại cửa hàng ở Việt Nam](anh-3)
+![Cửa hàng bán xe máy Honda trên đường Âu Cơ, Hà Nội](anh-3)
 
 Tăng bao nhiêu? Thuế từ 8% lên 10% làm giá cuối tăng **chưa tới 2%** (chúng tôi tính với giả định hãng giữ nguyên giá trước thuế). Lần gần nhất chính sách này sắp hết hạn, Thanh Niên ngày 18/12/2024 ghi nhận Wave Alpha dự kiến tăng khoảng {{sl.vat-2025-wave}}, còn Vision tăng {{sl.vat-2025-vision-tu}} đến {{sl.vat-2025-vision-den}}.
 
