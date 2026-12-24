@@ -64,7 +64,7 @@ export default function KhiThai({ loaderData: d }: Route.ComponentProps) {
         <div className="tk-col" id="ket-qua">
           <section className="tk-card" aria-labelledby="kt-title">
             <div className="tk-verdict"><span className="tk-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M9 3h6l1 2h3v16H5V5h3z" /><path d="M9 12l2 2 4-4" /></svg></span>
-              <div><h2 id="kt-title" data-r="title" aria-live="polite">{res.title}</h2><p data-r="lead">{res.lead}</p></div></div>
+              <div><h2 id="kt-title" data-r="title" data-bar="" aria-live="polite">{res.title}</h2><p data-r="lead">{res.lead}</p></div></div>
             <ol className="tk-tl" data-r="steps">{res.steps.map((s, i) => <li key={i}><time dateTime={s.date}>{s.dateText}</time><span>{s.text}{s.note && <> <span className={`tk-tone tk-tone--${s.note.tone}`}>{s.note.text}</span></>}</span></li>)}</ol>
             <ul className="tk-facts">
               <li>Kiểm định lần đầu: tỉnh, thành bố trí nguồn lực để <b>miễn phí</b> (Điều 5).</li>

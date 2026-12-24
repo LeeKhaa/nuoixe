@@ -293,3 +293,9 @@ main { padding-bottom: var(--space-6); }
 .cp-car__x { position: relative; }
 .cp-car__x::after { content: ""; position: absolute; inset: -6px; }
 .cp-link { display: inline-block; padding-block: 13px; margin-block: -13px; }
+
+/* ---------- Công cụ: 2 ô cạnh nhau có nhãn dài 2 dòng → ô nhập vẫn thẳng hàng ---------- */
+.cp-grid { align-items: end; }
+.cp-grid .field__label { text-wrap: balance; }
+/* Thanh kết quả chữ (khí thải, tìm xe): cho xuống 2 dòng thay vì cắt */
+.result-bar__item:only-child .result-bar__value { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; font-size: 16px; line-height: 22px; }

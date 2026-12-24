@@ -1,9 +1,11 @@
-// Thanh kết quả dính cuối màn hình (điện thoại, ≤ 899px): khi khung #ket-qua khuất, hiện số ở hàng tổng
-// của bảng so (Chi phí: tổng mỗi tháng từng xe; Trả góp: trả mỗi tháng từng gói), nút "Chi tiết" cuộn về kết quả.
+// Thanh kết quả dính cuối màn hình (điện thoại, ≤ 899px): khi khung #ket-qua khuất, hiện số chính, nút "Chi tiết"
+// cuộn về kết quả. Lấy số theo thứ tự: hàng tổng của bảng so (Chi phí, Trả góp, So sánh: từng xe/gói),
+// ô [data-bar] (nhãn = giá trị thuộc tính), khối số lớn .tk-big (Lăn bánh, Xe điện, Sang tên).
 import { useEffect, useState } from 'react';
 import { useLocation } from 'react-router';
 
-const ROWS = '#ket-qua tr.cp-total, #ket-qua tr.tg-big';
+const ROWS = '#ket-qua tr.cp-total, #ket-qua tr.tg-big, #ket-qua tr[data-row="total"]';
+const SOURCES = `${ROWS}, #ket-qua [data-bar], #ket-qua .tk-big`;
 const visible = (el: Element) => !el.closest('[hidden]');
 
 function read(result: HTMLElement): [string, string][] {
@@ -19,12 +21,22 @@ function read(result: HTMLElement): [string, string][] {
       const th = head.cells[i];
       if (!th || !v) return;
       const name = th.querySelector('.cp-name')?.textContent ?? th.firstChild?.textContent ?? '';
-      parts.push([name.trim(), v]);
+      parts.push([name.split(' · ')[0].trim(), v]); // "Gói A · Ví dụ 0% có phí" → "Gói A"
     });
     parts = parts.slice(0, 3);
   }
+  if (!parts.length) {
+    const tag = [...result.querySelectorAll<HTMLElement>('[data-bar]')].filter(visible);
+    if (tag.length) parts = tag.slice(0, 2).map((e) => [e.dataset.bar || '', e.textContent!.replace(/\s+/g, ' ').trim()]);
+  }
+  if (!parts.length) {
+    const big = result.querySelector('.tk-big');
+    if (big && visible(big)) parts = [[big.querySelector('small')?.textContent?.trim() || '', big.querySelector('strong')?.textContent?.trim() || '']];
+  }
+
   // Nhiều cột: bỏ chữ "đ" ở số cho vừa màn hình hẹp, ghi đơn vị ở nhãn
-  if (parts.length > 1) parts = parts.map((p) => (/\sđ$/.test(p[1]) ? [`${p[0]} · đ/tháng`, p[1].replace(/\sđ$/, '')] : p));
+  const unit = row?.dataset.row === 'total' ? 'đ' : 'đ/tháng'; // So sánh: tổng cả kỳ; Chi phí, Trả góp: mỗi tháng
+  if (parts.length > 1) parts = parts.map((p) => (/\sđ$/.test(p[1]) ? [`${p[0].split(' · ')[0]} · ${unit}`, p[1].replace(/\sđ$/, '')] : p));
   return parts;
 }
 
@@ -34,7 +46,7 @@ export function ResultBar() {
 
   useEffect(() => {
     const result = document.getElementById('ket-qua');
-    if (!result || !document.querySelector(ROWS) || !window.IntersectionObserver) return;
+    if (!result || !result.querySelector(SOURCES) || !window.IntersectionObserver) return;
     const mq = matchMedia('(max-width: 899px)');
     let inView = true;
     const show = () => {
