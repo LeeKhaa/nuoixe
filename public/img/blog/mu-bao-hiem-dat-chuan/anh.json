@@ -1,0 +1,142 @@
+{
+  "hash": "4a40b914f02a",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:helmets for sale street shop vietnam:1:",
+      "nguon": "pexels",
+      "query": "helmets for sale street shop vietnam",
+      "chon": 1,
+      "chosen": "pexels:14020932",
+      "ungVien": [
+        "pexels:14020932",
+        "pexels:36176583",
+        "pexels:19592020",
+        "pexels:4079747",
+        "pexels:36399875",
+        "pexels:16884096",
+        "pexels:8712820",
+        "pexels:41101402",
+        "pixabay:2494520",
+        "pixabay:8104131",
+        "pixabay:8068217",
+        "pixabay:6564496"
+      ],
+      "moTa": "People buying lottery tickets from street vendors. Motorcycles parked nearby on the sidewalk.",
+      "credit": "Ảnh: Quang Nguyen Vinh · Pexels",
+      "artist": "Quang Nguyen Vinh",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/people-buying-on-street-vendors-14020932/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:motorbike helmet closeup vietnam:1:",
+      "nguon": "pexels",
+      "query": "motorbike helmet closeup vietnam",
+      "chon": 1,
+      "chosen": "pexels:30726394",
+      "ungVien": [
+        "pexels:30726394",
+        "pexels:14020941",
+        "pexels:30407660",
+        "pexels:36660890",
+        "pexels:37881461",
+        "pexels:11569243",
+        "pexels:32123175",
+        "pexels:36622786",
+        "pixabay:6950344",
+        "pixabay:5843476",
+        "pixabay:7379683",
+        "pixabay:8104131"
+      ],
+      "moTa": "Busy street scene in an urban area with numerous motorbikes and riders at a traffic intersection.",
+      "credit": "Ảnh: Pham Huynh  Tuan Vy · Pexels",
+      "artist": "Pham Huynh  Tuan Vy",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/dense-urban-traffic-with-motorbikes-in-city-street-30726394/"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:vietnam motorcyclists wearing helmets traffic:1:",
+      "nguon": "pexels",
+      "query": "vietnam motorcyclists wearing helmets traffic",
+      "chon": 1,
+      "chosen": "pexels:36660890",
+      "ungVien": [
+        "pexels:36660890",
+        "pexels:36649327",
+        "pexels:41778424",
+        "pexels:36622786",
+        "pexels:15994025",
+        "pexels:28220497",
+        "pexels:29913988",
+        "pexels:4079747",
+        "pixabay:6950344",
+        "pixabay:407123",
+        "pixabay:10388622",
+        "pixabay:6288958"
+      ],
+      "moTa": "Bustling evening street traffic in Hanoi featuring motorcyclists wearing helmets and colorful city lights.",
+      "credit": "Ảnh: Thang Nguyen · Pexels",
+      "artist": "Thang Nguyen",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/evening-traffic-scene-in-hanoi-with-motorcyclists-36660890/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:woman fastening helmet strap scooter vietnam:1:",
+      "nguon": "pexels",
+      "query": "woman fastening helmet strap scooter vietnam",
+      "chon": 1,
+      "chosen": "pexels:34613628",
+      "ungVien": [
+        "pexels:34613628",
+        "pexels:30726385",
+        "pexels:37352313",
+        "pexels:36649327",
+        "pexels:8407213",
+        "pexels:34022683",
+        "pexels:12386981",
+        "pexels:31568735",
+        "pixabay:6950344",
+        "pixabay:7525151",
+        "pixabay:7767517",
+        "pixabay:7392734"
+      ],
+      "moTa": "Motorbike riders on a ferry crossing in Vietnam showcasing daily local commute.",
+      "credit": "Ảnh: Long Bà Mùi · Pexels",
+      "artist": "Long Bà Mùi",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/vietnamese-commuters-on-motorbike-ferry-34613628/"
+    }
+  ]
+}
