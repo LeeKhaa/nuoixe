@@ -8,14 +8,14 @@ category: chon-xe
 tool: /xe-dien-hay-xe-xang
 cars: [vision, wave-alpha-110]
 anh:
-  - tim: "electric scooter vietnam"
+  - tim: "honda electric scooter"
     alt: "Xe máy điện Honda ICON e, giá niêm yết chưa gồm pin"
-  - tim: "honda motorbike shop vietnam"
+  - tim: "motorbike showroom vietnam"
     alt: "Cửa hàng xe máy Honda ở Việt Nam"
-  - tim: "woman riding scooter hanoi street"
-    alt: "Người đi xe máy điện trên phố Việt Nam"
-  - tim: "students scooter vietnam school"
-    alt: "Học sinh đi xe máy điện trên phố"
+  - pexels: "6491783"
+    alt: "Người đi xe máy trên phố Hà Nội trong quãng ngắn hằng ngày"
+  - pexels: "34022739"
+    alt: "Học sinh cấp ba bên xe tay ga trước cổng trường"
 summary: "Honda ICON e giá bao nhiêu mà chỗ báo một kiểu, đại lý nói một kiểu? Con số in to trên bảng giá thường thiếu một món mà không có thì xe không chạy được. Xem đủ các khoản, bảng so mua pin với thuê pin theo quãng đường bạn đi và bốn câu nên hỏi trước khi đặt cọc."
 faq:
   - q: "Giá Honda ICON e đã bao gồm pin chưa?"
@@ -84,7 +84,7 @@ Bảng dưới do bài tự tính cho 26 ngày đi mỗi tháng. Điện tính t
 | 30 km | {{vision.xang30}} | chưa tới 100 nghìn đồng | vẫn đắt hơn |
 | 50 km | {{vision.xang50}} | khoảng 150 nghìn đồng | rẻ hơn khoảng 50 nghìn đồng |
 
-![Người đi xe máy điện trên phố Việt Nam](anh-3)
+![Người đi xe máy trên phố Hà Nội trong quãng ngắn hằng ngày](anh-3)
 
 Điểm hòa nằm đâu đó giữa 30 và 50 km mỗi ngày. Oái oăm ở chỗ đi 50 km thì gần hết một lần sạc: xe đi được khoảng {{sl.icon-km}} trong điều kiện thử nghiệm, còn sạc đầy mất gần 8 giờ theo Tuổi Trẻ. Người chạy nhiều đến mức có lời từ thuê pin lại là người dễ cạn pin giữa đường nhất.
 
@@ -105,7 +105,7 @@ Nhìn vào bảng, ICON e không thắng về giá hay quãng đường. Lý do 
 
 ## Ai hợp, ai nên bỏ qua?
 
-![Học sinh đi xe máy điện trên phố](anh-4)
+![Học sinh cấp ba bên xe tay ga trước cổng trường](anh-4)
 
 **Hợp với** học sinh đủ {{sl.tuoi-xe-gan-may}}, người thấp, người đi làm quãng ngắn trong phố và người cần tháo pin mang lên phòng sạc (ở chung cư thì hỏi trước quy định của tòa nhà). Xe chạy tối đa {{sl.icon-vt}}, dưới ngưỡng {{sl.xe-gan-may-vt}} của xe gắn máy nên không cần bằng lái. Phụ huynh nên đọc thêm [xe máy điện bao nhiêu tuổi được đi](/blog/xe-may-dien-bao-nhieu-tuoi-duoc-di) trước khi giao chìa khóa cho con.
 
