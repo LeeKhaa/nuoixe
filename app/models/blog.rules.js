@@ -8,7 +8,7 @@ export const CATEGORIES = { 'chi-phi': 'Chi phí', 'tra-gop': 'Trả góp', 'cho
 export const TOOLS = {
   '/chi-phi-nuoi-xe': { title: 'Tính chi phí nuôi xe', desc: 'So tối đa 4 xe, tiền xăng, nhớt, gửi xe mỗi tháng' },
   '/tra-gop-xe-may': { title: 'Tính trả góp xe máy', desc: 'So tối đa 3 gói, ra lãi suất thật' },
-  '/xe': { title: 'Giá và mức ăn xăng các xe', desc: 'Giá niêm yết hãng, mức ăn xăng, bình xăng' },
+  '/xe': { title: 'Danh sách xe', desc: 'Giá niêm yết hãng, mức ăn xăng, bình xăng' },
   '/so-sanh-xe': { title: 'So sánh 2 xe máy', desc: 'Giá lăn bánh, ăn xăng, tổng chi phí sau 3 năm' },
   '/gia-lan-banh': { title: 'Tính giá lăn bánh', desc: 'Giá xe + trước bạ + biển số + bảo hiểm' },
   '/gia-xang': { title: 'Giá xăng hôm nay', desc: 'Giá vùng 1, vùng 2 và các kỳ điều chỉnh' },

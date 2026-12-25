@@ -35,7 +35,7 @@ export const MENU = [
     { label: 'Phí sang tên xe cũ', href: '/phi-sang-ten-xe' },
   ] },
   { title: 'Tra cứu', links: [
-    { label: 'Giá và ăn xăng các xe', href: '/xe' },
+    { label: 'Danh sách xe', href: '/xe' },
     { label: 'Giá xăng hôm nay', href: '/gia-xang' },
     { label: 'Kiểm định khí thải', href: '/kiem-dinh-khi-thai' },
   ],

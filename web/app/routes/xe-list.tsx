@@ -41,7 +41,7 @@ export default function XeList({ loaderData: d }: Route.ComponentProps) {
   return (
     <div className="container xe-page xe-page--list">
       <div className="xe-page__head">
-        <h1 className="pg-h1">Giá và mức ăn xăng {d.count} mẫu xe máy</h1>
+        <h1 className="pg-h1">Danh sách xe</h1>
       </div>
 
       <div className="xe-list__tools js-only" id="xe-tools">

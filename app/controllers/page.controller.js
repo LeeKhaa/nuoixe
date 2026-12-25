@@ -127,7 +127,7 @@ export function home(today = moc.vnToday()) {
           { name: 'Giá lăn bánh', note: 'trước bạ, biển số, bảo hiểm', href: '/gia-lan-banh' },
         ] },
         { title: 'Tra cứu', items: [
-          { name: 'Giá và ăn xăng các xe', note: `${cars.length} xe`, href: '/xe' },
+          { name: 'Danh sách xe', note: `giá, ăn xăng ${cars.length} xe`, href: '/xe' },
           { name: 'Chọn xe', note: 'tìm theo ngân sách, so 2 xe', href: '/tim-xe' },
           { name: 'Mức phạt xe máy', note: 'tiền phạt, trừ điểm', href: '/muc-phat-xe-may' },
           { name: 'Mức phạt ô tô', note: 'xe con, khách, tải', href: '/muc-phat-o-to' },
@@ -146,7 +146,7 @@ export function home(today = moc.vnToday()) {
         { short: 'Lăn bánh', name: 'Giá lăn bánh', icon: 'receipt', href: '/gia-lan-banh' },
         { short: 'Xe điện', name: 'Xe điện hay xe xăng', icon: 'battery', href: '/xe-dien-hay-xe-xang' },
         { short: 'Giá xăng', name: 'Giá xăng hôm nay', icon: 'fuel', href: '/gia-xang' },
-        { short: 'Giá xe', name: `Giá và ăn xăng ${cars.length} xe`, icon: 'tag', href: '/xe' },
+        { short: 'Danh sách xe', name: `Danh sách xe: giá, ăn xăng ${cars.length} xe`, icon: 'tag', href: '/xe' },
         { short: 'Tìm xe', name: 'Tìm xe theo ngân sách', icon: 'search', href: '/tim-xe' },
         { short: 'So sánh xe', name: 'So sánh 2 xe', icon: 'scale', href: '/so-sanh-xe' },
         { short: 'Phạt xe máy', name: 'Mức phạt xe máy', icon: 'bikeFine', href: '/muc-phat-xe-may' },

@@ -378,3 +378,6 @@ form.mp-filter.tk-card {
 /* Link nhỏ đứng cạnh chữ: nới vùng chạm bằng padding âm, không đổi bố cục */
 .gx-q small a, .bn-meta a { display: inline-block; padding: 10px 6px; margin: -10px -6px; }
 .mp-filter .chips { margin-inline: calc(var(--m-gutter) * -1); padding-left: var(--m-gutter); }
+/* Trang chủ: ô "Danh sách xe" dài nhất, nới chỗ cho vừa 1 dòng ở máy hẹp */
+@media (max-width: 429px) { .hm-tools .hm-tgrid { gap: 6px; } .hm-tgrid a { padding-inline: 2px; } }
+@media (max-width: 379px) { .hm-tools .hm-tgrid { margin-inline: calc(var(--space-2) * -1); } .hm-tgrid a { padding-inline: 0; letter-spacing: -.02em; } }
