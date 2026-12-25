@@ -226,5 +226,5 @@ export function versionAssets(dist = DIST, v = assetVersion(dist)) {
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const t = Date.now();
   const pages = await build();
-  console.log(`Đã build ${pages.length} trang + 404 vào dist/ (${Date.now() - t} ms)`);
+  console.log(`Đã build, sitemap ${pages.length} trang (${Date.now() - t} ms)`);
 }

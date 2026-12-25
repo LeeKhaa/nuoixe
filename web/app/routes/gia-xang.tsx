@@ -40,7 +40,7 @@ export default function GiaXang({ loaderData: d }: Route.ComponentProps) {
               <td className={`is-num${r.down ? ' gx-down' : ''}${r.up ? ' gx-up' : ''}`} data-l="So kỳ trước">{r.delta}</td>
             </tr>)}</tbody>
           </table></div>
-          <p className="tk-note">Lịch sử giá lưu từ kỳ {d.since}, mỗi kỳ mới tự thêm vào. Giá xăng điều chỉnh vào thứ Năm hằng tuần, áp dụng từ 15:00.</p>
+          <p className="tk-note">Giá xăng điều chỉnh vào 15:00 thứ Năm hằng tuần.</p>
         </section>
         <section className="tk-card" aria-labelledby="gx-lit">
           <div className="tk-card__h"><h2 id="gx-lit">Đổ xăng bao nhiêu tiền được bao nhiêu lít?</h2><span className="t-small muted">giá {d.price}/lít</span></div>
@@ -49,7 +49,7 @@ export default function GiaXang({ loaderData: d }: Route.ComponentProps) {
             <thead><tr><th scope="col">Đổ</th><th scope="col" className="is-num">Được (lít)</th>{(d.popular as { name: string }[]).map((p) => <th scope="col" className="is-num" key={p.name}>{p.name} đi được</th>)}</tr></thead>
             <tbody>{(d.byAmount as Amount[]).map((a) => <tr key={a.money}><th scope="row">{a.money}</th><td className="is-num" data-l="Được (lít)">{a.lit}</td>{a.km?.map((k, i) => <td className="is-num" key={i} data-l={`${(d.popular as { name: string }[])[i]?.name} đi được`}>khoảng {k.v} km</td>)}</tr>)}</tbody>
           </table></div>
-          <p className="tk-note">Số lít = tiền đổ ÷ giá vùng 1 kỳ này. Số km tính theo mức tiêu hao nhiên liệu hãng công bố, đi thực tế trong phố thường được ít hơn. Xem cách tính chi tiết ở bài <a href="/blog/cach-tinh-tien-xang-di-lam">cách tính tiền xăng đi làm</a>.</p>
+          <p className="tk-note">Theo mức ăn xăng hãng công bố; đi trong phố thường được ít hơn. Xem <a href="/blog/cach-tinh-tien-xang-di-lam">cách tính tiền xăng đi làm</a>.</p>
         </section>
 
         <section className="tk-card" aria-labelledby="gx-tank">
@@ -59,7 +59,6 @@ export default function GiaXang({ loaderData: d }: Route.ComponentProps) {
             <thead><tr><th scope="col">Xe</th><th scope="col" className="is-num">Bình xăng (lít)</th><th scope="col" className="is-num">Đổ đầy hết</th></tr></thead>
             <tbody>{(d.fullTank as Tank[]).map((t) => <tr key={t.slug}><th scope="row"><a href={`/xe/${t.slug}`}>{t.name}</a></th><td className="is-num" data-l="Bình xăng (lít)">{t.tank}</td><td className="is-num" data-l="Đổ đầy hết">khoảng {t.money}</td></tr>)}</tbody>
           </table></div>
-          <p className="tk-note">Dung tích bình theo thông số của hãng; tiền đổ đầy làm tròn 100 đ, tính khi bình cạn hẳn nên đổ thực tế thường ít hơn.</p>
         </section>
 
         <p className="tk-links"><a href="/chi-phi-nuoi-xe">Tính tiền xăng mỗi tháng cho xe của bạn</a><a href="/xe-dien-hay-xe-xang">So với xe máy điện</a></p>

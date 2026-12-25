@@ -9,6 +9,7 @@ import { XeKind } from '../components/ui/XeKind';
 import { Field, type FieldView } from '../components/tool/Field';
 import { Bar } from '../components/tool/Bar';
 import { WarnIcon } from '../components/ui/Warn';
+import { SrcFold } from '../components/ui/SrcFold';
 import { fold } from '../lib/text';
 import { monthly } from '../../../app/models/chiphi.model.js';
 import { costTable } from '../../../app/models/chiphi.table.js';
@@ -293,7 +294,7 @@ export default function ChiPhi({ loaderData: d }: Route.ComponentProps) {
               <table className="table cp-table" id="cp-table">
                 <thead><tr><th scope="col">Khoản</th>{table.head.map((h, i) => <th scope="col" className={`is-num cp-col${h.best ? ' is-best' : ''}`} key={i}>{h.name}<span className="cp-tag">{h.tag}</span></th>)}</tr></thead>
                 <tbody>{table.rows.map((r) => <tr className={`cp-row--${r.key}${r.total ? ' cp-total' : ''}${r.muted ? ' cp-muted' : ''}`} data-row={r.key} key={r.key}><th scope="row">{r.label}</th>{r.cells.map((c, i) => <td className={`is-num${c.best ? ' is-best' : ''}`} key={i}><span className="cp-v">{c.text}</span>{c.share && <Bar width={c.share} />}{r.key === 'nhot' && oilCell(cars[i], i)}</td>)}</tr>)}</tbody>
-                <caption>Xăng = km/tháng × L/100 km ÷ 100 × giá xăng. Mức ăn xăng: số hãng công bố; thực tế thường khác.{d.fuelExample ? ' Giá xăng mặc định là số ví dụ, hãy sửa theo giá gần bạn.' : ` Giá xăng mặc định: ${d.fuelNote}.`} Không tính tiền mua xe, lăn bánh.</caption>
+                <caption><SrcFold>Xăng = km/tháng × L/100 km ÷ 100 × giá xăng. Mức ăn xăng: số hãng công bố; thực tế thường khác.{d.fuelExample ? ' Giá xăng mặc định là số ví dụ, hãy sửa theo giá gần bạn.' : ` Giá xăng mặc định: ${d.fuelNote}.`} Không tính tiền mua xe, lăn bánh.</SrcFold></caption>
               </table>
             </div>
             <div className="alert alert--warning" data-r="warn" hidden={!warn}>

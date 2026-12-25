@@ -1,6 +1,6 @@
 // Khung "Hỏi trợ lý": phần chạy vẫn là public/js/chat.js (chuyển sang React ở bước sau)
 import { asset } from '../../lib/asset';
-const SUGGEST = ['Vision đi 25 km/ngày tốn bao nhiêu xăng?', 'Trả góp 0% có thật 0% không?', 'Air Blade 160 hay Vario 160?'];
+const SUGGEST = ['Vision đi 25 km/ngày tốn bao nhiêu xăng?', 'Toyota Vios lăn bánh bao nhiêu?', 'Trả góp 0% có thật 0% không?'];
 
 export function ChatWidget({ turnstile }: { turnstile?: string | null }) {
   return <>

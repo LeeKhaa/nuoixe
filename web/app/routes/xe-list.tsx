@@ -4,7 +4,6 @@ import { useEffect, useMemo, useState } from 'react';
 import type { Route } from './+types/xe-list';
 import type { ViewData } from '../types/page';
 import { xe } from '../lib/legacy';
-import { WarnIcon } from '../components/ui/Warn';
 import { SrcFold } from '../components/ui/SrcFold';
 import { XeKind } from '../components/ui/XeKind';
 
@@ -75,7 +74,7 @@ export default function XeList({ loaderData: d }: Route.ComponentProps) {
         <p className="t-small muted xe-list__empty" id="xe-empty" hidden={shown > 0}>Không có xe nào khớp bộ lọc.</p>
       </div>
 
-      {d.hasUdc && <div className="alert alert--warning xe-page__note"><WarnIcon /><p><span className="alert__title">* Đo theo cách mới (UDC) của Honda</span> nên con số cao hơn các xe đo cách cũ. Đừng so trực tiếp; xem ghi chú ở trang xe.</p></div>}
+      {d.hasUdc && <p className="t-small muted">* Honda đo theo cách mới (UDC), con số cao hơn cách đo cũ.</p>}
     </div>
   );
 }

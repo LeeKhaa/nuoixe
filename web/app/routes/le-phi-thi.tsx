@@ -16,7 +16,7 @@ export default function LePhiThi({ loaderData: d }: Route.ComponentProps) {
         <div className="lp-sum__item"><small>Xe máy A1, A · thi đạt 1 lần</small><b>{d.motoTotal}</b><span>Lý thuyết + thực hành + cấp bằng</span></div>
         <div className="lp-sum__item"><small>Ô tô hạng B · thi đạt 1 lần</small><b>{d.otoTotal}</b><span>Lý thuyết + sa hình + đường trường + cấp bằng</span></div>
       </div>
-      <p className="pg-src lp-note">Gồm phí sát hạch nộp khi thi và lệ phí cấp bằng khi đạt. Mức thu áp dụng thống nhất cả nước từ {d.fs.effectiveDate}.</p>
+      <p className="pg-src lp-note">Mức thu thống nhất cả nước, áp dụng từ {d.fs.effectiveDate}.</p>
 
       <div className="gx-layout">
         <div className="lp-tables">

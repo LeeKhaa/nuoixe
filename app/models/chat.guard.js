@@ -4,11 +4,12 @@ export const LINKS = {
   chiPhi: { href: '/chi-phi-nuoi-xe', label: 'Công cụ chi phí nuôi xe' },
   traGop: { href: '/tra-gop-xe-may', label: 'Công cụ trả góp' },
   xe: { href: '/xe', label: 'Giá và ăn xăng các mẫu xe' },
+  oto: { href: '/o-to', label: 'Bảng giá ô tô' },
 };
 
 export const RESTING = {
   answer: 'Trợ lý đang nghỉ (hết lượt miễn phí hôm nay hoặc đang bảo trì). Bạn vẫn dùng được các công cụ tính bên dưới, kết quả hiện ngay.',
-  links: [LINKS.chiPhi, LINKS.traGop, LINKS.xe],
+  links: [LINKS.chiPhi, LINKS.traGop, LINKS.xe, LINKS.oto],
 };
 
 const lower = (s) => String(s || '').toLowerCase().normalize('NFC');
@@ -21,10 +22,10 @@ const WHO = /(bạn|mày|em) là (ai|gì)|trợ lý (này )?(là gì|làm đư�
 export function canned(q) {
   const t = lower(q).trim();
   if (TRICKS.test(t) || OFF_TOPIC.test(t)) {
-    return { answer: 'Mình chỉ giúp được về xe máy: giá xe, tiền xăng, trả góp, giá lăn bánh, phí sang tên, mức phạt, kiểm định khí thải. Bạn thử hỏi kiểu "Air Blade 160 đi 30 km/ngày tốn bao nhiêu xăng?" nhé.', links: [LINKS.chiPhi, LINKS.traGop], kind: 'tu-choi' };
+    return { answer: 'Mình chỉ giúp được về xe máy, ô tô: giá xe, tiền xăng, trả góp, giá lăn bánh, phí sang tên, mức phạt, kiểm định khí thải. Bạn thử hỏi kiểu "Air Blade 160 đi 30 km/ngày tốn bao nhiêu xăng?" nhé.', links: [LINKS.chiPhi, LINKS.traGop], kind: 'tu-choi' };
   }
   if (GREETING.test(t) || WHO.test(t)) {
-    return { answer: 'Chào bạn! Mình là trợ lý của Cẩm Nang Xe Việt. Mình tra giá xe, tính tiền xăng, trả góp và lãi suất thật, giá lăn bánh, phí sang tên, mức phạt, kiểm định khí thải, gợi ý xe theo ngân sách. Chỉ cần gõ tên xe, ví dụ "Air Blade". Mọi con số đều tính bằng công cụ của site.', links: [LINKS.chiPhi, LINKS.traGop], kind: 'chao' };
+    return { answer: 'Chào bạn! Mình là trợ lý của Cẩm Nang Xe Việt. Mình tra giá xe máy, ô tô, tính tiền xăng, trả góp và lãi suất thật, giá lăn bánh, phí sang tên, mức phạt, kiểm định khí thải, gợi ý xe theo ngân sách. Chỉ cần gõ tên xe, ví dụ "Air Blade" hoặc "Vios". Mọi con số đều tính bằng công cụ của site.', links: [LINKS.chiPhi, LINKS.traGop], kind: 'chao' };
   }
   return null;
 }

@@ -37,23 +37,21 @@ export default function Xe({ loaderData: d }: Route.ComponentProps) {
           <section className="xe-section" aria-labelledby="tien-xang">
             <h2 className="t-h2" id="tien-xang">Tiền xăng mỗi tháng</h2>
             <div className="table-wrap"><table className="table">
-              <caption><SrcFold>{d.xe.name}, đi 26 ngày/tháng, xăng {d.fuelPrice}/lít ({d.fuelNote}). Chưa gồm gửi xe, nhớt, bảo dưỡng.</SrcFold></caption>
+              <caption><SrcFold>{d.xe.name}, đi 26 ngày/tháng, xăng {d.fuelPrice}/lít ({d.fuelNote}). Chưa gồm gửi xe, nhớt, bảo dưỡng.{d.xe.fuel.note && ` ${d.xe.fuel.note}`}</SrcFold></caption>
               <thead><tr><th scope="col">Quãng đường</th><th scope="col" className="is-num hide-sm">Km/tháng</th><th scope="col" className="is-num">Lít/tháng</th><th scope="col" className="is-num">Tiền xăng</th></tr></thead>
               <tbody>{(d.fuelRows as { label: string; km: string; litres: string; cost: string; selected: boolean }[]).map((r) => <tr key={r.label} className={r.selected ? 'is-selected' : undefined}><th scope="row">{r.label}</th><td className="is-num hide-sm">{r.km}</td><td className="is-num">{r.litres}</td><td className="is-num is-strong">{r.cost}</td></tr>)}</tbody>
             </table></div>
-            {d.xe.fuel.note && <p className="t-small muted">Ghi chú mức ăn xăng: {d.xe.fuel.note}</p>}
-            {d.udc && <p className="t-small muted">Mức ăn xăng của {d.xe.name} đo theo cách mới (UDC) của Honda, thường cao hơn cách đo cũ. Đừng so trực tiếp với xe đo cách cũ.</p>}
+            {d.udc && <p className="t-small muted">Mức ăn xăng đo theo cách mới (UDC) của Honda, cao hơn cách đo cũ.</p>}
             <p><a href={d.links.cost}>Tính thêm gửi xe, nhớt, bảo dưỡng theo cách đi của bạn</a></p>
           </section>
 
           <section className="xe-section" aria-labelledby="gia">
             <h2 className="t-h2" id="gia">Phiên bản và giá niêm yết</h2>
             <div className="table-wrap"><table className="table">
-              <caption><SrcFold>Giá {d.xe.brand} đề xuất. Chưa gồm lệ phí trước bạ, biển số. Giá ở cửa hàng có thể khác.</SrcFold></caption>
+              <caption><SrcFold>Giá {d.xe.brand} đề xuất. Chưa gồm lệ phí trước bạ, biển số. Giá ở cửa hàng có thể khác.{!d.stopped && d.priceNote && ` ${d.priceNote}`}</SrcFold></caption>
               <thead><tr><th scope="col">Phiên bản</th><th scope="col" className="is-num">Giá</th></tr></thead>
               <tbody>{(d.versions as { name: string; price: string }[]).map((v) => <tr key={v.name}><th scope="row">{v.name}</th><td className="is-num is-strong">{v.price}</td></tr>)}</tbody>
             </table></div>
-            {!d.stopped && d.priceNote && <p className="t-small muted">{d.priceNote}</p>}
             {d.rollon && <div className="xe-rollon"><span>Giá lăn bánh {d.rollon.version} ở Hà Nội, TP.HCM <b>{d.rollon.kv1}</b> · tỉnh khác <b>{d.rollon.kv2}</b></span><a href={d.rollon.href}>Xem từng phiên bản</a></div>}
           </section>
 
@@ -77,7 +75,7 @@ export default function Xe({ loaderData: d }: Route.ComponentProps) {
         <aside className="xe-page__side">
           <section className="xe-card" aria-labelledby="vd-tra-gop">
             <h2 className="t-h3" id="vd-tra-gop">Ví dụ trả góp</h2>
-            <p className="t-small muted">{d.loan.base}, trả trước {d.loan.downPct}% ({d.loan.down}), lãi giảm dần {d.loan.rate}%/tháng. Lãi suất chỉ là ví dụ, gói thật có thể khác.</p>
+            <p className="t-small muted">{d.loan.base}, trả trước {d.loan.downPct}% ({d.loan.down}), lãi giảm dần {d.loan.rate}%/tháng. </p>
             <div className="xe-card__loans">
               {(d.loan.items as { months: number; monthly: string; interest: string }[]).map((l) => <div className="stat" key={l.months}><span className="stat__label">{l.months} tháng</span><span className="stat__value">{l.monthly}</span><span className="stat__note">Tổng lãi {l.interest}</span></div>)}
             </div>
@@ -95,7 +93,7 @@ export default function Xe({ loaderData: d }: Route.ComponentProps) {
 
       {b && <section className="xe-section xe-budget" aria-labelledby="cung-tam-gia">
         <h2 className="t-h2" id="cung-tam-gia">Xe khác cùng tầm giá</h2>
-        <p className="muted">Xe đang bán, giá đề xuất trong khoảng {b.range}, mọi loại xe. Tiền xăng tính cho 30 km/ngày, 26 ngày/tháng, xăng {d.fuelPrice}/lít.</p>
+        <p className="muted">Giá trong khoảng {b.range}. Tiền xăng tính cho 30 km/ngày.</p>
         <div className="table-wrap"><table className="table">
           <caption className="visually-hidden">So {d.xe.name} với xe khác cùng tầm giá</caption>
           <thead><tr><th scope="col">Xe</th><th scope="col" className="hide-sm">Loại</th><th scope="col" className="is-num">Giá từ</th><th scope="col" className="is-num hide-sm">Chênh giá</th><th scope="col" className="is-num">Tiền xăng/tháng</th><th scope="col" className="is-num hide-sm">Chênh xăng</th><th scope="col" className="hide-sm"><span className="visually-hidden">So sánh</span></th></tr></thead>
@@ -106,10 +104,10 @@ export default function Xe({ loaderData: d }: Route.ComponentProps) {
             <td className="hide-sm">{r.compare && <a className="btn btn--ghost btn--sm" href={r.compare}>So sánh<span className="visually-hidden"> {d.xe.name} với {r.name}</span></a>}</td>
           </tr>)}</tbody>
         </table></div>
-        {b.udcMix && <p className="t-small muted">* Honda đo mức ăn xăng theo cách mới (UDC), thường cao hơn cách đo cũ, nên chênh tiền xăng giữa xe có * và xe không có * chỉ để tham khảo.</p>}
+        {b.udcMix && <p className="t-small muted">* Honda đo mức ăn xăng theo cách mới (UDC), cao hơn cách đo cũ.</p>}
       </section>}
 
-      <details className="tk-note xe-page__sources"><summary>Nguồn số liệu</summary><p>{(d.sources as { url: string; host: string; date: string; last: boolean }[]).map((s) => <Fragment key={s.url}><a href={s.url} rel="noopener" target="_blank">{s.host}</a> (tra {s.date}){!s.last && ' · '}</Fragment>)}. Thấy số sai? <a href="/lien-he">Báo cho chúng tôi</a>.</p></details>
+      <details className="tk-note xe-page__sources"><summary>Nguồn số liệu</summary><p>{(d.sources as { url: string; host: string; date: string; last: boolean }[]).map((s) => <Fragment key={s.url}><a href={s.url} rel="noopener" target="_blank">{s.host}</a> (tra {s.date}){!s.last && ' · '}</Fragment>)}.</p></details>
     </div>
   );
 }

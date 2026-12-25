@@ -48,8 +48,8 @@ export default function LanBanhXe({ loaderData: d }: Route.ComponentProps) {
 export function FeeNote({ rules }: { rules: { label: string; rule: string; url: string; src: string; date: string }[] }) {
   return (
     <details className="tk-note">
-      <summary>Chưa gồm chênh giá đại lý · Nguồn và cách tính</summary>
-      <p><b>Giá lăn bánh ước tính</b> = giá đề xuất của hãng + thuế phí nhà nước khi đăng ký lần đầu. Giá ở cửa hàng thường cao hơn giá đề xuất, nhất là xe hot.</p>
+      <summary>Nguồn và cách tính</summary>
+      <p><b>Giá lăn bánh ước tính</b> = giá đề xuất của hãng + thuế phí nhà nước khi đăng ký lần đầu. Chưa gồm chênh giá đại lý.</p>
       <ul>{rules.map((r) => <li key={r.label}>{r.label}: {r.rule} Nguồn: <a href={r.url} rel="noopener" target="_blank">{r.src}</a>, tra {r.date}.</li>)}</ul>
     </details>
   );

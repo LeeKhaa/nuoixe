@@ -2,7 +2,8 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { execute, findCar, TOOLS } from '../app/models/chat.tools.js';
 import { canned, checkNumbers, toNumber, RESTING } from '../app/models/chat.guard.js';
-import { handle, feedback, finalize } from '../app/controllers/chat.controller.js';
+import { findOto } from '../app/models/chat.oto.js';
+import { handle, feedback, finalize, lookupAnswer } from '../app/controllers/chat.controller.js';
 import { ask, gemini, groq } from '../app/services/ai.service.js';
 import worker from '../worker/index.js';
 
@@ -34,6 +35,22 @@ test('công cụ trả số đúng của model, có link nội bộ', () => {
   assert.ok(execute('khong_co', {}).error);
   assert.ok(execute('tinh_chi_phi', { xe: 'Vision' }).error.includes('km'));
   for (const t of TOOLS) assert.equal(t.parameters.type, 'object');
+});
+
+test('trợ lý trả lời về ô tô: nhận tên, giá, lăn bánh, ngân sách, vay', () => {
+  for (const [q, slug] of [['vios', 'toyota-vios'], ['cx5', 'mazda-cx-5'], ['santafe', 'hyundai-santa-fe'], ['xpander cross', 'mitsubishi-xpander-cross'], ['giá xe VF5 bao nhiêu', 'vinfast-vf-5']]) assert.equal(findOto(q)[0]?.slug, slug, q);
+  assert.equal(findOto('grand i10').length, 2);
+  for (const q of ['Vision', 'Air Blade 160', 'toyota', 'sh', '']) assert.equal(findOto(q).length, 0, q);
+  // Gọi nhầm công cụ xe máy vẫn ra ô tô; xe máy thì không bị kéo sang ô tô
+  assert.match(execute('gia_lan_banh', { xe: 'Vios' }).summary, /^Toyota Vios: giá niêm yết .* lăn bánh ở Hà Nội khoảng \d+ triệu/);
+  assert.ok(execute('tra_cuu_xe', { xe: 'Vision' }).data.xe.includes('Vision'));
+  assert.ok(execute('tim_o_to', { toi_da_trieu: 600 }).data.goi_y.length === 5);
+  assert.ok(execute('tim_o_to', { toi_da_trieu: 50 }).error);
+  const v = execute('tra_gop_o_to', { gia_xe: 500e6, tra_truoc_phan_tram: 20, so_nam: 5, lai_suat_nam: 12 }).data;
+  assert.match(v.so_tien_vay, /^400\.000\.000\sđ$/);
+  assert.equal(v.lai_suat_la_vi_du, false);
+  assert.match(lookupAnswer('giá vios').answer, /Toyota Vios/);
+  assert.equal(lookupAnswer('vios có bền không'), null);
 });
 
 test('câu lừa AI và câu lạc đề bị từ chối, không cần AI', () => {

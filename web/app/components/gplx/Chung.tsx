@@ -27,7 +27,7 @@ export function Chung({ d }: { d: ViewData }) {
               </tbody>)}
             </table>
           </div>
-          <p className="pg-src">Loại xe từng hạng theo Điều 57 Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15. Số chỗ không kể chỗ người lái, khối lượng là khối lượng toàn bộ theo thiết kế.</p>
+          <p className="pg-src">Số chỗ không kể chỗ người lái, khối lượng là khối lượng toàn bộ theo thiết kế.</p>
         </div>
         <aside className="pg-aside tb-notes" aria-label="Lưu ý khi thi">
           <h2>Câu điểm liệt</h2>

@@ -15,7 +15,7 @@ export type PriceRow = { name: string; price: string } & Partial<Record<AreaKey,
 export type Numbers = { min: number; lb: number | null; seats: number | null; l100: number | null; hp: number | null; coSo: number | null };
 export type CarDetail = PageData & {
   name: string; slug: string; brand: string; brandHref: string; tags: string[]; priceRange: string; lb: string | null; lbSkip: string | null;
-  price: { label: string; value: string; range: string | null }; areas: Area[]; rows: PriceRow[]; note: string; num: Numbers;
+  price: { label: string; value: string; range: string | null }; areas: Area[]; rows: PriceRow[]; note: string | null; moreNote: string; num: Numbers;
   sources: Src[]; specs: Specs | null; specSource: Src | null; images: CarImages | null; peers: Card[]; sameBrand: Card[]; sameBrandCount: number;
   links: { lanBanh: string | null; traGop: string; chiPhi: string | null; soSanh: string };
 };

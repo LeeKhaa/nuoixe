@@ -126,10 +126,23 @@ export function parseMG(html) {
   return { version: vname, colors };
 }
 
+// Volvo (đại lý): khối volvo-colors, mỗi màu 1 ảnh nằm ngang; tên và mã màu ở nút chọn cùng data-slug
+export function parseVolvo(html) {
+  const h = String(html);
+  const i = h.indexOf('<div class="volvo-colors"');
+  if (i < 0) return null;
+  const box = h.slice(i, h.indexOf('volvo-colors-name', i));
+  const imgs = Object.fromEntries([...box.matchAll(/<img class="volvo-colors-img[^"]*"\s+src="([^"]+)"[\s\S]*?data-slug="([^"]+)"/g)].map((m) => [m[2], m[1]]));
+  const colors = [...box.matchAll(/<button[^>]*data-slug="([^"]+)"\s+aria-label="([^"]+)"[^>]*>\s*<span style="background:(#[0-9a-f]{3,6})/gi)]
+    .filter((m) => imgs[m[1]]).map((m) => ({ name: ent(m[2]), hex: hex6(m[3]), frames: [imgs[m[1]]] }));
+  return { version: '', colors };
+}
+
 export const BRANDS = {
   honda: { name: 'Honda Việt Nam', pages: Object.entries(HONDA).map(([id, slug]) => [`https://www.honda.com.vn/o-to/chi-tiet/${id}`, slug]), parse: parseHonda },
   kia: { name: 'Kia Việt Nam', pages: Object.entries(KIA).map(([p, slug]) => [`https://kiavietnam.com.vn/chi-tiet-san-pham/${p}`, slug]), parse: parseKia },
   mg: { name: 'MG Việt Nam', pages: Object.entries(MG).map(([p, slug]) => [`https://mgmotor.vn/san-pham/${p}/`, slug]), parse: parseMG },
+  volvo: { name: 'Volvo Car Hà Nội (đại lý)', pages: [['https://volvocarhanoi.vn/volvo-ec40-ultra/', 'volvo-ec40']], parse: parseVolvo },
 };
 
 // Ảnh chỉ định từng mẫu, ưu tiên hơn ảnh đại diện V-Car: mẫu không có trên V-Car, hoặc trang V-Car chung cho nhiều mẫu
@@ -149,7 +162,6 @@ export const STILL = {
   'mazda-cx-5': { name: 'Mazda Việt Nam', url: 'https://mazdamotors.vn/price-board/', img: 'https://mazdamotors.vn/media/1imnklzu/cx-5-kfld-kv8tmh2-46v-kf2-ext-360-24-transparentpng-0001.png?width=900' },
   'hyundai-solati': { name: 'Hyundai TP.HCM (đại lý)', url: 'https://hyundaitphcm.com.vn/san-pham/xe-o-to-hyundai/', img: 'https://hyundaitphcm.com.vn/wp-content/uploads/2021/11/solati.jpg' },
   'ford-transit': { name: 'Ford Thủ Đô (đại lý)', url: 'https://fordthudo.com/', img: 'https://fordthudo.com/wp-content/uploads/2025/08/ford-transit-frozen-white.jpg' },
-  'volvo-ec40': { name: 'Volvo Car Hà Nội (đại lý)', url: 'https://volvocarhanoi.vn/volvo-ec40-ultra/', img: 'https://volvocarhanoi.vn/wp-content/uploads/2026/08/volvo-ec40-1024x576.jpg' },
   'mercedes-benz-amg-gt': { name: 'Mercedes-Benz Phú Mỹ Hưng (đại lý)', url: 'https://mercedesphumyhung.com.vn/bang-gia/', img: 'https://mercedesphumyhung.com.vn/wp-content/uploads/2024/07/Mercedes-AMG-GT-63-4MATIC.jpg' },
   'mercedes-benz-maybach-eqs-suv': { name: 'Mercedes-Benz Vietnam Star (đại lý)', url: 'https://mercedes-vietnamstar.com.vn/o-to/maybach-eqs680/', img: 'https://mercedes-vietnamstar.com.vn/wp-content/uploads/2026/06/ngoai-that-maybach-eqs680-23-768x474.jpg' },
   'mercedes-benz-maybach-gls': { name: 'Mercedes-Benz Vietnam Star (đại lý)', url: 'https://mercedes-vietnamstar.com.vn/o-to/maybach-gls-480-facelift-2026/', img: 'https://mercedes-vietnamstar.com.vn/wp-content/uploads/2026/04/maybach-gls480-facelift-mau-trang-1.jpg' },

@@ -127,7 +127,7 @@ export default function SoSanh({ loaderData: d }: Route.ComponentProps) {
           <p><b>Giá lăn bánh ước tính</b> = giá đề xuất thấp nhất + thuế phí nhà nước khi đăng ký lần đầu. <b>Chưa gồm chênh lệch giá đại lý</b> (thường cao hơn giá đề xuất, nhất là xe hot).</p>
           <ul>{feeRules.map((x) => <li key={x.label}>{x.label}: {x.rule}</li>)}</ul>
           <p><b>Tiền xăng:</b> 26 ngày/tháng, mức ăn xăng hãng công bố, giá xăng {d.fuelPrice}/lít ({d.fuelNote}). Chưa gồm nhớt, bảo dưỡng.</p>
-          <details className="tk-note"><summary>Nguồn</summary><p>{[A, B].map((c, i) => { const s = c.src; return <span key={i}><span data-r="src">{s.name}: <a href={s.url} rel="noopener" target="_blank">{s.label}</a>, tra {s.date}{s.note && ` (${s.note})`}.</span> </span>; })}</p><ul>{feeRules.map((x) => <li key={x.label}>{x.label}: <a href={x.url} rel="noopener" target="_blank">{x.src}</a>, tra {x.date}.</li>)}</ul></details>
+          <p>Nguồn: {[A, B].map((c, i) => { const s = c.src; return <span key={i}><span data-r="src">{s.name}: <a href={s.url} rel="noopener" target="_blank">{s.label}</a>, tra {s.date}{s.note && ` (${s.note})`}.</span> </span>; })}</p><ul>{feeRules.map((x) => <li key={x.label}>{x.label}: <a href={x.url} rel="noopener" target="_blank">{x.src}</a>, tra {x.date}.</li>)}</ul>
         </SrcFold></div>
         <div className="btn-row">
           <a className="btn btn--primary" href={`/chi-phi-nuoi-xe?xe=${g.a}&xe2=${g.b}&km=${active ? encodeURIComponent(f.km.trim()) : d.km}`} data-r="cost-link">Tính thêm gửi xe, nhớt, bảo dưỡng</a>

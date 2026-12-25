@@ -109,7 +109,7 @@ export default function XeDien({ loaderData: d }: Route.ComponentProps) {
 
       <section className="xd-list" aria-labelledby="bang-gia-xe-dien">
         <h2 id="bang-gia-xe-dien">Giá xe máy điện chính hãng</h2>
-        <p className="xd-list__lead">Giá bán lẻ đề xuất, tốc độ và quãng đường mỗi lần sạc theo trang hãng (quãng đường đo ở điều kiện thử của hãng, đi thật thường ngắn hơn). Mức tiêu thụ điện chỉ ghi khi hãng công bố; mẫu không ghi thì chọn "Xe khác: tự nhập Wh/km" ở trên nếu bạn biết số.</p>
+        <p className="xd-list__lead">Quãng đường mỗi lần sạc là số hãng công bố, đi thật thường ngắn hơn.</p>
         <div className="hm-scroll">
           <table className="table xd-table">
             <thead><tr><th>Mẫu xe</th><th className="is-num">Giá đề xuất</th><th className="is-num">Tốc độ tối đa</th><th>Quãng đường mỗi lần sạc</th><th className="is-num">Tiêu thụ điện</th></tr></thead>
@@ -125,7 +125,7 @@ export default function XeDien({ loaderData: d }: Route.ComponentProps) {
               </tr>))}</tbody>
           </table>
         </div>
-        <p className="xd-list__src">Bấm tên xe để xem cấu hình. Nguồn: trang chính thức YADEA Việt Nam, Yamaha Motor Việt Nam. Giá Yadea tự cập nhật mỗi tuần.</p>
+        <p className="xd-list__src">Bấm tên xe để xem cấu hình.</p>
       </section>
     </div>
   );

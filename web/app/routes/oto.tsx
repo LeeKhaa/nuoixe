@@ -78,7 +78,7 @@ export default function Oto({ loaderData: d }: Route.ComponentProps) {
             { label: 'Giá', list: d.sources },
             { label: 'Thông số', list: d.specSource ? [d.specSource] : [] },
             { label: 'Ảnh', list: d.images ? [d.images.src] : [] },
-          ]} />
+          ]} note={d.moreNote} />
         </aside>
       </div>
     </div>

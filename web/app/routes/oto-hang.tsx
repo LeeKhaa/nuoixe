@@ -32,8 +32,7 @@ export default function OtoHang({ loaderData: d }: Route.ComponentProps) {
           </tbody>
         ))}
       </table></div>
-      {d.note && <p className="t-small muted">{d.note}</p>}
-      <Sources items={[{ label: 'Giá', list: d.sources }]} />
+      <Sources items={[{ label: 'Giá', list: d.sources }]} note={d.note} />
       <section aria-labelledby="hang-khac">
         <h2 className="t-h3" id="hang-khac">Bảng giá hãng khác</h2>
         <BrandLinks brands={d.brands} current={d.brand} />

@@ -111,7 +111,7 @@ export function findBrands(text) {
 }
 
 // Từ chỉ để hỏi tra cứu, không thêm ý gì: còn lại toàn những từ này thì là câu "tra xe" thuần.
-const LOOKUP = new Set(('tim kiem tra cuu xem thong tin gia ban bao nhieu tien xe may moto motor hang honda yamaha cua cho minh toi em anh chi ad shop oi a nhe nha voi '
+export const LOOKUP = new Set(('tim kiem tra cuu xem thong tin gia ban bao nhieu tien xe may moto motor hang honda yamaha cua cho minh toi em anh chi ad shop oi a nhe nha voi '
   + 'la gi the nao ra sao hien nay nay hien tai bay gio nam 2025 2026 2027 moi nhat de xuat niem yet chinh hang ve thi sao con dang co khong k ko hong nhi vay '
   + 'muon hoi hoi can biet chiec con loai dong mau phien cac nhung tat ca ca va voi').split(' '));
 // Câu chỉ gõ tên xe (kèm vài chữ như "tìm", "giá", "thông tin") → trả lời bằng số của web, không cần AI.

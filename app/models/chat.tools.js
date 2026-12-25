@@ -11,6 +11,7 @@ import { rollOn } from './lanbanh.model.js';
 import { transfer } from './sangten.model.js';
 import { check as khiThai, describe as khiThaiText } from './khithai.model.js';
 import { fold as foldPhat, money as phatMoney } from './mucphat.model.js';
+import { OTO_TOOLS, otoRun, findOto } from './chat.oto.js';
 import feesLanBanh from '../../data/phi-lan-banh.json' with { type: 'json' };
 import feesSangTen from '../../data/phi-sang-ten.json' with { type: 'json' };
 import rulesKhiThai from '../../data/khi-thai.json' with { type: 'json' };
@@ -124,9 +125,18 @@ export const TOOLS = [
     description: 'Giá xăng RON 95 site đang dùng để tính.',
     parameters: { type: 'object', properties: {} },
   },
+  ...OTO_TOOLS,
 ];
 
+// AI hay gọi nhầm công cụ xe máy với tên ô tô ("Vios lăn bánh bao nhiêu"): chuyển sang công cụ ô tô tương ứng
+const SANG_OTO = {
+  tra_cuu_xe: 'gia_o_to',
+  gia_lan_banh: 'gia_o_to',
+  tinh_tra_gop: 'tra_gop_o_to',
+};
+
 const run = {
+  ...otoRun,
   tinh_chi_phi(a) {
     const car = a.xe ? findCar(a.xe) : null;
     if (a.xe && !car && !a.l100) return notFound(a.xe);
@@ -298,5 +308,6 @@ const run = {
 
 export function execute(name, args = {}) {
   if (!run[name]) return { error: `Không có công cụ ${name}.`, links: [] };
+  if (SANG_OTO[name] && args?.xe && !findCar(args.xe) && findOto(args.xe).length) name = SANG_OTO[name];
   try { return run[name](args || {}); } catch (e) { return { error: 'Không tính được với số này.', links: [] }; }
 }

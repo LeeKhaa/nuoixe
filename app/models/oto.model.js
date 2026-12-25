@@ -95,7 +95,6 @@ const withInfo = (m, b) => {
     label: b.label,
     note: b.note || '',
     sources,
-    dealer: sources.some((s) => s.kind === 'dai-ly'),
   };
 };
 

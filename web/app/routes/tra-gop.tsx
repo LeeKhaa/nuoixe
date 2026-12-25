@@ -197,7 +197,7 @@ export default function TraGop({ loaderData: d }: Route.ComponentProps) {
             <div className="field">
               <label className="field__label" htmlFor="xe">Giá theo mẫu xe</label>
               <select className="select" id="xe" name="xe" value={xe} onChange={(e) => { setXe(e.target.value); if (D.prices[e.target.value]) setPrice(toInput(D.prices[e.target.value])); }}>{(d.priceOptions as { brand: string; items: { key: string; text: string }[] }[]).map((g) => <optgroup label={g.brand} key={g.brand}>{g.items.map((o) => <option value={o.key} key={o.key}>{o.text}</option>)}</optgroup>)}<option value="tu-nhap">Tự nhập giá</option></select>
-              <p className="field__hint">Giá niêm yết của hãng. Giá ở cửa hàng thường khác.</p>
+              <p className="field__hint">Giá niêm yết của hãng.</p>
             </div>
             <Field f={d.priceField as FieldView} value={price} error={pr.error} onChange={(v) => { setPrice(v); setXe('tu-nhap'); }} onBlur={() => setPrice((s) => pretty(PRICE, s))} />
           </div>
