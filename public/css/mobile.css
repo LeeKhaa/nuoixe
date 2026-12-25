@@ -398,3 +398,5 @@ form.mp-filter.tk-card {
 /* Thông số ô tô: cột nhãn hẹp lại để thấy bản đầu tiên */
 .spec-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: var(--space-3); }
 .spec-table th[scope="row"] { min-width: 140px; }
+.ss-table--oto th:first-child { width: 34%; }
+.ss-table--oto td, .ss-table--oto tbody th { overflow-wrap: anywhere; }

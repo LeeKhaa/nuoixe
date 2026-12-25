@@ -106,7 +106,7 @@ export default function Oto({ loaderData: d }: Route.ComponentProps) {
 
           {d.peers.length > 0 && <section className="xe-section" aria-labelledby="cung-tam-gia">
             <h2 className="t-h2" id="cung-tam-gia">Mẫu xe hãng khác cùng tầm giá</h2>
-            <p className="muted">Giá bản thấp nhất chênh không quá 15% so với {d.name}.</p>
+            <p className="muted">Giá bản thấp nhất chênh không quá 15% so với {d.name}. <a href={d.compareHref}>So sánh giá và thông số 2 xe</a></p>
             <div className="table-wrap"><table className="table">
               <caption className="visually-hidden">Mẫu xe hãng khác cùng tầm giá với {d.name}</caption>
               <thead><tr><th scope="col">Mẫu xe</th><th scope="col" className="hide-sm">Hãng</th><th scope="col" className="is-num">Giá</th></tr></thead>

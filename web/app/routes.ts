@@ -26,6 +26,7 @@ export default [
   route('tim-xe', 'routes/tim-xe.tsx'),
   route('gia-lan-banh', 'routes/lan-banh.tsx'),
   route('gia-lan-banh-o-to', 'routes/lan-banh-oto.tsx'),
+  route('so-sanh-o-to', 'routes/so-sanh-oto.tsx'),
   route('gia-lan-banh/:slug', 'routes/lan-banh-xe.tsx'),
   route('so-sanh-xe', 'routes/so-sanh.tsx'),
   route('chi-phi-nuoi-xe', 'routes/chi-phi.tsx'),

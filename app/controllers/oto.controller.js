@@ -129,7 +129,9 @@ export function detail(slug) {
         ld,
       }),
       name: m.fullName,
+      slug: m.slug,
       brand: m.brand,
+      priceRange: range,
       subtitle: [n > 1 ? `${n} phiên bản` : null, m.dealer ? 'Giá từ trang đại lý' : 'Giá từ trang chính hãng'].filter(Boolean).join(' · '),
       stats: [
         { label: n > 1 ? 'Bản rẻ nhất' : m.max !== m.min ? 'Thấp nhất' : m.label, value: formatGia(m.min), note: n > 1 ? m.versions[0].name : m.label },
@@ -152,6 +154,7 @@ export function detail(slug) {
       lanBanh: m.lanBanh ? { skip: m.lanBanh } : { areas: AREAS, rows: lbTable(m), note: lbNote(m), href: `/gia-lan-banh-o-to?xe=${m.slug}` },
       specs: specView(m.slug),
       images: imageView(m.slug),
+      compareHref: `/so-sanh-o-to?a=${m.slug}&b=${(peers[0] || sameBrand[0] || m).slug}`,
     },
   };
 }
@@ -217,6 +220,34 @@ export function lanBanh() {
       skipped: skipped.join(', '),
       dataDate: formatDate(fees.updated),
       clientJson: json({ fees, cars: Object.fromEntries(cars.map((c) => [c.slug, { name: c.fullName, banTai: c.loai === 'ban-tai', cho: choOf(c), versions: lbVersions(c) }])) }),
+    },
+  };
+}
+
+// ---------- So sánh 2 ô tô (/so-sanh-o-to) ----------
+// Trang dựng sẵn cặp mặc định; đổi xe thì trình duyệt tải dữ liệu trang /o-to/<mã> (tệp .data dựng sẵn).
+export const SS_DEFAULT = { a: 'toyota-vios', b: 'honda-city' };
+export function soSanh() {
+  const cars = oto.all();
+  const brands = [...new Set(cars.map((m) => m.brand))].sort((a, b) => a.localeCompare(b, 'vi'));
+  const withSpecs = cars.filter((m) => ts.has(m.slug)).length;
+  return {
+    view: 'pages/so-sanh-o-to',
+    data: {
+      ...meta({
+        title: 'So sánh 2 ô tô: giá, lăn bánh, thông số',
+        description: fitDesc(`So sánh 2 mẫu ô tô trong ${cars.length} mẫu, ${brands.length} hãng: giá niêm yết, giá lăn bánh ở Hà Nội, TP.HCM, động cơ, kích thước, trang bị an toàn từng phiên bản.`, ['Chép link để gửi người khác.']),
+        path: '/so-sanh-o-to',
+        current: '/so-sanh-xe',
+        crumbs: [{ name: 'So sánh xe', path: '/so-sanh-xe' }, { name: 'Ô tô', path: '/so-sanh-o-to' }],
+      }),
+      groups: brands.map((b) => ({ brand: b, cars: cars.filter((c) => c.brand === b).sort((x, y) => x.min - y.min).map((c) => ({ slug: c.slug, label: c.name })) })),
+      def: SS_DEFAULT,
+      a: detail(SS_DEFAULT.a).data,
+      b: detail(SS_DEFAULT.b).data,
+      withSpecs,
+      total: cars.length,
+      specSource: ts.source(),
     },
   };
 }
