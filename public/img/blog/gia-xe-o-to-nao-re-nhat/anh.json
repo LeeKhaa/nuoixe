@@ -1,5 +1,5 @@
 {
-  "hash": "73336747300d",
+  "hash": "831defb057c8",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,30 +11,13 @@
         800,
         1200
       ],
-      "spec": "tim:small electric car vietnam street:1:",
+      "spec": "pexels:36292820",
       "nguon": "pexels",
-      "query": "small electric car vietnam street",
-      "chon": 1,
-      "chosen": "pexels:17438091",
-      "ungVien": [
-        "pexels:17438091",
-        "pexels:37640802",
-        "pexels:10822385",
-        "pexels:30452456",
-        "pexels:40418406",
-        "pexels:27997575",
-        "pexels:34095219",
-        "pexels:34953333",
-        "pixabay:5680458",
-        "pixabay:4168234",
-        "pixabay:10229948",
-        "pixabay:3091234"
-      ],
-      "moTa": "A bustling urban street illuminated with vibrant lights and lively nightlife.",
-      "credit": "Ảnh: An Vuong · Pexels",
-      "artist": "An Vuong",
+      "moTa": "View of a palm-lined boulevard in Hanoi with moving vehicles and modern buildings.",
+      "credit": "Ảnh: Thang Nguyen · Pexels",
+      "artist": "Thang Nguyen",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/illuminated-street-in-city-at-night-17438091/"
+      "source": "https://www.pexels.com/photo/hanoi-boulevard-with-palm-trees-and-vehicles-36292820/"
     },
     {
       "file": "2.jpg",
@@ -45,30 +28,13 @@
         800,
         1200
       ],
-      "spec": "tim:vinfast electric car:1:",
+      "spec": "pexels:30452456",
       "nguon": "pexels",
-      "query": "vinfast electric car",
-      "chon": 1,
-      "chosen": "pexels:21528467",
-      "ungVien": [
-        "pexels:21528467",
-        "pexels:33267414",
-        "pexels:15662524",
-        "pexels:35736774",
-        "pexels:36779249",
-        "pexels:37029625",
-        "pexels:35736776",
-        "pexels:35173664",
-        "pixabay:8607713",
-        "pixabay:4605234",
-        "pixabay:4322521",
-        "pixabay:4636710"
-      ],
-      "moTa": "VinFast car parked on a city street in Vietnam with a focus on urban vehicle visuals.",
-      "credit": "Ảnh: Toàn Văn · Pexels",
-      "artist": "Toàn Văn",
+      "moTa": "Electric car parked outside a modern cafe in bustling Ho Chi Minh City, Vietnam.",
+      "credit": "Ảnh: Trần Phan Phạm Lê · Pexels",
+      "artist": "Trần Phan Phạm Lê",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/turquoise-taxi-on-street-in-vietnam-21528467/"
+      "source": "https://www.pexels.com/photo/urban-cafe-with-electric-car-in-ho-chi-minh-city-30452456/"
     },
     {
       "file": "3.jpg",
@@ -79,30 +45,13 @@
         800,
         1200
       ],
-      "spec": "tim:cars parked street hanoi:1:",
+      "spec": "pexels:36292815",
       "nguon": "pexels",
-      "query": "cars parked street hanoi",
-      "chon": 1,
-      "chosen": "pexels:41842739",
-      "ungVien": [
-        "pexels:41842739",
-        "pexels:37025278",
-        "pexels:17703415",
-        "pexels:37094796",
-        "pexels:36292815",
-        "pexels:36292820",
-        "pexels:37094816",
-        "pexels:37029485",
-        "pixabay:3091234",
-        "pixabay:1093927",
-        "pixabay:1283801",
-        "pixabay:405876"
-      ],
-      "moTa": "Busy urban street scene with railway, parked cars, and motorbikes passing by.",
-      "credit": "Ảnh: HONG SON · Pexels",
-      "artist": "HONG SON",
+      "moTa": "Quiet Hanoi street lined with trees and parked cars, creating a serene and urban atmosphere.",
+      "credit": "Ảnh: Thang Nguyen · Pexels",
+      "artist": "Thang Nguyen",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/urban-street-with-railway-and-motorbikes-41842739/"
+      "source": "https://www.pexels.com/photo/peaceful-street-in-hanoi-with-parked-cars-36292815/"
     },
     {
       "file": "4.jpg",
@@ -113,30 +62,13 @@
         800,
         1200
       ],
-      "spec": "tim:vietnam highway cars:1:",
+      "spec": "pexels:36779249",
       "nguon": "pexels",
-      "query": "vietnam highway cars",
-      "chon": 1,
-      "chosen": "pexels:33193604",
-      "ungVien": [
-        "pexels:33193604",
-        "pexels:10822385",
-        "pexels:34686854",
-        "pexels:37350272",
-        "pexels:34635214",
-        "pexels:27296896",
-        "pexels:15868199",
-        "pexels:32331813",
-        "pixabay:6934677",
-        "pixabay:599203",
-        "pixabay:7642285",
-        "pixabay:7213206"
-      ],
-      "moTa": "An aerial view of traffic and construction at a major intersection in Ho Chi Minh City, Vietnam.",
-      "credit": "Ảnh: Cầu Đường Việt Nam · Pexels",
-      "artist": "Cầu Đường Việt Nam",
+      "moTa": "Busy city street in Vietnam featuring cars and motorbikes in daylight traffic.",
+      "credit": "Ảnh: 🇻🇳🇻🇳Nguyễn Tiến Thịnh 🇻🇳🇻🇳 · Pexels",
+      "artist": "🇻🇳🇻🇳Nguyễn Tiến Thịnh 🇻🇳🇻🇳",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/aerial-view-of-busy-urban-intersection-in-vietnam-33193604/"
+      "source": "https://www.pexels.com/photo/urban-street-scene-with-vehicles-and-motorcycles-in-vietnam-36779249/"
     }
   ]
 }
