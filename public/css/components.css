@@ -25,11 +25,11 @@ html:not(.js) .js-only { display: none !important; }
 .container { width: 100%; max-width: calc(var(--container) + 2 * var(--gutter)); margin-inline: auto; padding-inline: var(--gutter); }
 .container--text { max-width: calc(var(--container-text) + 2 * var(--gutter)); }
 .grid-12 { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--gutter); }
-.section { padding-block: var(--space-8); }
+.section { padding-block: var(--space-6); }
 .skip-link { position: absolute; left: var(--space-4); top: -100px; padding: var(--space-3) var(--space-4); background: var(--ink); color: var(--bg); border-radius: var(--radius-md); z-index: 100; }
 .skip-link:focus { top: var(--space-3); }
 @media (max-width: 899px) {
-  .section { padding-block: var(--space-7); }
+  .section { padding-block: var(--space-5); }
   .t-display { font-size: 34px; line-height: 40px; }
   .t-h1 { font-size: 30px; line-height: 36px; }
   .t-h2 { font-size: 22px; line-height: 28px; }

@@ -381,3 +381,8 @@ form.mp-filter.tk-card {
 /* Trang chủ: ô "Danh sách xe" dài nhất, nới chỗ cho vừa 1 dòng ở máy hẹp */
 @media (max-width: 429px) { .hm-tools .hm-tgrid { gap: 6px; } .hm-tgrid a { padding-inline: 2px; } }
 @media (max-width: 379px) { .hm-tools .hm-tgrid { margin-inline: calc(var(--space-2) * -1); } .hm-tgrid a { padding-inline: 0; letter-spacing: -.02em; } }
+
+/* Nhịp dọc: nội dung cuối → chân trang ~48px như máy tính (đệm cuối trang lo, chân trang không thêm lề) */
+.site-footer { margin-top: 0; }
+.rp--pg { padding-bottom: var(--space-6); }
+.text-page, .pg, .cm, .xe-page, .sl-page, .hm-body { padding-bottom: var(--space-6); }
