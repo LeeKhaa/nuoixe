@@ -8,9 +8,9 @@ category: chon-xe
 tool: /xe-dien-hay-xe-xang
 cars: [vision, wave-alpha-110]
 anh:
-  - url: "https://cdn.honda.com.vn/news-motorbike/March2025/NyJr7wApFhnevXaEJBCJ0gSQzJQUzynTZrZHDxBA.jpeg"
+  - url: "https://cdn.honda.com.vn/news-motorbike/August2025/KPSb6JR1h2sUYsCh5PC1Yh2gZYrH9lRIchu6DWX5.jpeg"
     ghi_cong: "Honda Việt Nam"
-    trang: "https://www.honda.com.vn/xe-may/tin-tuc/honda-viet-nam-chao-mung-xuat-xuong-chiec-xe-gan-may-dien-icon-e-dau-tien-cong-nghe-xanh-dong-hanh-cung-tuong-lai-ben-vung"
+    trang: "https://www.honda.com.vn/xe-may/su-kien/honda-viet-nam-cong-bo-chinh-sach-ban-pin-cua-xe-gan-may-dien-icon-e"
     alt: "Xe máy điện Honda ICON e, giá niêm yết chưa gồm pin"
   - commons: "File:Honda dealer, Au Co, West Lake (6923130608).jpg"
     alt: "Cửa hàng Honda trên đường Âu Cơ, Hà Nội"
@@ -46,7 +46,7 @@ faq:
 
 Giá trong bảng lấy từ thông báo của Honda Việt Nam, tra ngày {{sl.icon-cao-cap.ngay}}. Thông báo của hãng chia ba phiên bản theo nhóm màu sơn, giá chênh nhau rất ít, nên chọn bản nào chủ yếu là chuyện sở thích.
 
-Hãy nhìn kỹ hai dòng pin. **Mua kèm xe rẻ hơn mua lẻ hơn 3 triệu đồng cho cùng loại pin.** Ai định "cứ lấy xe trước, pin tính sau" dễ trả thêm khoản này. Pin mua kèm xe còn được bảo hành 2 năm, trong khi pin mua lẻ chỉ có 1 năm.
+Hãy nhìn kỹ hai dòng pin. **Cùng loại pin, mua kèm xe rẻ hơn mua lẻ trên 3 triệu đồng.** Ai định "cứ lấy xe trước, pin tính sau" dễ trả thêm khoản này. Theo chính sách bán pin Honda công bố từ tháng 8/2025, pin mua kèm xe còn được bảo hành 2 năm, trong khi pin mua lẻ chỉ có 1 năm.
 
 ## Ra biển số thì hết bao nhiêu?
 
@@ -120,7 +120,7 @@ Có hai mốc sát nhau, kéo về hai hướng ngược nhau.
 - **01/01/2027, thuế:** VOV ngày 19/12/2026 cho biết chính sách giảm VAT xuống 8% chỉ áp dụng đến hết 31/12/2026. Tới ngày {{sl.icon-cao-cap.ngay}} chúng tôi chưa thấy văn bản gia hạn. Honda đã công bố sẵn giá theo VAT 10%: bản Cao cấp {{sl.icon-10-cao-cap}}, pin {{sl.icon-10-pin}}. Cộng lại, xe kèm pin tăng hơn nửa triệu đồng.
 - **09–10/01/2027, xe mới:** Dân trí ngày 23/12/2026 đưa tin Honda sẽ giới thiệu xe máy điện mới tại Honda Thanks Day ở Hà Nội, kèm hỗ trợ thu cũ đổi mới 3 triệu đồng cho các dòng ngoài SH. Hôm sau, báo này đoán mẫu mới có thể ở tầm dưới 30 triệu đồng, nhưng Honda **chưa xác nhận** tên xe hay giá.
 
-Phần thuế tăng nhỏ hơn nhiều so với mức 2 triệu đồng mà đại lý đang giảm. **Không cần xe gấp thì chờ qua ngày 10/01 là hợp lý hơn**: bạn biết mẫu mới ra sao, và ICON e cũng có thể được giảm thêm để nhường chỗ, dù điều này chưa ai hứa. Cần xe đi ngay, hoặc cửa hàng đang giảm sâu, thì mua trong tháng 12 và yêu cầu xuất hóa đơn trước 31/12.
+Phần thuế tăng nhỏ hơn nhiều so với mức 2 triệu đồng mà nhiều đại lý đang giảm. **Không cần xe gấp thì chờ qua ngày 10/01 là hợp lý hơn**: bạn biết mẫu mới ra sao, và ICON e cũng có thể được giảm thêm để nhường chỗ, dù điều này chưa ai hứa. Cần xe đi ngay, hoặc cửa hàng đang giảm sâu, thì mua trong tháng 12 và yêu cầu xuất hóa đơn trước 31/12.
 
 Trước khi đặt cọc, hỏi cửa hàng bốn câu:
 
