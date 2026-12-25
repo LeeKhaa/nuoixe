@@ -4211,13 +4211,35 @@
     "url": "https://volvocarhanoi.vn/volvo-ec40-ultra/",
     "accessed": "2026-12-25"
    },
+   "version": "",
    "colors": [
     {
-     "name": "Ảnh xe",
-     "hex": null,
-     "img": "/img/o-to/volvo-ec40/anh-xe-3269bf11.webp",
+     "name": "Đen Onyx",
+     "hex": "#0b0c0e",
+     "img": "/img/o-to/volvo-ec40/den-onyx-222a890d.webp",
      "w": 640,
-     "h": 360
+     "h": 320
+    },
+    {
+     "name": "Trắng Pha lê",
+     "hex": "#f4f5f0",
+     "img": "/img/o-to/volvo-ec40/trang-pha-le-9f4fe075.webp",
+     "w": 640,
+     "h": 320
+    },
+    {
+     "name": "Nâu Cát",
+     "hex": "#d5c9b3",
+     "img": "/img/o-to/volvo-ec40/nau-cat-80f8d536.webp",
+     "w": 640,
+     "h": 320
+    },
+    {
+     "name": "Bạc Ban mai",
+     "hex": "#bfc1c3",
+     "img": "/img/o-to/volvo-ec40/bac-ban-mai-619e4a59.webp",
+     "w": 640,
+     "h": 320
     }
    ]
   },
