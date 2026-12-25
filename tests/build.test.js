@@ -421,6 +421,8 @@ test('3 trang công cụ có kết quả dựng sẵn, nguồn; trang chủ và 
 test('trang giá xăng, xe điện, phí sang tên: kết quả dựng sẵn, có nguồn; trang chủ dẫn tới', async () => {
   const gx = read('/gia-xang/index.html');
   assert.match(gx, /class="gx-chart gx-chart--d"/);
+  assert.match(gx, /class="gx-s gx-s--xang"/);
+  assert.match(gx, /class="gx-s gx-s--dau"/); // giá dầu chung biểu đồ, màu khác
   assert.match(gx, /petrolimex\.com\.vn\/ndi\/thong-cao-bao-chi/);
   // Bảng đổ N nghìn được bao nhiêu lít, đổ đầy bình từng xe (link tới trang xe)
   assert.match(gx, /id="gx-lit"/);

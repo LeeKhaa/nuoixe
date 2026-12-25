@@ -2,7 +2,7 @@
 import type { Route } from './+types/gia-xang';
 import type { ViewData } from '../types/page';
 import { thongtin } from '../lib/legacy';
-import { PriceChart } from '../components/tool/PriceChart';
+import { PriceChart, PriceLegend } from '../components/tool/PriceChart';
 
 type Row = { time: string; date: string; iso: string; v1: string; v2: string; url: string; delta: string; down: boolean; up: boolean };
 type Amount = { money: string; lit: string; km?: { v: number }[] };
@@ -29,6 +29,7 @@ export default function GiaXang({ loaderData: d }: Route.ComponentProps) {
 
         <section className="tk-card" aria-labelledby="gx-chart">
           <div className="tk-card__h"><h2 id="gx-chart">Giá qua các kỳ</h2><span className="t-small muted">vùng 1, đ/lít</span></div>
+          {d.chartD && <PriceLegend c={d.chartD} />}
           {d.chartD && <PriceChart c={d.chartD} kind="d" />}
           {d.chartM && <PriceChart c={d.chartM} kind="m" />}
           <div className="table-wrap"><table className="table t-cards">

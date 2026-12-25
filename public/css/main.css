@@ -725,12 +725,18 @@ body.has-result-bar .chat-launcher { bottom: calc(76px + var(--space-3)); }
 /* ---------- Giá xăng (biểu đồ đường), xe điện, sang tên ---------- */
 .gx-chart { display: block; width: 100%; height: auto; padding: 8px 12px 0; }
 .gx-chart--m { display: none; }
+/* Hai đường chung một thang giá: xăng cam (primary), dầu xanh */
+.gx-s--xang { --s: var(--primary); }
+.gx-s--dau { --s: var(--series-dau); }
+.gx-key { display: flex; flex-wrap: wrap; gap: 4px 20px; margin: 0; padding: 12px 18px 0; list-style: none; font-size: 14px; line-height: 20px; }
+.gx-key li { display: flex; align-items: center; gap: 8px; }
+.gx-key li::before { content: ""; width: 18px; height: 3px; border-radius: 2px; background: var(--s); }
 .gx-axis { stroke: var(--line); }
-.gx-line { fill: none; stroke: var(--primary); stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
-.gx-dot { fill: var(--bg); stroke: var(--primary); stroke-width: 2.5; }
-.gx-dot.is-last { fill: var(--primary); }
+.gx-line { fill: none; stroke: var(--s); stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
+.gx-dot { fill: var(--bg); stroke: var(--s); stroke-width: 2.5; }
+.gx-dot.is-last { fill: var(--s); }
 .gx-val { font-size: 13px; font-weight: 700; fill: var(--muted); text-anchor: middle; font-variant-numeric: tabular-nums; }
-.gx-val.is-last { fill: var(--primary); font-size: 15px; }
+.gx-val.is-last { fill: var(--s); font-size: 15px; }
 .gx-lbl { font-size: 13px; fill: var(--muted); text-anchor: middle; }
 .gx-down { color: var(--on-success-soft); }
 .gx-up { color: var(--on-danger-soft); }
@@ -745,7 +751,7 @@ body.has-result-bar .chat-launcher { bottom: calc(76px + var(--space-3)); }
   .tk-tier { padding-inline: 14px; }
 }
 .tk-form [hidden] { display: none; }
-.gx-chart--d { max-height: 240px; }
+.gx-chart--d { max-height: 300px; }
 
 /* ---------- Mức phạt xe máy ---------- */
 .mp-lead { margin: var(--space-2) 0 0; color: var(--muted); max-width: 820px; }

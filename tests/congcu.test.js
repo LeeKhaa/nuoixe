@@ -85,13 +85,22 @@ test('phí sang tên: 1% × giá mới × tỷ lệ còn lại + 35.000 (giữ b
 });
 
 test('biểu đồ đường: điểm cao nhất ở trên, nhiều kỳ chỉ ghi số ở cao, thấp, hiện tại', () => {
-  const c = lineChart([{ label: 'a', value: 19000 }, { label: 'b', value: 18000 }]);
+  const x = (values) => [{ id: 'xang', name: 'Xăng', values }];
+  const c = lineChart(['a', 'b'], x([19000, 18000])).lines[0];
   assert.ok(c.points[0].cy < c.points[1].cy);
   assert.match(c.path, /^M[\d.]+ [\d.]+ L/);
-  const many = lineChart(Array.from({ length: 20 }, (_, i) => ({ label: String(i), value: 18000 + (i % 5) * 100 })));
+  const many = lineChart(Array.from({ length: 20 }, (_, i) => String(i)), x(Array.from({ length: 20 }, (_, i) => 18000 + (i % 5) * 100))).lines[0];
   const shown = many.points.filter((p) => p.showValue);
   assert.ok(shown.length <= 3 && many.points.at(-1).showValue);
-  assert.equal(lineChart([{ label: 'a', value: 1 }]).points.length, 1);
+  assert.equal(lineChart(['a'], x([1])).lines[0].points.length, 1);
+});
+
+test('biểu đồ 2 đường: chung một thang giá, kỳ thiếu số thì ngắt đường, chưa có số nào thì bỏ đường', () => {
+  const [xang, dau] = lineChart(['a', 'b', 'c', 'd'], [{ id: 'xang', values: [18000, 18500, 18000, 18600] }, { id: 'dau', values: [22000, null, 22000, 22300] }]).lines;
+  assert.ok(Math.max(...dau.points.map((p) => p.cy)) < Math.min(...xang.points.map((p) => p.cy))); // dầu đắt hơn: luôn nằm trên
+  assert.equal(dau.points.length, 3);
+  assert.equal(dau.path.match(/M/g).length, 2);
+  assert.equal(lineChart(['a'], [{ id: 'xang', values: [18000] }, { id: 'dau', values: [null] }]).lines.length, 1);
 });
 
 test('lịch sử giá xăng: thêm kỳ hiện tại nếu file lịch sử chưa có, mới nhất trước', () => {
