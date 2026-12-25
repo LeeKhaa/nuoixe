@@ -38,3 +38,17 @@ export function formatTr(n) {
 export function formatTrRange(min, max) {
   return min === max || !max ? `${formatTr(min)} tr` : `${formatTr(min)}–${formatTr(max)} tr`;
 }
+
+// Giá ô tô gọn: 569900000 → "569,9 triệu" · 1250000000 → "1,25 tỷ"
+export function formatGia(n) {
+  if (!Number.isFinite(n)) return '–';
+  const trim = (s) => s.replace(/(,\d*?)0+$/, '$1').replace(/,$/, '');
+  return n >= 1e9 ? `${trim(formatSo(n / 1e9, 3))} tỷ` : `${trim(formatSo(n / 1e6, 2))} triệu`;
+}
+
+// Khoảng giá ô tô: "569–705 triệu", "1,039–1,25 tỷ", "899 triệu – 1,149 tỷ"
+export function formatGiaRange(min, max) {
+  if (min === max || !max) return formatGia(min);
+  const a = formatGia(min), b = formatGia(max), unit = (s) => s.split(' ').pop();
+  return unit(a) === unit(b) ? `${a.replace(/ \S+$/, '')}–${b}` : `${a} – ${b}`;
+}

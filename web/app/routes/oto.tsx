@@ -1,0 +1,77 @@
+// /o-to/:slug: giá từng phiên bản của 1 mẫu ô tô, nguồn giá, mẫu cùng hãng, mẫu khác hãng cùng tầm giá. Trang chỉ đọc.
+import type { Route } from './+types/oto';
+import type { ViewData } from '../types/page';
+import { oto } from '../lib/legacy';
+
+type LV = { label: string; value: string; note: string };
+type Card = { name: string; href: string; price: string; versions: number; brand?: string };
+type Src = { name: string; url: string; host: string; date: string; kind: string; how: string };
+
+export const loader = ({ params }: Route.LoaderArgs) => {
+  try { return oto.detail(params.slug).data as ViewData; } catch { throw new Response('Không có', { status: 404 }); }
+};
+
+const CardList = ({ items, id }: { items: Card[]; id: string }) => (
+  <ul className="peer-list" aria-labelledby={id}>
+    {items.map((p) => <li className="peer" key={p.href}><span className="peer__name"><a href={p.href}>{p.name}</a><span className="t-small muted">{p.price}{p.versions > 1 ? ` · ${p.versions} phiên bản` : ''}</span></span></li>)}
+  </ul>
+);
+
+export default function Oto({ loaderData: d }: Route.ComponentProps) {
+  const sources = d.sources as Src[];
+  return (
+    <div className="container xe-page">
+      <div className="xe-page__head">
+        <div className="xe-page__title">
+          <div>
+            <h1 className="t-h1">{d.name}</h1>
+            <p className="muted xe-page__sub">{d.subtitle}</p>
+          </div>
+        </div>
+      </div>
+
+      <div className="stats">
+        {(d.stats as LV[]).map((s) => <div className="stat" key={s.label}><span className="stat__label">{s.label}</span><span className="stat__value">{s.value}</span><span className="stat__note">{s.note}</span></div>)}
+      </div>
+
+      <div className="grid-12 xe-page__body">
+        <div className="xe-page__main">
+          <section className="xe-section" aria-labelledby="gia">
+            <h2 className="t-h2" id="gia">Phiên bản và giá</h2>
+            <div className="table-wrap"><table className="table">
+              <caption>{d.priceFrom}, tra ngày {d.dataDate}. Chưa gồm lệ phí trước bạ, biển số, bảo hiểm; giá ở đại lý có thể khác.</caption>
+              <thead><tr><th scope="col">Phiên bản</th><th scope="col" className="is-num">{d.label}</th>{d.multiSource && <th scope="col" className="hide-sm">Nguồn</th>}</tr></thead>
+              <tbody>{(d.versions as { name: string; price: string; from: string }[]).map((v) => <tr key={v.name}><th scope="row">{v.name}</th><td className="is-num is-strong">{v.price}</td>{d.multiSource && <td className="hide-sm">{v.from}</td>}</tr>)}</tbody>
+            </table></div>
+            {d.note && <p className="t-small muted">{d.note}</p>}
+          </section>
+
+          {d.peers.length > 0 && <section className="xe-section" aria-labelledby="cung-tam-gia">
+            <h2 className="t-h2" id="cung-tam-gia">Mẫu xe hãng khác cùng tầm giá</h2>
+            <p className="muted">Giá bản thấp nhất chênh không quá 15% so với {d.name}.</p>
+            <div className="table-wrap"><table className="table">
+              <caption className="visually-hidden">Mẫu xe hãng khác cùng tầm giá với {d.name}</caption>
+              <thead><tr><th scope="col">Mẫu xe</th><th scope="col" className="hide-sm">Hãng</th><th scope="col" className="is-num">Giá</th></tr></thead>
+              <tbody>{(d.peers as Card[]).map((p) => <tr key={p.href}><th scope="row"><a href={p.href}>{p.name}</a></th><td className="hide-sm">{p.brand}</td><td className="is-num">{p.price}</td></tr>)}</tbody>
+            </table></div>
+          </section>}
+        </div>
+
+        <aside className="xe-page__side">
+          <section className="xe-card" aria-labelledby="nguon-gia">
+            <h2 className="t-h3" id="nguon-gia">Nguồn giá</h2>
+            <ul className="xe-src">
+              {sources.map((s) => <li key={s.url}><a href={s.url} rel="noopener" target="_blank">{s.name}</a><span className="t-small muted">{s.kind}, tra ngày {s.date}{s.how ? `. ${s.how}` : ''}</span></li>)}
+            </ul>
+          </section>
+
+          {d.sameBrand.length > 0 && <section aria-labelledby="cung-hang">
+            <h2 className="t-h3" id="cung-hang">Mẫu khác của {d.brand}</h2>
+            <CardList items={d.sameBrand as Card[]} id="cung-hang" />
+            <p className="t-small"><a href={d.listHref}>Xem bảng giá {d.brand}</a></p>
+          </section>}
+        </aside>
+      </div>
+    </div>
+  );
+}

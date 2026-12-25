@@ -57,10 +57,10 @@ export function pickPages(sitemap) {
   const all = [...sitemap.matchAll(/<loc>https?:\/\/[^/]+([^<]*)<\/loc>/g)].map((m) => m[1] || '/');
   const blog = all.filter((p) => p.startsWith('/blog/'));
   const cau = all.filter((p) => /\/cau-\d+$/.test(p));
-  const xe = all.filter((p) => /^\/(xe|gia-lan-banh)\/[^/]+$/.test(p));
+  const xe = all.filter((p) => /^\/(xe|o-to|gia-lan-banh)\/[^/]+$/.test(p));
   const rest = all.filter((p) => !blog.includes(p) && !cau.includes(p) && !xe.includes(p));
   const every = (list, n) => list.filter((_, i) => i % Math.max(1, Math.floor(list.length / n)) === 0).slice(0, n);
-  return [...rest, ...every(blog, 12), ...every(cau, 4), ...every(xe, 8), '/khong-co-trang-nay'];
+  return [...rest, ...every(blog, 12), ...every(cau, 4), ...every(xe, 10), '/khong-co-trang-nay'];
 }
 
 const IGNORE_CONSOLE = /Failed to load resource|net::ERR|cloudflareinsights|challenges\.cloudflare/;

@@ -18,6 +18,8 @@ export default [
   route('muc-phat-o-to', 'routes/muc-phat.tsx', { id: 'muc-phat-o-to' }),
   route('xe', 'routes/xe-list.tsx'),
   route('xe/:slug', 'routes/xe.tsx'),
+  route('o-to', 'routes/oto-list.tsx'),
+  route('o-to/:slug', 'routes/oto.tsx'),
   route('kiem-dinh-khi-thai', 'routes/khi-thai.tsx'),
   route('phi-sang-ten-xe', 'routes/sang-ten.tsx'),
   route('xe-dien-hay-xe-xang', 'routes/xe-dien.tsx'),

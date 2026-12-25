@@ -386,3 +386,11 @@ form.mp-filter.tk-card {
 .site-footer { margin-top: 0; }
 .rp--pg { padding-bottom: var(--space-6); }
 .text-page, .pg, .cm, .xe-page, .sl-page, .hm-body { padding-bottom: var(--space-6); }
+
+/* Danh sách ô tô: điện thoại chỉ giữ tên, giá (hãng đã có ở ô lọc) */
+@media (max-width: 599px) {
+  .xe-page--oto .table th:nth-child(4), .xe-page--oto .table td:nth-child(4) { display: none; }
+  .xe-page--oto .xe-list__sort { flex-wrap: wrap; }
+}
+/* Tên mẫu ngắn (MG5, MG7): link phủ cả ô để đủ vùng chạm */
+.xe-page--oto .table tbody th a { display: block; min-width: var(--touch-min); }

@@ -1,0 +1,3294 @@
+{
+ "updated": "2026-12-25",
+ "brands": [
+  {
+   "name": "Toyota",
+   "label": "Giá từ",
+   "sources": [
+    {
+     "name": "Toyota Việt Nam – Danh sách xe",
+     "url": "https://www.toyota.com.vn/danh-sach-xe",
+     "accessed": "2026-12-25",
+     "kind": "chinh-hang"
+    }
+   ]
+  },
+  {
+   "name": "Honda",
+   "label": "Giá bán lẻ đề xuất",
+   "note": "Giá đổi theo màu xe; bảng ghi giá thấp nhất của mỗi phiên bản.",
+   "sources": [
+    {
+     "name": "Honda Việt Nam – Bảng giá xe ô tô",
+     "url": "https://www.honda.com.vn/o-to/bang-gia-xe",
+     "accessed": "2026-12-25",
+     "kind": "chinh-hang"
+    }
+   ]
+  },
+  {
+   "name": "Mitsubishi",
+   "label": "Giá bán lẻ",
+   "note": "Outlander: giá đổi theo màu, bảng ghi giá thấp nhất. Pajero Sport: trang hãng chỉ ghi \"giá từ\", các bản trong bảng giá chỉ bán cho khách dự án nên không đưa vào.",
+   "sources": [
+    {
+     "name": "Mitsubishi Motors Việt Nam – Bảng giá",
+     "url": "https://mitsubishi-motors.com.vn/bang-gia",
+     "accessed": "2026-12-25",
+     "kind": "chinh-hang"
+    }
+   ]
+  },
+  {
+   "name": "Mazda",
+   "label": "Giá bán lẻ",
+   "sources": [
+    {
+     "name": "Mazda Việt Nam – Bảng giá",
+     "url": "https://mazdamotors.vn/price-board/",
+     "accessed": "2026-12-25",
+     "kind": "chinh-hang"
+    }
+   ]
+  },
+  {
+   "name": "Lexus",
+   "label": "Giá từ",
+   "sources": [
+    {
+     "name": "Lexus Việt Nam",
+     "url": "https://www.lexus.com.vn/vn.html",
+     "accessed": "2026-12-25",
+     "kind": "chinh-hang"
+    }
+   ]
+  },
+  {
+   "name": "Kia",
+   "label": "Giá bán",
+   "sources": [
+    {
+     "name": "Kia Việt Nam (THACO) – Giá xe",
+     "url": "https://kiavietnam.com.vn/gia-xe",
+     "accessed": "2026-12-25",
+     "kind": "chinh-hang"
+    }
+   ]
+  },
+  {
+   "name": "BMW",
+   "label": "Giá từ",
+   "sources": [
+    {
+     "name": "BMW Việt Nam – Các dòng xe",
+     "url": "https://www.bmw.vn/vi/all-models.html",
+     "accessed": "2026-12-25",
+     "kind": "chinh-hang"
+    }
+   ]
+  },
+  {
+   "name": "Nissan",
+   "label": "Giá bán lẻ đề xuất từ",
+   "sources": [
+    {
+     "name": "Nissan Việt Nam",
+     "url": "https://www.nissanvietnam.vn/",
+     "accessed": "2026-12-25",
+     "kind": "chinh-hang"
+    }
+   ]
+  },
+  {
+   "name": "MG",
+   "label": "Giá từ",
+   "sources": [
+    {
+     "name": "MG Việt Nam",
+     "url": "https://mgmotor.vn/",
+     "accessed": "2026-12-25",
+     "kind": "chinh-hang"
+    }
+   ]
+  },
+  {
+   "name": "Geely",
+   "label": "Giá niêm yết",
+   "note": "Trang hãng chỉ ghi khoảng giá từ bản thấp nhất đến bản cao nhất, không ghi giá từng bản.",
+   "sources": [
+    {
+     "name": "Geely Việt Nam – Sản phẩm",
+     "url": "https://geelyauto.vn/san-pham/coolray-2026/",
+     "accessed": "2026-12-25",
+     "kind": "chinh-hang"
+    }
+   ]
+  },
+  {
+   "name": "VinFast",
+   "label": "Giá từ",
+   "note": "Giá từ trên trang đặt cọc của VinFast, có thể đổi theo màu và chương trình bán hàng.",
+   "sources": [
+    {
+     "name": "VinFast – Đặt cọc ô tô",
+     "url": "https://shop.vinfastauto.com/vn_vi/dat-coc-o-to-dien-vinfast.html",
+     "accessed": "2026-12-25",
+     "kind": "chinh-hang"
+    }
+   ]
+  },
+  {
+   "name": "Suzuki",
+   "label": "Giá bán lẻ",
+   "sources": [
+    {
+     "name": "Suzuki Việt Nam – Bảng giá ô tô",
+     "url": "https://suzuki.com.vn/pages/bang-gia-o-to",
+     "accessed": "2026-12-25",
+     "kind": "chinh-hang"
+    }
+   ]
+  },
+  {
+   "name": "Mercedes-Benz",
+   "label": "Giá bán lẻ đề xuất",
+   "note": "Giá gồm thuế nhập khẩu, tiêu thụ đặc biệt, GTGT. Bản ghi \"từ\" trên bảng giá có thể cao hơn theo năm sản xuất và tùy chọn.",
+   "sources": [
+    {
+     "name": "Bảng giá Mercedes-Benz Việt Nam (hiệu lực 12/2026)",
+     "url": "https://www.mercedes-benz.com.vn/content/dam/vietnam/passengercars/price-brochure/Mercedes-Benz%20Vietnam%20Pricelist.pdf",
+     "accessed": "2026-12-25",
+     "kind": "chinh-hang",
+     "how": "Tệp PDF bảng giá chính hãng chủ web gửi (trang hãng chặn máy chủ tải tự động)"
+    }
+   ]
+  },
+  {
+   "name": "Peugeot",
+   "label": "Giá niêm yết từ",
+   "sources": [
+    {
+     "name": "Peugeot Việt Nam – Chi tiết giá bán các dòng xe",
+     "url": "https://www.peugeotvietnam.vn/mua/khuyen-mai.html",
+     "accessed": "2026-12-25",
+     "kind": "chinh-hang",
+     "how": "Chủ web chép khối bảng giá trên trang hãng (trang chặn máy chủ tải tự động)"
+    }
+   ]
+  },
+  {
+   "name": "Porsche",
+   "label": "Giá tiêu chuẩn",
+   "note": "Giá gồm thuế nhập khẩu, tiêu thụ đặc biệt, GTGT; Panamera, Cayenne, Macan, Taycan gồm thêm gói 4 năm bảo dưỡng.",
+   "sources": [
+    {
+     "name": "Porsche Việt Nam – Các dòng xe",
+     "url": "https://porsche-vietnam.vn/models/",
+     "accessed": "2026-12-25",
+     "kind": "chinh-hang",
+     "how": "Chủ web chép khối danh sách xe trên trang hãng (trang chặn máy chủ tải tự động)"
+    }
+   ]
+  },
+  {
+   "name": "Isuzu",
+   "label": "Giá từ (đã gồm VAT)",
+   "note": "Không đưa các bản chuyên dùng (xe chở tiền, thùng đông lạnh).",
+   "sources": [
+    {
+     "name": "Isuzu Việt Nam – Sản phẩm",
+     "url": "https://isuzu-vietnam.com/",
+     "accessed": "2026-12-25",
+     "kind": "chinh-hang",
+     "how": "Chủ web chép khối \"Sản phẩm dành cho bạn\" trên trang hãng (máy chủ tải về không thấy giá)"
+    }
+   ]
+  },
+  {
+   "name": "Hyundai",
+   "label": "Giá niêm yết",
+   "note": "Giá niêm yết ở trang đại lý (không lấy giá đang giảm của đại lý). Stargazer X và Palisade các đại lý ghi khác nhau, bảng lấy giá thấp nhất.",
+   "sources": [
+    {
+     "name": "Đại lý Hyundai – Bảng giá xe Hyundai (vn-hyundai.com)",
+     "url": "https://vn-hyundai.com/bang-gia-xe-hyundai/",
+     "accessed": "2026-12-25",
+     "kind": "dai-ly"
+    },
+    {
+     "name": "Hyundai Ngọc An (hyundaitphcm.com.vn)",
+     "url": "https://hyundaitphcm.com.vn/san-pham/xe-o-to-hyundai/",
+     "accessed": "2026-12-25",
+     "kind": "dai-ly"
+    },
+    {
+     "name": "Hyundai Ngọc Phát (hyundaingocphat.com.vn)",
+     "url": "https://hyundaingocphat.com.vn/",
+     "accessed": "2026-12-25",
+     "kind": "dai-ly"
+    }
+   ]
+  },
+  {
+   "name": "Ford",
+   "label": "Giá niêm yết",
+   "note": "Hai đại lý ghi giá giống nhau ở các bản cả hai cùng có.",
+   "sources": [
+    {
+     "name": "Ford Thủ Đô (fordthudo.com)",
+     "url": "https://fordthudo.com/",
+     "accessed": "2026-12-25",
+     "kind": "dai-ly"
+    },
+    {
+     "name": "Western Ford (westernford.com.vn)",
+     "url": "https://westernford.com.vn/",
+     "accessed": "2026-12-25",
+     "kind": "dai-ly"
+    }
+   ]
+  },
+  {
+   "name": "Volvo",
+   "label": "Giá niêm yết",
+   "sources": [
+    {
+     "name": "Volvo Car Hà Nội – Dòng xe",
+     "url": "https://volvocarhanoi.vn/dong-xe/",
+     "accessed": "2026-12-25",
+     "kind": "dai-ly"
+    }
+   ]
+  },
+  {
+   "name": "Audi",
+   "label": "Giá niêm yết từ",
+   "note": "Giá niêm yết ở trang đại lý; đại lý đang giảm giá một số mẫu, bảng không lấy giá giảm.",
+   "sources": [
+    {
+     "name": "Audi Sài Gòn (audisaigon.vn)",
+     "url": "https://audisaigon.vn/",
+     "accessed": "2026-12-25",
+     "kind": "dai-ly"
+    }
+   ]
+  }
+ ],
+ "models": [
+  {
+   "slug": "toyota-wigo",
+   "brand": "Toyota",
+   "name": "Wigo",
+   "versions": [
+    {
+     "name": "G",
+     "price": 405000000
+    }
+   ]
+  },
+  {
+   "slug": "toyota-vios",
+   "brand": "Toyota",
+   "name": "Vios",
+   "versions": [
+    {
+     "name": "1.5E-MT",
+     "price": 458000000
+    },
+    {
+     "name": "1.5E-CVT",
+     "price": 488000000
+    },
+    {
+     "name": "1.5G-CVT",
+     "price": 545000000
+    }
+   ]
+  },
+  {
+   "slug": "toyota-raize",
+   "brand": "Toyota",
+   "name": "Raize",
+   "versions": [
+    {
+     "name": "Raize",
+     "price": 510000000
+    }
+   ]
+  },
+  {
+   "slug": "toyota-avanza-premio",
+   "brand": "Toyota",
+   "name": "Avanza Premio",
+   "versions": [
+    {
+     "name": "MT",
+     "price": 558000000
+    },
+    {
+     "name": "CVT",
+     "price": 598000000
+    }
+   ]
+  },
+  {
+   "slug": "toyota-veloz-cross",
+   "brand": "Toyota",
+   "name": "Veloz Cross",
+   "versions": [
+    {
+     "name": "CVT",
+     "price": 638000000
+    },
+    {
+     "name": "CVT TOP",
+     "price": 660000000
+    }
+   ]
+  },
+  {
+   "slug": "toyota-yaris-cross",
+   "brand": "Toyota",
+   "name": "Yaris Cross",
+   "versions": [
+    {
+     "name": "Xăng",
+     "price": 650000000
+    },
+    {
+     "name": "HEV",
+     "price": 733000000
+    }
+   ]
+  },
+  {
+   "slug": "toyota-corolla-cross",
+   "brand": "Toyota",
+   "name": "Corolla Cross",
+   "versions": [
+    {
+     "name": "Xăng",
+     "price": 820000000
+    },
+    {
+     "name": "HEV",
+     "price": 865000000
+    }
+   ]
+  },
+  {
+   "slug": "toyota-innova-cross",
+   "brand": "Toyota",
+   "name": "Innova Cross",
+   "versions": [
+    {
+     "name": "2.0G",
+     "price": 730000000
+    },
+    {
+     "name": "2.0V",
+     "price": 825000000
+    },
+    {
+     "name": "2.0HEV",
+     "price": 960000000
+    }
+   ]
+  },
+  {
+   "slug": "toyota-hilux",
+   "brand": "Toyota",
+   "name": "Hilux",
+   "versions": [
+    {
+     "name": "Standard 2.8 4x2 MT",
+     "price": 632000000
+    },
+    {
+     "name": "Pro 2.8 4x2 AT",
+     "price": 706000000
+    },
+    {
+     "name": "Trailhunter 2.8 4x4 AT",
+     "price": 903000000
+    }
+   ]
+  },
+  {
+   "slug": "toyota-fortuner",
+   "brand": "Toyota",
+   "name": "Fortuner",
+   "versions": [
+    {
+     "name": "2.7AT 4x2",
+     "price": 1155000000
+    },
+    {
+     "name": "Legender 2.7AT 4x2",
+     "price": 1290000000
+    },
+    {
+     "name": "Legender 2.7AT 4x4",
+     "price": 1395000000
+    }
+   ]
+  },
+  {
+   "slug": "toyota-camry",
+   "brand": "Toyota",
+   "name": "Camry",
+   "versions": [
+    {
+     "name": "HEV Premium",
+     "price": 1320000000
+    },
+    {
+     "name": "HEV Luxury",
+     "price": 1460000000
+    }
+   ]
+  },
+  {
+   "slug": "toyota-land-cruiser-fj",
+   "brand": "Toyota",
+   "name": "Land Cruiser FJ",
+   "versions": [
+    {
+     "name": "Land Cruiser FJ",
+     "price": 1198000000
+    }
+   ]
+  },
+  {
+   "slug": "toyota-land-cruiser-prado",
+   "brand": "Toyota",
+   "name": "Land Cruiser Prado",
+   "versions": [
+    {
+     "name": "Land Cruiser Prado",
+     "price": 3480000000
+    }
+   ]
+  },
+  {
+   "slug": "toyota-land-cruiser",
+   "brand": "Toyota",
+   "name": "Land Cruiser",
+   "versions": [
+    {
+     "name": "300",
+     "price": 4580000000
+    },
+    {
+     "name": "HEV",
+     "price": 4710000000
+    }
+   ]
+  },
+  {
+   "slug": "toyota-alphard",
+   "brand": "Toyota",
+   "name": "Alphard",
+   "versions": [
+    {
+     "name": "HEV",
+     "price": 4415000000
+    }
+   ]
+  },
+  {
+   "slug": "honda-city",
+   "brand": "Honda",
+   "name": "City",
+   "versions": [
+    {
+     "name": "L",
+     "price": 539000000
+    },
+    {
+     "name": "RS",
+     "price": 569000000
+    }
+   ]
+  },
+  {
+   "slug": "honda-br-v",
+   "brand": "Honda",
+   "name": "BR-V",
+   "versions": [
+    {
+     "name": "G",
+     "price": 629000000
+    },
+    {
+     "name": "L",
+     "price": 705000000
+    }
+   ]
+  },
+  {
+   "slug": "honda-hr-v",
+   "brand": "Honda",
+   "name": "HR-V",
+   "versions": [
+    {
+     "name": "G",
+     "price": 669000000
+    },
+    {
+     "name": "L",
+     "price": 750000000
+    },
+    {
+     "name": "e:HEV RS",
+     "price": 835000000
+    }
+   ]
+  },
+  {
+   "slug": "honda-civic",
+   "brand": "Honda",
+   "name": "Civic",
+   "versions": [
+    {
+     "name": "G",
+     "price": 789000000
+    },
+    {
+     "name": "RS",
+     "price": 889000000
+    },
+    {
+     "name": "e:HEV RS",
+     "price": 999000000
+    }
+   ]
+  },
+  {
+   "slug": "honda-civic-type-r",
+   "brand": "Honda",
+   "name": "Civic Type R",
+   "versions": [
+    {
+     "name": "Civic Type R",
+     "price": 2999000000
+    }
+   ]
+  },
+  {
+   "slug": "honda-cr-v",
+   "brand": "Honda",
+   "name": "CR-V",
+   "versions": [
+    {
+     "name": "G",
+     "price": 1039000000
+    },
+    {
+     "name": "L",
+     "price": 1099000000
+    },
+    {
+     "name": "e:HEV L",
+     "price": 1170000000
+    },
+    {
+     "name": "e:HEV RS",
+     "price": 1250000000
+    },
+    {
+     "name": "L AWD",
+     "price": 1250000000
+    }
+   ]
+  },
+  {
+   "slug": "mitsubishi-attrage",
+   "brand": "Mitsubishi",
+   "name": "Attrage",
+   "versions": [
+    {
+     "name": "MT",
+     "price": 380000000
+    },
+    {
+     "name": "CVT",
+     "price": 465000000
+    },
+    {
+     "name": "CVT Premium",
+     "price": 490000000
+    }
+   ]
+  },
+  {
+   "slug": "mitsubishi-xpander",
+   "brand": "Mitsubishi",
+   "name": "Xpander",
+   "versions": [
+    {
+     "name": "MT CBU MY26",
+     "price": 568000000
+    },
+    {
+     "name": "AT-CKD MY25",
+     "price": 598000000
+    },
+    {
+     "name": "AT Premium MY26",
+     "price": 659000000
+    },
+    {
+     "name": "AT Premium MY27",
+     "price": 662000000
+    }
+   ]
+  },
+  {
+   "slug": "mitsubishi-xpander-cross",
+   "brand": "Mitsubishi",
+   "name": "Xpander Cross",
+   "versions": [
+    {
+     "name": "MY26",
+     "price": 699000000
+    },
+    {
+     "name": "MY27",
+     "price": 702000000
+    }
+   ]
+  },
+  {
+   "slug": "mitsubishi-xforce",
+   "brand": "Mitsubishi",
+   "name": "Xforce",
+   "versions": [
+    {
+     "name": "GLX",
+     "price": 605000000
+    },
+    {
+     "name": "Luxury",
+     "price": 665000000
+    },
+    {
+     "name": "Ultimate",
+     "price": 720000000
+    }
+   ]
+  },
+  {
+   "slug": "mitsubishi-triton",
+   "brand": "Mitsubishi",
+   "name": "Triton",
+   "versions": [
+    {
+     "name": "2WD AT GLX",
+     "price": 655000000
+    },
+    {
+     "name": "2WD AT Premium",
+     "price": 782000000
+    },
+    {
+     "name": "4WD AT Premium",
+     "price": 782000000
+    },
+    {
+     "name": "4WD AT Athlete",
+     "price": 924000000
+    }
+   ]
+  },
+  {
+   "slug": "mitsubishi-destinator",
+   "brand": "Mitsubishi",
+   "name": "Destinator",
+   "versions": [
+    {
+     "name": "Premium",
+     "price": 780000000
+    },
+    {
+     "name": "Ultimate",
+     "price": 855000000
+    }
+   ]
+  },
+  {
+   "slug": "mitsubishi-outlander",
+   "brand": "Mitsubishi",
+   "name": "Outlander",
+   "versions": [
+    {
+     "name": "Luxury",
+     "price": 1106000000
+    },
+    {
+     "name": "Ultimate",
+     "price": 1259000000
+    }
+   ]
+  },
+  {
+   "slug": "mitsubishi-pajero-sport",
+   "brand": "Mitsubishi",
+   "name": "Pajero Sport",
+   "range": {
+    "min": 1130000000,
+    "max": 1130000000
+   }
+  },
+  {
+   "slug": "mazda2",
+   "brand": "Mazda",
+   "name": "Mazda2",
+   "versions": [
+    {
+     "name": "1.5L AT",
+     "price": 418000000
+    },
+    {
+     "name": "1.5L Luxury",
+     "price": 494000000
+    }
+   ]
+  },
+  {
+   "slug": "mazda2-sport",
+   "brand": "Mazda",
+   "name": "Mazda2 Sport",
+   "versions": [
+    {
+     "name": "1.5L Luxury",
+     "price": 537000000
+    }
+   ]
+  },
+  {
+   "slug": "mazda3",
+   "brand": "Mazda",
+   "name": "Mazda3",
+   "versions": [
+    {
+     "name": "1.5L Deluxe",
+     "price": 569000000
+    },
+    {
+     "name": "1.5L Premium",
+     "price": 719000000
+    }
+   ]
+  },
+  {
+   "slug": "mazda3-sport",
+   "brand": "Mazda",
+   "name": "Mazda3 Sport",
+   "versions": [
+    {
+     "name": "1.5L Luxury",
+     "price": 659000000
+    },
+    {
+     "name": "1.5L Premium",
+     "price": 719000000
+    }
+   ]
+  },
+  {
+   "slug": "mazda-cx-3",
+   "brand": "Mazda",
+   "name": "CX-3",
+   "versions": [
+    {
+     "name": "1.5L AT",
+     "price": 499000000
+    },
+    {
+     "name": "1.5L Deluxe",
+     "price": 529000000
+    },
+    {
+     "name": "1.5L Luxury",
+     "price": 569000000
+    },
+    {
+     "name": "1.5L Premium",
+     "price": 619000000
+    }
+   ]
+  },
+  {
+   "slug": "mazda-cx-30",
+   "brand": "Mazda",
+   "name": "CX-30",
+   "versions": [
+    {
+     "name": "2.0L Luxury",
+     "price": 699000000
+    },
+    {
+     "name": "2.0L Premium",
+     "price": 749000000
+    }
+   ]
+  },
+  {
+   "slug": "mazda-cx-5",
+   "brand": "Mazda",
+   "name": "CX-5",
+   "versions": [
+    {
+     "name": "2.0L Deluxe",
+     "price": 699000000
+    },
+    {
+     "name": "2.0L Deluxe (thêm tùy chọn)",
+     "price": 749000000
+    },
+    {
+     "name": "2.0L Luxury",
+     "price": 789000000
+    },
+    {
+     "name": "2.0L Premium Active",
+     "price": 829000000
+    },
+    {
+     "name": "2.0L Premium Sport",
+     "price": 849000000
+    },
+    {
+     "name": "2.0L Premium Exclusive",
+     "price": 869000000
+    }
+   ]
+  },
+  {
+   "slug": "mazda-cx-5-the-he-moi",
+   "brand": "Mazda",
+   "name": "CX-5 thế hệ mới",
+   "versions": [
+    {
+     "name": "2.5 Deluxe",
+     "price": 939000000
+    },
+    {
+     "name": "2.5 Luxury",
+     "price": 989000000
+    },
+    {
+     "name": "2.5 Premium",
+     "price": 1049000000
+    },
+    {
+     "name": "2.5 Signature AWD",
+     "price": 1109000000
+    },
+    {
+     "name": "2.5 HEV Premium",
+     "price": 1189000000
+    },
+    {
+     "name": "2.5 HEV Signature AWD",
+     "price": 1269000000
+    }
+   ]
+  },
+  {
+   "slug": "mazda-cx-8",
+   "brand": "Mazda",
+   "name": "CX-8",
+   "versions": [
+    {
+     "name": "2.5 Luxury",
+     "price": 899000000
+    },
+    {
+     "name": "2.5 Premium",
+     "price": 1019000000
+    },
+    {
+     "name": "2.5 Signature",
+     "price": 1149000000
+    }
+   ]
+  },
+  {
+   "slug": "mazda-cx-60",
+   "brand": "Mazda",
+   "name": "CX-60",
+   "versions": [
+    {
+     "name": "3.3T HEV AWD",
+     "price": 1699000000
+    }
+   ]
+  },
+  {
+   "slug": "mazda-cx-90",
+   "brand": "Mazda",
+   "name": "CX-90",
+   "versions": [
+    {
+     "name": "3.3T HEV AWD 7 chỗ",
+     "price": 1899000000
+    },
+    {
+     "name": "3.3T HEV AWD 6 chỗ",
+     "price": 1949000000
+    },
+    {
+     "name": "2.5 PHEV AWD 7 chỗ",
+     "price": 2299000000
+    }
+   ]
+  },
+  {
+   "slug": "mazda-mx-5",
+   "brand": "Mazda",
+   "name": "MX-5",
+   "versions": [
+    {
+     "name": "2.0 MT (mui mềm)",
+     "price": 1339000000
+    },
+    {
+     "name": "2.0 AT (mui mềm)",
+     "price": 1339000000
+    },
+    {
+     "name": "2.0 AT (mui cứng)",
+     "price": 1439000000
+    }
+   ]
+  },
+  {
+   "slug": "lexus-es",
+   "brand": "Lexus",
+   "name": "ES",
+   "versions": [
+    {
+     "name": "350h Premium",
+     "price": 2340000000
+    },
+    {
+     "name": "350h Luxury",
+     "price": 2600000000
+    },
+    {
+     "name": "500e Luxury",
+     "price": 2940000000
+    }
+   ]
+  },
+  {
+   "slug": "lexus-nx",
+   "brand": "Lexus",
+   "name": "NX",
+   "versions": [
+    {
+     "name": "350h",
+     "price": 3270000000
+    }
+   ]
+  },
+  {
+   "slug": "lexus-rx",
+   "brand": "Lexus",
+   "name": "RX",
+   "versions": [
+    {
+     "name": "350h Premium",
+     "price": 3350000000
+    },
+    {
+     "name": "350h Luxury",
+     "price": 4140000000
+    },
+    {
+     "name": "500h F Sport Performance",
+     "price": 4940000000
+    }
+   ]
+  },
+  {
+   "slug": "lexus-gx",
+   "brand": "Lexus",
+   "name": "GX",
+   "versions": [
+    {
+     "name": "550M",
+     "price": 6400000000
+    },
+    {
+     "name": "550",
+     "price": 6450000000
+    }
+   ]
+  },
+  {
+   "slug": "lexus-lm",
+   "brand": "Lexus",
+   "name": "LM",
+   "versions": [
+    {
+     "name": "500h 6 chỗ",
+     "price": 7210000000
+    },
+    {
+     "name": "500h 4 chỗ",
+     "price": 8950000000
+    }
+   ]
+  },
+  {
+   "slug": "lexus-ls",
+   "brand": "Lexus",
+   "name": "LS",
+   "versions": [
+    {
+     "name": "500h",
+     "price": 8030000000
+    }
+   ]
+  },
+  {
+   "slug": "lexus-lx",
+   "brand": "Lexus",
+   "name": "LX",
+   "versions": [
+    {
+     "name": "600 Urban",
+     "price": 8590000000
+    },
+    {
+     "name": "600 F Sport",
+     "price": 8840000000
+    },
+    {
+     "name": "600 VIP",
+     "price": 9700000000
+    }
+   ]
+  },
+  {
+   "slug": "kia-morning",
+   "brand": "Kia",
+   "name": "Morning",
+   "versions": [
+    {
+     "name": "MT",
+     "price": 325000000
+    }
+   ]
+  },
+  {
+   "slug": "kia-new-morning",
+   "brand": "Kia",
+   "name": "New Morning",
+   "versions": [
+    {
+     "name": "AT",
+     "price": 439000000
+    },
+    {
+     "name": "GT-Line",
+     "price": 469000000
+    }
+   ]
+  },
+  {
+   "slug": "kia-soluto",
+   "brand": "Kia",
+   "name": "Soluto",
+   "versions": [
+    {
+     "name": "MT",
+     "price": 345000000
+    },
+    {
+     "name": "MT Deluxe",
+     "price": 375000000
+    }
+   ]
+  },
+  {
+   "slug": "kia-k3",
+   "brand": "Kia",
+   "name": "K3",
+   "versions": [
+    {
+     "name": "1.6 Luxury",
+     "price": 584000000
+    }
+   ]
+  },
+  {
+   "slug": "kia-k5",
+   "brand": "Kia",
+   "name": "K5",
+   "versions": [
+    {
+     "name": "2.0 Luxury",
+     "price": 769000000
+    },
+    {
+     "name": "2.5 GT-Line",
+     "price": 935000000
+    }
+   ]
+  },
+  {
+   "slug": "kia-new-sonet",
+   "brand": "Kia",
+   "name": "New Sonet",
+   "versions": [
+    {
+     "name": "1.5L AT",
+     "price": 450000000
+    },
+    {
+     "name": "1.5L Deluxe",
+     "price": 489000000
+    },
+    {
+     "name": "1.5L Luxury",
+     "price": 529000000
+    },
+    {
+     "name": "1.5L Premium",
+     "price": 584000000
+    }
+   ]
+  },
+  {
+   "slug": "kia-new-seltos",
+   "brand": "Kia",
+   "name": "New Seltos",
+   "versions": [
+    {
+     "name": "1.5L AT",
+     "price": 549000000
+    },
+    {
+     "name": "1.5L Deluxe",
+     "price": 569000000
+    },
+    {
+     "name": "1.5L Luxury",
+     "price": 609000000
+    },
+    {
+     "name": "1.5 Turbo Deluxe",
+     "price": 619000000
+    },
+    {
+     "name": "1.5 Turbo Luxury",
+     "price": 665000000
+    },
+    {
+     "name": "1.5L Premium",
+     "price": 689000000
+    }
+   ]
+  },
+  {
+   "slug": "kia-carens",
+   "brand": "Kia",
+   "name": "Carens",
+   "versions": [
+    {
+     "name": "1.5G Deluxe",
+     "price": 559000000
+    },
+    {
+     "name": "1.5G IVT",
+     "price": 569000000
+    },
+    {
+     "name": "1.5G Luxury",
+     "price": 609000000
+    }
+   ]
+  },
+  {
+   "slug": "kia-carens-clavis",
+   "brand": "Kia",
+   "name": "Carens Clavis",
+   "versions": [
+    {
+     "name": "1.5G Deluxe",
+     "price": 639000000
+    },
+    {
+     "name": "1.5G Luxury",
+     "price": 679000000
+    }
+   ]
+  },
+  {
+   "slug": "kia-sportage",
+   "brand": "Kia",
+   "name": "Sportage",
+   "versions": [
+    {
+     "name": "2.0G Premium",
+     "price": 819000000
+    },
+    {
+     "name": "2.0G Signature",
+     "price": 929000000
+    },
+    {
+     "name": "1.6 Turbo Signature AWD",
+     "price": 1009000000
+    }
+   ]
+  },
+  {
+   "slug": "kia-new-sportage",
+   "brand": "Kia",
+   "name": "New Sportage",
+   "versions": [
+    {
+     "name": "2.0G Deluxe",
+     "price": 769000000
+    },
+    {
+     "name": "2.0G Luxury",
+     "price": 839000000
+    },
+    {
+     "name": "1.6 Turbo HEV Premium",
+     "price": 999000000
+    },
+    {
+     "name": "1.6 Turbo HEV Signature",
+     "price": 1049000000
+    },
+    {
+     "name": "1.6 Turbo HEV Signature AWD",
+     "price": 1099000000
+    }
+   ]
+  },
+  {
+   "slug": "kia-sorento-hybrid",
+   "brand": "Kia",
+   "name": "Sorento Hybrid",
+   "versions": [
+    {
+     "name": "1.6L Premium",
+     "price": 1149000000
+    }
+   ]
+  },
+  {
+   "slug": "kia-sorento-plug-in-hybrid",
+   "brand": "Kia",
+   "name": "Sorento Plug-in Hybrid",
+   "versions": [
+    {
+     "name": "1.6L Premium (nội thất đen)",
+     "price": 1399000000
+    }
+   ]
+  },
+  {
+   "slug": "kia-new-sorento",
+   "brand": "Kia",
+   "name": "New Sorento",
+   "versions": [
+    {
+     "name": "2.5G Signature FWD",
+     "price": 1199000000
+    },
+    {
+     "name": "2.5G Signature AWD",
+     "price": 1279000000
+    },
+    {
+     "name": "2.2D Signature FWD",
+     "price": 1339000000
+    },
+    {
+     "name": "HEV 1.6 Turbo Signature FWD (nâu)",
+     "price": 1349000000
+    },
+    {
+     "name": "HEV 1.6 Turbo Signature AWD (nâu)",
+     "price": 1399000000
+    },
+    {
+     "name": "2.2D Signature AWD",
+     "price": 1419000000
+    }
+   ]
+  },
+  {
+   "slug": "kia-new-carnival",
+   "brand": "Kia",
+   "name": "New Carnival",
+   "versions": [
+    {
+     "name": "2.2D Luxury 8 chỗ",
+     "price": 1299000000
+    },
+    {
+     "name": "2.2D Premium 8 chỗ",
+     "price": 1459000000
+    },
+    {
+     "name": "2.2D Premium 7 chỗ",
+     "price": 1499000000
+    },
+    {
+     "name": "1.6 Turbo Hybrid Premium 7 chỗ",
+     "price": 1539000000
+    },
+    {
+     "name": "2.2D Signature 7 chỗ",
+     "price": 1569000000
+    },
+    {
+     "name": "1.6 Turbo Hybrid Signature 7 chỗ",
+     "price": 1719000000
+    }
+   ]
+  },
+  {
+   "slug": "bmw-3-series",
+   "brand": "BMW",
+   "name": "3 Series",
+   "range": {
+    "min": 1699000000,
+    "max": 1699000000
+   }
+  },
+  {
+   "slug": "bmw-4-series-gran-coupe",
+   "brand": "BMW",
+   "name": "4 Series Gran Coupé",
+   "range": {
+    "min": 2629000000,
+    "max": 2629000000
+   }
+  },
+  {
+   "slug": "bmw-4-series-convertible",
+   "brand": "BMW",
+   "name": "4 Series Convertible",
+   "range": {
+    "min": 2999000000,
+    "max": 2999000000
+   }
+  },
+  {
+   "slug": "bmw-5-series",
+   "brand": "BMW",
+   "name": "5 Series",
+   "range": {
+    "min": 2589000000,
+    "max": 2589000000
+   }
+  },
+  {
+   "slug": "bmw-7-series",
+   "brand": "BMW",
+   "name": "7 Series",
+   "range": {
+    "min": 5099000000,
+    "max": 5099000000
+   }
+  },
+  {
+   "slug": "bmw-x1",
+   "brand": "BMW",
+   "name": "X1",
+   "range": {
+    "min": 1689000000,
+    "max": 1689000000
+   }
+  },
+  {
+   "slug": "bmw-x3",
+   "brand": "BMW",
+   "name": "X3",
+   "range": {
+    "min": 2299000000,
+    "max": 2299000000
+   }
+  },
+  {
+   "slug": "bmw-x4",
+   "brand": "BMW",
+   "name": "X4",
+   "range": {
+    "min": 2999000000,
+    "max": 2999000000
+   }
+  },
+  {
+   "slug": "bmw-x5",
+   "brand": "BMW",
+   "name": "X5",
+   "range": {
+    "min": 3999000000,
+    "max": 3999000000
+   }
+  },
+  {
+   "slug": "bmw-x6",
+   "brand": "BMW",
+   "name": "X6",
+   "range": {
+    "min": 4459000000,
+    "max": 4459000000
+   }
+  },
+  {
+   "slug": "bmw-x7",
+   "brand": "BMW",
+   "name": "X7",
+   "range": {
+    "min": 6199000000,
+    "max": 6199000000
+   }
+  },
+  {
+   "slug": "bmw-z4-roadster",
+   "brand": "BMW",
+   "name": "Z4 Roadster",
+   "range": {
+    "min": 3139000000,
+    "max": 3139000000
+   }
+  },
+  {
+   "slug": "bmw-ix3",
+   "brand": "BMW",
+   "name": "iX3",
+   "range": {
+    "min": 2445000000,
+    "max": 2445000000
+   }
+  },
+  {
+   "slug": "bmw-i4",
+   "brand": "BMW",
+   "name": "i4",
+   "range": {
+    "min": 2950000000,
+    "max": 2950000000
+   }
+  },
+  {
+   "slug": "bmw-i7",
+   "brand": "BMW",
+   "name": "i7",
+   "range": {
+    "min": 5099000000,
+    "max": 5099000000
+   }
+  },
+  {
+   "slug": "nissan-almera",
+   "brand": "Nissan",
+   "name": "Almera",
+   "range": {
+    "min": 489000000,
+    "max": 489000000
+   }
+  },
+  {
+   "slug": "nissan-navara",
+   "brand": "Nissan",
+   "name": "Navara",
+   "range": {
+    "min": 685000000,
+    "max": 685000000
+   }
+  },
+  {
+   "slug": "nissan-kicks-e-power",
+   "brand": "Nissan",
+   "name": "Kicks e-POWER",
+   "range": {
+    "min": 789000000,
+    "max": 789000000
+   }
+  },
+  {
+   "slug": "nissan-patrol",
+   "brand": "Nissan",
+   "name": "Patrol",
+   "range": {
+    "min": 4289000000,
+    "max": 4289000000
+   }
+  },
+  {
+   "slug": "mg5",
+   "brand": "MG",
+   "name": "MG5",
+   "range": {
+    "min": 488000000,
+    "max": 488000000
+   }
+  },
+  {
+   "slug": "mg-gt",
+   "brand": "MG",
+   "name": "GT",
+   "range": {
+    "min": 512000000,
+    "max": 512000000
+   }
+  },
+  {
+   "slug": "mg-zs",
+   "brand": "MG",
+   "name": "ZS",
+   "range": {
+    "min": 518000000,
+    "max": 518000000
+   }
+  },
+  {
+   "slug": "mg-g50",
+   "brand": "MG",
+   "name": "G50",
+   "range": {
+    "min": 559000000,
+    "max": 559000000
+   }
+  },
+  {
+   "slug": "mg-urban",
+   "brand": "MG",
+   "name": "Urban",
+   "range": {
+    "min": 566000000,
+    "max": 566000000
+   }
+  },
+  {
+   "slug": "mg-zs-hoan-toan-moi",
+   "brand": "MG",
+   "name": "ZS hoàn toàn mới",
+   "range": {
+    "min": 668000000,
+    "max": 668000000
+   }
+  },
+  {
+   "slug": "mg-hs",
+   "brand": "MG",
+   "name": "HS",
+   "range": {
+    "min": 699000000,
+    "max": 699000000
+   }
+  },
+  {
+   "slug": "mg7",
+   "brand": "MG",
+   "name": "MG7",
+   "range": {
+    "min": 738000000,
+    "max": 738000000
+   }
+  },
+  {
+   "slug": "mg-cyberster",
+   "brand": "MG",
+   "name": "Cyberster",
+   "range": {
+    "min": 3200000000,
+    "max": 3200000000
+   }
+  },
+  {
+   "slug": "geely-ex2",
+   "brand": "Geely",
+   "name": "EX2",
+   "range": {
+    "min": 459000000,
+    "max": 499000000
+   },
+   "url": "https://geelyauto.vn/san-pham/geely-ex2/"
+  },
+  {
+   "slug": "geely-coolray",
+   "brand": "Geely",
+   "name": "Coolray",
+   "range": {
+    "min": 499000000,
+    "max": 599000000
+   },
+   "url": "https://geelyauto.vn/san-pham/coolray-2026/"
+  },
+  {
+   "slug": "geely-okavango",
+   "brand": "Geely",
+   "name": "Okavango",
+   "range": {
+    "min": 739000000,
+    "max": 799000000
+   },
+   "url": "https://geelyauto.vn/san-pham/okavango/"
+  },
+  {
+   "slug": "geely-ex5-em-i",
+   "brand": "Geely",
+   "name": "EX5 EM-i",
+   "range": {
+    "min": 789000000,
+    "max": 969000000
+   },
+   "url": "https://geelyauto.vn/san-pham/geely-ex5-em-i/"
+  },
+  {
+   "slug": "geely-ex5",
+   "brand": "Geely",
+   "name": "EX5",
+   "range": {
+    "min": 839000000,
+    "max": 889000000
+   },
+   "url": "https://geelyauto.vn/san-pham/geely-ex5/"
+  },
+  {
+   "slug": "geely-monjaro",
+   "brand": "Geely",
+   "name": "Monjaro",
+   "range": {
+    "min": 1149000000,
+    "max": 1199000000
+   },
+   "url": "https://geelyauto.vn/san-pham/monjaro/"
+  },
+  {
+   "slug": "vinfast-vf-2",
+   "brand": "VinFast",
+   "name": "VF 2",
+   "versions": [
+    {
+     "name": "Standard",
+     "price": 188000000
+    }
+   ]
+  },
+  {
+   "slug": "vinfast-vf-3",
+   "brand": "VinFast",
+   "name": "VF 3",
+   "versions": [
+    {
+     "name": "Eco",
+     "price": 285000000
+    },
+    {
+     "name": "Plus",
+     "price": 304000000
+    }
+   ]
+  },
+  {
+   "slug": "vinfast-vf-5",
+   "brand": "VinFast",
+   "name": "VF 5",
+   "versions": [
+    {
+     "name": "Plus",
+     "price": 504000000
+    }
+   ]
+  },
+  {
+   "slug": "vinfast-vf-5-moi",
+   "brand": "VinFast",
+   "name": "VF 5 mới",
+   "versions": [
+    {
+     "name": "Premium",
+     "price": 540000000
+    }
+   ]
+  },
+  {
+   "slug": "vinfast-vf-5-green",
+   "brand": "VinFast",
+   "name": "VF 5 Green",
+   "versions": [
+    {
+     "name": "Green",
+     "price": 460000000
+    }
+   ]
+  },
+  {
+   "slug": "vinfast-vf-6",
+   "brand": "VinFast",
+   "name": "VF 6",
+   "versions": [
+    {
+     "name": "Eco",
+     "price": 646000000
+    },
+    {
+     "name": "Plus",
+     "price": 699000000
+    }
+   ]
+  },
+  {
+   "slug": "vinfast-vf-6-moi",
+   "brand": "VinFast",
+   "name": "VF 6 mới",
+   "versions": [
+    {
+     "name": "Comfort",
+     "price": 646000000
+    },
+    {
+     "name": "Premium",
+     "price": 715000000
+    }
+   ]
+  },
+  {
+   "slug": "vinfast-vf-e34",
+   "brand": "VinFast",
+   "name": "VF e34",
+   "versions": [
+    {
+     "name": "Smart",
+     "price": 710000000
+    }
+   ]
+  },
+  {
+   "slug": "vinfast-vf-7",
+   "brand": "VinFast",
+   "name": "VF 7",
+   "versions": [
+    {
+     "name": "Eco",
+     "price": 740000000
+    },
+    {
+     "name": "Plus",
+     "price": 830000000
+    }
+   ]
+  },
+  {
+   "slug": "vinfast-vf-mpv-7",
+   "brand": "VinFast",
+   "name": "VF MPV 7",
+   "versions": [
+    {
+     "name": "Standard",
+     "price": 750000000
+    }
+   ]
+  },
+  {
+   "slug": "vinfast-vf-wild",
+   "brand": "VinFast",
+   "name": "VF Wild",
+   "versions": [
+    {
+     "name": "Tiêu chuẩn",
+     "price": 863000000
+    }
+   ]
+  },
+  {
+   "slug": "vinfast-vf-8",
+   "brand": "VinFast",
+   "name": "VF 8",
+   "versions": [
+    {
+     "name": "Eco",
+     "price": 898000000
+    },
+    {
+     "name": "Plus",
+     "price": 1079000000
+    }
+   ]
+  },
+  {
+   "slug": "vinfast-vf-8-the-all-new",
+   "brand": "VinFast",
+   "name": "VF 8 The All New",
+   "versions": [
+    {
+     "name": "Comfort",
+     "price": 899000000
+    }
+   ]
+  },
+  {
+   "slug": "vinfast-vf-9",
+   "brand": "VinFast",
+   "name": "VF 9",
+   "versions": [
+    {
+     "name": "Eco",
+     "price": 1348000000
+    },
+    {
+     "name": "Plus 7 chỗ",
+     "price": 1529000000
+    },
+    {
+     "name": "Plus ghế cơ trưởng",
+     "price": 1561000000
+    }
+   ]
+  },
+  {
+   "slug": "vinfast-minio-green",
+   "brand": "VinFast",
+   "name": "Minio Green",
+   "versions": [
+    {
+     "name": "Standard",
+     "price": 196000000
+    }
+   ]
+  },
+  {
+   "slug": "vinfast-ec-van",
+   "brand": "VinFast",
+   "name": "EC Van",
+   "versions": [
+    {
+     "name": "Standard",
+     "price": 248000000
+    },
+    {
+     "name": "Plus có cửa trượt",
+     "price": 286000000
+    },
+    {
+     "name": "Plus không cửa trượt",
+     "price": 306000000
+    }
+   ]
+  },
+  {
+   "slug": "vinfast-herio-green",
+   "brand": "VinFast",
+   "name": "Herio Green",
+   "versions": [
+    {
+     "name": "Standard 2",
+     "price": 450000000
+    },
+    {
+     "name": "Standard 1",
+     "price": 469000000
+    }
+   ]
+  },
+  {
+   "slug": "vinfast-limo-green",
+   "brand": "VinFast",
+   "name": "Limo Green",
+   "versions": [
+    {
+     "name": "Standard",
+     "price": 699000000
+    }
+   ]
+  },
+  {
+   "slug": "suzuki-eeco",
+   "brand": "Suzuki",
+   "name": "Eeco",
+   "versions": [
+    {
+     "name": "2025",
+     "price": 310000000
+    },
+    {
+     "name": "2026",
+     "price": 330000000
+    }
+   ]
+  },
+  {
+   "slug": "suzuki-super-carry-pro",
+   "brand": "Suzuki",
+   "name": "Super Carry Pro",
+   "versions": [
+    {
+     "name": "Thùng lửng (xanh, trắng)",
+     "price": 334600000
+    },
+    {
+     "name": "Thùng lửng (bạc)",
+     "price": 340378000
+    }
+   ]
+  },
+  {
+   "slug": "suzuki-fronx",
+   "brand": "Suzuki",
+   "name": "Fronx",
+   "versions": [
+    {
+     "name": "GL",
+     "price": 520000000
+    },
+    {
+     "name": "GLX",
+     "price": 599000000
+    },
+    {
+     "name": "GLX Plus",
+     "price": 649000000
+    }
+   ]
+  },
+  {
+   "slug": "suzuki-swift",
+   "brand": "Suzuki",
+   "name": "Swift",
+   "versions": [
+    {
+     "name": "1 tông màu",
+     "price": 569000000
+    },
+    {
+     "name": "2 tông màu",
+     "price": 577000000
+    }
+   ]
+  },
+  {
+   "slug": "suzuki-xl7",
+   "brand": "Suzuki",
+   "name": "XL7",
+   "versions": [
+    {
+     "name": "GL",
+     "price": 569900000
+    },
+    {
+     "name": "GLX 1 tông màu",
+     "price": 599900000
+    },
+    {
+     "name": "GLX 2 tông màu",
+     "price": 607900000
+    }
+   ]
+  },
+  {
+   "slug": "suzuki-jimny",
+   "brand": "Suzuki",
+   "name": "Jimny",
+   "versions": [
+    {
+     "name": "1 tông màu",
+     "price": 789000000
+    },
+    {
+     "name": "2 tông màu",
+     "price": 799000000
+    }
+   ]
+  },
+  {
+   "slug": "mercedes-benz-cla",
+   "brand": "Mercedes-Benz",
+   "name": "CLA",
+   "versions": [
+    {
+     "name": "CLA 200 Electric",
+     "price": 1590000000
+    }
+   ]
+  },
+  {
+   "slug": "mercedes-benz-c-class",
+   "brand": "Mercedes-Benz",
+   "name": "C-Class",
+   "versions": [
+    {
+     "name": "C 200 Avantgarde",
+     "price": 1599000000
+    },
+    {
+     "name": "C 200 Avantgarde Plus",
+     "price": 1799000000
+    },
+    {
+     "name": "C 300 AMG",
+     "price": 2099000000
+    }
+   ]
+  },
+  {
+   "slug": "mercedes-benz-e-class",
+   "brand": "Mercedes-Benz",
+   "name": "E-Class",
+   "versions": [
+    {
+     "name": "E 200 Avantgarde",
+     "price": 2189000000
+    },
+    {
+     "name": "E 200 Exclusive",
+     "price": 2689000000
+    },
+    {
+     "name": "E 300 AMG",
+     "price": 3259000000
+    },
+    {
+     "name": "E 350 e",
+     "price": 3399000000
+    }
+   ]
+  },
+  {
+   "slug": "mercedes-benz-s-class",
+   "brand": "Mercedes-Benz",
+   "name": "S-Class",
+   "versions": [
+    {
+     "name": "S 450 4MATIC Luxury",
+     "price": 5399000000
+    },
+    {
+     "name": "S 450 4MATIC",
+     "price": 5429000000
+    },
+    {
+     "name": "S 580 e 4MATIC",
+     "price": 6189000000
+    }
+   ]
+  },
+  {
+   "slug": "mercedes-benz-glc",
+   "brand": "Mercedes-Benz",
+   "name": "GLC",
+   "versions": [
+    {
+     "name": "GLC 200 4MATIC",
+     "price": 1999000000
+    },
+    {
+     "name": "GLC 300 4MATIC",
+     "price": 2499000000
+    },
+    {
+     "name": "GLC 350 e 4MATIC",
+     "price": 2999000000
+    }
+   ]
+  },
+  {
+   "slug": "mercedes-benz-gle",
+   "brand": "Mercedes-Benz",
+   "name": "GLE",
+   "versions": [
+    {
+     "name": "GLE 400 e 4MATIC",
+     "price": 4669000000
+    },
+    {
+     "name": "GLE 450 4MATIC",
+     "price": 4669000000
+    }
+   ]
+  },
+  {
+   "slug": "mercedes-benz-gls",
+   "brand": "Mercedes-Benz",
+   "name": "GLS",
+   "versions": [
+    {
+     "name": "GLS 450 4MATIC",
+     "price": 5689000000
+    },
+    {
+     "name": "GLS 450 4MATIC Edition 140",
+     "price": 6068000000
+    }
+   ]
+  },
+  {
+   "slug": "mercedes-benz-v-class",
+   "brand": "Mercedes-Benz",
+   "name": "V-Class",
+   "versions": [
+    {
+     "name": "V 300 Avantgarde",
+     "price": 2799000000
+    },
+    {
+     "name": "V 300 AMG",
+     "price": 3999000000
+    }
+   ]
+  },
+  {
+   "slug": "mercedes-benz-eqs-suv",
+   "brand": "Mercedes-Benz",
+   "name": "EQS SUV",
+   "versions": [
+    {
+     "name": "EQS 500 4MATIC",
+     "price": 5259000000
+    }
+   ]
+  },
+  {
+   "slug": "mercedes-benz-g-class",
+   "brand": "Mercedes-Benz",
+   "name": "G-Class",
+   "versions": [
+    {
+     "name": "G 580 EQ",
+     "price": 7999000000
+    },
+    {
+     "name": "AMG G 63",
+     "price": 12160000000
+    }
+   ]
+  },
+  {
+   "slug": "mercedes-benz-maybach-eqs-suv",
+   "brand": "Mercedes-Benz",
+   "name": "Maybach EQS SUV",
+   "versions": [
+    {
+     "name": "Maybach EQS 680",
+     "price": 7740000000
+    }
+   ]
+  },
+  {
+   "slug": "mercedes-benz-maybach-s-class",
+   "brand": "Mercedes-Benz",
+   "name": "Maybach S-Class",
+   "versions": [
+    {
+     "name": "Maybach S 450",
+     "price": 8279000000
+    },
+    {
+     "name": "Maybach S 480",
+     "price": 8639000000
+    },
+    {
+     "name": "Maybach S 580 e 4MATIC",
+     "price": 8899000000
+    }
+   ]
+  },
+  {
+   "slug": "mercedes-benz-maybach-gls",
+   "brand": "Mercedes-Benz",
+   "name": "Maybach GLS",
+   "versions": [
+    {
+     "name": "Maybach GLS 480",
+     "price": 8999000000
+    },
+    {
+     "name": "Maybach GLS 600",
+     "price": 12379000000
+    }
+   ]
+  },
+  {
+   "slug": "mercedes-benz-amg-gt",
+   "brand": "Mercedes-Benz",
+   "name": "AMG GT",
+   "versions": [
+    {
+     "name": "AMG GT 63 4MATIC+",
+     "price": 10970000000
+    }
+   ]
+  },
+  {
+   "slug": "mercedes-benz-sl",
+   "brand": "Mercedes-Benz",
+   "name": "SL",
+   "versions": [
+    {
+     "name": "AMG SL 63 S E PERFORMANCE",
+     "price": 12290000000
+    },
+    {
+     "name": "Maybach SL 680",
+     "price": 14890000000
+    }
+   ]
+  },
+  {
+   "slug": "peugeot-2008",
+   "brand": "Peugeot",
+   "name": "2008",
+   "versions": [
+    {
+     "name": "Iconic",
+     "price": 779000000
+    },
+    {
+     "name": "Premium",
+     "price": 849000000
+    },
+    {
+     "name": "GT",
+     "price": 899000000
+    }
+   ]
+  },
+  {
+   "slug": "peugeot-3008",
+   "brand": "Peugeot",
+   "name": "3008",
+   "versions": [
+    {
+     "name": "Allure",
+     "price": 929000000
+    },
+    {
+     "name": "Premium",
+     "price": 1019000000
+    },
+    {
+     "name": "GT",
+     "price": 1109000000
+    }
+   ]
+  },
+  {
+   "slug": "peugeot-3008-hoan-toan-moi",
+   "brand": "Peugeot",
+   "name": "3008 hoàn toàn mới",
+   "versions": [
+    {
+     "name": "Premium",
+     "price": 1279000000
+    },
+    {
+     "name": "GT",
+     "price": 1429000000
+    }
+   ]
+  },
+  {
+   "slug": "peugeot-408",
+   "brand": "Peugeot",
+   "name": "408",
+   "versions": [
+    {
+     "name": "Allure",
+     "price": 1019000000
+    },
+    {
+     "name": "Premium",
+     "price": 1119000000
+    },
+    {
+     "name": "GT",
+     "price": 1269000000
+    }
+   ]
+  },
+  {
+   "slug": "peugeot-408-sport-edition",
+   "brand": "Peugeot",
+   "name": "408 Sport Edition",
+   "versions": [
+    {
+     "name": "Allure",
+     "price": 1039000000
+    },
+    {
+     "name": "Premium",
+     "price": 1139000000
+    },
+    {
+     "name": "GT",
+     "price": 1289000000
+    }
+   ]
+  },
+  {
+   "slug": "peugeot-5008",
+   "brand": "Peugeot",
+   "name": "5008",
+   "versions": [
+    {
+     "name": "Premium",
+     "price": 1109000000
+    },
+    {
+     "name": "GT",
+     "price": 1209000000
+    }
+   ]
+  },
+  {
+   "slug": "peugeot-5008-hoan-toan-moi",
+   "brand": "Peugeot",
+   "name": "5008 hoàn toàn mới",
+   "versions": [
+    {
+     "name": "Premium",
+     "price": 1349000000
+    },
+    {
+     "name": "GT",
+     "price": 1499000000
+    }
+   ]
+  },
+  {
+   "slug": "porsche-718-cayman",
+   "brand": "Porsche",
+   "name": "718 Cayman",
+   "versions": [
+    {
+     "name": "Cayman",
+     "price": 4050000000
+    },
+    {
+     "name": "Cayman Style Edition",
+     "price": 4460000000
+    },
+    {
+     "name": "Cayman S",
+     "price": 4970000000
+    }
+   ]
+  },
+  {
+   "slug": "porsche-718-boxster",
+   "brand": "Porsche",
+   "name": "718 Boxster",
+   "versions": [
+    {
+     "name": "Boxster",
+     "price": 4160000000
+    },
+    {
+     "name": "Boxster Style Edition",
+     "price": 4580000000
+    },
+    {
+     "name": "Boxster S",
+     "price": 5080000000
+    }
+   ]
+  },
+  {
+   "slug": "porsche-911",
+   "brand": "Porsche",
+   "name": "911",
+   "versions": [
+    {
+     "name": "Carrera",
+     "price": 9090000000
+    },
+    {
+     "name": "Carrera Cabriolet",
+     "price": 9880000000
+    },
+    {
+     "name": "Carrera T",
+     "price": 9900000000
+    },
+    {
+     "name": "Carrera S",
+     "price": 10410000000
+    },
+    {
+     "name": "Carrera T Cabriolet",
+     "price": 10710000000
+    },
+    {
+     "name": "Carrera S Cabriolet",
+     "price": 11140000000
+    },
+    {
+     "name": "Carrera GTS",
+     "price": 13310000000
+    },
+    {
+     "name": "Carrera 4 GTS",
+     "price": 13700000000
+    },
+    {
+     "name": "Carrera GTS Cabriolet",
+     "price": 14280000000
+    },
+    {
+     "name": "Carrera 4 GTS Cabriolet",
+     "price": 14650000000
+    },
+    {
+     "name": "Targa 4 GTS",
+     "price": 14650000000
+    }
+   ]
+  },
+  {
+   "slug": "porsche-macan",
+   "brand": "Porsche",
+   "name": "Macan",
+   "versions": [
+    {
+     "name": "Macan",
+     "price": 3350000000
+    },
+    {
+     "name": "Macan T",
+     "price": 3570000000
+    },
+    {
+     "name": "Macan S",
+     "price": 4400000000
+    },
+    {
+     "name": "Macan GTS",
+     "price": 5340000000
+    }
+   ]
+  },
+  {
+   "slug": "porsche-macan-dien",
+   "brand": "Porsche",
+   "name": "Macan điện",
+   "versions": [
+    {
+     "name": "Macan",
+     "price": 3590000000
+    },
+    {
+     "name": "Macan 4",
+     "price": 3740000000
+    },
+    {
+     "name": "Macan 4S",
+     "price": 4340000000
+    },
+    {
+     "name": "Macan Turbo",
+     "price": 5920000000
+    }
+   ]
+  },
+  {
+   "slug": "porsche-taycan",
+   "brand": "Porsche",
+   "name": "Taycan",
+   "versions": [
+    {
+     "name": "Taycan",
+     "price": 4820000000
+    },
+    {
+     "name": "Taycan 4",
+     "price": 5010000000
+    },
+    {
+     "name": "Taycan 4S",
+     "price": 5880000000
+    },
+    {
+     "name": "Taycan GTS",
+     "price": 6480000000
+    },
+    {
+     "name": "Taycan Turbo",
+     "price": 7700000000
+    },
+    {
+     "name": "Taycan Turbo S",
+     "price": 9270000000
+    },
+    {
+     "name": "Taycan Turbo GT",
+     "price": 9740000000
+    }
+   ]
+  },
+  {
+   "slug": "porsche-taycan-cross-turismo",
+   "brand": "Porsche",
+   "name": "Taycan Cross Turismo",
+   "versions": [
+    {
+     "name": "Taycan 4",
+     "price": 5260000000
+    },
+    {
+     "name": "Taycan 4S",
+     "price": 5830000000
+    },
+    {
+     "name": "Taycan Turbo",
+     "price": 7730000000
+    }
+   ]
+  },
+  {
+   "slug": "porsche-panamera",
+   "brand": "Porsche",
+   "name": "Panamera",
+   "versions": [
+    {
+     "name": "Panamera",
+     "price": 6420000000
+    },
+    {
+     "name": "Panamera 4 E-Hybrid Executive",
+     "price": 7300000000
+    },
+    {
+     "name": "Panamera GTS",
+     "price": 11440000000
+    }
+   ]
+  },
+  {
+   "slug": "porsche-cayenne",
+   "brand": "Porsche",
+   "name": "Cayenne",
+   "versions": [
+    {
+     "name": "Cayenne",
+     "price": 5420000000
+    },
+    {
+     "name": "Cayenne Coupé",
+     "price": 5600000000
+    },
+    {
+     "name": "Cayenne S",
+     "price": 7700000000
+    },
+    {
+     "name": "Cayenne S Coupé",
+     "price": 8070000000
+    },
+    {
+     "name": "Cayenne GTS",
+     "price": 9180000000
+    },
+    {
+     "name": "Cayenne GTS Coupé",
+     "price": 9420000000
+    },
+    {
+     "name": "Cayenne Turbo GT",
+     "price": 14360000000
+    }
+   ]
+  },
+  {
+   "slug": "porsche-cayenne-e-hybrid",
+   "brand": "Porsche",
+   "name": "Cayenne E-Hybrid",
+   "versions": [
+    {
+     "name": "Cayenne E-Hybrid",
+     "price": 5390000000
+    },
+    {
+     "name": "Cayenne E-Hybrid Coupé",
+     "price": 5570000000
+    },
+    {
+     "name": "Cayenne S E-Hybrid",
+     "price": 6330000000
+    },
+    {
+     "name": "Cayenne S E-Hybrid Coupé",
+     "price": 7110000000
+    },
+    {
+     "name": "Cayenne Turbo E-Hybrid",
+     "price": 11580000000
+    },
+    {
+     "name": "Cayenne Turbo E-Hybrid Coupé",
+     "price": 11800000000
+    }
+   ]
+  },
+  {
+   "slug": "porsche-cayenne-dien",
+   "brand": "Porsche",
+   "name": "Cayenne điện",
+   "versions": [
+    {
+     "name": "Cayenne",
+     "price": 4720000000
+    },
+    {
+     "name": "Cayenne Coupé",
+     "price": 4820000000
+    },
+    {
+     "name": "Cayenne S",
+     "price": 4930000000
+    },
+    {
+     "name": "Cayenne S Coupé",
+     "price": 5040000000
+    },
+    {
+     "name": "Cayenne Turbo",
+     "price": 6320000000
+    },
+    {
+     "name": "Cayenne Turbo Coupé",
+     "price": 6410000000
+    }
+   ]
+  },
+  {
+   "slug": "isuzu-d-max",
+   "brand": "Isuzu",
+   "name": "D-Max",
+   "versions": [
+    {
+     "name": "D-Cargo 1000 1.9L 4x2 MT",
+     "price": 483054545
+    },
+    {
+     "name": "UTR 800 1.9L 4x2 MT",
+     "price": 615000000
+    },
+    {
+     "name": "UTZ 800 1.9L 4x4 MT",
+     "price": 656000000
+    },
+    {
+     "name": "Prestige 1.9L 4x2 AT",
+     "price": 674000000
+    },
+    {
+     "name": "Hi-Lander 1.9L 4x2 AT",
+     "price": 783000000
+    },
+    {
+     "name": "Type Z 1.9L 4x4 AT",
+     "price": 942000000
+    }
+   ]
+  },
+  {
+   "slug": "isuzu-mu-x",
+   "brand": "Isuzu",
+   "name": "mu-X",
+   "versions": [
+    {
+     "name": "B7 Plus 1.9L 4x2 AT",
+     "price": 1019000000
+    },
+    {
+     "name": "Sport 1.9L 4x4 AT",
+     "price": 1204000000
+    },
+    {
+     "name": "Prestige 1.9L 4x2 AT",
+     "price": 1209000000
+    },
+    {
+     "name": "Premium 1.9L 4x4 AT",
+     "price": 1302000000
+    }
+   ]
+  },
+  {
+   "slug": "hyundai-grand-i10-hatchback",
+   "brand": "Hyundai",
+   "name": "Grand i10 Hatchback",
+   "versions": [
+    {
+     "name": "1.2 MT Tiêu chuẩn",
+     "price": 360000000
+    },
+    {
+     "name": "1.2 AT Tiêu chuẩn",
+     "price": 405000000
+    },
+    {
+     "name": "1.2 AT",
+     "price": 435000000
+    }
+   ]
+  },
+  {
+   "slug": "hyundai-grand-i10-sedan",
+   "brand": "Hyundai",
+   "name": "Grand i10 Sedan",
+   "versions": [
+    {
+     "name": "1.2 MT Tiêu chuẩn",
+     "price": 380000000
+    },
+    {
+     "name": "1.2 AT Tiêu chuẩn",
+     "price": 425000000
+    },
+    {
+     "name": "1.2 AT",
+     "price": 455000000
+    }
+   ]
+  },
+  {
+   "slug": "hyundai-accent",
+   "brand": "Hyundai",
+   "name": "Accent",
+   "versions": [
+    {
+     "name": "1.5 MT",
+     "price": 439000000
+    },
+    {
+     "name": "1.5 AT",
+     "price": 489000000
+    },
+    {
+     "name": "1.5 AT Đặc biệt",
+     "price": 529000000
+    },
+    {
+     "name": "1.5 AT Cao cấp",
+     "price": 569000000
+    }
+   ]
+  },
+  {
+   "slug": "hyundai-stargazer-x",
+   "brand": "Hyundai",
+   "name": "Stargazer X",
+   "versions": [
+    {
+     "name": "Giá từ (bản thấp nhất)",
+     "price": 489000000,
+     "src": 1
+    },
+    {
+     "name": "Đặc biệt",
+     "price": 569000000
+    },
+    {
+     "name": "Cao cấp",
+     "price": 615000000
+    }
+   ]
+  },
+  {
+   "slug": "hyundai-venue",
+   "brand": "Hyundai",
+   "name": "Venue",
+   "versions": [
+    {
+     "name": "Tiêu chuẩn",
+     "price": 499000000
+    },
+    {
+     "name": "Đặc biệt",
+     "price": 539000000
+    }
+   ]
+  },
+  {
+   "slug": "hyundai-elantra",
+   "brand": "Hyundai",
+   "name": "Elantra",
+   "versions": [
+    {
+     "name": "1.6 AT Tiêu chuẩn",
+     "price": 579000000
+    },
+    {
+     "name": "1.6 AT",
+     "price": 639000000
+    },
+    {
+     "name": "2.0 AT",
+     "price": 699000000
+    },
+    {
+     "name": "N Line",
+     "price": 769000000
+    }
+   ]
+  },
+  {
+   "slug": "hyundai-creta",
+   "brand": "Hyundai",
+   "name": "Creta",
+   "versions": [
+    {
+     "name": "1.5 Tiêu chuẩn",
+     "price": 599000000
+    },
+    {
+     "name": "1.5 Đặc biệt",
+     "price": 659000000
+    },
+    {
+     "name": "1.5 Cao cấp",
+     "price": 705000000
+    },
+    {
+     "name": "1.5 N Line",
+     "price": 715000000
+    }
+   ]
+  },
+  {
+   "slug": "hyundai-tucson",
+   "brand": "Hyundai",
+   "name": "Tucson",
+   "versions": [
+    {
+     "name": "2.0 Xăng Tiêu chuẩn",
+     "price": 769000000
+    },
+    {
+     "name": "2.0 Xăng Đặc biệt",
+     "price": 859000000
+    },
+    {
+     "name": "1.6 Turbo",
+     "price": 979000000
+    },
+    {
+     "name": "1.6 N Line",
+     "price": 989000000
+    },
+    {
+     "name": "2.0 Diesel Đặc biệt",
+     "price": 989000000
+    }
+   ]
+  },
+  {
+   "slug": "hyundai-custin",
+   "brand": "Hyundai",
+   "name": "Custin",
+   "versions": [
+    {
+     "name": "1.5 Tiêu chuẩn",
+     "price": 820000000
+    },
+    {
+     "name": "1.5 Đặc biệt",
+     "price": 915000000
+    },
+    {
+     "name": "2.0 Cao cấp",
+     "price": 974000000
+    }
+   ]
+  },
+  {
+   "slug": "hyundai-santa-fe",
+   "brand": "Hyundai",
+   "name": "Santa Fe",
+   "versions": [
+    {
+     "name": "Exclusive",
+     "price": 1069000000
+    },
+    {
+     "name": "Prestige",
+     "price": 1265000000
+    },
+    {
+     "name": "Calligraphy 2.5",
+     "price": 1315000000
+    },
+    {
+     "name": "Calligraphy 2.5 Turbo",
+     "price": 1365000000
+    },
+    {
+     "name": "Hybrid",
+     "price": 1369000000
+    }
+   ]
+  },
+  {
+   "slug": "hyundai-solati",
+   "brand": "Hyundai",
+   "name": "Solati",
+   "range": {
+    "min": 1080000000,
+    "max": 1080000000
+   },
+   "src": 1
+  },
+  {
+   "slug": "hyundai-palisade",
+   "brand": "Hyundai",
+   "name": "Palisade",
+   "versions": [
+    {
+     "name": "Exclusive 7 chỗ",
+     "price": 1299000000
+    },
+    {
+     "name": "Exclusive 6 chỗ",
+     "price": 1309000000
+    },
+    {
+     "name": "Prestige 7 chỗ",
+     "price": 1399000000
+    },
+    {
+     "name": "Prestige 6 chỗ",
+     "price": 1429000000
+    }
+   ]
+  },
+  {
+   "slug": "hyundai-ioniq-5",
+   "brand": "Hyundai",
+   "name": "IONIQ 5",
+   "range": {
+    "min": 1300000000,
+    "max": 1300000000
+   },
+   "src": 1
+  },
+  {
+   "slug": "ford-ranger",
+   "brand": "Ford",
+   "name": "Ranger",
+   "versions": [
+    {
+     "name": "XLS 2.0L 4x2 AT",
+     "price": 726000000
+    },
+    {
+     "name": "XLS 2.0L 4x4 AT",
+     "price": 795000000
+    },
+    {
+     "name": "Sport 2.0L 4x4 AT",
+     "price": 864000000
+    },
+    {
+     "name": "Wildtrak 2.0L 4x4 AT",
+     "price": 973000000
+    },
+    {
+     "name": "Wildtrak 3.0 V6",
+     "price": 1093000000
+    }
+   ]
+  },
+  {
+   "slug": "ford-ranger-raptor",
+   "brand": "Ford",
+   "name": "Ranger Raptor",
+   "versions": [
+    {
+     "name": "3.0 V6",
+     "price": 1448000000
+    }
+   ]
+  },
+  {
+   "slug": "ford-territory",
+   "brand": "Ford",
+   "name": "Territory",
+   "versions": [
+    {
+     "name": "Trend 1.5 AT",
+     "price": 739000000
+    },
+    {
+     "name": "Titanium 1.5 AT",
+     "price": 819000000
+    },
+    {
+     "name": "Titanium X 1.5 AT",
+     "price": 875000000
+    },
+    {
+     "name": "Platinum 1.5 AT",
+     "price": 916000000,
+     "src": 1
+    }
+   ]
+  },
+  {
+   "slug": "ford-everest",
+   "brand": "Ford",
+   "name": "Everest",
+   "versions": [
+    {
+     "name": "Active 2.0L AT 4x2",
+     "price": 1129000000
+    },
+    {
+     "name": "Sport SE",
+     "price": 1199000000,
+     "src": 1
+    },
+    {
+     "name": "Sport 2.0L AT 4x2",
+     "price": 1209000000
+    },
+    {
+     "name": "Platinum 2.0L AT 4x2",
+     "price": 1335000000
+    },
+    {
+     "name": "Platinum 2.0L AT 4x4",
+     "price": 1440000000
+    },
+    {
+     "name": "Platinum+ 2.3L 4x4",
+     "price": 1629000000
+    }
+   ]
+  },
+  {
+   "slug": "ford-transit",
+   "brand": "Ford",
+   "name": "Transit",
+   "versions": [
+    {
+     "name": "Trend 16 chỗ",
+     "price": 907000000
+    },
+    {
+     "name": "Premium 16 chỗ",
+     "price": 999000000
+    },
+    {
+     "name": "Premium+ 18 chỗ",
+     "price": 1091000000
+    }
+   ]
+  },
+  {
+   "slug": "ford-mustang-mach-e",
+   "brand": "Ford",
+   "name": "Mustang Mach-E",
+   "versions": [
+    {
+     "name": "Premium AWD",
+     "price": 1699000000
+    }
+   ]
+  },
+  {
+   "slug": "volvo-xc40",
+   "brand": "Volvo",
+   "name": "XC40",
+   "versions": [
+    {
+     "name": "B5 AWD Mild Hybrid",
+     "price": 1820000000
+    }
+   ]
+  },
+  {
+   "slug": "volvo-ec40",
+   "brand": "Volvo",
+   "name": "EC40",
+   "versions": [
+    {
+     "name": "Twin Motor thuần điện",
+     "price": 1779000000
+    }
+   ]
+  },
+  {
+   "slug": "volvo-xc60",
+   "brand": "Volvo",
+   "name": "XC60",
+   "versions": [
+    {
+     "name": "B5 AWD Mild Hybrid",
+     "price": 2299000000
+    },
+    {
+     "name": "T8 AWD Plug-in Hybrid",
+     "price": 2750000000
+    }
+   ]
+  },
+  {
+   "slug": "volvo-s90",
+   "brand": "Volvo",
+   "name": "S90",
+   "versions": [
+    {
+     "name": "T8 AWD Plug-in Hybrid",
+     "price": 2750000000
+    }
+   ]
+  },
+  {
+   "slug": "volvo-es90",
+   "brand": "Volvo",
+   "name": "ES90",
+   "versions": [
+    {
+     "name": "eAWD thuần điện",
+     "price": 2600000000
+    }
+   ]
+  },
+  {
+   "slug": "volvo-xc90",
+   "brand": "Volvo",
+   "name": "XC90",
+   "versions": [
+    {
+     "name": "B5 AWD Mild Hybrid",
+     "price": 3289000000
+    }
+   ]
+  },
+  {
+   "slug": "volvo-ex90",
+   "brand": "Volvo",
+   "name": "EX90",
+   "versions": [
+    {
+     "name": "eAWD thuần điện",
+     "price": 3500000000
+    }
+   ]
+  },
+  {
+   "slug": "audi-q2",
+   "brand": "Audi",
+   "name": "Q2",
+   "range": {
+    "min": 1630000000,
+    "max": 1630000000
+   }
+  },
+  {
+   "slug": "audi-q3",
+   "brand": "Audi",
+   "name": "Q3",
+   "range": {
+    "min": 1890000000,
+    "max": 1890000000
+   }
+  },
+  {
+   "slug": "audi-q3-sportback",
+   "brand": "Audi",
+   "name": "Q3 Sportback",
+   "range": {
+    "min": 2199000000,
+    "max": 2199000000
+   }
+  },
+  {
+   "slug": "audi-a5-s-line",
+   "brand": "Audi",
+   "name": "A5 S line",
+   "range": {
+    "min": 2249000000,
+    "max": 2249000000
+   }
+  },
+  {
+   "slug": "audi-a6-s-line",
+   "brand": "Audi",
+   "name": "A6 S line",
+   "range": {
+    "min": 2799000000,
+    "max": 2799000000
+   }
+  },
+  {
+   "slug": "audi-q5",
+   "brand": "Audi",
+   "name": "Q5",
+   "range": {
+    "min": 2849000000,
+    "max": 2849000000
+   }
+  },
+  {
+   "slug": "audi-q5-sportback",
+   "brand": "Audi",
+   "name": "Q5 Sportback",
+   "range": {
+    "min": 2949000000,
+    "max": 2949000000
+   }
+  },
+  {
+   "slug": "audi-q6-e-tron",
+   "brand": "Audi",
+   "name": "Q6 e-tron",
+   "range": {
+    "min": 3199000000,
+    "max": 3199000000
+   }
+  },
+  {
+   "slug": "audi-q7",
+   "brand": "Audi",
+   "name": "Q7",
+   "range": {
+    "min": 3799000000,
+    "max": 3799000000
+   }
+  },
+  {
+   "slug": "audi-s6-e-tron",
+   "brand": "Audi",
+   "name": "S6 e-tron",
+   "range": {
+    "min": 4199000000,
+    "max": 4199000000
+   }
+  },
+  {
+   "slug": "audi-q8-s-line",
+   "brand": "Audi",
+   "name": "Q8 S line",
+   "range": {
+    "min": 4449000000,
+    "max": 4449000000
+   }
+  },
+  {
+   "slug": "audi-a8-l",
+   "brand": "Audi",
+   "name": "A8 L",
+   "range": {
+    "min": 5699000000,
+    "max": 5699000000
+   }
+  }
+ ]
+}

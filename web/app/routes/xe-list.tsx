@@ -6,6 +6,7 @@ import type { ViewData } from '../types/page';
 import { xe } from '../lib/legacy';
 import { WarnIcon } from '../components/ui/Warn';
 import { SrcFold } from '../components/ui/SrcFold';
+import { XeKind } from '../components/ui/XeKind';
 
 type Car = { slug: string; name: string; brand: string; type: string; typeLabel: string; stopped: boolean; price: string; priceMin: number; l100: string; l100Raw: number; tank: string; versions: number };
 type Sort = 'l100' | 'price' | 'name';
@@ -42,6 +43,7 @@ export default function XeList({ loaderData: d }: Route.ComponentProps) {
     <div className="container xe-page xe-page--list">
       <div className="xe-page__head">
         <h1 className="pg-h1">Danh sách xe</h1>
+        <XeKind current="xe-may" />
       </div>
 
       <div className="xe-list__tools js-only" id="xe-tools">
