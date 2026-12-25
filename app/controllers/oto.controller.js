@@ -1,5 +1,6 @@
 // Trang ô tô: danh sách /o-to và trang mẫu xe /o-to/[ma]. Mọi giá lấy từ data/o-to.json (có nguồn + ngày tra).
 import * as oto from '../models/oto.model.js';
+import * as ts from '../models/oto-thongso.model.js';
 import { formatGia, formatGiaRange, formatVND } from '../models/so.js';
 import { meta, formatDate, TITLE_MAX, fitDesc } from './shared.js';
 import { rollOnOto, ratePct } from '../models/lanbanh-oto.model.js';
@@ -24,20 +25,73 @@ const json = (o) => JSON.stringify(o).replace(/</g, '\\u003c');
 // Phiên bản để tính lăn bánh: mẫu chỉ có khoảng giá thì lấy giá thấp nhất
 const lbVersions = (m) => (m.versions || [{ name: m.min === m.max ? 'Giá từ' : 'Bản thấp nhất', price: m.min }])
   .map((v) => ({ name: versionName(m, v), price: v.price, dien: !!(m.dien || v.dien) }));
-const lbOpts = (m, v, area) => ({ area, banTai: m.loai === 'ban-tai', dien: v.dien });
+// Số chỗ theo bảng thông số (6–9 chỗ: bảo hiểm mức cao hơn); chưa có thông số thì tính dưới 6 chỗ
+const choOf = (m) => ((ts.seats(m.slug) || 0) >= 6 ? 'tu6' : 'duoi6');
+const lbOpts = (m, v, area) => ({ area, banTai: m.loai === 'ban-tai', dien: v.dien, cho: choOf(m) });
 // Nguồn và cách tính từng khoản (khung "Nguồn và cách tính")
 export const feeRules = () => ['truocBa', 'bienSo', 'duongBo', 'baoHiem', 'dangKiem'].map((k) => ({
   label: fees[k].label, rule: k === 'truocBa' ? `${fees[k].rule} ${fees[k].dienRule}` : fees[k].rule,
   sources: fees[k].sources.map((x) => ({ name: x.name, url: x.url, date: formatDate(x.accessed) })),
 }));
-// Bảng lăn bánh mọi phiên bản ở 3 nơi đăng ký (xe dưới 6 chỗ)
+// Bảng lăn bánh mọi phiên bản ở 3 nơi đăng ký
 function lbTable(m) {
   return lbVersions(m).map((v) => ({ name: v.name, price: formatVND(v.price), ...Object.fromEntries(AREAS.map((a) => [a.value, formatVND(rollOnOto(v.price, lbOpts(m, v, a.value), fees).total)])) }));
 }
 const lbNote = (m) => [
-  m.loai === 'ban-tai' ? `Bán tải tính trước bạ 60% mức xe con; chưa tính phí đường bộ, đăng kiểm (mức theo khối lượng xe).` : 'Bảo hiểm tính cho xe dưới 6 chỗ (xe 6–9 chỗ cao hơn 393.000 đồng chưa VAT).',
+  m.loai === 'ban-tai' ? `Bán tải tính trước bạ 60% mức xe con; chưa tính phí đường bộ, đăng kiểm (mức theo khối lượng xe).`
+    : choOf(m) === 'tu6' ? `Bảo hiểm tính cho xe 6–9 chỗ (${ts.seats(m.slug)} chỗ theo bảng thông số).`
+      : ts.has(m.slug) ? 'Bảo hiểm tính cho xe dưới 6 chỗ.' : 'Bảo hiểm tính cho xe dưới 6 chỗ (xe 6–9 chỗ cao hơn 393.000 đồng chưa VAT).',
   m.dien || m.versions?.some((v) => v.dien) ? 'Xe điện chạy pin: trước bạ 0%.' : '',
 ].filter(Boolean).join(' ');
+
+// ---------- Thông số kỹ thuật ----------
+const cell = (v) => (v === true ? { text: 'Có', kind: 'yes' } : v === false ? { text: 'Không', kind: 'no' } : v == null || v === '' ? { text: '–', kind: 'none' } : { text: v, kind: 'text' });
+const OPEN = ['Động cơ/hộp số', 'Kích thước/trọng lượng'];
+// Thông số chính đầu trang: giá trị khác nhau giữa các bản thì ghi nối "/"
+function specFacts(slug) {
+  // Nguồn ghi lẫn "1.497" và "1,497": so theo chữ số
+  const uniq = (xs) => xs.filter((x, i) => xs.findIndex((y) => y.replace(/[.,\s]/g, '') === x.replace(/[.,\s]/g, '')) === i);
+  // Nhiều hơn 3 giá trị thì ghi 3 cái đầu + "…" (chi tiết ở bảng dưới)
+  const list = (v) => (v.length > 3 ? [...v.slice(0, 3), '…'] : v).join(' / ') || null;
+  const j = (k) => list(uniq(ts.distinct(slug, k)));
+  // "113/6.300" (mã lực / vòng tua) → số đầu; nhiều bản thì ghi thấp nhất–cao nhất
+  const peak = (k, unit) => {
+    const n = ts.distinct(slug, k).map((x) => Number(x.split('/')[0].trim().replace(/\./g, '').replace(',', '.'))).filter((x) => x > 0);
+    if (!n.length) return null;
+    const lo = Math.min(...n), hi = Math.max(...n), f = (x) => x.toLocaleString('vi-VN');
+    return `${lo === hi ? f(lo) : `${f(lo)}–${f(hi)}`} ${unit}`;
+  };
+  const cc = j('Dung tích (cc)');
+  const engine = [ts.pick(slug, 'Kiểu động cơ'), cc ? `${cc} cc` : null].filter(Boolean).join(', ');
+  return [
+    { label: 'Động cơ', value: engine || null },
+    { label: 'Công suất', value: peak('Công suất', 'mã lực') },
+    { label: 'Mô-men xoắn', value: peak('Mô-men xoắn', 'Nm') },
+    { label: 'Hộp số', value: j('Hộp số') },
+    { label: 'Dẫn động', value: j('Hệ dẫn động') },
+    { label: 'Nhiên liệu', value: j('Loại năng lượng') || (ts.pick(slug, 'Loại pin') ? 'Điện' : null) },
+    { label: 'Tầm hoạt động', value: j('Tầm hoạt động') ? `${j('Tầm hoạt động')} km` : null },
+    { label: 'Số chỗ', value: j('Số chỗ') },
+    { label: 'Dài x rộng x cao', value: ts.pick(slug, 'Kích thước dài x rộng x cao') ? `${ts.pick(slug, 'Kích thước dài x rộng x cao')} mm` : null },
+  ].filter((f) => f.value);
+}
+// Khối thông số kỹ thuật trang xe (null: nguồn chưa có mẫu này)
+export function specView(slug) {
+  const m = ts.bySlug(slug);
+  if (!m) return null;
+  const t = ts.table(slug);
+  return {
+    title: m.title,
+    type: m.type,
+    origin: m.origin,
+    url: m.url,
+    date: formatDate(m.accessed),
+    sourceName: ts.source().name,
+    versions: t.versions,
+    facts: specFacts(slug),
+    groups: t.groups.map((g) => ({ name: g.name, open: OPEN.includes(g.name), rows: g.rows.map((r) => ({ label: r.label, cells: r.values.map(cell) })) })),
+  };
+}
 
 const card = (x) => ({ name: x.fullName, href: `/o-to/${x.slug}`, price: formatGiaRange(x.min, x.max), versions: versionCount(x) });
 
@@ -88,6 +142,7 @@ export function detail(slug) {
       peers: peers.map((x) => ({ ...card(x), brand: x.brand })),
       listHref: `/o-to?hang=${encodeURIComponent(m.brand)}`,
       lanBanh: m.lanBanh ? { skip: m.lanBanh } : { areas: AREAS, rows: lbTable(m), note: lbNote(m), href: `/gia-lan-banh-o-to?xe=${m.slug}` },
+      specs: specView(m.slug),
     },
   };
 }
@@ -152,7 +207,7 @@ export function lanBanh() {
       note: fees.note,
       skipped: skipped.join(', '),
       dataDate: formatDate(fees.updated),
-      clientJson: json({ fees, cars: Object.fromEntries(cars.map((c) => [c.slug, { name: c.fullName, banTai: c.loai === 'ban-tai', versions: lbVersions(c) }])) }),
+      clientJson: json({ fees, cars: Object.fromEntries(cars.map((c) => [c.slug, { name: c.fullName, banTai: c.loai === 'ban-tai', cho: choOf(c), versions: lbVersions(c) }])) }),
     },
   };
 }

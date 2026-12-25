@@ -8,7 +8,7 @@ import { XeKind } from '../components/ui/XeKind';
 import { rollOnOto, ratePct } from '../../../app/models/lanbanh-oto.model.js';
 import { formatVND } from '../../../app/models/so.js';
 
-type Car = { name: string; banTai: boolean; versions: { name: string; price: number; dien: boolean }[] };
+type Car = { name: string; banTai: boolean; cho: 'duoi6' | 'tu6'; versions: { name: string; price: number; dien: boolean }[] };
 type Rule = { label: string; rule: string; sources: { name: string; url: string; date: string }[] };
 type St = { xe: string; ban: number; kv: string; cho: 'duoi6' | 'tu6'; tb: number | null };
 
@@ -33,7 +33,7 @@ export default function LanBanhOto({ loaderData: d }: Route.ComponentProps) {
   const groups = d.groups as { brand: string; cars: { slug: string; label: string }[] }[];
   const areas = d.areas as { value: string; label: string }[];
   const rates = d.rates as { value: number; label: string }[];
-  const [st, setSt] = useState<St>({ xe: d.def.xe, ban: 0, kv: d.def.area, cho: 'duoi6', tb: null });
+  const [st, setSt] = useState<St>({ xe: d.def.xe, ban: 0, kv: d.def.area, cho: D.cars[d.def.xe].cho, tb: null });
   const [active, setActive] = useState(false); // đã có lựa chọn của người dùng → địa chỉ mang theo lựa chọn
 
   useEffect(() => {
@@ -42,7 +42,7 @@ export default function LanBanhOto({ loaderData: d }: Route.ComponentProps) {
     const xe = D.cars[p.get('xe')!] ? p.get('xe')! : st.xe;
     const ban = D.cars[xe].versions[Number(p.get('ban'))] ? Number(p.get('ban')) : 0;
     const tb = rates.some((r) => String(r.value) === p.get('tb')) ? Number(p.get('tb')) : null;
-    setSt({ xe, ban, kv: f.areas[p.get('kv')!] ? p.get('kv')! : st.kv, cho: p.get('cho') === 'tu6' ? 'tu6' : 'duoi6', tb });
+    setSt({ xe, ban, kv: f.areas[p.get('kv')!] ? p.get('kv')! : st.kv, cho: p.get('cho') === 'tu6' || p.get('cho') === 'duoi6' ? p.get('cho') as St['cho'] : D.cars[xe].cho, tb });
     setActive(true);
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => {
@@ -72,7 +72,7 @@ export default function LanBanhOto({ loaderData: d }: Route.ComponentProps) {
         <form id="lan-banh" className="tk-form" noValidate onSubmit={(e) => e.preventDefault()}>
           <div className="field">
             <label className="field__label" htmlFor="xe">Mẫu xe</label>
-            <select className="select" id="xe" name="xe" value={st.xe} onChange={(e) => pick({ xe: e.target.value, ban: 0 })}>{groups.map((g) => <optgroup label={g.brand} key={g.brand}>{g.cars.map((c) => <option value={c.slug} key={c.slug}>{c.label}</option>)}</optgroup>)}</select>
+            <select className="select" id="xe" name="xe" value={st.xe} onChange={(e) => pick({ xe: e.target.value, ban: 0, cho: D.cars[e.target.value].cho })}>{groups.map((g) => <optgroup label={g.brand} key={g.brand}>{g.cars.map((c) => <option value={c.slug} key={c.slug}>{c.label}</option>)}</optgroup>)}</select>
           </div>
           <div className="field">
             <label className="field__label" htmlFor="ban">Phiên bản</label>

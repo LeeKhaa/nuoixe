@@ -1,0 +1,57 @@
+# Cập nhật thông số kỹ thuật ô tô (data/o-to-thong-so.json) từ VnExpress V-Car, ngày 3 hằng tháng.
+# Mẫu đọc lỗi giữ số cũ; đọc được dưới 100 mẫu thì không ghi và mở Issue.
+name: Cập nhật thông số ô tô
+on:
+  schedule:
+    - cron: '23 19 2 * *' # 2:23 sáng ngày 3 giờ Việt Nam
+  workflow_dispatch:
+    inputs:
+      do_thu:
+        description: 'Chỉ đọc (in tóm tắt, không ghi gì)'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  issues: write
+concurrency: cap-nhat-thong-so-o-to
+jobs:
+  thong-so:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+      - name: Dò
+        if: ${{ inputs.do_thu }}
+        run: node scripts/cap-nhat-thong-so-o-to.js --do
+      - name: Cập nhật
+        id: ts
+        if: ${{ !inputs.do_thu }}
+        run: node scripts/cap-nhat-thong-so-o-to.js
+      - name: Kiểm tra và đẩy lên
+        if: ${{ steps.ts.outputs.changed == 'true' }}
+        env:
+          SUMMARY: ${{ steps.ts.outputs.summary }}
+        run: |
+          npm ci --no-audit --no-fund
+          npm test
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/o-to-thong-so.json
+          git commit -m "Cập nhật thông số ô tô theo VnExpress V-Car" -m "$SUMMARY"
+          for i in 1 2 3 4; do git pull --rebase -q origin main && git push origin HEAD:main && break; [ "$i" = 4 ] && exit 1; sleep $((i * 15)); done
+      - name: Báo bằng Issue
+        if: ${{ failure() && !inputs.do_thu }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ERR: ${{ steps.ts.outputs.error }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          TITLE="Cập nhật thông số ô tô cần xem lại ($(date -u +%Y-%m-%d))"
+          if gh api "repos/${{ github.repository }}/issues?state=open&per_page=100" --jq '.[].title' | grep -q '^Cập nhật thông số ô tô cần xem lại'; then
+            echo "Đã có Issue đang mở"; exit 0
+          fi
+          BODY=$(printf '%s\n\nThông số cũ vẫn giữ nguyên.\n\nLần chạy: %s' "${ERR:-Bước kiểm tra lỗi}" "$RUN")
+          gh api "repos/${{ github.repository }}/issues" -f title="$TITLE" -f body="$BODY"

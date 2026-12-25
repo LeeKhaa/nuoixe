@@ -94,3 +94,63 @@ test('trang ô tô có bảng lăn bánh; xe tải, xe 16 chỗ không tính', (
   assert.ok(lb.description.length >= 120 && lb.description.length <= 160, lb.description);
   assert.ok(!JSON.parse(lb.clientJson).cars['ford-transit']);
 });
+
+// ---------- Thông số kỹ thuật (VnExpress V-Car) ----------
+import specs from '../data/o-to-thong-so.json' with { type: 'json' };
+import * as ts from '../app/models/oto-thongso.model.js';
+import { parsePb, assign, links } from '../scripts/cap-nhat-thong-so-o-to.js';
+
+test('data/o-to-thong-so.json hợp lệ, mọi mã có trong data/o-to.json', () => {
+  assert.deepEqual(ts.validate(specs), []);
+  for (const slug of Object.keys(specs.models)) assert.ok(oto.bySlug(slug), slug);
+  assert.ok(Object.keys(specs.models).length > 100);
+});
+
+const PB = `<title>MG G50 2025 1.5 MT COM - Thông số kỹ thuật, giá lăn bánh</title>
+<option data-version-id="1">1.5 MT COM - 559 triệu</option><option data-version-id="2">1.5T AT LUX - 749 triệu</option>
+Loại xe: MPV Xuất xứ: Nhập khẩu Phiên bản
+<div class="list-collaps mb30 list-version-infor" data-version-id="1"><div class="collapsed">Động cơ/hộp số</div>
+<div class="td1"><b>Hộp số</b></div><div class="td2"> MT 6 cấp </div>
+<div class="td1"><b>Cần số điện tử </b></div><div class="td2"><svg class="icon-svg"><use xlink:href="#check2"></use></svg></div>
+<div class="td1"><b>Số túi khí</b></div><div class="td2"> </div></div>
+<div class="list-collaps mb30 list-version-infor" data-version-id="2"><div class="collapsed">Động cơ/hộp số</div>
+<div class="td1"><b>Hộp số</b></div><div class="td2">DCT 7 cấp</div>
+<div class="td1"><b>Cần số điện tử</b></div><div class="td2"><svg class="icon-svg red"><use xlink:href="#cancel"></use></svg></div></div>
+<a href="/oto-xe-may/v-car/phien-ban-xe/mg-g50-2026-1-5-mt-com-1027">x</a> "v-car/phien-ban-xe/mg-g50-2024-cu-9"`;
+
+test('đọc trang phiên bản V-Car: tên bản bỏ giá, ✓ / ✕ thành true / false, ô trống null', () => {
+  const r = parsePb(PB);
+  assert.equal(r.title, 'MG G50 2025');
+  assert.equal(r.type, 'MPV');
+  assert.equal(r.origin, 'Nhập khẩu');
+  assert.deepEqual(r.versions.map((v) => v.name), ['1.5 MT COM', '1.5T AT LUX']);
+  assert.deepEqual(r.versions[0].groups[0], ['Động cơ/hộp số', [['Hộp số', 'MT 6 cấp'], ['Cần số điện tử', true], ['Số túi khí', null]]]);
+  assert.equal(r.versions[1].groups[0][1][1][1], false);
+  // chỉ lấy link phiên bản thật (href), bỏ link đời cũ trong dữ liệu nhúng
+  assert.deepEqual(links(PB, 'phien-ban-xe'), ['mg-g50-2026-1-5-mt-com-1027']);
+});
+
+test('chia phiên bản V-Car cho các mẫu chung một dòng xe', () => {
+  const v = (name) => ({ name, groups: [] });
+  const page = { versions: [v('1.5 AT'), v('1.5 Luxury'), v('Sport 1.5 Luxury')] };
+  const r = assign(page, [{ slug: 'mazda2', name: 'Mazda2', versions: [{ name: '1.5L AT' }] }, { slug: 'mazda2-sport', name: 'Mazda2 Sport', versions: [{ name: '1.5L Luxury' }] }]);
+  assert.deepEqual(r.mazda2.map((x) => x.name), ['1.5 AT', '1.5 Luxury']);
+  assert.deepEqual(r['mazda2-sport'].map((x) => x.name), ['Sport 1.5 Luxury']);
+  // Đời cũ không khớp tên bản nào thì không nhận thông số đời mới
+  const cx5 = assign({ versions: [v('2.5 Deluxe'), v('2.5 HEV Premium')] }, [
+    { slug: 'mazda-cx-5', name: 'CX-5', versions: [{ name: '2.0L Deluxe' }] },
+    { slug: 'mazda-cx-5-the-he-moi', name: 'CX-5 thế hệ mới', versions: [{ name: '2.5 Deluxe' }, { name: '2.5 HEV Premium' }] }]);
+  assert.equal(cx5['mazda-cx-5'].length, 0);
+  assert.equal(cx5['mazda-cx-5-the-he-moi'].length, 2);
+});
+
+test('bảng thông số gộp phiên bản thành cột, thông số chính có động cơ và số chỗ', () => {
+  const slug = Object.keys(specs.models).find((s) => specs.models[s].versions.length > 1);
+  const t = ts.table(slug);
+  assert.equal(t.versions.length, specs.models[slug].versions.length);
+  for (const g of t.groups) for (const r of g.rows) assert.equal(r.values.length, t.versions.length);
+  const view = ctrl.specView(slug);
+  assert.ok(view.facts.some((f) => f.label === 'Số chỗ'));
+  assert.ok(view.groups.find((g) => g.name === 'Động cơ/hộp số')?.open);
+  assert.equal(ctrl.specView('khong-co'), null);
+});

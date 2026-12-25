@@ -5,6 +5,12 @@ import { oto } from '../lib/legacy';
 
 type LV = { label: string; value: string; note: string };
 type Card = { name: string; href: string; price: string; versions: number; brand?: string };
+type Cell = { text: string; kind: 'yes' | 'no' | 'none' | 'text' };
+type Specs = {
+  title: string; type: string | null; origin: string | null; url: string; date: string; sourceName: string;
+  versions: string[]; facts: { label: string; value: string }[];
+  groups: { name: string; open: boolean; rows: { label: string; cells: Cell[] }[] }[];
+};
 type Src = { name: string; url: string; host: string; date: string; kind: string; how: string };
 
 export const loader = ({ params }: Route.LoaderArgs) => {
@@ -16,6 +22,41 @@ const CardList = ({ items, id }: { items: Card[]; id: string }) => (
     {items.map((p) => <li className="peer" key={p.href}><span className="peer__name"><a href={p.href}>{p.name}</a><span className="t-small muted">{p.price}{p.versions > 1 ? ` · ${p.versions} phiên bản` : ''}</span></span></li>)}
   </ul>
 );
+
+// Bảng thông số: mỗi nhóm một khối gập (2 nhóm đầu mở sẵn), cột = phiên bản
+function SpecSection({ specs: s, name }: { specs: Specs | null; name: string }) {
+  if (!s) return (
+    <section className="xe-section" aria-labelledby="thong-so">
+      <h2 className="t-h2" id="thong-so">Thông số kỹ thuật</h2>
+      <p className="muted">Chưa có thông số kỹ thuật của {name} từ nguồn đã tra. Mục này sẽ tự thêm khi nguồn đăng.</p>
+    </section>
+  );
+  const many = s.versions.length > 1;
+  return (
+    <section className="xe-section" aria-labelledby="thong-so">
+      <h2 className="t-h2" id="thong-so">Thông số kỹ thuật</h2>
+      <p className="muted">
+        Theo <a href={s.url} rel="noopener" target="_blank">{s.sourceName}</a> ({s.title}{s.type ? `, ${s.type}` : ''}{s.origin ? `, ${s.origin.toLowerCase()}` : ''}), tra ngày {s.date}.
+        {' '}Tên phiên bản theo trang nguồn, có thể khác bảng giá ở trên.
+      </p>
+      {s.facts.length > 0 && <dl className="spec-facts">
+        {s.facts.map((f) => <div key={f.label}><dt>{f.label}</dt><dd>{f.value}</dd></div>)}
+      </dl>}
+      {s.groups.map((g) => (
+        <details className="spec-group" key={g.name} open={g.open}>
+          <summary>{g.name} <span className="t-small muted">{g.rows.length} mục</span></summary>
+          <div className="table-wrap"><table className={`table spec-table${many ? ' spec-table--multi' : ''}`}>
+            <caption className="visually-hidden">{g.name} của {name}</caption>
+            {many && <thead><tr><th scope="col">Thông số</th>{s.versions.map((v, i) => <th scope="col" key={i}>{v}</th>)}</tr></thead>}
+            <tbody>{g.rows.map((r) => (
+              <tr key={r.label}><th scope="row">{r.label}</th>{r.cells.map((c, i) => <td key={i} className={`spec-cell spec-cell--${c.kind}`}>{c.text}</td>)}</tr>
+            ))}</tbody>
+          </table></div>
+        </details>
+      ))}
+    </section>
+  );
+}
 
 export default function Oto({ loaderData: d }: Route.ComponentProps) {
   const sources = d.sources as Src[];
@@ -45,6 +86,8 @@ export default function Oto({ loaderData: d }: Route.ComponentProps) {
             </table></div>
             {d.note && <p className="t-small muted">{d.note}</p>}
           </section>
+
+          <SpecSection specs={d.specs as Specs | null} name={d.name} />
 
           {d.lanBanh.rows && <section className="xe-section" aria-labelledby="lan-banh">
             <h2 className="t-h2" id="lan-banh">Giá lăn bánh ước tính</h2>

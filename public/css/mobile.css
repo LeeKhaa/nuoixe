@@ -394,3 +394,7 @@ form.mp-filter.tk-card {
 }
 /* Tên mẫu ngắn (MG5, MG7): link phủ cả ô để đủ vùng chạm */
 .xe-page--oto .table tbody th a { display: block; min-width: var(--touch-min); }
+
+/* Thông số ô tô: cột nhãn hẹp lại để thấy bản đầu tiên */
+.spec-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: var(--space-3); }
+.spec-table th[scope="row"] { min-width: 140px; }

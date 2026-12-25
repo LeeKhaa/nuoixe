@@ -1725,3 +1725,21 @@ a.bn-thumb { text-decoration: none; }
 .xe-src { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-3); }
 .xe-src li { display: flex; flex-direction: column; gap: var(--space-1); }
 .tool-page > .xe-kind { margin-bottom: var(--space-5); }
+
+/* Thông số kỹ thuật ô tô (/o-to/<mã>) */
+.spec-facts { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: var(--space-3) var(--space-5); margin: var(--space-4) 0 var(--space-5); padding: var(--space-4); border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--surface); }
+.spec-facts div { display: flex; flex-direction: column; gap: var(--space-1); min-width: 0; }
+.spec-facts dt { font-size: 0.8125rem; color: var(--muted); }
+.spec-facts dd { margin: 0; font-weight: 600; color: var(--ink); overflow-wrap: anywhere; }
+.spec-group { border-top: 1px solid var(--line); }
+.spec-group:last-child { border-bottom: 1px solid var(--line); }
+.spec-group > summary { cursor: pointer; display: flex; align-items: center; gap: var(--space-2); min-height: var(--touch-min); padding: var(--space-2) 0; font-weight: 600; color: var(--ink); list-style: none; }
+.spec-group > summary::-webkit-details-marker { display: none; }
+.spec-group > summary::before { content: "▸"; color: var(--muted); width: 1em; }
+.spec-group[open] > summary::before { content: "▾"; }
+.spec-group > .table-wrap { margin-bottom: var(--space-4); }
+.spec-table th[scope="row"] { font-weight: 400; color: var(--muted); min-width: 180px; }
+.spec-table--multi thead th { white-space: nowrap; }
+.spec-table--multi td { min-width: 120px; }
+.spec-cell--yes { color: var(--success); font-weight: 600; }
+.spec-cell--no, .spec-cell--none { color: var(--muted); }
