@@ -56,6 +56,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 | 2026-12-24 | cua-chui | cửa chui |
 | 2026-12-24 | quy-dinh-giao-thong-moi-tu-1-1-2027 | quy định giao thông mới từ 1/1/2027 |
 | 2026-12-24 | mu-bao-hiem-dat-chuan | mũ bảo hiểm đạt chuẩn |
+| 2026-12-25 | honda-icon-e-gia-bao-nhieu | Honda ICON e giá bao nhiêu |
 
 ## Title/meta đã sửa (để đo lại sau ≥ 14 ngày)
 
@@ -81,6 +82,16 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 - **Việc dở**: …
 - **Việc cần quyết định**: …
 -->
+
+### 2026-12-25
+- **GSC** (gói trial không đọc được kỳ trước nên không so sánh): ngày đủ số mới nhất vẫn là 20/12 (515 hiển thị, 4 nhấp); 21/12 có 19, 22/12 có 3 hiển thị, chưa đủ số. Tổng 08–22/12: 29 nhấp / 3.888 hiển thị, không đổi so với hôm qua. Cặp query×trang nhiều hiển thị nhất: "cẩm nang xe" (37), "cửa chui" (/cau-376, 24), "trả góp xe máy" (23), đều 0 nhấp. Không cặp nào ≥ 50 hiển thị nên không sửa title/meta. Dữ liệu chưa đủ để kết luận.
+- **Kế hoạch** (Giao bot: không có việc chờ): (1) sáng, **thời sự**, xe-dien: "Honda ICON e giá bao nhiêu" (ưu tiên #9; Dân trí 23–24/12: Honda sắp ra xe máy điện mới 9–10/1/2027) — nhu cầu 4 / thời sự 5 / thắng 4 / đa dạng 1 / không trùng 5 = 19/25. (2) trưa, sua-chua-bao-duong: "lốp xe máy bao lâu thay" (ưu tiên #5) — 4 / 2 / 4 / 1 / 5 = 16/25. (3) chiều, o-to: "giá xe ô tô rẻ nhất 2026" (ưu tiên #14; VnExpress 22/12 về mẫu ô tô rẻ nhất Việt Nam) — 4 / 4 / 2 / 3 / 5 = 18/25.
+- **Sáng (8:13)**: đăng honda-icon-e-gia-bao-nhieu (từ khóa "Honda ICON e giá bao nhiêu", phụ "honda icon e giá mua pin", "giá bao gồm pin"; https://camnangxeviet.com/blog/honda-icon-e-gia-bao-nhieu, PR #__PR__), cụm Chọn xe. 20 số mới `icon-*`, tra 25/12/2026 (Honda Việt Nam, 24h 03/12/2026, Thể Thao 247 02/12/2026, Tuổi Trẻ 27/02/2026).
+  - Title, 3 phương án: "…? Hỏi rõ chuyện pin kẻo hớ" (chọn: cụm tìm kiếm ở đầu, đúng chỗ người mua hay hớ, không lộ số); "…? Khoản dễ quên khi hỏi mua"; "…? Đọc trước khi đặt cọc".
+  - Kiểm trùng: thue-pin-vinfast-bao-nhieu-tien là hãng khác, chỉ dẫn link; tuổi được đi dẫn sang xe-may-dien-bao-nhieu-tuoi-duoc-di.
+  - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: mốc 3 năm giữa mua và thuê pin đặt cạnh bảo hành 2 năm, pin mua lẻ đắt hơn mua kèm hơn 3 triệu, thuê pin + điện đắt hơn tiền xăng Vision khi đi 15–30 km/ngày, mua ngay hay chờ; (3) số có nguồn, phần tự tính ghi rõ giả định; (4) VAT 8% hết 31/12/2026, chưa thấy gia hạn; mẫu mới ghi rõ Honda chưa xác nhận; (4b) 3 nhóm khác nhau; (4c) giá đối chiếu thông báo của hãng; (5) không trùng; (6) link /xe-dien-hay-xe-xang, /gia-lan-banh, /chon-xe-may, 2 trang xe, 2 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: mở seo-research; các skill còn lại rà theo tiêu chí trong dang-bai.md, không chạy gói.
+  - Ảnh: __ANH__
+- **Việc dở**: sau 01/01/2027 sửa giá ICON e theo mức VAT mới, sau 10/01/2027 thêm mẫu xe máy điện mới của Honda (bài honda-icon-e-gia-bao-nhieu, mục "Mua ngay hay chờ").
 
 ### 2026-12-24
 - **GSC** (gói trial không đọc được kỳ trước nên không so sánh): ngày đủ số mới nhất vẫn là 20/12 (515 hiển thị, 4 nhấp); 21/12 mới có 19, 22/12 có 3 hiển thị, chưa đủ số. Tổng 08–22/12: 29 nhấp / 3.888 hiển thị. Không cặp query×trang nào ≥ 50 hiển thị nên không sửa title/meta. "cửa chui" (/thi-bang-lai-xe-may/cau-376): 24 hiển thị, vị trí 19, 0 nhấp. Dữ liệu chưa đủ để kết luận.
