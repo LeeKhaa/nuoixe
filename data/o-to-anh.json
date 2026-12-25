@@ -1,1 +1,3862 @@
-{"updated":"2026-12-25","models":{}}
+{
+ "updated": "2026-12-25",
+ "models": {
+  "audi-a5-s-line": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/audi-a5-2026-tieu-chuan-1077",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/audi-a5-s-line/anh-minh-hoa-0f72d5f4.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "audi-a6-s-line": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/audi-a6-2026-s-line-2-0-tfsi-1165",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/audi-a6-s-line/anh-minh-hoa-22f857fa.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "audi-a8-l": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/audi-a8l-2026-55-tfsi-quattro-plus-590",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/audi-a8-l/anh-minh-hoa-56e8cb20.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "audi-q2": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/audi-q2-2026-35-tfsi-s-line-39",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/audi-q2/anh-minh-hoa-9dcf4077.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "audi-q3": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/audi-q3-2026-tfsi-advanced-1281",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/audi-q3/anh-minh-hoa-6dc23d97.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "audi-q3-sportback": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/audi-q3-2026-tfsi-advanced-1281",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/audi-q3-sportback/anh-minh-hoa-6dc23d97.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "audi-q5": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/audi-q5-2026-tfsi-quattro-s-line-1284",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/audi-q5/anh-minh-hoa-7439e9b8.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "audi-q5-sportback": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/audi-q5-2026-tfsi-quattro-s-line-1284",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/audi-q5-sportback/anh-minh-hoa-7439e9b8.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "audi-q6-e-tron": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/audi-q6-e-tron-2026-performance-1068",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/audi-q6-e-tron/anh-minh-hoa-52526b67.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "audi-q7": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/audi-q7-2026-45-tfsi-quattro-basic-912",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/audi-q7/anh-minh-hoa-deab1179.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "audi-q8-s-line": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/audi-q8-2026-55-tfsi-quattro-s-line-866",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/audi-q8-s-line/anh-minh-hoa-23e7e759.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "audi-s6-e-tron": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/audi-s6-2026-sportback-e-tron-1250",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/audi-s6-e-tron/anh-minh-hoa-7baba75b.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "bmw-3-series": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/bmw-series-3-2026-320i-sport-line-44",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/bmw-3-series/anh-minh-hoa-932b7860.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "bmw-4-series-convertible": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/bmw-series-4-2026-convertible-2021-442",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/bmw-4-series-convertible/anh-minh-hoa-3df810c1.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "bmw-5-series": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/bmw-series-5-2026-520i-1059",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/bmw-5-series/anh-minh-hoa-539b4484.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "bmw-7-series": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/bmw-series-7-2026-735li-m-sport-665",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/bmw-7-series/anh-minh-hoa-3e532e20.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "bmw-i4": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/bmw-i4-2026-i4-edrive40-708",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/bmw-i4/anh-minh-hoa-4b11b03c.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "bmw-i7": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/bmw-i7-2026-xdrive60-pure-excellence-662",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/bmw-i7/anh-minh-hoa-5e505632.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "bmw-ix3": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/bmw-ix3-2026-m-sport-56",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/bmw-ix3/anh-minh-hoa-e0ec8091.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "bmw-x1": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/bmw-x1-2026-sdrive20i-1302",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/bmw-x1/anh-minh-hoa-6f61478f.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "bmw-x3": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/bmw-x3-2026-20-xdrive-1057",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/bmw-x3/anh-minh-hoa-d608f843.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "bmw-x4": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/bmw-x4-2026-xdrive20i-m-sport-504",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/bmw-x4/anh-minh-hoa-062ce5e3.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "bmw-x5": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/bmw-x5-2026-xdrive40i-xline-774",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/bmw-x5/anh-minh-hoa-7bfca239.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "bmw-x6": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/bmw-x6-2026-xdrive40i-m-sport-61",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/bmw-x6/anh-minh-hoa-431d4ebb.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "bmw-x7": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/bmw-x7-2026-xdrive40i-m-sport-663",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/bmw-x7/anh-minh-hoa-5127be26.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "bmw-z4-roadster": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/bmw-z4-roadster-2026-sdrive30i-m-sport-64",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/bmw-z4-roadster/anh-minh-hoa-e2dc0433.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "ford-everest": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/ford-everest-2026-active-2-0-at-4x2-1234",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/ford-everest/anh-minh-hoa-b3d6ecf5.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "ford-mustang-mach-e": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/ford-mustang-mach-e-2026-premium-awd-1094",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/ford-mustang-mach-e/anh-minh-hoa-862bfba5.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "ford-ranger": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/ford-ranger-2026-xl-2-0-4x4-mt-1289",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/ford-ranger/anh-minh-hoa-c796fbf7.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "ford-ranger-raptor": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/ford-ranger-raptor-2026-3-0-4wd-at-1241",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/ford-ranger-raptor/anh-minh-hoa-8ccd6c24.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "ford-territory": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/ford-territory-2026-trend-1325",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/ford-territory/anh-minh-hoa-c65a1a06.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "geely-coolray": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/geely-coolray-2026-executive-1261",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/geely-coolray/anh-minh-hoa-375629cb.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "geely-ex2": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/geely-ex2-2026-pro-1204",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/geely-ex2/anh-minh-hoa-f562a950.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "geely-ex5": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/geely-ex5-2026-pro-1073",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/geely-ex5/anh-minh-hoa-38583d27.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "geely-ex5-em-i": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/geely-ex5-em-i-2026-pro-1209",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/geely-ex5-em-i/anh-minh-hoa-81678227.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "geely-monjaro": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/geely-monjaro-2026-hev-1072",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/geely-monjaro/anh-minh-hoa-a1eb9b62.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "geely-okavango": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/geely-okavango-2026-executive-1264",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/geely-okavango/anh-minh-hoa-712c226d.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "honda-br-v": {
+   "src": {
+    "name": "Honda Việt Nam",
+    "url": "https://www.honda.com.vn/o-to/chi-tiet/18",
+    "accessed": "2026-12-25"
+   },
+   "version": "G",
+   "colors": [
+    {
+     "name": "Trắng ngà",
+     "hex": "#dbdbdb",
+     "img": "/img/o-to/honda-br-v/trang-nga-2dc532a8.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/honda-br-v/trang-nga-2dc532a8-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Xám",
+     "hex": "#3c4145",
+     "img": "/img/o-to/honda-br-v/xam-0af4db21.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/honda-br-v/xam-0af4db21-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Đen ánh",
+     "hex": "#272727",
+     "img": "/img/o-to/honda-br-v/den-anh-70f15395.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/honda-br-v/den-anh-70f15395-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Trắng bạc",
+     "hex": "#b2c4ca",
+     "img": "/img/o-to/honda-br-v/trang-bac-1233c4cf.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/honda-br-v/trang-bac-1233c4cf-360.webp",
+     "frames": 24,
+     "cols": 6
+    }
+   ]
+  },
+  "honda-city": {
+   "src": {
+    "name": "Honda Việt Nam",
+    "url": "https://www.honda.com.vn/o-to/chi-tiet/2",
+    "accessed": "2026-12-25"
+   },
+   "version": "RS",
+   "colors": [
+    {
+     "name": "Đen",
+     "hex": "#020202",
+     "img": "/img/o-to/honda-city/den-784d02fd.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/honda-city/den-784d02fd-360.webp",
+     "frames": 8,
+     "cols": 6
+    },
+    {
+     "name": "Xám",
+     "hex": "#3a3f46",
+     "img": "/img/o-to/honda-city/xam-003b5d02.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/honda-city/xam-003b5d02-360.webp",
+     "frames": 8,
+     "cols": 6
+    },
+    {
+     "name": "Xanh",
+     "hex": "#0e1f34",
+     "img": "/img/o-to/honda-city/xanh-a89b51b0.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/honda-city/xanh-a89b51b0-360.webp",
+     "frames": 8,
+     "cols": 6
+    },
+    {
+     "name": "Trắng",
+     "hex": "#d7dbdc",
+     "img": "/img/o-to/honda-city/trang-385a3287.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/honda-city/trang-385a3287-360.webp",
+     "frames": 8,
+     "cols": 6
+    },
+    {
+     "name": "Đỏ",
+     "hex": "#770206",
+     "img": "/img/o-to/honda-city/do-e45ec644.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/honda-city/do-e45ec644-360.webp",
+     "frames": 8,
+     "cols": 6
+    },
+    {
+     "name": "Trắng ngọc",
+     "hex": "#b2b2ae",
+     "img": "/img/o-to/honda-city/trang-ngoc-59f42dc7.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/honda-city/trang-ngoc-59f42dc7-360.webp",
+     "frames": 8,
+     "cols": 6
+    }
+   ]
+  },
+  "honda-civic": {
+   "src": {
+    "name": "Honda Việt Nam",
+    "url": "https://www.honda.com.vn/o-to/chi-tiet/19",
+    "accessed": "2026-12-25"
+   },
+   "version": "e:HEV RS",
+   "colors": [
+    {
+     "name": "Đỏ",
+     "hex": "#521318",
+     "img": "/img/o-to/honda-civic/do-e076f34b.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/honda-civic/do-e076f34b-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Trắng ngọc",
+     "hex": "#eef1f2",
+     "img": "/img/o-to/honda-civic/trang-ngoc-be10909c.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/honda-civic/trang-ngoc-be10909c-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Xanh",
+     "hex": "#122541",
+     "img": "/img/o-to/honda-civic/xanh-9d4a604c.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/honda-civic/xanh-9d4a604c-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Xám",
+     "hex": "#8d979f",
+     "img": "/img/o-to/honda-civic/xam-7c6dd75a.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/honda-civic/xam-7c6dd75a-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Đen",
+     "hex": "#060707",
+     "img": "/img/o-to/honda-civic/den-bdc13d64.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/honda-civic/den-bdc13d64-360.webp",
+     "frames": 24,
+     "cols": 6
+    }
+   ]
+  },
+  "honda-civic-type-r": {
+   "src": {
+    "name": "Honda Việt Nam",
+    "url": "https://www.honda.com.vn/o-to/chi-tiet/20",
+    "accessed": "2026-12-25"
+   },
+   "version": "CIVIC TYPE R",
+   "colors": [
+    {
+     "name": "Đen",
+     "hex": "#0b0b0b",
+     "img": "/img/o-to/honda-civic-type-r/den-90289a39.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/honda-civic-type-r/den-90289a39-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Đỏ",
+     "hex": "#cb180c",
+     "img": "/img/o-to/honda-civic-type-r/do-59a2bfaa.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/honda-civic-type-r/do-59a2bfaa-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Xanh",
+     "hex": "#0b8ed4",
+     "img": "/img/o-to/honda-civic-type-r/xanh-41573785.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/honda-civic-type-r/xanh-41573785-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Ghi",
+     "hex": "#6c8298",
+     "img": "/img/o-to/honda-civic-type-r/ghi-66b6bdaf.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/honda-civic-type-r/ghi-66b6bdaf-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Trắng",
+     "hex": "#d7dbdc",
+     "img": "/img/o-to/honda-civic-type-r/trang-714ae877.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/honda-civic-type-r/trang-714ae877-360.webp",
+     "frames": 24,
+     "cols": 6
+    }
+   ]
+  },
+  "honda-cr-v": {
+   "src": {
+    "name": "Honda Việt Nam",
+    "url": "https://www.honda.com.vn/o-to/chi-tiet/17",
+    "accessed": "2026-12-25"
+   },
+   "version": "e:HEV RS",
+   "colors": [
+    {
+     "name": "Trắng ngà",
+     "hex": "#bebdbc",
+     "img": "/img/o-to/honda-cr-v/trang-nga-25901c77.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/honda-cr-v/trang-nga-25901c77-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Xám",
+     "hex": "#333940",
+     "img": "/img/o-to/honda-cr-v/xam-9e53c7c9.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/honda-cr-v/xam-9e53c7c9-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Đen",
+     "hex": "#000000",
+     "img": "/img/o-to/honda-cr-v/den-3c96999a.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/honda-cr-v/den-3c96999a-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Xanh",
+     "hex": "#161e2e",
+     "img": "/img/o-to/honda-cr-v/xanh-c583f74f.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/honda-cr-v/xanh-c583f74f-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Đỏ",
+     "hex": "#570306",
+     "img": "/img/o-to/honda-cr-v/do-2d146715.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/honda-cr-v/do-2d146715-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Trắng ngọc",
+     "hex": "#b2b2ae",
+     "img": "/img/o-to/honda-cr-v/trang-ngoc-95e4ee77.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/honda-cr-v/trang-ngoc-95e4ee77-360.webp",
+     "frames": 24,
+     "cols": 6
+    }
+   ]
+  },
+  "honda-hr-v": {
+   "src": {
+    "name": "Honda Việt Nam",
+    "url": "https://www.honda.com.vn/o-to/chi-tiet/21",
+    "accessed": "2026-12-25"
+   },
+   "version": "G",
+   "colors": [
+    {
+     "name": "Xám Phong Cách",
+     "hex": "#30373f",
+     "img": "/img/o-to/honda-hr-v/xam-phong-cach-fcecbb46.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/honda-hr-v/xam-phong-cach-fcecbb46-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Đen Ánh Độc Tôn",
+     "hex": "#272727",
+     "img": "/img/o-to/honda-hr-v/den-anh-doc-ton-11dd0e92.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/honda-hr-v/den-anh-doc-ton-11dd0e92-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Trắng Ngọc Quý Phái",
+     "hex": "#d7dbdc",
+     "img": "/img/o-to/honda-hr-v/trang-ngoc-quy-phai-d35139be.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/honda-hr-v/trang-ngoc-quy-phai-d35139be-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Đỏ Cá Tính",
+     "hex": "#67060c",
+     "img": "/img/o-to/honda-hr-v/do-ca-tinh-ed017fda.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/honda-hr-v/do-ca-tinh-ed017fda-360.webp",
+     "frames": 24,
+     "cols": 6
+    }
+   ]
+  },
+  "hyundai-accent": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/hyundai-accent-2026-1-5-mt-874",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/hyundai-accent/anh-minh-hoa-4bd73a2d.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "hyundai-creta": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/hyundai-creta-2026-1-5-tieu-chuan-1056",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/hyundai-creta/anh-minh-hoa-2ea2c730.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "hyundai-custin": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/hyundai-custin-2026-1-5-tieu-chuan-727",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/hyundai-custin/anh-minh-hoa-3181edec.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "hyundai-elantra": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/hyundai-elantra-2026-1-6-at-tieu-chuan-556",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/hyundai-elantra/anh-minh-hoa-fa8d2834.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "hyundai-grand-i10-hatchback": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/hyundai-i10-2026-1-2-mt-tieu-chuan-77",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/hyundai-grand-i10-hatchback/anh-minh-hoa-b71144d4.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "hyundai-grand-i10-sedan": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/hyundai-i10-2026-1-2-mt-tieu-chuan-77",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/hyundai-grand-i10-sedan/anh-minh-hoa-b71144d4.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "hyundai-ioniq-5": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/hyundai-ioniq-5-2026-exclusive-706",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/hyundai-ioniq-5/anh-minh-hoa-e548628f.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "hyundai-palisade": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/hyundai-palisade-2026-prestige-hybrid-8-cho-1328",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/hyundai-palisade/anh-minh-hoa-e12f10cb.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "hyundai-santa-fe": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/hyundai-santa-fe-2026-exclusive-1161",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/hyundai-santa-fe/anh-minh-hoa-ff316387.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "hyundai-stargazer-x": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/hyundai-stargazer-2026-tieu-chuan-1344",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/hyundai-stargazer-x/anh-minh-hoa-45b7ef57.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "hyundai-tucson": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/hyundai-tucson-2026-2-0-xang-tieu-chuan-1360",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/hyundai-tucson/anh-minh-hoa-e07a69c2.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "hyundai-venue": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/hyundai-venue-2026-tieu-chuan-792",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/hyundai-venue/anh-minh-hoa-9ae24046.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "isuzu-d-max": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/isuzu-d-max-2026-prestige-4x2-mt-980",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/isuzu-d-max/anh-minh-hoa-ee758646.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "isuzu-mu-x": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/isuzu-mu-x-2026-b7-4x2-mt-1147",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/isuzu-mu-x/anh-minh-hoa-9ec50fd1.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "kia-carens": {
+   "src": {
+    "name": "Kia Việt Nam",
+    "url": "https://kiavietnam.com.vn/chi-tiet-san-pham/carens",
+    "accessed": "2026-12-25"
+   },
+   "version": "",
+   "colors": [
+    {
+     "name": "Đỏ tươi",
+     "hex": "#590e0e",
+     "img": "/img/o-to/kia-carens/do-tuoi-0eb3b012.webp",
+     "w": 640,
+     "h": 320,
+     "spin": "/img/o-to/kia-carens/do-tuoi-0eb3b012-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Đỏ Sẫm",
+     "hex": "#400909",
+     "img": "/img/o-to/kia-carens/do-sam-1aa37764.webp",
+     "w": 640,
+     "h": 320,
+     "spin": "/img/o-to/kia-carens/do-sam-1aa37764-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Vàng cát",
+     "hex": "#d3c4a7",
+     "img": "/img/o-to/kia-carens/vang-cat-6e3bdea6.webp",
+     "w": 640,
+     "h": 320,
+     "spin": "/img/o-to/kia-carens/vang-cat-6e3bdea6-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Trắng",
+     "hex": "#ffffff",
+     "img": "/img/o-to/kia-carens/trang-ee45e758.webp",
+     "w": 640,
+     "h": 320,
+     "spin": "/img/o-to/kia-carens/trang-ee45e758-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Xám",
+     "hex": "#2c2d2d",
+     "img": "/img/o-to/kia-carens/xam-60d867aa.webp",
+     "w": 640,
+     "h": 320,
+     "spin": "/img/o-to/kia-carens/xam-60d867aa-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Xanh Đậm",
+     "hex": "#162034",
+     "img": "/img/o-to/kia-carens/xanh-dam-cfc3881b.webp",
+     "w": 640,
+     "h": 320,
+     "spin": "/img/o-to/kia-carens/xanh-dam-cfc3881b-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Xanh",
+     "hex": "#1a3f63",
+     "img": "/img/o-to/kia-carens/xanh-174aa256.webp",
+     "w": 640,
+     "h": 320,
+     "spin": "/img/o-to/kia-carens/xanh-174aa256-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Đen",
+     "hex": "#000000",
+     "img": "/img/o-to/kia-carens/den-f77ecc94.webp",
+     "w": 640,
+     "h": 320,
+     "spin": "/img/o-to/kia-carens/den-f77ecc94-360.webp",
+     "frames": 24,
+     "cols": 6
+    }
+   ]
+  },
+  "kia-carens-clavis": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/kia-carens-clavis-2026-1-5g-deluxe-1371",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/kia-carens-clavis/anh-minh-hoa-79fc01df.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "kia-k3": {
+   "src": {
+    "name": "Kia Việt Nam",
+    "url": "https://kiavietnam.com.vn/chi-tiet-san-pham/the-new-k3",
+    "accessed": "2026-12-25"
+   },
+   "version": "",
+   "colors": [
+    {
+     "name": "Xanh nước biển",
+     "hex": "#01365f",
+     "img": "/img/o-to/kia-k3/xanh-nuoc-bien-0eeeff35.webp",
+     "w": 640,
+     "h": 292,
+     "spin": "/img/o-to/kia-k3/xanh-nuoc-bien-0eeeff35-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Trắng ngọc trai",
+     "hex": "#f7f7f7",
+     "img": "/img/o-to/kia-k3/trang-ngoc-trai-a00756fb.webp",
+     "w": 640,
+     "h": 292,
+     "spin": "/img/o-to/kia-k3/trang-ngoc-trai-a00756fb-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Đen",
+     "hex": "#000000",
+     "img": "/img/o-to/kia-k3/den-bfcdb124.webp",
+     "w": 640,
+     "h": 292,
+     "spin": "/img/o-to/kia-k3/den-bfcdb124-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Xanh sẫm",
+     "hex": "#0e1a70",
+     "img": "/img/o-to/kia-k3/xanh-sam-19df309a.webp",
+     "w": 640,
+     "h": 292,
+     "spin": "/img/o-to/kia-k3/xanh-sam-19df309a-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Xám",
+     "hex": "#3d3d45",
+     "img": "/img/o-to/kia-k3/xam-b8c29cde.webp",
+     "w": 640,
+     "h": 292,
+     "spin": "/img/o-to/kia-k3/xam-b8c29cde-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Bạc",
+     "hex": "#5e5d60",
+     "img": "/img/o-to/kia-k3/bac-a1dc0790.webp",
+     "w": 640,
+     "h": 292,
+     "spin": "/img/o-to/kia-k3/bac-a1dc0790-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Đỏ",
+     "hex": "#9a2423",
+     "img": "/img/o-to/kia-k3/do-4c93098c.webp",
+     "w": 640,
+     "h": 292,
+     "spin": "/img/o-to/kia-k3/do-4c93098c-360.webp",
+     "frames": 24,
+     "cols": 6
+    }
+   ]
+  },
+  "kia-k5": {
+   "src": {
+    "name": "Kia Việt Nam",
+    "url": "https://kiavietnam.com.vn/chi-tiet-san-pham/kia-k5",
+    "accessed": "2026-12-25"
+   },
+   "version": "",
+   "colors": [
+    {
+     "name": "Xanh",
+     "hex": "#0000ff",
+     "img": "/img/o-to/kia-k5/xanh-e62b0596.webp",
+     "w": 640,
+     "h": 361,
+     "spin": "/img/o-to/kia-k5/xanh-e62b0596-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Đỏ",
+     "hex": "#ff0000",
+     "img": "/img/o-to/kia-k5/do-71b9d49c.webp",
+     "w": 640,
+     "h": 361,
+     "spin": "/img/o-to/kia-k5/do-71b9d49c-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Đen",
+     "hex": "#000000",
+     "img": "/img/o-to/kia-k5/den-294f2fa6.webp",
+     "w": 640,
+     "h": 361,
+     "spin": "/img/o-to/kia-k5/den-294f2fa6-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Bạc",
+     "hex": "#979697",
+     "img": "/img/o-to/kia-k5/bac-48b76ddf.webp",
+     "w": 640,
+     "h": 361,
+     "spin": "/img/o-to/kia-k5/bac-48b76ddf-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Xanh",
+     "hex": "#1b2054",
+     "img": "/img/o-to/kia-k5/xanh-da276c23.webp",
+     "w": 640,
+     "h": 361,
+     "spin": "/img/o-to/kia-k5/xanh-da276c23-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Trắng",
+     "hex": "#ffffff",
+     "img": "/img/o-to/kia-k5/trang-e0e4f106.webp",
+     "w": 640,
+     "h": 361,
+     "spin": "/img/o-to/kia-k5/trang-e0e4f106-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Xám",
+     "hex": "#303233",
+     "img": "/img/o-to/kia-k5/xam-d069e0fe.webp",
+     "w": 640,
+     "h": 361,
+     "spin": "/img/o-to/kia-k5/xam-d069e0fe-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Xanh",
+     "hex": "#032d50",
+     "img": "/img/o-to/kia-k5/xanh-6d4d061a.webp",
+     "w": 640,
+     "h": 361,
+     "spin": "/img/o-to/kia-k5/xanh-6d4d061a-360.webp",
+     "frames": 24,
+     "cols": 6
+    }
+   ]
+  },
+  "kia-morning": {
+   "src": {
+    "name": "Kia Việt Nam",
+    "url": "https://kiavietnam.com.vn/chi-tiet-san-pham/morning",
+    "accessed": "2026-12-25"
+   },
+   "version": "",
+   "colors": [
+    {
+     "name": "Xanh",
+     "hex": "#2b3c7f",
+     "img": "/img/o-to/kia-morning/xanh-41c65c36.webp",
+     "w": 640,
+     "h": 360
+    },
+    {
+     "name": "Trắng",
+     "hex": "#ffffff",
+     "img": "/img/o-to/kia-morning/trang-daf6a084.webp",
+     "w": 640,
+     "h": 360
+    },
+    {
+     "name": "Vàng mật ong",
+     "hex": "#a67e0f",
+     "img": "/img/o-to/kia-morning/vang-mat-ong-89b5b0cc.webp",
+     "w": 640,
+     "h": 360
+    },
+    {
+     "name": "Đỏ",
+     "hex": "#8d1018",
+     "img": "/img/o-to/kia-morning/do-ea584bd1.webp",
+     "w": 640,
+     "h": 360
+    },
+    {
+     "name": "Bạc",
+     "hex": "#707076",
+     "img": "/img/o-to/kia-morning/bac-bc9d7b61.webp",
+     "w": 640,
+     "h": 360
+    }
+   ]
+  },
+  "kia-new-carnival": {
+   "src": {
+    "name": "Kia Việt Nam",
+    "url": "https://kiavietnam.com.vn/chi-tiet-san-pham/new-carnival",
+    "accessed": "2026-12-25"
+   },
+   "version": "",
+   "colors": [
+    {
+     "name": "Xanh xám",
+     "hex": "#394554",
+     "img": "/img/o-to/kia-new-carnival/xanh-xam-acc142e0.webp",
+     "w": 640,
+     "h": 284,
+     "spin": "/img/o-to/kia-new-carnival/xanh-xam-acc142e0-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Xám",
+     "hex": "#3e3e3e",
+     "img": "/img/o-to/kia-new-carnival/xam-398d38c7.webp",
+     "w": 640,
+     "h": 284,
+     "spin": "/img/o-to/kia-new-carnival/xam-398d38c7-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Trắng",
+     "hex": "#ffffff",
+     "img": "/img/o-to/kia-new-carnival/trang-a2357e83.webp",
+     "w": 640,
+     "h": 284,
+     "spin": "/img/o-to/kia-new-carnival/trang-a2357e83-360.webp",
+     "frames": 24,
+     "cols": 6
+    }
+   ]
+  },
+  "kia-new-morning": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/kia-morning-2026-mt-630",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/kia-new-morning/anh-minh-hoa-5bd6dbb8.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "kia-new-seltos": {
+   "src": {
+    "name": "Kia Việt Nam",
+    "url": "https://kiavietnam.com.vn/chi-tiet-san-pham/new-seltos",
+    "accessed": "2026-12-25"
+   },
+   "version": "",
+   "colors": [
+    {
+     "name": "Xanh rêu",
+     "hex": "#616e48",
+     "img": "/img/o-to/kia-new-seltos/xanh-reu-76048aca.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/kia-new-seltos/xanh-reu-76048aca-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Cam",
+     "hex": "#b74701",
+     "img": "/img/o-to/kia-new-seltos/cam-d444fb88.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/kia-new-seltos/cam-d444fb88-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Đen",
+     "hex": "#000000",
+     "img": "/img/o-to/kia-new-seltos/den-b9e8be23.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/kia-new-seltos/den-b9e8be23-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Đỏ",
+     "hex": "#5f0102",
+     "img": "/img/o-to/kia-new-seltos/do-74ad63c9.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/kia-new-seltos/do-74ad63c9-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Trắng",
+     "hex": "#ffffff",
+     "img": "/img/o-to/kia-new-seltos/trang-ca180845.webp",
+     "w": 640,
+     "h": 426,
+     "spin": "/img/o-to/kia-new-seltos/trang-ca180845-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Vàng",
+     "hex": "#b1851b",
+     "img": "/img/o-to/kia-new-seltos/vang-9f381a24.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/kia-new-seltos/vang-9f381a24-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Xám",
+     "hex": "#929292",
+     "img": "/img/o-to/kia-new-seltos/xam-0e08bc3b.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/kia-new-seltos/xam-0e08bc3b-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Xanh",
+     "hex": "#113249",
+     "img": "/img/o-to/kia-new-seltos/xanh-db0d6eab.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/kia-new-seltos/xanh-db0d6eab-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Cam đen",
+     "hex": "#b74701",
+     "img": "/img/o-to/kia-new-seltos/cam-den-44474ba4.webp",
+     "w": 640,
+     "h": 427
+    },
+    {
+     "name": "Đỏ đen",
+     "hex": "#5f0102",
+     "img": "/img/o-to/kia-new-seltos/do-den-245b90c2.webp",
+     "w": 640,
+     "h": 427
+    },
+    {
+     "name": "Trắng đen",
+     "hex": "#ffffff",
+     "img": "/img/o-to/kia-new-seltos/trang-den-0e6060f6.webp",
+     "w": 640,
+     "h": 427
+    },
+    {
+     "name": "Vàng đen",
+     "hex": "#b1851b",
+     "img": "/img/o-to/kia-new-seltos/vang-den-2aef84b5.webp",
+     "w": 640,
+     "h": 426
+    }
+   ]
+  },
+  "kia-new-sonet": {
+   "src": {
+    "name": "Kia Việt Nam",
+    "url": "https://kiavietnam.com.vn/chi-tiet-san-pham/new-sonet",
+    "accessed": "2026-12-25"
+   },
+   "version": "",
+   "colors": [
+    {
+     "name": "Đỏ",
+     "hex": "#870e12",
+     "img": "/img/o-to/kia-new-sonet/do-8dd7a1c0.webp",
+     "w": 640,
+     "h": 360
+    },
+    {
+     "name": "Trắng",
+     "hex": "#ffffff",
+     "img": "/img/o-to/kia-new-sonet/trang-4f75e979.webp",
+     "w": 640,
+     "h": 360
+    }
+   ]
+  },
+  "kia-new-sorento": {
+   "src": {
+    "name": "Kia Việt Nam",
+    "url": "https://kiavietnam.com.vn/chi-tiet-san-pham/new-sorento",
+    "accessed": "2026-12-25"
+   },
+   "version": "",
+   "colors": [
+    {
+     "name": "Xanh đô thị",
+     "hex": "#313c37",
+     "img": "/img/o-to/kia-new-sorento/xanh-do-thi-2b1f3b7a.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/kia-new-sorento/xanh-do-thi-2b1f3b7a-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Trắng",
+     "hex": "#e8e8e8",
+     "img": "/img/o-to/kia-new-sorento/trang-c2a58ee3.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/kia-new-sorento/trang-c2a58ee3-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Xám Kim Loại",
+     "hex": "#4b4b4b",
+     "img": "/img/o-to/kia-new-sorento/xam-kim-loai-25a6921b.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/kia-new-sorento/xam-kim-loai-25a6921b-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Xanh Dương",
+     "hex": "#1c405d",
+     "img": "/img/o-to/kia-new-sorento/xanh-duong-3e872c3d.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/kia-new-sorento/xanh-duong-3e872c3d-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Đen",
+     "hex": "#0a0a0a",
+     "img": "/img/o-to/kia-new-sorento/den-133bf35a.webp",
+     "w": 640,
+     "h": 427,
+     "spin": "/img/o-to/kia-new-sorento/den-133bf35a-360.webp",
+     "frames": 24,
+     "cols": 6
+    }
+   ]
+  },
+  "kia-new-sportage": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/kia-sportage-2026-2-0g-deluxe-1287",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/kia-new-sportage/anh-minh-hoa-55b29972.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "kia-soluto": {
+   "src": {
+    "name": "Kia Việt Nam",
+    "url": "https://kiavietnam.com.vn/chi-tiet-san-pham/soluto",
+    "accessed": "2026-12-25"
+   },
+   "version": "",
+   "colors": [
+    {
+     "name": "Xanh",
+     "hex": "#1919b5",
+     "img": "/img/o-to/kia-soluto/xanh-60717148.webp",
+     "w": 640,
+     "h": 361
+    },
+    {
+     "name": "Đen",
+     "hex": "#000000",
+     "img": "/img/o-to/kia-soluto/den-3440dc6f.webp",
+     "w": 640,
+     "h": 361
+    },
+    {
+     "name": "Đỏ",
+     "hex": "#7a010c",
+     "img": "/img/o-to/kia-soluto/do-aa186adb.webp",
+     "w": 640,
+     "h": 361
+    },
+    {
+     "name": "Trắng",
+     "hex": "#ffffff",
+     "img": "/img/o-to/kia-soluto/trang-e2d1f250.webp",
+     "w": 640,
+     "h": 361
+    },
+    {
+     "name": "Vàng cát",
+     "hex": "#999966",
+     "img": "/img/o-to/kia-soluto/vang-cat-adb13beb.webp",
+     "w": 640,
+     "h": 361
+    }
+   ]
+  },
+  "kia-sorento-hybrid": {
+   "src": {
+    "name": "Kia Việt Nam",
+    "url": "https://kiavietnam.com.vn/chi-tiet-san-pham/sorento-hybrid",
+    "accessed": "2026-12-25"
+   },
+   "version": "",
+   "colors": [
+    {
+     "name": "Đen",
+     "hex": "#000000",
+     "img": "/img/o-to/kia-sorento-hybrid/den-138e0746.webp",
+     "w": 640,
+     "h": 360,
+     "spin": "/img/o-to/kia-sorento-hybrid/den-138e0746-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Trắng",
+     "hex": "#ffffff",
+     "img": "/img/o-to/kia-sorento-hybrid/trang-d3039fe9.webp",
+     "w": 640,
+     "h": 360,
+     "spin": "/img/o-to/kia-sorento-hybrid/trang-d3039fe9-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Xanh",
+     "hex": "#2f5470",
+     "img": "/img/o-to/kia-sorento-hybrid/xanh-db418408.webp",
+     "w": 640,
+     "h": 360,
+     "spin": "/img/o-to/kia-sorento-hybrid/xanh-db418408-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Xanh rêu",
+     "hex": "#5d6a58",
+     "img": "/img/o-to/kia-sorento-hybrid/xanh-reu-e02b62c2.webp",
+     "w": 640,
+     "h": 360,
+     "spin": "/img/o-to/kia-sorento-hybrid/xanh-reu-e02b62c2-360.webp",
+     "frames": 24,
+     "cols": 6
+    }
+   ]
+  },
+  "kia-sorento-plug-in-hybrid": {
+   "src": {
+    "name": "Kia Việt Nam",
+    "url": "https://kiavietnam.com.vn/chi-tiet-san-pham/sorento-plug-in-hybrid",
+    "accessed": "2026-12-25"
+   },
+   "version": "",
+   "colors": [
+    {
+     "name": "Xanh",
+     "hex": "#2f5470",
+     "img": "/img/o-to/kia-sorento-plug-in-hybrid/xanh-db418408.webp",
+     "w": 640,
+     "h": 360,
+     "spin": "/img/o-to/kia-sorento-plug-in-hybrid/xanh-db418408-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Đen",
+     "hex": "#000000",
+     "img": "/img/o-to/kia-sorento-plug-in-hybrid/den-138e0746.webp",
+     "w": 640,
+     "h": 360,
+     "spin": "/img/o-to/kia-sorento-plug-in-hybrid/den-138e0746-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Trắng",
+     "hex": "#ffffff",
+     "img": "/img/o-to/kia-sorento-plug-in-hybrid/trang-d3039fe9.webp",
+     "w": 640,
+     "h": 360,
+     "spin": "/img/o-to/kia-sorento-plug-in-hybrid/trang-d3039fe9-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Xanh rêu",
+     "hex": "#5d6a58",
+     "img": "/img/o-to/kia-sorento-plug-in-hybrid/xanh-reu-e02b62c2.webp",
+     "w": 640,
+     "h": 360,
+     "spin": "/img/o-to/kia-sorento-plug-in-hybrid/xanh-reu-e02b62c2-360.webp",
+     "frames": 24,
+     "cols": 6
+    }
+   ]
+  },
+  "kia-sportage": {
+   "src": {
+    "name": "Kia Việt Nam",
+    "url": "https://kiavietnam.com.vn/chi-tiet-san-pham/kia-sportage",
+    "accessed": "2026-12-25"
+   },
+   "version": "",
+   "colors": [
+    {
+     "name": "Xanh rêu",
+     "hex": "#616e48",
+     "img": "/img/o-to/kia-sportage/xanh-reu-b5ed7ab3.webp",
+     "w": 640,
+     "h": 233,
+     "spin": "/img/o-to/kia-sportage/xanh-reu-b5ed7ab3-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Xanh Đậm",
+     "hex": "#162034",
+     "img": "/img/o-to/kia-sportage/xanh-dam-ea4b6ade.webp",
+     "w": 640,
+     "h": 233,
+     "spin": "/img/o-to/kia-sportage/xanh-dam-ea4b6ade-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Đỏ Tươi",
+     "hex": "#400909",
+     "img": "/img/o-to/kia-sportage/do-tuoi-c25d6f83.webp",
+     "w": 640,
+     "h": 233,
+     "spin": "/img/o-to/kia-sportage/do-tuoi-c25d6f83-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Đỏ Sẫm",
+     "hex": "#590e0e",
+     "img": "/img/o-to/kia-sportage/do-sam-c7e01628.webp",
+     "w": 640,
+     "h": 233,
+     "spin": "/img/o-to/kia-sportage/do-sam-c7e01628-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Đen",
+     "hex": "#000000",
+     "img": "/img/o-to/kia-sportage/den-f78a5741.webp",
+     "w": 640,
+     "h": 233,
+     "spin": "/img/o-to/kia-sportage/den-f78a5741-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Nâu",
+     "hex": "#4a4446",
+     "img": "/img/o-to/kia-sportage/nau-264d4f58.webp",
+     "w": 640,
+     "h": 233,
+     "spin": "/img/o-to/kia-sportage/nau-264d4f58-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Trắng",
+     "hex": "#ffffff",
+     "img": "/img/o-to/kia-sportage/trang-bb6406d3.webp",
+     "w": 640,
+     "h": 233,
+     "spin": "/img/o-to/kia-sportage/trang-bb6406d3-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Xanh nước biển",
+     "hex": "#1a3f63",
+     "img": "/img/o-to/kia-sportage/xanh-nuoc-bien-a0207f6e.webp",
+     "w": 640,
+     "h": 233,
+     "spin": "/img/o-to/kia-sportage/xanh-nuoc-bien-a0207f6e-360.webp",
+     "frames": 24,
+     "cols": 6
+    }
+   ]
+  },
+  "lexus-es": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/lexus-es-2026-350h-premium-1317",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/lexus-es/anh-minh-hoa-a26a157b.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "lexus-gx": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/lexus-gx-2026-gx-550-896",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/lexus-gx/anh-minh-hoa-abdebabc.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "lexus-lm": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/lexus-lm-2026-500h-6-cho-844",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/lexus-lm/anh-minh-hoa-55894de8.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "lexus-ls": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/lexus-ls-2026-ls500-163",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/lexus-ls/anh-minh-hoa-0a3db9d1.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "lexus-lx": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/lexus-lx-2026-600-urban-482",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/lexus-lx/anh-minh-hoa-90dc2c49.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "lexus-nx": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/lexus-nx-2026-350-f-sport-479",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/lexus-nx/anh-minh-hoa-e688c354.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "lexus-rx": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/lexus-rx-2026-350-premium-634",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/lexus-rx/anh-minh-hoa-b899873e.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "mazda-cx-3": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/mazda-cx-3-2026-1-5-at-1084",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/mazda-cx-3/anh-minh-hoa-f75ec4d5.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "mazda-cx-30": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/mazda-cx-30-2026-2-0-luxury-202",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/mazda-cx-30/anh-minh-hoa-81e82cfe.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "mazda-cx-5-the-he-moi": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/mazda-cx-5-2026-2-5-deluxe-1394",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/mazda-cx-5-the-he-moi/anh-minh-hoa-57ab2ac0.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "mazda-cx-60": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/mazda-cx-60-2026-3-3t-hev-1283",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/mazda-cx-60/anh-minh-hoa-8bbfcfa2.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "mazda-cx-8": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/mazda-cx-8-2026-2-5-luxury-1001",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/mazda-cx-8/anh-minh-hoa-be8ba66c.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "mazda-cx-90": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/mazda-cx-90-2026-3-3-turbo-hev-7s-1279",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/mazda-cx-90/anh-minh-hoa-ddc6cbb5.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "mazda-mx-5": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/mazda-mx-5-2026-2-0-at-mui-mem-1276",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/mazda-mx-5/anh-minh-hoa-2269cdc5.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "mazda2": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/mazda-mazda2-2026-1-5-at-755",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/mazda2/anh-minh-hoa-88bf2f0e.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "mazda2-sport": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/mazda-mazda2-2026-1-5-at-755",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/mazda2-sport/anh-minh-hoa-88bf2f0e.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "mazda3": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/mazda-mazda3-2026-1-5-deluxe-185",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/mazda3/anh-minh-hoa-ba5bb511.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "mazda3-sport": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/mazda-mazda3-2026-1-5-deluxe-185",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/mazda3-sport/anh-minh-hoa-ba5bb511.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "mercedes-benz-c-class": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/mercedes-c-class-2026-c200-avantgarde-487",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/mercedes-benz-c-class/anh-minh-hoa-a8db6a27.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "mercedes-benz-cla": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/mercedes-cla-2026-200-1351",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/mercedes-benz-cla/anh-minh-hoa-b4a1ea9c.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "mercedes-benz-e-class": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/mercedes-e-class-2026-e-200-avantgarde-1115",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/mercedes-benz-e-class/anh-minh-hoa-87471435.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "mercedes-benz-eqs-suv": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/mercedes-eqs-suv-2026-500-741",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/mercedes-benz-eqs-suv/anh-minh-hoa-566d7474.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "mercedes-benz-g-class": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/mercedes-g-class-2026-g-63-amg-234",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/mercedes-benz-g-class/anh-minh-hoa-4ac537f0.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "mercedes-benz-glc": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/mercedes-glc-2026-glc-200-1314",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/mercedes-benz-glc/anh-minh-hoa-ac1670dc.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "mercedes-benz-gle": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/mercedes-gle-2026-400-e-4matic-1152",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/mercedes-benz-gle/anh-minh-hoa-b6831f33.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "mercedes-benz-gls": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/mercedes-gls-2026-maybach-480-1288",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/mercedes-benz-gls/anh-minh-hoa-1eb15c32.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "mercedes-benz-s-class": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/mercedes-s-class-2026-s-450-4matic-1345",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/mercedes-benz-s-class/anh-minh-hoa-a26021ec.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "mercedes-benz-v-class": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/mercedes-v-class-2026-v-250-luxury-395",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/mercedes-benz-v-class/anh-minh-hoa-c130a395.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "mg-cyberster": {
+   "src": {
+    "name": "MG Việt Nam",
+    "url": "https://mgmotor.vn/san-pham/cyberster/",
+    "accessed": "2026-12-25"
+   },
+   "version": "Cyberster",
+   "colors": [
+    {
+     "name": "Đỏ",
+     "hex": "#dd3333",
+     "img": "/img/o-to/mg-cyberster/do-9e4a83f1.webp",
+     "w": 640,
+     "h": 386
+    },
+    {
+     "name": "Nâu",
+     "hex": "#494949",
+     "img": "/img/o-to/mg-cyberster/nau-7de1f1a6.webp",
+     "w": 640,
+     "h": 386
+    },
+    {
+     "name": "Be",
+     "hex": "#bfbb95",
+     "img": "/img/o-to/mg-cyberster/be-54a0ac15.webp",
+     "w": 640,
+     "h": 386
+    }
+   ]
+  },
+  "mg-g50": {
+   "src": {
+    "name": "MG Việt Nam",
+    "url": "https://mgmotor.vn/san-pham/g50/",
+    "accessed": "2026-12-25"
+   },
+   "version": "G50 1.5 MT COM",
+   "colors": [
+    {
+     "name": "Trắng",
+     "hex": "#ffffff",
+     "img": "/img/o-to/mg-g50/trang-179fb462.webp",
+     "w": 640,
+     "h": 386,
+     "spin": "/img/o-to/mg-g50/trang-179fb462-360.webp",
+     "frames": 8,
+     "cols": 6
+    }
+   ]
+  },
+  "mg-gt": {
+   "src": {
+    "name": "MG Việt Nam",
+    "url": "https://mgmotor.vn/san-pham/mg-gt/",
+    "accessed": "2026-12-25"
+   },
+   "version": "MG GT 1.5 LUXURY",
+   "colors": [
+    {
+     "name": "Trắng",
+     "hex": "#ffffff",
+     "img": "/img/o-to/mg-gt/trang-3631cd37.webp",
+     "w": 640,
+     "h": 360,
+     "spin": "/img/o-to/mg-gt/trang-3631cd37-360.webp",
+     "frames": 9,
+     "cols": 6
+    },
+    {
+     "name": "Nâu",
+     "hex": "#515151",
+     "img": "/img/o-to/mg-gt/nau-751ba95c.webp",
+     "w": 640,
+     "h": 360,
+     "spin": "/img/o-to/mg-gt/nau-751ba95c-360.webp",
+     "frames": 9,
+     "cols": 6
+    },
+    {
+     "name": "Đen",
+     "hex": "#000000",
+     "img": "/img/o-to/mg-gt/den-aba558d9.webp",
+     "w": 640,
+     "h": 360,
+     "spin": "/img/o-to/mg-gt/den-aba558d9-360.webp",
+     "frames": 9,
+     "cols": 6
+    },
+    {
+     "name": "Đỏ",
+     "hex": "#dd3333",
+     "img": "/img/o-to/mg-gt/do-0efa0ef4.webp",
+     "w": 640,
+     "h": 360,
+     "spin": "/img/o-to/mg-gt/do-0efa0ef4-360.webp",
+     "frames": 9,
+     "cols": 6
+    }
+   ]
+  },
+  "mg-urban": {
+   "src": {
+    "name": "MG Việt Nam",
+    "url": "https://mgmotor.vn/san-pham/mg-urban/",
+    "accessed": "2026-12-25"
+   },
+   "version": "MG URBAN STYLE",
+   "colors": [
+    {
+     "name": "Bạc",
+     "hex": "#af86d8",
+     "img": "/img/o-to/mg-urban/bac-305d96dd.webp",
+     "w": 640,
+     "h": 360,
+     "spin": "/img/o-to/mg-urban/bac-305d96dd-360.webp",
+     "frames": 7,
+     "cols": 6
+    },
+    {
+     "name": "Bạc 2",
+     "hex": "#6fb7b0",
+     "img": "/img/o-to/mg-urban/bac-2-b1647323.webp",
+     "w": 640,
+     "h": 360,
+     "spin": "/img/o-to/mg-urban/bac-2-b1647323-360.webp",
+     "frames": 7,
+     "cols": 6
+    },
+    {
+     "name": "Trắng",
+     "hex": "#ffffff",
+     "img": "/img/o-to/mg-urban/trang-282570c1.webp",
+     "w": 640,
+     "h": 360,
+     "spin": "/img/o-to/mg-urban/trang-282570c1-360.webp",
+     "frames": 7,
+     "cols": 6
+    },
+    {
+     "name": "Đen",
+     "hex": "#000000",
+     "img": "/img/o-to/mg-urban/den-b5339d94.webp",
+     "w": 640,
+     "h": 360,
+     "spin": "/img/o-to/mg-urban/den-b5339d94-360.webp",
+     "frames": 7,
+     "cols": 6
+    },
+    {
+     "name": "Nâu",
+     "hex": "#424440",
+     "img": "/img/o-to/mg-urban/nau-20f11a5f.webp",
+     "w": 640,
+     "h": 360,
+     "spin": "/img/o-to/mg-urban/nau-20f11a5f-360.webp",
+     "frames": 8,
+     "cols": 6
+    },
+    {
+     "name": "Đỏ",
+     "hex": "#dd3333",
+     "img": "/img/o-to/mg-urban/do-a20ab5ef.webp",
+     "w": 640,
+     "h": 360,
+     "spin": "/img/o-to/mg-urban/do-a20ab5ef-360.webp",
+     "frames": 8,
+     "cols": 6
+    }
+   ]
+  },
+  "mg-zs": {
+   "src": {
+    "name": "MG Việt Nam",
+    "url": "https://mgmotor.vn/san-pham/mg-zs/",
+    "accessed": "2026-12-25"
+   },
+   "version": "MG ZS STD",
+   "colors": [
+    {
+     "name": "Đen",
+     "hex": "#000000",
+     "img": "/img/o-to/mg-zs/den-f0a76bc0.webp",
+     "w": 640,
+     "h": 386,
+     "spin": "/img/o-to/mg-zs/den-f0a76bc0-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Trắng",
+     "hex": "#f3f3f3",
+     "img": "/img/o-to/mg-zs/trang-c8afbb20.webp",
+     "w": 640,
+     "h": 386,
+     "spin": "/img/o-to/mg-zs/trang-c8afbb20-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Đỏ",
+     "hex": "#ea2b30",
+     "img": "/img/o-to/mg-zs/do-6ab20874.webp",
+     "w": 640,
+     "h": 386,
+     "spin": "/img/o-to/mg-zs/do-6ab20874-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Bạc",
+     "hex": "#c0c0c0",
+     "img": "/img/o-to/mg-zs/bac-42632f2c.webp",
+     "w": 640,
+     "h": 386,
+     "spin": "/img/o-to/mg-zs/bac-42632f2c-360.webp",
+     "frames": 24,
+     "cols": 6
+    }
+   ]
+  },
+  "mg-zs-hoan-toan-moi": {
+   "src": {
+    "name": "MG Việt Nam",
+    "url": "https://mgmotor.vn/san-pham/all-new-zs/",
+    "accessed": "2026-12-25"
+   },
+   "version": "ALL NEW ZS",
+   "colors": [
+    {
+     "name": "Đỏ",
+     "hex": "#dd3333",
+     "img": "/img/o-to/mg-zs-hoan-toan-moi/do-88f1e9e0.webp",
+     "w": 640,
+     "h": 360,
+     "spin": "/img/o-to/mg-zs-hoan-toan-moi/do-88f1e9e0-360.webp",
+     "frames": 9,
+     "cols": 6
+    },
+    {
+     "name": "Xám",
+     "hex": "#707070",
+     "img": "/img/o-to/mg-zs-hoan-toan-moi/xam-5639c186.webp",
+     "w": 640,
+     "h": 360,
+     "spin": "/img/o-to/mg-zs-hoan-toan-moi/xam-5639c186-360.webp",
+     "frames": 9,
+     "cols": 6
+    },
+    {
+     "name": "Đen",
+     "hex": "#000000",
+     "img": "/img/o-to/mg-zs-hoan-toan-moi/den-f1295ab2.webp",
+     "w": 640,
+     "h": 360,
+     "spin": "/img/o-to/mg-zs-hoan-toan-moi/den-f1295ab2-360.webp",
+     "frames": 9,
+     "cols": 6
+    },
+    {
+     "name": "Trắng",
+     "hex": "#ffffff",
+     "img": "/img/o-to/mg-zs-hoan-toan-moi/trang-ecb2f706.webp",
+     "w": 640,
+     "h": 360,
+     "spin": "/img/o-to/mg-zs-hoan-toan-moi/trang-ecb2f706-360.webp",
+     "frames": 9,
+     "cols": 6
+    },
+    {
+     "name": "Xanh dương",
+     "hex": "#0066bf",
+     "img": "/img/o-to/mg-zs-hoan-toan-moi/xanh-duong-9be0d128.webp",
+     "w": 640,
+     "h": 360,
+     "spin": "/img/o-to/mg-zs-hoan-toan-moi/xanh-duong-9be0d128-360.webp",
+     "frames": 9,
+     "cols": 6
+    },
+    {
+     "name": "Xanh lá",
+     "hex": "#027c64",
+     "img": "/img/o-to/mg-zs-hoan-toan-moi/xanh-la-c0ae41ed.webp",
+     "w": 640,
+     "h": 360,
+     "spin": "/img/o-to/mg-zs-hoan-toan-moi/xanh-la-c0ae41ed-360.webp",
+     "frames": 9,
+     "cols": 6
+    }
+   ]
+  },
+  "mg5": {
+   "src": {
+    "name": "MG Việt Nam",
+    "url": "https://mgmotor.vn/san-pham/mg5/",
+    "accessed": "2026-12-25"
+   },
+   "version": "MG5 1.5L STD",
+   "colors": [
+    {
+     "name": "Đỏ",
+     "hex": "#dd3333",
+     "img": "/img/o-to/mg5/do-b51bc0f6.webp",
+     "w": 640,
+     "h": 386,
+     "spin": "/img/o-to/mg5/do-b51bc0f6-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Đen",
+     "hex": "#000000",
+     "img": "/img/o-to/mg5/den-3a4c1ad9.webp",
+     "w": 640,
+     "h": 386,
+     "spin": "/img/o-to/mg5/den-3a4c1ad9-360.webp",
+     "frames": 24,
+     "cols": 6
+    },
+    {
+     "name": "Trắng",
+     "hex": "#f3f3f3",
+     "img": "/img/o-to/mg5/trang-4335b23f.webp",
+     "w": 640,
+     "h": 386,
+     "spin": "/img/o-to/mg5/trang-4335b23f-360.webp",
+     "frames": 24,
+     "cols": 6
+    }
+   ]
+  },
+  "mg7": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/mg-mg7-2026-1-5-luxury-931",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/mg7/anh-minh-hoa-988d622a.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "mitsubishi-attrage": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/mitsubishi-attrage-2026-mt-5",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/mitsubishi-attrage/anh-minh-hoa-5f3187df.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "mitsubishi-destinator": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/mitsubishi-destinator-2026-premium-1158",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/mitsubishi-destinator/anh-minh-hoa-8e843681.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "mitsubishi-outlander": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/mitsubishi-outlander-2026-luxury-1392",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/mitsubishi-outlander/anh-minh-hoa-b1a580bb.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "mitsubishi-pajero-sport": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/mitsubishi-pajero-sport-2026-4x2-at-premium-776",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/mitsubishi-pajero-sport/anh-minh-hoa-132bc01e.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "mitsubishi-triton": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/mitsubishi-triton-2026-2wd-at-glx-939",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/mitsubishi-triton/anh-minh-hoa-a2d3347b.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "mitsubishi-xforce": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/mitsubishi-xforce-2026-glx-1244",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/mitsubishi-xforce/anh-minh-hoa-638cfdcc.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "mitsubishi-xpander": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/mitsubishi-xpander-2026-mt-1110",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/mitsubishi-xpander/anh-minh-hoa-628f7706.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "mitsubishi-xpander-cross": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/mitsubishi-xpander-2026-mt-1110",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/mitsubishi-xpander-cross/anh-minh-hoa-628f7706.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "nissan-almera": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/nissan-almera-2026-el-998",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/nissan-almera/anh-minh-hoa-b8db407c.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "nissan-kicks-e-power": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/nissan-kicks-2026-e-564",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/nissan-kicks-e-power/anh-minh-hoa-accedd86.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "nissan-navara": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/nissan-navara-2026-el-2wd-906",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/nissan-navara/anh-minh-hoa-b699ceca.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "nissan-patrol": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/nissan-patrol-2026-8-cho-1400",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/nissan-patrol/anh-minh-hoa-90bf4f0c.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "peugeot-2008": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/peugeot-2008-2026-premium-1015",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/peugeot-2008/anh-minh-hoa-a9868ba2.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "peugeot-3008-hoan-toan-moi": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/peugeot-3008-2026-3008-premium-1257",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/peugeot-3008-hoan-toan-moi/anh-minh-hoa-40b0cb24.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "peugeot-408": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/peugeot-408-2026-allure-766",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/peugeot-408/anh-minh-hoa-d9a08662.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "peugeot-408-sport-edition": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/peugeot-408-2026-allure-766",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/peugeot-408-sport-edition/anh-minh-hoa-d9a08662.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "peugeot-5008-hoan-toan-moi": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/peugeot-5008-2026-5008-premium-1272",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/peugeot-5008-hoan-toan-moi/anh-minh-hoa-ba281870.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "porsche-718-boxster": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/porsche-718-2026-cayman-273",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/porsche-718-boxster/anh-minh-hoa-d61807fe.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "porsche-718-cayman": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/porsche-718-2026-cayman-273",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/porsche-718-cayman/anh-minh-hoa-d61807fe.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "porsche-cayenne": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/porsche-cayenne-2026-tieu-chuan-736",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/porsche-cayenne/anh-minh-hoa-4db61595.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "porsche-cayenne-dien": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/porsche-cayenne-ev-2026-tieu-chuan-suv-1373",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/porsche-cayenne-dien/anh-minh-hoa-6d704c28.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "porsche-macan": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/porsche-macan-2026-base-485",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/porsche-macan/anh-minh-hoa-615c6f68.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "porsche-macan-dien": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/porsche-macan-ev-2026-tieu-chuan-1007",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/porsche-macan-dien/anh-minh-hoa-61f0a665.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "porsche-panamera": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/porsche-panamera-2026-panamera-952",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/porsche-panamera/anh-minh-hoa-b4709c78.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "porsche-taycan": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/porsche-taycan-2026-base-966",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/porsche-taycan/anh-minh-hoa-15b7bdee.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "porsche-taycan-cross-turismo": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/porsche-taycan-2026-base-966",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/porsche-taycan-cross-turismo/anh-minh-hoa-15b7bdee.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "suzuki-fronx": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/suzuki-fronx-2026-gl-1117",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/suzuki-fronx/anh-minh-hoa-877b60eb.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "suzuki-jimny": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/suzuki-jimny-2026-jimny-tieu-chuan-845",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/suzuki-jimny/anh-minh-hoa-39fc821c.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "suzuki-swift": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/suzuki-swift-2026-swift-mild-hybrid-mot-tone-mau-1063",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/suzuki-swift/anh-minh-hoa-18d985ee.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "suzuki-xl7": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/suzuki-xl7-2026-gl-1350",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/suzuki-xl7/anh-minh-hoa-fe0ad9b7.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "toyota-alphard": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/toyota-alphard-2026-xang-786",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/toyota-alphard/anh-minh-hoa-617e280d.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "toyota-avanza-premio": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/toyota-avanza-premio-2026-mt-473",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/toyota-avanza-premio/anh-minh-hoa-1686ba4e.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "toyota-camry": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/toyota-camry-2026-2-5-hev-luxury-976",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/toyota-camry/anh-minh-hoa-9b83d805.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "toyota-corolla-cross": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/toyota-corolla-cross-2026-1-8-v-862",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/toyota-corolla-cross/anh-minh-hoa-3047c0a7.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "toyota-fortuner": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/toyota-fortuner-2026-2-4-at-4x2-820",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/toyota-fortuner/anh-minh-hoa-a50e42e9.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "toyota-hilux": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/toyota-hilux-2026-standard-2-8-4x2-mt-1183",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/toyota-hilux/anh-minh-hoa-9cc03138.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "toyota-innova-cross": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/toyota-innova-cross-2026-2-0g-1160",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/toyota-innova-cross/anh-minh-hoa-2d78ef64.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "toyota-land-cruiser": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/toyota-land-cruiser-lc300-2026-lc300-1363",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/toyota-land-cruiser/anh-minh-hoa-6c27e49b.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "toyota-land-cruiser-fj": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/toyota-land-cruiser-fj-2026-2-7-4wd-1300",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/toyota-land-cruiser-fj/anh-minh-hoa-16791425.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "toyota-land-cruiser-prado": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/toyota-land-cruiser-prado-2026-cua-so-troi-don-963",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/toyota-land-cruiser-prado/anh-minh-hoa-f175f08c.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "toyota-raize": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/toyota-raize-2026-1-0-turbo-436",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/toyota-raize/anh-minh-hoa-5f2af359.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "toyota-veloz-cross": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/toyota-veloz-cross-2026-cvt-475",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/toyota-veloz-cross/anh-minh-hoa-9b8d3a9b.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "toyota-vios": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/toyota-vios-2026-e-mt-3ab-674",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/toyota-vios/anh-minh-hoa-5ece79e3.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "toyota-wigo": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/toyota-wigo-2026-e-678",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/toyota-wigo/anh-minh-hoa-6b2e955f.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "toyota-yaris-cross": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/toyota-yaris-cross-2026-v-1353",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/toyota-yaris-cross/anh-minh-hoa-035d473b.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "vinfast-ec-van": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/vinfast-ec-van-2026-tieu-chuan-1181",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/vinfast-ec-van/anh-minh-hoa-e3910a9a.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "vinfast-herio-green": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/vinfast-herio-green-2026-tieu-chuan-1089",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/vinfast-herio-green/anh-minh-hoa-3eea6d42.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "vinfast-limo-green": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/vinfast-limo-green-2026-tieu-chuan-gom-pin-1079",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/vinfast-limo-green/anh-minh-hoa-b99548c1.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "vinfast-minio-green": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/vinfast-minio-green-2026-kem-pin-1218",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/vinfast-minio-green/anh-minh-hoa-98cf7a5c.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "vinfast-vf-2": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/vinfast-vf-2-2026-tieu-chuan-1307",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/vinfast-vf-2/anh-minh-hoa-186da2af.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "vinfast-vf-3": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/vinfast-vf-3-2026-kem-pin-865",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/vinfast-vf-3/anh-minh-hoa-f588a0e0.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "vinfast-vf-5-green": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/vinfast-vf-5-2026-green-1364",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/vinfast-vf-5-green/anh-minh-hoa-a169bff4.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "vinfast-vf-5-moi": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/vinfast-vf-5-2026-green-1364",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/vinfast-vf-5-moi/anh-minh-hoa-a169bff4.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "vinfast-vf-6-moi": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/vinfast-vf-6-2026-comfort-1366",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/vinfast-vf-6-moi/anh-minh-hoa-c192f186.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "vinfast-vf-7": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/vinfast-vf-7-2026-eco-781",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/vinfast-vf-7/anh-minh-hoa-569d8cd4.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "vinfast-vf-8-the-all-new": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/vinfast-vf-8-2026-tieu-chuan-1301",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/vinfast-vf-8-the-all-new/anh-minh-hoa-1d404a52.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "vinfast-vf-9": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/vinfast-vf-9-2026-eco-650",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/vinfast-vf-9/anh-minh-hoa-8efc2552.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "vinfast-vf-e34": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/vinfast-vf-e34-2026-tieu-chuan-340",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/vinfast-vf-e34/anh-minh-hoa-7f914cdb.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "vinfast-vf-mpv-7": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/vinfast-vf-mpv-7-2026-tieu-chuan-gom-pin-1182",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/vinfast-vf-mpv-7/anh-minh-hoa-db768682.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "vinfast-vf-wild": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/vinfast-vf-wild-2026-tieu-chuan-1313",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/vinfast-vf-wild/anh-minh-hoa-1ecc3416.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "volvo-es90": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/volvo-es90-2026-ultra-1355",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/volvo-es90/anh-minh-hoa-711c3058.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "volvo-ex90": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/volvo-ex90-2026-ultra-1354",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/volvo-ex90/anh-minh-hoa-2d24b0b6.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "volvo-s90": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/volvo-s90-2026-plug-in-hybrid-ultra-1143",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/volvo-s90/anh-minh-hoa-a89a0941.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "volvo-xc40": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/volvo-xc40-2026-ultra-345",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/volvo-xc40/anh-minh-hoa-7202fad6.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "volvo-xc60": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/volvo-xc60-2026-ultra-1144",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/volvo-xc60/anh-minh-hoa-581afe44.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "volvo-xc90": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/volvo-xc90-2026-ultra-b5-1197",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/volvo-xc90/anh-minh-hoa-bbc4c62a.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  }
+ }
+}
