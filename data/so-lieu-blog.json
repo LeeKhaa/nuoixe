@@ -4785,12 +4785,12 @@
       "key": "oto-vf2",
       "value": 188,
       "unit": "triệu đồng",
-      "note": "Giá niêm yết VinFast VF 2, đã gồm pin (Tiền Phong 06/11/2026)",
+      "note": "Giá niêm yết VinFast VF 2 trên trang VinFast",
       "checked": "2026-12-25",
       "sources": [
         {
-          "url": "https://tienphong.vn/diem-danh-xe-gia-re-nhat-viet-nam-tu-188-trieu-da-co-the-mua-oto-post1891900.tpo",
-          "quote": "có giá niêm yết 188 triệu đồng, đã bao gồm pin"
+          "url": "https://vinfastauto.com/vn_vi/dat-coc-xe-vf2",
+          "quote": "Giá niêm yết 188 triệu đồng"
         }
       ]
     },
@@ -4837,12 +4837,12 @@
       "key": "oto-vf2-km",
       "value": 210,
       "unit": "km",
-      "note": "Quãng đường VF 2 mỗi lần sạc theo chuẩn NEDC (Tiền Phong 06/11/2026)",
+      "note": "Quãng đường VF 2 mỗi lần sạc theo chuẩn NEDC (trang VinFast)",
       "checked": "2026-12-25",
       "sources": [
         {
-          "url": "https://tienphong.vn/diem-danh-xe-gia-re-nhat-viet-nam-tu-188-trieu-da-co-the-mua-oto-post1891900.tpo",
-          "quote": "khoảng 210 km sau mỗi lần sạc đầy theo chuẩn NEDC"
+          "url": "https://vinfastauto.com/vn_vi/dat-coc-xe-vf2",
+          "quote": "210km/1 lần sạc (NEDC)"
         }
       ]
     },
@@ -4876,12 +4876,12 @@
       "key": "oto-xiaoma",
       "value": 199,
       "unit": "triệu đồng",
-      "note": "Giá niêm yết Bestune Xiaoma bản 170 km (VnExpress, tra 12/2026)",
+      "note": "Giá niêm yết Bestune Xiaoma bản 170 km trên trang Bestune Việt Nam (05/2026)",
       "checked": "2026-12-25",
       "sources": [
         {
-          "url": "https://vnexpress.net/oto-xe-may/v-car/dong-xe/bestune-xiaoma-346",
-          "quote": "199 triệu"
+          "url": "https://bestune.vn/bestune-xiaoma-lua-chon-mini-ev-do-thi-hoan-hao-trong-tam-gia-200-trieu/",
+          "quote": "quanh mức 199 triệu đồng"
         }
       ]
     },
@@ -4889,12 +4889,12 @@
       "key": "oto-xiaoma-km",
       "value": 170,
       "unit": "km",
-      "note": "Quãng đường Bestune Xiaoma bản tiêu chuẩn (VnExpress)",
+      "note": "Quãng đường Bestune Xiaoma theo chuẩn CLTC (trang Bestune Việt Nam)",
       "checked": "2026-12-25",
       "sources": [
         {
-          "url": "https://vnexpress.net/oto-xe-may/v-car/dong-xe/bestune-xiaoma-346",
-          "quote": "170 km"
+          "url": "https://bestune.vn/bestune-xiaoma-lua-chon-mini-ev-do-thi-hoan-hao-trong-tam-gia-200-trieu/",
+          "quote": "lên tới 170km sau một lần sạc đầy"
         }
       ]
     },
@@ -4928,25 +4928,12 @@
       "key": "oto-vf3",
       "value": 285,
       "unit": "triệu đồng",
-      "note": "Giá niêm yết VinFast VF 3 Eco (Tiền Phong 06/11/2026)",
+      "note": "Giá niêm yết VinFast VF 3 Eco trên trang VinFast",
       "checked": "2026-12-25",
       "sources": [
         {
-          "url": "https://tienphong.vn/diem-danh-xe-gia-re-nhat-viet-nam-tu-188-trieu-da-co-the-mua-oto-post1891900.tpo",
-          "quote": "VinFast VF 3 - từ 285 triệu đồng"
-        }
-      ]
-    },
-    {
-      "key": "oto-vf3-cu",
-      "value": 302,
-      "unit": "triệu đồng",
-      "note": "Giá VF 3 hồi tháng 7/2026 (VnExpress 06/07/2026), nay đã giảm",
-      "checked": "2026-12-25",
-      "sources": [
-        {
-          "url": "https://vnexpress.net/5-oto-gia-re-nhat-viet-nam-5094054.html",
-          "quote": "trong danh sách 5 ôtô giá rẻ nhất là VF 3 (302 triệu đồng)"
+          "url": "https://vinfastauto.com/vn_vi/dat-coc-xe-dien-vf3",
+          "quote": "Giá niêm yết 285 triệu đồng"
         }
       ]
     },
@@ -4980,25 +4967,12 @@
       "key": "oto-morning",
       "value": 349,
       "unit": "triệu đồng",
-      "note": "Giá niêm yết Kia Morning MT (VnExpress, tra 12/2026)",
+      "note": "Giá niêm yết Kia Morning MT tại đại lý Kia Bình Triệu (trang cập nhật 02/2026)",
       "checked": "2026-12-25",
       "sources": [
         {
-          "url": "https://vnexpress.net/oto-xe-may/v-car/dong-xe/kia-morning-66",
-          "quote": "349 triệu"
-        }
-      ]
-    },
-    {
-      "key": "oto-morning-cu",
-      "value": 325,
-      "unit": "triệu đồng",
-      "note": "Giá Kia Morning MT thế hệ cũ (Tiền Phong 06/11/2026)",
-      "checked": "2026-12-25",
-      "sources": [
-        {
-          "url": "https://tienphong.vn/diem-danh-xe-gia-re-nhat-viet-nam-tu-188-trieu-da-co-the-mua-oto-post1891900.tpo",
-          "quote": "Morning MT thế hệ cũ được chào bán với giá từ 325 triệu đồng"
+          "url": "https://kiabinhtrieu3s.com/kia-morning/",
+          "quote": "KIA MORNING MT Từ 349.000.000 VNĐ"
         }
       ]
     },
@@ -5032,25 +5006,12 @@
       "key": "oto-i10",
       "value": 360,
       "unit": "triệu đồng",
-      "note": "Giá niêm yết Hyundai Grand i10 hatchback 1.2 MT tiêu chuẩn (Tiền Phong 06/11/2026)",
+      "note": "Giá niêm yết Hyundai Grand i10 1.2 MT tiêu chuẩn tại đại lý Hyundai Ngọc An (cập nhật 23/10/2026)",
       "checked": "2026-12-25",
       "sources": [
         {
-          "url": "https://tienphong.vn/diem-danh-xe-gia-re-nhat-viet-nam-tu-188-trieu-da-co-the-mua-oto-post1891900.tpo",
-          "quote": "giá niêm yết dao động từ 360 đến 455 triệu đồng"
-        }
-      ]
-    },
-    {
-      "key": "oto-i10-giam",
-      "value": 310,
-      "unit": "triệu đồng",
-      "note": "Giá Grand i10 bản rẻ nhất sau ưu đãi tháng 12/2026 (Báo Hải Phòng 11/12/2026)",
-      "checked": "2026-12-25",
-      "sources": [
-        {
-          "url": "https://baohaiphong.vn/tiet-kiem-den-50-trieu-dong-khi-mua-hyundai-grand-i10-trong-thang-12-2026-560661.html",
-          "quote": "sau ưu đãi chỉ còn 310 triệu đồng"
+          "url": "https://hyundaihcm.net.vn/xe/grand-i10-2021-all-new/",
+          "quote": "Grand i10 1.2 MT Tiêu chuẩn: 360.000.000 VNĐ"
         }
       ]
     },

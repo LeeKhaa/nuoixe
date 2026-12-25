@@ -19,7 +19,7 @@ anh:
 summary: "Tìm giá xe ô tô nào rẻ nhất, bạn sẽ gặp nhiều danh sách mà mỗi nơi xếp một xe đứng đầu, có nơi còn ghi giá đã cũ. Con số in to cũng chưa phải số tiền bạn thật sự phải trả. Xem bảng giá ra biển của từng mẫu và khoản tiền hằng tháng nên tính trước khi xuống cọc."
 faq:
   - q: "Ô tô rẻ nhất Việt Nam hiện nay là xe nào?"
-    a: "VinFast VF 2, niêm yết {{sl.oto-vf2}} đã gồm pin (Tiền Phong ngày 06/11/2026). Ô tô chạy xăng thì Kia Morning và Hyundai Grand i10 bản số sàn nằm ở nhóm rẻ nhất."
+    a: "VinFast VF 2, niêm yết {{sl.oto-vf2}} đã gồm pin (trang VinFast, tra ngày {{sl.oto-vf2.ngay}}). Ô tô chạy xăng thì Kia Morning và Hyundai Grand i10 bản số sàn nằm ở nhóm rẻ nhất."
   - q: "Ô tô điện còn được miễn lệ phí trước bạ không?"
     a: "Còn. Nghị định 202/2026/NĐ-CP giữ mức 0% cho lần đăng ký đầu của ô tô điện chạy pin đến hết 31/12/2030."
   - q: "VinFast VF 2 có được đi cao tốc không?"
@@ -39,9 +39,9 @@ faq:
 | Kia Morning MT | Xăng | {{sl.oto-morning}} |
 | Hyundai Grand i10 MT tiêu chuẩn | Xăng | {{sl.oto-i10}} |
 
-Giá VF 2, VF 3 và i10 theo Tiền Phong ngày 06/11/2026; Xiaoma và Morning theo trang dòng xe của VnExpress, tra ngày {{sl.oto-xiaoma.ngay}}. Riêng Morning, Tiền Phong ghi bản MT thế hệ cũ từ {{sl.oto-morning-cu}}, nên hãy hỏi đại lý còn xe bản nào.
+Giá VF 2, VF 3 theo trang VinFast, Xiaoma theo trang Bestune Việt Nam. Giá Morning lấy ở đại lý Kia Bình Triệu, giá Grand i10 ở đại lý Hyundai Ngọc An, là mức thấp nhất trong các đại lý đã tra. Tất cả tra ngày {{sl.oto-xiaoma.ngay}}. VinFast Mỹ Đình ghi rõ giá VF 2 đã gồm pin.
 
-Các danh sách trên mạng lệch nhau chủ yếu vì khác thời điểm. VF 3 chẳng hạn, hồi tháng 7/2026 VnExpress còn ghi {{sl.oto-vf3-cu}}. Đọc bảng nào cũng nên xem ngày trước, xem giá sau.
+Các danh sách trên mạng lệch nhau chủ yếu vì khác thời điểm: có trang vẫn xếp hạng theo lứa xe cũ, từ trước khi VF 2 mở bán tháng 7/2026. Đọc bảng nào cũng nên xem ngày trước, xem giá sau.
 
 ## Ra biển số thì xe nào còn rẻ?
 
@@ -55,7 +55,7 @@ Các danh sách trên mạng lệch nhau chủ yếu vì khác thời điểm. V
 | Kia Morning MT | {{sl.oto-morning-lb1}} | {{sl.oto-morning-lb2}} |
 | Hyundai Grand i10 MT tiêu chuẩn | {{sl.oto-i10-lb1}} | {{sl.oto-i10-lb2}} |
 
-Ba xe điện lấy từ bảng của Thể Thao 24/7 ngày 01/12/2026, hai xe xăng lấy từ VnExpress, tra ngày {{sl.oto-i10-lb1.ngay}}. Hai nơi tính các khoản phí nhỏ hơi khác nhau nên số lẻ có thể lệch. Giá chưa trừ khuyến mãi, chưa gồm bảo hiểm thân vỏ. Xe xăng ở Hà Nội có thể cao hơn số trong bảng, vì mức trước bạ do từng địa phương quyết định và VnExpress đang tính chung một mức 10%.
+Đây là số ước tính, tính trên đúng giá niêm yết ở bảng trên: ba xe điện theo Thể Thao 24/7 ngày 01/12/2026, hai xe xăng theo VnExpress, tra ngày {{sl.oto-i10-lb1.ngay}}. Hai nơi tính các khoản phí nhỏ hơi khác nhau nên số lẻ có thể lệch. Giá chưa trừ khuyến mãi, chưa gồm bảo hiểm thân vỏ. Xe xăng ở Hà Nội có thể cao hơn số trong bảng, vì mức trước bạ do từng địa phương quyết định và VnExpress đang tính chung một mức 10%.
 
 ![Ô tô điện cỡ nhỏ đỗ trước quán cà phê ở TP.HCM](anh-2)
 
@@ -65,7 +65,7 @@ Vì vậy, khi nhận bảng báo giá xe điện, **hãy tìm dòng "lệ phí 
 
 ### Xe xăng đang giảm giá có đuổi kịp không?
 
-Khoảng cách có hẹp lại. Báo Hải Phòng ngày 11/12/2026 đưa tin Grand i10 được ưu đãi 50 triệu đồng gồm tiền mặt và quà tặng trong tháng 12, bản rẻ nhất còn {{sl.oto-i10-giam}}, ngang tầm VF 3. Nhưng vẫn phải cộng trước bạ và biển số. Bạn nên hỏi rõ bao nhiêu trong đó là tiền mặt, vì quà tặng không làm giảm số tiền phải trả.
+Khoảng cách có hẹp lại. Báo Hải Phòng ngày 11/12/2026 đưa tin Grand i10 được ưu đãi 50 triệu đồng gồm tiền mặt và quà tặng trong tháng 12. Dù vậy, người mua vẫn phải cộng trước bạ và biển số. Bạn nên hỏi rõ bao nhiêu trong đó là tiền mặt, vì quà tặng không làm giảm số tiền phải trả.
 
 ## "Mua nhanh kẻo hết miễn trước bạ": có đúng không?
 
@@ -99,9 +99,9 @@ Ngoài tiền gửi, mỗi năm còn phí đường bộ {{sl.oto-duong-bo}} và
 
 **Bớt chủ yếu ở tốc độ, quãng đường và trang bị an toàn.** Ba điểm nên soi trước khi so giá:
 
-- **Túi khí:** VnExpress chỉ liệt kê túi khí cho người lái trên VF 2, trong khi Kia Morning có 2 túi khí. VF 2 vẫn có chống bó cứng phanh và kiểm soát lực kéo. Nhà có người hay ngồi ghế phụ thì đây là khác biệt đáng cân nhắc.
+- **Túi khí:** VinFast ghi VF 2 có 1 túi khí, trong khi VnExpress ghi Kia Morning có 2 túi khí. VF 2 vẫn có chống bó cứng phanh và kiểm soát lực kéo. Nhà có người hay ngồi ghế phụ thì đây là khác biệt đáng cân nhắc.
 - **Tốc độ:** VF 2 chạy tối đa {{sl.oto-vf2-vt}}. Znews ngày 11/07/2026 cho biết phần lớn cao tốc quy định tối thiểu {{sl.oto-cao-toc-min}}, nên xe đủ điều kiện vào nhưng còn rất ít dư địa để vượt. Báo khuyên đi làn bên phải và sạc đầy trước khi vào.
-- **Quãng đường:** VF 2 đi tối đa {{sl.oto-vf2-km}} theo chuẩn NEDC, Xiaoma bản tiêu chuẩn {{sl.oto-xiaoma-km}}. Đây là số đo trong điều kiện thử nghiệm, đi thật có điều hòa và chở đủ người thường ngắn hơn.
+- **Quãng đường:** VF 2 đi tối đa {{sl.oto-vf2-km}} theo chuẩn NEDC, Xiaoma bản tiêu chuẩn {{sl.oto-xiaoma-km}} theo chuẩn CLTC, nên hai con số không so thẳng với nhau được. Đây là số đo trong điều kiện thử nghiệm, đi thật có điều hòa và chở đủ người thường ngắn hơn.
 
 VinFast đang miễn phí 10 lượt sạc mỗi tháng tại trạm V-Green đến hết 10/2/2029, theo Dân trí ngày 24/12/2026. Ai không có chỗ sạc ở nhà nên xem trạm gần nhất cách bao xa, vì ưu đãi chỉ có ích khi trạm tiện đường.
 
