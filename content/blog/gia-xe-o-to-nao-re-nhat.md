@@ -8,14 +8,14 @@ category: chon-xe
 tool: /le-phi-thi-bang-lai
 cars: []
 anh:
-  - tim: "small electric car vietnam street"
-    alt: "Ô tô cỡ nhỏ trên đường phố Việt Nam"
-  - tim: "vinfast electric car"
-    alt: "Ô tô điện VinFast cỡ nhỏ"
-  - tim: "cars parked street hanoi"
-    alt: "Ô tô đỗ bên đường ở Hà Nội"
-  - tim: "vietnam highway cars"
-    alt: "Ô tô chạy trên đường lớn ở Việt Nam"
+  - pexels: "36292820"
+    alt: "Ô tô điện cỡ nhỏ chạy trên phố Hà Nội"
+  - pexels: "30452456"
+    alt: "Ô tô điện cỡ nhỏ đỗ trước quán cà phê ở TP.HCM"
+  - pexels: "36292815"
+    alt: "Ô tô đỗ kín hai bên một con phố Hà Nội"
+  - pexels: "36779249"
+    alt: "Ô tô và xe máy cùng qua một ngã rẽ trong phố"
 summary: "Tìm giá xe ô tô nào rẻ nhất, bạn sẽ gặp nhiều danh sách mà mỗi nơi xếp một xe đứng đầu, có nơi còn ghi giá đã cũ. Con số in to cũng chưa phải số tiền bạn thật sự phải trả. Xem bảng giá ra biển của từng mẫu và khoản tiền hằng tháng nên tính trước khi xuống cọc."
 faq:
   - q: "Ô tô rẻ nhất Việt Nam hiện nay là xe nào?"
@@ -57,7 +57,7 @@ Các danh sách trên mạng lệch nhau chủ yếu vì khác thời điểm. V
 
 Ba xe điện lấy từ bảng của Thể Thao 24/7 ngày 01/12/2026, hai xe xăng lấy từ VnExpress, tra ngày {{sl.oto-i10-lb1.ngay}}. Hai nơi tính các khoản phí nhỏ hơi khác nhau nên số lẻ có thể lệch. Giá chưa trừ khuyến mãi, chưa gồm bảo hiểm thân vỏ. Xe xăng ở Hà Nội có thể cao hơn số trong bảng, vì mức trước bạ do từng địa phương quyết định và VnExpress đang tính chung một mức 10%.
 
-![Ô tô điện VinFast cỡ nhỏ](anh-2)
+![Ô tô điện cỡ nhỏ đỗ trước quán cà phê ở TP.HCM](anh-2)
 
 Lấy Grand i10 làm ví dụ: riêng tiền trước bạ đã {{sl.oto-i10-tb}}, cộng thêm {{sl.oto-bien}} tiền biển số nếu đăng ký ở Hà Nội hoặc TP.HCM. Người mua VF 2 không mất khoản đầu, chỉ còn tiền biển số và các phí nhỏ.
 
@@ -89,7 +89,7 @@ Từ 15/10/2026, Hà Nội áp dụng bảng giá trông giữ xe mới trên l�
 | Vành đai 2 đến Vành đai 3 | 3 triệu đồng | khoảng 5 năm 3 tháng |
 | Ngoài Vành đai 3 | 2 triệu đồng | gần 8 năm |
 
-![Ô tô đỗ bên đường ở Hà Nội](anh-3)
+![Ô tô đỗ kín hai bên một con phố Hà Nội](anh-3)
 
 Riêng khu đô thị lõi, Dân trí tính ra {{sl.oto-gui-loi-nam}} mỗi năm. Gửi ở hầm chung cư thường dễ chịu hơn: một cư dân kể với báo này ngày 29/10/2026 rằng nơi mình ở thu {{sl.oto-gui-chung-cu}} mỗi tháng, nhưng mỗi căn hộ chỉ được một chỗ. Vì thế, **hãy hỏi chỗ đỗ trước khi hỏi giá xe**. Ở tỉnh, nhà có sân thì khoản này gần như bằng không, và chiếc xe rẻ mới thật sự rẻ.
 
@@ -107,7 +107,7 @@ VinFast đang miễn phí 10 lượt sạc mỗi tháng tại trạm V-Green đ�
 
 ## Chọn xe nào theo nhu cầu của bạn?
 
-![Ô tô chạy trên đường lớn ở Việt Nam](anh-4)
+![Ô tô và xe máy cùng qua một ngã rẽ trong phố](anh-4)
 
 - **Đi làm, đưa con đi học trong phố, có chỗ đỗ và chỗ sạc:** VF 2 hoặc Xiaoma là đủ. Nên lái thử cả hai với đúng số người hay chở.
 - **Cả nhà bốn người, thỉnh thoảng về quê xa:** nghiêng về Grand i10 hoặc Morning. Trả nhiều hơn lúc mua, đổi lại đổ xăng ở đâu cũng được.

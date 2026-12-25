@@ -58,6 +58,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 | 2026-12-24 | mu-bao-hiem-dat-chuan | mũ bảo hiểm đạt chuẩn |
 | 2026-12-25 | honda-icon-e-gia-bao-nhieu | Honda ICON e giá bao nhiêu |
 | 2026-12-25 | lop-xe-may-bao-lau-thay | lốp xe máy bao lâu thay |
+| 2026-12-25 | gia-xe-o-to-nao-re-nhat | giá xe ô tô nào rẻ nhất |
 
 ## Title/meta đã sửa (để đo lại sau ≥ 14 ngày)
 
@@ -97,6 +98,11 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
   - Kiểm trùng: chưa bài hay trang công cụ nào nhắm từ khóa lốp; dây curoa, thay nhớt chỉ dẫn link.
   - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: sách Honda đặt giới hạn gai lốp sau 2 mm, cao hơn mức chung 1,6 mm nên áp một mức cho hai bánh là thay lốp sau trễ; Air Blade 125 chở người phải bơm lốp sau 280 kPa còn bản 160 thì không; bảng đổi km ra thời gian; (3) số có nguồn, phần tự tính ghi rõ giả định; (4) không có nội dung luật: chưa đọc được nguyên văn quy định phạt về lốp xe máy nên bài không nêu; (4b) khác nhóm 2 bài còn lại; (4c) giới hạn mòn và áp suất lấy từ sách hãng, giá lốp nêu rõ là bảng tháng 10/2025; (5) không trùng; (6) link /chi-phi-nuoi-xe, /nuoi-xe-may, 3 trang xe, 2 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: mở seo-research; các skill còn lại rà theo tiêu chí trong dang-bai.md, không chạy gói.
   - Ảnh (Pexels, chụp ở Việt Nam, xem lưới rồi ghim): 18715304 (thumbnail), 10030491 (lốp sau SH), 31582427 (hai người đi tay ga), 12741630 (thợ làm bánh xe ở xưởng Honda). Ba ảnh 18715304, 10030491, 12741630 đã dùng ở bài khác; kho không có ảnh cận gai lốp xe máy chụp ở Việt Nam.
+- **Chiều (16:13)**: đăng gia-xe-o-to-nao-re-nhat (từ khóa "giá xe ô tô nào rẻ nhất" lấy nguyên từ gợi ý Google, phụ "giá xe ô tô 2026", "giá xe ô tô giá rẻ"; https://camnangxeviet.com/blog/gia-xe-o-to-nao-re-nhat, PR #122), chủ đề 3 của kế hoạch (18/25), nhóm o-to, cụm Chọn xe. 30 số mới `oto-*`, tra 25/12/2026 (Tiền Phong 06/11, Thể Thao 24/7 01/12, VnExpress, Báo Hải Phòng 11/12, Dân trí 16/10 và 29/10, Znews 11/07).
+  - Title, 3 phương án: "…2026? Đừng vội nhìn giá niêm yết" (chọn: nguyên cụm tìm kiếm, đánh vào chỗ hay tính thiếu, không lộ tên xe); "…? Hỏi chỗ đỗ trước khi hỏi giá"; "…? Xem trước khi đặt cọc".
+  - Kiểm trùng: chưa bài nào nhắm giá ô tô; bằng B và gửi xe máy chỉ dẫn link.
+  - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: đổi phí gửi xe Hà Nội từ 15/10/2026 ra thời gian bằng giá một chiếc VF 2, dòng trước bạ tính nhầm cho xe điện, miễn trước bạ đã kéo dài tới hết 2030 nên không cần mua vội; (3) số có nguồn, phần tự tính ghi rõ; (4) Nghị định 202/2026 dẫn theo VietnamPlus, thuế tiêu thụ đặc biệt dẫn theo VnExpress, chưa đọc văn bản gốc; (4b) khác nhóm 2 bài còn lại; (4c) giá theo báo, chưa đối chiếu trang hãng; (5) không trùng; (6) link /le-phi-thi-bang-lai, /muc-phat-o-to, /chi-phi-nuoi-xe, /chon-xe-may, 2 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: mở seo-research; các skill còn lại rà theo tiêu chí trong dang-bai.md, không chạy gói.
+  - Ảnh (Pexels, chụp ở Việt Nam, xem lưới rồi ghim, đều mới): 36292820 (thumbnail), 30452456, 36292815, 36779249.
 - **Việc dở**: sau 01/01/2027 sửa giá ICON e theo mức VAT mới, sau 10/01/2027 thêm mẫu xe máy điện mới của Honda (bài honda-icon-e-gia-bao-nhieu, mục "Mua ngay hay chờ").
 
 ### 2026-12-24
