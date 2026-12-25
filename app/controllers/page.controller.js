@@ -15,16 +15,14 @@ import * as cum from '../models/cum.model.js';
 const WEEKDAYS = ['Chủ nhật', 'Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sáu', 'Thứ Bảy'];
 const weekday = (iso) => WEEKDAYS[new Date(`${iso.slice(0, 10)}T00:00:00Z`).getUTCDay()];
 
-// Khối giá xăng, dầu: mỗi loại một nửa khung; giá từng vùng kèm chênh so với kỳ trước của chính vùng đó
+// Khối giá xăng, dầu (vùng 1): mỗi loại một nửa khung, kèm chênh so với kỳ trước
 function fuelItem(name, x) {
   if (!x) return null;
-  const before = change(x)?.previous || {};
-  const region = (now, old) => {
-    if (!Number.isFinite(now)) return null;
-    const d = Number.isFinite(old) ? now - old : 0;
-    return { price: formatSo(now), ...(d ? { dir: d < 0 ? 'down' : 'up', arrow: d < 0 ? '▼' : '▲', word: d < 0 ? 'giảm' : 'tăng', diff: formatSo(Math.abs(d)) } : {}) };
+  const d = change(x)?.diff;
+  return {
+    name, price: formatSo(x.price), date: formatDate(x.effective.slice(0, 10)), time: x.effective.slice(11, 16),
+    ...(d ? { dir: d < 0 ? 'down' : 'up', arrow: d < 0 ? '▼' : '▲', word: d < 0 ? 'giảm' : 'tăng', diff: formatSo(Math.abs(d)) } : {}),
   };
-  return { name, date: formatDate(x.effective.slice(0, 10)), time: x.effective.slice(11, 16), v1: region(x.price, before.price), v2: region(x.priceRegion2, before.priceRegion2) };
 }
 const fuelBlock = () => [fuelItem('Xăng E10 RON 95-III', ron95()), fuelItem('Dầu DO 0,05S-II', dau())].filter(Boolean);
 

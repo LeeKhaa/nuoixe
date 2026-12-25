@@ -10,21 +10,19 @@ import { parseSo, formatSo, formatVND } from '../../../app/models/so.js';
 
 type QCar = { slug: string; name: string; l100: number; selected: boolean };
 type Quick = { km: number; days: number; price: number; brands: { brand: string; cars: QCar[] }[] };
-type Region = { price: string; dir?: string; arrow?: string; word?: string; diff?: string };
-type Fuel = { name: string; date: string; time: string; v1: Region; v2: Region | null };
+type Fuel = { name: string; price: string; date: string; time: string; dir?: string; arrow?: string; word?: string; diff?: string };
 type Mile = { date: string; dateText: string; title: string; desc: string; done: boolean };
 
 export const loader = () => page.home().data as ViewData;
 
-// Một nửa khung giá: tên loại, vùng 1 (giá lớn, ngày áp dụng cùng hàng), vùng 2 một dòng
-const Delta = ({ r }: { r: Region }) => (r.dir ? <span className={`hm-delta hm-delta--${r.dir}`}><span aria-hidden="true">{r.arrow}</span><span className="visually-hidden">{r.word}</span> {r.diff}</span> : null);
+// Một nửa khung giá: tên loại, vùng 1 + ngày áp dụng cùng hàng, giá và mức tăng giảm
 const FuelItem = ({ x }: { x: Fuel }) => (
   <div className="hm-fuel__i">
     <h3 className="hm-fuel__n">{x.name}</h3>
     <dl className="hm-fuel__d">
-      <dt>Vùng 1 <span className="hm-fuel__date">từ <span className="hm-fuel__time">{x.time} </span>{x.date}</span></dt>
-      <dd className="hm-fuel__price"><strong>{x.v1.price}</strong><span>đ/lít</span><Delta r={x.v1} /></dd>
-      {x.v2 && <div className="hm-fuel__v2"><dt>Vùng 2</dt><dd><b>{x.v2.price}</b> đ/lít <Delta r={x.v2} /></dd></div>}
+      <dt>Vùng 1 <span className="hm-fuel__date">từ {x.time} {x.date}</span></dt>
+      <dd className="hm-fuel__price"><strong>{x.price}</strong><span>đ/lít</span>
+        {x.dir && <span className={`hm-delta hm-delta--${x.dir}`}><span aria-hidden="true">{x.arrow}</span><span className="visually-hidden">{x.word}</span> {x.diff}</span>}</dd>
     </dl>
   </div>
 );

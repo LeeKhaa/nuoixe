@@ -51,10 +51,9 @@ test('trang chủ: giá xăng kỳ này, thuế phí khi mua xe, mốc quy đị
   const fees = JSON.parse(fs.readFileSync(new URL('../data/phi-lan-banh.json', import.meta.url), 'utf8'));
   const x = ron95();
   assert.ok(html.includes(`<strong>${formatSo(x.price)}</strong>`), 'giá xăng');
-  assert.match(html, /<dt>Vùng 1 <span class="hm-fuel__date">từ <span class="hm-fuel__time">\d{2}:\d{2} <\/span>\d{2}\/\d{2}\/\d{4}<\/span><\/dt>/);
-  assert.ok(html.includes(`<dt>Vùng 2</dt><dd><b>${formatSo(x.priceRegion2)}</b>`), 'giá vùng 2');
+  assert.match(html, /<dt>Vùng 1 <span class="hm-fuel__date">từ \d{2}:\d{2} \d{2}\/\d{2}\/\d{4}<\/span><\/dt>/);
   if (dau()) assert.ok(html.includes(`<strong>${formatSo(dau().price)}</strong>`), 'giá dầu');
-  assert.doesNotMatch(html, /Kỳ trước/);
+  assert.doesNotMatch(html, /Kỳ trước|<dt>Vùng 2/);
   assert.doesNotMatch(html, /hm-next|Kỳ điều chỉnh tới/);
   assert.doesNotMatch(html, /Ví dụ: |hm-fuel__imp|Đi 30 km\/ngày bằng/);
   assert.ok(html.includes(`${fees.baoHiem.fee.toLocaleString('vi-VN').replace(/,/g, '.')}`), 'bảo hiểm');

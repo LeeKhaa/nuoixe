@@ -182,7 +182,7 @@ html.js .bl-rail { display: none; }
 /* Trang chủ: điện thoại bỏ khối "Tiền xăng mỗi tháng của bạn" (chủ web 24/12), giá xăng lên đầu */
 .hm-quick { display: none; }
 .hm-fuel { border-top: 0; padding-top: 0; }
-/* Khung giá xăng, dầu gọn (chủ web 24/12, 26/12): "Lịch sử giá" cùng hàng tiêu đề, xăng | dầu, chỉ Vùng 1 */
+/* Khung giá xăng, dầu gọn (chủ web 24/12, 26/12): "Lịch sử giá" cùng hàng tiêu đề, xăng | dầu */
 .hm-fuel .hm-panel__h { flex-wrap: nowrap; align-items: center; margin-bottom: var(--space-2); }
 .hm-fuel .hm-panel__h h2 { flex: 1 1 auto; }
 .hm-fuel__i + .hm-fuel__i { padding-left: var(--space-3); }
@@ -190,8 +190,7 @@ html.js .bl-rail { display: none; }
 .hm-fuel__n { margin-bottom: var(--space-1); font-size: 14px; }
 .hm-fuel__price strong { font-size: 28px; line-height: 36px; }
 .hm-fuel__price .hm-delta { margin-left: 0; }
-.hm-fuel__v2 { display: none; }
-@media (max-width: 599px) { .hm-fuel__time { display: none; } } /* màn hẹp: ngày cùng hàng với "Vùng 1" */
+.hm-fuel__date { display: none; } /* chủ web 26/12: điện thoại không ghi ngày áp dụng */
 /* Công cụ trang chủ: lưới 4×4 thay danh sách chữ */
 .hm-tlist { display: none; }
 .hm-tools .hm-tgrid { display: grid; grid-auto-rows: 1fr; }
