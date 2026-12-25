@@ -3524,6 +3524,22 @@
     }
    ]
   },
+  "suzuki-eeco": {
+   "src": {
+    "name": "Suzuki Việt Nam (ảnh giới thiệu, đăng trên Báo Đầu tư)",
+    "url": "https://baodautu.vn/suzuki-gioi-thieu-mau-xe-tai-van-moi-suzuki-eeco-tai-viet-nam-d467993.html",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh xe",
+     "hex": null,
+     "img": "/img/o-to/suzuki-eeco/anh-xe-656ba925.webp",
+     "w": 640,
+     "h": 361
+    }
+   ]
+  },
   "suzuki-fronx": {
    "src": {
     "name": "VnExpress V-Car",
