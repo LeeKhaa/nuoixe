@@ -1,0 +1,142 @@
+{
+  "hash": "611d5f7bd31c",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:motorcycle tire tread close up vietnam:1:",
+      "nguon": "pexels",
+      "query": "motorcycle tire tread close up vietnam",
+      "chon": 1,
+      "chosen": "pexels:40376121",
+      "ungVien": [
+        "pexels:40376121",
+        "pexels:9305109",
+        "pexels:5803397",
+        "pexels:29740618",
+        "pexels:9266367",
+        "pexels:9305134",
+        "pexels:38202543",
+        "pexels:5803616",
+        "pixabay:1868894",
+        "pixabay:8038240",
+        "pixabay:5833685",
+        "pixabay:1366728"
+      ],
+      "moTa": "Detailed view of a motorcycle wheel with sunlit reflections and blurred background.",
+      "credit": "Ảnh: JM Sena · Pexels",
+      "artist": "JM Sena",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/close-up-of-motorcycle-wheel-in-sunlight-40376121/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:motorbike rear wheel parked street vietnam:1:",
+      "nguon": "pexels",
+      "query": "motorbike rear wheel parked street vietnam",
+      "chon": 1,
+      "chosen": "pexels:38803871",
+      "ungVien": [
+        "pexels:38803871",
+        "pexels:12164175",
+        "pexels:2626668",
+        "pexels:10030491",
+        "pexels:11906952",
+        "pexels:37802925",
+        "pexels:1654328",
+        "pexels:18715304",
+        "pixabay:2077914",
+        "pixabay:5843476",
+        "pixabay:7379683",
+        "pixabay:8104131"
+      ],
+      "moTa": "Stylish black motorcycle parked on a paved street in Dol-de-Bretagne, France.",
+      "credit": "Ảnh: Efrem  Efre · Pexels",
+      "artist": "Efrem  Efre",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/black-motorcycle-parked-in-dol-de-bretagne-38803871/"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:couple riding scooter vietnam street:1:",
+      "nguon": "pexels",
+      "query": "couple riding scooter vietnam street",
+      "chon": 1,
+      "chosen": "pexels:34095207",
+      "ungVien": [
+        "pexels:34095207",
+        "pexels:16462208",
+        "pexels:30200976",
+        "pexels:31582427",
+        "pexels:38869797",
+        "pexels:30726385",
+        "pexels:2136763",
+        "pexels:40550792",
+        "pixabay:7767517",
+        "pixabay:8104131",
+        "pixabay:6753797",
+        "pixabay:6950344"
+      ],
+      "moTa": "A couple on a motorbike in the bustling streets of Bến Tre, Vietnam.",
+      "credit": "Ảnh: NGUYỄN THÀNH NHƠN · Pexels",
+      "artist": "NGUYỄN THÀNH NHƠN",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/motorbike-ride-on-busy-vietnamese-street-34095207/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:mechanic repairing motorbike wheel vietnam:1:",
+      "nguon": "pexels",
+      "query": "mechanic repairing motorbike wheel vietnam",
+      "chon": 1,
+      "chosen": "pexels:18715304",
+      "ungVien": [
+        "pexels:18715304",
+        "pexels:41067372",
+        "pexels:3806275",
+        "pexels:29408661",
+        "pexels:37811569",
+        "pexels:12741656",
+        "pexels:36875807",
+        "pexels:36875806",
+        "pixabay:407186",
+        "pixabay:8499961",
+        "pixabay:5843476",
+        "pixabay:7379683"
+      ],
+      "moTa": "A mechanic working outdoors repairing a motorbike rear wheel with tools scattered around.",
+      "credit": "Ảnh: Hiep Nguyen · Pexels",
+      "artist": "Hiep Nguyen",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/man-fixing-rear-wheel-of-motorbike-18715304/"
+    }
+  ]
+}
