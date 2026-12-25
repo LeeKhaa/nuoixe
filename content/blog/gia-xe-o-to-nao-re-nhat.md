@@ -1,0 +1,119 @@
+---
+title: "Giá xe ô tô nào rẻ nhất 2026? Đừng vội nhìn giá niêm yết"
+description: "Giá xe ô tô nào rẻ nhất cuối năm 2026, ra biển số hết bao nhiêu và khoản nào khiến người mua xe nhỏ dễ vỡ kế hoạch? Xem bảng so sánh trước khi đặt cọc."
+date: 2026-12-25T16:40
+draft: true
+keyword: "giá xe ô tô nào rẻ nhất"
+category: chon-xe
+tool: /le-phi-thi-bang-lai
+cars: []
+anh:
+  - pexels: "36292820"
+    alt: "Ô tô điện cỡ nhỏ chạy trên phố Hà Nội"
+  - pexels: "30452456"
+    alt: "Ô tô điện cỡ nhỏ đỗ trước quán cà phê ở TP.HCM"
+  - pexels: "36292815"
+    alt: "Ô tô đỗ kín hai bên một con phố Hà Nội"
+  - pexels: "36779249"
+    alt: "Ô tô và xe máy cùng qua một ngã rẽ trong phố"
+summary: "Tìm giá xe ô tô nào rẻ nhất, bạn sẽ gặp nhiều danh sách mà mỗi nơi xếp một xe đứng đầu, có nơi còn ghi giá đã cũ. Con số in to cũng chưa phải số tiền bạn thật sự phải trả. Xem bảng giá ra biển của từng mẫu và khoản tiền hằng tháng nên tính trước khi xuống cọc."
+faq:
+  - q: "Ô tô rẻ nhất Việt Nam hiện nay là xe nào?"
+    a: "VinFast VF 2, niêm yết {{sl.oto-vf2}} đã gồm pin (Tiền Phong ngày 06/11/2026). Ô tô chạy xăng thì Kia Morning và Hyundai Grand i10 bản số sàn nằm ở nhóm rẻ nhất."
+  - q: "Ô tô điện còn được miễn lệ phí trước bạ không?"
+    a: "Còn. Nghị định 202/2026/NĐ-CP giữ mức 0% cho lần đăng ký đầu của ô tô điện chạy pin đến hết 31/12/2030."
+  - q: "VinFast VF 2 có được đi cao tốc không?"
+    a: "Được. Znews ngày 11/07/2026 dẫn luật không loại trừ xe theo kích thước. Nhưng xe chạy tối đa {{sl.oto-vf2-vt}} nên chỉ hợp quãng ngắn, đi làn phải."
+  - q: "Lái ô tô điện mini có cần bằng B không?"
+    a: "Có. Xe nhỏ và chạy điện vẫn là ô tô con, bằng A1 hay A của xe máy không dùng được."
+---
+## Giá xe ô tô nào rẻ nhất cuối năm 2026?
+
+**Rẻ nhất là VinFast VF 2, niêm yết {{sl.oto-vf2}}, đã gồm pin. Muốn ô tô chạy xăng thì Kia Morning và Hyundai Grand i10 bản số sàn là hai cái tên rẻ nhất.** Để dễ hình dung, xe tay ga Honda SH bản động cơ lớn đời 2027 vừa ra mắt đã có giá từ {{sl.oto-sh350}}, theo VnExpress ngày 25/12/2026.
+
+| Mẫu xe | Loại | Giá niêm yết |
+|---|---|---|
+| VinFast VF 2 | Điện | {{sl.oto-vf2}} |
+| Bestune Xiaoma, bản tiêu chuẩn | Điện | {{sl.oto-xiaoma}} |
+| VinFast VF 3 Eco | Điện | {{sl.oto-vf3}} |
+| Kia Morning MT | Xăng | {{sl.oto-morning}} |
+| Hyundai Grand i10 MT tiêu chuẩn | Xăng | {{sl.oto-i10}} |
+
+Giá VF 2, VF 3 và i10 theo Tiền Phong ngày 06/11/2026; Xiaoma và Morning theo trang dòng xe của VnExpress, tra ngày {{sl.oto-xiaoma.ngay}}. Riêng Morning, Tiền Phong ghi bản MT thế hệ cũ từ {{sl.oto-morning-cu}}, nên hãy hỏi đại lý còn xe bản nào.
+
+Các danh sách trên mạng lệch nhau chủ yếu vì khác thời điểm. VF 3 chẳng hạn, hồi tháng 7/2026 VnExpress còn ghi {{sl.oto-vf3-cu}}. Đọc bảng nào cũng nên xem ngày trước, xem giá sau.
+
+## Ra biển số thì xe nào còn rẻ?
+
+**Khi cộng đủ giấy tờ, xe điện càng bỏ xa xe xăng.** Lý do nằm ở lệ phí trước bạ: ô tô điện chạy pin đăng ký lần đầu đang được 0%, còn xe xăng phải đóng từ 10% giá tính phí.
+
+| Mẫu xe | Hà Nội, TP.HCM | Tỉnh khu vực II |
+|---|---|---|
+| VinFast VF 2 | {{sl.oto-vf2-lb1}} | {{sl.oto-vf2-lb2}} |
+| Bestune Xiaoma, bản tiêu chuẩn | {{sl.oto-xiaoma-lb1}} | {{sl.oto-xiaoma-lb2}} |
+| VinFast VF 3 Eco | {{sl.oto-vf3-lb1}} | {{sl.oto-vf3-lb2}} |
+| Kia Morning MT | {{sl.oto-morning-lb1}} | {{sl.oto-morning-lb2}} |
+| Hyundai Grand i10 MT tiêu chuẩn | {{sl.oto-i10-lb1}} | {{sl.oto-i10-lb2}} |
+
+Ba xe điện lấy từ bảng của Thể Thao 24/7 ngày 01/12/2026, hai xe xăng lấy từ VnExpress, tra ngày {{sl.oto-i10-lb1.ngay}}. Hai nơi tính các khoản phí nhỏ hơi khác nhau nên số lẻ có thể lệch. Giá chưa trừ khuyến mãi, chưa gồm bảo hiểm thân vỏ. Xe xăng ở Hà Nội có thể cao hơn số trong bảng, vì mức trước bạ do từng địa phương quyết định và VnExpress đang tính chung một mức 10%.
+
+![Ô tô điện cỡ nhỏ đỗ trước quán cà phê ở TP.HCM](anh-2)
+
+Lấy Grand i10 làm ví dụ: riêng tiền trước bạ đã {{sl.oto-i10-tb}}, cộng thêm {{sl.oto-bien}} tiền biển số nếu đăng ký ở Hà Nội hoặc TP.HCM. Người mua VF 2 không mất khoản đầu, chỉ còn tiền biển số và các phí nhỏ.
+
+Vì vậy, khi nhận bảng báo giá xe điện, **hãy tìm dòng "lệ phí trước bạ"**. Với VF 2, nếu dòng đó ghi {{sl.oto-vf2-tb}} thì người lập bảng đã tính theo xe xăng, bạn có quyền yêu cầu làm lại.
+
+### Xe xăng đang giảm giá có đuổi kịp không?
+
+Khoảng cách có hẹp lại. Báo Hải Phòng ngày 11/12/2026 đưa tin Grand i10 được ưu đãi 50 triệu đồng gồm tiền mặt và quà tặng trong tháng 12, bản rẻ nhất còn {{sl.oto-i10-giam}}, ngang tầm VF 3. Nhưng vẫn phải cộng trước bạ và biển số. Bạn nên hỏi rõ bao nhiêu trong đó là tiền mặt, vì quà tặng không làm giảm số tiền phải trả.
+
+## "Mua nhanh kẻo hết miễn trước bạ": có đúng không?
+
+**Không đúng.** Nhiều bài viết cũ ghi ưu đãi trước bạ cho ô tô điện dừng ngày 28/2/2027, và mốc đó dễ thành lý do giục khách chốt cọc trước Tết. Thực tế, theo VietnamPlus ngày 09/06/2026, Nghị định 202/2026/NĐ-CP đã kéo dài mức 0% **đến hết 31/12/2030**, có hiệu lực nối tiếp từ 1/3/2027.
+
+Thuế tiêu thụ đặc biệt cũng vậy. VnExpress ngày 24/04/2026 đưa tin Quốc hội đã thông qua việc giữ mức 3% cho xe điện dưới 9 chỗ tới hết 2030.
+
+Nói cách khác, ưu đãi thuế không phải lý do để vội. Thứ có thể thay đổi nhanh là khuyến mãi của hãng và đại lý. Khi được báo giá đã giảm, hãy yêu cầu ghi tên chương trình và ngày hết hạn vào hợp đồng.
+
+## Tiền gửi xe có thể đuổi kịp giá xe
+
+**Ở nội thành Hà Nội, tiền gửi ô tô vài năm đã bằng giá một chiếc VF 2.** Đây là khoản ít danh sách "xe rẻ nhất" nào nhắc tới.
+
+Từ 15/10/2026, Hà Nội áp dụng bảng giá trông giữ xe mới trên lòng đường, hè phố theo Quyết định 5794/QĐ-UBND. Mức hợp đồng ngày đêm dưới đây theo Dân trí ngày 16/10/2026. Cột cuối do bài tự tính, lấy {{sl.oto-vf2}} chia cho phí gửi mỗi tháng.
+
+| Nơi gửi (Hà Nội) | Phí ngày đêm/tháng | Gửi bao lâu thì bằng giá VF 2 |
+|---|---|---|
+| 12 tuyến phố đô thị lõi | 6 triệu đồng | khoảng 2 năm 7 tháng |
+| Phần còn lại trong Vành đai 1 | 5 triệu đồng | khoảng 3 năm 2 tháng |
+| Vành đai 1 đến Vành đai 2 | 4 triệu đồng | gần 4 năm |
+| Vành đai 2 đến Vành đai 3 | 3 triệu đồng | khoảng 5 năm 3 tháng |
+| Ngoài Vành đai 3 | 2 triệu đồng | gần 8 năm |
+
+![Ô tô đỗ kín hai bên một con phố Hà Nội](anh-3)
+
+Riêng khu đô thị lõi, Dân trí tính ra {{sl.oto-gui-loi-nam}} mỗi năm. Gửi ở hầm chung cư thường dễ chịu hơn: một cư dân kể với báo này ngày 29/10/2026 rằng nơi mình ở thu {{sl.oto-gui-chung-cu}} mỗi tháng, nhưng mỗi căn hộ chỉ được một chỗ. Vì thế, **hãy hỏi chỗ đỗ trước khi hỏi giá xe**. Ở tỉnh, nhà có sân thì khoản này gần như bằng không, và chiếc xe rẻ mới thật sự rẻ.
+
+Ngoài tiền gửi, mỗi năm còn phí đường bộ {{sl.oto-duong-bo}} và bảo hiểm bắt buộc {{sl.oto-tnds}}, theo VnExpress. Bạn có thể đặt cạnh [chi phí nuôi xe máy mỗi tháng](/chi-phi-nuoi-xe) để thấy lên ô tô thì tốn thêm chừng nào, hoặc xem bài [gửi xe máy ở Hà Nội mỗi tháng hết bao nhiêu](/blog/gui-xe-may-o-ha-noi-moi-thang-het-bao-nhieu).
+
+## Xe rẻ nhất thì phải bớt đi thứ gì?
+
+**Bớt chủ yếu ở tốc độ, quãng đường và trang bị an toàn.** Ba điểm nên soi trước khi so giá:
+
+- **Túi khí:** VnExpress chỉ liệt kê túi khí cho người lái trên VF 2, trong khi Kia Morning có 2 túi khí. VF 2 vẫn có chống bó cứng phanh và kiểm soát lực kéo. Nhà có người hay ngồi ghế phụ thì đây là khác biệt đáng cân nhắc.
+- **Tốc độ:** VF 2 chạy tối đa {{sl.oto-vf2-vt}}. Znews ngày 11/07/2026 cho biết phần lớn cao tốc quy định tối thiểu {{sl.oto-cao-toc-min}}, nên xe đủ điều kiện vào nhưng còn rất ít dư địa để vượt. Báo khuyên đi làn bên phải và sạc đầy trước khi vào.
+- **Quãng đường:** VF 2 đi tối đa {{sl.oto-vf2-km}} theo chuẩn NEDC, Xiaoma bản tiêu chuẩn {{sl.oto-xiaoma-km}}. Đây là số đo trong điều kiện thử nghiệm, đi thật có điều hòa và chở đủ người thường ngắn hơn.
+
+VinFast đang miễn phí 10 lượt sạc mỗi tháng tại trạm V-Green đến hết 10/2/2029, theo Dân trí ngày 24/12/2026. Ai không có chỗ sạc ở nhà nên xem trạm gần nhất cách bao xa, vì ưu đãi chỉ có ích khi trạm tiện đường.
+
+## Chọn xe nào theo nhu cầu của bạn?
+
+![Ô tô và xe máy cùng qua một ngã rẽ trong phố](anh-4)
+
+- **Đi làm, đưa con đi học trong phố, có chỗ đỗ và chỗ sạc:** VF 2 hoặc Xiaoma là đủ. Nên lái thử cả hai với đúng số người hay chở.
+- **Cả nhà bốn người, thỉnh thoảng về quê xa:** nghiêng về Grand i10 hoặc Morning. Trả nhiều hơn lúc mua, đổi lại đổ xăng ở đâu cũng được.
+- **Chưa chắc chỗ gửi xe:** khoan mua. Giải quyết chỗ đỗ trước, vì đó là khoản trả mãi.
+- **Chỉ cần tránh mưa nắng vài ngày mỗi tháng:** gọi xe những hôm đó và giữ xe máy có thể đỡ tốn hơn. Bạn xem thêm [cẩm nang chọn xe máy](/chon-xe-may).
+
+Người mới từ xe máy lên ô tô còn một việc nữa: **bằng B**. Đề thi hạng này sẽ đổi từ 1/3/2027, chi tiết ở bài [thi bằng lái B 2027 có gì mới](/blog/thi-bang-lai-b-2027-co-gi-moi). Tiền sát hạch từng phần tra ở trang [lệ phí thi bằng lái](/le-phi-thi-bang-lai), còn các lỗi hay gặp của người mới cầm vô lăng xem ở [mức phạt ô tô](/muc-phat-o-to).
+
+Trước khi đặt cọc, hãy xin đại lý một bảng báo giá ghi riêng năm dòng: giá xe, trước bạ, biển số, bảo hiểm, phí dịch vụ. Gọi thêm một đại lý khác và so từng dòng. Dòng nào chênh nhau nhiều nhất chính là chỗ cần hỏi lại.

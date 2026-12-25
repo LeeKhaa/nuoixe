@@ -4780,6 +4780,396 @@
           "quote": "700.000 – 800.000 VNĐ"
         }
       ]
+    },
+    {
+      "key": "oto-vf2",
+      "value": 188,
+      "unit": "triệu đồng",
+      "note": "Giá niêm yết VinFast VF 2, đã gồm pin (Tiền Phong 06/11/2026)",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://tienphong.vn/diem-danh-xe-gia-re-nhat-viet-nam-tu-188-trieu-da-co-the-mua-oto-post1891900.tpo",
+          "quote": "có giá niêm yết 188 triệu đồng, đã bao gồm pin"
+        }
+      ]
+    },
+    {
+      "key": "oto-vf2-lb1",
+      "value": 204095000,
+      "unit": "đ",
+      "note": "Giá lăn bánh VF 2 ở Hà Nội, TP.HCM (Thể Thao 247, 01/12/2026)",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://thethao247.vn/248272-bang-gia-xe-o-to-vinfast-gia-lan-banh-c191-d440304.html",
+          "quote": "204.095.000"
+        }
+      ]
+    },
+    {
+      "key": "oto-vf2-lb2",
+      "value": 190235000,
+      "unit": "đ",
+      "note": "Giá lăn bánh VF 2 ở tỉnh khu vực II (Thể Thao 247, 01/12/2026)",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://thethao247.vn/248272-bang-gia-xe-o-to-vinfast-gia-lan-banh-c191-d440304.html",
+          "quote": "190.235.000"
+        }
+      ]
+    },
+    {
+      "key": "oto-vf2-tb",
+      "value": 18.8,
+      "unit": "triệu đồng",
+      "note": "10% giá VF 2: khoản trước bạ tính nhầm cho xe điện trong phần dự tính của VnExpress (xe điện đang được 0%)",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://vnexpress.net/oto-xe-may/v-car/dong-xe/vinfast-vf-2-336",
+          "quote": "Phí trước bạ (10%): 18.800.000"
+        }
+      ]
+    },
+    {
+      "key": "oto-vf2-km",
+      "value": 210,
+      "unit": "km",
+      "note": "Quãng đường VF 2 mỗi lần sạc theo chuẩn NEDC (Tiền Phong 06/11/2026)",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://tienphong.vn/diem-danh-xe-gia-re-nhat-viet-nam-tu-188-trieu-da-co-the-mua-oto-post1891900.tpo",
+          "quote": "khoảng 210 km sau mỗi lần sạc đầy theo chuẩn NEDC"
+        }
+      ]
+    },
+    {
+      "key": "oto-vf2-vt",
+      "value": 80,
+      "unit": "km/h",
+      "note": "Tốc độ tối đa VF 2 (Znews 11/07/2026)",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://tech.zingnews.vn/oto-dien-mini-nhu-vinfast-vf-2-co-duoc-phep-chay-tren-cao-toc-post1668114.html",
+          "quote": "tốc độ tối đa ở mức 80 km/h"
+        }
+      ]
+    },
+    {
+      "key": "oto-cao-toc-min",
+      "value": 60,
+      "unit": "km/h",
+      "note": "Tốc độ tối thiểu trên phần lớn tuyến cao tốc (Znews 11/07/2026)",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://tech.zingnews.vn/oto-dien-mini-nhu-vinfast-vf-2-co-duoc-phep-chay-tren-cao-toc-post1668114.html",
+          "quote": "phần lớn tuyến cao tốc tại Việt Nam quy định tốc độ tối thiểu 60 km/h"
+        }
+      ]
+    },
+    {
+      "key": "oto-xiaoma",
+      "value": 199,
+      "unit": "triệu đồng",
+      "note": "Giá niêm yết Bestune Xiaoma bản 170 km (VnExpress, tra 12/2026)",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://vnexpress.net/oto-xe-may/v-car/dong-xe/bestune-xiaoma-346",
+          "quote": "199 triệu"
+        }
+      ]
+    },
+    {
+      "key": "oto-xiaoma-km",
+      "value": 170,
+      "unit": "km",
+      "note": "Quãng đường Bestune Xiaoma bản tiêu chuẩn (VnExpress)",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://vnexpress.net/oto-xe-may/v-car/dong-xe/bestune-xiaoma-346",
+          "quote": "170 km"
+        }
+      ]
+    },
+    {
+      "key": "oto-xiaoma-lb1",
+      "value": 215095000,
+      "unit": "đ",
+      "note": "Giá lăn bánh Xiaoma bản tiêu chuẩn ở Hà Nội, TP.HCM (Thể Thao 247, 01/12/2026)",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://thethao247.vn/63-bang-gia-xe-o-to-bestune-gia-lan-banh-c191-d443089.html",
+          "quote": "215.095.000"
+        }
+      ]
+    },
+    {
+      "key": "oto-xiaoma-lb2",
+      "value": 201235000,
+      "unit": "đ",
+      "note": "Giá lăn bánh Xiaoma bản tiêu chuẩn ở tỉnh khu vực II (Thể Thao 247, 01/12/2026)",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://thethao247.vn/63-bang-gia-xe-o-to-bestune-gia-lan-banh-c191-d443089.html",
+          "quote": "201.235.000"
+        }
+      ]
+    },
+    {
+      "key": "oto-vf3",
+      "value": 285,
+      "unit": "triệu đồng",
+      "note": "Giá niêm yết VinFast VF 3 Eco (Tiền Phong 06/11/2026)",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://tienphong.vn/diem-danh-xe-gia-re-nhat-viet-nam-tu-188-trieu-da-co-the-mua-oto-post1891900.tpo",
+          "quote": "VinFast VF 3 - từ 285 triệu đồng"
+        }
+      ]
+    },
+    {
+      "key": "oto-vf3-cu",
+      "value": 302,
+      "unit": "triệu đồng",
+      "note": "Giá VF 3 hồi tháng 7/2026 (VnExpress 06/07/2026), nay đã giảm",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://vnexpress.net/5-oto-gia-re-nhat-viet-nam-5094054.html",
+          "quote": "trong danh sách 5 ôtô giá rẻ nhất là VF 3 (302 triệu đồng)"
+        }
+      ]
+    },
+    {
+      "key": "oto-vf3-lb1",
+      "value": 301095000,
+      "unit": "đ",
+      "note": "Giá lăn bánh VF 3 Eco ở Hà Nội, TP.HCM (Thể Thao 247, 01/12/2026)",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://thethao247.vn/248272-bang-gia-xe-o-to-vinfast-gia-lan-banh-c191-d440304.html",
+          "quote": "301.095.000"
+        }
+      ]
+    },
+    {
+      "key": "oto-vf3-lb2",
+      "value": 287235000,
+      "unit": "đ",
+      "note": "Giá lăn bánh VF 3 Eco ở tỉnh khu vực II (Thể Thao 247, 01/12/2026)",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://thethao247.vn/248272-bang-gia-xe-o-to-vinfast-gia-lan-banh-c191-d440304.html",
+          "quote": "287.235.000"
+        }
+      ]
+    },
+    {
+      "key": "oto-morning",
+      "value": 349,
+      "unit": "triệu đồng",
+      "note": "Giá niêm yết Kia Morning MT (VnExpress, tra 12/2026)",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://vnexpress.net/oto-xe-may/v-car/dong-xe/kia-morning-66",
+          "quote": "349 triệu"
+        }
+      ]
+    },
+    {
+      "key": "oto-morning-cu",
+      "value": 325,
+      "unit": "triệu đồng",
+      "note": "Giá Kia Morning MT thế hệ cũ (Tiền Phong 06/11/2026)",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://tienphong.vn/diem-danh-xe-gia-re-nhat-viet-nam-tu-188-trieu-da-co-the-mua-oto-post1891900.tpo",
+          "quote": "Morning MT thế hệ cũ được chào bán với giá từ 325 triệu đồng"
+        }
+      ]
+    },
+    {
+      "key": "oto-morning-lb1",
+      "value": 400237000,
+      "unit": "đ",
+      "note": "Giá lăn bánh Morning MT khu vực I (VnExpress, tra 12/2026)",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://vnexpress.net/oto-xe-may/v-car/dong-xe/kia-morning-66",
+          "quote": "400.237.000"
+        }
+      ]
+    },
+    {
+      "key": "oto-morning-lb2",
+      "value": 386377000,
+      "unit": "đ",
+      "note": "Giá lăn bánh Morning MT khu vực II (VnExpress, tra 12/2026)",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://vnexpress.net/oto-xe-may/v-car/dong-xe/kia-morning-66",
+          "quote": "386.377.000"
+        }
+      ]
+    },
+    {
+      "key": "oto-i10",
+      "value": 360,
+      "unit": "triệu đồng",
+      "note": "Giá niêm yết Hyundai Grand i10 hatchback 1.2 MT tiêu chuẩn (Tiền Phong 06/11/2026)",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://tienphong.vn/diem-danh-xe-gia-re-nhat-viet-nam-tu-188-trieu-da-co-the-mua-oto-post1891900.tpo",
+          "quote": "giá niêm yết dao động từ 360 đến 455 triệu đồng"
+        }
+      ]
+    },
+    {
+      "key": "oto-i10-giam",
+      "value": 310,
+      "unit": "triệu đồng",
+      "note": "Giá Grand i10 bản rẻ nhất sau ưu đãi tháng 12/2026 (Báo Hải Phòng 11/12/2026)",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://baohaiphong.vn/tiet-kiem-den-50-trieu-dong-khi-mua-hyundai-grand-i10-trong-thang-12-2026-560661.html",
+          "quote": "sau ưu đãi chỉ còn 310 triệu đồng"
+        }
+      ]
+    },
+    {
+      "key": "oto-i10-lb1",
+      "value": 412337000,
+      "unit": "đ",
+      "note": "Giá lăn bánh Grand i10 1.2 MT tiêu chuẩn khu vực I, chưa trừ ưu đãi (VnExpress, tra 12/2026)",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://vnexpress.net/oto-xe-may/v-car/dong-xe/hyundai-i10-46",
+          "quote": "412.337.000"
+        }
+      ]
+    },
+    {
+      "key": "oto-i10-lb2",
+      "value": 398477000,
+      "unit": "đ",
+      "note": "Giá lăn bánh Grand i10 1.2 MT tiêu chuẩn khu vực II, chưa trừ ưu đãi (VnExpress, tra 12/2026)",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://vnexpress.net/oto-xe-may/v-car/dong-xe/hyundai-i10-46",
+          "quote": "398.477.000"
+        }
+      ]
+    },
+    {
+      "key": "oto-i10-tb",
+      "value": 36,
+      "unit": "triệu đồng",
+      "note": "Lệ phí trước bạ 10% của Grand i10 bản 360 triệu (VnExpress, tra 12/2026)",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://vnexpress.net/oto-xe-may/v-car/dong-xe/hyundai-i10-46",
+          "quote": "Lệ phí trước bạ (10%): 36.000.000"
+        }
+      ]
+    },
+    {
+      "key": "oto-bien",
+      "value": 14,
+      "unit": "triệu đồng",
+      "note": "Phí đăng ký biển số ô tô con ở khu vực I (VnExpress, tra 12/2026)",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://vnexpress.net/oto-xe-may/v-car/dong-xe/hyundai-i10-46",
+          "quote": "Phí đăng ký biển số: 14.000.000"
+        }
+      ]
+    },
+    {
+      "key": "oto-duong-bo",
+      "value": 1560000,
+      "unit": "đ",
+      "note": "Phí sử dụng đường bộ ô tô con cá nhân 1 năm (VnExpress)",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://vnexpress.net/oto-xe-may/v-car/dong-xe/hyundai-i10-46",
+          "quote": "Phí sử dụng đường bộ (1 năm): 1.560.000"
+        }
+      ]
+    },
+    {
+      "key": "oto-tnds",
+      "value": 437000,
+      "unit": "đ",
+      "note": "Bảo hiểm TNDS bắt buộc ô tô con 1 năm (VnExpress)",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://vnexpress.net/oto-xe-may/v-car/dong-xe/hyundai-i10-46",
+          "quote": "Bảo hiểm TNDS (1 năm): 437.000"
+        }
+      ]
+    },
+    {
+      "key": "oto-gui-loi-nam",
+      "value": 72,
+      "unit": "triệu đồng",
+      "note": "Tiền gửi ô tô ngày đêm 1 năm ở đô thị lõi Hà Nội (Dân trí 16/10/2026)",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://dantri.com.vn/o-to-xe-may/chi-phi-nuoi-o-to-o-ha-noi-co-the-tang-them-hang-chuc-trieu-dong-moi-nam-20261016012335531.htm",
+          "quote": "người sử dụng xe sẽ phải chi trả tới 72 triệu đồng/năm"
+        }
+      ]
+    },
+    {
+      "key": "oto-gui-chung-cu",
+      "value": 1.2,
+      "unit": "triệu đồng",
+      "note": "Phí đỗ ô tô 1 tháng ở một chung cư, lời một cư dân (Dân trí 29/10/2026)",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://dantri.com.vn/o-to-xe-may/chua-du-tien-mua-o-to-nguoi-o-chung-cu-lo-mat-cho-do-xe-gia-re-20261028165314063.htm",
+          "quote": "với chi phí 1,2 triệu đồng/tháng"
+        }
+      ]
+    },
+    {
+      "key": "oto-sh350",
+      "value": 153.89,
+      "unit": "triệu đồng",
+      "note": "Giá thấp nhất Honda SH 350i 2027 (VnExpress 25/12/2026)",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://vnexpress.net/honda-sh-350i-2027-ra-mat-viet-nam-gia-tu-153-89-trieu-dong-5159789.html",
+          "quote": "giá từ 153,89 triệu đồng"
+        }
+      ]
     }
   ]
 }
