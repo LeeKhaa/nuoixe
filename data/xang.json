@@ -18,5 +18,24 @@
       "effective": "2026-12-17T15:00",
       "url": "https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-17-12-2026.html"
     }
+  },
+  "dau": {
+    "price": 22350,
+    "example": false,
+    "product": "Dầu điêzen 0,05S Mức 2 (DO 0,05S-II)",
+    "region": "Vùng 1",
+    "priceRegion2": 22790,
+    "effective": "2026-12-24T15:00",
+    "source": {
+      "name": "Petrolimex",
+      "url": "https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-24-12-2026.html",
+      "accessed": "2026-12-26"
+    },
+    "previous": {
+      "price": 22180,
+      "priceRegion2": 22620,
+      "effective": "2026-12-17T15:00",
+      "url": "https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-17-12-2026.html"
+    }
   }
 }
