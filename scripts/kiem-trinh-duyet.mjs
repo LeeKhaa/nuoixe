@@ -59,7 +59,7 @@ export function pickPages(sitemap) {
   const cau = all.filter((p) => /\/cau-\d+$/.test(p));
   const xe = all.filter((p) => /^\/(xe|gia-lan-banh)\/[^/]+$/.test(p));
   const oto = all.filter((p) => /^\/o-to\/[^/]+$/.test(p));
-  const hang = all.filter((p) => /^\/(o-to\/hang|so-sanh-o-to)\/[^/]+$/.test(p));
+  const hang = all.filter((p) => /^\/(o-to\/hang|o-to\/loai|so-sanh-o-to)\/[^/]+$/.test(p));
   const mau = new Set([...blog, ...cau, ...xe, ...oto, ...hang]);
   const rest = all.filter((p) => !mau.has(p));
   const every = (list, n) => list.filter((_, i) => i % Math.max(1, Math.floor(list.length / n)) === 0).slice(0, n);

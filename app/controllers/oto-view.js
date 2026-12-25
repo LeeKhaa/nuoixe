@@ -23,7 +23,7 @@ export const lbVersions = (m) => (m.versions || [{ name: m.min === m.max ? 'Giá
   .map((v) => ({ name: versionName(m, v), price: v.price, dien: !!(m.dien || v.dien) }));
 // Số chỗ theo bảng thông số (6–9 chỗ: bảo hiểm mức cao hơn); chưa có thông số thì tính dưới 6 chỗ
 export const choOf = (m) => ((ts.seats(m.slug) || 0) >= 6 ? 'tu6' : 'duoi6');
-export const lbOpts = (m, v, area) => ({ area, banTai: m.loai === 'ban-tai', dien: v.dien, cho: choOf(m) });
+const lbOpts = (m, v, area) => ({ area, banTai: m.loai === 'ban-tai', dien: v.dien, cho: choOf(m) });
 // Nguồn và cách tính từng khoản (khung "Nguồn và cách tính")
 export const lbNote = (m) => (m.loai === 'ban-tai' ? 'Bán tải: trước bạ bằng 60% mức xe con; chưa cộng phí đường bộ, đăng kiểm.'
   : m.dien ? 'Ô tô điện: trước bạ 0%.' : '');

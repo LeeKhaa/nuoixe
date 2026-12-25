@@ -24,7 +24,7 @@ function fuelList(m) {
   return m.versions ? m.versions.map((v) => fuelOf(m, v, spec, at(v))) : (spec?.versions || [{ name: '' }]).map((v, i) => fuelOf(m, v, spec, i));
 }
 // Mẫu có cả bản xăng lẫn hybrid, điện: chỉ giữ các bản của loại nhiên liệu đó (giá thấp nhất tính theo các bản này)
-export function onlyFuel(m, k) {
+function onlyFuel(m, k) {
   if (!m.versions || !fuelsOf(m).includes(k)) return m;
   const list = fuelList(m), versions = m.versions.filter((_, i) => list[i] === k);
   if (!versions.length || versions.length === m.versions.length) return m;

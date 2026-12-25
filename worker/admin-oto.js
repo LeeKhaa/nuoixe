@@ -14,7 +14,7 @@ const num = (v) => (v === '' || v == null ? null : Number(String(v).replace(/[.\
 const bad = (...errors) => ({ errors });
 export const toText = (d) => `${JSON.stringify(d, null, 1)}\n`;
 // Mỗi dòng 1 cặp cho dễ đọc khi xem khác biệt trên GitHub
-export const pairText = (list) => `[\n${list.map((p) => ` ${JSON.stringify(p)}`).join(',\n')}\n]\n`;
+const pairText = (list) => `[\n${list.map((p) => ` ${JSON.stringify(p)}`).join(',\n')}\n]\n`;
 
 // Nguồn đã có thì ghi lại ngày tra, link mới thì thêm vào danh sách nguồn của hãng → số thứ tự nguồn
 function touchSource(brand, input, today) {

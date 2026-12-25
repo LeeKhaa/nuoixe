@@ -70,7 +70,7 @@ export default function SangTen({ loaderData: d }: Route.ComponentProps) {
             <div className="tk-big"><small>Người mua nộp khi sang tên</small><strong data-r="total" aria-live="polite">{formatVND(r.total)}</strong></div>
             <dl className="tk-rows" data-r="rows">{rows.map(([l, v]) => <div key={l}><dt>{l}</dt><dd>{v}</dd></div>)}</dl>
             <details className="tk-note">
-              <summary>Cách tính · Nguồn</summary>
+              <summary>Nguồn và cách tính</summary>
               <ul><li>{d.rules.truocBa}</li><li>{d.rules.remain} Web dùng giá đề xuất của hãng để ước tính; số thật theo bảng giá của Bộ Tài chính có thể khác.</li><li>{d.rules.dangKy} Giữ biển cũ: {d.rules.keep}; đổi biển mới: {d.rules.change}.</li></ul>
               <table className="table tk-mini"><thead><tr><th>Thời gian đã dùng</th><th className="is-num">Tỷ lệ còn lại</th></tr></thead><tbody>{(d.rules.levels as { label: string; pct: string }[]).map((l) => <tr key={l.label}><td>{l.label}</td><td className="is-num">{l.pct}</td></tr>)}</tbody></table>
               <p>Chưa gồm phí công chứng hợp đồng mua bán. Nguồn: {(d.sources as Src[]).map((s) => <span key={s.url}><a href={s.url} rel="noopener" target="_blank">{s.name}</a> (tra {s.date}) · </span>)}</p>

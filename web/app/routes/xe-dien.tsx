@@ -96,7 +96,7 @@ export default function XeDien({ loaderData: d }: Route.ComponentProps) {
             <dl className="tk-rows" data-r="rows">{rows.map(([l, v]) => <div key={l}><dt>{l}</dt><dd>{v}</dd></div>)}</dl>
             <p className="tk-tier" data-r="tier">{tier} Nhà dùng càng nhiều điện thì sạc xe càng đắt.</p>
             <details className="tk-note">
-              <summary>Cách tính · Nguồn</summary>
+              <summary>Nguồn và cách tính</summary>
               <p><b>Tiền sạc ở nhà</b> = tiền điện cả nhà khi cộng điện sạc xe − tiền điện khi chưa có xe, theo giá bậc thang của EVN (từ {d.effective}), cộng VAT {d.vatPct}%. Điện sạc = km/ngày × {d.days} ngày × mức tiêu thụ hãng công bố. Chưa gồm hao hụt khi sạc, thay pin; sạc ở trạm công cộng có bảng giá riêng.</p>
               <table className="table tk-mini"><thead><tr><th>Bậc</th><th>Điện mỗi tháng</th><th className="is-num">đ/kWh (chưa VAT)</th></tr></thead><tbody>{(d.tiers as { n: number; range: string; price: string }[]).map((t) => <tr key={t.n}><td>{t.n}</td><td>{t.range}</td><td className="is-num">{t.price}</td></tr>)}</tbody></table>
               <p>{d.vatRule} Nguồn VAT: <a href={d.vatSource.url} rel="noopener" target="_blank">{d.vatSource.name}</a>.</p>

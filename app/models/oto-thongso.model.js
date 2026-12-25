@@ -94,7 +94,7 @@ export function table(spec) {
 
 // Giá trị một dòng ở bản đầu tiên có ghi (tìm theo đầu nhãn, vì nhãn nguồn dài: "Công suất máy xăng/dầu (Mã lực)/…")
 // start: chữ đầu nhãn, hoặc hàm (nhãn) => đúng/sai
-export function pickRow(spec, start, i = null) {
+function pickRow(spec, start, i = null) {
   const m = specOf(spec);
   if (!m) return null;
   const ok = typeof start === 'function' ? start : (l) => l.startsWith(start);
