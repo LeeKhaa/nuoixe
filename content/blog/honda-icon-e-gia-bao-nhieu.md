@@ -8,10 +8,10 @@ category: chon-xe
 tool: /xe-dien-hay-xe-xang
 cars: [vision, wave-alpha-110]
 anh:
-  - url: "https://cdn.honda.com.vn/news-motorbike/August2025/KPSb6JR1h2sUYsCh5PC1Yh2gZYrH9lRIchu6DWX5.jpeg"
+  - url: "https://cdn.honda.com.vn/news-motorbike/March2025/NyJr7wApFhnevXaEJBCJ0gSQzJQUzynTZrZHDxBA.jpeg"
     ghi_cong: "Honda Việt Nam"
-    trang: "https://www.honda.com.vn/xe-may/su-kien/honda-viet-nam-cong-bo-chinh-sach-ban-pin-cua-xe-gan-may-dien-icon-e"
-    alt: "Xe máy điện Honda ICON e, giá niêm yết chưa gồm pin"
+    trang: "https://www.honda.com.vn/xe-may/tin-tuc/honda-viet-nam-chao-mung-xuat-xuong-chiec-xe-gan-may-dien-icon-e-dau-tien-cong-nghe-xanh-dong-hanh-cung-tuong-lai-ben-vung"
+    alt: "Xe máy điện Honda ICON e trong ảnh lễ xuất xưởng của hãng"
   - commons: "File:Honda dealer, Au Co, West Lake (6923130608).jpg"
     alt: "Cửa hàng Honda trên đường Âu Cơ, Hà Nội"
   - pexels: "6491783"
