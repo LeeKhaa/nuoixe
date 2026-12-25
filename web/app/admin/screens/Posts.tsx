@@ -1,7 +1,7 @@
 // Màn Bài viết: danh sách bài (đã đăng + nháp), lọc theo chuyên mục, trạng thái, tìm theo tên; cờ việc cần xử lý.
 import { useEffect, useState } from 'react';
 import { api, ago, fold, meta, setHashQuiet, useLoad, when, type ScreenProps } from '../lib';
-import { Busy, ErrorBox, Head, Loading, SearchIcon, TrashIcon } from '../ui';
+import { Busy, ErrorBox, Head, Loading, SearchIcon, Table, TrashIcon } from '../ui';
 import { DeleteDialog, restorePost } from './DeletePost';
 import { HenBadge } from './hen';
 
@@ -40,7 +40,7 @@ export default function Posts({ q: params }: ScreenProps) {
           <option value="">Mọi chuyên mục</option>{Object.entries(m.categories).map(([k, v]: any) => <option key={k} value={k}>{v}</option>)}</select>
         <label className="field__control ad-search"><SearchIcon /><input className="field__input" type="search" placeholder="Tìm theo tên bài" value={f.q} aria-label="Tìm bài" onChange={(e) => setF({ ...f, q: e.target.value })} /></label>
       </div>
-      <div className="table-wrap"><table className="table ad-table ad-posts">
+      <Table className="ad-posts">
         <thead><tr><th>Bài</th><th>Chuyên mục</th><th>Trạng thái</th><th>Cập nhật</th><th>Cần xử lý</th><th></th></tr></thead>
         <tbody>{list.map((x: any) => <tr key={x.slug}>
           <td className="ad-post-title"><a href={`#/bai/${x.slug}`}>{x.title}</a><small className="ad-sub">/blog/{x.slug} · {x.words.toLocaleString('vi-VN')} chữ</small></td>
@@ -51,7 +51,7 @@ export default function Posts({ q: params }: ScreenProps) {
           <td className="ad-cell-act">{x.draft ? null : <a className="ad-ext" href={`/blog/${x.slug}`} target="_blank" rel="noopener" title="Xem trên web" aria-label="Xem trên web">↗</a>}
             <button className="ad-ext ad-ext--del" type="button" title="Xoá bài" aria-label={`Xoá bài ${x.title}`} onClick={() => setDel(x)}><TrashIcon /></button></td>
         </tr>)}</tbody>
-      </table></div>
+      </Table>
       {list.length ? null : <p className="ad-empty">Không có bài nào khớp.</p>}
     </section>
     {p.deleted?.length ? <section className="ad-card">

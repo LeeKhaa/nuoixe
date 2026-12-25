@@ -98,28 +98,37 @@ const LABELS = {
   'Cảnh báo & hỗ trợ tránh va chạm phía trước FCA/ Forward Collision-avoidance Assist': 'Cảnh báo & hỗ trợ tránh va chạm phía trước FCA',
   'Thông báo xe trước khởi hành': 'Thông báo xe phía trước khởi hành', 'Tốc độ tối đa': 'Tốc độ tối đa (km/h)', 'Vận tốc tối đa': 'Tốc độ tối đa (km/h)',
 };
+// Ô nguồn ghi sai, đã đối chiếu: BMW 3 Series là sedan 5 chỗ nhưng nguồn ghi 4 (chưa có trang khác đọc được → bỏ trống);
+// mức ăn xăng theo giấy chứng nhận BMW Việt Nam đăng ở bmw.vn/vi/models/bmw-3-series (tra 25/12/2026)
+const FIX = { 'bmw-3-series': {
+  'Số chỗ': () => null,
+  'Mức tiêu thụ nhiên liệu đường hỗn hợp (lít/100 km)': (name) => (/^330i/.test(name) ? '8,04' : '7,05'),
+} };
+// Dòng nguồn bỏ sót, lấy ở trang hãng: toyota.com.vn/raize (tra 25/12/2026)
+const ADD = { 'toyota-raize': [['Kích thước/trọng lượng', 'Số chỗ', '5']] };
 // Bỏ dòng rác, đổi tên nhãn, 2 nhãn về cùng tên thì giữ ô có giá trị
-function tidyRows(rows) {
+function tidyRows(rows, slug, name) {
   const out = new Map();
   for (const [label, value] of rows) {
     if (JUNK.test(label)) continue;
-    const l = LABELS[label] || label, x = cleanValue(l, value);
+    const l = LABELS[label] || label, fix = FIX[slug]?.[l];
+    const x = fix ? fix(name) : cleanValue(l, value);
     if (out.get(l) == null) out.set(l, x);
   }
   return [...out];
 }
 
-export function tidyVersions(versions) {
+export function tidyVersions(versions, slug) {
   return versions.filter((v) => !/\(clone\)/i.test(v.name)).map((v) => ({
     ...v,
     name: v.name.replace(/Carerra/g, 'Carrera').replace(/Ð/g, 'Đ'),
-    groups: v.groups.map(([g, rows]) => [g, tidyRows(rows)]).filter(([, rows]) => rows.length),
+    groups: v.groups.map(([g, rows]) => [g, tidyRows([...rows, ...(ADD[slug] || []).filter((a) => a[0] === g).map(([, l, x]) => [l, x])], slug, v.name)]).filter(([, rows]) => rows.length),
   }));
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
   const file = new URL('../data/o-to-thong-so.json', import.meta.url).pathname;
   const data = JSON.parse(fs.readFileSync(file, 'utf8'));
-  for (const m of Object.values(data.models)) m.versions = tidyVersions(m.versions);
+  for (const [slug, m] of Object.entries(data.models)) m.versions = tidyVersions(m.versions, slug);
   fs.writeFileSync(file, JSON.stringify(data) + '\n');
 }

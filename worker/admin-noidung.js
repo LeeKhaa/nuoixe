@@ -1,10 +1,10 @@
-// API trang quản trị: Nội dung (#/noi-dung) — thêm/sửa xe, sửa giá ô tô, sửa 4 trang trụ cột, mốc quy định, thêm/bớt dòng mức phạt.
+// API trang quản trị: Nội dung (#/noi-dung) — thêm/sửa xe (ô tô ở admin-oto.js), sửa 4 trang trụ cột, mốc quy định, thêm/bớt dòng mức phạt.
 // Mỗi lần lưu là một commit vào main. Kiểm kỹ trước khi ghi: lưu sai là bản dựng lỗi, web không cập nhật.
 import { parseDocument } from 'yaml';
 import { json, fail, GhError, mainHead, commitFiles, readText, toB64, meta } from './admin-core.js';
 import { validate as validateXe, TYPES, STATUS, METHODS } from '../app/models/xe.model.js';
 import { validate as validateMoc } from '../app/models/moc.model.js';
-import { validate as validateOto, KINDS as OTO_KINDS } from '../app/models/oto.model.js';
+import { otoRoute } from './admin-oto.js';
 
 const vnDay = (now = Date.now()) => new Date(now + 7 * 3600e3).toISOString().slice(0, 10);
 const httpsUrl = (u) => { try { return new URL(u).protocol === 'https:'; } catch { return false; } };
@@ -12,7 +12,7 @@ const host = (u) => new URL(u).hostname.replace(/^www\./, '');
 const text = (d) => `${JSON.stringify(d, null, 2)}\n`;
 const str = (s, n) => String(s ?? '').replace(/\s+/g, ' ').trim().slice(0, n);
 const num = (v) => (v === '' || v == null ? null : Number(v));
-const XE = 'data/xe.json', MOC = 'data/moc-quy-dinh.json', OTO = 'data/o-to.json';
+const XE = 'data/xe.json', MOC = 'data/moc-quy-dinh.json';
 export const PHAT = { 'xe-may': 'data/phat-xe-may.json', 'o-to': 'data/phat-o-to.json' };
 export const HUBS = ['nuoi-xe-may', 'mua-xe-tra-gop', 'chon-xe-may', 'luat-xe-may'];
 const hubPath = (id) => `content/cum/${id}.md`;
@@ -54,32 +54,6 @@ export function mergeXe(data, input, today) {
   const errors = validateXe(out);
   if (errors.length) return { errors };
   return { data: out, message: `${isNew ? 'Thêm xe' : 'Sửa xe'}: ${next.brand} ${next.name}` };
-}
-
-// ---------- Ô tô: sửa phiên bản + giá một mẫu ----------
-// Mọi bản lưu cùng một nguồn (link nhập ở form): link đã có trong nguồn của hãng thì ghi lại ngày tra, chưa có thì thêm nguồn.
-export function mergeOto(data, input, today) {
-  const slug = str(input.slug, 80);
-  const orig = data.models.find((m) => m.slug === slug);
-  if (!orig) return { errors: ['Không có mẫu xe này.'] };
-  const url = str(input.url, 500);
-  if (!httpsUrl(url)) return { errors: ['Cần link nguồn https (trang hãng hoặc đại lý ủy quyền, không lấy trang báo/rao bán).'] };
-  if (!OTO_KINDS[input.kind]) return { errors: ['Chọn loại nguồn: trang chính hãng hoặc trang đại lý.'] };
-  const versions = (input.versions || []).map((v) => ({ name: str(v.name, 80), price: num(v.price) })).filter((v) => v.name || v.price);
-  if (!versions.length) return { errors: ['Cần ít nhất một phiên bản.'] };
-  if (versions.some((v) => !v.name || !Number.isInteger(v.price))) return { errors: ['Mỗi phiên bản cần tên và giá (số nguyên, đồng).'] };
-  const brands = data.brands.map((b) => (b.name === orig.brand ? { ...b, sources: b.sources.map((x) => ({ ...x })) } : b));
-  const b = brands.find((x) => x.name === orig.brand);
-  let i = b.sources.findIndex((x) => x.url === url);
-  if (i < 0) { b.sources.push({ name: str(input.sourceName, 80) || host(url), url, accessed: today, kind: input.kind }); i = b.sources.length - 1; }
-  else b.sources[i] = { ...b.sources[i], accessed: today, kind: input.kind };
-  const next = { ...orig, versions };
-  delete next.range;
-  if (i) next.src = i; else delete next.src;
-  const out = { ...data, updated: today, brands, models: data.models.map((m) => (m.slug === slug ? next : m)) };
-  const errors = validateOto(out);
-  if (errors.length) return { errors };
-  return { data: out, message: `Sửa giá ô tô: ${orig.brand} ${orig.name}` };
 }
 
 // ---------- Trang trụ cột ----------
@@ -202,21 +176,7 @@ export async function noiDungRoute(route, request, env) {
     if (r.errors) return fail(422, r.errors[0], { errors: r.errors });
     return json({ ok: true, commit: await commit(env, head, `${r.message}\n\nSửa từ trang quản trị. Nguồn: ${str(body.url, 500)}`, XE, text(r.data)) });
   }
-  if (what === 'o-to') {
-    const f = await read(env, OTO, head);
-    const data = JSON.parse(f.text);
-    if (m === 'GET') {
-      const slug = url.searchParams.get('slug');
-      const model = slug ? data.models.find((x) => x.slug === slug) : null;
-      const srcOf = (x) => data.brands.find((b) => b.name === x.brand).sources[x.src ?? 0];
-      return json({ sha: f.sha, kinds: OTO_KINDS, model, source: model && srcOf(model), sources: model && data.brands.find((b) => b.name === model.brand).sources,
-        list: data.models.map((x) => { const p = x.versions ? x.versions.map((v) => v.price) : [x.range.min, x.range.max]; return { slug: x.slug, brand: x.brand, name: x.name, n: x.versions?.length || 0, min: Math.min(...p), max: Math.max(...p), accessed: srcOf(x).accessed }; }) });
-    }
-    if (body.sha && body.sha !== f.sha) return conflict();
-    const r = mergeOto(data, body, today);
-    if (r.errors) return fail(422, r.errors[0], { errors: r.errors });
-    return json({ ok: true, commit: await commit(env, head, `${r.message}\n\nSửa từ trang quản trị. Nguồn: ${str(body.url, 500)}`, OTO, `${JSON.stringify(r.data, null, 1)}\n`) });
-  }
+  if (what === 'o-to') return otoRoute(m, url, body, { env, head, today });
   if (what === 'tru-cot') {
     const id = url.searchParams.get('id') || body?.id;
     if (!HUBS.includes(id)) {

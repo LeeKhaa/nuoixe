@@ -74,6 +74,7 @@ export async function build({ react = process.env.NO_REACT !== '1' } = {}) {
   write(path.join(DIST, 'ban-dung.txt'), `${commitSha()}\n`);
   // Trang quản trị: dữ liệu cho trình soạn bài (ô số, xe, đường dẫn, tóm tắt từng bài)
   write(path.join(DIST, 'admin', 'meta.json'), JSON.stringify(adminMeta(paths)));
+  write(path.join(DIST, 'admin', 'o-to.json'), JSON.stringify(adminCtrl.otoStatus()));
   const v = assetVersion();
   if (react) console.log(`Bản React: ${gopReact(DIST, { v })} trang`);
   versionAssets(DIST, v);

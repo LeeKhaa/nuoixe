@@ -1,5 +1,5 @@
 // Menu bên trái trang quản trị. key khớp với màn hình đang mở (useAdmin → parseHash).
-import type { ReactNode } from 'react';
+import { useEffect, useState, type ReactNode } from 'react';
 
 const I = ({ d }: { d: string }) => <svg viewBox="0 0 24 24" aria-hidden="true"><path d={d} /></svg>;
 export const NAV: { key: string; href: string; label: string; icon: ReactNode }[] = [
@@ -17,14 +17,23 @@ export const NAV: { key: string; href: string; label: string; icon: ReactNode }[
 ];
 
 export function AdminNav({ siteName, current, email }: { siteName: string; current: string; email: string }) {
+  // Điện thoại: menu gập sau nút ☰, chọn mục xong thì tự đóng
+  const [open, setOpen] = useState(false);
+  useEffect(() => {
+    const close = () => setOpen(false);
+    window.addEventListener('hashchange', close);
+    return () => window.removeEventListener('hashchange', close);
+  }, []);
   return (
-    <aside className="ad-side" aria-label="Menu quản trị">
+    <aside className={`ad-side${open ? ' is-open' : ''}`} aria-label="Menu quản trị">
       <a className="ad-brand" href="#/">
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 12l4-4M7 15h10" /></svg>
-        <span><b>{siteName}</b><small>Quản trị</small></span>
+        <span><b>{siteName}</b><small>{NAV.find((n) => n.key === current)?.label || 'Quản trị'}</small></span>
       </a>
-      <nav className="ad-nav">
-        {NAV.map((n) => <a key={n.key} href={n.href} data-nav={n.key} aria-current={n.key === current ? 'page' : undefined}>{n.icon}{n.label}</a>)}
+      <button type="button" className="ad-menu" aria-expanded={open} aria-controls="ad-nav" aria-label={open ? 'Đóng menu' : 'Mở menu'} onClick={() => setOpen(!open)}>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d={open ? 'M6 6l12 12M18 6L6 18' : 'M4 7h16M4 12h16M4 17h16'} /></svg></button>
+      <nav className="ad-nav" id="ad-nav">
+        {NAV.map((n) => <a key={n.key} href={n.href} onClick={() => setOpen(false)} data-nav={n.key} aria-current={n.key === current ? 'page' : undefined}>{n.icon}{n.label}</a>)}
       </nav>
       <div className="ad-side__foot">
         <a href="/" target="_blank" rel="noopener">Xem web ↗</a>

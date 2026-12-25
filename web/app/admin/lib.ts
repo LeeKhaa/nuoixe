@@ -78,6 +78,17 @@ export function toast(msg: string, kind: Toast['kind'] = 'info') {
   clearTimeout(toastTimer);
   toastTimer = setTimeout(() => toasts.set(null), kind === 'danger' ? 8000 : 4000);
 }
+// Lưu qua API nội dung: báo mã commit, hoặc gộp các lỗi máy chủ trả về
+export async function saveContent(path: string, body: unknown) {
+  try {
+    const r = await api(path, { method: 'POST', body });
+    toast(`Đã lưu (commit ${r.commit}). Web cập nhật sau vài phút.`, 'success');
+    return true;
+  } catch (e: any) {
+    toast(e?.data?.errors?.length > 1 ? e.data.errors.join(' · ') : e.message, 'danger');
+    return false;
+  }
+}
 export type Banner = { key: string; kind: string; node: React.ReactNode };
 export const banners = store<Banner[]>([]);
 export function banner(key: string, node: React.ReactNode | null, kind = 'danger') {

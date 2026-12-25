@@ -2,7 +2,7 @@
 // Mỗi việc có trạng thái và ghi chú; lưu ở Cloudflare KV (worker/admin-flow.js). Có bản sao lưu hằng ngày.
 import { useEffect, useRef, useState } from 'react';
 import { api, ago, meta, money, setHashQuiet, toast, useLoad, type ApiError, type ScreenProps } from '../lib';
-import { Busy, Dialog, DlgHead, ErrorBox, Head, Loading, ReloadBtn, TrashIcon } from '../ui';
+import { Busy, Dialog, DlgHead, ErrorBox, Head, Loading, ReloadBtn, Table, TrashIcon } from '../ui';
 import { BOT_BADGE } from './Review';
 import { Detail as RunDetail } from './Runs';
 import { pos } from './Seo';
@@ -77,10 +77,10 @@ function BotStats() {
     </div>
     {nhom.length ? <><h3 className="ad-h3">Lỗi kiểm bài hay gặp (lần thử cuối của bài trượt)</h3>
       <ul className="ad-bars">{nhom.map(([g, n]: [string, number]) => <li key={g}><span>{g}</span><i style={{ width: `${(n / nhom[0][1]) * 100}%` }} /><b>{n}</b></li>)}</ul></> : null}
-    <div className="table-wrap"><table className="table ad-table"><thead><tr><th>#</th><th>Việc</th><th>Kết quả</th><th>Lỗi lần thử cuối</th></tr></thead>
+    <Table><thead><tr><th>#</th><th>Việc</th><th>Kết quả</th><th>Lỗi lần thử cuối</th></tr></thead>
       <tbody>{list.map((x: any) => <tr key={x.so}><td>{x.so}</td><td><b>{x.key}</b><br /><small className="ad-muted">{x.loai === 'sua' ? 'Sửa bài cũ' : 'Bài mới'} · {ago(x.at)}{x.provider ? ` · ${x.provider}` : ''}{x.tries ? ` · ${x.tries} lần thử` : ''}</small></td>
         <td><span className={`badge badge--${KQ[x.kq]?.[1] || 'neutral'}`}>{KQ[x.kq]?.[0] || x.kq}</span>{x.duyet ? <small className="ad-muted"> · {x.duyet === 'duyet' ? 'đã duyệt' : 'từ chối'}</small> : null}</td>
-        <td><small>{(x.errors || []).slice(0, 3).join(' · ')}</small>{x.run ? <> <a href={runHref(x.run)}>lần chạy →</a></> : null}</td></tr>)}</tbody></table></div>
+        <td><small>{(x.errors || []).slice(0, 3).join(' · ')}</small>{x.run ? <> <a href={runHref(x.run)}>lần chạy →</a></> : null}</td></tr>)}</tbody></Table>
   </>;
 }
 
@@ -184,7 +184,7 @@ export default function Plan({ q }: ScreenProps) {
           <div className="segmented ad-seg" role="tablist" aria-label="Lọc">{FILTERS.map(([k, t]) =>
             <button key={k} className="segmented__item" type="button" role="tab" aria-selected={f === k} onClick={() => setF(k)}>{t} <span className="ad-n">{items.filter((x) => inFilter(x, k)).length}</span></button>)}</div>
         </div>
-        <div className="table-wrap"><table className="table ad-table ad-plan__table">
+        <Table className="ad-plan__table">
           <thead><tr><th>Việc</th><th>Bài</th><th>Trạng thái</th><th>Bot</th><th>Ghi chú</th><th></th></tr></thead>
           <tbody>{list.map((x) => <tr key={x.id} className={x.status === 'xong' || x.status === 'bo-qua' ? 'is-done' : ''}>
             <td><div className="ad-plan__what">{x.kind === 'seo' ? <span className="badge badge--primary">Google</span> : <span className="badge badge--neutral">Ý tưởng</span>}<b>{x.text}</b></div>
@@ -202,7 +202,7 @@ export default function Plan({ q }: ScreenProps) {
             <td className="ad-cell-act"><button className="ad-ext ad-ext--del" type="button" title="Xoá việc" aria-label={`Xoá việc ${x.text}`}
               onClick={() => { if (confirm(`Xoá việc “${x.text}” khỏi kế hoạch?`)) send({ op: 'remove', id: x.id }, 'Đã xoá việc.'); }}><TrashIcon /></button></td>
           </tr>)}</tbody>
-        </table></div>
+        </Table>
         {giao ? <GiaoDialog x={giao} titles={titles} cars={m.cars || []} onDone={(items, so) => { setItems(items); setTrack(so); }} onClose={() => setGiao(null)} /> : null}
         {track ? <TrackDialog so={track} onClose={() => setTrack(null)} onChange={() => api('plan').then((r) => setItems(r.items), () => {})} /> : null}
         {list.length ? null : <p className="ad-empty">{items.length ? 'Không có việc nào ở mục này.' : 'Chưa có việc nào. Thêm ý tưởng ở ô trên, hoặc bấm “Thêm vào kế hoạch” ở gợi ý từ Google bên dưới.'}</p>}
@@ -217,7 +217,7 @@ export default function Plan({ q }: ScreenProps) {
           : !seo.d ? <p className="ad-muted">Đang tải…</p>
           : !seo.d.near.length ? <p className="ad-muted">Chưa có từ khoá nào ở vị trí 8–20 đủ lượt hiển thị. Quay lại sau vài tuần.</p>
           : <><p className="ad-muted ad-near__tip">Người ta đã tìm các từ khoá này mà bài còn ở trang 2. Thêm vào kế hoạch rồi bổ sung đoạn trả lời đúng ý từ khoá (hoặc một câu hỏi đáp) vào bài.</p>
-            <div className="table-wrap"><table className="table ad-table ad-table--num ad-plan__seo">
+            <Table className="ad-table--num ad-plan__seo">
               <thead><tr><th>Từ khoá</th><th>Vị trí</th><th>Hiển thị</th><th>Bấm</th><th>Bài</th><th></th></tr></thead>
               <tbody>{seo.d.near.map((r: any) => {
                 const s = isPost(r.path) ? r.path.slice(6) : '';
@@ -225,7 +225,7 @@ export default function Plan({ q }: ScreenProps) {
                   <td className="ad-seo__page">{s ? <a href={`#/bai/${s}`}>{titles[s] || s}</a> : <code>{r.path}</code>}</td>
                   <td className="ad-cell-act">{have.has(keyOf(r.query)) ? <span className="badge badge--success">Đã có</span>
                     : <Busy run={() => send({ op: 'add', kind: 'seo', text: r.query, slug: s, stats: { position: r.position, impressions: r.impressions, clicks: r.clicks } }, 'Đã thêm vào kế hoạch.')}>Thêm vào kế hoạch</Busy>}</td></tr>;
-              })}</tbody></table></div></>}
+              })}</tbody></Table></>}
       </section>
       <section className="ad-card ad-card--flush">
         <div className="ad-card__head"><h2>Bản sao lưu</h2><span className="ad-muted">Kế hoạch và lịch hẹn giờ đăng tự sao lưu mỗi ngày lúc 3 giờ sáng (khi có thay đổi), giữ 60 ngày</span></div>

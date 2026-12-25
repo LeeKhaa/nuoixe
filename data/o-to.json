@@ -1469,6 +1469,7 @@
    "slug": "bmw-5-series",
    "brand": "BMW",
    "name": "5 Series",
+   "kieu": "sedan",
    "range": {
     "min": 2589000000,
     "max": 2589000000
@@ -2346,6 +2347,7 @@
    "slug": "mercedes-benz-v-class",
    "brand": "Mercedes-Benz",
    "name": "V-Class",
+   "kieu": "mpv",
    "versions": [
     {
      "name": "V 300 Avantgarde",

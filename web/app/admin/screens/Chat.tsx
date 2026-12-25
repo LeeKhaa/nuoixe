@@ -2,7 +2,7 @@
 // Chỉ đọc bộ đếm có sẵn trong KV; web không lưu nội dung câu hỏi, trừ câu người dùng chấm 👎 (90 ngày, không kèm IP).
 import { Fragment, useState } from 'react';
 import { api, toast, useLoad, when } from '../lib';
-import { Busy, ErrorBox, Head, Loading, NewPostBtn, ReloadBtn } from '../ui';
+import { Busy, ErrorBox, Head, Loading, NewPostBtn, ReloadBtn, Table } from '../ui';
 
 const dm = (iso: string) => iso.slice(5, 10).split('-').reverse().join('/');
 
@@ -14,7 +14,7 @@ export default function Chat() {
   if (!L.data) return <>{head}<Loading /></>;
   const t = L.data;
   const ai = <section className="ad-card">
-    <div className="ad-card__head"><h2>Cấu hình AI</h2></div>
+    <div className="ad-card__head"><h2>Cấu hình</h2></div>
     {t.providers.length ? <dl className="ad-dl">{t.providers.map((p: any, i: number) => <Fragment key={p.name}><dt>{i === 0 ? 'Dùng trước' : 'Dự phòng'}</dt><dd><b>{p.name}</b> · {p.model}<small className="ad-sub">model lỗi thì thử {p.fallback}</small></dd></Fragment>)}
       <dt>Giới hạn</dt><dd>{t.limits.perUser} câu/người/ngày · {t.limits.total} câu/ngày cả web</dd></dl>
       : <div className="alert alert--warning"><p>Chưa có khóa AI (GEMINI_API_KEY hoặc GROQ_API_KEY): trợ lý chỉ trả lời các câu có sẵn.</p></div>}
@@ -37,12 +37,12 @@ export default function Chat() {
     <div className="ad-grid2">
       <section className="ad-card">
         <div className="ad-card__head"><h2>Đánh giá theo ngày</h2><span className="ad-muted">Giờ Việt Nam</span></div>
-        <table className="table ad-table ad-fb">
+        <Table className="ad-fb">
           <thead><tr><th>Ngày</th><th>👍</th><th>👎</th><th className="ad-fb__bar-h"><span className="visually-hidden">Biểu đồ</span></th></tr></thead>
           <tbody>{t.feedback.map((x: any) => <tr key={x.day}><td>{dm(x.day)}{x.day === t.today ? <> <span className="ad-muted">hôm nay</span></> : null}</td>
             <td>{x.up || <span className="ad-muted">0</span>}</td><td>{x.down || <span className="ad-muted">0</span>}</td>
             <td><span className="ad-fb__bar" aria-hidden="true"><span className="ad-fb__up" style={{ width: `${(x.up / max) * 100}%` }} /><span className="ad-fb__down" style={{ width: `${(x.down / max) * 100}%` }} /></span></td></tr>)}</tbody>
-        </table>
+        </Table>
       </section>
       {ai}
     </div>

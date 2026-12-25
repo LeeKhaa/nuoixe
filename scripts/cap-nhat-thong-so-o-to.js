@@ -46,6 +46,8 @@ export const DOI = {
   'vinfast-vf-6': 'vinfast-vf-6-2023-305', 'vinfast-vf-8': 'vinfast-vf-8-2024-356',
   'hyundai-palisade': 'hyundai-palisade-2023-295', 'mercedes-benz-gls': 'mercedes-gls-2025-419',
 };
+// V-Car còn đăng bảng của đời trước (đã đối chiếu trang hãng: BMW 5 Series bán đời G60, V-Class bán V 300): không lấy, dùng bản chép tay
+export const DOI_CU = ['bmw-5-series', 'mercedes-benz-v-class'];
 export const norm = (s) => s.replace(/^mercedes-benz-/, 'mercedes-').replace(/^mg(\d)/, 'mg-mg$1').replace(/^mazda(\d)/, 'mazda-mazda$1')
   .replace(/^bmw-(\d)-series.*/, 'bmw-series-$1').replace(/^kia-new-/, 'kia-').replace(/-(hoan-toan-moi|moi|the-all-new|the-he-moi)$/, '');
 const base = (v) => v.replace(/-\d+$/, '');
@@ -219,6 +221,7 @@ async function main() {
   const today = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10);
   const old = fs.existsSync(FILE) ? JSON.parse(fs.readFileSync(FILE, 'utf8')) : { models: {} };
   const { models, errors, missing } = await crawl();
+  for (const slug of DOI_CU) delete models[slug];
   // V-Car không có: trang hãng, rồi bản chép tay
   const cars = JSON.parse(fs.readFileSync(CARS, 'utf8')).models;
   for (const [slug, pg] of Object.entries(PAGES)) {
@@ -236,14 +239,14 @@ async function main() {
   for (const slug of Object.keys(models)) { const i = missing.indexOf(slug); if (i >= 0) missing.splice(i, 1); }
   const merged = {};
   for (const [slug, m] of Object.entries(models)) {
-    m.versions = tidyVersions(m.versions);
+    m.versions = tidyVersions(m.versions, slug);
     const prev = old.models[slug];
     const same = prev && JSON.stringify({ ...prev, accessed: 0 }) === JSON.stringify({ ...m, tay: undefined, accessed: 0 });
     const { tay: isTay, ...rest } = m;
     merged[slug] = isTay ? rest : { ...rest, accessed: same ? prev.accessed : today }; // bản chép tay giữ ngày tra đã ghi
   }
   // Lần này đọc lỗi mà lần trước có: giữ số cũ
-  for (const [slug, m] of Object.entries(old.models)) if (!merged[slug] && missing.includes(slug)) merged[slug] = m;
+  for (const [slug, m] of Object.entries(old.models)) if (!merged[slug] && missing.includes(slug) && !DOI_CU.includes(slug)) merged[slug] = m;
   const changed = Object.keys(merged).filter((s) => merged[s].accessed === today);
   const summary = `${Object.keys(merged).length} mẫu có thông số, ${changed.length} mẫu đổi; chưa có: ${missing.filter((s) => !merged[s]).join(', ') || 'không'}`;
   console.log(summary);

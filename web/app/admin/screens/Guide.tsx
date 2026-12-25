@@ -22,7 +22,7 @@ const ITEMS: Item[] = [
       <li>Bấm <b>Lưu nháp</b>, rồi thêm ảnh ở khung Ảnh minh hoạ (ảnh tự chụp hoặc được phép dùng).</li>
       <li>Bấm <b>Đăng bài</b> (lên web sau 1–2 phút) hoặc <b>Hẹn giờ đăng</b>.</li>
     </ol>
-    <p><b>Nhờ AI viết (miễn phí, Gemini/Groq) qua bot Zalo:</b> nhắn</p>
+    <p><b>Nhờ bot viết (miễn phí, Gemini/Groq) qua Zalo:</b> nhắn</p>
     <pre className="ad-pre">viết bài{'\n'}key: thay lốp xe máy bao nhiêu tiền{'\n'}title: Thay lốp xe máy hết bao nhiêu tiền? Giá từng loại</pre>
     <p>Khoảng 5–10 phút, bài đạt kiểm tra thì tự đăng và bot nhắn link. Đọc lại bài, sai chỗ nào sửa ở trang <A href="#/bai">Bài viết</A>.</p>
   </> },
@@ -32,6 +32,17 @@ const ITEMS: Item[] = [
     <li>Lưu xong web tự cập nhật sau 1–2 phút. Sửa nhầm thì bấm <b>Hoàn tác</b> ở khung Lịch sử thay đổi.</li>
     <li>Việc tự động lỗi nhiều ngày liền thường do trang nguồn đổi giao diện: cần lập trình viên sửa <code>scripts/cap-nhat-*.js</code>. Trong lúc chờ, cứ sửa tay như trên.</li>
   </ol> },
+  { id: 'o-to', t: 'Quản lý ô tô', when: 'Mỗi tháng, hoặc khi hãng đổi giá', body: <>
+    <p>Mở <A href="#/noi-dung?muc=o-to">Nội dung → Ô tô</A>. Có 3 phần: Mẫu xe, Hãng, Cặp so sánh.</p>
+    <ol>
+      <li><b>Xem chỗ thiếu:</b> ô “Mọi tình trạng” lọc xe chưa có thông số, chưa có ảnh, giá tra quá 30 ngày…</li>
+      <li><b>Sửa giá:</b> bấm Sửa ở dòng xe, đổi giá, dán link nguồn rồi Lưu. Ưu tiên trang hãng; hãng chặn thì lấy đại lý ủy quyền có giá thấp nhất.</li>
+      <li><b>Thêm mẫu mới:</b> bấm Thêm mẫu xe. Trang xe, giá lăn bánh, trả góp, chi phí nuôi tự có sau vài phút. Sau đó bấm <b>Cập nhật thông số ngay</b> và <b>Tải ảnh ngay</b>.</li>
+      <li><b>Hãng ngừng bán:</b> bấm Xoá mẫu xe, link cũ tự chuyển về trang hãng.</li>
+      <li><b>Cặp so sánh:</b> mỗi cặp là một trang riêng. Thêm cặp nhiều người tìm, vd. Vios và City.</li>
+    </ol>
+    <p>Tự chạy: kiểm giá mỗi thứ Ba (giá trên trang nguồn đổi thì mở Issue trên GitHub), thông số ngày 3, ảnh ngày 5 hằng tháng.</p>
+  </> },
   { id: 'ban-dung-loi', t: 'Bản dựng web bị lỗi', when: 'Dải đỏ “Bản dựng mới nhất bị lỗi”', body: <>
     <p>Web <b>vẫn chạy bản cũ</b>, người đọc không thấy lỗi; chỉ thay đổi mới chưa lên được.</p>
     <ol>
@@ -50,10 +61,10 @@ const ITEMS: Item[] = [
       <li>Tải lại trang này: dải cảnh báo biến mất là xong. Token chỉ dán vào Cloudflare, không gửi qua chat hay Zalo.</li>
     </ol>
   </> },
-  { id: 'ai-key', t: 'Trợ lý chat hoặc AI viết bài không chạy', when: 'Trợ lý chỉ trả lời câu có sẵn, bot báo AI lỗi', body: <ol>
-    <li>Trang <A href="#/tro-ly">Trợ lý</A> → khung Cấu hình AI cho biết đang có khóa nào.</li>
+  { id: 'ai-key', t: 'Trợ lý chat hoặc bot viết bài không chạy', when: 'Trợ lý chỉ trả lời câu có sẵn, bot báo lỗi viết bài', body: <ol>
+    <li>Trang <A href="#/tro-ly">Trợ lý</A> → khung Cấu hình cho biết đang có khóa nào.</li>
     <li>Tạo khóa mới miễn phí: Gemini ở <A href="https://aistudio.google.com/apikey">Google AI Studio</A>, Groq ở <A href="https://console.groq.com/keys">Groq Console</A>.</li>
-    <li>Dán vào {CF}: <code>GEMINI_API_KEY</code>, <code>GROQ_API_KEY</code>. Việc AI viết bài trên GitHub dùng khóa cùng tên ở GitHub → repo → Settings → Secrets and variables → Actions.</li>
+    <li>Dán vào {CF}: <code>GEMINI_API_KEY</code>, <code>GROQ_API_KEY</code>. Bot viết bài trên GitHub dùng khóa cùng tên ở GitHub → repo → Settings → Secrets and variables → Actions.</li>
     <li>Câu trả lời bị người đọc chấm 👎 nằm ở trang Trợ lý: đọc, sửa câu có sẵn hoặc bài liên quan, rồi bấm <b>Đã xử lý</b>.</li>
   </ol> },
   { id: 'seo', t: 'Làm SEO hằng tuần không cần Claude', when: 'Mỗi tuần 30 phút', body: <ol>
@@ -89,7 +100,7 @@ const ITEMS: Item[] = [
       <li><code>GSC_*</code>: số liệu Google Search Console cho trang Hiệu quả.</li>
       <li><code>ZALO_BOT_TOKEN</code>, <code>ZALO_WEBHOOK_SECRET</code>, <code>ZALO_ADMIN_ID</code>: bot Zalo. Đổi token bot xong mở <code>/api/admin/zalo/ket-noi</code> một lần.</li>
     </ul>
-    <p>Ở GitHub → Settings → Secrets and variables → Actions: <code>GEMINI_API_KEY</code>, <code>GROQ_API_KEY</code> (AI viết bài), <code>PEXELS_API_KEY</code>, <code>PIXABAY_API_KEY</code> (ảnh bài).</p>
+    <p>Ở GitHub → Settings → Secrets and variables → Actions: <code>GEMINI_API_KEY</code>, <code>GROQ_API_KEY</code> (bot viết bài), <code>PEXELS_API_KEY</code>, <code>PIXABAY_API_KEY</code> (ảnh bài).</p>
   </> },
   { id: 'lap-trinh', t: 'Khi cần lập trình viên', when: 'Thêm tính năng, sửa lỗi lạ', body: <ul>
     <li>Mã nguồn: <A href="https://github.com/LeeKhaa/nuoixe">github.com/LeeKhaa/nuoixe</A>. Đọc trước <code>CLAUDE.md</code> và <code>README.md</code>: có cấu trúc, cách chạy thử, cách kiểm tra.</li>

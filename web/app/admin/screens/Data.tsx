@@ -3,7 +3,7 @@
 // #/so-lieu?sua=xang hoặc ?sua=<mã xe> mở thẳng hộp sửa (lối sửa nhanh khi việc tự động cào lỗi).
 import { Fragment, useEffect, useRef, useState, type ReactNode } from 'react';
 import { api, ago, dmy, fold, host, money, parseMoney, setGuard, setHashQuiet, toast, useLoad, when, type ScreenProps } from '../lib';
-import { Busy, Dialog, DlgHead, ErrList, ErrorBox, Head, Loading, NewPostBtn, ReloadBtn, RunBadge, SearchIcon } from '../ui';
+import { Busy, Dialog, DlgHead, ErrList, ErrorBox, Head, Loading, NewPostBtn, ReloadBtn, RunBadge, SearchIcon, Table } from '../ui';
 
 function Diff({ a, b }: { a?: number; b?: number }) {
   if (!(a && b)) return null;
@@ -119,7 +119,7 @@ function Tables({ tables, bang, setBang }: { tables: any[]; bang: string; setBan
         <ErrList list={errs} />
         <p className="ad-muted ad-bgbar__note">Lưu = một commit lên GitHub, web cập nhật sau 1–2 phút. Ngày cập nhật và nguồn của mục đã sửa đổi theo link này (nguồn là văn bản pháp luật thì giữ nguyên, link ghi trong commit).</p>
       </div> : null}
-      <div className="table-wrap"><table className={`table ad-table ad-bg${editing ? ' is-editing' : ''}`}>
+      <Table className={`ad-bg${editing ? ' is-editing' : ''}`}>
         <thead><tr><th>Mục</th><th>Số đang dùng</th><th>Căn cứ</th></tr></thead>
         <tbody>{rows.map((r: any) => <tr key={r.label}><td><b>{r.label}</b></td><td><div className="ad-bgfs">{r.fields.map((f: Field) => {
           const k = JSON.stringify(f.path);
@@ -130,7 +130,7 @@ function Tables({ tables, bang, setBang }: { tables: any[]; bang: string; setBan
             <input className={`ad-input ad-input--num ad-input--sm${c ? ' is-changed' : ''}${big ? ' is-big' : ''}`} inputMode="decimal" aria-invalid={c && !Number.isFinite(c.value) ? true : undefined}
               value={typed.get(k) ?? inVal(f)} aria-label={`${r.label} · ${f.label}`} onChange={(e) => setTyped(new Map(typed).set(k, e.target.value))} /></label>;
         })}</div></td><td className="ad-muted ad-bg-hint">{r.hint}</td></tr>)}</tbody>
-      </table></div>
+      </Table>
       {rows.length ? null : <p className="ad-empty">Không có mục nào khớp.</p>}
       <div className="ad-bg-hist">
         <h3 className="ad-h3">Lần sửa gần đây</h3>
@@ -193,11 +193,11 @@ export default function Data({ q: params }: ScreenProps) {
         </div>
         <p className="ad-src">Nguồn: <a href={x.source?.url} target="_blank" rel="noopener">{x.source?.name || host(x.source?.url)} ↗</a> · tra ngày {dmy(x.source?.accessed)}</p>
         <h3 className="ad-h3">Các kỳ điều chỉnh</h3>
-        <div className="table-wrap"><table className="table ad-table ad-table--num">
+        <Table className="ad-table--num">
           <thead><tr><th>Áp dụng từ</th><th>Vùng 1</th><th>Chênh</th><th>Vùng 2</th><th></th></tr></thead>
           <tbody>{d.xang.history.map((h: any, i: number) => <tr key={h.effective}><td>{when(h.effective)}</td><td><b>{money(h.price)}</b></td><td><Diff a={h.price} b={d.xang.history[i + 1]?.price} /></td><td>{h.priceRegion2 ? money(h.priceRegion2) : '—'}</td>
             <td className="ad-cell-act">{h.url ? <a className="ad-ext" href={h.url} target="_blank" rel="noopener" title="Thông cáo" aria-label={`Thông cáo giá kỳ ${dmy(h.effective)}`}>↗</a> : null}</td></tr>)}</tbody>
-        </table></div>
+        </Table>
       </section>
       <div className="ad-stack">
         <section className="ad-card">
@@ -227,7 +227,7 @@ export default function Data({ q: params }: ScreenProps) {
         <label className="field__control ad-search"><SearchIcon /><input className="field__input" id="xe-q" type="search" placeholder="Tìm xe" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Tìm xe" /></label>
         <label className="ad-radio"><input type="checkbox" checked={old} onChange={(e) => setOld(e.target.checked)} /> Chỉ xe lâu chưa kiểm ({stale})</label>
       </div>
-      <div className="table-wrap"><table className="table ad-table ad-posts ad-xe">
+      <Table className="ad-posts ad-xe">
         <thead><tr><th>Xe</th><th>Tình trạng</th><th>Giá đề xuất</th><th>Phiên bản</th><th>Nguồn</th><th></th></tr></thead>
         <tbody>{list.map((mo: any) => <tr key={mo.slug}>
           <td><b>{mo.brand} {mo.name}</b><small className="ad-sub">{mo.slug}</small></td>
@@ -237,7 +237,7 @@ export default function Data({ q: params }: ScreenProps) {
           <td>{mo.sources.slice(0, 2).map((s: any, i: number) => <span key={s.url}>{i ? ', ' : ''}<a href={s.url} target="_blank" rel="noopener">{host(s.url)}</a></span>)}<small className="ad-sub">tra {dmy(mo.accessed)}{mo.stale ? <> <span className="badge badge--warning">Lâu chưa kiểm</span></> : null}</small></td>
           <td className="ad-cell-act">{mo.price ? <button className="btn btn--secondary btn--sm" type="button" onClick={() => setEdit(mo.slug)}>Sửa giá</button> : null}</td>
         </tr>)}</tbody>
-      </table></div>
+      </Table>
       {list.length ? null : <p className="ad-empty">Không có xe nào khớp.</p>}
     </section>
     {d.tables.length ? <Tables tables={d.tables} bang={bang || firstBang} setBang={setBang} /> : null}

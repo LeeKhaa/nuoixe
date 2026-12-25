@@ -6,6 +6,10 @@ import * as blog from '../models/blog.model.js';
 import * as xe from '../models/xe.model.js';
 import { POST_LIMITS } from '../models/blog.rules.js';
 import { soLieu } from './blog.controller.js';
+import * as oto from '../models/oto.model.js';
+import * as otoAnh from '../models/oto-anh.model.js';
+import * as loc from '../models/oto-loc.model.js';
+import { specView, specSource } from './oto-view.js';
 import * as cum from '../models/cum.model.js';
 import { numbers as allNumbers } from '../models/blog.numbers.js';
 import { hubNumbers } from './cum.controller.js';
@@ -58,4 +62,16 @@ export function meta(paths) {
     codeRefs: codeRefs(slugs),
     images: Object.fromEntries(slugs.map((s) => [s, blog.imageManifest(s)]).filter(([, m]) => m)),
   };
+}
+
+// dist/admin/o-to.json: tình trạng dữ liệu từng mẫu ô tô (thông số, ảnh, số chỗ) để màn Nội dung → Ô tô chỉ ra mẫu còn thiếu
+export function otoStatus() {
+  return Object.fromEntries(oto.all().map((m) => {
+    const spec = specView(m), src = specSource(m.slug), img = otoAnh.bySlug(m.slug);
+    return [m.slug, {
+      thumb: otoAnh.thumbOf(m.slug), colors: img?.colors.length || 0, spin: !!img?.colors.some((c) => c.spin),
+      spec: spec ? spec.versions.length : 0, missing: spec?.missing || [], specUrl: src?.url || null,
+      seats: loc.seatsOf(m), kieu: loc.bodyOf(m),
+    }];
+  }));
 }

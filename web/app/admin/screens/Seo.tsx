@@ -2,7 +2,7 @@
 // từ khoá sắp lên trang 1. Chỉ đọc. Chưa kết nối thì hiện các bước kết nối.
 import { Fragment, useEffect, useState } from 'react';
 import { api, meta, money, useLoad, type ApiError, type ScreenProps } from '../lib';
-import { Delta, ErrorBox, Head, Loading, NewPostBtn, ReloadBtn } from '../ui';
+import { Delta, ErrorBox, Head, Loading, NewPostBtn, ReloadBtn, Table } from '../ui';
 
 const PERIODS = [7, 28, 90];
 export const pct = (x: number) => `${(x * 100).toLocaleString('vi-VN', { maximumFractionDigits: 1 })}%`;
@@ -62,24 +62,24 @@ export default function Seo({ q }: ScreenProps) {
       <section className="ad-card">
         <div className="ad-card__head"><h2>Sắp lên trang 1</h2><span className="ad-muted">Vị trí {d.nearRule.from}–{d.nearRule.to}, từ {d.nearRule.minImpressions} lượt hiển thị</span></div>
         {d.near.length ? <><p className="ad-muted ad-near__tip">Từ khoá đã có người tìm mà bài còn ở trang 2. Thêm đoạn trả lời đúng ý từ khoá (hoặc một câu hỏi đáp) vào bài là cách nhanh nhất để lên.</p>
-          <div className="table-wrap"><table className="table ad-table ad-table--num ad-seo">
+          <Table className="ad-table--num ad-seo">
             <thead><tr><th>Từ khoá</th><th>Vị trí</th><th>Hiển thị</th><th>Bấm</th><th>Bài</th></tr></thead>
             <tbody>{d.near.map((r: any) => <tr key={r.query + r.path}><td><b>{r.query}</b></td><td>{pos(r.position)}</td><td>{money(r.impressions)}</td><td>{money(r.clicks)}</td>
               <td className="ad-seo__page">{isPost(r.path) ? <a href={`#/bai/${r.path.slice(6)}`}>{title(r.path)}</a> : <code>{r.path}</code>}</td></tr>)}</tbody>
-          </table></div></> : <p className="ad-empty">Chưa có từ khoá nào ở vị trí 8–20 đủ lượt hiển thị.</p>}
+          </Table></> : <p className="ad-empty">Chưa có từ khoá nào ở vị trí 8–20 đủ lượt hiển thị.</p>}
       </section>
       <section className="ad-card">
         <div className="ad-card__head"><h2>Trang công cụ, trang khác</h2><span className="ad-muted">Nhiều lượt bấm nhất</span></div>
-        <div className="table-wrap"><table className="table ad-table ad-table--num ad-seo">
+        <Table className="ad-table--num ad-seo">
           <thead><tr><th>Trang</th><th>Bấm</th><th>Hiển thị</th><th>Vị trí</th></tr></thead>
           <tbody>{others.length ? others.map((p: any) => <tr key={p.path}><td><a href={p.path} target="_blank" rel="noopener"><code>{p.path}</code></a></td><td><b>{money(p.clicks)}</b></td><td>{money(p.impressions)}</td><td>{pos(p.position)}</td></tr>)
             : <tr><td colSpan={4} className="ad-muted">Chưa có</td></tr>}</tbody>
-        </table></div>
+        </Table>
       </section>
     </div>
     <section className="ad-card ad-card--flush">
       <div className="ad-toolbar"><h2 className="ad-card__t">Bài viết <span className="ad-muted">· {posts.length} bài đã đăng</span></h2></div>
-      <div className="table-wrap"><table className="table ad-table ad-table--num ad-seo ad-seo--posts">
+      <Table className="ad-table--num ad-seo ad-seo--posts">
         <thead><tr><th>Bài</th><th>Lượt bấm</th><th>So với kỳ trước</th><th>Hiển thị</th><th>CTR</th><th>Vị trí TB</th><th><span className="visually-hidden">Từ khoá</span></th></tr></thead>
         <tbody>{postRows.map((p, i) => <Fragment key={p.path}><tr>
           <td><a href={`#/bai/${p.path.slice(6)}`}><b>{title(p.path)}</b></a></td>
@@ -93,7 +93,7 @@ export default function Seo({ q }: ScreenProps) {
           <table className="table ad-table ad-table--num"><thead><tr><th>Từ khoá người tìm</th><th>Bấm</th><th>Hiển thị</th><th>CTR</th><th>Vị trí</th></tr></thead>
             <tbody>{p.queries.map((r: any) => <tr key={r.query}><td>{r.query}</td><td>{money(r.clicks)}</td><td>{money(r.impressions)}</td><td>{pct(r.ctr)}</td><td>{pos(r.position)}</td></tr>)}</tbody></table>
         </td></tr> : null}</Fragment>)}</tbody>
-      </table></div>
+      </Table>
     </section>
   </>;
 }

@@ -1,6 +1,6 @@
 // Mảnh giao diện dùng chung của trang quản trị: thông báo, dải cảnh báo, hộp thoại, nhãn, đầu màn.
 import { useEffect, useRef, useState, type ReactNode } from 'react';
-import { banners, toasts, useStore, vnTime, toast, type ApiError } from './lib';
+import { banners, money, toasts, useStore, vnTime, toast, type ApiError } from './lib';
 
 export function Toasts() {
   const t = useStore(toasts);
@@ -67,3 +67,28 @@ export const TrashIcon = () => <svg viewBox="0 0 24 24" aria-hidden="true"><path
 export const SearchIcon = () => <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4-4" /></svg>;
 export const Ext = ({ href, children }: { href: string; children: ReactNode }) => <a href={href} target="_blank" rel="noopener">{children}</a>;
 export const ErrList = ({ list }: { list?: string[] | null }) => <ul className="ad-errs">{(list || []).map((x) => <li key={x}>{x}</li>)}</ul>;
+// Ô nhập có nhãn và gợi ý; tab phân đoạn (mỗi mục [khóa, chữ])
+export const Field = ({ label, hint, children }: { label: string; hint?: ReactNode; children: ReactNode }) =>
+  <label className="ad-field"><span>{label}</span>{children}{hint ? <small className="ad-muted">{hint}</small> : null}</label>;
+export const Tabs = ({ items, value, onChange, className = '' }: { items: [string, string][]; value: string; onChange: (k: string) => void; className?: string }) =>
+  <div className={`segmented ad-seg ${className}`} role="tablist">{items.map(([k, t]) =>
+    <button key={k} type="button" className="segmented__item" role="tab" aria-selected={value === k} onClick={() => onChange(k)}>{t}</button>)}</div>;
+// Danh sách phiên bản + giá sửa được từng dòng (xe máy, ô tô). old: tên cũ, để máy chủ giữ thông tin kèm theo khi đổi tên
+export type Ver = { name: string; price: number | string; old?: string };
+export function VersionRows({ list, onChange }: { list: Ver[]; onChange: (l: Ver[]) => void }) {
+  const set = (i: number, patch: Partial<Ver>) => onChange(list.map((v, j) => (j === i ? { ...v, ...patch } : v)));
+  return <div className="ad-rows">{list.map((v, i) => <div key={i} className="ad-row ad-row--ver">
+    <input className="ad-input" aria-label="Tên bản" value={v.name} onChange={(e) => set(i, { name: e.target.value })} placeholder="Tên bản" />
+    <input className="ad-input" aria-label="Giá" inputMode="numeric" value={money(v.price)} onChange={(e) => set(i, { price: e.target.value.replace(/\D/g, '') })} placeholder="Giá (đồng)" />
+    <button type="button" className="btn btn--ghost btn--sm" aria-label={`Xoá bản ${v.name}`} onClick={() => onChange(list.filter((_, j) => j !== i))}>Xoá</button></div>)}
+    <button type="button" className="btn btn--secondary btn--sm" onClick={() => onChange([...list, { name: '', price: '' }])}>+ Thêm bản</button></div>;
+}
+// Bảng của trang quản trị. Điện thoại: mỗi dòng thành một thẻ, tên cột (lấy từ thead) đứng trước giá trị.
+export function Table({ className = '', children }: { className?: string; children: ReactNode }) {
+  const ref = useRef<HTMLTableElement>(null);
+  useEffect(() => {
+    const heads = [...ref.current!.querySelectorAll('thead th')].map((th) => th.textContent!.trim());
+    for (const tr of ref.current!.tBodies[0]?.rows || []) [...tr.cells].forEach((td, i) => { if (td.colSpan === 1) td.dataset.l = heads[i] || ''; });
+  });
+  return <div className="table-wrap"><table ref={ref} className={`table ad-table ${className}`}>{children}</table></div>;
+}

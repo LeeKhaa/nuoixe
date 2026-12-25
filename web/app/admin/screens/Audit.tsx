@@ -2,7 +2,7 @@
 // Link trong web so với danh sách trang lúc dựng; link ngoài dò thật qua Worker (kiem-link), nhớ kết quả 3 ngày.
 import { useState } from 'react';
 import { api, dmy, meta, toast, useLoad } from '../lib';
-import { ErrorBox, Head, Loading, ReloadBtn } from '../ui';
+import { ErrorBox, Head, Loading, ReloadBtn, Table } from '../ui';
 
 const MONTH = 30 * 86400e3, STALE = 6;
 const clean = (u: string) => u.split('#')[0].split('?')[0].replace(/(.)\/$/, '$1');
@@ -58,7 +58,7 @@ export default function Audit() {
         <div className="segmented ad-seg" role="tablist" aria-label="Lọc">{([['cu', `Hơn ${STALE} tháng`], ['so', 'Có số gõ tay'], ['', 'Tất cả bài']] as const).map(([k, t]) =>
           <button key={k} className="segmented__item" type="button" role="tab" aria-selected={only === k} onClick={() => setOnly(k)}>{t}</button>)}</div>
       </div>
-      <div className="table-wrap"><table className="table ad-table">
+      <Table>
         <thead><tr><th>Bài</th><th>Xem lại lần cuối</th><th>Số tiền gõ tay</th><th></th></tr></thead>
         <tbody>{shown.map((x: any) => <tr key={x.slug}>
           <td className="ad-post-title"><a href={`#/bai/${x.slug}`}>{x.title}</a><small className="ad-sub">/blog/{x.slug}</small></td>
@@ -66,7 +66,7 @@ export default function Audit() {
           <td>{x.fixed.n ? <><b>{x.fixed.n}</b> <span className="ad-muted">{x.fixed.sample.join(' · ')}</span></> : <span className="ad-muted">không có</span>}</td>
           <td className="ad-cell-act"><a className="btn btn--secondary btn--sm" href={`#/bai/${x.slug}`}>Mở bài</a></td>
         </tr>)}</tbody>
-      </table></div>
+      </Table>
       {shown.length ? null : <p className="ad-empty">{only === 'cu' ? `Không có bài nào quá ${STALE} tháng chưa xem lại.` : 'Không có bài nào.'}</p>}
       <p className="ad-muted ad-note ad-audit__tip">Số tiền gõ tay (vd. “25.000 đồng”) không tự đổi khi giá xăng, giá xe đổi. Trong trình soạn bấm “Chèn số liệu” để thay bằng ô tự cập nhật; số không có ô (giá dịch vụ, phí sửa xe…) thì kiểm lại với nguồn rồi sửa tay.</p>
     </section>
@@ -78,7 +78,7 @@ export default function Audit() {
           {!outs.length ? "Bài không có link ngoài" : !probe ? `Dò ${outs.length} link ngoài` : probe.done < probe.total ? `Đang dò ${probe.done}/${probe.total}…` : 'Dò lại'}</button>
         <span className="ad-muted">Link trong web kiểm ngay; link ngoài dò thật (mỗi link tối đa 8 giây, nhớ kết quả 3 ngày).</span>
       </div>
-      {broken.length ? <div className="table-wrap"><table className="table ad-table">
+      {broken.length ? <Table>
         <thead><tr><th>Bài</th><th>Link hỏng</th><th></th></tr></thead>
         <tbody>{broken.map((x: any) => <tr key={x.slug}>
           <td className="ad-post-title"><a href={`#/bai/${x.slug}`}>{x.title}</a></td>
@@ -86,7 +86,7 @@ export default function Audit() {
             {deadOut(x).map((u: string) => { const r = probe!.res[u]; return <li key={u}><span className="badge badge--danger">{r.status || 'Lỗi'}</span> <a href={u} target="_blank" rel="noopener">{u}</a> <span className="ad-muted">{r.error || (r.status === 404 ? 'không còn trang' : `máy chủ trả ${r.status}`)}</span></li>; })}</ul></td>
           <td className="ad-cell-act"><a className="btn btn--secondary btn--sm" href={`#/bai/${x.slug}`}>Sửa bài</a></td>
         </tr>)}</tbody>
-      </table></div> : <p className="ad-empty">{probe && probe.done >= probe.total ? 'Không có link hỏng.' : deadInTotal ? '' : 'Link trong web đều đúng. Bấm “Dò link ngoài” để kiểm link sang web khác.'}</p>}
+      </Table> : <p className="ad-empty">{probe && probe.done >= probe.total ? 'Không có link hỏng.' : deadInTotal ? '' : 'Link trong web đều đúng. Bấm “Dò link ngoài” để kiểm link sang web khác.'}</p>}
     </section>
   </>;
 }

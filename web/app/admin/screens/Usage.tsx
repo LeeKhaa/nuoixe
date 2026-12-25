@@ -2,7 +2,7 @@
 // Link lỗi 404 có nút thêm chuyển hướng 301 (ghi vào public/_redirects qua GitHub: worker/admin-luot.js).
 import { useState } from 'react';
 import { api, meta, money, toast, useLoad, type ScreenProps } from '../lib';
-import { Delta, Dialog, DlgHead, ErrorBox, Head, Loading, ReloadBtn } from '../ui';
+import { Delta, Dialog, DlgHead, ErrorBox, Head, Loading, ReloadBtn, Table } from '../ui';
 import { pathOf, suggest } from '../luot-util';
 
 const PERIODS = [7, 28, 90];
@@ -89,26 +89,26 @@ export default function Usage({ q }: ScreenProps) {
     <div className="ad-luot">
       <section className="ad-card ad-card--flush">
         <div className="ad-card__head"><h2>Công cụ</h2><span className="ad-muted">{d.start.split('-').reverse().join('/')} – hôm nay · sắp theo lượt mở</span></div>
-        {tools.length ? <div className="table-wrap"><table className="table ad-table">
+        {tools.length ? <Table>
           <thead><tr><th>Trang</th><th className="is-num">Mở trang</th><th className="is-num">Dùng</th><th className="is-num">Tỉ lệ dùng</th><th className="is-num">Dùng so với kỳ trước</th></tr></thead>
           <tbody>{tools.map((x: any) => <tr key={x.name}><td><b>{label(x.name, m)}</b><small className="ad-muted ad-luot__path"><a href={pathOf(x.name).replace(/^\/(gia-lan-banh|so-sanh-o-to)\/xe$/, '/$1')} target="_blank" rel="noopener">{pathOf(x.name)}</a></small></td>
             <td className="is-num">{money(x.xem)}</td><td className="is-num">{money(x.dung)}</td><td className="is-num">{pct(x.dung, x.xem)}</td><td className="is-num"><Change cur={x.dung} prev={x.prev.dung} /></td></tr>)}</tbody>
-        </table></div> : <p className="ad-empty">Chưa có lượt mở trang công cụ.</p>}
+        </Table> : <p className="ad-empty">Chưa có lượt mở trang công cụ.</p>}
       </section>
       <section className="ad-card ad-card--flush">
         <div className="ad-card__head"><h2>Thi thử bằng lái</h2><span className="ad-muted">Lưu vào máy để thi khi mất mạng: {money(n('thi.luu-may'))} lần</span></div>
-        {exams.length ? <div className="table-wrap"><table className="table ad-table">
+        {exams.length ? <Table>
           <thead><tr><th>Hạng</th><th className="is-num">Bắt đầu thi</th><th className="is-num">Nộp bài</th><th className="is-num">Tỉ lệ làm hết bài</th><th className="is-num">Đạt</th><th className="is-num">Tỉ lệ đạt</th></tr></thead>
           <tbody>{exams.map((x) => <tr key={x.kind + x.h}><td><b>{KIND[x.kind]} hạng {x.h.toUpperCase()}</b></td><td className="is-num">{money(x.start)}</td><td className="is-num">{money(x.done)}</td><td className="is-num">{pct(x.done, x.start)}</td><td className="is-num">{money(x.pass)}</td><td className="is-num">{pct(x.pass, x.done)}</td></tr>)}</tbody>
-        </table></div> : <p className="ad-empty">Chưa có bài thi thử nào.</p>}
+        </Table> : <p className="ad-empty">Chưa có bài thi thử nào.</p>}
       </section>
       <section className="ad-card ad-card--flush" id="ld-404">
         <div className="ad-card__head"><h2>Link lỗi 404</h2><span className="ad-muted">Người đọc mở đường dẫn không có trang. Thêm chuyển hướng 301 về trang đúng để không mất người đọc.</span></div>
-        {d.notFound.length ? <div className="table-wrap"><table className="table ad-table">
+        {d.notFound.length ? <Table>
           <thead><tr><th>Đường dẫn lỗi</th><th>Đến từ</th><th className="is-num">Lượt</th><th>Lần gần nhất</th><th></th></tr></thead>
           <tbody>{d.notFound.map((x: any) => <tr key={x.path + x.ref}><td><code>{x.path}</code></td><td>{x.ref || <span className="ad-muted">gõ thẳng hoặc không rõ</span>}</td><td className="is-num">{money(x.n)}</td><td>{x.last.split('-').reverse().join('/')}</td>
             <td className="ad-cell-act"><button className="btn btn--secondary btn--sm" type="button" onClick={() => setRedir(x.path)}>Chuyển hướng…</button></td></tr>)}</tbody>
-        </table></div> : <p className="ad-empty">Không có link lỗi nào.</p>}
+        </Table> : <p className="ad-empty">Không có link lỗi nào.</p>}
       </section>
     </div>
     {redir ? <RedirectDialog from={redir} paths={paths} onDone={(ok) => { setRedir(null); if (ok) L.reload(); }} /> : null}

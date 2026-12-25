@@ -1125,6 +1125,180 @@
      ]
     }
    ]
+  },
+  "bmw-5-series": {
+   "url": "https://www.bmw.vn/vi/models/bmw-5-series-sedan-overview/",
+   "title": "BMW 5 Series",
+   "type": null,
+   "origin": null,
+   "source": {
+    "name": "BMW Việt Nam"
+   },
+   "accessed": "2026-12-25",
+   "versions": [
+    {
+     "name": "520i Sedan",
+     "groups": [
+      [
+       "Động cơ/hộp số",
+       [
+        [
+         "Loại năng lượng",
+         "Xăng"
+        ],
+        [
+         "Mức tiêu thụ nhiên liệu đường hỗn hợp (lít/100 km)",
+         "7,0"
+        ],
+        [
+         "Mức tiêu thụ trong đô thị (lít/100 km)",
+         "8,97"
+        ],
+        [
+         "Mức tiêu thụ ngoài đô thị (lít/100 km)",
+         "5,86"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "530i M Sport",
+     "groups": [
+      [
+       "Động cơ/hộp số",
+       [
+        [
+         "Loại năng lượng",
+         "Xăng"
+        ],
+        [
+         "Mức tiêu thụ nhiên liệu đường hỗn hợp (lít/100 km)",
+         "7,7"
+        ],
+        [
+         "Mức tiêu thụ trong đô thị (lít/100 km)",
+         "9,93"
+        ],
+        [
+         "Mức tiêu thụ ngoài đô thị (lít/100 km)",
+         "6,42"
+        ]
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  "mercedes-benz-v-class": {
+   "url": "https://mercedes-vietnamstar.com.vn/o-to/mercedes-v300-avantgarde-2025/",
+   "title": "Mercedes-Benz V 300",
+   "type": null,
+   "origin": null,
+   "source": {
+    "name": "Mercedes-Benz Vietnam Star (đại lý)"
+   },
+   "accessed": "2026-12-25",
+   "versions": [
+    {
+     "name": "V 300 Avantgarde",
+     "groups": [
+      [
+       "Động cơ/hộp số",
+       [
+        [
+         "Kiểu động cơ",
+         "R4 2.0L tăng áp"
+        ],
+        [
+         "Công suất (mã lực/vòng phút)",
+         "231/5.500"
+        ],
+        [
+         "Mô-men xoắn (Nm/vòng phút)",
+         "370"
+        ],
+        [
+         "Hộp số",
+         "Tự động 9 cấp 9G-TRONIC"
+        ],
+        [
+         "Loại năng lượng",
+         "Xăng"
+        ],
+        [
+         "Tăng tốc (0-100 km/h)",
+         "8,1 giây"
+        ],
+        [
+         "Vận tốc tối đa",
+         "200 km/h"
+        ]
+       ]
+      ],
+      [
+       "Kích thước/trọng lượng",
+       [
+        [
+         "Số chỗ",
+         "7"
+        ],
+        [
+         "Kích thước dài x rộng x cao (mm)",
+         "5.140 x 1.928 x 1.910"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "V 300 AMG",
+     "groups": [
+      [
+       "Động cơ/hộp số",
+       [
+        [
+         "Kiểu động cơ",
+         "R4 2.0L tăng áp"
+        ],
+        [
+         "Công suất (mã lực/vòng phút)",
+         "231/5.500"
+        ],
+        [
+         "Mô-men xoắn (Nm/vòng phút)",
+         "370"
+        ],
+        [
+         "Hộp số",
+         "Tự động 9 cấp 9G-TRONIC"
+        ],
+        [
+         "Loại năng lượng",
+         "Xăng"
+        ],
+        [
+         "Tăng tốc (0-100 km/h)",
+         "8,1 giây"
+        ],
+        [
+         "Vận tốc tối đa",
+         "200 km/h"
+        ]
+       ]
+      ],
+      [
+       "Kích thước/trọng lượng",
+       [
+        [
+         "Số chỗ",
+         "7"
+        ]
+       ]
+      ]
+     ]
+    }
+   ]
   }
  }
 }

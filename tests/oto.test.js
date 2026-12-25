@@ -187,7 +187,9 @@ test('đọc ảnh xoay Kia (tên màu bỏ mã sơn, mã màu) và MG (tên the
 
 // ---------- Kiểm giá hằng tuần + sửa giá ở /admin ----------
 import { amounts, parseHonda, check, applyHonda, targets } from '../scripts/cap-nhat-gia-o-to.js';
-import { mergeOto } from '../worker/admin-noidung.js';
+import { mergeOto, removeOto, editBrand, editPairs } from '../worker/admin-oto.js';
+import { otoStatus } from '../app/controllers/admin.controller.js';
+import cap from '../data/o-to-so-sanh.json' with { type: 'json' };
 
 test('gom số tiền trên trang nguồn ở nhiều cách viết', () => {
   const a = amounts('<b>1.250.000.000</b> VND · 999,000,000đ · Giá từ 569,9 triệu · 1,198 tỷ · {"price":458000000} · 2026 · 12.500.000');
@@ -228,6 +230,40 @@ test('/admin sửa giá ô tô: link mới thành nguồn mới, link cũ ghi l�
   assert.equal(r2.data.brands.find((b) => b.name === 'Kia').sources[k.src].url, 'https://daily-kia.vn/gia');
   assert.match(mergeOto(raw, { slug: 'kia-k3', url: 'http://x', kind: 'dai-ly', versions: [] }, '2027-01-05').errors[0], /https/);
   assert.match(mergeOto(raw, { slug: 'kia-k3', url: 'https://x.vn', kind: 'dai-ly', versions: [{ name: 'A', price: 'abc' }] }, '2027-01-05').errors[0], /giá/);
+});
+
+test('/admin sửa giá ô tô: đổi tên bản vẫn giữ link thông số của bản đó', () => {
+  const car = raw.models.find((m) => m.versions?.some((v) => v.spec)), v = car.versions.find((x) => x.spec);
+  const url = raw.brands.find((b) => b.name === car.brand).sources[car.src || 0].url;
+  const r = mergeOto(raw, { slug: car.slug, url, kind: 'chinh-hang', versions: [{ name: 'Tên mới', old: v.name, price: v.price }] }, '2027-01-05');
+  assert.ok(!r.errors, r.errors?.join());
+  assert.equal(r.data.models.find((m) => m.slug === car.slug).versions[0].spec, v.spec);
+});
+
+test('/admin thêm mẫu mới, xoá mẫu: gỡ cặp so sánh và chuyển hướng link cũ', () => {
+  const input = { isNew: true, slug: 'kia-thu', brand: 'Kia', name: 'Thử', mode: 'khoang', min: '500000000', max: '600000000', url: 'https://kiavietnam.com.vn/thu', kind: 'chinh-hang' };
+  const r = mergeOto(raw, input, '2027-01-05');
+  assert.ok(!r.errors, r.errors?.join());
+  assert.deepEqual(r.data.models.find((m) => m.slug === 'kia-thu').range, { min: 5e8, max: 6e8 });
+  assert.ok(mergeOto(raw, { ...input, slug: 'kia-k3' }, '2027-01-05').errors, 'trùng mã');
+  const slug = cap[0][0], d = removeOto(raw, cap, slug, '', '2027-01-05');
+  assert.ok(!d.data.models.some((m) => m.slug === slug) && !d.pairs.some((p) => p.includes(slug)));
+  assert.match(d.redirects, new RegExp(`/o-to/${slug} /o-to/hang/`));
+  assert.match(d.redirects, new RegExp(`/so-sanh-o-to/${cap[0].join('-vs-')} /so-sanh-o-to`));
+});
+
+test('/admin sửa hãng, cặp so sánh', () => {
+  const b = raw.brands[0];
+  assert.equal(editBrand(raw, { ...b, label: 'Giá từ' }, '2027-01-05').data.brands[0].label, 'Giá từ');
+  const [x, y] = cap[0];
+  assert.match(editPairs(raw, cap, { op: 'add', a: y, b: x }).errors[0], /đã có/);
+  assert.equal(editPairs(raw, cap, { op: 'remove', a: y, b: x }).pairs.length, cap.length - 1);
+});
+
+test('/admin tình trạng dữ liệu ô tô: đủ mọi mẫu', () => {
+  const s = otoStatus();
+  assert.equal(Object.keys(s).length, raw.models.length);
+  assert.ok(s['toyota-vios'].spec > 0 && s['toyota-vios'].seats.min === 5);
 });
 
 // ---------- Thông số từ trang hãng / chép tay (mẫu V-Car không có) ----------
