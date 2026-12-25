@@ -3556,6 +3556,22 @@
     }
    ]
   },
+  "suzuki-super-carry-pro": {
+   "src": {
+    "name": "Suzuki Đại Việt (đại lý)",
+    "url": "https://suzukidaiviet.com.vn/suzuki-carry-pro-lung-moi-2022-810-kg-1431751.html",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh xe",
+     "hex": null,
+     "img": "/img/o-to/suzuki-super-carry-pro/anh-xe-e3aee975.webp",
+     "w": 640,
+     "h": 428
+    }
+   ]
+  },
   "suzuki-swift": {
    "src": {
     "name": "VnExpress V-Car",
