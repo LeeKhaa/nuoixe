@@ -125,6 +125,12 @@ npx wrangler deploy --dry-run         # kiểm cấu hình Worker
 - Công cụ: chi phí nuôi xe, trả góp, so sánh 2 xe, giá lăn bánh, tìm xe, xe điện hay xăng (kèm bảng giá + cấu hình xe máy điện
   Yamaha, Yadea; Yadea đọc từ yadea.com.vn mỗi thứ Hai bằng `scripts/cap-nhat-xe-dien.js`, Wh/km chỉ khi hãng ghi), phí sang tên,
   kiểm định khí thải, lệ phí thi bằng lái. Trang xe `/xe/<mã>` (giá, ăn xăng, xe cùng tầm giá).
+- Ô tô: /o-to (194 mẫu, 20 hãng, data/o-to.json, src = chỉ số nguồn của hãng), /o-to/<mã> (giá, lăn bánh, ảnh, thông số),
+  /gia-lan-banh-o-to, /so-sanh-o-to (đổi xe thì tải tệp .data dựng sẵn của /o-to/<mã>). Việc tự động:
+  `cap-nhat-gia-o-to.yml` (thứ Ba: giá còn trên trang nguồn → làm mới ngày tra; giá từng thấy mà mất → Issue; Honda tự ghi giá;
+  nhớ giá đã thấy ở data/o-to-gia-kiem.json), `cap-nhat-thong-so-o-to.yml` (ngày 3: thông số VnExpress V-Car → data/o-to-thong-so.json),
+  `tai-anh-o-to.yml` (ngày 5: ảnh xoay 360° theo màu Honda/Kia/MG, còn lại ảnh V-Car → public/img/o-to + data/o-to-anh.json,
+  cần sharp, chỉ chạy trên GitHub). Sửa giá ở /admin Nội dung → Ô tô (`worker/admin-noidung.js` mergeOto).
 - Tra cứu: giá xăng hôm nay (tự cập nhật từ Petrolimex), mức phạt xe máy / ô tô (NĐ 168 + sửa đổi NĐ 238),
   mốc quy định trên trang chủ (tự dò tin, cần ≥ 2 báo).
 - Thi bằng lái: A1/A (250 câu), B1, ô tô B…DE (600 câu); học theo chương, trang từng câu, ôn câu sai,

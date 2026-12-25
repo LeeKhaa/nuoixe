@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       hang:
-        description: 'Chỉ các hãng (vd honda,kia,mg,vcar), bỏ trống = tất cả'
+        description: 'Chỉ các nguồn (honda,kia,mg,vcar,tinh), bỏ trống = tất cả'
         default: ''
       do_thu:
         description: 'Chỉ đọc trang (in số màu/khung, không tải ảnh)'

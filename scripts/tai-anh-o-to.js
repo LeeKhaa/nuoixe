@@ -138,6 +138,14 @@ export const VCAR_DONG = {
   'vinfast-vf-5': 'vinfast-vf-5-218', 'vinfast-vf-6': 'vinfast-vf-6-248', 'vinfast-vf-8': 'vinfast-vf-8-208',
   'peugeot-3008': 'peugeot-3008-128', 'peugeot-5008': 'peugeot-5008-129', 'porsche-911': 'porsche-911-132',
 };
+// Mẫu không có trên V-Car: 1 ảnh tĩnh lấy từ trang hãng / đại lý (link ảnh chép từ trang đó, đúng đời xe đang bán)
+export const STILL = {
+  'mazda-cx-5': { name: 'Mazda Việt Nam', url: 'https://mazdamotors.vn/price-board/', img: 'https://mazdamotors.vn/media/1imnklzu/cx-5-kfld-kv8tmh2-46v-kf2-ext-360-24-transparentpng-0001.png?width=900' },
+  'hyundai-solati': { name: 'Hyundai TP.HCM (đại lý)', url: 'https://hyundaitphcm.com.vn/san-pham/xe-o-to-hyundai/', img: 'https://hyundaitphcm.com.vn/wp-content/uploads/2021/11/solati.jpg' },
+  'ford-transit': { name: 'Ford Thủ Đô (đại lý)', url: 'https://fordthudo.com/', img: 'https://fordthudo.com/wp-content/uploads/2025/08/ford-transit-frozen-white.jpg' },
+  'volvo-ec40': { name: 'Volvo Car Hà Nội (đại lý)', url: 'https://volvocarhanoi.vn/volvo-ec40-ultra/', img: 'https://volvocarhanoi.vn/wp-content/uploads/2026/08/volvo-ec40-1024x576.jpg' },
+  'mercedes-benz-amg-gt': { name: 'Mercedes-Benz Phú Mỹ Hưng (đại lý)', url: 'https://mercedesphumyhung.com.vn/bang-gia/', img: 'https://mercedesphumyhung.com.vn/wp-content/uploads/2024/07/Mercedes-AMG-GT-63-4MATIC.jpg' },
+};
 export const ogImage = (html) => ent(String(html).match(/<meta property="og:image"[^>]*content="([^"]+)"/)?.[1] || '') || null;
 
 // ---------- Ảnh ----------
@@ -246,6 +254,18 @@ async function main() {
         const same = JSON.stringify([c]) === JSON.stringify(old.models[slug]?.colors);
         models[slug] = { src: { name: 'VnExpress V-Car', url: s.url, accessed: same ? old.models[slug].src.accessed : today }, colors: [c] };
         await new Promise((r) => setTimeout(r, 300)); // VnExpress chặn tải dồn
+      } catch (e) { errors.push(`${slug}: ${e.message}`); }
+    }
+  }
+  // Cuối cùng: ảnh tĩnh trang hãng / đại lý cho mẫu vẫn chưa có ảnh
+  if (!only || only.includes('tinh')) {
+    for (const [slug, s] of Object.entries(STILL)) {
+      if (models[slug] && models[slug].src.url !== s.url) continue;
+      try {
+        if (dry) { console.log(`${slug}: ảnh ${s.name}`); continue; }
+        const c = await buildColor(sharp, slug, { name: 'Ảnh xe', hex: null, frames: [s.img] }, old.models[slug]);
+        const same = JSON.stringify([c]) === JSON.stringify(old.models[slug]?.colors);
+        models[slug] = { src: { name: s.name, url: s.url, accessed: same ? old.models[slug].src.accessed : today }, colors: [c] };
       } catch (e) { errors.push(`${slug}: ${e.message}`); }
     }
   }
