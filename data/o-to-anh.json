@@ -2560,6 +2560,56 @@
     }
    ]
   },
+  "mg-hs": {
+   "src": {
+    "name": "MG Việt Nam",
+    "url": "https://mgmotor.vn/san-pham/mg-hs/",
+    "accessed": "2026-12-25"
+   },
+   "version": "MG HS 1.5T DEL",
+   "colors": [
+    {
+     "name": "Trắng",
+     "hex": "#ffffff",
+     "img": "/img/o-to/mg-hs/trang-5a51fda6.webp",
+     "w": 640,
+     "h": 375,
+     "spin": "/img/o-to/mg-hs/trang-5a51fda6-360.webp",
+     "frames": 6,
+     "cols": 6
+    },
+    {
+     "name": "Xám",
+     "hex": "#7a7a7a",
+     "img": "/img/o-to/mg-hs/xam-e1cd22aa.webp",
+     "w": 640,
+     "h": 386,
+     "spin": "/img/o-to/mg-hs/xam-e1cd22aa-360.webp",
+     "frames": 22,
+     "cols": 6
+    },
+    {
+     "name": "Đỏ",
+     "hex": "#dd3333",
+     "img": "/img/o-to/mg-hs/do-5eb71323.webp",
+     "w": 640,
+     "h": 386,
+     "spin": "/img/o-to/mg-hs/do-5eb71323-360.webp",
+     "frames": 17,
+     "cols": 6
+    },
+    {
+     "name": "Đen",
+     "hex": "#000000",
+     "img": "/img/o-to/mg-hs/den-e20c44fc.webp",
+     "w": 640,
+     "h": 386,
+     "spin": "/img/o-to/mg-hs/den-e20c44fc-360.webp",
+     "frames": 24,
+     "cols": 6
+    }
+   ]
+  },
   "mg-urban": {
    "src": {
     "name": "MG Việt Nam",
@@ -2792,17 +2842,61 @@
   },
   "mg7": {
    "src": {
-    "name": "VnExpress V-Car",
-    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/mg-mg7-2026-1-5-luxury-931",
+    "name": "MG Việt Nam",
+    "url": "https://mgmotor.vn/san-pham/mg7/",
     "accessed": "2026-12-25"
    },
+   "version": "MG7 2.0T PREMIUM",
    "colors": [
     {
-     "name": "Ảnh minh họa",
-     "hex": null,
-     "img": "/img/o-to/mg7/anh-minh-hoa-988d622a.webp",
+     "name": "Trắng",
+     "hex": "#ffffff",
+     "img": "/img/o-to/mg7/trang-54a54952.webp",
      "w": 640,
-     "h": 384
+     "h": 386,
+     "spin": "/img/o-to/mg7/trang-54a54952-360.webp",
+     "frames": 6,
+     "cols": 6
+    },
+    {
+     "name": "Xanh lá",
+     "hex": "#10683f",
+     "img": "/img/o-to/mg7/xanh-la-a15aa1b3.webp",
+     "w": 640,
+     "h": 386,
+     "spin": "/img/o-to/mg7/xanh-la-a15aa1b3-360.webp",
+     "frames": 4,
+     "cols": 4
+    },
+    {
+     "name": "Đỏ",
+     "hex": "#dd3333",
+     "img": "/img/o-to/mg7/do-12941c37.webp",
+     "w": 640,
+     "h": 386,
+     "spin": "/img/o-to/mg7/do-12941c37-360.webp",
+     "frames": 6,
+     "cols": 6
+    },
+    {
+     "name": "Đen",
+     "hex": "#0a0a0a",
+     "img": "/img/o-to/mg7/den-13654c00.webp",
+     "w": 640,
+     "h": 386,
+     "spin": "/img/o-to/mg7/den-13654c00-360.webp",
+     "frames": 6,
+     "cols": 6
+    },
+    {
+     "name": "Xám",
+     "hex": "#8e8e8e",
+     "img": "/img/o-to/mg7/xam-0ffe01df.webp",
+     "w": 640,
+     "h": 386,
+     "spin": "/img/o-to/mg7/xam-0ffe01df-360.webp",
+     "frames": 6,
+     "cols": 6
     }
    ]
   },
@@ -3014,6 +3108,22 @@
     }
    ]
   },
+  "peugeot-3008": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/dong-xe/peugeot-3008-128",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/peugeot-3008/anh-minh-hoa-40b0cb24.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
   "peugeot-3008-hoan-toan-moi": {
    "src": {
     "name": "VnExpress V-Car",
@@ -3062,6 +3172,22 @@
     }
    ]
   },
+  "peugeot-5008": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/dong-xe/peugeot-5008-129",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/peugeot-5008/anh-minh-hoa-ba281870.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
   "peugeot-5008-hoan-toan-moi": {
    "src": {
     "name": "VnExpress V-Car",
@@ -3105,6 +3231,22 @@
      "name": "Ảnh minh họa",
      "hex": null,
      "img": "/img/o-to/porsche-718-cayman/anh-minh-hoa-d61807fe.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "porsche-911": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/dong-xe/porsche-911-132",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/porsche-911/anh-minh-hoa-7e64348c.webp",
      "w": 640,
      "h": 384
     }
@@ -3622,6 +3764,22 @@
     }
    ]
   },
+  "vinfast-vf-5": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/dong-xe/vinfast-vf-5-218",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/vinfast-vf-5/anh-minh-hoa-a169bff4.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
   "vinfast-vf-5-green": {
    "src": {
     "name": "VnExpress V-Car",
@@ -3654,6 +3812,22 @@
     }
    ]
   },
+  "vinfast-vf-6": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/dong-xe/vinfast-vf-6-248",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/vinfast-vf-6/anh-minh-hoa-c192f186.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
   "vinfast-vf-6-moi": {
    "src": {
     "name": "VnExpress V-Car",
@@ -3681,6 +3855,22 @@
      "name": "Ảnh minh họa",
      "hex": null,
      "img": "/img/o-to/vinfast-vf-7/anh-minh-hoa-569d8cd4.webp",
+     "w": 640,
+     "h": 384
+    }
+   ]
+  },
+  "vinfast-vf-8": {
+   "src": {
+    "name": "VnExpress V-Car",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/dong-xe/vinfast-vf-8-208",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh minh họa",
+     "hex": null,
+     "img": "/img/o-to/vinfast-vf-8/anh-minh-hoa-1d404a52.webp",
      "w": 640,
      "h": 384
     }
