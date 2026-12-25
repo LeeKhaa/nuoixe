@@ -20,8 +20,8 @@ const FuelItem = ({ x }: { x: Fuel }) => (
   <div className="hm-fuel__i">
     <h3 className="hm-fuel__n">{x.name}</h3>
     <dl className="hm-fuel__d">
-      <dt>Vùng 1 <span className="hm-fuel__date">từ {x.time} {x.date}</span></dt>
-      <dd className="hm-fuel__price"><strong>{x.price}</strong><span>đ/lít</span>
+      <dt><span>Vùng 1<span className="hm-fuel__unit"> · đ/lít</span></span> <span className="hm-fuel__date">từ {x.time} {x.date}</span></dt>
+      <dd className="hm-fuel__price"><strong>{x.price}</strong><span className="hm-fuel__dv">đ/lít</span>
         {x.dir && <span className={`hm-delta hm-delta--${x.dir}`}><span aria-hidden="true">{x.arrow}</span><span className="visually-hidden">{x.word}</span> {x.diff}</span>}</dd>
     </dl>
   </div>
