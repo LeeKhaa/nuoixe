@@ -2,7 +2,7 @@
 title: "Quy định giao thông mới từ 1/1/2027: xe máy dễ hiểu sai gì?"
 description: "Quy định giao thông mới từ 1/1/2027 có thật sự đụng tới người đi xe máy? Điều gì đã chốt, điều gì còn là đề xuất, việc nào nên làm trước Tết? Xem ngay."
 date: 2026-12-24T12:28
-reviewed: 2026-12-24
+reviewed: 2026-12-25
 keyword: "quy định giao thông mới từ 1/1/2027"
 category: luat-xe
 tool: /gia-lan-banh
@@ -25,7 +25,7 @@ faq:
   - q: "Mức phạt lỗi xe máy có thay đổi từ 1/1/2027 không?"
     a: "Tới ngày 24/12/2026 chưa có nghị định mới. Mức phạt vẫn theo Nghị định 168/2024/NĐ-CP đã sửa bởi Nghị định 238/2026/NĐ-CP."
   - q: "Nên mua xe máy trước hay sau 1/1/2027?"
-    a: "Xe từ 125 cc trở xuống và xe máy điện có thể đắt thêm chưa tới 2% nếu chính sách giảm thuế giá trị gia tăng không được gia hạn. Xe trên 125 cc không nằm trong diện giảm nên không đổi vì lý do này."
+    a: "Xe từ 125 cc trở xuống và xe máy điện có thể đắt thêm chưa tới 2% vì thuế giá trị gia tăng từ 8% trở lại 10%, Bộ Tài chính đã trả lời không kéo dài mức giảm. Xe trên 125 cc vốn chịu 10% nên không đổi vì lý do này."
 ---
 ## Quy định giao thông mới từ 1/1/2027 nào áp dụng cho xe máy?
 
@@ -33,15 +33,15 @@ faq:
 
 Cùng ngày đó còn một thay đổi không nằm trong luật giao thông nhưng ảnh hưởng tới nhiều người hơn: **chính sách giảm thuế giá trị gia tăng (VAT) xuống 8% hết hạn**, kéo theo giá xe máy phổ thông. Thuế xăng cũng đang chờ quyết định.
 
-| Thay đổi | Ai bị ảnh hưởng | Tình trạng tới 24/12/2026 |
+| Thay đổi | Ai bị ảnh hưởng | Tình trạng tới 25/12/2026 |
 |---|---|---|
 | Cấm xe máy xăng chạy ứng dụng ở Hoàn Kiếm, Cửa Nam | Tài xế xe ôm, giao hàng công nghệ ở Hà Nội | Đã chốt, Quyết định 3273/QĐ-UBND |
 | Xác thực điện tử khi thi bằng lái | Người thi A1, A và các hạng khác | Đã chốt, Thông tư 108/2026/TT-BCA |
-| VAT từ 8% về lại 10% | Người mua xe từ 125 cc trở xuống, xe máy điện | Sẽ xảy ra nếu không có văn bản gia hạn |
+| VAT từ 8% về lại 10% | Người mua xe từ 125 cc trở xuống, xe máy điện | Bộ Tài chính trả lời **không kéo dài** mức 8%, Công văn 20931/BTC-CST |
 | Thu lại VAT 10% với xăng | Mọi người đi xe xăng | **Đề xuất**, chưa ban hành |
 | Bỏ tem kiểm định, khí thải mức 4 | Ô tô | Đã chốt, không áp dụng cho xe máy |
 
-Bảng gom từ Nhân Dân và VnExpress ngày 22/12/2026, Thanh Niên và Thương Gia ngày 24/12/2026. Cột cuối là chỗ nên nhìn trước, vì nhiều bài chia sẻ gộp việc đã chốt với việc mới đề xuất.
+Bảng gom từ Nhân Dân và VnExpress ngày 22/12/2026, Thanh Niên ngày 24/12/2026, VnEconomy ngày 25/12/2026. Cột cuối là chỗ nên nhìn trước, vì nhiều bài chia sẻ gộp việc đã chốt với việc mới đề xuất.
 
 ## Hà Nội cấm xe ôm công nghệ chạy xăng: cấm ai, ở đâu?
 
@@ -72,11 +72,11 @@ Theo trang Góc nhìn pháp lý của Người Đưa Tin ngày 21/12/2026, thi t
 
 ## Giá xe máy: hết giảm VAT, xe nào có thể đắt hơn?
 
-Nghị quyết 204/2025/QH15 cho giảm VAT từ 10% xuống 8% tới hết 31/12/2026. Thương Gia ngày 24/12/2026 cho biết **chưa có văn bản nào gia hạn sang năm 2027**.
+**VAT của xe máy từ 125 cc trở xuống và xe máy điện trở lại 10% từ 1/1/2027.** Nghị quyết 204/2025/QH15 chỉ cho giảm xuống 8% tới hết 31/12/2026. Có đề nghị kéo dài sang năm 2027, nhưng Bộ Tài chính trả lời không, trong Công văn 20931/BTC-CST ký ngày 22/12/2026 (Thư viện Pháp luật; Thanh Niên ngày 24/12/2026, VnEconomy ngày 25/12/2026 cùng đưa tin). Lý do Bộ nêu: mức giảm đã kéo dài quá lâu, trong khi giảm thuế thường chỉ dùng ngắn hạn.
 
 Không phải xe máy nào cũng dính. Mức 8% loại trừ hàng chịu thuế tiêu thụ đặc biệt (trừ xăng), mà theo Luật Thuế tiêu thụ đặc biệt 2025, nhóm đó gồm **xe mô tô trên 125 cm³**. Những xe này lâu nay vẫn chịu VAT 10%:
 
-| Xe | Giá niêm yết thấp nhất | VAT hiện nay | Nếu không gia hạn |
+| Xe | Giá niêm yết thấp nhất | VAT tới 31/12/2026 | Từ 1/1/2027 |
 |---|---:|---:|---|
 | [{{wave-alpha-110.ten}}](/xe/wave-alpha-110) | {{wave-alpha-110.gia}} | 8% | Có thể tăng |
 | [{{vision.ten}}](/xe/vision) | {{vision.gia}} | 8% | Có thể tăng |
@@ -86,11 +86,11 @@ Không phải xe máy nào cũng dính. Mức 8% loại trừ hàng chịu thu�
 
 ![Cửa hàng bán xe máy Honda trên đường Âu Cơ, Hà Nội](anh-3)
 
-Tăng bao nhiêu? Thuế từ 8% lên 10% làm giá cuối tăng **chưa tới 2%** (chúng tôi tính với giả định hãng giữ nguyên giá trước thuế). Lần gần nhất chính sách này sắp hết hạn, Thanh Niên ngày 18/12/2024 ghi nhận Wave Alpha dự kiến tăng khoảng {{sl.vat-2025-wave}}, còn Vision tăng {{sl.vat-2025-vision-tu}} đến {{sl.vat-2025-vision-den}}.
+Tăng bao nhiêu? Thuế từ 8% lên 10% làm giá cuối tăng **chưa tới 2%** (chúng tôi tính với giả định hãng giữ nguyên giá trước thuế). Cuối năm 2024, khi chính sách này cũng sắp hết hạn, Thanh Niên ngày 18/12/2024 ghi nhận Wave Alpha dự kiến tăng khoảng {{sl.vat-2025-wave}}, còn Vision tăng {{sl.vat-2025-vision-tu}} đến {{sl.vat-2025-vision-den}}.
 
-Nhưng câu chuyện khi đó có đoạn sau: Nghị định 180/2024/NĐ-CP kéo dài mức 8% ngay từ 1/1/2025, và giá niêm yết lại hạ xuống (CafeF ngày 10/01/2025). Lần này cũng có thể có văn bản vào phút chót.
+Nhưng câu chuyện khi đó có đoạn sau: Nghị định 180/2024/NĐ-CP kéo dài mức 8% ngay từ 1/1/2025, và giá niêm yết lại hạ xuống (CafeF ngày 10/01/2025). Năm nay thì khác: Bộ Tài chính đã trả lời thẳng là không kéo dài, nên đừng chờ một văn bản gia hạn vào phút chót.
 
-Vì vậy **đừng vội xuống tiền chỉ vì sợ thuế**. Giá đại lý cuối năm chênh với giá niêm yết nhiều khi còn lớn hơn phần thuế. Hãy hỏi cửa hàng một câu: hóa đơn xuất ngày nào và ghi VAT bao nhiêu, vì đặt cọc trong tháng 12 mà nhận xe, xuất hóa đơn sang tháng 1 thì có thể phải theo mức mới. Sau đó tính đủ các khoản bằng [công cụ giá lăn bánh](/gia-lan-banh).
+Dù vậy, **đừng vội xuống tiền chỉ vì sợ thuế**. Giá đại lý cuối năm chênh với giá niêm yết nhiều khi còn lớn hơn phần thuế. Hãy hỏi cửa hàng một câu: hóa đơn xuất ngày nào và ghi VAT bao nhiêu, vì đặt cọc trong tháng 12 mà nhận xe, xuất hóa đơn sang tháng 1 thì phải theo mức 10%. Sau đó tính đủ các khoản bằng [công cụ giá lăn bánh](/gia-lan-banh).
 
 ## Giá xăng từ 1/1/2027 có tăng không?
 
@@ -132,4 +132,4 @@ Bình thường khoản này bằng {{sangten.truoc-ba}} giá trị tính lệ p
 - **Đang đi xe mua lại chưa sang tên**: làm trước 28/2/2027 nếu đủ điều kiện miễn lệ phí.
 - **Còn lại**: chưa phải đổi xe hay làm thêm giấy tờ gì vì mốc 1/1.
 
-Hai việc còn chờ quyết định là VAT và thuế xăng, nên đọc lại tin vào đúng những ngày cuối tháng 12. Các quy định khác về giấy tờ, bằng lái và mức phạt có ở trang [luật xe máy](/luat-xe-may).
+Việc còn chờ quyết định là thuế xăng, nên đọc lại tin vào đúng những ngày cuối tháng 12. Các quy định khác về giấy tờ, bằng lái và mức phạt có ở trang [luật xe máy](/luat-xe-may).

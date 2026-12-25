@@ -117,7 +117,7 @@ Nhìn vào bảng, ICON e không thắng về giá hay quãng đường. Lý do 
 
 Có hai mốc sát nhau, kéo về hai hướng ngược nhau.
 
-- **01/01/2027, thuế:** VOV ngày 19/12/2026 cho biết chính sách giảm VAT xuống 8% chỉ áp dụng đến hết 31/12/2026. Tới ngày {{sl.icon-cao-cap.ngay}} chúng tôi chưa thấy văn bản gia hạn. Honda đã công bố sẵn giá theo VAT 10%: bản Cao cấp {{sl.icon-10-cao-cap}}, pin {{sl.icon-10-pin}}. Cộng lại, xe kèm pin tăng hơn nửa triệu đồng.
+- **01/01/2027, thuế:** mức VAT 8% chỉ áp dụng đến hết 31/12/2026. VnEconomy ngày 25/12/2026 đưa tin Bộ Tài chính trả lời không kéo dài, nên xe máy điện trở lại 10% (xem thêm [quy định mới từ 1/1/2027](/blog/quy-dinh-giao-thong-moi-tu-1-1-2027)). Honda đã công bố sẵn giá theo VAT 10%: bản Cao cấp {{sl.icon-10-cao-cap}}, pin {{sl.icon-10-pin}}. Cộng lại, xe kèm pin tăng hơn nửa triệu đồng.
 - **09–10/01/2027, xe mới:** Dân trí ngày 23/12/2026 đưa tin Honda sẽ giới thiệu xe máy điện mới tại Honda Thanks Day ở Hà Nội, kèm hỗ trợ thu cũ đổi mới 3 triệu đồng cho các dòng ngoài SH. Hôm sau, báo này đoán mẫu mới có thể ở tầm dưới 30 triệu đồng, nhưng Honda **chưa xác nhận** tên xe hay giá.
 
 Phần thuế tăng nhỏ hơn nhiều so với mức 2 triệu đồng mà nhiều đại lý đang giảm. **Không cần xe gấp thì chờ qua ngày 10/01 là hợp lý hơn**: bạn biết mẫu mới ra sao, và ICON e cũng có thể được giảm thêm để nhường chỗ, dù điều này chưa ai hứa. Cần xe đi ngay, hoặc cửa hàng đang giảm sâu, thì mua trong tháng 12 và yêu cầu xuất hóa đơn trước 31/12.

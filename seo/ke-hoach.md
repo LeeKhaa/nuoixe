@@ -43,7 +43,7 @@ Site mới (Google bắt đầu hiển thị từ 8/12), nên tháng này lo **n
 
 | # | Từ khóa | Nhóm / cụm | Công cụ dẫn tới | Vì sao |
 |---|---|---|---|---|
-| 1 | quy định giao thông mới có hiệu lực từ 1/1/2027 (xe máy) | luat-giay-to / Luật xe máy | /luat-xe-may, /muc-phat-xe-may | Thời sự, người tìm tăng cuối năm. Chỉ đưa quy định có văn bản gốc; kiểm trùng bài cấm xe xăng Vành đai 1 (21/12). |
+| 1 | ~~quy định giao thông mới có hiệu lực từ 1/1/2027 (xe máy)~~ (đã đăng 24/12) | luat-giay-to / Luật xe máy | /luat-xe-may, /muc-phat-xe-may | Thời sự, người tìm tăng cuối năm. Chỉ đưa quy định có văn bản gốc; kiểm trùng bài cấm xe xăng Vành đai 1 (21/12). |
 | 2 | ~~ắc quy xe máy bao lâu thay, bao nhiêu tiền~~ (đã đăng 22/12) | sua-chua-bao-duong / Nuôi xe | /chi-phi-nuoi-xe | theoNhom 21/12 ("ắc quy xe máy bao nhiêu tiền"). Giá phải có nguồn hãng/đại lý, ghi ngày tra. |
 | 3 | ~~đi xe máy về quê Tết 2027: chuẩn bị xe, gửi xe theo tàu~~ (đã đăng 23/12, góc gửi tàu) | an-toan-di-lai | /chi-phi-nuoi-xe, /gia-xang | Tết Đinh Mùi 2027 (đầu tháng 2). Giá gửi xe theo tàu chỉ viết khi ngành đường sắt công bố. |
 | 4 | ~~mũ bảo hiểm xe máy loại nào đạt chuẩn~~ (đã đăng 24/12) (mức phạt đã có ở bài sửa đổi NĐ 168 và trẻ em ngồi trước 21–22/12: chỉ nhắc ngắn, dẫn link) | an-toan-di-lai / Luật xe máy | /muc-phat-xe-may | theoNhom 21/12: "mũ bảo hiểm nào tốt", "mũ bảo hiểm bao nhiêu tiền". Nêu QCVN 2:2021/BKHCN, tem hợp quy; giá chỉ khi có nguồn. |
@@ -51,7 +51,7 @@ Site mới (Google bắt đầu hiển thị từ 8/12), nên tháng này lo **n
 | 6 | ~~thuê pin VinFast bao nhiêu tiền / mua pin hay thuê pin~~ (đã đăng 23/12) | xe-dien / Chọn xe | /xe-dien-hay-xe-xang | theoNhom 21/12 "thuê pin vinfast bao nhiêu tiền". Lấy bảng giá trên trang VinFast, ghi ngày. |
 | 7 | camera phạt nguội: lỗi nào bị ghi, bao lâu có thông báo | luat-giay-to | /muc-phat-xe-may | theoNhom 21/12 "camera phạt nguội 2026". KHÔNG lặp bài phat-nguoi-xe-may (tra cứu, nộp phạt): nhắm góc camera ghi lỗi gì, thời hạn gửi thông báo. Kiểm trùng trước khi viết. |
 | 8 | ~~xe máy bán chạy nhất 2026~~ (đã đăng 22/12) | mua-ban-gia-xe / Chọn xe | /so-sanh-xe, /xe | Ngân hàng chủ đề (VnEconomy 11 tháng 2026); chờ số cả năm VAMM nếu ra trước 27/12. |
-| 9 | Honda ICON e: giá, đi bao xa, cần bằng không | xe-dien | /xe-dien-hay-xe-xang | theoNhom 21/12 "honda icon e giá". Thông số lấy trang Honda VN. |
+| 9 | ~~Honda ICON e: giá, đi bao xa, cần bằng không~~ (đã đăng 25/12) | xe-dien | /xe-dien-hay-xe-xang | theoNhom 21/12 "honda icon e giá". Thông số lấy trang Honda VN. |
 | 10 | đăng ký xe máy online 2026: các bước trên VNeID | luat-giay-to | /phi-sang-ten-xe | theoNhom 21/12. Kiểm trùng bài mua-xe-may-bao-nhieu-ngay-co-bien-so; nhắm thủ tục online. |
 | 11 | ~~thi bằng lái B (ô tô) từ 2027: số câu, thời gian, điểm đạt~~ (đã đăng 21/12) | o-to / Thi bằng lái | /thi-bang-lai-o-to | Ngân hàng chủ đề. Dùng số đã có nguồn trong data (50 câu, 33 phút, đạt 45); hạng khác chưa có thì ghi rõ. |
 | 12 | xe máy nào hao xăng nhất (bảng theo số hãng) | xang-chi-phi | /chi-phi-nuoi-xe, /so-sanh-xe | Nhóm xăng, chỉ từ 23/12 và chỉ 1 bài trong 3 ngày. Dùng số L/100 km trong xe.json. |
@@ -85,9 +85,18 @@ Site mới (Google bắt đầu hiển thị từ 8/12), nên tháng này lo **n
 - [x] 22/12: link ngữ cảnh tới 6 bài chưa có link vào từ thân bài khác (đấu giá biển số, xe ngập nước, cấm xe xăng Vành đai 1, sửa đổi NĐ 168, trẻ em ngồi trước, bằng B 2027; ghi `seo/thu-nghiem.md`). Còn 0 link vào: `lai-suat-mua-xe-may-tra-gop`, `vespa-dien-gia-bao-nhieu`, `xe-may-bao-nhieu-kg`, `xe-con-tay-nao-tiet-kiem-xang-nhat` → làm lần sau.
 - [x] 23/12: link ngữ cảnh tới 6 bài còn 0 link vào (gửi xe tàu hỏa, bán chạy 2026, Vespa điện, khối lượng xe, côn tay, lãi suất trả góp; ghi `seo/thu-nghiem.md`). Mọi bài blog nay đều có ít nhất 1 link vào từ thân bài khác; bài mới đăng thì kiểm lại mỗi ngày.
 - [x] 24/12: link ngữ cảnh tới 3 bài còn 0 link vào (dây curoa, thuê pin VinFast, cửa chui; ghi `seo/thu-nghiem.md`); kiểm bài không còn bắt nhầm số hiệu biển báo.
+- [x] 25/12: cập nhật VAT xe máy về 10% từ 1/1/2027 ở `quy-dinh-giao-thong-moi-tu-1-1-2027` và `honda-icon-e-gia-bao-nhieu` (Bộ Tài chính trả lời không kéo dài mức 8%); link ngữ cảnh tới 3 bài còn 0 link vào (ghi `seo/thu-nghiem.md`).
+- [ ] Từ 28/12 đến 2/1: khi Chính phủ chốt thuế xăng từ 1/1/2027 thì sửa mục "Giá xăng từ 1/1/2027" của `quy-dinh-giao-thong-moi-tu-1-1-2027`; sau 1/1 đổi giá ICON e sang cột VAT 10%.
 - [ ] Off-page (làm trong báo cáo tuần thứ Hai 28/12): tìm 1–3 câu hỏi diễn đàn/báo về tiền xăng, trả góp mà công cụ trả lời trực tiếp; soạn sẵn cho chủ web
 
 ## Nhật ký điều hành (mới nhất ở trên)
+
+### 2026-12-25 (thứ Sáu, ngày thường)
+- Sức khỏe: `main` 162643c, `npm test` 308/308, build 767 URL + 404. /seo-ky-thuat NHANH: P0 0 · P1 0 · P2 0.
+- /dang-bai: 24/12 trưa `quy-dinh-giao-thong-moi-tu-1-1-2027`, 24/12 chiều `mu-bao-hiem-dat-chuan`, 25/12 sáng `honda-icon-e-gia-bao-nhieu`. Đọc lại: bảng thuê pin + điện so với xăng của ICON e tính lại khớp. Phần VAT của bài quy định và ICON e đã cũ sau tin 24–25/12 → đã sửa.
+- GSC (Windsor): 14–20/12 **19 nhấp / 2.640 hiển thị**; 07–13/12 10 / 1.226 (không đổi so với 24/12). 21–23/12 lần lượt 19, 3, 0 hiển thị: chưa kết luận, chờ rà soát 28/12.
+- Tăng trưởng: cập nhật VAT + 3 link ngữ cảnh (xem trên).
+- /dang-bai: 25/12 giữ kế hoạch trong `seo-log.md` (trưa lốp xe máy, chiều ô tô rẻ nhất; giá ô tô xăng/điện nhớ xét VAT từ 1/1/2027). 26/12: sáng, thời sự: "Honda SH 350i 2027 giá bao nhiêu" (VnExpress 25/12: 153,89–155,39 triệu đồng, tăng 2,7 triệu, bán từ 9/1/2027; xe chưa có trong `data/xe.json`, giá đi qua ô `sl.*`); trưa #10 đăng ký xe máy online; chiều #12 xe hao xăng nhất (bài nhóm xăng gần nhất 19/12). Không viết bài VAT riêng: đã có trong bài quy định 1/1/2027.
 
 ### 2026-12-24 (thứ Năm, ngày thường)
 - Sức khỏe: `main` 75014a9, `npm test` 302/302, build 764 trang + 404. /seo-ky-thuat NHANH: P0 0 · P1 0 · P2 0.

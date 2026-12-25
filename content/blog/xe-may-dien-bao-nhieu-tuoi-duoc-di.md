@@ -113,7 +113,7 @@ Một danh sách ngắn, làm một lần là yên tâm cả năm học:
 1. **Tuổi của con**: đủ {{sl.tuoi-xe-gan-may}} tính theo ngày sinh, không phải theo năm học. Học sinh lớp 10 sinh cuối năm có thể chưa đủ tuổi vào đầu năm học.
 2. **Loại xe**: công suất không quá {{sl.xe-gan-may-kw}}, vận tốc thiết kế không quá {{sl.xe-gan-may-vt}}, khớp với giấy tờ xe.
 3. **Giấy tờ đi kèm**: xe máy điện cũng phải đăng ký, gắn biển số và có bảo hiểm bắt buộc trách nhiệm dân sự. Phí bảo hiểm xe máy điện là {{sl.bh-phi-xe-may-dien}} một năm (chưa VAT), chi tiết trong bài [bảo hiểm xe máy bắt buộc](/blog/bao-hiem-xe-may-bat-buoc).
-4. **Mũ bảo hiểm cài quai**: không đội hoặc không cài quai bị phạt {{sl.phat-xm-400-tu}} đến {{sl.phat-xm-400-den}}, chở bạn không đội mũ cũng mức đó.
+4. **Mũ bảo hiểm cài quai**: không đội hoặc không cài quai bị phạt {{sl.phat-xm-400-tu}} đến {{sl.phat-xm-400-den}}, chở bạn không đội mũ cũng mức đó. Mũ xe đạp không được tính, nên xem trước [cách nhận biết mũ bảo hiểm đạt chuẩn](/blog/mu-bao-hiem-dat-chuan).
 5. **Không chở quá một người**: xe gắn máy chở thêm hai người trở lên là lỗi riêng, nặng hơn, và học sinh hay mắc khi chở bạn đi học về.
 
 Khi con đủ {{sl.tuoi-gplx-a1-a}} và muốn đi xe mạnh hơn, con cần thi bằng. Xem bài [thi bằng lái A1 hay A](/blog/thi-bang-lai-a1-hay-a) để chọn đúng hạng, và [cẩm nang luật xe máy](/luat-xe-may) để nắm các lỗi hay bị phạt nhất trước khi con tự đi xe ra đường.
