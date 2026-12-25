@@ -96,6 +96,24 @@
      "url": "https://www.nissanvietnam.vn/",
      "accessed": "2026-12-25",
      "kind": "chinh-hang"
+    },
+    {
+     "name": "Nissan Việt Nam – Almera",
+     "url": "https://www.nissanvietnam.vn/almera.html",
+     "accessed": "2026-12-25",
+     "kind": "chinh-hang"
+    },
+    {
+     "name": "Nissan Việt Nam – Navara",
+     "url": "https://www.nissanvietnam.vn/navara.html",
+     "accessed": "2026-12-25",
+     "kind": "chinh-hang"
+    },
+    {
+     "name": "Nissan Việt Nam – Kicks e-POWER",
+     "url": "https://www.nissanvietnam.vn/kicks.html",
+     "accessed": "2026-12-25",
+     "kind": "chinh-hang"
     }
    ]
   },
@@ -106,6 +124,48 @@
     {
      "name": "MG Việt Nam",
      "url": "https://mgmotor.vn/",
+     "accessed": "2026-12-25",
+     "kind": "chinh-hang"
+    },
+    {
+     "name": "MG Việt Nam – MG5",
+     "url": "https://mgmotor.vn/san-pham/mg5/",
+     "accessed": "2026-12-25",
+     "kind": "chinh-hang"
+    },
+    {
+     "name": "MG Việt Nam – GT",
+     "url": "https://mgmotor.vn/san-pham/mg-gt/",
+     "accessed": "2026-12-25",
+     "kind": "chinh-hang"
+    },
+    {
+     "name": "MG Việt Nam – ZS",
+     "url": "https://mgmotor.vn/san-pham/mg-zs/",
+     "accessed": "2026-12-25",
+     "kind": "chinh-hang"
+    },
+    {
+     "name": "MG Việt Nam – G50",
+     "url": "https://mgmotor.vn/san-pham/g50/",
+     "accessed": "2026-12-25",
+     "kind": "chinh-hang"
+    },
+    {
+     "name": "MG Việt Nam – Urban",
+     "url": "https://mgmotor.vn/san-pham/mg-urban/",
+     "accessed": "2026-12-25",
+     "kind": "chinh-hang"
+    },
+    {
+     "name": "MG Việt Nam – HS",
+     "url": "https://mgmotor.vn/san-pham/mg-hs/",
+     "accessed": "2026-12-25",
+     "kind": "chinh-hang"
+    },
+    {
+     "name": "MG Việt Nam – MG7",
+     "url": "https://mgmotor.vn/san-pham/mg7/",
      "accessed": "2026-12-25",
      "kind": "chinh-hang"
     }
@@ -1503,29 +1563,58 @@
    "slug": "nissan-almera",
    "brand": "Nissan",
    "name": "Almera",
-   "range": {
-    "min": 489000000,
-    "max": 489000000
-   }
+   "versions": [
+    {
+     "name": "EL",
+     "price": 489000000
+    },
+    {
+     "name": "V",
+     "price": 529000000
+    },
+    {
+     "name": "VL",
+     "price": 569000000
+    }
+   ],
+   "src": 1
   },
   {
    "slug": "nissan-navara",
    "brand": "Nissan",
    "name": "Navara",
-   "range": {
-    "min": 685000000,
-    "max": 685000000
-   },
-   "loai": "ban-tai"
+   "versions": [
+    {
+     "name": "EL 2WD",
+     "price": 685000000
+    },
+    {
+     "name": "VL 4WD",
+     "price": 936000000
+    },
+    {
+     "name": "PRO-4X",
+     "price": 960000000
+    }
+   ],
+   "loai": "ban-tai",
+   "src": 2
   },
   {
    "slug": "nissan-kicks-e-power",
    "brand": "Nissan",
    "name": "Kicks e-POWER",
-   "range": {
-    "min": 789000000,
-    "max": 789000000
-   }
+   "versions": [
+    {
+     "name": "E",
+     "price": 789000000
+    },
+    {
+     "name": "V",
+     "price": 858000000
+    }
+   ],
+   "src": 3
   },
   {
    "slug": "nissan-patrol",
@@ -1540,46 +1629,85 @@
    "slug": "mg5",
    "brand": "MG",
    "name": "MG5",
-   "range": {
-    "min": 488000000,
-    "max": 488000000
-   }
+   "versions": [
+    {
+     "name": "1.5L STD",
+     "price": 488000000
+    },
+    {
+     "name": "1.5L LUX",
+     "price": 528000000
+    }
+   ],
+   "src": 1
   },
   {
    "slug": "mg-gt",
    "brand": "MG",
    "name": "GT",
-   "range": {
-    "min": 512000000,
-    "max": 512000000
-   }
+   "versions": [
+    {
+     "name": "1.5 Luxury",
+     "price": 512000000
+    },
+    {
+     "name": "1.5T Premium",
+     "price": 586000000
+    }
+   ],
+   "src": 2
   },
   {
    "slug": "mg-zs",
    "brand": "MG",
    "name": "ZS",
-   "range": {
-    "min": 518000000,
-    "max": 518000000
-   }
+   "versions": [
+    {
+     "name": "STD",
+     "price": 518000000
+    },
+    {
+     "name": "LUX",
+     "price": 588000000
+    }
+   ],
+   "src": 3
   },
   {
    "slug": "mg-g50",
    "brand": "MG",
    "name": "G50",
-   "range": {
-    "min": 559000000,
-    "max": 559000000
-   }
+   "versions": [
+    {
+     "name": "1.5 MT COM",
+     "price": 559000000
+    },
+    {
+     "name": "1.5T AT DEL",
+     "price": 698000000
+    },
+    {
+     "name": "1.5AT LUX",
+     "price": 749000000
+    }
+   ],
+   "src": 4
   },
   {
    "slug": "mg-urban",
    "brand": "MG",
    "name": "Urban",
-   "range": {
-    "min": 566000000,
-    "max": 566000000
-   }
+   "versions": [
+    {
+     "name": "Go",
+     "price": 566000000
+    },
+    {
+     "name": "Style",
+     "price": 599000000
+    }
+   ],
+   "src": 5
   },
   {
    "slug": "mg-zs-hoan-toan-moi",
@@ -1594,19 +1722,37 @@
    "slug": "mg-hs",
    "brand": "MG",
    "name": "HS",
-   "range": {
-    "min": 699000000,
-    "max": 699000000
-   }
+   "versions": [
+    {
+     "name": "1.5T DEL",
+     "price": 699000000
+    },
+    {
+     "name": "1.5T LUX",
+     "price": 749000000
+    }
+   ],
+   "src": 6
   },
   {
    "slug": "mg7",
    "brand": "MG",
    "name": "MG7",
-   "range": {
-    "min": 738000000,
-    "max": 738000000
-   }
+   "versions": [
+    {
+     "name": "1.5T Luxury",
+     "price": 738000000
+    },
+    {
+     "name": "2.0T Luxury",
+     "price": 898000000
+    },
+    {
+     "name": "2.0T Premium",
+     "price": 1018000000
+    }
+   ],
+   "src": 7
   },
   {
    "slug": "mg-cyberster",
