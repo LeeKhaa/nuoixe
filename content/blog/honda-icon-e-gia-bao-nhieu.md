@@ -1,8 +1,8 @@
 ---
 title: "Honda ICON e giá bao nhiêu? Hỏi rõ chuyện pin kẻo hớ"
 description: "Honda ICON e giá bao nhiêu khi tính cả pin, nên mua đứt hay thuê pin, có nên chờ mẫu mới tháng 1/2027? Xem bảng tính theo quãng đường trước khi đặt cọc."
-date: 2026-12-25T08:40
-draft: true
+date: 2026-12-25T08:35
+reviewed: 2026-12-25
 keyword: "Honda ICON e giá bao nhiêu"
 category: chon-xe
 tool: /xe-dien-hay-xe-xang
