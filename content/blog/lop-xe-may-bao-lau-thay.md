@@ -8,13 +8,13 @@ category: kien-thuc
 tool: /chi-phi-nuoi-xe
 cars: [air-blade-125, air-blade-160]
 anh:
-  - tim: "motorcycle tire tread close up vietnam"
-    alt: "Lốp xe máy nhìn cận mặt gai"
-  - tim: "motorbike rear wheel parked street vietnam"
+  - pexels: "18715304"
+    alt: "Thợ kiểm tra lốp sau xe máy bên vỉa hè"
+  - tim: "scooter wheel tire close up saigon"
     alt: "Bánh sau xe máy đỗ bên đường"
-  - tim: "couple riding scooter vietnam street"
-    alt: "Hai người đi chung một xe máy trên phố"
-  - tim: "mechanic repairing motorbike wheel vietnam"
+  - pexels: "31582427"
+    alt: "Hai người đi chung xe tay ga trên đường có hàng dừa"
+  - tim: "tire repair shop street vietnam motorbike"
     alt: "Thợ sửa bánh xe máy tại tiệm"
 summary: "Lốp mòn không kêu, không báo đèn, chỉ lộ ra đúng lúc bạn bóp phanh trên đường ướt. Hỏi lốp xe máy bao lâu thay thì mỗi nơi nói một mốc, còn sách của hãng xe lại đo bằng một thứ khác hẳn số km. Dắt xe ra chỗ sáng và xem ngay cách tự kiểm tra trong vài phút, trước khi chở cả nhà đi chơi xa."
 faq:
@@ -95,7 +95,7 @@ Khi đang chạy, để ý xe rung lạ hoặc phanh trượt dài hơn mọi kh
 
 Hai chiếc cùng tên Air Blade, cùng một quyển sách, vậy mà bản 125 cần bơm lốp sau căng hơn hẳn khi chở người. Câu quen thuộc "bơm như mọi xe" vì thế không đúng cho mọi trường hợp. Hãy xem sách hoặc tem dán trên thân xe trước khi chở hai người đi xa.
 
-![Hai người đi chung một xe máy trên phố](anh-3)
+![Hai người đi chung xe tay ga trên đường có hàng dừa](anh-3)
 
 ## Thay lốp xe máy bao nhiêu tiền?
 
