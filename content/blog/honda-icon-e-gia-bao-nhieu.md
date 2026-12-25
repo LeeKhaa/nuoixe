@@ -8,14 +8,13 @@ category: chon-xe
 tool: /xe-dien-hay-xe-xang
 cars: [vision, wave-alpha-110]
 anh:
-  - tim: "Honda ICON e electric scooter"
-    nguon: commons
+  - tim: "electric scooter vietnam"
     alt: "Xe máy điện Honda ICON e, giá niêm yết chưa gồm pin"
   - tim: "honda motorbike shop vietnam"
     alt: "Cửa hàng xe máy Honda ở Việt Nam"
-  - tim: "electric scooter street vietnam"
+  - tim: "woman riding scooter hanoi street"
     alt: "Người đi xe máy điện trên phố Việt Nam"
-  - tim: "vietnamese student riding scooter"
+  - tim: "students scooter vietnam school"
     alt: "Học sinh đi xe máy điện trên phố"
 summary: "Honda ICON e giá bao nhiêu mà chỗ báo một kiểu, đại lý nói một kiểu? Con số in to trên bảng giá thường thiếu một món mà không có thì xe không chạy được. Xem đủ các khoản, bảng so mua pin với thuê pin theo quãng đường bạn đi và bốn câu nên hỏi trước khi đặt cọc."
 faq:
