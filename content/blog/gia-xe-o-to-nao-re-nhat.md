@@ -19,7 +19,7 @@ anh:
 summary: "Tìm giá xe ô tô nào rẻ nhất, bạn sẽ gặp nhiều danh sách mà mỗi nơi xếp một xe đứng đầu, có nơi còn ghi giá đã cũ. Con số in to cũng chưa phải số tiền bạn thật sự phải trả. Xem bảng giá ra biển của từng mẫu và khoản tiền hằng tháng nên tính trước khi xuống cọc."
 faq:
   - q: "Ô tô rẻ nhất Việt Nam hiện nay là xe nào?"
-    a: "VinFast VF 2, niêm yết {{sl.oto-vf2}} đã gồm pin (Tiền Phong ngày 06/11/2026). Xe máy xăng thì Kia Morning và Hyundai Grand i10 bản số sàn nằm ở nhóm rẻ nhất."
+    a: "VinFast VF 2, niêm yết {{sl.oto-vf2}} đã gồm pin (Tiền Phong ngày 06/11/2026). Ô tô chạy xăng thì Kia Morning và Hyundai Grand i10 bản số sàn nằm ở nhóm rẻ nhất."
   - q: "Ô tô điện còn được miễn lệ phí trước bạ không?"
     a: "Còn. Nghị định 202/2026/NĐ-CP giữ mức 0% cho lần đăng ký đầu của ô tô điện chạy pin đến hết 31/12/2030."
   - q: "VinFast VF 2 có được đi cao tốc không?"
@@ -29,7 +29,7 @@ faq:
 ---
 ## Giá xe ô tô nào rẻ nhất cuối năm 2026?
 
-**Rẻ nhất là VinFast VF 2, niêm yết {{sl.oto-vf2}}, đã gồm pin. Muốn xe máy xăng thì Kia Morning và Hyundai Grand i10 bản số sàn là hai cái tên rẻ nhất.** Để dễ hình dung, xe tay ga Honda SH bản động cơ lớn đời 2027 vừa ra mắt đã có giá từ {{sl.oto-sh350}}, theo VnExpress ngày 25/12/2026.
+**Rẻ nhất là VinFast VF 2, niêm yết {{sl.oto-vf2}}, đã gồm pin. Muốn ô tô chạy xăng thì Kia Morning và Hyundai Grand i10 bản số sàn là hai cái tên rẻ nhất.** Để dễ hình dung, xe tay ga Honda SH bản động cơ lớn đời 2027 vừa ra mắt đã có giá từ {{sl.oto-sh350}}, theo VnExpress ngày 25/12/2026.
 
 | Mẫu xe | Loại | Giá niêm yết |
 |---|---|---|
