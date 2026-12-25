@@ -172,7 +172,7 @@ export function list() {
     view: 'pages/xe-list',
     data: {
       ...meta({
-        title: `Giá và mức ăn xăng ${cars.length} mẫu xe máy`,
+        title: 'Danh sách xe',
         description: `Bảng giá niêm yết theo trang hãng, mức ăn xăng, dung tích bình xăng của ${cars.length} mẫu xe máy ${brands.map((b) => b.value).join(', ')}. Lọc theo loại xe và hãng.`,
         path: '/xe',
         current: '/xe',
