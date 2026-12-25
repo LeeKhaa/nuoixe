@@ -1,5 +1,5 @@
 {
-  "hash": "a38e520dae30",
+  "hash": "30833ef36690",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,30 +11,13 @@
         800,
         1200
       ],
-      "spec": "tim:honda electric scooter:1:",
-      "nguon": "pexels",
-      "query": "honda electric scooter",
-      "chon": 1,
-      "chosen": "pexels:41352630",
-      "ungVien": [
-        "pexels:41352630",
-        "pexels:2044873",
-        "pexels:38296448",
-        "pexels:2830762",
-        "pexels:2044868",
-        "pexels:31353695",
-        "pexels:40973949",
-        "pexels:6762742",
-        "pixabay:4983759",
-        "pixabay:6958508",
-        "pixabay:6572974",
-        "pixabay:7885965"
-      ],
-      "moTa": "A motorcycle parked on the edge of a green park in Ho Chi Minh City, providing a serene urban scene.",
-      "credit": "Ảnh: Khải Nguyễn Thanh · Pexels",
-      "artist": "Khải Nguyễn Thanh",
-      "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/motorbike-parked-in-ho-chi-minh-city-park-41352630/"
+      "spec": "url:https://cdn.honda.com.vn/news-motorbike/March2025/NyJr7wApFhnevXaEJBCJ0gSQzJQUzynTZrZHDxBA.jpeg",
+      "nguon": "url",
+      "moTa": "",
+      "credit": "Ảnh: Honda Việt Nam",
+      "artist": "Honda Việt Nam",
+      "license": "Ảnh báo chí của hãng",
+      "source": "https://www.honda.com.vn/xe-may/tin-tuc/honda-viet-nam-chao-mung-xuat-xuong-chiec-xe-gan-may-dien-icon-e-dau-tien-cong-nghe-xanh-dong-hanh-cung-tuong-lai-ben-vung"
     },
     {
       "file": "2.jpg",
@@ -45,30 +28,14 @@
         800,
         1200
       ],
-      "spec": "tim:motorbike showroom vietnam:1:",
-      "nguon": "pexels",
-      "query": "motorbike showroom vietnam",
-      "chon": 1,
-      "chosen": "pexels:38935130",
-      "ungVien": [
-        "pexels:38935130",
-        "pexels:5622296",
-        "pexels:38764816",
-        "pexels:5622286",
-        "pexels:30396826",
-        "pexels:7509255",
-        "pexels:33267420",
-        "pexels:33267442",
-        "pixabay:5843476",
-        "pixabay:7379683",
-        "pixabay:8104131",
-        "pixabay:4559795"
-      ],
-      "moTa": "Image of vintage motorcycles and scooters in a classic indoor garage setting with retro vibes.",
-      "credit": "Ảnh: Dale  Olivier · Pexels",
-      "artist": "Dale  Olivier",
-      "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/vintage-motorcycles-and-scooters-in-classic-garage-38935130/"
+      "spec": "commons:File:Honda dealer, Au Co, West Lake (6923130608).jpg",
+      "nguon": "commons",
+      "commons": "File:Honda dealer, Au Co, West Lake (6923130608).jpg",
+      "moTa": "&lt;a href=\"https://en.wikipedia.org/wiki/Tây_Hồ_District\" rel=\"nofollow\"&gt;Tây Hồ&lt;/a&gt; is an urban district (quận) located on the north side of central &lt;a href=\"https://en.wikipedia.org/wiki/Hanoi\" rel=\"nofollow\"&gt;Hanoi&lt;/a&gt;, the capital city of Vietnam. The name of the district mea",
+      "credit": "Ảnh: David McKelvey from Brisbane, Australia · CC BY 2.0 · Wikimedia Commons",
+      "artist": "David McKelvey from Brisbane, Australia",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Honda_dealer,_Au_Co,_West_Lake_(6923130608).jpg"
     },
     {
       "file": "3.jpg",
