@@ -56,6 +56,9 @@ export function validate(data) {
     const srcOk = (i) => i == null || (Number.isInteger(i) && i >= 0 && i < nsrc);
     if (!srcOk(m.src)) errors.push(`${id}: src không trỏ tới nguồn nào của hãng`);
     if (m.url && !/^https:\/\//.test(m.url)) errors.push(`${id}: url phải là link https`);
+    if (m.loai != null && m.loai !== 'ban-tai') errors.push(`${id}: loai chỉ nhận "ban-tai"`);
+    if (m.dien != null && typeof m.dien !== 'boolean') errors.push(`${id}: dien phải là true/false`);
+    if (m.lanBanh != null && typeof m.lanBanh !== 'string') errors.push(`${id}: lanBanh ghi lý do không tính lăn bánh (chữ)`);
     if (m.versions) {
       if (!m.versions.length) errors.push(`${id}: danh sách phiên bản rỗng`);
       for (const v of m.versions) {

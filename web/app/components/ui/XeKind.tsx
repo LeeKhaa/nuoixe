@@ -1,6 +1,9 @@
-// Nút chuyển "Xe máy | Ô tô" ở đầu Danh sách xe: 2 link thật (/xe, /o-to), không cần JS
-export function XeKind({ current }: { current: 'xe-may' | 'o-to' }) {
-  const items = [['xe-may', '/xe', 'Xe máy'], ['o-to', '/o-to', 'Ô tô']] as const;
+// Nút chuyển "Xe máy | Ô tô" (Danh sách xe, Giá lăn bánh): 2 link thật, không cần JS
+const PAGES = { 'danh-sach': ['/xe', '/o-to'], 'lan-banh': ['/gia-lan-banh', '/gia-lan-banh-o-to'] } as const;
+
+export function XeKind({ current, page = 'danh-sach' }: { current: 'xe-may' | 'o-to'; page?: keyof typeof PAGES }) {
+  const [moto, car] = PAGES[page];
+  const items = [['xe-may', moto, 'Xe máy'], ['o-to', car, 'Ô tô']] as const;
   return (
     <nav className="segmented xe-kind" aria-label="Loại xe">
       {items.map(([k, href, label]) => <a key={k} className="segmented__item" href={href} aria-current={k === current ? 'page' : undefined}>{label}</a>)}

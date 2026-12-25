@@ -59,3 +59,38 @@ test('dist có /o-to và trang từng mẫu xe (sau npm run build)', { skip: !fs
   const xe = fs.readFileSync(new URL('../dist/xe/index.html', import.meta.url), 'utf8');
   assert.match(xe, /href="\/o-to"/);
 });
+
+// ---------- Giá lăn bánh ô tô ----------
+import fees from '../data/phi-lan-banh-o-to.json' with { type: 'json' };
+import { rollOnOto } from '../app/models/lanbanh-oto.model.js';
+
+test('phí lăn bánh ô tô: mọi khoản có nguồn https + ngày tra', () => {
+  for (const k of ['truocBa', 'bienSo', 'duongBo', 'baoHiem', 'dangKiem']) {
+    assert.ok(fees[k].sources.length, k);
+    for (const s of fees[k].sources) { assert.match(s.url, /^https:\/\//, k); assert.match(s.accessed, /^\d{4}-\d{2}-\d{2}$/, k); }
+  }
+});
+
+test('lăn bánh ô tô: Hà Nội 12%, nơi khác 10%, bán tải 60%, xe điện 0%', () => {
+  const p = 500e6, tb = (o) => rollOnOto(p, o, fees).items.find((i) => i.key === 'truocBa').cost;
+  assert.equal(tb({ area: 'ha-noi' }), 60e6);
+  assert.equal(tb({ area: 'tp-hcm' }), 50e6);
+  assert.equal(tb({ area: 'ha-noi', banTai: true }), 36e6);
+  assert.equal(tb({ area: 'ha-noi', dien: true }), 0);
+  assert.equal(tb({ area: 'tinh-khac', rate: 0.12 }), 60e6);
+  const r = rollOnOto(p, { area: 'tinh-khac' }, fees);
+  // 500tr + 50tr + biển 140.000 + đường bộ 1.560.000 + bảo hiểm 480.700 + đăng kiểm 94.500
+  assert.equal(r.total, 552275200);
+  assert.deepEqual(r.missing, []);
+  assert.equal(rollOnOto(p, { area: 'tinh-khac', cho: 'tu6' }, fees).total - r.total, 873400 - 480700);
+  // Bán tải: phí đường bộ, đăng kiểm chưa có nguồn → không cộng, báo thiếu
+  assert.deepEqual(rollOnOto(p, { area: 'ha-noi', banTai: true }, fees).missing, ['duongBo', 'dangKiem']);
+});
+
+test('trang ô tô có bảng lăn bánh; xe tải, xe 16 chỗ không tính', () => {
+  assert.ok(ctrl.detail('toyota-vios').data.lanBanh.rows.length === 3);
+  assert.ok(ctrl.detail('ford-transit').data.lanBanh.skip);
+  const lb = ctrl.lanBanh().data;
+  assert.ok(lb.description.length >= 120 && lb.description.length <= 160, lb.description);
+  assert.ok(!JSON.parse(lb.clientJson).cars['ford-transit']);
+});

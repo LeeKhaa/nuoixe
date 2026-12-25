@@ -46,6 +46,18 @@ export default function Oto({ loaderData: d }: Route.ComponentProps) {
             {d.note && <p className="t-small muted">{d.note}</p>}
           </section>
 
+          {d.lanBanh.rows && <section className="xe-section" aria-labelledby="lan-banh">
+            <h2 className="t-h2" id="lan-banh">Giá lăn bánh ước tính</h2>
+            <p className="muted">Giá niêm yết + trước bạ (Hà Nội 12%, TP.HCM và tỉnh khác 10%) + biển số + phí đường bộ 12 tháng + bảo hiểm bắt buộc + đăng kiểm xe mới. {d.lanBanh.note}</p>
+            <div className="table-wrap"><table className="table">
+              <caption className="visually-hidden">Giá lăn bánh {d.name} theo nơi đăng ký</caption>
+              <thead><tr><th scope="col">Phiên bản</th>{(d.lanBanh.areas as { value: string; label: string }[]).map((a) => <th scope="col" className="is-num" key={a.value}>{a.label}</th>)}</tr></thead>
+              <tbody>{(d.lanBanh.rows as Record<string, string>[]).map((r) => <tr key={r.name}><th scope="row">{r.name}</th>{(d.lanBanh.areas as { value: string }[]).map((a) => <td className="is-num" key={a.value}>{r[a.value]}</td>)}</tr>)}</tbody>
+            </table></div>
+            <p><a href={d.lanBanh.href}>Tính chi tiết từng khoản, đổi mức trước bạ của tỉnh</a></p>
+          </section>}
+          {d.lanBanh.skip && <p className="t-small muted">Chưa tính giá lăn bánh cho mẫu này ({d.lanBanh.skip}): biển số, bảo hiểm, phí đường bộ khác xe con.</p>}
+
           {d.peers.length > 0 && <section className="xe-section" aria-labelledby="cung-tam-gia">
             <h2 className="t-h2" id="cung-tam-gia">Mẫu xe hãng khác cùng tầm giá</h2>
             <p className="muted">Giá bản thấp nhất chênh không quá 15% so với {d.name}.</p>

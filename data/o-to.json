@@ -412,7 +412,8 @@
      "name": "Trailhunter 2.8 4x4 AT",
      "price": 903000000
     }
-   ]
+   ],
+   "loai": "ban-tai"
   },
   {
    "slug": "toyota-fortuner",
@@ -699,7 +700,8 @@
      "name": "4WD AT Athlete",
      "price": 924000000
     }
-   ]
+   ],
+   "loai": "ban-tai"
   },
   {
    "slug": "mitsubishi-destinator",
@@ -979,7 +981,8 @@
     },
     {
      "name": "500e Luxury",
-     "price": 2940000000
+     "price": 2940000000,
+     "dien": true
     }
    ]
   },
@@ -1473,7 +1476,8 @@
    "range": {
     "min": 2445000000,
     "max": 2445000000
-   }
+   },
+   "dien": true
   },
   {
    "slug": "bmw-i4",
@@ -1482,7 +1486,8 @@
    "range": {
     "min": 2950000000,
     "max": 2950000000
-   }
+   },
+   "dien": true
   },
   {
    "slug": "bmw-i7",
@@ -1491,7 +1496,8 @@
    "range": {
     "min": 5099000000,
     "max": 5099000000
-   }
+   },
+   "dien": true
   },
   {
    "slug": "nissan-almera",
@@ -1509,7 +1515,8 @@
    "range": {
     "min": 685000000,
     "max": 685000000
-   }
+   },
+   "loai": "ban-tai"
   },
   {
    "slug": "nissan-kicks-e-power",
@@ -1608,7 +1615,8 @@
    "range": {
     "min": 3200000000,
     "max": 3200000000
-   }
+   },
+   "dien": true
   },
   {
    "slug": "geely-ex2",
@@ -1618,7 +1626,8 @@
     "min": 459000000,
     "max": 499000000
    },
-   "url": "https://geelyauto.vn/san-pham/geely-ex2/"
+   "url": "https://geelyauto.vn/san-pham/geely-ex2/",
+   "dien": true
   },
   {
    "slug": "geely-coolray",
@@ -1658,7 +1667,8 @@
     "min": 839000000,
     "max": 889000000
    },
-   "url": "https://geelyauto.vn/san-pham/geely-ex5/"
+   "url": "https://geelyauto.vn/san-pham/geely-ex5/",
+   "dien": true
   },
   {
    "slug": "geely-monjaro",
@@ -1679,7 +1689,8 @@
      "name": "Standard",
      "price": 188000000
     }
-   ]
+   ],
+   "dien": true
   },
   {
    "slug": "vinfast-vf-3",
@@ -1694,7 +1705,8 @@
      "name": "Plus",
      "price": 304000000
     }
-   ]
+   ],
+   "dien": true
   },
   {
    "slug": "vinfast-vf-5",
@@ -1705,7 +1717,8 @@
      "name": "Plus",
      "price": 504000000
     }
-   ]
+   ],
+   "dien": true
   },
   {
    "slug": "vinfast-vf-5-moi",
@@ -1716,7 +1729,8 @@
      "name": "Premium",
      "price": 540000000
     }
-   ]
+   ],
+   "dien": true
   },
   {
    "slug": "vinfast-vf-5-green",
@@ -1727,7 +1741,8 @@
      "name": "Green",
      "price": 460000000
     }
-   ]
+   ],
+   "dien": true
   },
   {
    "slug": "vinfast-vf-6",
@@ -1742,7 +1757,8 @@
      "name": "Plus",
      "price": 699000000
     }
-   ]
+   ],
+   "dien": true
   },
   {
    "slug": "vinfast-vf-6-moi",
@@ -1757,7 +1773,8 @@
      "name": "Premium",
      "price": 715000000
     }
-   ]
+   ],
+   "dien": true
   },
   {
    "slug": "vinfast-vf-e34",
@@ -1768,7 +1785,8 @@
      "name": "Smart",
      "price": 710000000
     }
-   ]
+   ],
+   "dien": true
   },
   {
    "slug": "vinfast-vf-7",
@@ -1783,7 +1801,8 @@
      "name": "Plus",
      "price": 830000000
     }
-   ]
+   ],
+   "dien": true
   },
   {
    "slug": "vinfast-vf-mpv-7",
@@ -1794,7 +1813,8 @@
      "name": "Standard",
      "price": 750000000
     }
-   ]
+   ],
+   "dien": true
   },
   {
    "slug": "vinfast-vf-wild",
@@ -1805,7 +1825,8 @@
      "name": "Tiêu chuẩn",
      "price": 863000000
     }
-   ]
+   ],
+   "dien": true
   },
   {
    "slug": "vinfast-vf-8",
@@ -1820,7 +1841,8 @@
      "name": "Plus",
      "price": 1079000000
     }
-   ]
+   ],
+   "dien": true
   },
   {
    "slug": "vinfast-vf-8-the-all-new",
@@ -1831,7 +1853,8 @@
      "name": "Comfort",
      "price": 899000000
     }
-   ]
+   ],
+   "dien": true
   },
   {
    "slug": "vinfast-vf-9",
@@ -1850,7 +1873,8 @@
      "name": "Plus ghế cơ trưởng",
      "price": 1561000000
     }
-   ]
+   ],
+   "dien": true
   },
   {
    "slug": "vinfast-minio-green",
@@ -1861,7 +1885,8 @@
      "name": "Standard",
      "price": 196000000
     }
-   ]
+   ],
+   "dien": true
   },
   {
    "slug": "vinfast-ec-van",
@@ -1880,7 +1905,9 @@
      "name": "Plus không cửa trượt",
      "price": 306000000
     }
-   ]
+   ],
+   "lanBanh": "xe tải van",
+   "dien": true
   },
   {
    "slug": "vinfast-herio-green",
@@ -1895,7 +1922,8 @@
      "name": "Standard 1",
      "price": 469000000
     }
-   ]
+   ],
+   "dien": true
   },
   {
    "slug": "vinfast-limo-green",
@@ -1906,7 +1934,8 @@
      "name": "Standard",
      "price": 699000000
     }
-   ]
+   ],
+   "dien": true
   },
   {
    "slug": "suzuki-eeco",
@@ -1921,7 +1950,8 @@
      "name": "2026",
      "price": 330000000
     }
-   ]
+   ],
+   "lanBanh": "xe van"
   },
   {
    "slug": "suzuki-super-carry-pro",
@@ -1936,7 +1966,8 @@
      "name": "Thùng lửng (bạc)",
      "price": 340378000
     }
-   ]
+   ],
+   "lanBanh": "xe tải"
   },
   {
    "slug": "suzuki-fronx",
@@ -2015,7 +2046,8 @@
      "name": "CLA 200 Electric",
      "price": 1590000000
     }
-   ]
+   ],
+   "dien": true
   },
   {
    "slug": "mercedes-benz-c-class",
@@ -2151,7 +2183,8 @@
      "name": "EQS 500 4MATIC",
      "price": 5259000000
     }
-   ]
+   ],
+   "dien": true
   },
   {
    "slug": "mercedes-benz-g-class",
@@ -2160,7 +2193,8 @@
    "versions": [
     {
      "name": "G 580 EQ",
-     "price": 7999000000
+     "price": 7999000000,
+     "dien": true
     },
     {
      "name": "AMG G 63",
@@ -2177,7 +2211,8 @@
      "name": "Maybach EQS 680",
      "price": 7740000000
     }
-   ]
+   ],
+   "dien": true
   },
   {
    "slug": "mercedes-benz-maybach-s-class",
@@ -2493,7 +2528,8 @@
      "name": "Macan Turbo",
      "price": 5920000000
     }
-   ]
+   ],
+   "dien": true
   },
   {
    "slug": "porsche-taycan",
@@ -2528,7 +2564,8 @@
      "name": "Taycan Turbo GT",
      "price": 9740000000
     }
-   ]
+   ],
+   "dien": true
   },
   {
    "slug": "porsche-taycan-cross-turismo",
@@ -2547,7 +2584,8 @@
      "name": "Taycan Turbo",
      "price": 7730000000
     }
-   ]
+   ],
+   "dien": true
   },
   {
    "slug": "porsche-panamera",
@@ -2663,7 +2701,8 @@
      "name": "Cayenne Turbo Coupé",
      "price": 6410000000
     }
-   ]
+   ],
+   "dien": true
   },
   {
    "slug": "isuzu-d-max",
@@ -2694,7 +2733,8 @@
      "name": "Type Z 1.9L 4x4 AT",
      "price": 942000000
     }
-   ]
+   ],
+   "loai": "ban-tai"
   },
   {
    "slug": "isuzu-mu-x",
@@ -2942,7 +2982,8 @@
     "min": 1080000000,
     "max": 1080000000
    },
-   "src": 1
+   "src": 1,
+   "lanBanh": "xe 16 chỗ"
   },
   {
    "slug": "hyundai-palisade",
@@ -2975,7 +3016,8 @@
     "min": 1300000000,
     "max": 1300000000
    },
-   "src": 1
+   "src": 1,
+   "dien": true
   },
   {
    "slug": "ford-ranger",
@@ -3002,7 +3044,8 @@
      "name": "Wildtrak 3.0 V6",
      "price": 1093000000
     }
-   ]
+   ],
+   "loai": "ban-tai"
   },
   {
    "slug": "ford-ranger-raptor",
@@ -3013,7 +3056,8 @@
      "name": "3.0 V6",
      "price": 1448000000
     }
-   ]
+   ],
+   "loai": "ban-tai"
   },
   {
    "slug": "ford-territory",
@@ -3088,7 +3132,8 @@
      "name": "Premium+ 18 chỗ",
      "price": 1091000000
     }
-   ]
+   ],
+   "lanBanh": "xe 16–18 chỗ"
   },
   {
    "slug": "ford-mustang-mach-e",
@@ -3099,7 +3144,8 @@
      "name": "Premium AWD",
      "price": 1699000000
     }
-   ]
+   ],
+   "dien": true
   },
   {
    "slug": "volvo-xc40",
@@ -3121,7 +3167,8 @@
      "name": "Twin Motor thuần điện",
      "price": 1779000000
     }
-   ]
+   ],
+   "dien": true
   },
   {
    "slug": "volvo-xc60",
@@ -3158,7 +3205,8 @@
      "name": "eAWD thuần điện",
      "price": 2600000000
     }
-   ]
+   ],
+   "dien": true
   },
   {
    "slug": "volvo-xc90",
@@ -3180,7 +3228,8 @@
      "name": "eAWD thuần điện",
      "price": 3500000000
     }
-   ]
+   ],
+   "dien": true
   },
   {
    "slug": "audi-q2",
@@ -3252,7 +3301,8 @@
    "range": {
     "min": 3199000000,
     "max": 3199000000
-   }
+   },
+   "dien": true
   },
   {
    "slug": "audi-q7",
@@ -3270,7 +3320,8 @@
    "range": {
     "min": 4199000000,
     "max": 4199000000
-   }
+   },
+   "dien": true
   },
   {
    "slug": "audi-q8-s-line",

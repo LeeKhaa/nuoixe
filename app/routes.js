@@ -52,6 +52,7 @@ export const routes = [
   ...xe.withPage().map((m) => ({ path: `/xe/${m.slug}`, handler: () => xeCtrl.detail(m.slug) })),
   // Ô tô: danh sách + mỗi mẫu xe một trang (data/o-to.json)
   { path: '/o-to', handler: otoCtrl.list },
+  { path: '/gia-lan-banh-o-to', handler: otoCtrl.lanBanh },
   ...oto.all().map((m) => ({ path: `/o-to/${m.slug}`, handler: () => otoCtrl.detail(m.slug) })),
   { path: '/blog', handler: () => blogCtrl.list() },
   // Quá 30 bài: /blog/trang/2, /blog/trang/3… (trang 1 là /blog)

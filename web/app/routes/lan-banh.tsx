@@ -5,6 +5,7 @@ import type { Route } from './+types/lan-banh';
 import type { ViewData } from '../types/page';
 import { congcu } from '../lib/legacy';
 import { FeeNote } from './lan-banh-xe';
+import { XeKind } from '../components/ui/XeKind';
 import { rollOn, plateTier } from '../../../app/models/lanbanh.model.js';
 import { formatVND, formatSo } from '../../../app/models/so.js';
 
@@ -43,6 +44,7 @@ export default function LanBanh({ loaderData: d }: Route.ComponentProps) {
   return (
     <div className="container tool-page">
       <h1 className="pg-h1">Giá lăn bánh xe máy</h1>
+      <XeKind current="xe-may" page="lan-banh" />
 
       <div className="tk-grid">
         <form id="lan-banh" className="tk-form" noValidate onSubmit={(e) => e.preventDefault()}>

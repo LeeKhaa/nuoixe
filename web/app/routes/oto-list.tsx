@@ -43,6 +43,7 @@ export default function OtoList({ loaderData: d }: Route.ComponentProps) {
       <div className="xe-page__head">
         <h1 className="pg-h1">Danh sách xe</h1>
         <XeKind current="o-to" />
+        <p className="muted">Giá niêm yết từng phiên bản, chưa gồm thuế phí đăng ký. <a href="/gia-lan-banh-o-to">Tính giá lăn bánh ô tô</a></p>
       </div>
 
       <div className="xe-list__tools js-only" id="xe-tools">
