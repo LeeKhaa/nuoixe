@@ -19,6 +19,7 @@ export function validate(data, { checkFiles = false } = {}) {
     for (const c of m.colors || []) {
       if (!c.name) errors.push(`${slug}: màu thiếu tên`);
       if (c.hex != null && !/^#[0-9a-f]{6}$/i.test(c.hex)) errors.push(`${slug} ${c.name}: mã màu sai`);
+      if (c.hex2 != null && !/^#[0-9a-f]{6}$/i.test(c.hex2)) errors.push(`${slug} ${c.name}: mã màu thứ 2 sai`);
       if (!/^\/img\/o-to\/[a-z0-9-]+\/[a-z0-9-]+\.webp$/.test(c.img || '')) errors.push(`${slug} ${c.name}: đường dẫn ảnh sai`);
       if (!(c.w > 0 && c.h > 0)) errors.push(`${slug} ${c.name}: thiếu kích thước`);
       if (c.spin && !(c.frames > 1 && c.cols > 0)) errors.push(`${slug} ${c.name}: ảnh xoay thiếu số khung`);

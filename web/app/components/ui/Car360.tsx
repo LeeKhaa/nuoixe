@@ -3,7 +3,7 @@
 // Ảnh ghép chỉ tải khi trang đã nạp xong, của màu đang chọn; chưa tải xong thì vẫn thấy ảnh tĩnh.
 import { useEffect, useRef, useState } from 'react';
 
-export type CarColor = { name: string; hex: string | null; img: string; spin?: string; frames?: number; cols?: number; w: number; h: number };
+export type CarColor = { name: string; hex: string | null; hex2?: string; img: string; spin?: string; frames?: number; cols?: number; w: number; h: number };
 export type CarImages = { colors: CarColor[]; src: { name: string; url: string; date: string }; version?: string };
 
 const STEP = 10; // kéo 10px = 1 khung
@@ -66,7 +66,7 @@ export function Car360({ data, name }: { data: CarImages; name: string }) {
         {data.colors.map((x, i) => (
           <button type="button" key={x.img} className="car360__swatch" aria-pressed={i === ci} title={x.name}
             onClick={() => { setCi(i); setFrame(0); }}>
-            <span className="car360__dot" style={x.hex ? { background: x.hex } : undefined} aria-hidden="true" />
+            <span className="car360__dot" style={x.hex ? { background: x.hex2 ? `linear-gradient(135deg, ${x.hex} 50%, ${x.hex2} 50%)` : x.hex } : undefined} aria-hidden="true" />
             <span className="visually-hidden">{x.name}</span>
           </button>
         ))}

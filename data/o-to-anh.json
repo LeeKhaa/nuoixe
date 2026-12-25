@@ -1647,28 +1647,32 @@
      "hex": "#b74701",
      "img": "/img/o-to/kia-new-seltos/cam-den-44474ba4.webp",
      "w": 640,
-     "h": 427
+     "h": 427,
+     "hex2": "#000000"
     },
     {
      "name": "Đỏ đen",
      "hex": "#5f0102",
      "img": "/img/o-to/kia-new-seltos/do-den-245b90c2.webp",
      "w": 640,
-     "h": 427
+     "h": 427,
+     "hex2": "#000000"
     },
     {
      "name": "Trắng đen",
      "hex": "#ffffff",
      "img": "/img/o-to/kia-new-seltos/trang-den-0e6060f6.webp",
      "w": 640,
-     "h": 427
+     "h": 427,
+     "hex2": "#000000"
     },
     {
      "name": "Vàng đen",
      "hex": "#b1851b",
      "img": "/img/o-to/kia-new-seltos/vang-den-2aef84b5.webp",
      "w": 640,
-     "h": 426
+     "h": 426,
+     "hex2": "#000000"
     }
    ]
   },

@@ -98,6 +98,11 @@ export function parseKia(html) {
     const n = clean(names[k] || `Màu ${k + 1}`);
     return { name: n.charAt(0).toUpperCase() + n.slice(1), hex: hex6(hexes[k]), frames };
   }).filter((c) => c.frames.length);
+  // Xe 2 tông: "Cam đen" cùng mã màu với "Cam" → nóc đen (chấm màu chia đôi)
+  for (const c of colors) {
+    const base = c.name.match(/^(.+) đen$/i)?.[1];
+    if (base && colors.some((x) => x !== c && x.hex === c.hex && x.name.toLowerCase() === base.toLowerCase())) c.hex2 = '#000000';
+  }
   return { version: '', colors }; // trang Kia không ghi ảnh xoay của bản nào
 }
 
@@ -127,6 +132,12 @@ export const BRANDS = {
 };
 
 // VnExpress V-Car: ảnh đại diện (og:image) trang phiên bản
+// Mẫu chưa có thông số V-Car nhưng có trang dòng xe cùng đời (không dùng khi trang dòng xe là đời/kiểu thân khác,
+// vd. Mazda CX-5 đời cũ, BMW 4 Series Gran Coupé)
+export const VCAR_DONG = {
+  'vinfast-vf-5': 'vinfast-vf-5-218', 'vinfast-vf-6': 'vinfast-vf-6-248', 'vinfast-vf-8': 'vinfast-vf-8-208',
+  'peugeot-3008': 'peugeot-3008-128', 'peugeot-5008': 'peugeot-5008-129', 'porsche-911': 'porsche-911-132',
+};
 export const ogImage = (html) => ent(String(html).match(/<meta property="og:image"[^>]*content="([^"]+)"/)?.[1] || '') || null;
 
 // ---------- Ảnh ----------
@@ -160,15 +171,18 @@ async function buildColor(sharp, slug, c, old, spinOk = true) {
   const key = `${slugify(c.name)}-${hash(frames.join('|'))}`;
   const dir = path.join(IMG, slug);
   const img = `/img/o-to/${slug}/${key}.webp`;
-  const spin = frames.length > 1 ? `/img/o-to/${slug}/${key}-360.webp` : undefined;
+  let spin = frames.length > 1 ? `/img/o-to/${slug}/${key}-360.webp` : undefined;
   const hex = c.hex || (c.swatch ? await swatchHex(sharp, c.swatch).catch(() => null) : null);
   const prev = old?.colors?.find((x) => x.img === img);
-  if (prev && [img, spin].filter(Boolean).every((p) => fs.existsSync(path.join(ROOT, 'public', p)))) return { ...prev, name: c.name, hex: hex || prev.hex };
+  if (prev && [img, spin].filter(Boolean).every((p) => fs.existsSync(path.join(ROOT, 'public', p)))) return { ...prev, name: c.name, hex: hex || prev.hex, ...(c.hex2 ? { hex2: c.hex2 } : {}) };
   fs.mkdirSync(dir, { recursive: true });
-  const bufs = await pool(frames, 6, async (u) => sharp(await download(u)).resize({ width: W, withoutEnlargement: false }).png().toBuffer());
+  // Khung hỏng (định dạng lạ, tải lỗi) thì bỏ khung đó; không còn khung nào mới tính là lỗi
+  const bufs = (await pool(frames, 6, async (u) => sharp(await download(u)).resize({ width: W, withoutEnlargement: false }).png().toBuffer().catch(() => null))).filter(Boolean);
+  if (!bufs.length) throw new Error(`màu ${c.name}: không đọc được khung ảnh nào`);
   const { width: w, height: h } = await sharp(bufs[0]).metadata();
   await sharp(bufs[0]).webp({ quality: 78 }).toFile(path.join(ROOT, 'public', img));
-  const out = { name: c.name, hex, img, w, h };
+  const out = { name: c.name, hex, ...(c.hex2 ? { hex2: c.hex2 } : {}), img, w, h };
+  if (bufs.length < 2) spin = undefined;
   if (spin) {
     const cols = Math.min(COLS, bufs.length), rows = Math.ceil(bufs.length / cols);
     // Khung lệch cỡ (hiếm): ép về cỡ khung đầu
@@ -206,7 +220,7 @@ async function main() {
     for (const [url, slug] of b.pages) {
       try {
         const r = b.parse(await get(url));
-        if (!r?.colors.length) throw new Error('không thấy ảnh màu xe');
+        if (!r?.colors.length) { console.log(`${slug}: trang hãng không có ảnh theo màu, dùng ảnh V-Car`); continue; }
         console.log(`${slug}: ${r.colors.length} màu, ${r.colors.map((c) => c.frames.length).join('/')} khung`);
         if (dry) continue;
         const colors = [];
@@ -218,14 +232,15 @@ async function main() {
     }
   }
 
-  // Còn lại: ảnh đại diện VnExpress V-Car
+  // Còn lại: ảnh đại diện VnExpress V-Car (trang phiên bản đã lấy thông số; mẫu chưa có thông số thì trang dòng xe)
   if (!only || only.includes('vcar')) {
     const specs = JSON.parse(fs.readFileSync(SPECS, 'utf8')).models;
+    for (const [slug, id] of Object.entries(VCAR_DONG)) if (!specs[slug]) specs[slug] = { url: `https://vnexpress.net/oto-xe-may/v-car/dong-xe/${id}` };
     for (const [slug, s] of Object.entries(specs)) {
       if (done.has(slug) || (models[slug] && models[slug].src.name !== 'VnExpress V-Car')) continue;
       try {
         const src = ogImage(await get(s.url));
-        if (!src) throw new Error('trang V-Car không có ảnh đại diện');
+        if (!src || /V-Car-share/i.test(src)) throw new Error('trang V-Car không có ảnh xe (trang đã gỡ hoặc chỉ có ảnh chung)');
         if (dry) { console.log(`${slug}: ảnh V-Car`); continue; }
         const c = await buildColor(sharp, slug, { name: 'Ảnh minh họa', hex: null, frames: [src] }, old.models[slug]);
         const same = JSON.stringify([c]) === JSON.stringify(old.models[slug]?.colors);
