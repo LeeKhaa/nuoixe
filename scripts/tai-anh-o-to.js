@@ -1,0 +1,251 @@
+// Tải ảnh ô tô về public/img/o-to/<mã>/ và ghi data/o-to-anh.json (chạy trong việc "Tải ảnh ô tô" trên GitHub,
+// vì trang hãng chặn mạng của máy làm việc). Cần sharp: npm i --no-save sharp
+//   node scripts/tai-anh-o-to.js                  mọi hãng
+//   node scripts/tai-anh-o-to.js --hang honda,kia chỉ các hãng này (mẫu khác giữ nguyên)
+//   node scripts/tai-anh-o-to.js --do             chỉ đọc trang, in số màu/khung (không tải ảnh)
+//
+// Trang hãng có ảnh xoay (Honda 36 khung, Kia 72, MG ~26) thì lấy đủ màu + khung xoay của phiên bản đầu trang.
+// Mẫu không có ảnh hãng: ảnh đại diện trang VnExpress V-Car của mẫu đó (link lấy từ data/o-to-thong-so.json).
+// Mỗi màu: <màu>-<băm>.webp (khung đầu) + <màu>-<băm>-360.webp (các khung ghép lưới COLS cột). Băm theo link ảnh nguồn:
+// nguồn không đổi thì không tải lại, không đổi tệp.
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+import { get } from './cap-nhat-xe.js';
+
+const ROOT = new URL('..', import.meta.url).pathname;
+const FILE = path.join(ROOT, 'data/o-to-anh.json');
+const IMG = path.join(ROOT, 'public/img/o-to');
+const SPECS = path.join(ROOT, 'data/o-to-thong-so.json');
+export const W = 640; // bề ngang mỗi khung
+export const MAX_FRAMES = 24; // 15° một khung
+export const MAX_SPIN = 8; // màu thứ 9 trở đi chỉ có ảnh tĩnh (giữ repo nhẹ)
+export const COLS = 6;
+const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36';
+
+// ---------- Đọc chữ ----------
+const ent = (s) => String(s).replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&nbsp;/g, ' ');
+const strip = (s) => ent(String(s).replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
+const jsonAttr = (s) => { try { return JSON.parse(ent(s).replace(/\\\//g, '/')); } catch { return null; } };
+export const slugify = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/gi, 'd').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'mau';
+const hex6 = (h) => {
+  if (!h) return null;
+  const m = String(h).trim().match(/^#?([0-9a-f]{3}|[0-9a-f]{6})$/i);
+  if (!m) return null;
+  const x = m[1].length === 3 ? m[1].split('').map((c) => c + c).join('') : m[1];
+  return '#' + x.toLowerCase();
+};
+// Bớt khung khi nguồn có quá nhiều (Kia 72 → 36): lấy cách đều
+export const thin = (list, max = MAX_FRAMES) => (list.length <= max ? list : Array.from({ length: max }, (_, i) => list[Math.floor((i * list.length) / max)]));
+
+// Tên màu gần đúng theo mã màu (MG chỉ ghi mã màu, không ghi tên)
+const NAMED = [['Đen', [20, 20, 20]], ['Trắng', [245, 245, 245]], ['Bạc', [190, 190, 190]], ['Xám', [110, 110, 110]], ['Đỏ', [200, 30, 40]],
+  ['Xanh dương', [30, 70, 160]], ['Xanh lá', [60, 130, 70]], ['Vàng', [220, 175, 45]], ['Cam', [230, 110, 30]], ['Nâu', [110, 75, 50]], ['Be', [215, 195, 160]]];
+export function colorName(hex) {
+  const n = parseInt(hex.slice(1), 16), rgb = [n >> 16, (n >> 8) & 255, n & 255];
+  return NAMED.map(([name, c]) => [name, c.reduce((s, v, i) => s + (v - rgb[i]) ** 2, 0)]).sort((a, b) => a[1] - b[1])[0][0];
+}
+
+// ---------- Bộ đọc từng hãng: trả về [{ slug, url, name, version, colors: [{ name, hex, swatch?, frames: [link] }] }] ----------
+const HONDA = { 2: 'honda-city', 18: 'honda-br-v', 19: 'honda-civic', 20: 'honda-civic-type-r', 21: 'honda-hr-v', 17: 'honda-cr-v' };
+const KIA = {
+  morning: 'kia-morning', 'new-morning-2025': 'kia-new-morning', soluto: 'kia-soluto', 'the-new-k3': 'kia-k3', 'kia-k5': 'kia-k5',
+  'new-sonet': 'kia-new-sonet', 'new-seltos': 'kia-new-seltos', carens: 'kia-carens', 'carens-clavis': 'kia-carens-clavis',
+  'kia-sportage': 'kia-sportage', 'new-sportage': 'kia-new-sportage', 'sorento-hybrid': 'kia-sorento-hybrid',
+  'sorento-plug-in-hybrid': 'kia-sorento-plug-in-hybrid', 'new-sorento': 'kia-new-sorento', 'new-carnival': 'kia-new-carnival',
+};
+const MG = {
+  mg5: 'mg5', 'mg-gt': 'mg-gt', 'mg-zs': 'mg-zs', g50: 'mg-g50', 'mg-urban': 'mg-urban', 'all-new-zs': 'mg-zs-hoan-toan-moi',
+  'mg-hs': 'mg-hs', mg7: 'mg7', cyberster: 'mg-cyberster',
+};
+
+// Honda: phiên bản đầu ô chọn; mỗi màu: data-model ↔ khung xoay data-label_model, tên màu, ảnh ô màu
+export function parseHonda(html) {
+  const h = String(html);
+  const ver = h.match(/id="selectVersion2"[\s\S]*?<option value="(\d+)">([^<]+)</);
+  if (!ver) return null;
+  const [, vid, vname] = ver;
+  const frames = {};
+  for (const m of h.matchAll(/data-version\s*=\s*(\d+)\s+data-label_model="(\d+)"[\s\S]*?data-image="([^"]+)"/g)) {
+    if (m[1] === vid) frames[m[2]] = jsonAttr(m[3]) || [];
+  }
+  const colors = [];
+  for (const m of h.matchAll(/class="color-picker" data-version = (\d+) data-model="(\d+)"[^>]*>\s*<img src="([^"]+)"[\s\S]*?class="color-name[^"]*"[^>]*>([\s\S]*?)<\/div>/g)) {
+    if (m[1] !== vid || !frames[m[2]]?.length) continue;
+    colors.push({ name: strip(m[4]), hex: null, swatch: m[3], frames: frames[m[2]] });
+  }
+  return { version: strip(vname), colors };
+}
+
+// Kia: khối __product_detail_feature_360: mỗi màu là 1 trang trượt (ảnh xoay data-image-list hoặc ảnh tĩnh no-360),
+// tên màu data-name, mã màu data-color cùng thứ tự
+export function parseKia(html) {
+  const h = String(html);
+  const i = h.indexOf('__product_detail_feature_360');
+  if (i < 0) return null;
+  const sec = h.slice(i, h.indexOf('</section>', i));
+  const slides = sec.split('class="swiper-slide"').slice(1).map((s) => {
+    const list = s.match(/data-image-list="([^"]+)"/);
+    if (list) return jsonAttr(list[1]) || [];
+    const img = s.match(/<img src="([^"]+)"/);
+    return img ? [img[1]] : [];
+  });
+  const names = jsonAttr(sec.match(/data-name="([^"]+)"/)?.[1] || '[]') || [];
+  const hexes = jsonAttr((sec.match(/data-color=(\[[^\]>]*\]|"[^"]*")/)?.[1] || '[]').replace(/^"|"$/g, '')) || [];
+  // "Xanh rêu - JUG", "Đỏ Tươi [CR5]", "xanh M4B" → bỏ mã sơn, viết hoa chữ đầu
+  const clean = (n) => n.replace(/\s*[[(-]\s*[A-Z0-9]{2,4}\]?\)?\s*$/, '').replace(/\s+(?=[A-Z0-9]{3}$)(?=\S*\d|[A-Z]{3}$)\S+$/, '').trim();
+  const colors = slides.map((frames, k) => {
+    const n = clean(names[k] || `Màu ${k + 1}`);
+    return { name: n.charAt(0).toUpperCase() + n.slice(1), hex: hex6(hexes[k]), frames };
+  }).filter((c) => c.frames.length);
+  return { version: '', colors }; // trang Kia không ghi ảnh xoay của bản nào
+}
+
+// MG: mỗi phiên bản 1 khối box-360 (tên bản tt-product__car ngay trước), màu = nút box-car-red có mã màu + danh sách khung
+export function parseMG(html) {
+  const h = String(html);
+  const vname = strip(h.match(/class="tt-product__car">([^<]+)</)?.[1] || '');
+  const i = h.indexOf('class="box-color"');
+  if (i < 0) return null;
+  const box = h.slice(i, h.indexOf('</div>', i)); // trong khối chỉ có <a>, <i>: </div> đầu tiên là hết khối
+  const colors = [];
+  for (const m of box.matchAll(/background-color:\s*(#[0-9a-f]{3,6})[^"]*"[^>]*class="box-car-red[^"]*"\s+data-image-list-x='([^']+)'/gi)) {
+    const frames = jsonAttr(m[2]) || [];
+    const hex = hex6(m[1]);
+    if (frames.length && hex) colors.push({ name: colorName(hex), hex, frames });
+  }
+  // Tên màu trùng (2 màu cùng gần "Đỏ"): đánh số
+  const seen = {};
+  for (const c of colors) { seen[c.name] = (seen[c.name] || 0) + 1; if (seen[c.name] > 1) c.name += ` ${seen[c.name]}`; }
+  return { version: vname, colors };
+}
+
+export const BRANDS = {
+  honda: { name: 'Honda Việt Nam', pages: Object.entries(HONDA).map(([id, slug]) => [`https://www.honda.com.vn/o-to/chi-tiet/${id}`, slug]), parse: parseHonda },
+  kia: { name: 'Kia Việt Nam', pages: Object.entries(KIA).map(([p, slug]) => [`https://kiavietnam.com.vn/chi-tiet-san-pham/${p}`, slug]), parse: parseKia },
+  mg: { name: 'MG Việt Nam', pages: Object.entries(MG).map(([p, slug]) => [`https://mgmotor.vn/san-pham/${p}/`, slug]), parse: parseMG },
+};
+
+// VnExpress V-Car: ảnh đại diện (og:image) trang phiên bản
+export const ogImage = (html) => ent(String(html).match(/<meta property="og:image"[^>]*content="([^"]+)"/)?.[1] || '') || null;
+
+// ---------- Ảnh ----------
+async function download(url) {
+  for (let i = 0; i < 3; i++) {
+    try {
+      const r = await fetch(url, { headers: { 'user-agent': UA, referer: new URL(url).origin + '/' }, signal: AbortSignal.timeout(30000) });
+      if (r.ok) return Buffer.from(await r.arrayBuffer());
+      if (r.status < 500 && r.status !== 429) throw new Error(`HTTP ${r.status}`);
+    } catch (e) { if (i === 2 || /HTTP 4/.test(e.message)) throw new Error(`Không tải được ảnh ${url}: ${e.message}`); }
+    await new Promise((r) => setTimeout(r, 3000 * (i + 1)));
+  }
+}
+async function pool(items, n, fn) {
+  const res = []; let i = 0;
+  await Promise.all(Array.from({ length: n }, async () => { while (i < items.length) { const k = i++; res[k] = await fn(items[k], k); } }));
+  return res;
+}
+const hash = (s) => crypto.createHash('sha1').update(s).digest('hex').slice(0, 8);
+
+// Mã màu từ ảnh ô màu: điểm giữa (ô màu thường tròn, góc trong suốt)
+async function swatchHex(sharp, url) {
+  const raw = await sharp(await download(url)).flatten({ background: '#ffffff' }).resize(9, 9, { fit: 'fill' }).raw().toBuffer();
+  const p = (4 * 9 + 4) * 3;
+  return '#' + [raw[p], raw[p + 1], raw[p + 2]].map((v) => v.toString(16).padStart(2, '0')).join('');
+}
+
+// 1 màu → ảnh tĩnh + (nếu nhiều khung) ảnh ghép. Trả về mục màu cho data/o-to-anh.json
+async function buildColor(sharp, slug, c, old, spinOk = true) {
+  const frames = spinOk ? thin(c.frames) : c.frames.slice(0, 1);
+  const key = `${slugify(c.name)}-${hash(frames.join('|'))}`;
+  const dir = path.join(IMG, slug);
+  const img = `/img/o-to/${slug}/${key}.webp`;
+  const spin = frames.length > 1 ? `/img/o-to/${slug}/${key}-360.webp` : undefined;
+  const hex = c.hex || (c.swatch ? await swatchHex(sharp, c.swatch).catch(() => null) : null);
+  const prev = old?.colors?.find((x) => x.img === img);
+  if (prev && [img, spin].filter(Boolean).every((p) => fs.existsSync(path.join(ROOT, 'public', p)))) return { ...prev, name: c.name, hex: hex || prev.hex };
+  fs.mkdirSync(dir, { recursive: true });
+  const bufs = await pool(frames, 6, async (u) => sharp(await download(u)).resize({ width: W, withoutEnlargement: false }).png().toBuffer());
+  const { width: w, height: h } = await sharp(bufs[0]).metadata();
+  await sharp(bufs[0]).webp({ quality: 78 }).toFile(path.join(ROOT, 'public', img));
+  const out = { name: c.name, hex, img, w, h };
+  if (spin) {
+    const cols = Math.min(COLS, bufs.length), rows = Math.ceil(bufs.length / cols);
+    // Khung lệch cỡ (hiếm): ép về cỡ khung đầu
+    const same = await Promise.all(bufs.map(async (b) => { const m = await sharp(b).metadata(); return m.height === h ? b : sharp(b).resize(w, h, { fit: 'contain', background: { r: 0, g: 0, b: 0, alpha: 0 } }).png().toBuffer(); }));
+    await sharp({ create: { width: cols * w, height: rows * h, channels: 4, background: { r: 0, g: 0, b: 0, alpha: 0 } } })
+      .composite(same.map((b, i) => ({ input: b, left: (i % cols) * w, top: Math.floor(i / cols) * h })))
+      .webp({ quality: 62, effort: 5 }).toFile(path.join(ROOT, 'public', spin));
+    Object.assign(out, { spin, frames: bufs.length, cols });
+  }
+  return out;
+}
+
+// Xoá tệp ảnh của mẫu không còn dùng
+function prune(slug, entry) {
+  const dir = path.join(IMG, slug);
+  if (!fs.existsSync(dir)) return;
+  const keep = new Set((entry?.colors || []).flatMap((c) => [c.img, c.spin]).filter(Boolean).map((p) => path.basename(p)));
+  for (const f of fs.readdirSync(dir)) if (!keep.has(f)) fs.rmSync(path.join(dir, f));
+  if (!fs.readdirSync(dir).length) fs.rmdirSync(dir);
+}
+
+async function main() {
+  const args = process.argv.slice(2);
+  const dry = args.includes('--do');
+  const only = args.includes('--hang') ? args[args.indexOf('--hang') + 1].split(',') : null;
+  const today = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10);
+  const old = fs.existsSync(FILE) ? JSON.parse(fs.readFileSync(FILE, 'utf8')) : { models: {} };
+  const models = { ...old.models };
+  const errors = [];
+  const sharp = dry ? null : (await import('sharp')).default;
+
+  const done = new Set();
+  for (const [key, b] of Object.entries(BRANDS)) {
+    if (only && !only.includes(key)) { b.pages.forEach(([, s]) => models[s] && done.add(s)); continue; }
+    for (const [url, slug] of b.pages) {
+      try {
+        const r = b.parse(await get(url));
+        if (!r?.colors.length) throw new Error('không thấy ảnh màu xe');
+        console.log(`${slug}: ${r.colors.length} màu, ${r.colors.map((c) => c.frames.length).join('/')} khung`);
+        if (dry) continue;
+        const colors = [];
+        for (const [k, c] of r.colors.entries()) colors.push(await buildColor(sharp, slug, c, old.models[slug], k < MAX_SPIN));
+        const same = JSON.stringify(colors) === JSON.stringify(old.models[slug]?.colors);
+        models[slug] = { src: { name: b.name, url, accessed: same ? old.models[slug].src.accessed : today }, version: r.version || '', colors };
+        done.add(slug);
+      } catch (e) { errors.push(`${slug}: ${e.message}`); if (old.models[slug]) done.add(slug); }
+    }
+  }
+
+  // Còn lại: ảnh đại diện VnExpress V-Car
+  if (!only || only.includes('vcar')) {
+    const specs = JSON.parse(fs.readFileSync(SPECS, 'utf8')).models;
+    for (const [slug, s] of Object.entries(specs)) {
+      if (done.has(slug) || (models[slug] && models[slug].src.name !== 'VnExpress V-Car')) continue;
+      try {
+        const src = ogImage(await get(s.url));
+        if (!src) throw new Error('trang V-Car không có ảnh đại diện');
+        if (dry) { console.log(`${slug}: ảnh V-Car`); continue; }
+        const c = await buildColor(sharp, slug, { name: 'Ảnh minh họa', hex: null, frames: [src] }, old.models[slug]);
+        const same = JSON.stringify([c]) === JSON.stringify(old.models[slug]?.colors);
+        models[slug] = { src: { name: 'VnExpress V-Car', url: s.url, accessed: same ? old.models[slug].src.accessed : today }, colors: [c] };
+        await new Promise((r) => setTimeout(r, 300)); // VnExpress chặn tải dồn
+      } catch (e) { errors.push(`${slug}: ${e.message}`); }
+    }
+  }
+  errors.forEach((e) => console.log('  lỗi:', e));
+  if (dry) return;
+
+  const cars = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/o-to.json'), 'utf8')).models.map((m) => m.slug);
+  for (const slug of Object.keys(models)) if (!cars.includes(slug)) delete models[slug];
+  for (const slug of new Set([...Object.keys(old.models), ...Object.keys(models)])) prune(slug, models[slug]);
+  const spin = Object.values(models).filter((m) => m.colors.some((c) => c.spin)).length;
+  const summary = `${Object.keys(models).length}/${cars.length} mẫu có ảnh, ${spin} mẫu xoay 360°; chưa có: ${cars.filter((s) => !models[s]).join(', ') || 'không'}`;
+  console.log(summary);
+  const data = { updated: JSON.stringify(models) === JSON.stringify(old.models) ? old.updated || today : today, models: Object.fromEntries(Object.keys(models).sort().map((s) => [s, models[s]])) };
+  fs.writeFileSync(FILE, JSON.stringify(data, null, 1) + '\n');
+  if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `summary=${summary}\n${errors.length ? `error=${errors.join('; ').slice(0, 1500)}\n` : ''}`);
+}
+
+if (import.meta.url === `file://${process.argv[1]}`) main().catch((e) => { console.error(e.message); process.exit(1); });

@@ -154,3 +154,28 @@ test('bảng thông số gộp phiên bản thành cột, thông số chính có
   assert.ok(view.groups.find((g) => g.name === 'Động cơ/hộp số')?.open);
   assert.equal(ctrl.specView('khong-co'), null);
 });
+
+// ---------- Ảnh ô tô ----------
+import anhData from '../data/o-to-anh.json' with { type: 'json' };
+import * as anh from '../app/models/oto-anh.model.js';
+import { parseKia, parseMG, thin, colorName, slugify } from '../scripts/tai-anh-o-to.js';
+
+test('data/o-to-anh.json hợp lệ, tệp ảnh có trong public/', () => {
+  assert.deepEqual(anh.validate(anhData, { checkFiles: true }), []);
+  for (const slug of Object.keys(anhData.models)) assert.ok(oto.bySlug(slug), slug);
+});
+
+test('đọc ảnh xoay Kia (tên màu bỏ mã sơn, mã màu) và MG (tên theo mã màu)', () => {
+  const kia = `<section class="__product_detail_feature_360"><div class="swiper-slide"><div class="cloudimage-360" data-image-list="[&quot;https:\\/\\/k.vn\\/a-72.webp&quot;,&quot;https:\\/\\/k.vn\\/a-71.webp&quot;]"></div></div>
+<div class="swiper-slide"><div class="text-center no-360"><img src="https://k.vn/b.png" alt=""></div></div>
+<span data-name="[&quot;Xanh r\\u00eau - JUG&quot;,&quot;xanh M4B&quot;]"></span><div class="swiper-pagination" data-color=[&quot;#616e48&quot;,&quot;#fff&quot;]></div></section>`;
+  const k = parseKia(kia);
+  assert.deepEqual(k.colors.map((c) => [c.name, c.hex, c.frames.length]), [['Xanh rêu', '#616e48', 2], ['Xanh', '#ffffff', 1]]);
+  const mg = `<span class="tt-product__car">MG5 1.5L STD</span><div class="box-color"><a style="background-color: #dd3333!important" href="#" class="box-car-red active" data-image-list-x='["https://m.vn/1.png","https://m.vn/2.png"]'><i></i></a></div>`;
+  const m = parseMG(mg);
+  assert.equal(m.version, 'MG5 1.5L STD');
+  assert.deepEqual(m.colors.map((c) => [c.name, c.hex, c.frames.length]), [['Đỏ', '#dd3333', 2]]);
+  assert.equal(colorName('#f3f3f3'), 'Trắng');
+  assert.equal(thin(Array.from({ length: 72 }, (_, i) => i)).length, 24);
+  assert.equal(slugify('Trắng Ngọc Quý Phái'), 'trang-ngoc-quy-phai');
+});

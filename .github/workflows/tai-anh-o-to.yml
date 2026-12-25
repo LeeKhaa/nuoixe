@@ -1,0 +1,63 @@
+# Tải ảnh ô tô (xoay 360° theo màu nếu trang hãng có) về public/img/o-to/ + data/o-to-anh.json. Ngày 5 hằng tháng, hoặc bấm tay.
+# Ảnh nguồn không đổi thì không tải lại. Mẫu đọc lỗi giữ ảnh cũ.
+name: Tải ảnh ô tô
+on:
+  schedule:
+    - cron: '37 20 4 * *' # 3:37 sáng ngày 5 giờ Việt Nam
+  workflow_dispatch:
+    inputs:
+      hang:
+        description: 'Chỉ các hãng (vd honda,kia,mg,vcar), bỏ trống = tất cả'
+        default: ''
+      do_thu:
+        description: 'Chỉ đọc trang (in số màu/khung, không tải ảnh)'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  issues: write
+concurrency: tai-anh-o-to
+jobs:
+  anh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+      - name: Cài sharp
+        run: npm i --no-save --no-audit --no-fund sharp@0.34
+      - name: Tải ảnh
+        id: anh
+        env:
+          HANG: ${{ inputs.hang }}
+          DO: ${{ inputs.do_thu && '--do' || '' }}
+        run: node scripts/tai-anh-o-to.js $DO ${HANG:+--hang "$HANG"}
+      - name: Kiểm tra và đẩy lên
+        if: ${{ !inputs.do_thu }}
+        env:
+          SUMMARY: ${{ steps.anh.outputs.summary }}
+        run: |
+          git add -A data/o-to-anh.json public/img/o-to
+          if git diff --cached --quiet; then echo "Không đổi"; exit 0; fi
+          du -sh public/img/o-to
+          npm ci --no-audit --no-fund
+          npm test
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -qm "Cập nhật ảnh ô tô theo trang hãng" -m "$SUMMARY"
+          for i in 1 2 3 4; do git pull --rebase -q origin main && git push origin HEAD:main && break; [ "$i" = 4 ] && exit 1; sleep $((i * 15)); done
+      - name: Báo bằng Issue
+        if: ${{ always() && !inputs.do_thu && (failure() || steps.anh.outputs.error != '') }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ERR: ${{ steps.anh.outputs.error }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          TITLE="Tải ảnh ô tô cần xem lại ($(date -u +%Y-%m-%d))"
+          if gh api "repos/${{ github.repository }}/issues?state=open&per_page=100" --jq '.[].title' | grep -q '^Tải ảnh ô tô cần xem lại'; then
+            echo "Đã có Issue đang mở"; exit 0
+          fi
+          BODY=$(printf '%s\n\nẢnh cũ của mẫu lỗi vẫn giữ nguyên.\n\nLần chạy: %s' "${ERR:-Lỗi ở bước tải/kiểm tra}" "$RUN")
+          gh api "repos/${{ github.repository }}/issues" -f title="$TITLE" -f body="$BODY"

@@ -41,6 +41,7 @@ export const RUNNABLE = {
   'cap-nhat-xang.yml': [],
   'cap-nhat-xe.yml': [],
   'cap-nhat-thong-so-o-to.yml': [],
+  'tai-anh-o-to.yml': [],
   'cap-nhat-moc.yml': [],
   'anh-bai.yml': ['slug'],
   'tu-khoa.yml': [],

@@ -1,6 +1,7 @@
 // Trang ô tô: danh sách /o-to và trang mẫu xe /o-to/[ma]. Mọi giá lấy từ data/o-to.json (có nguồn + ngày tra).
 import * as oto from '../models/oto.model.js';
 import * as ts from '../models/oto-thongso.model.js';
+import * as anh from '../models/oto-anh.model.js';
 import { formatGia, formatGiaRange, formatVND } from '../models/so.js';
 import { meta, formatDate, TITLE_MAX, fitDesc } from './shared.js';
 import { rollOnOto, ratePct } from '../models/lanbanh-oto.model.js';
@@ -43,6 +44,13 @@ const lbNote = (m) => [
       : ts.has(m.slug) ? 'Bảo hiểm tính cho xe dưới 6 chỗ.' : 'Bảo hiểm tính cho xe dưới 6 chỗ (xe 6–9 chỗ cao hơn 393.000 đồng chưa VAT).',
   m.dien || m.versions?.some((v) => v.dien) ? 'Xe điện chạy pin: trước bạ 0%.' : '',
 ].filter(Boolean).join(' ');
+
+// ---------- Ảnh (xoay 360° nếu nguồn có) ----------
+export function imageView(slug) {
+  const a = anh.bySlug(slug);
+  if (!a) return null;
+  return { src: { name: a.src.name, url: a.src.url, date: formatDate(a.src.accessed) }, version: a.version || '', colors: a.colors };
+}
 
 // ---------- Thông số kỹ thuật ----------
 const cell = (v) => (v === true ? { text: 'Có', kind: 'yes' } : v === false ? { text: 'Không', kind: 'no' } : v == null || v === '' ? { text: '–', kind: 'none' } : { text: v, kind: 'text' });
@@ -143,6 +151,7 @@ export function detail(slug) {
       listHref: `/o-to?hang=${encodeURIComponent(m.brand)}`,
       lanBanh: m.lanBanh ? { skip: m.lanBanh } : { areas: AREAS, rows: lbTable(m), note: lbNote(m), href: `/gia-lan-banh-o-to?xe=${m.slug}` },
       specs: specView(m.slug),
+      images: imageView(m.slug),
     },
   };
 }

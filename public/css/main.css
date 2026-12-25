@@ -1743,3 +1743,22 @@ a.bn-thumb { text-decoration: none; }
 .spec-table--multi td { min-width: 120px; }
 .spec-cell--yes { color: var(--success); font-weight: 600; }
 .spec-cell--no, .spec-cell--none { color: var(--muted); }
+
+/* Ảnh xe xoay 360° + chọn màu (components/ui/Car360.tsx) */
+.car360 { margin: 0 0 var(--space-6); display: flex; flex-direction: column; align-items: center; gap: var(--space-3); }
+.car360__stage { position: relative; width: 100%; max-width: 820px; max-height: 480px; user-select: none; touch-action: pan-y; border-radius: var(--radius-md); background: var(--surface); overflow: hidden; }
+.car360__stage.is-spin { cursor: grab; }
+.car360__stage.is-spin:active { cursor: grabbing; }
+.car360__stage:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.car360__img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.car360__spin { position: absolute; inset: 0; background-repeat: no-repeat; }
+.car360__badge { position: absolute; left: var(--space-3); bottom: var(--space-3); padding: var(--space-1) var(--space-3); border-radius: var(--radius-pill); background: var(--bg); color: var(--muted); border: 1px solid var(--line); }
+.car360__turn { display: flex; gap: var(--space-2); }
+.car360__turn .btn { min-width: var(--touch-min); min-height: var(--touch-min); font-size: 1.25rem; line-height: 1; }
+.car360__colors { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-2); }
+.car360__swatch { display: inline-flex; align-items: center; justify-content: center; width: var(--touch-min); height: var(--touch-min); padding: 0; border: 2px solid transparent; border-radius: var(--radius-pill); background: none; cursor: pointer; }
+.car360__swatch[aria-pressed="true"] { border-color: var(--primary); }
+.car360__swatch:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.car360__dot { width: 28px; height: 28px; border-radius: var(--radius-pill); border: 1px solid var(--line-strong); background: var(--line); }
+.car360 figcaption { text-align: center; max-width: 820px; }
+.car360__name { color: var(--ink); }

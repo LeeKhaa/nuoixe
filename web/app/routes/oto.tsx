@@ -2,6 +2,7 @@
 import type { Route } from './+types/oto';
 import type { ViewData } from '../types/page';
 import { oto } from '../lib/legacy';
+import { Car360, type CarImages } from '../components/ui/Car360';
 
 type LV = { label: string; value: string; note: string };
 type Card = { name: string; href: string; price: string; versions: number; brand?: string };
@@ -70,6 +71,8 @@ export default function Oto({ loaderData: d }: Route.ComponentProps) {
           </div>
         </div>
       </div>
+
+      {d.images && <Car360 data={d.images as CarImages} name={d.name} />}
 
       <div className="stats">
         {(d.stats as LV[]).map((s) => <div className="stat" key={s.label}><span className="stat__label">{s.label}</span><span className="stat__value">{s.value}</span><span className="stat__note">{s.note}</span></div>)}
