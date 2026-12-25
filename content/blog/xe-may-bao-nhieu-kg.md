@@ -1,6 +1,6 @@
 ---
-title: "Xe máy bao nhiêu kg? Bảng Wave, Vision, Vario, Lead, SH"
-description: "Xe Wave Alpha nặng {{wave-alpha-110.kg}}, Vision {{vision.kg}}, Lead {{lead-125.kg}}, SH Mode {{sh-mode-125.kg}}. Xe máy bao nhiêu kg: bảng tay ga, xe số, côn tay theo số hãng công bố, cách đọc đúng."
+title: "Xe máy bao nhiêu kg? Wave, Vision, Vario nặng nhẹ ra sao"
+description: "Xe Wave, Vision, Vario, Lead, SH nặng bao nhiêu kg? Mỗi hãng ghi khối lượng một kiểu, so thẳng rất dễ nhầm. Tra bảng từng mẫu và cách đọc cho đúng."
 date: 2026-12-18T16:21
 reviewed: 2026-12-18
 keyword: "xe máy bao nhiêu kg"

@@ -174,7 +174,7 @@ function makeKind(K) {
       view: 'pages/gplx-hub',
       data: {
         ...meta({
-          title: `Thi bằng lái ${K.noun} hạng ${h} ${site.year}: ôn ${total} câu, thi thử`,
+          title: `Thi bằng lái ${K.noun} ${K.noun === 'xe máy' ? '' : 'hạng '}${h} ${site.year}: ôn ${total} câu, thi thử`,
           description: `Ôn thi lý thuyết bằng lái hạng ${h}: đề ${x.count} câu, ${x.minutes} phút, đúng từ ${x.pass[h]}/${x.count} câu${rule.liet ? ', có câu điểm liệt' : ''}. Học ${total} câu theo chương, thi thử như thật.`,
           path, current: LANDING, crumbs: first ? crumbs() : crumbs({ name: `Hạng ${h}`, path }),
           ld: [pageLd(`Thi bằng lái ${K.noun} hạng ${h}`, path)],
