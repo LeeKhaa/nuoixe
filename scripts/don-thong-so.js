@@ -7,7 +7,7 @@ const EMPTY = /^(0|-|–|null|n\/a|không rõ)$/i;
 const vn = (n) => String(n).replace(/\B(?=(\d{3})+$)/g, '.');
 const int = (s) => { const d = String(s).replace(/[^\d]/g, ''); return d ? Number(d) : null; };
 
-// Nhãn chứa số nguyên: [mẫu nhãn, nhỏ nhất, lớn nhất]
+// Nhãn chứa số nguyên (số lẻ thật như gầm 166,3 mm thì để nguyên): [mẫu nhãn, nhỏ nhất, lớn nhất]
 const INTS = [
   [/^Dung tích \(cc\)/, 600, 7000],
   [/^Chiều dài cơ sở \(mm\)/, 1500, 4500],
@@ -30,9 +30,8 @@ export function cleanValue(label, value) {
   if (!v || EMPTY.test(v)) return null;
   if (/^Kích thước dài x rộng/.test(label)) return size(v);
   if (/^Bán kính vòng quay \(mm\)/.test(label) && /^\d,\d{1,2}$/.test(v)) return vn(Math.round(parseFloat(v.replace(',', '.')) * 1000)); // nguồn ghi mét
-  if (/^\d{2,3},\d{1,2}$/.test(v)) return v; // số lẻ thật, vd. gầm 166,3 mm
   const rule = INTS.find(([re]) => re.test(label));
-  if (rule && /^\d[\d.,]*\s*(mm|kg|cc)?$/i.test(v)) {
+  if (rule && !/^\d{2,3},\d{1,2}$/.test(v) && /^\d[\d.,]*\s*(mm|kg|cc)?$/i.test(v)) {
     const n = int(v);
     return n >= rule[1] && n <= rule[2] ? vn(n) : null;
   }
