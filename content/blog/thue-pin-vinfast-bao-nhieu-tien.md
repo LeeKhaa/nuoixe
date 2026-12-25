@@ -119,4 +119,4 @@ Trước khi tới cửa hàng, làm ba việc:
 2. Nhập quãng đường của mình vào công cụ [xe điện hay xe xăng](/xe-dien-hay-xe-xang) để so tiền mỗi tháng.
 3. Hỏi cửa hàng bốn câu: cọc bao nhiêu, phí thuê có thể đổi không, hỏng pin đền thế nào, sau này muốn mua đứt pin thì giá nào.
 
-Nếu mua xe cho con đi học, xem thêm [xe máy điện bao nhiêu tuổi được đi](/blog/xe-may-dien-bao-nhieu-tuoi-duoc-di). Còn đang chọn giữa nhiều dòng xe, [cẩm nang chọn xe máy](/chon-xe-may) gom sẵn tiêu chí theo ngân sách và nhu cầu.
+Muốn so với một hãng khác cũng cho thuê pin, xem [giá Honda ICON e kèm pin và thuê pin](/blog/honda-icon-e-gia-bao-nhieu). Nếu mua xe cho con đi học, xem thêm [xe máy điện bao nhiêu tuổi được đi](/blog/xe-may-dien-bao-nhieu-tuoi-duoc-di). Còn đang chọn giữa nhiều dòng xe, [cẩm nang chọn xe máy](/chon-xe-may) gom sẵn tiêu chí theo ngân sách và nhu cầu.

@@ -51,8 +51,8 @@ export function checkImages(front, body) {
 // Số được viết thẳng: giả định đầu vào của các ô số (km/ngày, ngày/tháng, %, kỳ hạn), số nhỏ, năm
 const ALLOWED = new Set([15, 25, 26, 30, 50, 24, 36, 100, 1.5]);
 const isYear = (v) => Number.isInteger(v) && v >= 1990 && v <= 2035;
-// Số hiệu văn bản và điều khoản (Nghị định 168/2024/NĐ-CP, Điều 7, khoản 4) không phải số liệu
-const LEGAL_REF = /(nghị định|thông tư|quyết định|nghị quyết|luật số)\s+(số\s+)?\d+(\/\d{4})?(\/[a-zđA-ZĐ-]+)?|(điều|khoản|chương)\s+\d{1,3}(?![\d.,])/gi;
+// Số hiệu văn bản và điều khoản (Nghị định 168/2024/NĐ-CP, Điều 7, khoản 4, Công văn 20931/BTC-CST) không phải số liệu
+const LEGAL_REF = /(nghị định|thông tư|quyết định|nghị quyết|luật số)\s+(số\s+)?\d+(\/\d{4})?(\/[a-zđA-ZĐ-]+)?|công văn\s+(số\s+)?\d+\/[a-zđA-ZĐ-]+|(điều|khoản|chương)\s+\d{1,3}(?![\d.,])/gi;
 // Ngày, giờ và số hiệu tiêu chuẩn (31/12/2026, 18h30, 7:00, QCVN 14:2024/BGTVT, TCVN 7362:2003) cũng không phải số liệu
 const DATE_REF = /\b\d{1,2}\/\d{1,2}(\/\d{4})?\b|\b\d{1,2}h(\d{2})?\b|\b\d{1,2}:\d{2}\b|\b(qcvn|tcvn|iso)\s+[\d:.-]+(\/[a-zđA-ZĐ-]+)?/gi;
 // Số hiệu biển báo theo QCVN 41 (P.117, W.218, R.303, I.434a, S.501); phân biệt hoa thường để không bỏ sót số khác

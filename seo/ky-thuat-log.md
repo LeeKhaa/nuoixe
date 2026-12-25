@@ -20,6 +20,12 @@ Công cụ rà: `npm run build && node scripts/kiem-seo.js` (thêm `--chi-tiet` 
 
 ## Nhật ký
 
+### 2026-12-25 — NHANH (SEO Executive, thứ Sáu)
+- **Build/test**: `main` 162643c, `npm test` 308/308, 1.037 file HTML, sitemap 767 URL, 6 redirect, sâu nhất 3 click. Check GitHub của `main` đều xanh.
+- **Trang đổi 24 giờ**: 3 bài mới (quy định 1/1/2027, mũ bảo hiểm, Honda ICON e), 32 xe máy điện Yadea, giao diện điện thoại giai đoạn 7, đổi tên trang /xe. Rà toàn site: P0 0 · P1 0 · P2 0.
+- **GSC** (Windsor): ngày đủ số mới nhất vẫn là 20/12; 21/12 có 19 hiển thị, 22/12 có 3, 23/12 bằng 0. Robots thật trên web vẫn mở, bài mới tải được. Chưa rõ Google chậm số hay tụt thật: `/ra-soat-3-ngay` 28/12 kết luận (xem `seo/ra-soat-3-ngay.md`).
+- **Đã sửa**: `blog.check.js` không còn coi số hiệu công văn (Công văn 20931/BTC-CST) là số tự viết, có test.
+
 ### 2026-12-24 — NHANH (SEO Executive, thứ Năm)
 - **Build/test**: `main` 75014a9, `npm test` 302/302, 1.034 file HTML, sitemap 764 URL, 6 redirect, sâu nhất 3 click.
 - **Trang đổi 24 giờ**: 3 bài mới (dây curoa, thuê pin VinFast, cửa chui), footer, mốc quy định. Rà toàn site: P0 0 · P1 0 · P2 0.
