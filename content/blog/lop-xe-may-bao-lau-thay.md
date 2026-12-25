@@ -1,8 +1,8 @@
 ---
 title: "Lốp xe máy bao lâu thay? Còn gai chưa chắc đã yên tâm"
 description: "Lốp xe máy bao lâu thay, tính theo km hay theo năm? Vì sao lốp sau phải để ý sớm hơn, mua lốp mới cần soi dãy số nào? Xem cách tự kiểm tra tại nhà."
-date: 2026-12-25T12:30
-draft: true
+date: 2026-12-25T12:32
+reviewed: 2026-12-25
 keyword: "lốp xe máy bao lâu thay"
 category: kien-thuc
 tool: /chi-phi-nuoi-xe
