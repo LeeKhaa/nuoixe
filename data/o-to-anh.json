@@ -68,14 +68,15 @@
   "audi-q3": {
    "src": {
     "name": "VnExpress V-Car",
-    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/audi-q3-2026-tfsi-advanced-1281",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/dong-xe/audi-q3-6",
     "accessed": "2026-12-25"
    },
+   "version": "Sportback",
    "colors": [
     {
-     "name": "Ảnh minh họa",
+     "name": "Ảnh xe",
      "hex": null,
-     "img": "/img/o-to/audi-q3/anh-minh-hoa-6dc23d97.webp",
+     "img": "/img/o-to/audi-q3/anh-xe-6dc23d97.webp",
      "w": 640,
      "h": 384
     }
@@ -99,31 +100,31 @@
   },
   "audi-q5": {
    "src": {
-    "name": "VnExpress V-Car",
-    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/audi-q5-2026-tfsi-quattro-s-line-1284",
+    "name": "VnExpress",
+    "url": "https://vnexpress.net/audi-q3-q5-the-he-moi-ra-mat-khach-viet-gia-2-1-2-9-ty-dong-5087692.html",
     "accessed": "2026-12-25"
    },
    "colors": [
     {
-     "name": "Ảnh minh họa",
+     "name": "Ảnh xe",
      "hex": null,
-     "img": "/img/o-to/audi-q5/anh-minh-hoa-7439e9b8.webp",
+     "img": "/img/o-to/audi-q5/anh-xe-eac98b50.webp",
      "w": 640,
-     "h": 384
+     "h": 360
     }
    ]
   },
   "audi-q5-sportback": {
    "src": {
     "name": "VnExpress V-Car",
-    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/audi-q5-2026-tfsi-quattro-s-line-1284",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/dong-xe/audi-q5-7",
     "accessed": "2026-12-25"
    },
    "colors": [
     {
-     "name": "Ảnh minh họa",
+     "name": "Ảnh xe",
      "hex": null,
-     "img": "/img/o-to/audi-q5-sportback/anh-minh-hoa-7439e9b8.webp",
+     "img": "/img/o-to/audi-q5-sportback/anh-xe-f5d01095.webp",
      "w": 640,
      "h": 384
     }
@@ -1098,16 +1099,16 @@
   "hyundai-grand-i10-sedan": {
    "src": {
     "name": "VnExpress V-Car",
-    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/hyundai-i10-2026-1-2-mt-tieu-chuan-77",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/dong-xe/hyundai-i10-46",
     "accessed": "2026-12-25"
    },
    "colors": [
     {
-     "name": "Ảnh minh họa",
+     "name": "Ảnh xe",
      "hex": null,
-     "img": "/img/o-to/hyundai-grand-i10-sedan/anh-minh-hoa-b71144d4.webp",
+     "img": "/img/o-to/hyundai-grand-i10-sedan/anh-xe-d76a2f2c.webp",
      "w": 640,
-     "h": 384
+     "h": 427
     }
    ]
   },
@@ -1130,14 +1131,14 @@
   "hyundai-palisade": {
    "src": {
     "name": "VnExpress V-Car",
-    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/hyundai-palisade-2026-prestige-hybrid-8-cho-1328",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/hyundai-palisade-2023-exclusive-7-cho-730",
     "accessed": "2026-12-25"
    },
    "colors": [
     {
      "name": "Ảnh minh họa",
      "hex": null,
-     "img": "/img/o-to/hyundai-palisade/anh-minh-hoa-e12f10cb.webp",
+     "img": "/img/o-to/hyundai-palisade/anh-minh-hoa-ca20eeaa.webp",
      "w": 640,
      "h": 384
     }
@@ -2384,15 +2385,15 @@
   },
   "mazda2-sport": {
    "src": {
-    "name": "VnExpress V-Car",
-    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/mazda-mazda2-2026-1-5-at-755",
+    "name": "VnExpress",
+    "url": "https://vnexpress.net/mazda2-ban-nang-cap-gia-tu-17-000-usd-4621205.html",
     "accessed": "2026-12-25"
    },
    "colors": [
     {
-     "name": "Ảnh minh họa",
+     "name": "Ảnh xe",
      "hex": null,
-     "img": "/img/o-to/mazda2-sport/anh-minh-hoa-88bf2f0e.webp",
+     "img": "/img/o-to/mazda2-sport/anh-xe-eb774e61.webp",
      "w": 640,
      "h": 384
     }
@@ -2417,16 +2418,16 @@
   "mazda3-sport": {
    "src": {
     "name": "VnExpress V-Car",
-    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/mazda-mazda3-2026-1-5-deluxe-185",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/dong-xe/mazda-mazda3-97",
     "accessed": "2026-12-25"
    },
    "colors": [
     {
-     "name": "Ảnh minh họa",
+     "name": "Ảnh xe",
      "hex": null,
-     "img": "/img/o-to/mazda3-sport/anh-minh-hoa-ba5bb511.webp",
+     "img": "/img/o-to/mazda3-sport/anh-xe-97ec21e4.webp",
      "w": 640,
-     "h": 384
+     "h": 411
     }
    ]
   },
@@ -2561,14 +2562,14 @@
   "mercedes-benz-gls": {
    "src": {
     "name": "VnExpress V-Car",
-    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/mercedes-gls-2026-maybach-480-1288",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/mercedes-gls-2025-450-4-matic-1065",
     "accessed": "2026-12-25"
    },
    "colors": [
     {
      "name": "Ảnh minh họa",
      "hex": null,
-     "img": "/img/o-to/mercedes-benz-gls/anh-minh-hoa-1eb15c32.webp",
+     "img": "/img/o-to/mercedes-benz-gls/anh-minh-hoa-82a9249c.webp",
      "w": 640,
      "h": 384
     }
@@ -3213,17 +3214,17 @@
   },
   "mitsubishi-xpander-cross": {
    "src": {
-    "name": "VnExpress V-Car",
-    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/mitsubishi-xpander-2026-mt-1110",
+    "name": "VnExpress",
+    "url": "https://vnexpress.net/mitsubishi-xpander-cross-2025-nang-cap-de-giu-vi-the-4941794.html",
     "accessed": "2026-12-25"
    },
    "colors": [
     {
-     "name": "Ảnh minh họa",
+     "name": "Ảnh xe",
      "hex": null,
-     "img": "/img/o-to/mitsubishi-xpander-cross/anh-minh-hoa-628f7706.webp",
+     "img": "/img/o-to/mitsubishi-xpander-cross/anh-xe-42435c14.webp",
      "w": 640,
-     "h": 384
+     "h": 360
     }
    ]
   },
@@ -3310,14 +3311,14 @@
   "peugeot-3008": {
    "src": {
     "name": "VnExpress V-Car",
-    "url": "https://vnexpress.net/oto-xe-may/v-car/dong-xe/peugeot-3008-128",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/doi-xe/peugeot-3008-2021-128",
     "accessed": "2026-12-25"
    },
    "colors": [
     {
-     "name": "Ảnh minh họa",
+     "name": "Ảnh xe",
      "hex": null,
-     "img": "/img/o-to/peugeot-3008/anh-minh-hoa-40b0cb24.webp",
+     "img": "/img/o-to/peugeot-3008/anh-xe-2d261840.webp",
      "w": 640,
      "h": 384
     }
@@ -3374,14 +3375,14 @@
   "peugeot-5008": {
    "src": {
     "name": "VnExpress V-Car",
-    "url": "https://vnexpress.net/oto-xe-may/v-car/dong-xe/peugeot-5008-129",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/doi-xe/peugeot-5008-2021-129",
     "accessed": "2026-12-25"
    },
    "colors": [
     {
-     "name": "Ảnh minh họa",
+     "name": "Ảnh xe",
      "hex": null,
-     "img": "/img/o-to/peugeot-5008/anh-minh-hoa-ba281870.webp",
+     "img": "/img/o-to/peugeot-5008/anh-xe-b9968907.webp",
      "w": 640,
      "h": 384
     }
@@ -3405,15 +3406,16 @@
   },
   "porsche-718-boxster": {
    "src": {
-    "name": "VnExpress V-Car",
-    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/porsche-718-2026-cayman-273",
+    "name": "VnExpress",
+    "url": "https://vnexpress.net/porsche-718-boxster-t-mui-tran-the-thao-gia-4-21-ty-dong-4514678.html",
     "accessed": "2026-12-25"
    },
+   "version": "Boxster T",
    "colors": [
     {
-     "name": "Ảnh minh họa",
+     "name": "Ảnh xe",
      "hex": null,
-     "img": "/img/o-to/porsche-718-boxster/anh-minh-hoa-d61807fe.webp",
+     "img": "/img/o-to/porsche-718-boxster/anh-xe-9eab5aa0.webp",
      "w": 640,
      "h": 384
     }
@@ -3438,7 +3440,7 @@
   "porsche-911": {
    "src": {
     "name": "VnExpress V-Car",
-    "url": "https://vnexpress.net/oto-xe-may/v-car/dong-xe/porsche-911-132",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/porsche-911-2026-carerra-1166",
     "accessed": "2026-12-25"
    },
    "colors": [
@@ -3550,14 +3552,14 @@
   "porsche-taycan": {
    "src": {
     "name": "VnExpress V-Car",
-    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/porsche-taycan-2026-base-966",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/dong-xe/porsche-taycan-133",
     "accessed": "2026-12-25"
    },
    "colors": [
     {
-     "name": "Ảnh minh họa",
+     "name": "Ảnh xe",
      "hex": null,
-     "img": "/img/o-to/porsche-taycan/anh-minh-hoa-15b7bdee.webp",
+     "img": "/img/o-to/porsche-taycan/anh-xe-b8d810f9.webp",
      "w": 640,
      "h": 384
     }
@@ -4014,14 +4016,14 @@
   "vinfast-vf-5": {
    "src": {
     "name": "VnExpress V-Car",
-    "url": "https://vnexpress.net/oto-xe-may/v-car/dong-xe/vinfast-vf-5-218",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/vinfast-vf-5-2023-plus-661",
     "accessed": "2026-12-25"
    },
    "colors": [
     {
      "name": "Ảnh minh họa",
      "hex": null,
-     "img": "/img/o-to/vinfast-vf-5/anh-minh-hoa-a169bff4.webp",
+     "img": "/img/o-to/vinfast-vf-5/anh-minh-hoa-2937276a.webp",
      "w": 640,
      "h": 384
     }
@@ -4062,14 +4064,14 @@
   "vinfast-vf-6": {
    "src": {
     "name": "VnExpress V-Car",
-    "url": "https://vnexpress.net/oto-xe-may/v-car/dong-xe/vinfast-vf-6-248",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/vinfast-vf-6-2023-eco-753",
     "accessed": "2026-12-25"
    },
    "colors": [
     {
      "name": "Ảnh minh họa",
      "hex": null,
-     "img": "/img/o-to/vinfast-vf-6/anh-minh-hoa-c192f186.webp",
+     "img": "/img/o-to/vinfast-vf-6/anh-minh-hoa-23b34935.webp",
      "w": 640,
      "h": 384
     }
@@ -4110,14 +4112,14 @@
   "vinfast-vf-8": {
    "src": {
     "name": "VnExpress V-Car",
-    "url": "https://vnexpress.net/oto-xe-may/v-car/dong-xe/vinfast-vf-8-208",
+    "url": "https://vnexpress.net/oto-xe-may/v-car/phien-ban-xe/vinfast-vf-8-2024-vf-8-eco-pin-catl-903",
     "accessed": "2026-12-25"
    },
    "colors": [
     {
      "name": "Ảnh minh họa",
      "hex": null,
-     "img": "/img/o-to/vinfast-vf-8/anh-minh-hoa-1d404a52.webp",
+     "img": "/img/o-to/vinfast-vf-8/anh-minh-hoa-156d3a13.webp",
      "w": 640,
      "h": 384
     }
