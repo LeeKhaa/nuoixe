@@ -1693,3 +1693,26 @@ a.bn-thumb { text-decoration: none; }
 .sl-grp > summary::-webkit-details-marker { display: none; }
 .sl-n { font-size: 15px; font-weight: 400; color: var(--muted); }
 .bl-now { display: none; }
+
+/* ---------- Chân trang máy tính (ft-*): tầng link + dải logo, pháp lý, liên hệ. Điện thoại giữ chân trang cũ (ft-mb) ---------- */
+.ft-pc { display: none; }
+@media (min-width: 900px) {
+  .ft-mb { display: none; }
+  .ft-pc { display: block; }
+  .site-footer.ft { padding-block: var(--space-6) var(--space-4); background: var(--bg); border-top: 4px solid var(--line); font-size: 14px; line-height: 20px; color: var(--ink); }
+  .ft a { color: var(--ink); text-decoration: none; }
+  .ft a:hover { color: var(--primary); text-decoration: none; }
+  .ft-links { display: grid; grid-template-columns: 0.8fr 1fr 1fr 1fr 1fr; gap: var(--space-5); }
+  .ft-col ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+  .ft-col--main a { font-weight: 700; }
+  .ft-col--hub { padding-left: var(--space-5); border-left: 1px solid var(--line); }
+  .ft-bar { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); margin-top: var(--space-6); padding-top: var(--space-3); border-top: 1px solid var(--line-strong); }
+  .ft-legal { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; }
+  .ft-legal > * { display: inline-flex; align-items: center; gap: 6px; padding-inline: var(--space-3); border-left: 1px solid var(--line); }
+  .ft-legal > :first-child { border-left: 0; }
+  .ft-legal > :last-child { padding-right: 0; }
+  .ft-legal a { color: var(--muted); }
+  .ft-follow { color: var(--muted); }
+  .ft-follow a { display: inline-flex; width: 28px; height: 28px; align-items: center; justify-content: center; border-radius: var(--radius-sm); }
+  .ft svg { flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+}

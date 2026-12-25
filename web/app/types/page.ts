@@ -3,7 +3,7 @@ export interface Link { label: string; href: string; current?: boolean }
 export interface MenuGroup { title: string; links: Link[]; more?: Link[] }
 export interface Site {
   name: string; tagline: string; url: string; oldHosts: string[]; lang: string; year: number;
-  facebookUrl?: string | null; analyticsToken?: string | null; chatEnabled?: boolean; turnstileSiteKey?: string | null;
+  facebookUrl?: string | null; contactEmail?: string | null; analyticsToken?: string | null; chatEnabled?: boolean; turnstileSiteKey?: string | null;
   adsenseClient?: string | null; owner?: string | null; bingVerification?: string | null; googleVerification?: string | null;
 }
 export interface PageData {

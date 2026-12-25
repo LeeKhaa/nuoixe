@@ -106,7 +106,7 @@ npx wrangler deploy --dry-run         # kiểm cấu hình Worker
 - Bảo mật: không nhập mật khẩu hộ (chủ web tự đăng nhập); không xin/dán secret, token, private key trong chat;
   secret để ở Cloudflare (Worker nuoixe → Settings → Variables and Secrets) hoặc GitHub Secrets.
   CMS/công cụ đòi kết nối GitHub hoặc token → hỏi trước.
-- Không sao chép thiết kế VnExpress.
+- Không sao chép thiết kế VnExpress. Ngoại lệ chủ web chốt 25/12: chân trang máy tính theo bố cục chân trang VnExpress (tầng link + dải logo, pháp lý, email, theo dõi; không có tầng cuối); điện thoại giữ chân trang cũ.
 - /admin là React hết (chủ web chốt 23/12, đổi quyết định 21/12). Giữ nguyên lớp CSS ad-* (public/css/admin.css) và API Worker.
 - Giữ nút "Hỏi trợ lý"; khung trợ lý không có dòng chữ nhỏ cuối khung (đã xoá theo yêu cầu).
 - Tác giả bài: "Admin". Không có nút "Báo sai số liệu". Đầu trang chỉ có tiêu đề.

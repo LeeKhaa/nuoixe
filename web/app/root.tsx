@@ -34,7 +34,7 @@ export function Layout({ children }: { children: ReactNode }) {
         <a className="skip-link" href="#noi-dung">Bỏ qua, tới nội dung</a>
         {d && <SiteHeader site={d.site} nav={d.nav} menu={d.menu} menuCurrent={d.menuCurrent} />}
         <main id="noi-dung">{children}{d && <ToolPosts posts={d.toolPosts as never} hub={d.toolHub} />}</main>
-        {d && <SiteFooter site={d.site} menu={d.menu} hubs={d.hubs} />}
+        {d && <SiteFooter site={d.site} menu={d.menu} nav={d.nav} hubs={d.hubs} />}
         {d && <ResultBar />}
         {d?.site.chatEnabled && !d.noindex && <ChatWidget turnstile={d.site.turnstileSiteKey} />}
         {d && <ToTop />}
