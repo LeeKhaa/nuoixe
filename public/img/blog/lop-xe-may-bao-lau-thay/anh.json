@@ -1,5 +1,5 @@
 {
-  "hash": "109901480371",
+  "hash": "e6e8a9e5ad1c",
   "cover": "cover.jpg",
   "items": [
     {
@@ -28,30 +28,13 @@
         800,
         1200
       ],
-      "spec": "tim:scooter wheel tire close up saigon:1:",
+      "spec": "pexels:10030491",
       "nguon": "pexels",
-      "query": "scooter wheel tire close up saigon",
-      "chon": 1,
-      "chosen": "pexels:18372742",
-      "ungVien": [
-        "pexels:18372742",
-        "pexels:9171288",
-        "pexels:39495639",
-        "pexels:37780224",
-        "pexels:11906952",
-        "pexels:13643181",
-        "pexels:29408661",
-        "pexels:41710154",
-        "pixabay:5570248",
-        "pixabay:3989110",
-        "pixabay:1868894",
-        "pixabay:254714"
-      ],
-      "moTa": "Close-up view of parked scooters lined up on a city street, showcasing urban transport trends.",
-      "credit": "Ảnh: Jakub Zerdzicki · Pexels",
-      "artist": "Jakub Zerdzicki",
+      "moTa": "Detailed view of a motorcycle's rear wheel and suspension system on a city street.",
+      "credit": "Ảnh: Quốc Bùi · Pexels",
+      "artist": "Quốc Bùi",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/close-up-of-motor-scooters-parked-on-a-street-18372742/"
+      "source": "https://www.pexels.com/photo/back-of-parked-motorcycle-10030491/"
     },
     {
       "file": "3.jpg",
@@ -79,25 +62,8 @@
         800,
         1200
       ],
-      "spec": "tim:tire repair shop street vietnam motorbike:1:",
+      "spec": "pexels:12741630",
       "nguon": "pexels",
-      "query": "tire repair shop street vietnam motorbike",
-      "chon": 1,
-      "chosen": "pexels:12741630",
-      "ungVien": [
-        "pexels:12741630",
-        "pexels:41067372",
-        "pexels:13746763",
-        "pexels:12741644",
-        "pexels:34154740",
-        "pexels:37113632",
-        "pexels:12741656",
-        "pexels:19712906",
-        "pixabay:8104131",
-        "pixabay:407186",
-        "pixabay:5843476",
-        "pixabay:7379683"
-      ],
       "moTa": "Mechanics wearing uniforms work on motorcycles inside a Honda service center.",
       "credit": "Ảnh: Quang Nguyen Vinh · Pexels",
       "artist": "Quang Nguyen Vinh",
