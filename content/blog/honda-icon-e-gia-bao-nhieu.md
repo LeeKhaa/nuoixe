@@ -8,10 +8,12 @@ category: chon-xe
 tool: /xe-dien-hay-xe-xang
 cars: [vision, wave-alpha-110]
 anh:
-  - tim: "honda electric scooter"
+  - url: "https://cdn.honda.com.vn/news-motorbike/March2025/NyJr7wApFhnevXaEJBCJ0gSQzJQUzynTZrZHDxBA.jpeg"
+    ghi_cong: "Honda Việt Nam"
+    trang: "https://www.honda.com.vn/xe-may/tin-tuc/honda-viet-nam-chao-mung-xuat-xuong-chiec-xe-gan-may-dien-icon-e-dau-tien-cong-nghe-xanh-dong-hanh-cung-tuong-lai-ben-vung"
     alt: "Xe máy điện Honda ICON e, giá niêm yết chưa gồm pin"
-  - tim: "motorbike showroom vietnam"
-    alt: "Cửa hàng xe máy Honda ở Việt Nam"
+  - commons: "File:Honda dealer, Au Co, West Lake (6923130608).jpg"
+    alt: "Cửa hàng Honda trên đường Âu Cơ, Hà Nội"
   - pexels: "6491783"
     alt: "Người đi xe máy trên phố Hà Nội trong quãng ngắn hằng ngày"
   - pexels: "34022739"
@@ -52,7 +54,7 @@ Hãy nhìn kỹ hai dòng pin. **Mua kèm xe rẻ hơn mua lẻ hơn 3 triệu �
 
 Phần xe thì chuyên trang Thể Thao 24/7 ngày 02/12/2026 ước tính bản Cao cấp chưa pin lăn bánh ở mức {{sl.icon-lb-kv1}} tại Hà Nội, TP.HCM và {{sl.icon-lb-kv2}} ở tỉnh thành khác. Chúng tôi cộng thêm tiền pin mua kèm để ra hai mức ở trên. Khoảng chênh giữa hai nơi chủ yếu do lệ phí biển số. Muốn hiểu từng khoản, bạn xem [cách tính giá lăn bánh](/gia-lan-banh).
 
-![Cửa hàng xe máy Honda ở Việt Nam](anh-2)
+![Cửa hàng Honda trên đường Âu Cơ, Hà Nội](anh-2)
 
 Giá ở đại lý có thể thấp hơn. Báo 24h ngày 03/12/2026 ghi nhận nhiều nơi giảm thẳng 2 triệu đồng, đưa bản Cao cấp còn {{sl.icon-dai-ly}} chưa pin. Báo này cũng nói chương trình hỗ trợ của hãng đã dừng từ đầu tháng 11, nên phần giảm hiện nay do từng cửa hàng tự quyết. Bạn nên hỏi ít nhất hai nơi.
 
