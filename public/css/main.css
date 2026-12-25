@@ -41,8 +41,7 @@
 .hm-fuel__date { font-variant-numeric: tabular-nums; }
 .hm-fuel__price { display: flex; align-items: baseline; flex-wrap: wrap; column-gap: var(--space-2); }
 .hm-fuel__price strong { font-size: 40px; line-height: 52px; font-variant-numeric: tabular-nums; letter-spacing: -.01em; }
-.hm-fuel__unit { display: none; } /* chỉ điện thoại */
-.hm-fuel__dv { font-size: 15px; color: var(--muted); }
+.hm-fuel__price > span:not(.hm-delta) { font-size: 15px; color: var(--muted); }
 .hm-fuel__price .hm-delta { margin-left: auto; }
 .hm-delta { font-size: 14px; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .hm-delta--down { color: var(--success); }
