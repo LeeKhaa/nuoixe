@@ -179,3 +179,48 @@ test('đọc ảnh xoay Kia (tên màu bỏ mã sơn, mã màu) và MG (tên the
   assert.equal(thin(Array.from({ length: 72 }, (_, i) => i)).length, 24);
   assert.equal(slugify('Trắng Ngọc Quý Phái'), 'trang-ngoc-quy-phai');
 });
+
+// ---------- Kiểm giá hằng tuần + sửa giá ở /admin ----------
+import { amounts, parseHonda, check, applyHonda, targets } from '../scripts/cap-nhat-gia-o-to.js';
+import { mergeOto } from '../worker/admin-noidung.js';
+
+test('gom số tiền trên trang nguồn ở nhiều cách viết', () => {
+  const a = amounts('<b>1.250.000.000</b> VND · 999,000,000đ · Giá từ 569,9 triệu · 1,198 tỷ · {"price":458000000} · 2026 · 12.500.000');
+  for (const n of [1250e6, 999e6, 569.9e6, 1198e6, 458e6]) assert.ok(a.has(n), String(n));
+  assert.ok(!a.has(12.5e6));
+});
+
+test('kiểm giá: giá từng thấy mà mất thì báo, giá chưa từng thấy thì bỏ qua', () => {
+  const items = [{ key: 'x|A', price: 500e6 }, { key: 'x|B', price: 600e6 }, { key: 'x|C', price: 700e6 }];
+  const r = check(items, new Set([500e6]), ['x|A', 'x|B']);
+  assert.deepEqual(r.seen, ['x|A']);
+  assert.deepEqual(r.lost.map((x) => x.key), ['x|B']);
+  assert.equal(r.checkable, 2);
+  const t = targets(raw);
+  assert.ok([...t.values()].every((s) => s.items.length > 0));
+});
+
+test('bảng giá Honda: giá màu rẻ nhất mỗi bản, đổi ≤ 30% thì ghi', () => {
+  const html = `<div class="price-desktop"><table><tr><td rowspan="3"><div class="d-flex justify-content-center model-name"> CITY </div></td>
+    <td rowspan="2" class="model-name"> RS </td><td>Đỏ</td><td class="price-tag"><span>579.000.000</span> VND</td></tr>
+    <td>Trắng</td><td class="price-tag"><span>575.000.000</span> VND</td></tr><td rowspan="1" class="model-name"> L </td><td>Đen</td><td class="price-tag"><span>900.000.000</span> VND</td></tr></table>`;
+  const tb = parseHonda(html);
+  assert.deepEqual(tb, { CITY: { RS: 575e6, L: 900e6 } });
+  const d = structuredClone(raw);
+  const r = applyHonda(d, tb);
+  assert.deepEqual(r.changes, ['Honda City RS: 569 → 575 triệu']);
+  assert.equal(r.errors.length, 1); // L 539 → 900: quá 30%, giữ số cũ
+  assert.equal(d.models.find((m) => m.slug === 'honda-city').versions.find((v) => v.name === 'L').price, 539e6);
+});
+
+test('/admin sửa giá ô tô: link mới thành nguồn mới, link cũ ghi lại ngày tra', () => {
+  const r = mergeOto(raw, { slug: 'kia-k3', url: 'https://kiavietnam.com.vn/gia-xe', kind: 'chinh-hang', versions: [{ name: '1.6 Luxury', price: '599000000' }] }, '2027-01-05');
+  assert.ok(!r.errors, r.errors?.join());
+  assert.equal(r.data.models.find((m) => m.slug === 'kia-k3').versions[0].price, 599e6);
+  assert.equal(r.data.brands.find((b) => b.name === 'Kia').sources[0].accessed, '2027-01-05');
+  const r2 = mergeOto(raw, { slug: 'kia-k3', url: 'https://daily-kia.vn/gia', kind: 'dai-ly', versions: [{ name: 'Luxury', price: 580e6 }] }, '2027-01-05');
+  const k = r2.data.models.find((m) => m.slug === 'kia-k3');
+  assert.equal(r2.data.brands.find((b) => b.name === 'Kia').sources[k.src].url, 'https://daily-kia.vn/gia');
+  assert.match(mergeOto(raw, { slug: 'kia-k3', url: 'http://x', kind: 'dai-ly', versions: [] }, '2027-01-05').errors[0], /https/);
+  assert.match(mergeOto(raw, { slug: 'kia-k3', url: 'https://x.vn', kind: 'dai-ly', versions: [{ name: 'A', price: 'abc' }] }, '2027-01-05').errors[0], /giá/);
+});

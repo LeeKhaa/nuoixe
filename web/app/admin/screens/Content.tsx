@@ -1,10 +1,10 @@
-// Màn Nội dung (#/noi-dung?muc=xe|tru-cot|moc|phat): thêm/sửa xe, sửa 4 trang trụ cột, mốc quy định, thêm/bớt dòng mức phạt.
+// Màn Nội dung (#/noi-dung?muc=xe|o-to|tru-cot|moc|phat): thêm/sửa xe, sửa giá ô tô, sửa 4 trang trụ cột, mốc quy định, thêm/bớt dòng mức phạt.
 // Mỗi lần lưu = một commit vào main (worker/admin-noidung.js); web dựng lại sau vài phút.
 import { useEffect, useState, type ReactNode } from 'react';
 import { api, money, setHashQuiet, toast, useLoad, type ScreenProps } from '../lib';
 import { Busy, ErrorBox, Head, Loading } from '../ui';
 
-const TABS: [string, string][] = [['xe', 'Xe'], ['tru-cot', 'Trang trụ cột'], ['moc', 'Mốc quy định'], ['phat', 'Mức phạt']];
+const TABS: [string, string][] = [['xe', 'Xe máy'], ['o-to', 'Ô tô'], ['tru-cot', 'Trang trụ cột'], ['moc', 'Mốc quy định'], ['phat', 'Mức phạt']];
 const F = ({ label, hint, children }: { label: string; hint?: ReactNode; children: ReactNode }) =>
   <label className="ad-field"><span>{label}</span>{children}{hint ? <small className="ad-muted">{hint}</small> : null}</label>;
 const errText = (e: any) => (e?.data?.errors?.length > 1 ? e.data.errors.join(' · ') : e.message);
@@ -73,6 +73,64 @@ function XeTab() {
       <tbody>{list.map((x: any) => <tr key={x.slug}><td><b>{x.brand} {x.name}</b></td><td><code>{x.slug}</code></td><td>{L.data.statuses[x.status]}</td>
         <td className="ad-cell-act"><button className="btn btn--secondary btn--sm" type="button" onClick={() => setEdit(x.slug)}>Sửa</button></td></tr>)}</tbody></table></div>
     <p className="ad-muted ad-pad">Chỉ sửa giá nhanh thì dùng màn <a href="#/so-lieu">Số liệu</a>. Xe không bán nữa: đổi tình trạng sang “Ngừng bán” (trang xe vẫn giữ).</p>
+  </section>;
+}
+
+// ---------- Ô tô ----------
+const tr = (n: number) => `${(n / 1e6).toLocaleString('vi-VN', { maximumFractionDigits: 1 })} tr`;
+function OtoForm({ slug, kinds, onDone }: { slug: string; kinds: Record<string, string>; onDone: () => void }) {
+  const L = useLoad(() => api(`noi-dung/o-to?slug=${encodeURIComponent(slug)}`), [slug]);
+  const [f, setF] = useState<any>(null);
+  useEffect(() => {
+    const d = L.data;
+    if (d?.model) setF({ slug, sha: d.sha, versions: d.model.versions || [{ name: 'Giá từ', price: d.model.range.min }], url: d.source.url, kind: d.source.kind, sourceName: '' });
+  }, [L.data, slug]);
+  if (L.error) return <ErrorBox e={L.error} />;
+  if (!f) return <Loading />;
+  const m = L.data.model;
+  const known = L.data.sources.find((s: any) => s.url === f.url);
+  const set = (k: string) => (e: any) => setF({ ...f, [k]: e.target.value });
+  const setV = (i: number, k: string, v: string) => setF({ ...f, versions: f.versions.map((x: any, j: number) => (j === i ? { ...x, [k]: v } : x)) });
+  return <form className="ad-card ad-giao" onSubmit={(e) => e.preventDefault()}>
+    <h2>Sửa giá {m.brand} {m.name}</h2>
+    <p className="ad-muted">Giá lấy trang chính hãng trước; hãng chặn thì trang đại lý ủy quyền (nhiều đại lý thì lấy giá thấp nhất, ghi link đại lý đó). Không lấy giá trang báo, trang rao bán.</p>
+    <F label="Phiên bản và giá niêm yết (đồng)">
+      <div className="ad-rows">{f.versions.map((v: any, i: number) => <div key={i} className="ad-row">
+        <input className="ad-input" aria-label="Tên bản" value={v.name} onChange={(e) => setV(i, 'name', e.target.value)} placeholder="Tên bản" />
+        <input className="ad-input" aria-label="Giá" inputMode="numeric" value={v.price} onChange={(e) => setV(i, 'price', e.target.value.replace(/\D/g, ''))} placeholder="Giá" />
+        <button type="button" className="btn btn--ghost btn--sm" onClick={() => setF({ ...f, versions: f.versions.filter((_: any, j: number) => j !== i) })}>Xoá</button></div>)}
+        <button type="button" className="btn btn--secondary btn--sm" onClick={() => setF({ ...f, versions: [...f.versions, { name: '', price: '' }] })}>+ Thêm bản</button></div>
+    </F>
+    <div className="ad-grid2">
+      <F label="Link nguồn (bắt buộc, https)" hint={known ? `Nguồn đã có: ${known.name}, tra ${known.accessed.split('-').reverse().join('/')}. Lưu = ghi ngày tra hôm nay.` : 'Link mới: thêm vào nguồn của hãng, ngày tra hôm nay.'}>
+        <input className="ad-input" value={f.url} onChange={set('url')} placeholder="https://" list="oto-src" />
+        <datalist id="oto-src">{L.data.sources.map((s: any) => <option key={s.url} value={s.url}>{s.name}</option>)}</datalist></F>
+      <F label="Loại nguồn"><select className="select ad-select" value={f.kind} onChange={set('kind')}>{Object.entries(kinds).map(([k, t]) => <option key={k} value={k}>{t}</option>)}</select></F>
+      {known ? null : <F label="Tên nguồn (không bắt buộc)"><input className="ad-input" value={f.sourceName} onChange={set('sourceName')} placeholder="vd. Hyundai Ngọc Phát (đại lý)" /></F>}
+    </div>
+    <div className="ad-dlg__foot"><a className="btn btn--ghost btn--sm" href={`/o-to/${slug}`} target="_blank" rel="noopener">Xem trang ↗</a>
+      <button type="button" className="btn btn--ghost btn--sm" onClick={onDone}>Huỷ</button>
+      <Busy className="btn btn--primary btn--sm" run={async () => {
+        try { saved(await api('noi-dung/o-to', { method: 'POST', body: f })); onDone(); } catch (e: any) { toast(errText(e), 'danger'); }
+      }}>Lưu</Busy></div>
+  </form>;
+}
+function OtoTab({ q: q0 }: { q: URLSearchParams }) {
+  const L = useLoad(() => api('noi-dung/o-to'));
+  const [edit, setEdit] = useState<string | null>(q0.get('sua'));
+  const [q, setQ] = useState('');
+  if (L.error) return <ErrorBox e={L.error} />;
+  if (!L.data) return <Loading />;
+  if (edit) return <OtoForm slug={edit} kinds={L.data.kinds} onDone={() => { setEdit(null); L.reload(true); }} />;
+  const list = L.data.list.filter((x: any) => `${x.brand} ${x.name} ${x.slug}`.toLowerCase().includes(q.toLowerCase()));
+  return <section className="ad-card ad-card--flush">
+    <div className="ad-toolbar"><input className="ad-input" type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Tìm mẫu ô tô…" aria-label="Tìm mẫu ô tô" />
+      <a className="btn btn--ghost btn--sm" href="#/viec?wf=cap-nhat-gia-o-to.yml">Việc kiểm giá hằng tuần</a></div>
+    <p className="ad-muted ad-pad">Việc tự động kiểm giá mỗi thứ Ba: giá còn trên trang nguồn thì tự ghi ngày tra mới; giá không còn thì mở Issue để sửa ở đây.</p>
+    <div className="table-wrap"><table className="table ad-table"><thead><tr><th>Mẫu xe</th><th>Bản</th><th>Giá</th><th>Tra ngày</th><th></th></tr></thead>
+      <tbody>{list.map((x: any) => <tr key={x.slug}><td><b>{x.brand} {x.name}</b><br /><small className="ad-muted"><code>{x.slug}</code></small></td><td>{x.n || 'khoảng giá'}</td>
+        <td>{x.min === x.max ? tr(x.min) : `${tr(x.min)} – ${tr(x.max)}`}</td><td>{x.accessed.split('-').reverse().join('/')}</td>
+        <td className="ad-cell-act"><button className="btn btn--secondary btn--sm" type="button" onClick={() => setEdit(x.slug)}>Sửa giá</button></td></tr>)}</tbody></table></div>
   </section>;
 }
 
@@ -205,9 +263,9 @@ export default function Content({ q }: ScreenProps) {
   const [tab, setTab] = useState(q.get('muc') || 'xe');
   useEffect(() => { setHashQuiet(`#/noi-dung${tab !== 'xe' ? `?muc=${tab}` : ''}`); }, [tab]);
   return <>
-    <Head title="Nội dung" sub="Thêm, sửa xe; sửa trang trụ cột; mốc quy định; thêm, bớt lỗi trong bảng mức phạt. Mỗi lần lưu, web cập nhật sau vài phút." />
+    <Head title="Nội dung" sub="Thêm, sửa xe máy; sửa giá ô tô; sửa trang trụ cột; mốc quy định; thêm, bớt lỗi trong bảng mức phạt. Mỗi lần lưu, web cập nhật sau vài phút." />
     <div className="segmented ad-seg ad-tabs" role="tablist">{TABS.map(([k, t]) =>
       <button key={k} type="button" className="segmented__item" role="tab" aria-selected={tab === k} onClick={() => setTab(k)}>{t}</button>)}</div>
-    {tab === 'xe' ? <XeTab /> : tab === 'tru-cot' ? <HubTab /> : tab === 'moc' ? <MocTab /> : <PhatTab />}
+    {tab === 'xe' ? <XeTab /> : tab === 'o-to' ? <OtoTab q={q} /> : tab === 'tru-cot' ? <HubTab /> : tab === 'moc' ? <MocTab /> : <PhatTab />}
   </>;
 }

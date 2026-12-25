@@ -1,0 +1,53 @@
+# Kiểm giá ô tô theo trang hãng / đại lý mỗi tuần (thứ Ba). Giá còn trên trang → làm mới ngày tra; Honda đổi giá → ghi giá mới.
+# Giá lần trước thấy mà nay không còn trên trang → giữ số cũ, mở Issue để sửa ở /admin (Nội dung → Ô tô).
+name: Kiểm giá ô tô
+on:
+  schedule:
+    - cron: '17 2 * * 2' # 9:17 sáng thứ Ba giờ Việt Nam
+  workflow_dispatch:
+    inputs:
+      do_thu:
+        description: 'Chỉ đọc (in kết quả, không ghi gì)'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  issues: write
+concurrency: cap-nhat-gia-o-to
+jobs:
+  gia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+      - name: Kiểm giá
+        id: gia
+        run: node scripts/cap-nhat-gia-o-to.js ${{ inputs.do_thu && '--do' || '' }}
+      - name: Kiểm tra và đẩy lên
+        if: ${{ steps.gia.outputs.changed == 'true' }}
+        env:
+          SUMMARY: ${{ steps.gia.outputs.summary }}
+        run: |
+          npm ci --no-audit --no-fund
+          npm test
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/o-to.json data/o-to-gia-kiem.json
+          git commit -m "Kiểm giá ô tô theo trang hãng" -m "$SUMMARY"
+          for i in 1 2 3 4; do git pull --rebase -q origin main && git push origin HEAD:main && break; [ "$i" = 4 ] && exit 1; sleep $((i * 15)); done
+      - name: Báo bằng Issue
+        if: ${{ always() && !inputs.do_thu && (failure() || steps.gia.outputs.error != '') }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ERR: ${{ steps.gia.outputs.error }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          TITLE="Giá ô tô cần xem lại ($(date -u +%Y-%m-%d))"
+          if gh api "repos/${{ github.repository }}/issues?state=open&per_page=100" --jq '.[].title' | grep -q '^Giá ô tô cần xem lại'; then
+            echo "Đã có Issue đang mở"; exit 0
+          fi
+          BODY=$(printf '%s\n\nGiá trên web giữ số cũ. Mở trang nguồn, xem giá mới rồi sửa ở /admin → Nội dung → Ô tô.\n\nLần chạy: %s' "${ERR:-Lỗi ở bước kiểm/kiểm tra}" "$RUN")
+          gh api "repos/${{ github.repository }}/issues" -f title="$TITLE" -f body="$BODY"
