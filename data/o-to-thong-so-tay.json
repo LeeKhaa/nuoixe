@@ -455,6 +455,82 @@
      ]
     }
    ]
+  },
+  "suzuki-eeco": {
+   "url": "https://baodautu.vn/suzuki-gioi-thieu-mau-xe-tai-van-moi-suzuki-eeco-tai-viet-nam-d467993.html",
+   "title": "Suzuki EECO (xe tải van)",
+   "type": null,
+   "origin": null,
+   "source": {
+    "name": "Thông cáo ra mắt của Suzuki Việt Nam (đăng trên Báo Đầu tư, 23/12/2025)"
+   },
+   "accessed": "2026-12-25",
+   "versions": [
+    {
+     "name": "Van",
+     "groups": [
+      [
+       "Động cơ/hộp số",
+       [
+        [
+         "Kiểu động cơ",
+         "Xăng K12N"
+        ],
+        [
+         "Dung tích",
+         "1,2 lít"
+        ],
+        [
+         "Công suất",
+         "59,4 kW tại 6.000 vòng/phút"
+        ],
+        [
+         "Mô-men xoắn",
+         "104,4 Nm tại 3.000 vòng/phút"
+        ]
+       ]
+      ],
+      [
+       "Kích thước/trọng lượng",
+       [
+        [
+         "Kích thước dài x rộng x cao (mm)",
+         "3.675 x 1.475 x 1.825"
+        ],
+        [
+         "Chiều dài cơ sở (mm)",
+         "2.350"
+        ],
+        [
+         "Số cửa",
+         "5 (2 cửa bên dạng trượt)"
+        ],
+        [
+         "Tải trọng tối đa (gồm người lái và hành khách)",
+         "595 kg"
+        ],
+        [
+         "Khối lượng toàn tải",
+         "1.540 kg"
+        ]
+       ]
+      ],
+      [
+       "An toàn",
+       [
+        [
+         "Túi khí",
+         "Đôi phía trước"
+        ],
+        [
+         "Phanh",
+         "ABS, EBD"
+        ]
+       ]
+      ]
+     ]
+    }
+   ]
   }
  }
 }
