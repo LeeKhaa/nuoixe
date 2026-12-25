@@ -49,7 +49,7 @@ Bảng dưới do bài tự tính, giả định đi 26 ngày mỗi tháng:
 
 Người đi gần dễ gặp chuyện ngược lại: gai còn dày nhưng cao su đã già. Vì vậy phải xét thêm tuổi lốp.
 
-Tuổi lốp thì chính các trang của IRC Việt Nam cũng ghi khác nhau: có bài khuyên thay khi quá 3 năm, có bài ghi 3 đến 5 năm. Zing (tháng 3/2021) ghi lốp thường được khuyên dùng trong vòng 5 năm, kể cả khi chưa lắp lên xe. Điểm chung rõ nhất nằm ở mốc cuối: **đủ 10 năm thì nên thay, dù nhìn còn tốt**.
+Tuổi lốp thì chính các trang của IRC Việt Nam cũng ghi khác nhau: có bài khuyên thay khi quá 3 năm, có bài ghi 3 đến 5 năm. Zing (tháng 3/2021) ghi lốp thường được khuyên dùng trong vòng 5 năm, kể cả khi chưa lắp lên xe. IRC và Michelin Việt Nam gặp nhau ở mốc cuối: **đủ 10 năm thì nên thay, dù nhìn còn tốt**.
 
 Gộp lại, bạn có thể dùng cách này: từ năm thứ 3 trở đi, mỗi lần thay nhớt thì soi lốp một lần. Từ năm thứ 5, nhờ thợ xem kỹ trước mỗi chuyến đi xa.
 
