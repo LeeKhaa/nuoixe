@@ -62,9 +62,9 @@ function specFacts(slug) {
   // Nhiều hơn 3 giá trị thì ghi 3 cái đầu + "…" (chi tiết ở bảng dưới)
   const list = (v) => (v.length > 3 ? [...v.slice(0, 3), '…'] : v).join(' / ') || null;
   const j = (k) => list(uniq(ts.distinct(slug, k)));
-  // "113/6.300" (mã lực / vòng tua) → số đầu; nhiều bản thì ghi thấp nhất–cao nhất
+  // "113/6.300" (mã lực / vòng tua), "408 hp (300 kW)" → số đầu; nhiều bản thì ghi thấp nhất–cao nhất
   const peak = (k, unit) => {
-    const n = ts.distinct(slug, k).map((x) => Number(x.split('/')[0].trim().replace(/\./g, '').replace(',', '.'))).filter((x) => x > 0);
+    const n = ts.distinct(slug, k).map((x) => Number((String(x).match(/^\s*([\d.,]+)/)?.[1] || '').replace(/\./g, '').replace(',', '.'))).filter((x) => x > 0);
     if (!n.length) return null;
     const lo = Math.min(...n), hi = Math.max(...n), f = (x) => x.toLocaleString('vi-VN');
     return `${lo === hi ? f(lo) : `${f(lo)}–${f(hi)}`} ${unit}`;
@@ -80,7 +80,7 @@ function specFacts(slug) {
     { label: 'Nhiên liệu', value: j('Loại năng lượng') || (ts.pick(slug, 'Loại pin') ? 'Điện' : null) },
     { label: 'Tầm hoạt động', value: j('Tầm hoạt động') ? `${j('Tầm hoạt động')} km` : null },
     { label: 'Số chỗ', value: j('Số chỗ') },
-    { label: 'Dài x rộng x cao', value: ts.pick(slug, 'Kích thước dài x rộng x cao') ? `${ts.pick(slug, 'Kích thước dài x rộng x cao')} mm` : null },
+    { label: 'Dài x rộng x cao', value: ts.pick(slug, 'Kích thước dài x rộng') ? `${ts.pick(slug, 'Kích thước dài x rộng')} mm` : null },
   ].filter((f) => f.value);
 }
 // Khối thông số kỹ thuật trang xe (null: nguồn chưa có mẫu này)
@@ -94,7 +94,7 @@ export function specView(slug) {
     origin: m.origin,
     url: m.url,
     date: formatDate(m.accessed),
-    sourceName: ts.source().name,
+    sourceName: m.source?.name || ts.source().name,
     versions: t.versions,
     facts: specFacts(slug),
     groups: t.groups.map((g) => ({ name: g.name, open: OPEN.includes(g.name), rows: g.rows.map((r) => ({ label: r.label, cells: r.values.map(cell) })) })),

@@ -224,3 +224,42 @@ test('/admin sửa giá ô tô: link mới thành nguồn mới, link cũ ghi l�
   assert.match(mergeOto(raw, { slug: 'kia-k3', url: 'http://x', kind: 'dai-ly', versions: [] }, '2027-01-05').errors[0], /https/);
   assert.match(mergeOto(raw, { slug: 'kia-k3', url: 'https://x.vn', kind: 'dai-ly', versions: [{ name: 'A', price: 'abc' }] }, '2027-01-05').errors[0], /giá/);
 });
+
+// ---------- Thông số từ trang hãng / chép tay (mẫu V-Car không có) ----------
+import { parseKia as kiaSpecs, parseMG as mgSpecs, match as matchSpecs, label as specLabel, value as specValue, PAGES as SPEC_PAGES } from '../scripts/thong-so-hang.js';
+import tay from '../data/o-to-thong-so-tay.json' with { type: 'json' };
+
+test('thông số trang Kia: mỗi bản một bảng, nhãn đổi về tên V-Car, ● / - thành có / không', () => {
+  const html = `<div class="product-spec-variant" data-spec-variant="92"><h3 class="product-spec-variant__title">Sportage 2.0G Premium</h3>
+    <div class="panel panel-default"><h4 class="panel-title"> <a href="#x"> Động cơ - hộp số </a></h4>
+    <table><tbody><tr><th>Loại động cơ / Engine type</th><td>Smartstream 2.0G</td></tr><tr><th>Mômen xoắn cực đại (Nm/ rpm) / Max. torque</th><td>192 / 4500</td></tr>
+    <tr><th>Hộp số / Transmission</th><td>Tự động 6 cấp / 6AT</td></tr><tr><th>Cửa sổ trời</th><td>●</td></tr><tr><th>Sạc không dây</th><td>-</td></tr></tbody></table></div></div>`;
+  const v = kiaSpecs(html, 'Sportage');
+  assert.deepEqual(v, [{ name: '2.0G Premium', groups: [['Động cơ/hộp số', [['Kiểu động cơ', 'Smartstream 2.0G'], ['Mô-men xoắn (Nm/ rpm)', '192 / 4500'], ['Hộp số', 'Tự động 6 cấp'], ['Cửa sổ trời', true], ['Sạc không dây', false]]]] }]);
+  assert.deepEqual(matchSpecs([...v, { name: 'Khác', groups: [] }], [{ name: '2.0G premium' }]).map((x) => x.name), ['2.0G Premium']);
+  assert.deepEqual(matchSpecs(v, [{ name: 'Luxury' }, { name: 'GT' }]), []); // không gán bảng bản khác
+  assert.equal(specValue('Normal / Eco / Sport'), 'Normal / Eco / Sport');
+  assert.equal(specLabel('Công suất cực đại (hp/ rpm) / Max. power'), 'Công suất (hp/ rpm)');
+});
+
+test('thông số trang MG: thông số chung + bảng từng bản; "Công suất/Trọng lượng" không lẫn vào công suất', () => {
+  const html = `<div class="block-car__info"><div><span>Động cơ:</span><strong>DOHC 1,5L</strong></div><div><span>Công suất cực đại:</span><strong>112Hp</strong></div></div></div></div>
+    <span class="tt-product__car">MG ZS STD</span><table><tr><td><span>Hộp số</span></td><td class="text-center">:</td><td><span>CVT</span></td></tr>
+    <tr><td><span>Công suất/Trọng lượng</span></td><td>:</td><td><span>0,086 Hp/Kg</span></td></tr><tr><td><span>Kích thước tổng thể</span></td><td>:</td><td><span>4.323mm x 1.809mm x 1.653mm</span></td></tr></table>`;
+  const [v] = mgSpecs(html, 'ZS');
+  assert.equal(v.name, 'STD');
+  const rows = Object.fromEntries(v.groups.flatMap((g) => g[1]));
+  assert.equal(rows['Công suất'], '112Hp');
+  assert.equal(rows['Kiểu động cơ'], 'DOHC 1,5L');
+  assert.equal(rows['Tỉ lệ công suất/trọng lượng'], '0,086 Hp/Kg');
+  assert.equal(rows['Kích thước dài x rộng x cao (mm)'], '4.323 x 1.809 x 1.653');
+});
+
+test('thông số chép tay: hợp lệ, đúng mẫu đang bán, có nguồn https + ngày tra', () => {
+  assert.deepEqual(ts.validate({ updated: '2026-12-25', source: { url: 'https://x.vn' }, models: tay.models }), []);
+  for (const [slug, m] of Object.entries(tay.models)) {
+    assert.ok(oto.bySlug(slug), slug);
+    assert.ok(m.source?.name, slug);
+  }
+  for (const slug of Object.keys(SPEC_PAGES)) assert.ok(oto.bySlug(slug), slug);
+});

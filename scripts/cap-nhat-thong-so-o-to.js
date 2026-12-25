@@ -7,9 +7,12 @@
 // tệp này chỉ có thông số.
 import fs from 'node:fs';
 import { get } from './cap-nhat-xe.js';
+import { PAGES, match } from './thong-so-hang.js';
 
 const FILE = new URL('../data/o-to-thong-so.json', import.meta.url);
 const CARS = new URL('../data/o-to.json', import.meta.url);
+// Thông số chép tay từ trang hãng / đại lý (trang không có bảng đọc tự động được). Chỉ dùng khi V-Car và trang hãng không có.
+const TAY = new URL('../data/o-to-thong-so-tay.json', import.meta.url);
 export const SITE = 'https://vnexpress.net';
 const VCAR = '/oto-xe-may/v-car';
 
@@ -183,11 +186,27 @@ async function main() {
   const today = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10);
   const old = fs.existsSync(FILE) ? JSON.parse(fs.readFileSync(FILE, 'utf8')) : { models: {} };
   const { models, errors, missing } = await crawl();
+  // V-Car không có: trang hãng, rồi bản chép tay
+  const cars = JSON.parse(fs.readFileSync(CARS, 'utf8')).models;
+  for (const [slug, pg] of Object.entries(PAGES)) {
+    if (models[slug]) continue;
+    const car = cars.find((m) => m.slug === slug);
+    if (!car) continue;
+    try {
+      const versions = match(pg.parse(await get(pg.url), car.name), car.versions);
+      if (!versions.length) throw new Error('trang hãng không có bảng thông số của bản đang bán');
+      models[slug] = { url: pg.url, title: `${car.brand} ${car.name}`, type: null, origin: null, source: { name: pg.name }, versions };
+    } catch (e) { errors.push(`${slug} (${pg.name}): ${e.message}`); }
+  }
+  const tay = fs.existsSync(TAY) ? JSON.parse(fs.readFileSync(TAY, 'utf8')).models : {};
+  for (const [slug, m] of Object.entries(tay)) if (!models[slug] && cars.some((c) => c.slug === slug)) models[slug] = { ...m, tay: true };
+  for (const slug of Object.keys(models)) { const i = missing.indexOf(slug); if (i >= 0) missing.splice(i, 1); }
   const merged = {};
   for (const [slug, m] of Object.entries(models)) {
     const prev = old.models[slug];
-    const same = prev && JSON.stringify({ ...prev, accessed: 0 }) === JSON.stringify({ ...m, accessed: 0 });
-    merged[slug] = { ...m, accessed: same ? prev.accessed : today };
+    const same = prev && JSON.stringify({ ...prev, accessed: 0 }) === JSON.stringify({ ...m, tay: undefined, accessed: 0 });
+    const { tay: isTay, ...rest } = m;
+    merged[slug] = isTay ? rest : { ...rest, accessed: same ? prev.accessed : today }; // bản chép tay giữ ngày tra đã ghi
   }
   // Lần này đọc lỗi mà lần trước có: giữ số cũ
   for (const [slug, m] of Object.entries(old.models)) if (!merged[slug] && missing.includes(slug)) merged[slug] = m;

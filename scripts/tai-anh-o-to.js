@@ -145,6 +145,12 @@ export const STILL = {
   'ford-transit': { name: 'Ford Thủ Đô (đại lý)', url: 'https://fordthudo.com/', img: 'https://fordthudo.com/wp-content/uploads/2025/08/ford-transit-frozen-white.jpg' },
   'volvo-ec40': { name: 'Volvo Car Hà Nội (đại lý)', url: 'https://volvocarhanoi.vn/volvo-ec40-ultra/', img: 'https://volvocarhanoi.vn/wp-content/uploads/2026/08/volvo-ec40-1024x576.jpg' },
   'mercedes-benz-amg-gt': { name: 'Mercedes-Benz Phú Mỹ Hưng (đại lý)', url: 'https://mercedesphumyhung.com.vn/bang-gia/', img: 'https://mercedesphumyhung.com.vn/wp-content/uploads/2024/07/Mercedes-AMG-GT-63-4MATIC.jpg' },
+  'mercedes-benz-maybach-eqs-suv': { name: 'Mercedes-Benz Vietnam Star (đại lý)', url: 'https://mercedes-vietnamstar.com.vn/o-to/maybach-eqs680/', img: 'https://mercedes-vietnamstar.com.vn/wp-content/uploads/2026/06/ngoai-that-maybach-eqs680-23-768x474.jpg' },
+  'mercedes-benz-maybach-gls': { name: 'Mercedes-Benz Vietnam Star (đại lý)', url: 'https://mercedes-vietnamstar.com.vn/o-to/maybach-gls-480-facelift-2026/', img: 'https://mercedes-vietnamstar.com.vn/wp-content/uploads/2026/04/maybach-gls480-facelift-mau-trang-1.jpg' },
+  'mercedes-benz-maybach-s-class': { name: 'Mercedes-Benz Vietnam Star (đại lý)', url: 'https://mercedes-vietnamstar.com.vn/o-to/mercedes-maybach-s-450-4matic/', img: 'https://mercedes-vietnamstar.com.vn/wp-content/uploads/2023/02/Mercedes-Maybach-S-450-4MATIC-mau-Xanh-Emerald-02.jpg' },
+  'mercedes-benz-sl': { name: 'Mercedes-Benz Vietnam Star (đại lý)', url: 'https://mercedes-vietnamstar.com.vn/o-to/mercedes-maybach-sl680-2026/', img: 'https://mercedes-vietnamstar.com.vn/wp-content/uploads/2025/09/Maybach-SL680-17-768x512.jpg' },
+  'porsche-cayenne-e-hybrid': { name: 'Porsche Việt Nam', url: 'https://porsche-vietnam.vn/model/cayenne/', img: 'https://porsche-vietnam.vn/wp-content/uploads/2023/04/e3-2nd-cayenne-modelimage-sideshot.png' },
+  'bmw-4-series-gran-coupe': { name: 'BMW Việt Nam', url: 'https://www.bmw.vn/vi/models/bmw-4-series-gran-coupe/', img: 'https://images.netdirector.co.uk/gforces-auto/image/upload/q_auto,c_fill,f_auto,fl_lossy,w_1024,h_465/auto-titan/e49334caf7bbfeea553778d77e6e2df6/copy_of_di21_000024317.jpg' },
 };
 export const ogImage = (html) => ent(String(html).match(/<meta property="og:image"[^>]*content="([^"]+)"/)?.[1] || '') || null;
 

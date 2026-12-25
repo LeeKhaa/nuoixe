@@ -1,0 +1,205 @@
+{
+ "ghi_chu": "Thông số chép tay đúng theo bảng trên trang nguồn (V-Car và trang hãng không có bảng đọc tự động). Chỉ đổi cách ghi (gộp dài x rộng x cao, ghi hp trước kW), không đổi số. Dòng nguồn ghi sai đơn vị thì bỏ.",
+ "models": {
+  "volvo-ec40": {
+   "url": "https://volvocarhanoi.vn/volvo-ec40-ultra/",
+   "title": "Volvo EC40",
+   "type": null,
+   "origin": null,
+   "source": {
+    "name": "Volvo Car Hà Nội (đại lý), theo công bố của Volvo Việt Nam"
+   },
+   "accessed": "2026-12-25",
+   "versions": [
+    {
+     "name": "Twin Motor thuần điện",
+     "groups": [
+      [
+       "Động cơ/hộp số",
+       [
+        [
+         "Hệ truyền động",
+         "Twin Motor"
+        ],
+        [
+         "Loại năng lượng",
+         "Điện"
+        ],
+        [
+         "Hệ dẫn động",
+         "AWD"
+        ],
+        [
+         "Hộp số",
+         "Tự động"
+        ],
+        [
+         "Công suất",
+         "408 hp (300 kW)"
+        ],
+        [
+         "Mô-men xoắn",
+         "670 Nm"
+        ],
+        [
+         "Tăng tốc 0–100 km/h",
+         "4,7 giây"
+        ],
+        [
+         "Tốc độ tối đa",
+         "180 km/h"
+        ]
+       ]
+      ],
+      [
+       "Pin và sạc",
+       [
+        [
+         "Tầm hoạt động (km)",
+         "Lên đến 510"
+        ],
+        [
+         "Dung lượng pin (danh nghĩa)",
+         "82,0 kWh"
+        ],
+        [
+         "Tiêu thụ điện kết hợp (NEDC)",
+         "15,1 kWh/100 km"
+        ],
+        [
+         "Sạc 10–80% (DC 200 kW)",
+         "28 phút"
+        ],
+        [
+         "Sạc 0–100% (3 pha 16A)",
+         "8 giờ"
+        ]
+       ]
+      ],
+      [
+       "Kích thước/trọng lượng",
+       [
+        [
+         "Kích thước dài x rộng (không gương) x cao (mm)",
+         "4.440 x 1.873 x 1.591"
+        ],
+        [
+         "Chiều dài cơ sở (mm)",
+         "2.702"
+        ],
+        [
+         "Khối lượng không tải",
+         "2.185 kg"
+        ],
+        [
+         "Số chỗ",
+         "5"
+        ],
+        [
+         "Bán kính quay vòng tối thiểu",
+         "11 m"
+        ],
+        [
+         "Khoang hành lý sau",
+         "404 lít"
+        ],
+        [
+         "Khoang chứa đồ phía trước",
+         "31 lít"
+        ]
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  "mercedes-benz-sl": {
+   "url": "https://mercedes-vietnamstar.com.vn/o-to/mercedes-maybach-sl680-2026/",
+   "title": "Mercedes-Maybach SL 680",
+   "type": null,
+   "origin": null,
+   "source": {
+    "name": "Mercedes-Benz Vietnam Star (đại lý)"
+   },
+   "accessed": "2026-12-25",
+   "versions": [
+    {
+     "name": "Maybach SL 680",
+     "groups": [
+      [
+       "Động cơ/hộp số",
+       [
+        [
+         "Kiểu động cơ",
+         "V8, dung tích 4.0L (M177)"
+        ],
+        [
+         "Công suất",
+         "585 hp (430 kW) tại 5500-6500 vòng/phút"
+        ],
+        [
+         "Mô-men xoắn",
+         "800 Nm tại 2500-5000 vòng/phút"
+        ],
+        [
+         "Hộp số",
+         "Tự động 9 cấp SPEEDSHIFT MCT 9G"
+        ],
+        [
+         "Hệ dẫn động",
+         "4 bánh toàn thời gian 4MATIC"
+        ],
+        [
+         "Tăng tốc (0-100 km/h)",
+         "4,1 giây"
+        ],
+        [
+         "Vận tốc tối đa",
+         "260 km/h"
+        ]
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  "bmw-4-series-gran-coupe": {
+   "url": "https://www.bmw.vn/vi/models/bmw-4-series-gran-coupe/",
+   "title": "BMW 4 Series Gran Coupé",
+   "type": null,
+   "origin": null,
+   "source": {
+    "name": "BMW Việt Nam"
+   },
+   "accessed": "2026-12-25",
+   "versions": [
+    {
+     "name": "4 Series Gran Coupé",
+     "groups": [
+      [
+       "Động cơ/hộp số",
+       [
+        [
+         "Công suất",
+         "258 hp (190 kW) tại 5000-6500 vòng/phút"
+        ],
+        [
+         "Tăng tốc 0-100 km/h",
+         "6.1 giây"
+        ],
+        [
+         "Tiêu thụ nhiên liệu kết hợp",
+         "6.6 l/100km"
+        ],
+        [
+         "Khí thải CO2 kết hợp",
+         "151 g/km"
+        ]
+       ]
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}
