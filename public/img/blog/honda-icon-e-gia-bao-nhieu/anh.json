@@ -1,0 +1,75 @@
+{
+  "hash": "30833ef36690",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "url:https://cdn.honda.com.vn/news-motorbike/March2025/NyJr7wApFhnevXaEJBCJ0gSQzJQUzynTZrZHDxBA.jpeg",
+      "nguon": "url",
+      "moTa": "",
+      "credit": "Ảnh: Honda Việt Nam",
+      "artist": "Honda Việt Nam",
+      "license": "Ảnh báo chí của hãng",
+      "source": "https://www.honda.com.vn/xe-may/tin-tuc/honda-viet-nam-chao-mung-xuat-xuong-chiec-xe-gan-may-dien-icon-e-dau-tien-cong-nghe-xanh-dong-hanh-cung-tuong-lai-ben-vung"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "commons:File:Honda dealer, Au Co, West Lake (6923130608).jpg",
+      "nguon": "commons",
+      "commons": "File:Honda dealer, Au Co, West Lake (6923130608).jpg",
+      "moTa": "&lt;a href=\"https://en.wikipedia.org/wiki/Tây_Hồ_District\" rel=\"nofollow\"&gt;Tây Hồ&lt;/a&gt; is an urban district (quận) located on the north side of central &lt;a href=\"https://en.wikipedia.org/wiki/Hanoi\" rel=\"nofollow\"&gt;Hanoi&lt;/a&gt;, the capital city of Vietnam. The name of the district mea",
+      "credit": "Ảnh: David McKelvey from Brisbane, Australia · CC BY 2.0 · Wikimedia Commons",
+      "artist": "David McKelvey from Brisbane, Australia",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Honda_dealer,_Au_Co,_West_Lake_(6923130608).jpg"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:6491783",
+      "nguon": "pexels",
+      "moTa": "Vibrant Hanoi street with scooters and pedestrians, capturing daily urban life.",
+      "credit": "Ảnh: Tuvictor . · Pexels",
+      "artist": "Tuvictor .",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/people-riding-motorcycles-on-the-road-6491783/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:34022739",
+      "nguon": "pexels",
+      "moTa": "Three young adults in Vietnam with motorbikes, in traditional attire and backpacks, in a city setting.",
+      "credit": "Ảnh: KYMCO Việt Nam · Pexels",
+      "artist": "KYMCO Việt Nam",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/vietnamese-students-on-scooters-in-urban-setting-34022739/"
+    }
+  ]
+}

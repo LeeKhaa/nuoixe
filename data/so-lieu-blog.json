@@ -4325,6 +4325,266 @@
           "quote": "Mũ bảo hiểm Fullface 2 kính Royal M266 trơn: 530.000 đ"
         }
       ]
+    },
+    {
+      "key": "icon-cao-cap",
+      "value": 20520000,
+      "unit": "đ",
+      "note": "Honda ICON e: bản Cao cấp, chưa pin (VAT 8%), Honda Việt Nam, từ 01/04/2026",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://www.honda.com.vn/xe-may/su-kien/honda-viet-nam-cong-bo-dieu-chinh-chinh-sach-ban-hang-danh-cho-mau-xe-gan-may-dien-honda-icon-e-tu-ngay-01042026",
+          "quote": "20.520.000 VNĐ"
+        }
+      ]
+    },
+    {
+      "key": "icon-dac-biet",
+      "value": 20716363,
+      "unit": "đ",
+      "note": "Honda ICON e: bản Đặc biệt, chưa pin (VAT 8%), Honda Việt Nam, từ 01/04/2026",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://www.honda.com.vn/xe-may/su-kien/honda-viet-nam-cong-bo-dieu-chinh-chinh-sach-ban-hang-danh-cho-mau-xe-gan-may-dien-honda-icon-e-tu-ngay-01042026",
+          "quote": "20.716.363 VNĐ"
+        }
+      ]
+    },
+    {
+      "key": "icon-the-thao",
+      "value": 20912727,
+      "unit": "đ",
+      "note": "Honda ICON e: bản Thể thao, chưa pin (VAT 8%), Honda Việt Nam, từ 01/04/2026",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://www.honda.com.vn/xe-may/su-kien/honda-viet-nam-cong-bo-dieu-chinh-chinh-sach-ban-hang-danh-cho-mau-xe-gan-may-dien-honda-icon-e-tu-ngay-01042026",
+          "quote": "20.912.727 VNĐ"
+        }
+      ]
+    },
+    {
+      "key": "icon-pin",
+      "value": 8836363,
+      "unit": "đ",
+      "note": "Pin ICON e: bán kèm xe (VAT 8%), Honda Việt Nam, từ 01/04/2026",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://www.honda.com.vn/xe-may/su-kien/honda-viet-nam-cong-bo-dieu-chinh-chinh-sach-ban-hang-danh-cho-mau-xe-gan-may-dien-honda-icon-e-tu-ngay-01042026",
+          "quote": "8.836.363 VNĐ"
+        }
+      ]
+    },
+    {
+      "key": "icon-pin-le",
+      "value": 12219120,
+      "unit": "đ",
+      "note": "Pin ICON e: bán dạng phụ tùng (VAT 8%), Honda Việt Nam, từ 01/04/2026",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://www.honda.com.vn/xe-may/su-kien/honda-viet-nam-cong-bo-dieu-chinh-chinh-sach-ban-hang-danh-cho-mau-xe-gan-may-dien-honda-icon-e-tu-ngay-01042026",
+          "quote": "12.219.120 VNĐ"
+        }
+      ]
+    },
+    {
+      "key": "icon-thue",
+      "value": 245455,
+      "unit": "đ",
+      "note": "Thuê pin ICON e: 1 tháng (VAT 8%), Honda Việt Nam, từ 01/04/2026",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://www.honda.com.vn/xe-may/su-kien/honda-viet-nam-cong-bo-dieu-chinh-chinh-sach-ban-hang-danh-cho-mau-xe-gan-may-dien-honda-icon-e-tu-ngay-01042026",
+          "quote": "245.455 VNĐ"
+        }
+      ]
+    },
+    {
+      "key": "icon-thue-6",
+      "value": 1472730,
+      "unit": "đ",
+      "note": "Thuê pin ICON e: 6 tháng, tặng 1 tháng (VAT 8%), Honda Việt Nam, từ 01/04/2026",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://www.honda.com.vn/xe-may/su-kien/honda-viet-nam-cong-bo-dieu-chinh-chinh-sach-ban-hang-danh-cho-mau-xe-gan-may-dien-honda-icon-e-tu-ngay-01042026",
+          "quote": "1.472.730 VNĐ + 1 tháng miễn phí"
+        }
+      ]
+    },
+    {
+      "key": "icon-coc",
+      "value": 2000000,
+      "unit": "đ",
+      "note": "Tiền cọc thuê pin ICON e:, Honda Việt Nam, từ 01/04/2026",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://www.honda.com.vn/xe-may/su-kien/honda-viet-nam-cong-bo-dieu-chinh-chinh-sach-ban-hang-danh-cho-mau-xe-gan-may-dien-honda-icon-e-tu-ngay-01042026",
+          "quote": "Đặt cọc: 2.000.000 VNĐ"
+        }
+      ]
+    },
+    {
+      "key": "icon-10-cao-cap",
+      "value": 20900000,
+      "unit": "đ",
+      "note": "Honda ICON e: bản Cao cấp, chưa pin (VAT 10%), Honda Việt Nam, từ 01/04/2026",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://www.honda.com.vn/xe-may/su-kien/honda-viet-nam-cong-bo-dieu-chinh-chinh-sach-ban-hang-danh-cho-mau-xe-gan-may-dien-honda-icon-e-tu-ngay-01042026",
+          "quote": "20.900.000 VNĐ"
+        }
+      ]
+    },
+    {
+      "key": "icon-10-pin",
+      "value": 9000000,
+      "unit": "đ",
+      "note": "Pin ICON e: bán kèm xe (VAT 10%), Honda Việt Nam, từ 01/04/2026",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://www.honda.com.vn/xe-may/su-kien/honda-viet-nam-cong-bo-dieu-chinh-chinh-sach-ban-hang-danh-cho-mau-xe-gan-may-dien-honda-icon-e-tu-ngay-01042026",
+          "quote": "9.000.000 VNĐ"
+        }
+      ]
+    },
+    {
+      "key": "icon-dai-ly",
+      "value": 18520000,
+      "unit": "đ",
+      "note": "Giá đại lý ICON e: bản Cao cấp, chưa pin, 24h 03/12/2026",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://www.24h.com.vn/xe-may-xe-dap/bang-gia-xe-may-dien-honda-icon-e-thang-12-2026-chi-con-tu-185-trieu-dong-c748a1815506.html",
+          "quote": "Honda ICON e: Cao cấp | 20,520,000 | 18,520,000"
+        }
+      ]
+    },
+    {
+      "key": "icon-vt",
+      "value": 48,
+      "unit": "km/h",
+      "note": "Tốc độ tối đa Honda ICON e:, 24h 03/12/2026",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://www.24h.com.vn/xe-may-xe-dap/bang-gia-xe-may-dien-honda-icon-e-thang-12-2026-chi-con-tu-185-trieu-dong-c748a1815506.html",
+          "quote": "Tốc độ tối đa là 48 km/h"
+        }
+      ]
+    },
+    {
+      "key": "icon-km",
+      "value": 71,
+      "unit": "km",
+      "note": "Quãng đường một lần sạc của Honda ICON e: (thử nghiệm nội bộ), 24h 03/12/2026",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://www.24h.com.vn/xe-may-xe-dap/bang-gia-xe-may-dien-honda-icon-e-thang-12-2026-chi-con-tu-185-trieu-dong-c748a1815506.html",
+          "quote": "xe đi được khoảng 71 km mỗi lần sạc đầy trong điều kiện thử nghiệm nội bộ"
+        }
+      ]
+    },
+    {
+      "key": "icon-wh",
+      "value": 36,
+      "unit": "Wh/km",
+      "note": "Mức tiêu hao điện của Honda ICON e:, 24h 03/12/2026",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://www.24h.com.vn/xe-may-xe-dap/bang-gia-xe-may-dien-honda-icon-e-thang-12-2026-chi-con-tu-185-trieu-dong-c748a1815506.html",
+          "quote": "với mức tiêu hao năng lượng 36 Wh/km."
+        }
+      ]
+    },
+    {
+      "key": "icon-lb-kv1",
+      "value": 22391000,
+      "unit": "đ",
+      "note": "Giá lăn bánh ước tính ICON e: Cao cấp chưa pin, Hà Nội và TP.HCM, Thể Thao 247 02/12/2026",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://thethao247.vn/63-bang-gia-xe-may-dien-honda-gia-lan-banh-c191-d442639.html",
+          "quote": "22.391.000 đồng"
+        }
+      ]
+    },
+    {
+      "key": "icon-lb-kv2",
+      "value": 21096000,
+      "unit": "đ",
+      "note": "Giá lăn bánh ước tính ICON e: Cao cấp chưa pin, tỉnh thành khác, Thể Thao 247 02/12/2026",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://thethao247.vn/63-bang-gia-xe-may-dien-honda-gia-lan-banh-c191-d442639.html",
+          "quote": "21.096.000 đồng"
+        }
+      ]
+    },
+    {
+      "key": "icon-cu",
+      "value": 26.8,
+      "unit": "triệu đồng",
+      "note": "Giá niêm yết cũ của ICON e: chưa pin, Tuổi Trẻ 27/02/2026",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://tuoitre.vn/xe-may-dien-honda-icon-e-giam-gia-ca-chuc-trieu-gia-thuc-te-re-hon-ca-wave-alpha-20260227120421566.htm",
+          "quote": "Honda ICON e: hiện có giá niêm yết hơn 26,8 triệu đồng, chưa bao gồm pin."
+        }
+      ]
+    },
+    {
+      "key": "icon-thue-cu",
+      "value": 350000,
+      "unit": "đ",
+      "note": "Phí thuê pin ICON e: cũ mỗi tháng, Tuổi Trẻ 27/02/2026",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://tuoitre.vn/xe-may-dien-honda-icon-e-giam-gia-ca-chuc-trieu-gia-thuc-te-re-hon-ca-wave-alpha-20260227120421566.htm",
+          "quote": "thuê pin với chi phí 350.000 đồng/tháng"
+        }
+      ]
+    },
+    {
+      "key": "icon-cop",
+      "value": 26,
+      "unit": "lít",
+      "note": "Dung tích cốp Honda ICON e:, Tuổi Trẻ 27/02/2026",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://tuoitre.vn/xe-may-dien-honda-icon-e-giam-gia-ca-chuc-trieu-gia-thuc-te-re-hon-ca-wave-alpha-20260227120421566.htm",
+          "quote": "cốp dung tích 26 lít"
+        }
+      ]
+    },
+    {
+      "key": "icon-yen",
+      "value": 742,
+      "unit": "mm",
+      "note": "Chiều cao yên Honda ICON e:, Tuổi Trẻ 27/02/2026",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://tuoitre.vn/xe-may-dien-honda-icon-e-giam-gia-ca-chuc-trieu-gia-thuc-te-re-hon-ca-wave-alpha-20260227120421566.htm",
+          "quote": "chiều cao yên 742mm"
+        }
+      ]
     }
   ]
 }
