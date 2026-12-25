@@ -131,15 +131,20 @@ export const BRANDS = {
   mg: { name: 'MG Việt Nam', pages: Object.entries(MG).map(([p, slug]) => [`https://mgmotor.vn/san-pham/${p}/`, slug]), parse: parseMG },
 };
 
-// VnExpress V-Car: ảnh đại diện (og:image) trang phiên bản
-// Mẫu chưa có thông số V-Car nhưng có trang dòng xe cùng đời (không dùng khi trang dòng xe là đời/kiểu thân khác,
-// vd. Mazda CX-5 đời cũ, BMW 4 Series Gran Coupé)
-export const VCAR_DONG = {
-  'vinfast-vf-5': 'vinfast-vf-5-218', 'vinfast-vf-6': 'vinfast-vf-6-248', 'vinfast-vf-8': 'vinfast-vf-8-208',
-  'peugeot-3008': 'peugeot-3008-128', 'peugeot-5008': 'peugeot-5008-129', 'porsche-911': 'porsche-911-132',
-};
-// Mẫu không có trên V-Car: 1 ảnh tĩnh lấy từ trang hãng / đại lý (link ảnh chép từ trang đó, đúng đời xe đang bán)
+// Ảnh chỉ định từng mẫu, ưu tiên hơn ảnh đại diện V-Car: mẫu không có trên V-Car, hoặc trang V-Car chung cho nhiều mẫu
+// nên ảnh đại diện là đời/kiểu thân khác (Peugeot 3008 đời cũ, Grand i10 sedan, Mazda3 Sport…).
 export const STILL = {
+  'peugeot-3008': { name: 'VnExpress V-Car', url: 'https://vnexpress.net/oto-xe-may/v-car/doi-xe/peugeot-3008-2021-128', img: 'https://i2-vnexpress.vnecdn.net/2021/12/17/z2935974195886c01b95cde93a806836084101636958432jpg-1639712718.jpg?w=700&h=420&q=100&dpr=1&fit=crop&s=BgDHIhg8mM9rNpdlbPTCfQ' },
+  'peugeot-5008': { name: 'VnExpress V-Car', url: 'https://vnexpress.net/oto-xe-may/v-car/doi-xe/peugeot-5008-2021-129', img: 'https://i2-vnexpress.vnecdn.net/2021/11/12/13Ngoaicanhjpg-1636704277.jpg?w=700&h=420&q=100&dpr=1&fit=crop&s=_PlnNIVj3I1m-caG1xZlBw' },
+  'hyundai-grand-i10-sedan': { name: 'VnExpress V-Car', url: 'https://vnexpress.net/oto-xe-may/v-car/dong-xe/hyundai-i10-46', img: 'https://i1-vnexpress.vnecdn.net/2024/06/14/New-Grand-i10-Sedan-1.jpg?w=2400&h=0&q=100&dpr=1&fit=crop&s=HfNlMAWbuJ036he-C79SYg&t=image' },
+  'mitsubishi-xpander-cross': { name: 'VnExpress', url: 'https://vnexpress.net/mitsubishi-xpander-cross-2025-nang-cap-de-giu-vi-the-4941794.html', img: 'https://i2-vnexpress.vnecdn.net/2025/09/21/Mitsubishi-Xpander-Cross-2025-VnE-1535-1758467339.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=7QU1KEdFWoUcGcS1hCgNpA' },
+  'mazda2-sport': { name: 'VnExpress', url: 'https://vnexpress.net/mazda2-ban-nang-cap-gia-tu-17-000-usd-4621205.html', img: 'https://vcdn1-vnexpress.vnecdn.net/2023/06/24/Mazda2-1-8230-1687592945.jpg?w=1020&h=0&q=100&dpr=2&fit=crop&s=boH772AFFs00Tf0elQx6oQ' },
+  'mazda3-sport': { name: 'VnExpress V-Car', url: 'https://vnexpress.net/oto-xe-may/v-car/dong-xe/mazda-mazda3-97', img: 'https://i1-vnexpress.vnecdn.net/2023/07/27/Mazda3-6-533-1568867469-2118-1-1780-1608-1690447997.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=jjN_ng4x_h_01sf9Yu5fFg&t=image' },
+  'porsche-718-boxster': { name: 'VnExpress', url: 'https://vnexpress.net/porsche-718-boxster-t-mui-tran-the-thao-gia-4-21-ty-dong-4514678.html', img: 'https://vcdn1-vnexpress.vnecdn.net/2022/09/22/IMG-9976-1663852527.jpg?w=1200&h=0&q=100&dpr=2&fit=crop&s=fqymcagwgP-B8ZbNBe5hmg', version: 'Boxster T' },
+  'porsche-taycan': { name: 'VnExpress V-Car', url: 'https://vnexpress.net/oto-xe-may/v-car/dong-xe/porsche-taycan-133', img: 'https://vcdn1-vnexpress.vnecdn.net/2021/05/22/2021-porsche-taycan-1621695194-7876-7218-1621696104.jpg?w=280&h=168&q=100&dpr=2&fit=crop&s=-A6ba6Fi-l_tLW7BMlUyYw' },
+  'audi-q3': { name: 'VnExpress V-Car', url: 'https://vnexpress.net/oto-xe-may/v-car/dong-xe/audi-q3-6', img: 'https://i2-vnexpress.vnecdn.net/2026/06/23/AudiQ3SB20260jpg-1782186854.jpg?w=700&h=420&q=100&dpr=1&fit=crop&s=BEa_R6wH7eY0JbmfKe8X0Q', version: 'Sportback' },
+  'audi-q5': { name: 'VnExpress', url: 'https://vnexpress.net/audi-q3-q5-the-he-moi-ra-mat-khach-viet-gia-2-1-2-9-ty-dong-5087692.html', img: 'https://i2-vnexpress.vnecdn.net/2026/06/19/AudiQ52026VnE9547-1781883884-7927-1781884012.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=ZC3IW17R5NMe1wfM1M8cHg' },
+  'audi-q5-sportback': { name: 'VnExpress V-Car', url: 'https://vnexpress.net/oto-xe-may/v-car/dong-xe/audi-q5-7', img: 'https://i1-vnexpress.vnecdn.net/2026/06/23/Audi-Q5-2026-5-jpeg-1782197982.jpg?w=2400&h=0&q=100&dpr=1&fit=crop&s=LdacnpcWUICzNibkoLtuHQ&t=image' },
   'mazda-cx-5': { name: 'Mazda Việt Nam', url: 'https://mazdamotors.vn/price-board/', img: 'https://mazdamotors.vn/media/1imnklzu/cx-5-kfld-kv8tmh2-46v-kf2-ext-360-24-transparentpng-0001.png?width=900' },
   'hyundai-solati': { name: 'Hyundai TP.HCM (đại lý)', url: 'https://hyundaitphcm.com.vn/san-pham/xe-o-to-hyundai/', img: 'https://hyundaitphcm.com.vn/wp-content/uploads/2021/11/solati.jpg' },
   'ford-transit': { name: 'Ford Thủ Đô (đại lý)', url: 'https://fordthudo.com/', img: 'https://fordthudo.com/wp-content/uploads/2025/08/ford-transit-frozen-white.jpg' },
@@ -248,12 +253,11 @@ async function main() {
     }
   }
 
-  // Còn lại: ảnh đại diện VnExpress V-Car (trang phiên bản đã lấy thông số; mẫu chưa có thông số thì trang dòng xe)
+  // Còn lại: ảnh đại diện trang VnExpress V-Car đã lấy thông số (đúng đời xe đang bán)
   if (!only || only.includes('vcar')) {
     const specs = JSON.parse(fs.readFileSync(SPECS, 'utf8')).models;
-    for (const [slug, id] of Object.entries(VCAR_DONG)) if (!specs[slug]) specs[slug] = { url: `https://vnexpress.net/oto-xe-may/v-car/dong-xe/${id}` };
     for (const [slug, s] of Object.entries(specs)) {
-      if (done.has(slug) || (models[slug] && models[slug].src.name !== 'VnExpress V-Car')) continue;
+      if (done.has(slug) || STILL[slug] || !s.url.includes('/v-car/')) continue;
       try {
         const src = ogImage(await get(s.url));
         if (!src || /V-Car-share/i.test(src)) throw new Error('trang V-Car không có ảnh xe (trang đã gỡ hoặc chỉ có ảnh chung)');
@@ -265,15 +269,15 @@ async function main() {
       } catch (e) { errors.push(`${slug}: ${e.message}`); }
     }
   }
-  // Cuối cùng: ảnh tĩnh trang hãng / đại lý cho mẫu vẫn chưa có ảnh
+  // Cuối cùng: ảnh chỉ định
   if (!only || only.includes('tinh')) {
     for (const [slug, s] of Object.entries(STILL)) {
-      if (models[slug] && models[slug].src.url !== s.url) continue;
+      if (done.has(slug)) continue; // đã có ảnh xoay của hãng
       try {
         if (dry) { console.log(`${slug}: ảnh ${s.name}`); continue; }
         const c = await buildColor(sharp, slug, { name: 'Ảnh xe', hex: null, frames: [s.img] }, old.models[slug]);
         const same = JSON.stringify([c]) === JSON.stringify(old.models[slug]?.colors);
-        models[slug] = { src: { name: s.name, url: s.url, accessed: same ? old.models[slug].src.accessed : today }, colors: [c] };
+        models[slug] = { src: { name: s.name, url: s.url, accessed: same ? old.models[slug].src.accessed : today }, ...(s.version ? { version: s.version } : {}), colors: [c] };
       } catch (e) { errors.push(`${slug}: ${e.message}`); }
     }
   }

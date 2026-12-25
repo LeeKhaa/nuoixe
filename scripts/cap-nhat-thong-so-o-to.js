@@ -8,6 +8,7 @@
 import fs from 'node:fs';
 import { get } from './cap-nhat-xe.js';
 import { PAGES, match } from './thong-so-hang.js';
+import { tidyVersions } from './don-thong-so.js';
 
 const FILE = new URL('../data/o-to-thong-so.json', import.meta.url);
 const CARS = new URL('../data/o-to.json', import.meta.url);
@@ -43,6 +44,7 @@ const SEED = ['mercedes-maybach-eqs-suv-277', 'mercedes-s-class-106'];
 export const DOI = {
   'mazda-cx-5': 'mazda-cx-5-2024-475', 'vinfast-vf-5': 'vinfast-vf-5-2023-271',
   'vinfast-vf-6': 'vinfast-vf-6-2023-305', 'vinfast-vf-8': 'vinfast-vf-8-2024-356',
+  'hyundai-palisade': 'hyundai-palisade-2023-295', 'mercedes-benz-gls': 'mercedes-gls-2025-419',
 };
 export const norm = (s) => s.replace(/^mercedes-benz-/, 'mercedes-').replace(/^mg(\d)/, 'mg-mg$1').replace(/^mazda(\d)/, 'mazda-mazda$1')
   .replace(/^bmw-(\d)-series.*/, 'bmw-series-$1').replace(/^kia-new-/, 'kia-').replace(/-(hoan-toan-moi|moi|the-all-new|the-he-moi)$/, '');
@@ -99,7 +101,7 @@ export function parsePb(html) {
 // (Mazda2 / Mazda2 Sport, Grand i10 hatchback / sedan, CX-5 cũ / thế hệ mới…)
 const KEYS = ['cross-turismo', 'sportback', 'convertible', 'gran-coupe', 'e-hybrid', 'boxster', 'cayman', 'sedan', 'sport', 'cross', 'maybach'];
 const NEW_GEN = /-(moi|hoan-toan-moi|the-he-moi|the-all-new)$|^kia-new-/;
-const words = (s) => s.toLowerCase().replace(/(\d)l\b/g, '$1').replace(/[()]/g, ' ').split(/[\s/-]+/).filter(Boolean);
+const words = (s) => s.toLowerCase().replace(/(\d)l\b/g, '$1').replace(/\b4 matic\b/, '4matic').replace(/[()]/g, ' ').split(/[\s/-]+/).filter(Boolean);
 // Maybach nằm chung dòng xe với bản Mercedes thường (S-Class, GLS): bản tên có "Maybach" chỉ gán cho mẫu Maybach
 const keyOf = (slug) => (slug.includes('-maybach-') ? 'maybach' : KEYS.find((k) => slug.endsWith('-' + k)));
 const hasKey = (name, k) => ` ${words(name).join(' ')} `.includes(` ${k.replace('-', ' ')} `);
@@ -206,7 +208,7 @@ export async function crawl({ fetchPage = polite } = {}) {
       const page = parsePb(await fetchPage(`${VCAR}/phien-ban-xe/${pb}`));
       const versions = page.versions.filter((v) => sameVersion(v.name, m));
       if (!versions.length) throw new Error('không có bản trùng tên bản đang bán');
-      out[slug] = { url: `${SITE}${VCAR}/phien-ban-xe/${pb}`, title: page.title, type: page.type, origin: page.origin, versions };
+      out[slug] = { url: `${SITE}${VCAR}/phien-ban-xe/${pb}`, title: page.title.replace(/20\d\d/, d.match(/-(20\d\d)-\d+$/)[1]), type: page.type, origin: page.origin, versions };
     } catch (e) { errors.push(`${d}: ${e.message}`); }
   });
   return { models: out, errors, missing: cars.models.map((m) => m.slug).filter((s) => !out[s]) };
@@ -234,6 +236,7 @@ async function main() {
   for (const slug of Object.keys(models)) { const i = missing.indexOf(slug); if (i >= 0) missing.splice(i, 1); }
   const merged = {};
   for (const [slug, m] of Object.entries(models)) {
+    m.versions = tidyVersions(m.versions);
     const prev = old.models[slug];
     const same = prev && JSON.stringify({ ...prev, accessed: 0 }) === JSON.stringify({ ...m, tay: undefined, accessed: 0 });
     const { tay: isTay, ...rest } = m;
