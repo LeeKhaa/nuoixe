@@ -497,6 +497,22 @@
     }
    ]
   },
+  "ford-transit": {
+   "src": {
+    "name": "Ford Thủ Đô (đại lý)",
+    "url": "https://fordthudo.com/",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh xe",
+     "hex": null,
+     "img": "/img/o-to/ford-transit/anh-xe-e442e979.webp",
+     "w": 640,
+     "h": 320
+    }
+   ]
+  },
   "geely-coolray": {
    "src": {
     "name": "VnExpress V-Car",
@@ -1094,6 +1110,22 @@
      "img": "/img/o-to/hyundai-santa-fe/anh-minh-hoa-ff316387.webp",
      "w": 640,
      "h": 384
+    }
+   ]
+  },
+  "hyundai-solati": {
+   "src": {
+    "name": "Hyundai TP.HCM (đại lý)",
+    "url": "https://hyundaitphcm.com.vn/san-pham/xe-o-to-hyundai/",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh xe",
+     "hex": null,
+     "img": "/img/o-to/hyundai-solati/anh-xe-9c5aacc4.webp",
+     "w": 640,
+     "h": 360
     }
    ]
   },
@@ -2155,6 +2187,22 @@
     }
    ]
   },
+  "mazda-cx-5": {
+   "src": {
+    "name": "Mazda Việt Nam",
+    "url": "https://mazdamotors.vn/price-board/",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh xe",
+     "hex": null,
+     "img": "/img/o-to/mazda-cx-5/anh-xe-5b0496f1.webp",
+     "w": 640,
+     "h": 360
+    }
+   ]
+  },
   "mazda-cx-5-the-he-moi": {
    "src": {
     "name": "VnExpress V-Car",
@@ -2296,6 +2344,22 @@
      "img": "/img/o-to/mazda3-sport/anh-minh-hoa-ba5bb511.webp",
      "w": 640,
      "h": 384
+    }
+   ]
+  },
+  "mercedes-benz-amg-gt": {
+   "src": {
+    "name": "Mercedes-Benz Phú Mỹ Hưng (đại lý)",
+    "url": "https://mercedesphumyhung.com.vn/bang-gia/",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh xe",
+     "hex": null,
+     "img": "/img/o-to/mercedes-benz-amg-gt/anh-xe-35b56ada.webp",
+     "w": 640,
+     "h": 360
     }
    ]
   },
@@ -3953,6 +4017,22 @@
      "img": "/img/o-to/vinfast-vf-wild/anh-minh-hoa-1ecc3416.webp",
      "w": 640,
      "h": 384
+    }
+   ]
+  },
+  "volvo-ec40": {
+   "src": {
+    "name": "Volvo Car Hà Nội (đại lý)",
+    "url": "https://volvocarhanoi.vn/volvo-ec40-ultra/",
+    "accessed": "2026-12-25"
+   },
+   "colors": [
+    {
+     "name": "Ảnh xe",
+     "hex": null,
+     "img": "/img/o-to/volvo-ec40/anh-xe-3269bf11.webp",
+     "w": 640,
+     "h": 360
     }
    ]
   },
