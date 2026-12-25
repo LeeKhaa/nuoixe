@@ -16,7 +16,7 @@ Công cụ rà: `npm run build && node scripts/kiem-seo.js` (thêm `--chi-tiet` 
 
 | Ngày sửa | Thay đổi | Đo lại từ | Chỉ số |
 |---|---|---|---|
-| 2026-12-11 | Title ≤ 60 (bỏ đuôi tên web khi quá dài; câu hỏi thi cắt ở 60), description giá lăn bánh ≤ 160 | 2026-12-25 | CTR/hiển thị nhóm `/thi-bang-lai-*/cau-*` và `/gia-lan-banh/*` (hiện gần 0, site mới) |
+| 2026-12-11 | Title ≤ 60 (bỏ đuôi tên web khi quá dài; câu hỏi thi cắt ở 60), description giá lăn bánh ≤ 160 | 2027-01-08 (dời từ 25/12: GSC mới có số đến 20/12) | CTR/hiển thị nhóm `/thi-bang-lai-*/cau-*` và `/gia-lan-banh/*` (hiện gần 0, site mới) |
 
 ## Nhật ký
 

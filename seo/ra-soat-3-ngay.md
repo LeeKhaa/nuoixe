@@ -4,6 +4,30 @@
 
 ## Các lần rà
 
+### 2026-12-25 (D = 20/12, chưa có số mới)
+
+Nguồn: Search Console qua Windsor.ai (`sc-domain:camnangxeviet.com`), đọc lúc sáng 25/12. Vị trí TB tính trung bình theo hiển thị.
+
+| Kỳ | Nhấp | Hiển thị | CTR | Vị trí TB |
+|---|---|---|---|---|
+| 3 ngày 18–20/12 | 8 | 1.299 | 0,62% | 18,6 |
+| 3 ngày trước 15–17/12 | 8 | 1.037 | 0,77% | 14,3 |
+| 7 ngày 14–20/12 | 19 | 2.640 | 0,72% | 16,7 |
+| 7 ngày trước 07–13/12 | 10 | 1.226 | 0,82% | 16,6 |
+
+- **Bảng trên trùng lần 22/12** vì ngày đủ số mới nhất vẫn là 20/12. 21/12 chỉ có 19 hiển thị, 22/12 có 3, 23/12 bằng 0; số của 21/12 đứng yên từ 23/12 (nhật ký 23, 24, 25/12), trong khi trước đó Windsor chỉ trễ khoảng 2 ngày.
+- **Chưa phân biệt được "số về chậm" với "hiển thị tụt thật"** nếu chỉ nhìn Windsor. Nghiêng về số chậm: các trang còn hiển thị 21/12 giữ hạng cũ (trang chủ vt 4, cach-tinh-tien-xang-di-lam vt 6,8). Đã kiểm phía web: "Canh web" 27/27 lượt đạt từ 19/12; robots.txt và bài tiền xăng trên web thật mở được, đủ nội dung; trang chủ và bài này trong bản dựng có canonical đúng, không noindex; sitemap 767 URL; Gmail không có thư Search Console nào sau 17/12. Chưa thấy Google công bố sự cố số liệu tháng 12 (trang "Data anomalies" đọc được là bản lưu 05/12).
+- **Cách phân định**: mở báo cáo Hiệu suất trong Search Console hoặc /admin#/hieu-qua, xem 21–23/12. Ở đó có vài trăm hiển thị/ngày thì lỗi nằm ở Windsor; ở đó cũng thấp thì xem mục Lập chỉ mục trang và Thao tác thủ công ngay.
+- **Biến động thật, trang rơi**: không đánh giá được (không có kỳ mới).
+- **Thử nghiệm đến hạn 25/12** (title trang câu hỏi thi và /gia-lan-banh, `seo/ky-thuat-log.md`): chưa đủ số, gia hạn đến 08/01. /gia-lan-banh/* 09–14/12 65 hiển thị vt 26,8; 15–20/12 80 hiển thị vt 23,5, nhưng trước lúc đổi gần 0 nên không có mốc so. Trang câu hỏi thi bị nhiễu bởi lượt liệt kê cả site ngày 19/12.
+- **CTR thấp**: ngoài các trang đang đo chỉ còn 1-lit-xang-xe-may-di-duoc-bao-nhieu-km (52 hiển thị, 1 nhấp, 1,92%, vt 9,7). Mới 2 ngày số, thêm 1 nhấp là qua ngưỡng: chưa sửa.
+- **Gần trang 1 (≥ 20 hiển thị)**: chỉ "cửa chui" (24, vt 19), đang đo đến 05/01; bài riêng `cua-chui` đăng 24/12. **Ăn thịt từ khóa**: không có cặp mới; 2 trang trả góp đang đo đến 14/01.
+- **Bài mới**: 16 bài đăng 20–25/12 chưa thể có số. dung-tich-binh-xang-xe-may (15/12) và xe-may-dien-bao-nhieu-tuoi-duoc-di (19/12) còn 0 hiển thị tính đến 20/12, chưa tới mốc 14 ngày.
+- **Đã hiệu chỉnh**: không sửa trang nào.
+- **Chờ duyệt**: không.
+- **Dữ liệu thiếu**: số 21–24/12; Lượt dùng (/admin, sau Cloudflare Access); chưa nối GA4.
+- Lần sau (28/12): kiểm số 21/12 trở đi trước tiên; nếu có đủ, xem 1-lit-xang, đo thử nghiệm hạn 26/12 và 28/12.
+
 ### 2026-12-22 (D = 20/12)
 
 Nguồn: Search Console qua Windsor.ai (`sc-domain:camnangxeviet.com`), số mới nhất đến 20/12. Vị trí TB tính trung bình theo hiển thị.
