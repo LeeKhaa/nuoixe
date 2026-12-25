@@ -200,6 +200,261 @@
      ]
     }
    ]
+  },
+  "mercedes-benz-maybach-gls": {
+   "url": "https://mercedes-vietnamstar.com.vn/o-to/maybach-gls-480-facelift-2026/",
+   "title": "Mercedes-Maybach GLS",
+   "type": null,
+   "origin": null,
+   "source": {
+    "name": "Mercedes-Benz Vietnam Star (đại lý)"
+   },
+   "accessed": "2026-12-25",
+   "versions": [
+    {
+     "name": "Maybach GLS 480",
+     "groups": [
+      [
+       "Động cơ/hộp số",
+       [
+        [
+         "Dung tích (cc)",
+         "2999"
+        ],
+        [
+         "Công suất",
+         "381 hp (280 kW) tại 5800-6100 vòng/phút"
+        ],
+        [
+         "Mô-men xoắn",
+         "500 Nm tại 1600-4500 vòng/phút"
+        ],
+        [
+         "Hỗ trợ điện",
+         "Mild-hybrid 48V"
+        ],
+        [
+         "Hộp số",
+         "Tự động 9 cấp 9G-TRONIC"
+        ],
+        [
+         "Hệ dẫn động",
+         "4 bánh toàn thời gian 4MATIC"
+        ],
+        [
+         "Tăng tốc 0-100 km/h",
+         "6,6 giây"
+        ],
+        [
+         "Vận tốc tối đa",
+         "245 km/h"
+        ]
+       ]
+      ],
+      [
+       "Kích thước/trọng lượng",
+       [
+        [
+         "Kích thước dài x rộng x cao (mm)",
+         "5208 x 1999 x 1838"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "Maybach GLS 600",
+     "groups": [
+      [
+       "Động cơ/hộp số",
+       [
+        [
+         "Kiểu động cơ",
+         "V8 4.0L"
+        ],
+        [
+         "Công suất",
+         "557 hp (410 kW) tại 6000 vòng/phút"
+        ],
+        [
+         "Mô-men xoắn",
+         "770 Nm"
+        ],
+        [
+         "Hỗ trợ điện",
+         "Mild-hybrid 48V"
+        ],
+        [
+         "Hộp số",
+         "Tự động 9 cấp 9G-TRONIC"
+        ],
+        [
+         "Hệ dẫn động",
+         "4 bánh toàn thời gian 4MATIC"
+        ],
+        [
+         "Tăng tốc 0-100 km/h",
+         "4,9 giây"
+        ],
+        [
+         "Vận tốc tối đa",
+         "250 km/h (giới hạn điện tử)"
+        ]
+       ]
+      ],
+      [
+       "Kích thước/trọng lượng",
+       [
+        [
+         "Kích thước dài x rộng x cao (mm)",
+         "5208 x 1999 x 1838"
+        ],
+        [
+         "Tự trọng",
+         "2825 kg"
+        ]
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  "mercedes-benz-amg-gt": {
+   "url": "https://mercedes-vietnamstar.com.vn/o-to/amg-gt63/",
+   "title": "Mercedes-AMG GT 63 4MATIC+",
+   "type": null,
+   "origin": null,
+   "source": {
+    "name": "Mercedes-Benz Vietnam Star (đại lý)"
+   },
+   "accessed": "2026-12-25",
+   "versions": [
+    {
+     "name": "AMG GT 63 4MATIC+",
+     "groups": [
+      [
+       "Động cơ/hộp số",
+       [
+        [
+         "Kiểu động cơ",
+         "V8 4.0L Biturbo"
+        ],
+        [
+         "Công suất",
+         "585 hp"
+        ],
+        [
+         "Hộp số",
+         "AMG SPEEDSHIFT MCT 9G"
+        ],
+        [
+         "Hệ dẫn động",
+         "4MATIC+ (4 bánh toàn thời gian biến thiên)"
+        ],
+        [
+         "Vận tốc tối đa",
+         "315 km/h"
+        ]
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  "suzuki-super-carry-pro": {
+   "url": "https://suzukidaiviet.com.vn/suzuki-carry-pro-lung-moi-2022-810-kg-1431751.html",
+   "title": "Suzuki Super Carry Pro (thùng lửng)",
+   "type": null,
+   "origin": null,
+   "source": {
+    "name": "Suzuki Đại Việt (đại lý)"
+   },
+   "accessed": "2026-12-25",
+   "versions": [
+    {
+     "name": "Thùng lửng",
+     "groups": [
+      [
+       "Động cơ/hộp số",
+       [
+        [
+         "Kiểu động cơ",
+         "Xăng"
+        ],
+        [
+         "Dung tích (cc)",
+         "1.462"
+        ],
+        [
+         "Công suất (HP (kW)/ rpm)",
+         "95 (71)/ 5.600"
+        ],
+        [
+         "Mô-men xoắn (Nm/rpm)",
+         "135/4.400"
+        ],
+        [
+         "Tốc độ tối đa (km/h)",
+         "140"
+        ]
+       ]
+      ],
+      [
+       "Kích thước/trọng lượng",
+       [
+        [
+         "Kích thước dài x rộng x cao (mm)",
+         "4.195 x 1.765 x 1.910"
+        ],
+        [
+         "Khoảng sáng gầm (mm)",
+         "160"
+        ],
+        [
+         "Chiều dài cơ sở (mm)",
+         "2.205"
+        ],
+        [
+         "Dài thùng ngắn nhất/dài nhất (mm)",
+         "2.375/2.565"
+        ],
+        [
+         "Rộng thùng (mm)",
+         "1.660"
+        ],
+        [
+         "Cao thùng (mm)",
+         "355"
+        ],
+        [
+         "Bán kính vòng quay tối thiểu (m)",
+         "4,4"
+        ],
+        [
+         "Khối lượng bản thân (kg)",
+         "1.070"
+        ],
+        [
+         "Khối lượng toàn bộ (kg)",
+         "2.010"
+        ],
+        [
+         "Tải trọng (kg)",
+         "810"
+        ],
+        [
+         "Tải trọng gồm tài và phụ xế (kg)",
+         "940"
+        ],
+        [
+         "Lốp",
+         "165/80 R13"
+        ]
+       ]
+      ]
+     ]
+    }
+   ]
   }
  }
 }
