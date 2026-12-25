@@ -1,8 +1,8 @@
 ---
 title: "Giá xe ô tô nào rẻ nhất 2026? Đừng vội nhìn giá niêm yết"
 description: "Giá xe ô tô nào rẻ nhất cuối năm 2026, ra biển số hết bao nhiêu và khoản nào khiến người mua xe nhỏ dễ vỡ kế hoạch? Xem bảng so sánh trước khi đặt cọc."
-date: 2026-12-25T16:40
-draft: true
+date: 2026-12-25T16:30
+reviewed: 2026-12-25
 keyword: "giá xe ô tô nào rẻ nhất"
 category: chon-xe
 tool: /le-phi-thi-bang-lai
