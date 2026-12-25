@@ -1,6 +1,6 @@
 ---
-title: "Đi 10, 30, 60 km hết bao nhiêu tiền xăng? Cách tính, có bảng"
-description: "Đi 10 km hết khoảng {{xangkm.10.tien}}, 60 km khoảng {{xangkm.60.tien}} tiền xăng (xe ăn 2 L/100 km). Bảng tra theo km cho Wave, Vision, Air Blade, cách tính tiền xăng đi làm."
+title: "Đi 10km, 40km, 60km hết bao nhiêu tiền xăng? Tra theo xe"
+description: "Đi 10km, 20km, 40km hay 60km hết bao nhiêu tiền xăng? Cùng một quãng đường, mỗi xe tốn một khác. Tra bảng cho Wave, Vision, Air Blade, xem xe bạn tốn mấy."
 date: 2026-12-06T09:04
 reviewed: 2026-12-06
 keyword: "cách tính tiền xăng xe máy"

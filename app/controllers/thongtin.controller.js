@@ -170,7 +170,7 @@ export function sangTen() {
     view: 'pages/phi-sang-ten',
     data: {
       ...meta({
-        title: 'Phí sang tên xe máy cũ: trước bạ 1%, lệ phí đăng ký',
+        title: `Phí sang tên xe máy cũ ${site.year} hết bao nhiêu tiền? Tính ngay`,
         description: 'Tính tiền sang tên xe máy cũ: lệ phí trước bạ lần 2 (1% giá trị còn lại theo số năm dùng), lệ phí cấp đổi đăng ký 35.000 đ hoặc 70.000 đ theo Thông tư 155/2025.',
         path: '/phi-sang-ten-xe',
         current: '/phi-sang-ten-xe',

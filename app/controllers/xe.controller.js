@@ -4,7 +4,7 @@ import * as xe from '../models/xe.model.js';
 import { monthly } from '../models/chiphi.model.js';
 import { plan } from '../models/tragop.model.js';
 import { formatSo, formatVND, formatTr, formatTrRange } from '../models/so.js';
-import { meta, formatDate, TITLE_MAX } from './shared.js';
+import { meta, formatDate, TITLE_MAX, fitDesc } from './shared.js';
 import { power, torque, trunk } from '../models/sosanh.model.js';
 import { rollOn } from '../models/lanbanh.model.js';
 import fees from '../../data/phi-lan-banh.json' with { type: 'json' };
@@ -113,9 +113,13 @@ export function detail(slug) {
     view: 'pages/xe',
     data: {
       ...meta({
-        // Xe đang bán: title mở đầu "Giá <xe> <năm>" vì người tìm gõ "<xe> 2026 giá bao nhiêu" (GSC 17/12: trang xe vị trí 5–15, 0 nhấp)
-        title: m.status === 'dang-ban' ? [`Giá ${m.fullName} ${nam}, ăn xăng, chi phí nuôi tháng`, `Giá ${m.fullName} ${nam}, ăn xăng`].find((t) => t.length <= TITLE_MAX) || `Giá ${m.fullName} ${nam}` : `${m.fullName}: giá, ăn xăng, chi phí nuôi mỗi tháng`,
-        description: `${m.status === 'dang-ban' ? `Giá ${m.fullName} ${nam}` : `${m.fullName} giá`} ${formatTrRange(m.price.min, m.price.max)}, ăn xăng ${formatSo(m.fuel.l100, 2)} L/100 km (≈ ${formatSo(m.kmPerLitre, 1)} km/lít). Tiền xăng mỗi tháng, đổ đầy bình bao nhiêu tiền, ví dụ trả góp.`,
+        // Query thật vào trang xe (GSC 25/12): "<xe> 1 lít xăng đi được bao nhiêu km", "<xe> đổ đầy bình bao nhiêu tiền", "<xe> 2026 giá".
+        // Câu "giá lăn bánh" đã có trang /gia-lan-banh/<xe>. Tên xe dài thì rút gọn dần cho vừa TITLE_MAX.
+        title: (m.status === 'dang-ban'
+          ? [`${m.fullName}: giá ${nam}, 1 lít xăng đi được bao nhiêu km?`, `${m.fullName}: giá ${nam}, 1 lít xăng đi bao nhiêu km?`, `${m.fullName}: giá ${nam}, mức ăn xăng`, `${m.fullName}: giá ${nam}`]
+          : [`${m.fullName}: giá, 1 lít xăng đi được bao nhiêu km?`, `${m.fullName}: giá, mức ăn xăng`]).find((t, i, all) => t.length <= TITLE_MAX || i === all.length - 1),
+        description: fitDesc(
+          `${m.fullName} giá${m.status === 'dang-ban' ? ` ${nam}:` : ''} ${formatTrRange(m.price.min, m.price.max)}. 1 lít xăng đi được bao nhiêu km, đổ đầy bình hết bao nhiêu tiền, nuôi xe mỗi tháng tốn mấy? Tra số hãng công bố.`),
         path: `/xe/${m.slug}`,
         current: '/xe',
         crumbs: [{ name: 'Xe máy', path: '/xe' }, { name: m.name, path: `/xe/${m.slug}` }],

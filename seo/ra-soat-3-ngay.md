@@ -4,6 +4,17 @@
 
 ## Các lần rà
 
+### 2026-12-25 (chiều, chủ web yêu cầu tìm nguyên nhân tụt 21/12)
+
+- **Kết luận: nghiêng mạnh về Google chưa xử lý xong số 21–23/12, chưa thấy lỗi web hay React.** Báo cáo Hiệu suất của chủ web cũng rơi như Windsor. Bằng chứng:
+  - `/xe/vision`, `/mua-xe-tra-gop`, `/cau-376` Google đọc lần cuối 09–11/12, tức vẫn giữ bản trước React, mà hiển thị cũng mất. React không thể làm các trang này rơi.
+  - Kiểm tra URL qua Windsor (`execute_action` → `inspect_url`, chỉ đọc): trang chủ (đọc 24/12), /blog (24/12), /tra-gop-xe-may (23/12), /gia-xang (21/12), bài tiền xăng (24/12) đều "Submitted and indexed", tải trang thành công, canonical đúng.
+  - Dựng bản 19/12 (24789b8, trước React) rồi so 1.020 URL với bản mới: canonical, robots, số H1, số khối JSON-LD giống hệt; chữ không mất. Mở bằng trình duyệt giả Googlebot 10 trang, có và không JS: đủ nội dung, không lỗi JS.
+  - Chủ web kiểm: site:, thao tác thủ công, bảo mật, xóa URL đều ổn.
+- **Vấn đề thật tìm thấy: Google chậm phát hiện bài mới.** Trong 13 bài đã hỏi (đăng 15–24/12), 9 bài "URL is unknown to Google": dung-tich-binh-xang (15/12), xe-may-dien-bao-nhieu-tuoi, tru-diem-bang-lai, xe-may-bi-ngap-nuoc, cam-xe-may-xang-vanh-dai-1, sua-doi-nghi-dinh-168, xe-may-ban-chay-nhat-2026, thue-pin-vinfast, quy-dinh-giao-thong-moi. Bài đều có trong sitemap (Google tải 24/12) và có link từ /blog. vespa-dien (20/12) vào được chỉ mục 21/12, nên không phải trang bị chặn. Việc cần: chủ web bấm "Yêu cầu lập chỉ mục", thêm link từ ngoài.
+- **Đã hiệu chỉnh**: title/description 6 bài blog, mọi /xe/*, /phi-sang-ten-xe, /thi-bang-lai-xe-may (ghi `seo/thu-nghiem.md`, đo 15/01). Không đụng /tra-gop-xe-may (đang lên hạng), /mua-xe-tra-gop (đang đo đến 14/01), /gia-xang (vừa đổi 22/12).
+- Lần sau: hỏi lại trạng thái 9 bài trên bằng `inspect_url`, và xem số 21/12.
+
 ### 2026-12-25 (D = 20/12, chưa có số mới)
 
 Nguồn: Search Console qua Windsor.ai (`sc-domain:camnangxeviet.com`), đọc lúc sáng 25/12. Vị trí TB tính trung bình theo hiển thị.
