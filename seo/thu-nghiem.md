@@ -6,6 +6,8 @@ Sửa title/meta do `/dang-bai` làm thì ghi ở bảng "Title/meta đã sửa"
 
 ## Đang đo
 
+> 25/12: GSC (Windsor) mới có đủ số đến 20/12. Thử nghiệm đến hạn mà số chưa tới ngày đo thì dời lại, không kết luận trên số 21–23/12.
+
 | Ngày | Trang | Thay đổi (trước → sau) | Chỉ số theo dõi | Số lúc đổi | Đo lại | PR |
 |---|---|---|---|---|---|---|
 | 2026-12-24 | 3 bài nguồn: chi-phi-nuoi-xe-may-1-thang, xe-may-ban-chay-nhat-2026, meo-hoc-bien-bao-giao-thong-thi-a1 | Link ngữ cảnh tới 3 bài mới còn 0 link vào, theo thứ tự: → `day-curoa-xe-tay-ga-bao-lau-thay`, → `thue-pin-vinfast-bao-nhieu-tien`, → `cua-chui` (thêm dòng "Cửa chui và Đường hầm" vào bảng cặp biển dễ nhầm). Bài `cua-chui` thêm số hiệu W.218. Theo dõi ăn thịt query "cửa chui" giữa `cua-chui` và /thi-bang-lai-xe-may/cau-376 (câu 376 đang đo đến 05/01). | Hiển thị, vị trí 3 bài đích; trang nào hiện cho "cửa chui" | 0 (bài đăng 23–24/12) | 2027-01-21 | (PR 24/12) |
