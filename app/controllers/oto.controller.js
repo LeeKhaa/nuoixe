@@ -63,17 +63,26 @@ function specFacts(slug) {
   const list = (v) => (v.length > 3 ? [...v.slice(0, 3), '…'] : v).join(' / ') || null;
   const j = (k) => list(uniq(ts.distinct(slug, k)));
   // "113/6.300" (mã lực / vòng tua), "408 hp (300 kW)" → số đầu; nhiều bản thì ghi thấp nhất–cao nhất
-  const peak = (k, unit) => {
-    const n = ts.distinct(slug, k).map((x) => Number((String(x).match(/^\s*([\d.,]+)/)?.[1] || '').replace(/\./g, '').replace(',', '.'))).filter((x) => x > 0);
+  const num = (x) => Number((String(x).match(/^\s*([\d.,]+)/)?.[1] || '').replace(/\./g, '').replace(',', '.'));
+  const span = (n, unit) => {
     if (!n.length) return null;
     const lo = Math.min(...n), hi = Math.max(...n), f = (x) => x.toLocaleString('vi-VN');
     return `${lo === hi ? f(lo) : `${f(lo)}–${f(hi)}`} ${unit}`;
+  };
+  const peak = (k, unit) => span(ts.distinct(slug, k).map(num).filter((x) => x > 0), unit);
+  // Công suất: bỏ dòng công suất sạc; nguồn ghi kW ("130 kW…", nhãn "(kW)") thì giữ kW, không đổi ra mã lực
+  const power = () => {
+    const rows = ts.rowsOf(slug, (l) => l.startsWith('Công suất') && !/sạc|trọng lượng/i.test(l));
+    const kw = ([l, v]) => /^\s*[\d.,]+\s*kW/i.test(String(v)) || (/^Công suất[^(]*\(\s*kW/i.test(l) && !/^\s*[\d.,]+\s*(hp|mã lực|ps)/i.test(String(v)));
+    const all = rows.filter((r) => num(r[1]) > 0);
+    if (all.length && all.every(kw)) return span(all.map((r) => num(r[1])), 'kW');
+    return span(all.filter((r) => !kw(r)).map((r) => num(r[1])), 'mã lực');
   };
   const cc = j('Dung tích (cc)');
   const engine = [ts.pick(slug, 'Kiểu động cơ'), cc ? `${cc} cc` : null].filter(Boolean).join(', ');
   return [
     { label: 'Động cơ', value: engine || null },
-    { label: 'Công suất', value: peak('Công suất', 'mã lực') },
+    { label: 'Công suất', value: power() },
     { label: 'Mô-men xoắn', value: peak('Mô-men xoắn', 'Nm') },
     { label: 'Hộp số', value: j('Hộp số') },
     { label: 'Dẫn động', value: j('Hệ dẫn động') },

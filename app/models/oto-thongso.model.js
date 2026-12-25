@@ -50,17 +50,25 @@ export function table(slug) {
 }
 
 // Giá trị một dòng ở bản đầu tiên có ghi (tìm theo đầu nhãn, vì nhãn nguồn dài: "Công suất máy xăng/dầu (Mã lực)/…")
-export function pick(slug, start, i = null) {
+// start: chữ đầu nhãn, hoặc hàm (nhãn) => đúng/sai
+export function pickRow(slug, start, i = null) {
   const m = bySlug(slug);
   if (!m) return null;
+  const ok = typeof start === 'function' ? start : (l) => l.startsWith(start);
   const vs = i === null ? m.versions : [m.versions[i]];
   for (const v of vs) for (const [, rows] of v.groups) for (const [label, value] of rows) {
-    if (label.startsWith(start) && value !== null && value !== '' && typeof value !== 'boolean') return value;
+    if (ok(label) && value !== null && value !== '' && typeof value !== 'boolean') return [label, value];
   }
   return null;
 }
+export const pick = (slug, start, i = null) => pickRow(slug, start, i)?.[1] ?? null;
 
 // Các giá trị khác nhau của một dòng qua mọi phiên bản (vd. hộp số "MT 6 cấp", "DCT 7 cấp")
+// Mỗi bản một dòng [nhãn, giá trị] (bản không có thì bỏ)
+export function rowsOf(slug, start) {
+  const m = bySlug(slug);
+  return m ? m.versions.map((_, i) => pickRow(slug, start, i)).filter(Boolean) : [];
+}
 export function distinct(slug, start) {
   const m = bySlug(slug);
   if (!m) return [];

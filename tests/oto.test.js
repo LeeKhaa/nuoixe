@@ -263,3 +263,23 @@ test('thông số chép tay: hợp lệ, đúng mẫu đang bán, có nguồn ht
   }
   for (const slug of Object.keys(SPEC_PAGES)) assert.ok(oto.bySlug(slug), slug);
 });
+
+test('thông số V-Car: bản Maybach chỉ gán cho mẫu Maybach; đời cũ chỉ lấy bản trùng tên bản đang bán', async () => {
+  const { assign, sameVersion } = await import('../scripts/cap-nhat-thong-so-o-to.js');
+  const page = { versions: ['S 450 4MATIC', 'S 580 e 4MATIC', 'Mercedes-Maybach S 480', 'Mercedes-Maybach S 580 e'].map((name) => ({ name, groups: [] })) };
+  const s = { slug: 'mercedes-benz-s-class', name: 'S-Class', versions: [{ name: 'S 450 4MATIC' }, { name: 'S 580 e 4MATIC' }] };
+  const mb = { slug: 'mercedes-benz-maybach-s-class', name: 'Maybach S-Class', versions: [{ name: 'Maybach S 480' }, { name: 'Maybach S 580 e 4MATIC' }] };
+  const out = assign(page, [s, mb]);
+  assert.deepEqual(out[s.slug].map((v) => v.name), ['S 450 4MATIC', 'S 580 e 4MATIC']);
+  assert.deepEqual(out[mb.slug].map((v) => v.name), ['Mercedes-Maybach S 480', 'Mercedes-Maybach S 580 e']);
+  const cx5 = { name: 'CX-5', versions: [{ name: '2.0L Deluxe' }, { name: '2.0L Deluxe (thêm tùy chọn)' }, { name: '2.0L Premium Sport' }] };
+  assert.ok(sameVersion('2.0 Deluxe Tùy chọn', cx5));
+  assert.ok(!sameVersion('2.5 Signature Sport', cx5));
+  assert.ok(sameVersion('VF 8 Eco (pin CATL)', { name: 'VF 8', versions: [{ name: 'Eco' }, { name: 'Plus' }] }));
+});
+
+test('ô công suất tóm tắt: giữ kW khi nguồn ghi kW, bỏ dòng công suất sạc', () => {
+  const kw = ctrl.specView('suzuki-eeco').facts.find((f) => f.label === 'Công suất');
+  assert.equal(kw.value, '59,4 kW');
+  assert.equal(ctrl.specView('volvo-ec40').facts.find((f) => f.label === 'Công suất').value, '408 mã lực');
+});

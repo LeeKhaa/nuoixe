@@ -531,6 +531,600 @@
      ]
     }
    ]
+  },
+  "ford-transit": {
+   "url": "https://vnexpress.net/ford-transit-2024-ra-mat-gia-tu-905-trieu-dong-4766483.html",
+   "title": "Ford Transit thế hệ mới (lắp ráp trong nước)",
+   "type": null,
+   "origin": null,
+   "source": {
+    "name": "VnExpress (bài ra mắt Transit, 5/7/2024)"
+   },
+   "accessed": "2026-12-25",
+   "versions": [
+    {
+     "name": "Trend 16 chỗ",
+     "groups": [
+      [
+       "Động cơ/hộp số",
+       [
+        [
+         "Kiểu động cơ",
+         "Dầu"
+        ],
+        [
+         "Dung tích",
+         "2,3 lít"
+        ],
+        [
+         "Công suất",
+         "171 mã lực tại 3.200 vòng/phút"
+        ],
+        [
+         "Mô-men xoắn",
+         "425 Nm tại 1.400-2.400 vòng/phút"
+        ],
+        [
+         "Hộp số",
+         "Sàn 6 cấp"
+        ]
+       ]
+      ],
+      [
+       "Kích thước/trọng lượng",
+       [
+        [
+         "Số chỗ",
+         "16"
+        ],
+        [
+         "Kích thước dài x rộng x cao (mm)",
+         "5.998 x 2.068 x 2.485"
+        ],
+        [
+         "Chiều dài cơ sở (mm)",
+         "3.750"
+        ],
+        [
+         "Khoảng sáng gầm (mm)",
+         "150"
+        ]
+       ]
+      ],
+      [
+       "Ngoại thất",
+       [
+        [
+         "Vành",
+         "Hợp kim 5 chấu, hai tông màu"
+        ],
+        [
+         "Cửa trượt điện",
+         true
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "Premium 16 chỗ",
+     "groups": [
+      [
+       "Động cơ/hộp số",
+       [
+        [
+         "Kiểu động cơ",
+         "Dầu"
+        ],
+        [
+         "Dung tích",
+         "2,3 lít"
+        ],
+        [
+         "Công suất",
+         "171 mã lực tại 3.200 vòng/phút"
+        ],
+        [
+         "Mô-men xoắn",
+         "425 Nm tại 1.400-2.400 vòng/phút"
+        ],
+        [
+         "Hộp số",
+         "Sàn 6 cấp"
+        ]
+       ]
+      ],
+      [
+       "Kích thước/trọng lượng",
+       [
+        [
+         "Số chỗ",
+         "16"
+        ],
+        [
+         "Chiều cao (mm)",
+         "2.775 (trần cao hơn bản Trend)"
+        ],
+        [
+         "Chiều dài cơ sở (mm)",
+         "3.750"
+        ],
+        [
+         "Khoảng sáng gầm (mm)",
+         "150"
+        ]
+       ]
+      ],
+      [
+       "Ngoại thất",
+       [
+        [
+         "Vành",
+         "Hợp kim 5 chấu, hai tông màu"
+        ],
+        [
+         "Cửa trượt điện",
+         true
+        ]
+       ]
+      ],
+      [
+       "Tiện nghi",
+       [
+        [
+         "Giá hành lý phía trên",
+         true
+        ],
+        [
+         "Cửa gió điều hòa từng vị trí ngồi",
+         true
+        ],
+        [
+         "Cổng sạc USB hàng ghế sau",
+         true
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "Premium+ 18 chỗ",
+     "groups": [
+      [
+       "Động cơ/hộp số",
+       [
+        [
+         "Kiểu động cơ",
+         "Dầu"
+        ],
+        [
+         "Dung tích",
+         "2,3 lít"
+        ],
+        [
+         "Công suất",
+         "171 mã lực tại 3.200 vòng/phút"
+        ],
+        [
+         "Mô-men xoắn",
+         "425 Nm tại 1.400-2.400 vòng/phút"
+        ],
+        [
+         "Hộp số",
+         "Sàn 6 cấp"
+        ]
+       ]
+      ],
+      [
+       "Kích thước/trọng lượng",
+       [
+        [
+         "Số chỗ",
+         "18"
+        ],
+        [
+         "Kích thước dài x rộng x cao (mm)",
+         "6.703 x 2.164 x 2.775"
+        ],
+        [
+         "Chiều dài cơ sở (mm)",
+         "3.750"
+        ],
+        [
+         "Khoảng sáng gầm (mm)",
+         "150"
+        ],
+        [
+         "Trục sau",
+         "Bánh kép"
+        ]
+       ]
+      ],
+      [
+       "Ngoại thất",
+       [
+        [
+         "Vành",
+         "Sắt"
+        ],
+        [
+         "Cửa trượt điện",
+         true
+        ]
+       ]
+      ],
+      [
+       "Tiện nghi",
+       [
+        [
+         "Giá hành lý phía trên",
+         true
+        ],
+        [
+         "Cửa gió điều hòa từng vị trí ngồi",
+         true
+        ],
+        [
+         "Cổng sạc USB hàng ghế sau",
+         true
+        ]
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  "hyundai-solati": {
+   "url": "https://vnexpress.net/ford-transit-2024-ra-mat-gia-tu-905-trieu-dong-4766483.html",
+   "title": "Hyundai Solati 16 chỗ",
+   "type": null,
+   "origin": null,
+   "source": {
+    "name": "VnExpress (bài so sánh khi Transit ra mắt 5/7/2024; vành, lốp, dẫn động theo bài 25/4/2022)"
+   },
+   "accessed": "2026-12-25",
+   "versions": [
+    {
+     "name": "16 chỗ",
+     "groups": [
+      [
+       "Động cơ/hộp số",
+       [
+        [
+         "Kiểu động cơ",
+         "Dầu 4 xi-lanh"
+        ],
+        [
+         "Dung tích",
+         "2,5 lít"
+        ],
+        [
+         "Công suất",
+         "170 mã lực tại 3.600 vòng/phút"
+        ],
+        [
+         "Mô-men xoắn",
+         "422 Nm tại 1.500-2.500 vòng/phút"
+        ],
+        [
+         "Hộp số",
+         "Sàn 6 cấp"
+        ],
+        [
+         "Hệ dẫn động",
+         "Cầu sau"
+        ]
+       ]
+      ],
+      [
+       "Kích thước/trọng lượng",
+       [
+        [
+         "Số chỗ",
+         "16"
+        ],
+        [
+         "Kích thước dài x rộng x cao (mm)",
+         "6.195 x 2.038 x 2.760"
+        ],
+        [
+         "Chiều dài cơ sở (mm)",
+         "3.670"
+        ],
+        [
+         "Khoảng sáng gầm (mm)",
+         "185"
+        ]
+       ]
+      ],
+      [
+       "Khung gầm",
+       [
+        [
+         "Treo trước",
+         "McPherson"
+        ],
+        [
+         "Phanh",
+         "Đĩa 4 bánh, ABS"
+        ],
+        [
+         "Vành, lốp",
+         "Hợp kim 16 inch, lốp 235/65"
+        ]
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  "peugeot-3008": {
+   "url": "https://vnexpress.net/diem-nhan-tren-peugeot-3008-va-5008-phien-ban-nang-cap-moi-4987768.html",
+   "title": "Peugeot 3008 bản nâng cấp (đời trước thế hệ mới)",
+   "type": null,
+   "origin": null,
+   "source": {
+    "name": "VnExpress (bài giới thiệu bản nâng cấp của Thaco, 29/11/2025)"
+   },
+   "accessed": "2026-12-25",
+   "versions": [
+    {
+     "name": "Allure",
+     "groups": [
+      [
+       "Động cơ/hộp số",
+       [
+        [
+         "Kiểu động cơ",
+         "Xăng 1.6 tăng áp (THP)"
+        ],
+        [
+         "Công suất",
+         "165 mã lực"
+        ],
+        [
+         "Hộp số",
+         "Tự động 6 cấp EAT6"
+        ]
+       ]
+      ],
+      [
+       "Tiện nghi",
+       [
+        [
+         "Ghế da",
+         true
+        ],
+        [
+         "Apple CarPlay, Android Auto",
+         true
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "Premium",
+     "groups": [
+      [
+       "Động cơ/hộp số",
+       [
+        [
+         "Kiểu động cơ",
+         "Xăng 1.6 tăng áp (THP)"
+        ],
+        [
+         "Công suất",
+         "165 mã lực"
+        ],
+        [
+         "Hộp số",
+         "Tự động 6 cấp EAT6"
+        ]
+       ]
+      ],
+      [
+       "Tiện nghi",
+       [
+        [
+         "Ghế da",
+         true
+        ],
+        [
+         "Apple CarPlay, Android Auto",
+         true
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "GT",
+     "groups": [
+      [
+       "Động cơ/hộp số",
+       [
+        [
+         "Kiểu động cơ",
+         "Xăng 1.6 tăng áp (THP)"
+        ],
+        [
+         "Công suất",
+         "165 mã lực"
+        ],
+        [
+         "Hộp số",
+         "Tự động 6 cấp EAT6"
+        ]
+       ]
+      ],
+      [
+       "Tiện nghi",
+       [
+        [
+         "Ghế da",
+         true
+        ],
+        [
+         "Apple CarPlay, Android Auto",
+         true
+        ]
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  "peugeot-5008": {
+   "url": "https://vnexpress.net/diem-nhan-tren-peugeot-3008-va-5008-phien-ban-nang-cap-moi-4987768.html",
+   "title": "Peugeot 5008 bản nâng cấp (đời trước thế hệ mới)",
+   "type": null,
+   "origin": null,
+   "source": {
+    "name": "VnExpress (bài giới thiệu bản nâng cấp của Thaco, 29/11/2025)"
+   },
+   "accessed": "2026-12-25",
+   "versions": [
+    {
+     "name": "Premium",
+     "groups": [
+      [
+       "Động cơ/hộp số",
+       [
+        [
+         "Kiểu động cơ",
+         "Xăng 1.6 tăng áp (THP)"
+        ],
+        [
+         "Công suất",
+         "165 mã lực"
+        ],
+        [
+         "Hộp số",
+         "Tự động 6 cấp EAT6"
+        ]
+       ]
+      ],
+      [
+       "Tiện nghi",
+       [
+        [
+         "Ghế da",
+         true
+        ],
+        [
+         "Apple CarPlay, Android Auto",
+         true
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "GT",
+     "groups": [
+      [
+       "Động cơ/hộp số",
+       [
+        [
+         "Kiểu động cơ",
+         "Xăng 1.6 tăng áp (THP)"
+        ],
+        [
+         "Công suất",
+         "165 mã lực"
+        ],
+        [
+         "Hộp số",
+         "Tự động 6 cấp EAT6"
+        ]
+       ]
+      ],
+      [
+       "Tiện nghi",
+       [
+        [
+         "Ghế da",
+         true
+        ],
+        [
+         "Apple CarPlay, Android Auto",
+         true
+        ]
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  "porsche-cayenne-e-hybrid": {
+   "url": "https://vnexpress.net/diem-nhan-khong-gian-trai-nghiem-porsche-tai-da-nang-5103079.html",
+   "title": "Porsche Cayenne E-Hybrid",
+   "type": null,
+   "origin": null,
+   "source": {
+    "name": "VnExpress, theo Porsche Việt Nam (bài 29/7/2026; Turbo E-Hybrid theo bài 25/12/2026)"
+   },
+   "accessed": "2026-12-25",
+   "versions": [
+    {
+     "name": "Cayenne E-Hybrid Coupé",
+     "groups": [
+      [
+       "Động cơ/hộp số",
+       [
+        [
+         "Kiểu động cơ",
+         "Xăng V6 + mô-tơ điện (hybrid sạc ngoài)"
+        ],
+        [
+         "Công suất kết hợp (hp)",
+         "470"
+        ],
+        [
+         "Tăng tốc 0-100 km/h",
+         "4,9 giây"
+        ],
+        [
+         "Tốc độ tối đa",
+         "254 km/h"
+        ]
+       ]
+      ],
+      [
+       "Pin và sạc",
+       [
+        [
+         "Dung lượng pin",
+         "25,9 kWh"
+        ],
+        [
+         "Tầm chạy thuần điện",
+         "86 km"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "Cayenne Turbo E-Hybrid",
+     "groups": [
+      [
+       "Động cơ/hộp số",
+       [
+        [
+         "Kiểu động cơ",
+         "Xăng + mô-tơ điện (hybrid sạc ngoài)"
+        ],
+        [
+         "Công suất kết hợp (hp)",
+         "739"
+        ]
+       ]
+      ]
+     ]
+    }
+   ]
   }
  }
 }

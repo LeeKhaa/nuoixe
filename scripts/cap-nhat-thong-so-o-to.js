@@ -35,7 +35,14 @@ export const HAND = {
   'audi-q3-sportback': 'audi-q3', 'audi-q5-sportback': 'audi-q5', 'audi-a8-l': 'audi-a8l', 'audi-q8-s-line': 'audi-q8',
   'mitsubishi-xpander-cross': 'mitsubishi-xpander', 'bmw-4-series-gran-coupe': 'bmw-series-4', 'bmw-4-series-convertible': 'bmw-series-4',
   'vinfast-vf-5-green': 'vinfast-vf-5', 'vinfast-vf-8-the-all-new': 'vinfast-vf-8', 'mg-zs-hoan-toan-moi': 'mg-zs',
-  'peugeot-408-sport-edition': 'peugeot-408',
+  'peugeot-408-sport-edition': 'peugeot-408', 'mercedes-benz-maybach-s-class': 'mercedes-s-class',
+};
+// Dòng xe trang hãng V-Car không liệt kê (chỉ thấy qua tìm kiếm): thêm thẳng
+const SEED = ['mercedes-maybach-eqs-suv-277', 'mercedes-s-class-106'];
+// Mẫu đang bán đời cũ (trang dòng xe V-Car đã sang đời mới): đọc trang đời xe, chỉ lấy bản trùng tên bản đang bán
+export const DOI = {
+  'mazda-cx-5': 'mazda-cx-5-2024-475', 'vinfast-vf-5': 'vinfast-vf-5-2023-271',
+  'vinfast-vf-6': 'vinfast-vf-6-2023-305', 'vinfast-vf-8': 'vinfast-vf-8-2024-356',
 };
 export const norm = (s) => s.replace(/^mercedes-benz-/, 'mercedes-').replace(/^mg(\d)/, 'mg-mg$1').replace(/^mazda(\d)/, 'mazda-mazda$1')
   .replace(/^bmw-(\d)-series.*/, 'bmw-series-$1').replace(/^kia-new-/, 'kia-').replace(/-(hoan-toan-moi|moi|the-all-new|the-he-moi)$/, '');
@@ -90,10 +97,11 @@ export function parsePb(html) {
 
 // ---------- Chia phiên bản V-Car cho các mẫu dùng chung một dòng xe ----------
 // (Mazda2 / Mazda2 Sport, Grand i10 hatchback / sedan, CX-5 cũ / thế hệ mới…)
-const KEYS = ['cross-turismo', 'sportback', 'convertible', 'gran-coupe', 'e-hybrid', 'boxster', 'cayman', 'sedan', 'sport', 'cross'];
+const KEYS = ['cross-turismo', 'sportback', 'convertible', 'gran-coupe', 'e-hybrid', 'boxster', 'cayman', 'sedan', 'sport', 'cross', 'maybach'];
 const NEW_GEN = /-(moi|hoan-toan-moi|the-he-moi|the-all-new)$|^kia-new-/;
 const words = (s) => s.toLowerCase().replace(/(\d)l\b/g, '$1').replace(/[()]/g, ' ').split(/[\s/-]+/).filter(Boolean);
-const keyOf = (slug) => KEYS.find((k) => slug.endsWith('-' + k));
+// Maybach nằm chung dòng xe với bản Mercedes thường (S-Class, GLS): bản tên có "Maybach" chỉ gán cho mẫu Maybach
+const keyOf = (slug) => (slug.includes('-maybach-') ? 'maybach' : KEYS.find((k) => slug.endsWith('-' + k)));
 const hasKey = (name, k) => ` ${words(name).join(' ')} `.includes(` ${k.replace('-', ' ')} `);
 
 function score(vName, ours, model) {
@@ -107,6 +115,16 @@ function score(vName, ours, model) {
     best = Math.max(best, hit / Math.max(a.length, b.length, 1));
   }
   return best;
+}
+// Bản trên trang khớp một bản đang bán: trùng tên, hoặc chứa gần đủ chữ của tên bản mình ("Eco" ~ "VF 8 Eco (pin CATL)")
+export function sameVersion(vName, model) {
+  const drop = new Set(words(model.name));
+  const a = words(vName).filter((w) => !drop.has(w));
+  return (model.versions || []).some((o) => {
+    const b = words(o.name).filter((w) => !drop.has(w));
+    const hit = a.filter((w) => b.includes(w)).length;
+    return b.length && Math.max(hit / Math.max(a.length, b.length), hit / b.length) >= 0.6;
+  });
 }
 
 export function assign(page, models) {
@@ -152,6 +170,7 @@ export async function crawl({ fetchPage = polite } = {}) {
   const found = new Set();
   const pages = Object.values(BRANDS).flatMap((b) => [1, 2, 3, 4].map((p) => `${VCAR}/hang-xe/${b}${p > 1 ? `?page=${p}` : ''}`));
   for (const h of await pool(pages, 3, fetchPage)) if (typeof h === 'string') links(h, 'dong-xe').forEach((l) => found.add(l));
+  SEED.forEach((d) => found.add(d));
   // Trang dòng xe dẫn sang dòng xe khác cùng hãng (trang hãng không liệt kê đủ): đọc thêm một vòng
   const dong = {};
   for (let round = 0; round < 3; round++) {
@@ -177,6 +196,18 @@ export async function crawl({ fetchPage = polite } = {}) {
     for (const [slug, versions] of Object.entries(assign(page, models))) {
       if (versions.length) out[slug] = { url, title: page.title, type: page.type, origin: page.origin, versions };
     }
+  });
+  await pool(Object.entries(DOI), 2, async ([slug, d]) => {
+    const m = cars.models.find((x) => x.slug === slug);
+    if (!m) return;
+    try {
+      const pb = links(await fetchPage(`${VCAR}/doi-xe/${d}`), 'phien-ban-xe')[0];
+      if (!pb) throw new Error('không có trang phiên bản');
+      const page = parsePb(await fetchPage(`${VCAR}/phien-ban-xe/${pb}`));
+      const versions = page.versions.filter((v) => sameVersion(v.name, m));
+      if (!versions.length) throw new Error('không có bản trùng tên bản đang bán');
+      out[slug] = { url: `${SITE}${VCAR}/phien-ban-xe/${pb}`, title: page.title, type: page.type, origin: page.origin, versions };
+    } catch (e) { errors.push(`${d}: ${e.message}`); }
   });
   return { models: out, errors, missing: cars.models.map((m) => m.slug).filter((s) => !out[s]) };
 }

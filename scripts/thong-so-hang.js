@@ -17,7 +17,7 @@ const LABELS = [
   [/^M[ôo][- ]?men xoắn/i, (l) => l.replace(/^M[ôo][- ]?men xoắn( cực đại| tối đa)?/i, 'Mô-men xoắn')],
   [/^(Hệ thống )?dẫn động/i, 'Hệ dẫn động'],
   [/^Số chỗ/i, 'Số chỗ'],
-  [/^Kích thước tổng thể|^Kích thước \(D ?x ?R ?x ?C\)|^Dài x Rộng x Cao/i, 'Kích thước dài x rộng x cao (mm)'],
+  [/^Kích thước tổng thể|^Kích thước \(D ?x ?R ?x ?C\)|^Dài x Rộng x Cao|^Chiều dài x Rộng x Cao/i, 'Kích thước dài x rộng x cao (mm)'],
 ];
 export function label(s) {
   let l = strip(s).split(' / ')[0].trim();
@@ -107,3 +107,4 @@ export const PAGES = {
   'mg-zs': { name: 'MG Việt Nam', url: 'https://mgmotor.vn/san-pham/mg-zs/', parse: parseMG },
   'mg-hs': { name: 'MG Việt Nam', url: 'https://mgmotor.vn/san-pham/mg-hs/', parse: parseMG },
 };
+
