@@ -107,6 +107,9 @@ npx wrangler deploy --dry-run         # kiểm cấu hình Worker
   secret để ở Cloudflare (Worker nuoixe → Settings → Variables and Secrets) hoặc GitHub Secrets.
   CMS/công cụ đòi kết nối GitHub hoặc token → hỏi trước.
 - Không sao chép thiết kế VnExpress. Ngoại lệ chủ web chốt 25/12: chân trang máy tính theo bố cục chân trang VnExpress (tầng link + dải logo, pháp lý, email, theo dõi; không có tầng cuối); điện thoại giữ chân trang cũ.
+- Ô tô (chủ web chốt 25/12): giá lấy trang chính hãng trước; hãng chặn máy chủ thì lấy trang đại lý ủy quyền
+  (không dùng trình duyệt để vượt chặn bot). Các đại lý chênh nhau → lấy giá thấp nhất, ghi link đại lý đó + ngày tra,
+  trang ghi rõ "giá thấp nhất trong các đại lý đã tra". Không lấy giá báo/trang rao bán (oto.com.vn, bonbanh…).
 - /admin là React hết (chủ web chốt 23/12, đổi quyết định 21/12). Giữ nguyên lớp CSS ad-* (public/css/admin.css) và API Worker.
 - Giữ nút "Hỏi trợ lý"; khung trợ lý không có dòng chữ nhỏ cuối khung (đã xoá theo yêu cầu).
 - Tác giả bài: "Admin". Không có nút "Báo sai số liệu". Đầu trang chỉ có tiêu đề.
