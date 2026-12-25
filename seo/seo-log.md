@@ -57,6 +57,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 | 2026-12-24 | quy-dinh-giao-thong-moi-tu-1-1-2027 | quy định giao thông mới từ 1/1/2027 |
 | 2026-12-24 | mu-bao-hiem-dat-chuan | mũ bảo hiểm đạt chuẩn |
 | 2026-12-25 | honda-icon-e-gia-bao-nhieu | Honda ICON e giá bao nhiêu |
+| 2026-12-25 | lop-xe-may-bao-lau-thay | lốp xe máy bao lâu thay |
 
 ## Title/meta đã sửa (để đo lại sau ≥ 14 ngày)
 
@@ -91,6 +92,11 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
   - Kiểm trùng: thue-pin-vinfast-bao-nhieu-tien là hãng khác, chỉ dẫn link; tuổi được đi dẫn sang xe-may-dien-bao-nhieu-tuoi-duoc-di.
   - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: mốc 3 năm giữa mua và thuê pin đặt cạnh bảo hành 2 năm, pin mua lẻ đắt hơn mua kèm hơn 3 triệu, thuê pin + điện đắt hơn tiền xăng Vision khi đi 15–30 km/ngày, mua ngay hay chờ; (3) số có nguồn, phần tự tính ghi rõ giả định; (4) VAT 8% hết 31/12/2026, chưa thấy gia hạn; mẫu mới ghi rõ Honda chưa xác nhận; (4b) 3 nhóm khác nhau; (4c) giá đối chiếu thông báo của hãng; (5) không trùng; (6) link /xe-dien-hay-xe-xang, /gia-lan-banh, /chon-xe-may, 2 trang xe, 2 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: mở seo-research; các skill còn lại rà theo tiêu chí trong dang-bai.md, không chạy gói.
   - Ảnh: ảnh bìa từ trang tin Honda Việt Nam (lễ xuất xưởng ICON e:), Commons "Honda dealer, Au Co, West Lake" (đã dùng ở bài khác), Pexels 6491783 (phố Hà Nội), 34022739 (học sinh bên xe tay ga). Pexels, Pixabay, Commons không có ảnh ICON e: chụp ở Việt Nam.
+- **Trưa (12:13)**: đăng lop-xe-may-bao-lau-thay (từ khóa "lốp xe máy bao lâu thay", phụ "lốp xe máy bao nhiêu tiền", "xe máy thủng lốp có nên đi tiếp", "lốp xe máy hay bị xì dù không cán đinh"; https://camnangxeviet.com/blog/lop-xe-may-bao-lau-thay), chủ đề 2 của kế hoạch (16/25), nhóm sua-chua-bao-duong, cụm Nuôi xe. 15 số mới `lop-*`, tra 25/12/2026 (IRC Việt Nam 2025, sách hướng dẫn Honda Air Blade bản 9/2025, Shop2banh 14/10/2025).
+  - Title, 3 phương án: "…? Còn gai chưa chắc đã yên tâm" (chọn: nguyên cụm tìm kiếm, đánh vào chỗ hay hiểu sai, không lộ mốc); "…? Nhìn lốp sau trước khi đi xa"; "…? Xem dãy số này trước khi mua".
+  - Kiểm trùng: chưa bài hay trang công cụ nào nhắm từ khóa lốp; dây curoa, thay nhớt chỉ dẫn link.
+  - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: sách Honda đặt giới hạn gai lốp sau 2 mm, cao hơn mức chung 1,6 mm nên áp một mức cho hai bánh là thay lốp sau trễ; Air Blade 125 chở người phải bơm lốp sau 280 kPa còn bản 160 thì không; bảng đổi km ra thời gian; (3) số có nguồn, phần tự tính ghi rõ giả định; (4) không có nội dung luật: chưa đọc được nguyên văn quy định phạt về lốp xe máy nên bài không nêu; (4b) khác nhóm 2 bài còn lại; (4c) giới hạn mòn và áp suất lấy từ sách hãng, giá lốp nêu rõ là bảng tháng 10/2025; (5) không trùng; (6) link /chi-phi-nuoi-xe, /nuoi-xe-may, 3 trang xe, 2 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: mở seo-research; các skill còn lại rà theo tiêu chí trong dang-bai.md, không chạy gói.
+  - Ảnh (Pexels, chụp ở Việt Nam, xem lưới rồi ghim): 18715304 (thumbnail), 10030491 (lốp sau SH), 31582427 (hai người đi tay ga), 12741630 (thợ làm bánh xe ở xưởng Honda). Ba ảnh 18715304, 10030491, 12741630 đã dùng ở bài khác; kho không có ảnh cận gai lốp xe máy chụp ở Việt Nam.
 - **Việc dở**: sau 01/01/2027 sửa giá ICON e theo mức VAT mới, sau 10/01/2027 thêm mẫu xe máy điện mới của Honda (bài honda-icon-e-gia-bao-nhieu, mục "Mua ngay hay chờ").
 
 ### 2026-12-24
