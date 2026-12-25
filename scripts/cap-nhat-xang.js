@@ -1,4 +1,4 @@
-// Cập nhật giá xăng E10 RON 95-III (vùng 1) từ thông cáo báo chí của Petrolimex vào data/xang.json.
+// Cập nhật giá xăng E10 RON 95-III và dầu DO 0,05S-II từ thông cáo báo chí của Petrolimex vào data/xang.json.
 //   node scripts/cap-nhat-xang.js          kiểm tra kỳ điều chỉnh mới nhất; có giá mới đã kiểm tra → ghi file
 //   node scripts/cap-nhat-xang.js --do     chỉ dò (in nội dung nguồn), không ghi gì
 //   node scripts/cap-nhat-xang.js --lich-su   đọc các kỳ cũ còn trên trang Petrolimex mà lịch sử chưa có (cùng cách kiểm tra OCR + AI)
@@ -63,13 +63,28 @@ export const priceImage = (html) => priceImages(html)[0] || null;
 
 const toNum = (s) => Number(String(s).replace(/[.,\s]/g, ''));
 
-// Từ chữ OCR: dòng "Xăng E10 RON 95 Mức 3" (= RON 95-III). Bảng có cả "E10 RON 95 Mức 5" giá cao hơn,
-// nên bắt buộc thấy rõ "Mức 3" hoặc "-III"; không chắc thì trả null (thà không cập nhật còn hơn lấy nhầm dòng).
-// → 2 số đầu tiên dạng 23.450 / 23450 = vùng 1, vùng 2
-export function parseOcr(ocr) {
+// Hai dòng cần đọc trong bảng giá. Bảng có cả "E10 RON 95 Mức 5" và "Điêzen 0,001S Mức 5" giá cao hơn,
+// nên bắt buộc thấy rõ mức (Mức 3 / -III, 0,05S Mức 2 / -II); không chắc thì trả null (thà không cập nhật còn hơn lấy nhầm dòng).
+export const LOAI = {
+  ron95: {
+    ten: 'RON 95-III', product: 'Xăng E10 RON 95 Mức 3 (RON 95-III)',
+    dong: /E\s?1\s?0/i, muc: /95\s*(M[ứưu]c\s*3\b|[-–]\s*(III|Ill|lll|IIl|lIl)\b)/i,
+  },
+  dau: {
+    ten: 'DO 0,05S-II', product: 'Dầu điêzen 0,05S Mức 2 (DO 0,05S-II)',
+    dong: /[ĐD]i[êeéèẽ]\s?[zs]en|\bDO\b/i, muc: /0[.,]\s?05\s?S\s*(M[ứưu]c\s*2\b|[-–]\s*(II|ll|Il|lI)\b)/i,
+  },
+};
+const PROMPT = Object.fromEntries(Object.entries({
+  ron95: '"Xăng E10 RON 95 Mức 3" (còn gọi RON 95-III). KHÔNG lấy dòng "E10 RON 95 Mức 5", không lấy RON 92',
+  dau: '"Điêzen 0,05S Mức 2" (còn gọi DO 0,05S-II). KHÔNG lấy dòng "Điêzen 0,001S Mức 5", không lấy dầu hỏa, mazut',
+}).map(([k, dong]) => [k, `Ảnh là bảng giá bán lẻ xăng dầu của Petrolimex. Đọc đúng dòng ${dong}. Trả JSON {"vung1": số nguyên đồng/lít, "vung2": số nguyên đồng/lít, "ten_dong": "tên dòng đúng như trong ảnh"}. Không đoán; không đọc được thì trả {"vung1": null, "vung2": null}.`]));
+
+// Từ chữ OCR → 2 số đầu tiên dạng 23.450 / 23450 sau tên dòng = vùng 1, vùng 2
+export function parseOcr(ocr, loai = 'ron95') {
   const lines = String(ocr).split(/\r?\n/).map((l) => l.replace(/\s+/g, ' '));
-  const LEVEL = /95\s*(M[ứưu]c\s*3\b|[-–]\s*(III|Ill|lll|IIl|lIl)\b)/i;
-  const found = lines.filter((l) => /E\s?1\s?0/i.test(l) && LEVEL.test(l));
+  const { dong, muc: LEVEL } = LOAI[loai];
+  const found = lines.filter((l) => dong.test(l) && LEVEL.test(l));
   if (found.length !== 1) return null;
   const line = found[0];
   const rest = line.slice(line.search(LEVEL)).replace(LEVEL, ' ');
@@ -110,11 +125,10 @@ export async function geminiRead(buf, opts = {}) {
   throw last;
 }
 
-async function geminiOnce(buf, { key, model, fetchFn }) {
-  const prompt = 'Ảnh là bảng giá bán lẻ xăng dầu của Petrolimex. Đọc đúng dòng "Xăng E10 RON 95 Mức 3" (còn gọi RON 95-III). KHÔNG lấy dòng "E10 RON 95 Mức 5", không lấy RON 92. Trả JSON {"vung1": số nguyên đồng/lít, "vung2": số nguyên đồng/lít, "ten_dong": "tên dòng đúng như trong ảnh"}. Không đoán; không đọc được thì trả {"vung1": null, "vung2": null}.';
+async function geminiOnce(buf, { key, model, fetchFn, loai = 'ron95' }) {
   const r = await fetchFn(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
     method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': key }, signal: AbortSignal.timeout(120000),
-    body: JSON.stringify({ contents: [{ role: 'user', parts: [{ inline_data: { mime_type: 'image/jpeg', data: buf.toString('base64') } }, { text: prompt }] }], generationConfig: { temperature: 0, responseMimeType: 'application/json' } }),
+    body: JSON.stringify({ contents: [{ role: 'user', parts: [{ inline_data: { mime_type: 'image/jpeg', data: buf.toString('base64') } }, { text: PROMPT[loai] }] }], generationConfig: { temperature: 0, responseMimeType: 'application/json' } }),
   });
   if (!r.ok) throw new Error(`Gemini HTTP ${r.status}`);
   const data = await r.json();
@@ -122,8 +136,6 @@ async function geminiOnce(buf, { key, model, fetchFn }) {
   const j = JSON.parse(raw.replace(/^```(?:json)?|```$/g, '').trim());
   return { v1: j.vung1 == null ? null : toNum(j.vung1), v2: j.vung2 == null ? null : toNum(j.vung2), row: j.ten_dong || '' };
 }
-
-const PROMPT = 'Ảnh là bảng giá bán lẻ xăng dầu của Petrolimex. Đọc đúng dòng "Xăng E10 RON 95 Mức 3" (còn gọi RON 95-III). KHÔNG lấy dòng "E10 RON 95 Mức 5", không lấy RON 92. Trả JSON {"vung1": số nguyên đồng/lít, "vung2": số nguyên đồng/lít, "ten_dong": "tên dòng đúng như trong ảnh"}. Không đoán; không đọc được thì trả {"vung1": null, "vung2": null}.';
 
 // Gemini bận hoặc lỗi thì đọc ảnh bằng Groq (mô hình xem được ảnh). Vẫn chỉ là cách đọc thứ hai, phải khớp OCR.
 // Groq hay bỏ mô hình cũ (llama-4-scout tắt 17/07/2026, qwen3.6 tắt 14/09/2026): hỏi Groq danh sách mô hình đang bật,
@@ -140,26 +152,26 @@ export async function groqRead(buf, { models, key = process.env.GROQ_API_KEY, fe
   }
   throw last;
 }
-async function groqOnce(buf, { key, model, fetchFn }) {
+async function groqOnce(buf, { key, model, fetchFn, loai = 'ron95' }) {
   const r = await fetchFn('https://api.groq.com/openai/v1/chat/completions', {
     method: 'POST', headers: { 'content-type': 'application/json', authorization: `Bearer ${key}` }, signal: AbortSignal.timeout(90000),
-    body: JSON.stringify({ model, temperature: 0, response_format: { type: 'json_object' }, messages: [{ role: 'user', content: [{ type: 'text', text: PROMPT }, { type: 'image_url', image_url: { url: `data:image/jpeg;base64,${buf.toString('base64')}` } }] }] }),
+    body: JSON.stringify({ model, temperature: 0, response_format: { type: 'json_object' }, messages: [{ role: 'user', content: [{ type: 'text', text: PROMPT[loai] }, { type: 'image_url', image_url: { url: `data:image/jpeg;base64,${buf.toString('base64')}` } }] }] }),
   });
   if (!r.ok) throw new Error(`Groq HTTP ${r.status}`);
   const j = JSON.parse((await r.json()).choices?.[0]?.message?.content || '{}');
   return { v1: j.vung1 == null ? null : toNum(j.vung1), v2: j.vung2 == null ? null : toNum(j.vung2), row: j.ten_dong || '' };
 }
 
-export async function aiRead(buf, { gemini = geminiRead, groq = groqRead, log = console.log } = {}) {
-  try { return { ...(await gemini(buf)), by: 'Gemini' }; } catch (e) { log('Gemini lỗi:', e.message); }
-  try { return { ...(await groq(buf)), by: 'Groq' }; } catch (e) { log('Groq lỗi:', e.message); }
+export async function aiRead(buf, { gemini = geminiRead, groq = groqRead, log = console.log, loai = 'ron95' } = {}) {
+  try { return { ...(await gemini(buf, { loai })), by: 'Gemini' }; } catch (e) { log('Gemini lỗi:', e.message); }
+  try { return { ...(await groq(buf, { loai })), by: 'Groq' }; } catch (e) { log('Groq lỗi:', e.message); }
   return null;
 }
 
 // Kiểm tra số trước khi ghi. Trả danh sách lý do không đạt (rỗng = đạt).
-export function verify({ ocr, ai, previous }) {
+export function verify({ ocr, ai, previous, loai = 'ron95' }) {
   const e = [];
-  if (!ocr) e.push('OCR không tìm thấy dòng RON 95-III có đủ 2 giá');
+  if (!ocr) e.push(`OCR không tìm thấy dòng ${LOAI[loai].ten} có đủ 2 giá`);
   if (!ai || ai.v1 == null) e.push('AI (Gemini, Groq) không đọc được giá');
   if (ocr && ai && ai.v1 != null && (ocr.v1 !== ai.v1 || ocr.v2 !== ai.v2)) e.push(`hai cách đọc không khớp: OCR ${ocr.v1}/${ocr.v2}, ${ai.by || 'AI'} ${ai.v1}/${ai.v2}`);
   const v = ocr || ai;
@@ -193,17 +205,15 @@ function saveHistory(item) {
   fs.writeFileSync(HISTORY, JSON.stringify(addHistory(hist, item), null, 2) + '\n');
 }
 
-export function record({ v1, v2, notice, today, previous = null }) {
-  return {
-    note: 'Cập nhật tự động mỗi ngày bởi scripts/cap-nhat-xang.js (GitHub Actions) từ thông cáo báo chí Petrolimex. Không sửa tay trừ khi tắt cập nhật tự động.',
-    ron95: {
-      price: v1, example: false, product: 'Xăng E10 RON 95 Mức 3 (RON 95-III)', region: 'Vùng 1', priceRegion2: v2,
-      effective: notice.effective,
-      source: { name: 'Petrolimex', url: notice.url, accessed: today },
-      ...(previous ? { previous } : {}),
-    },
-  };
-}
+const NOTE = 'Cập nhật tự động mỗi ngày bởi scripts/cap-nhat-xang.js (GitHub Actions) từ thông cáo báo chí Petrolimex. Không sửa tay trừ khi tắt cập nhật tự động.';
+const banGhi = (loai, { v1, v2, notice, today, previous }) => ({
+  price: v1, example: false, product: LOAI[loai].product, region: 'Vùng 1', priceRegion2: v2,
+  effective: notice.effective,
+  source: { name: 'Petrolimex', url: notice.url, accessed: today },
+  ...(previous ? { previous } : {}),
+});
+// Ghi giá mới của một loại (ron95 | dau), giữ nguyên loại kia
+export const record = ({ data = {}, loai = 'ron95', ...r }) => ({ ...data, note: NOTE, [loai]: banGhi(loai, r) });
 
 async function probe() {
   const n = latestNotice((await get(LIST)).body);
@@ -220,7 +230,7 @@ async function probe() {
   const buf = (await get(img, { binary: true })).body;
   fs.writeFileSync('bang-gia.jpg', buf); // Action tải lên làm artifact để người xem đối chiếu
   for (const psm of ['4', '6']) {
-    try { const o = ocrImage(buf, psm); console.log(`--- OCR psm ${psm} ---\n${o}\n--- đọc được:`, parseOcr(o)); } catch (e) { console.log('OCR lỗi:', e.message); }
+    try { const o = ocrImage(buf, psm); console.log(`--- OCR psm ${psm} ---\n${o}\n--- đọc được:`, parseOcr(o), parseOcr(o, 'dau')); } catch (e) { console.log('OCR lỗi:', e.message); }
   }
   const gk = process.env.GEMINI_API_KEY, qk = process.env.GROQ_API_KEY;
   if (gk) for (const model of geminiOrder(GEMINI_VISION, await geminiModels(gk)).slice(0, 4)) { try { console.log(`Gemini ${model}:`, await geminiOnce(buf, { key: gk, model, fetchFn: fetch })); } catch (e) { console.log(`Gemini ${model} lỗi:`, e.message); } }
@@ -228,24 +238,24 @@ async function probe() {
 }
 
 // Đọc giá trong ảnh bảng giá của một kỳ bằng 2 cách; không khớp hoặc bất thường thì ném lỗi
-async function readNotice(notice, prev) {
+async function readNotice(notice, prev, loai = 'ron95') {
   const imgs = priceImages((await get(notice.url)).body);
   if (!imgs.length) throw Object.assign(new Error(`Không thấy ảnh bảng giá trong ${notice.url}`), { code: 2 });
-  // Thử từng ảnh (tối đa 3): ảnh nào OCR thấy dòng RON 95-III thì dùng; không ảnh nào thấy thì để AI đọc ảnh đầu
+  // Thử từng ảnh (tối đa 3): ảnh nào OCR thấy dòng cần đọc thì dùng; không ảnh nào thấy thì để AI đọc ảnh đầu
   let img = imgs[0], buf = null, ocr = null, ai = null;
   for (const u of imgs.slice(0, 3)) {
     const b = (await get(u, { binary: true })).body;
     buf ||= b;
     for (const psm of ['4', '6']) {
-      try { const o = ocrImage(b, psm); ocr = parseOcr(o); console.log(`OCR ${u.split('/').pop()} psm ${psm}:`, ocr || o.slice(0, 800)); } catch (e) { console.log('OCR lỗi:', e.message); }
+      try { const o = ocrImage(b, psm); ocr = parseOcr(o, loai); console.log(`OCR ${u.split('/').pop()} psm ${psm}:`, ocr || o.slice(0, 800)); } catch (e) { console.log('OCR lỗi:', e.message); }
       if (ocr) break;
     }
     if (ocr) { img = u; buf = b; break; }
   }
-  ai = await aiRead(buf);
+  ai = await aiRead(buf, { loai });
   console.log('AI đọc ảnh:', ai);
-  const errors = verify({ ocr, ai, previous: prev });
-  if (errors.length) throw Object.assign(new Error(`Kỳ ${notice.effective}: chưa cập nhật vì ${errors.join('; ')}. Ảnh: ${img} · Thông cáo: ${notice.url}`), { code: 2 });
+  const errors = verify({ ocr, ai, previous: prev, loai });
+  if (errors.length) throw Object.assign(new Error(`Kỳ ${notice.effective}: chưa cập nhật giá ${LOAI[loai].ten} vì ${errors.join('; ')}. Ảnh: ${img} · Thông cáo: ${notice.url}`), { code: 2 });
   return ocr;
 }
 
@@ -292,20 +302,45 @@ async function fillHistory() {
   if (added) out('summary', `thêm ${added} kỳ cũ vào lịch sử`);
 }
 
+const vnd = (n) => n.toLocaleString('vi-VN');
+const save = (data) => fs.writeFileSync(FILE, JSON.stringify(data, null, 2) + '\n');
+
 async function main() {
   const out = (k, v) => process.env.GITHUB_OUTPUT && fs.appendFileSync(process.env.GITHUB_OUTPUT, `${k}=${v}\n`);
-  const prev = JSON.parse(fs.readFileSync(FILE, 'utf8')).ron95;
-  const notice = latestNotice((await get(LIST)).body);
+  let data = JSON.parse(fs.readFileSync(FILE, 'utf8'));
+  const list = notices((await get(LIST)).body), notice = list[0];
   if (!notice) throw Object.assign(new Error('Không tìm thấy thông cáo điều chỉnh giá nào trên trang Petrolimex (có thể trang đã đổi cấu trúc).'), { code: 2 });
-  if (prev.effective === notice.effective && !prev.example) { console.log(`Giá không đổi (kỳ ${notice.effective}).`); out('changed', 'false'); return; }
-  console.log(`Kỳ mới: ${notice.effective} ${notice.url}`);
-  const ocr = await readNotice(notice, prev);
   const today = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10);
-  fs.writeFileSync(FILE, JSON.stringify(record({ v1: ocr.v1, v2: ocr.v2, notice, today, previous: previousOf(prev) }), null, 2) + '\n');
-  saveHistory({ effective: notice.effective, price: ocr.v1, priceRegion2: ocr.v2, url: notice.url });
-  console.log(`Đã cập nhật: ${ocr.v1} đ/lít (vùng 1), ${ocr.v2} đ/lít (vùng 2), từ ${notice.effective}.`);
-  out('changed', 'true');
-  out('summary', `${ocr.v1.toLocaleString('vi-VN')} đ/lít từ ${notice.effective.replace('T', ' ')}`);
+  const done = [];
+  const { ron95 } = data;
+  if (ron95.example || ron95.effective !== notice.effective) {
+    console.log(`Kỳ mới: ${notice.effective} ${notice.url}`);
+    const r = await readNotice(notice, ron95);
+    data = record({ data, ...r, notice, today, previous: previousOf(ron95) });
+    save(data);
+    saveHistory({ effective: notice.effective, price: r.v1, priceRegion2: r.v2, url: notice.url });
+    done.push(`xăng ${vnd(r.v1)} đ/lít`);
+  }
+  // Giá dầu đọc riêng: chưa đọc được thì giữ giá dầu cũ, không cản giá xăng; lượt sau đọc lại
+  if (data.dau?.effective !== notice.effective) {
+    try {
+      let previous = previousOf(data.dau);
+      if (!previous && list[1]) { // lần đầu: đọc cả kỳ trước để có mức tăng/giảm
+        const p = await readNotice(list[1], null, 'dau');
+        previous = { price: p.v1, priceRegion2: p.v2, effective: list[1].effective, url: list[1].url };
+      }
+      const r = await readNotice(notice, previous, 'dau');
+      data = record({ data, loai: 'dau', ...r, notice, today, previous });
+      save(data);
+      done.push(`dầu ${vnd(r.v1)} đ/lít`);
+    } catch (e) {
+      if (!done.length) throw e;
+      console.log(e.message);
+    }
+  }
+  if (!done.length) console.log(`Giá không đổi (kỳ ${notice.effective}).`);
+  else { console.log(`Đã cập nhật ${done.join(', ')} (vùng 1), từ ${notice.effective}.`); out('summary', `${done.join(', ')} từ ${notice.effective.replace('T', ' ')}`); }
+  out('changed', String(done.length > 0));
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {

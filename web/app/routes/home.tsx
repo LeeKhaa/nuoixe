@@ -10,10 +10,24 @@ import { parseSo, formatSo, formatVND } from '../../../app/models/so.js';
 
 type QCar = { slug: string; name: string; l100: number; selected: boolean };
 type Quick = { km: number; days: number; price: number; brands: { brand: string; cars: QCar[] }[] };
-type Region = { label: string; price: string; dir?: string; arrow?: string; word?: string; diff?: string; prevPrice?: string; same?: boolean };
+type Region = { price: string; dir?: string; arrow?: string; word?: string; diff?: string };
+type Fuel = { name: string; date: string; time: string; v1: Region; v2: Region | null };
 type Mile = { date: string; dateText: string; title: string; desc: string; done: boolean };
 
 export const loader = () => page.home().data as ViewData;
+
+// Một nửa khung giá: tên loại, vùng 1 (giá lớn, ngày áp dụng cùng hàng), vùng 2 một dòng
+const Delta = ({ r }: { r: Region }) => (r.dir ? <span className={`hm-delta hm-delta--${r.dir}`}><span aria-hidden="true">{r.arrow}</span><span className="visually-hidden">{r.word}</span> {r.diff}</span> : null);
+const FuelItem = ({ x }: { x: Fuel }) => (
+  <div className="hm-fuel__i">
+    <h3 className="hm-fuel__n">{x.name}</h3>
+    <dl className="hm-fuel__d">
+      <dt>Vùng 1 <span className="hm-fuel__date">từ <span className="hm-fuel__time">{x.time} </span>{x.date}</span></dt>
+      <dd className="hm-fuel__price"><strong>{x.v1.price}</strong><span>đ/lít</span><Delta r={x.v1} /></dd>
+      {x.v2 && <div className="hm-fuel__v2"><dt>Vùng 2</dt><dd><b>{x.v2.price}</b> đ/lít <Delta r={x.v2} /></dd></div>}
+    </dl>
+  </div>
+);
 
 // Khung "Tiền xăng mỗi tháng": tính lại bằng model của trang Chi phí khi đổi xe hoặc quãng đường
 function QuickFuel({ q }: { q: Quick }) {
@@ -96,7 +110,7 @@ export default function Home({ loaderData: d }: Route.ComponentProps) {
   const [today, setToday] = useState('');
   useEffect(() => setToday(new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10)), []);
   const lead = d.lead as PostCard | undefined;
-  const f = d.fuel, fees = d.fees;
+  const fuels = d.fuel as Fuel[], fees = d.fees;
   const topics = d.topics as { label: string; href: string; posts: { href: string; title: string }[] }[];
 
   return (
@@ -105,14 +119,10 @@ export default function Home({ loaderData: d }: Route.ComponentProps) {
         <div className="container hm-top__in">
           <h1 id="hm-h" className="visually-hidden">Nuôi xe máy mỗi tháng hết bao nhiêu? Tính tiền xăng theo mẫu xe</h1>
           {d.quick && <QuickFuel q={d.quick} />}
-          {f && <section className="hm-fuel" aria-labelledby="gia-xang">
-            <div className="hm-panel__h"><h2 id="gia-xang">Giá xăng hôm nay</h2><a href="/gia-xang">Lịch sử giá</a></div>
-            <dl className="hm-fuel__g">
-              {(f.regions as Region[]).map((r) => <div key={r.label}><dt>{r.label}</dt><dd className="hm-fuel__price"><strong>{r.price}</strong><span>đ/lít</span></dd>
-                <dd className="hm-fuel__row">{r.dir && <span className={`hm-delta hm-delta--${r.dir}`}><span aria-hidden="true">{r.arrow}</span><span className="visually-hidden">{r.word}</span> {r.diff} đ</span>}<span className="hm-fuel__sub">{r.dir && `Kỳ trước ${r.prevPrice}`}{r.same && 'Không đổi so với kỳ trước'}</span></dd></div>)}
-            </dl>
-            <p className="hm-fuel__foot"><span>{f.product}</span><span>Áp dụng từ <b className="hm-fuel__date">{f.date}</b> {f.time} · {f.weekday}</span></p>
-          </section>}
+          <section className="hm-fuel" aria-labelledby="gia-xang">
+            <div className="hm-panel__h"><h2 id="gia-xang">Giá xăng, dầu hôm nay</h2><a href="/gia-xang">Lịch sử giá</a></div>
+            <div className="hm-fuel__g">{fuels.map((x) => <FuelItem x={x} key={x.name} />)}</div>
+          </section>
         </div>
       </section>
 

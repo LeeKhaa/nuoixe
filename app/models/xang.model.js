@@ -2,6 +2,7 @@
 import data from '../../data/xang.json' with { type: 'json' };
 
 export const ron95 = () => data.ron95;
+export const dau = () => data.dau || null; // dầu DO 0,05S-II; null khi chưa đọc được kỳ nào
 
 // Ghi chú ngắn đặt sau giá: "số ví dụ" hoặc "giá vùng 1 từ 03/12/2026"
 export function fuelNote(x = data.ron95) {

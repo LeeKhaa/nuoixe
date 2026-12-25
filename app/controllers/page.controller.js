@@ -1,7 +1,7 @@
 // Controller: nhận yêu cầu → (gọi model) → chọn view + dữ liệu cho view.
 // Không tự tính toán; công thức nằm trong app/models.
 import * as blog from '../models/blog.model.js';
-import { ron95, change, nextAdjustment } from '../models/xang.model.js';
+import { ron95, dau, change } from '../models/xang.model.js';
 import { fuelMonthly } from '../models/chiphi.model.js';
 import * as moc from '../models/moc.model.js';
 import fees from '../../data/phi-lan-banh.json' with { type: 'json' };
@@ -15,35 +15,18 @@ import * as cum from '../models/cum.model.js';
 const WEEKDAYS = ['Chủ nhật', 'Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sáu', 'Thứ Bảy'];
 const weekday = (iso) => WEEKDAYS[new Date(`${iso.slice(0, 10)}T00:00:00Z`).getUTCDay()];
 
-// Khối giá xăng: giá kỳ này, chênh so với kỳ trước, kỳ điều chỉnh tới
-function fuelBlock(today) {
-  const x = ron95();
-  const ch = change(x);
-  const next = nextAdjustment(x.effective, today);
-  const block = {
-    price: formatSo(x.price), product: x.product.replace(/\s*\(.*\)/, '').replace('Mức 3', '-III').replace(' -III', '-III'),
-    region: x.region.toLowerCase(), example: !!x.example,
-    time: x.effective.slice(11, 16), date: formatDate(x.effective.slice(0, 10)), weekday: weekday(x.effective),
-    next: next && { iso: next, date: formatDate(next), weekday: weekday(next) },
-    source: x.source?.url,
-  };
-  // Giá từng vùng kèm chênh so với kỳ trước của chính vùng đó
-  const region = (label, now, before) => {
-    const r = { label, price: formatSo(now) };
+// Khối giá xăng, dầu: mỗi loại một nửa khung; giá từng vùng kèm chênh so với kỳ trước của chính vùng đó
+function fuelItem(name, x) {
+  if (!x) return null;
+  const before = change(x)?.previous || {};
+  const region = (now, old) => {
     if (!Number.isFinite(now)) return null;
-    if (!Number.isFinite(before)) return r;
-    const d = now - before;
-    if (d === 0) return { ...r, same: true, prevPrice: formatVND(before) };
-    return { ...r, dir: d < 0 ? 'down' : 'up', arrow: d < 0 ? '▼' : '▲', word: d < 0 ? 'giảm' : 'tăng', diff: formatSo(Math.abs(d)), prevPrice: formatVND(before) };
+    const d = Number.isFinite(old) ? now - old : 0;
+    return { price: formatSo(now), ...(d ? { dir: d < 0 ? 'down' : 'up', arrow: d < 0 ? '▼' : '▲', word: d < 0 ? 'giảm' : 'tăng', diff: formatSo(Math.abs(d)) } : {}) };
   };
-  block.regions = [region('Vùng 1', x.price, ch?.previous.price), region('Vùng 2', x.priceRegion2, ch?.previous.priceRegion2)].filter(Boolean);
-  if (ch && ch.diff !== 0) {
-    Object.assign(block, {
-      dir: ch.diff < 0 ? 'down' : 'up', arrow: ch.diff < 0 ? '▼' : '▲', diff: formatSo(Math.abs(ch.diff)), prevPrice: formatVND(ch.previous.price), word: ch.diff < 0 ? 'giảm' : 'tăng',
-    });
-  } else if (ch) block.same = formatVND(ch.previous.price);
-  return block;
+  return { name, date: formatDate(x.effective.slice(0, 10)), time: x.effective.slice(11, 16), v1: region(x.price, before.price), v2: region(x.priceRegion2, before.priceRegion2) };
 }
+const fuelBlock = () => [fuelItem('Xăng E10 RON 95-III', ron95()), fuelItem('Dầu DO 0,05S-II', dau())].filter(Boolean);
 
 // Khối thuế phí khi mua xe mới: bảng theo khu vực
 function feesBlock() {
@@ -113,7 +96,7 @@ export function home(today = moc.vnToday()) {
     data: {
       ...meta({ path: '/', ld: [{ '@context': 'https://schema.org', '@graph': [websiteLd(), organizationLd({ full: true })] }], description: 'Nuôi xe máy mỗi tháng hết bao nhiêu? Tính tiền xăng, gửi xe, bảo dưỡng theo mẫu xe của bạn. Tính trả góp và lãi suất thật. Miễn phí, không cần đăng ký.' }),
       icons: ICONS,
-      fuel: fuelBlock(today),
+      fuel: fuelBlock(),
       quick: quickBlock(cars),
       fees: feesBlock(),
       ...postsBlock(),

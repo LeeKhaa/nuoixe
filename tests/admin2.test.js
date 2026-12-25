@@ -270,6 +270,12 @@ test('sửa giá xăng: kỳ mới đẩy kỳ cũ thành kỳ trước, ghi l�
   assert.ok(editXang(XANG, LICH, { price: 1873, effective: NEW, url }, NOW).errors);
   assert.ok(editXang(XANG, LICH, { price: 19000, effective: NEW, url: 'http://x' }, NOW).errors);
   assert.ok(editXang(XANG, LICH, { price: 19000, effective: LATER, url }, NOW).errors, 'ngày tương lai');
+  // Giá dầu: nhập thì sửa kèm, bỏ trống thì giữ nguyên
+  const co = { ...XANG, dau: { price: 22000, priceRegion2: 22440, effective: XANG.ron95.effective, source: XANG.ron95.source } };
+  const d = editXang(co, LICH, { price: 19000, priceRegion2: 19380, dau: 22500, dauRegion2: 22950, effective: NEW, url }, NOW).xang.dau;
+  assert.deepEqual([d.price, d.priceRegion2, d.previous.price, d.effective], [22500, 22950, 22000, NEW]);
+  assert.deepEqual(editXang(co, LICH, { price: 19000, effective: NEW, url }, NOW).xang.dau, co.dau);
+  assert.ok(editXang(co, LICH, { price: 19000, dau: 225, effective: NEW, url }, NOW).errors);
 });
 
 test('sửa giá xe: tính lại khoảng giá từ phiên bản, ghi nguồn + ngày tra, dữ liệu vẫn hợp lệ', () => {

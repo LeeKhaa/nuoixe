@@ -117,3 +117,17 @@ test('Groq: mô hình đã tắt (404) thì thử mô hình sau', async () => {
   assert.deepEqual(seen, ['cu', 'moi']);
   assert.equal(r.v1, 18580);
 });
+
+test('dầu: đọc đúng dòng DO 0,05S-II, không nhầm 0,001S; ghi dầu không đụng giá xăng', () => {
+  const ocr = 'Xăng E10 RON 95 Mức 3 Déngllit 18.630 19.000\nĐiêzen 0,001S Mức 5 Déng/lit 24.450 24.930\nĐiêzen 0,05S Mức 2 Déng/lit 22.350 22.790\nDầu hỏa 2 - K Đồngflít 22.020 22.460';
+  assert.deepEqual({ ...parseOcr(ocr, 'dau'), line: undefined }, { v1: 22350, v2: 22790, line: undefined });
+  assert.equal(parseOcr(ocr).v1, 18630);
+  assert.equal(parseOcr('Điêzen 0,001S Mức 5 Déng/lit 24.450 24.930', 'dau'), null);
+  assert.equal(parseOcr('Điêzen00588Mức2 | Đồng | 22350 [| 22/790 _', 'dau'), null, 'chữ mờ thì không đoán');
+  assert.match(verify({ ocr: null, ai: { v1: 1, v2: 1 }, loai: 'dau' }).join(), /DO 0,05S-II/);
+  const notice = { url: 'https://x', effective: '2026-12-24T15:00' };
+  const r = record({ data: { ron95: { price: 18630 } }, loai: 'dau', v1: 22350, v2: 22790, notice, today: '2026-12-25' });
+  assert.equal(r.ron95.price, 18630);
+  assert.equal(r.dau.price, 22350);
+  assert.match(r.dau.product, /0,05S/);
+});
