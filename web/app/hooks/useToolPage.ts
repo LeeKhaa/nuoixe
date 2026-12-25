@@ -20,9 +20,9 @@ export function dem(data: string | { n: string; [k: string]: unknown }, again = 
   } catch { /* không đếm được thì thôi */ }
 }
 
-// Tên trang để đếm: /gia-lan-banh/<xe> gom chung, /.../cau-12 gom chung
+// Tên trang để đếm: /gia-lan-banh/<xe>, /so-sanh-o-to/<cặp> gom chung, /.../cau-12 gom chung
 export const toolName = (path: string) => {
-  const p = path.replace(/\/+$/, '').slice(1).replace(/\/cau-\d+$/, '/cau').replace(/^gia-lan-banh\/.+$/, 'gia-lan-banh/xe');
+  const p = path.replace(/\/+$/, '').slice(1).replace(/\/cau-\d+$/, '/cau').replace(/^(gia-lan-banh|so-sanh-o-to)\/.+$/, '$1/xe');
   const name = (p || 'trang-chu').replace(/\//g, '.');
   return /^[a-z0-9][a-z0-9.-]{1,59}$/.test(name) ? name : '';
 };

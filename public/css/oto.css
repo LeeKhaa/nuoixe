@@ -1,0 +1,166 @@
+/* Trang ô tô: /o-to, /o-to/hang/<hãng>, /o-to/<mã>, so sánh, trả góp, chi phí, lăn bánh ô tô.
+   Chỉ các trang này tải tệp này (meta css trong app/controllers/shared.js). Điện thoại: khối @media cuối tệp. */
+
+.oto-h1 { margin: 0; }
+.oto-page .tk-rows .is-total { border-top-color: var(--ink); }
+.oto-page .tk-rows .is-total dt, .oto-page .tk-rows .is-total dd { color: var(--ink); font-weight: 700; }
+.oto-pad { margin: 0; padding: 0 18px 12px; }
+.oto-two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3); }
+.oto-own { margin: var(--space-3) 0 0; }
+
+/* Ảnh nhỏ + tên xe trong bảng, danh sách */
+.oto-cell { display: flex; align-items: center; gap: var(--space-3); min-width: 0; }
+.oto-cell__img { flex: none; width: 96px; height: 58px; object-fit: contain; border-radius: var(--radius-sm); background: var(--surface); }
+.oto-cell__text { display: flex; flex-direction: column; min-width: 0; }
+.oto-cell__text a { color: var(--ink); font-weight: 600; text-decoration: none; }
+.oto-cell__text a:hover { color: var(--primary); text-decoration: underline; }
+.oto-cell__sub { font-size: 14px; line-height: 20px; font-weight: 400; color: var(--muted); }
+
+.oto-cell__body { display: none; } /* bảng rộng đã có cột Kiểu dáng */
+
+/* ---------- Danh sách ---------- */
+.oto-filter { display: grid; grid-template-columns: minmax(200px, 1.4fr) repeat(6, minmax(0, 1fr)); gap: var(--space-3); }
+.oto-filter .field__label { font-weight: 500; font-size: 14px; color: var(--muted); }
+.oto-filter .select { padding: 0 34px 0 12px; background-position: right 10px center; font-size: 15px; }
+.oto-count { display: flex; align-items: center; gap: var(--space-2); margin: 0; min-height: 44px; color: var(--muted); }
+.oto-count b { color: var(--ink); }
+.oto-table td, .oto-table tbody th { padding-block: var(--space-2); vertical-align: middle; }
+html.js .oto-table .is-more { display: none; }
+.oto-more { align-self: center; }
+.oto-brands { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-5); margin-top: var(--space-3); }
+.oto-brands a { display: inline-flex; align-items: center; gap: var(--space-2); min-height: 32px; text-decoration: none; }
+.oto-brands a:hover { text-decoration: underline; }
+.oto-brands a[aria-current="page"] { font-weight: 700; }
+
+/* ---------- Trang hãng ---------- */
+.oto-brand__model th { padding-top: var(--space-5); background: var(--bg); }
+.oto-brand__model a { font-size: 17px; }
+.oto-brand tbody tr:not(.oto-brand__model) th { padding-left: 120px; font-weight: 400; }
+
+/* ---------- Trang một mẫu xe ---------- */
+.oto-hero { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-7); align-items: start; }
+.oto-hero > .oto-sum:only-child { grid-column: 1 / -1; }
+.oto-sum { display: flex; flex-direction: column; gap: var(--space-5); min-width: 0; }
+.oto-tags { display: flex; flex-wrap: wrap; margin: 0; color: var(--muted); }
+.oto-tags span:not(:last-child)::after { content: "·"; margin-inline: var(--space-2); }
+.oto-sum__price { display: flex; flex-wrap: wrap; gap: var(--space-4) var(--space-7); margin: 0; }
+.oto-sum__price dt, .oto-facts dt { font-size: 14px; line-height: 20px; color: var(--muted); }
+.oto-sum__price dd { margin: 0; font-size: 28px; line-height: 36px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.oto-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 var(--space-5); margin: 0; border-bottom: 1px solid var(--line); }
+.oto-facts div { padding: var(--space-3) 0; border-top: 1px solid var(--line); min-width: 0; }
+.oto-facts dd { margin: 0; font-weight: 600; font-size: 15px; line-height: 22px; overflow-wrap: anywhere; }
+.oto-list { list-style: none; margin: var(--space-3) 0 0; padding: 0; }
+.oto-list li { padding: var(--space-2) 0; border-bottom: 1px solid var(--line); }
+.oto-list + p { margin: var(--space-3) 0 0; }
+.oto-price td, .oto-price th { vertical-align: middle; }
+
+/* Nguồn số liệu */
+.oto-src { font-size: 14px; line-height: 20px; color: var(--muted); }
+.oto-src > summary { cursor: pointer; font-weight: 600; min-height: 32px; display: flex; align-items: center; list-style: none; }
+.oto-src > summary::-webkit-details-marker { display: none; }
+.oto-src > summary::after, .oto-page .tk-note > summary::after { content: "▾"; margin-left: var(--space-2); }
+.oto-page .tk-note > summary { list-style: none; }
+.oto-src dl { margin: var(--space-2) 0 0; }
+.oto-src dl div { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: var(--space-3); padding: var(--space-1) 0; }
+.oto-src dd { margin: 0; display: flex; flex-direction: column; gap: 2px; }
+.oto-src a { color: inherit; }
+
+/* Ảnh xoay 360° + chọn màu (components/oto/Car360.tsx) */
+.car360 { margin: 0; display: flex; flex-direction: column; align-items: center; gap: var(--space-3); min-width: 0; }
+.car360__stage { position: relative; width: 100%; user-select: none; touch-action: pan-y; border-radius: var(--radius-md); background: var(--surface); overflow: hidden; }
+.car360__stage.is-spin { cursor: grab; }
+.car360__stage.is-spin:active { cursor: grabbing; }
+.car360__stage:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.car360__img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.car360__spin { position: absolute; inset: 0; background-repeat: no-repeat; background-color: var(--surface); }
+.car360__turn { display: flex; align-items: center; gap: var(--space-3); color: var(--muted); }
+.car360__turn button { width: 44px; height: 44px; display: grid; place-items: center; border: 1px solid var(--line-strong); border-radius: var(--radius-pill); background: var(--raised); color: var(--ink); cursor: pointer; }
+.car360__turn button:hover { border-color: var(--ink); background: var(--surface); }
+.car360__turn button:disabled { opacity: .45; cursor: default; }
+.car360__turn button:last-child svg { transform: rotate(180deg); }
+.car360__colors { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-1); }
+.car360__swatch { display: inline-flex; align-items: center; justify-content: center; width: var(--touch-min); height: var(--touch-min); padding: 0; border: 2px solid transparent; border-radius: var(--radius-pill); background: none; cursor: pointer; }
+.car360__swatch[aria-pressed="true"] { border-color: var(--primary); }
+.car360__swatch:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.car360__dot { width: 28px; height: 28px; border-radius: var(--radius-pill); border: 1px solid var(--line-strong); background: var(--line); }
+
+/* ---------- Bảng thông số ---------- */
+/* Các nhóm nằm sát nhau: .spec bọc ngoài để không dính khoảng cách của .xe-section */
+.spec-group { border-top: 1px solid var(--line); }
+.spec-group:last-of-type { border-bottom: 1px solid var(--line); }
+.spec-group > summary { cursor: pointer; display: flex; align-items: center; justify-content: space-between; min-height: 48px; padding: var(--space-2) 0; font-weight: 600; font-size: 17px; color: var(--ink); list-style: none; }
+.spec-group > summary::-webkit-details-marker { display: none; }
+.spec-group > summary::after { content: ""; flex: none; width: 9px; height: 9px; margin-right: var(--space-2); border: solid var(--muted); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.spec-group[open] > summary::after { transform: rotate(-135deg); }
+.spec-group > .table-wrap, .spec-group > .table { margin-bottom: var(--space-4); }
+.spec-table th[scope="row"], .oto-vs__table th[scope="row"] { font-weight: 400; color: var(--muted); white-space: normal; }
+.spec-table { --cot-dau: 220px; --cot: 150px; table-layout: fixed; min-width: calc(var(--cot-dau) + var(--n) * var(--cot)); } /* --n = số phiên bản */
+.spec-table--multi th:first-child { width: var(--cot-dau); }
+.spec-table:not(.spec-table--multi) { min-width: 0; }
+.spec-table:not(.spec-table--multi) th[scope="row"] { width: 50%; }
+.spec-table--multi thead th { white-space: normal; vertical-align: bottom; }
+.spec-table--multi th:first-child { position: sticky; left: 0; z-index: 1; background: var(--bg); }
+.spec-cell--yes { color: var(--success); font-weight: 600; }
+.spec-cell--no, .spec-cell--none { color: var(--muted); }
+
+/* ---------- So sánh 2 xe ---------- */
+.oto-pair { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: var(--space-4); align-items: end; margin-bottom: var(--space-5); }
+.oto-pair__swap { width: 52px; min-height: var(--control-h); padding: 0; }
+.oto-vs { display: flex; flex-direction: column; gap: 0; }
+.oto-vs__table { table-layout: fixed; width: 100%; }
+.oto-vs__table th[scope="row"], .oto-vs__head thead td { width: 28%; }
+.oto-vs__table td, .oto-vs__table th { overflow-wrap: anywhere; white-space: normal; }
+.oto-vs__head thead th { text-align: left; vertical-align: bottom; padding-bottom: var(--space-3); }
+.oto-vs__head thead th a { font-size: 18px; line-height: 26px; font-weight: 700; color: var(--ink); text-decoration: none; }
+.oto-vs__head thead th a:hover { text-decoration: underline; }
+.oto-vs__head thead td { border-bottom: 1px solid var(--ink); }
+.oto-vs__head img { width: 100%; max-width: 340px; height: auto; aspect-ratio: 5 / 3; object-fit: contain; margin-bottom: var(--space-3); border-radius: var(--radius-sm); background: var(--surface); }
+.oto-vs__bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-3); margin-top: var(--space-6); }
+.oto-vs__bar h2, .oto-say h2 { margin: 0; }
+.oto-check { display: inline-flex; align-items: center; gap: var(--space-2); min-height: 44px; cursor: pointer; }
+.oto-check input { width: 20px; height: 20px; accent-color: var(--primary); }
+.oto-say { margin-top: var(--space-6); }
+.oto-say ul { margin: var(--space-3) 0 0; padding-left: 20px; }
+.oto-say li + li { margin-top: var(--space-1); }
+.oto-vs .btn-row { margin: var(--space-5) 0 var(--space-3); }
+.oto-pairs { margin-top: var(--space-7); }
+.oto-pairs ul { columns: 3; column-gap: var(--space-6); list-style: none; margin: var(--space-3) 0 0; padding: 0; }
+.oto-pairs li { break-inside: avoid; }
+.oto-pairs a { display: inline-flex; align-items: center; min-height: 36px; text-decoration: none; }
+.oto-pairs a:hover { text-decoration: underline; }
+
+@media (max-width: 1199px) { .oto-filter { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (max-width: 899px) {
+  .oto-hero { grid-template-columns: minmax(0, 1fr); gap: var(--space-5); }
+  .oto-filter { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .oto-filter__q { grid-column: 1 / -1; }
+  .oto-filter .select, .oto-filter .field__input { font-size: 16px; }
+  .oto-sum__price dd { font-size: 24px; line-height: 32px; }
+  .oto-sum .btn-row .btn { flex: 1 1 calc(50% - var(--space-3)); }
+  .oto-sum .btn-row .btn--primary { flex-basis: 100%; }
+  .oto-src > summary, .oto-brands a, .oto-pairs a { min-height: 44px; }
+  .oto-brands { gap: 0 var(--space-5); }
+  .oto-pairs ul { columns: 2; }
+}
+@media (max-width: 599px) {
+  .oto-cell__body { display: inline; }
+  .oto-cell__n { display: none; }
+  .oto-cell__img { width: 80px; height: 48px; }
+  .oto-cell__text a { display: inline-flex; align-items: center; min-height: 40px; min-width: 44px; }
+  .oto-cell__sub { margin-top: calc(var(--space-2) * -1); }
+  .oto-brand tbody tr:not(.oto-brand__model) th { padding-left: 0; }
+  .spec-table { --cot-dau: 128px; --cot: 118px; }
+  .oto-pair { grid-template-columns: minmax(0, 1fr) 48px; gap: var(--space-3); }
+  .oto-pair > .field { grid-column: 1; }
+  .oto-pair__swap { grid-column: 2; grid-row: 1 / span 2; align-self: center; width: 48px; }
+  .oto-vs__table td, .oto-vs__table th { padding-inline: var(--space-2); font-size: 14px; }
+  .oto-vs__table th[scope="row"], .oto-vs__head thead td { width: 30%; padding-left: 0; }
+  .oto-vs__head thead th a { font-size: 16px; line-height: 22px; }
+  .oto-vs__table .select { padding: 0 30px 0 10px; background-position: right 8px center; }
+  .oto-pairs ul { columns: 1; }
+  .oto-page .tk-links { gap: 0 var(--space-5); }
+  /* Bảng số tiền: chữ nhỏ hơn, bớt đệm để đủ cột trên màn 360px, không phải kéo ngang */
+  .oto-page .oto-money th, .oto-page .oto-money td { padding-inline: 0 var(--space-2); font-size: 14px; }
+  .oto-page .oto-money td.is-num { white-space: nowrap; }
+  .oto-page .oto-money th:last-child, .oto-page .oto-money td:last-child { padding-right: 0; }
+}

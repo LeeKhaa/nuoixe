@@ -285,7 +285,7 @@ html.nav-open .to-top { visibility: hidden; }
 main { padding-bottom: var(--space-6); }
 /* Các chỗ quy tắc riêng đang đè */
 .btn-row .btn, .field__row .field__action, .xe-list__sort .select, .nx-src > summary, .xd-spec > summary, .bl-art > .bl-coll > summary { min-height: 44px; }
-.bl-toc a, .xd-spec > a, .hm-kick { display: inline-flex; align-items: center; min-height: 44px; }
+.bl-toc a, .xd-spec > a, .hm-kick { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; }
 .bl-art > .bl-coll { padding-block: 0; }
 .cpn .btn-row .btn, .tg-tab, .tb-t .tb-act a, .tb-t .tb-act a:last-child, .field__unit-select { min-height: 44px; }
 .tb-t .tb-act a:last-child { line-height: 44px; }
@@ -377,6 +377,7 @@ form.mp-filter.tk-card {
 .gx5 .gx-chaps .chip { min-height: 44px; }
 /* Link nhỏ đứng cạnh chữ: nới vùng chạm bằng padding âm, không đổi bố cục */
 .gx-q small a, .bn-meta a { display: inline-block; padding: 10px 6px; margin: -10px -6px; }
+.bn-meta a { min-width: 44px; }
 .mp-filter .chips { margin-inline: calc(var(--m-gutter) * -1); padding-left: var(--m-gutter); }
 /* Trang chủ: ô "Danh sách xe" dài nhất, nới chỗ cho vừa 1 dòng ở máy hẹp */
 @media (max-width: 429px) { .hm-tools .hm-tgrid { gap: 6px; } .hm-tgrid a { padding-inline: 2px; } }
@@ -386,17 +387,3 @@ form.mp-filter.tk-card {
 .site-footer { margin-top: 0; }
 .rp--pg { padding-bottom: var(--space-6); }
 .text-page, .pg, .cm, .xe-page, .sl-page, .hm-body { padding-bottom: var(--space-6); }
-
-/* Danh sách ô tô: điện thoại chỉ giữ tên, giá (hãng đã có ở ô lọc) */
-@media (max-width: 599px) {
-  .xe-page--oto .table th:nth-child(4), .xe-page--oto .table td:nth-child(4) { display: none; }
-  .xe-page--oto .xe-list__sort { flex-wrap: wrap; }
-}
-/* Tên mẫu ngắn (MG5, MG7): link phủ cả ô để đủ vùng chạm */
-.xe-page--oto .table tbody th a { display: block; min-width: var(--touch-min); }
-
-/* Thông số ô tô: cột nhãn hẹp lại để thấy bản đầu tiên */
-.spec-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: var(--space-3); }
-.spec-table th[scope="row"] { min-width: 140px; }
-.ss-table--oto th:first-child { width: 34%; }
-.ss-table--oto td, .ss-table--oto tbody th { overflow-wrap: anywhere; }

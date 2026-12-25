@@ -5,6 +5,7 @@ import { Fragment, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import type { Route } from './+types/tra-gop';
 import type { ViewData } from '../types/page';
 import { tragop } from '../lib/legacy';
+import { XeKind } from '../components/ui/XeKind';
 import { Field, type FieldView } from '../components/tool/Field';
 import { Bar } from '../components/tool/Bar';
 import { SrcFold } from '../components/ui/SrcFold';
@@ -187,6 +188,7 @@ export default function TraGop({ loaderData: d }: Route.ComponentProps) {
   return (
     <div className="container tool-page cp tg">
       <h1 className="pg-h1">Tính trả góp xe máy</h1>
+      <XeKind current="xe-may" page="tra-gop" />
 
       <form id="tragop" className="cp-form" noValidate onSubmit={(e) => e.preventDefault()} data-show={ready ? show : undefined}>
         <section className="cp-sec" aria-labelledby="tg-1">

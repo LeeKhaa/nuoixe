@@ -636,42 +636,46 @@
     {
      "name": "Trắng ngà",
      "hex": "#dbdbdb",
-     "img": "/img/o-to/honda-br-v/trang-nga-2dc532a8.webp",
+     "img": "/img/o-to/honda-br-v/trang-nga-2dc532a8-g3.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/honda-br-v/trang-nga-2dc532a8-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 3
     },
     {
      "name": "Xám",
      "hex": "#3c4145",
-     "img": "/img/o-to/honda-br-v/xam-0af4db21.webp",
+     "img": "/img/o-to/honda-br-v/xam-0af4db21-g3.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/honda-br-v/xam-0af4db21-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 3
     },
     {
      "name": "Đen ánh",
      "hex": "#272727",
-     "img": "/img/o-to/honda-br-v/den-anh-70f15395.webp",
+     "img": "/img/o-to/honda-br-v/den-anh-70f15395-g3.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/honda-br-v/den-anh-70f15395-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 3
     },
     {
      "name": "Trắng bạc",
      "hex": "#b2c4ca",
-     "img": "/img/o-to/honda-br-v/trang-bac-1233c4cf.webp",
+     "img": "/img/o-to/honda-br-v/trang-bac-1233c4cf-g3.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/honda-br-v/trang-bac-1233c4cf-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 3
     }
    ]
   },
@@ -686,62 +690,68 @@
     {
      "name": "Đen",
      "hex": "#020202",
-     "img": "/img/o-to/honda-city/den-784d02fd.webp",
+     "img": "/img/o-to/honda-city/den-784d02fd-g1.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/honda-city/den-784d02fd-360.webp",
      "frames": 8,
-     "cols": 6
+     "cols": 6,
+     "start": 1
     },
     {
      "name": "Xám",
      "hex": "#3a3f46",
-     "img": "/img/o-to/honda-city/xam-003b5d02.webp",
+     "img": "/img/o-to/honda-city/xam-003b5d02-g1.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/honda-city/xam-003b5d02-360.webp",
      "frames": 8,
-     "cols": 6
+     "cols": 6,
+     "start": 1
     },
     {
      "name": "Xanh",
      "hex": "#0e1f34",
-     "img": "/img/o-to/honda-city/xanh-a89b51b0.webp",
+     "img": "/img/o-to/honda-city/xanh-a89b51b0-g1.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/honda-city/xanh-a89b51b0-360.webp",
      "frames": 8,
-     "cols": 6
+     "cols": 6,
+     "start": 1
     },
     {
      "name": "Trắng",
      "hex": "#d7dbdc",
-     "img": "/img/o-to/honda-city/trang-385a3287.webp",
+     "img": "/img/o-to/honda-city/trang-385a3287-g1.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/honda-city/trang-385a3287-360.webp",
      "frames": 8,
-     "cols": 6
+     "cols": 6,
+     "start": 1
     },
     {
      "name": "Đỏ",
      "hex": "#770206",
-     "img": "/img/o-to/honda-city/do-e45ec644.webp",
+     "img": "/img/o-to/honda-city/do-e45ec644-g1.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/honda-city/do-e45ec644-360.webp",
      "frames": 8,
-     "cols": 6
+     "cols": 6,
+     "start": 1
     },
     {
      "name": "Trắng ngọc",
      "hex": "#b2b2ae",
-     "img": "/img/o-to/honda-city/trang-ngoc-59f42dc7.webp",
+     "img": "/img/o-to/honda-city/trang-ngoc-59f42dc7-g1.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/honda-city/trang-ngoc-59f42dc7-360.webp",
      "frames": 8,
-     "cols": 6
+     "cols": 6,
+     "start": 1
     }
    ]
   },
@@ -756,52 +766,57 @@
     {
      "name": "Đỏ",
      "hex": "#521318",
-     "img": "/img/o-to/honda-civic/do-e076f34b.webp",
+     "img": "/img/o-to/honda-civic/do-e076f34b-g2.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/honda-civic/do-e076f34b-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 2
     },
     {
      "name": "Trắng ngọc",
      "hex": "#eef1f2",
-     "img": "/img/o-to/honda-civic/trang-ngoc-be10909c.webp",
+     "img": "/img/o-to/honda-civic/trang-ngoc-be10909c-g2.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/honda-civic/trang-ngoc-be10909c-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 2
     },
     {
      "name": "Xanh",
      "hex": "#122541",
-     "img": "/img/o-to/honda-civic/xanh-9d4a604c.webp",
+     "img": "/img/o-to/honda-civic/xanh-9d4a604c-g2.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/honda-civic/xanh-9d4a604c-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 2
     },
     {
      "name": "Xám",
      "hex": "#8d979f",
-     "img": "/img/o-to/honda-civic/xam-7c6dd75a.webp",
+     "img": "/img/o-to/honda-civic/xam-7c6dd75a-g2.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/honda-civic/xam-7c6dd75a-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 2
     },
     {
      "name": "Đen",
      "hex": "#060707",
-     "img": "/img/o-to/honda-civic/den-bdc13d64.webp",
+     "img": "/img/o-to/honda-civic/den-bdc13d64-g2.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/honda-civic/den-bdc13d64-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 2
     }
    ]
   },
@@ -816,52 +831,57 @@
     {
      "name": "Đen",
      "hex": "#0b0b0b",
-     "img": "/img/o-to/honda-civic-type-r/den-90289a39.webp",
+     "img": "/img/o-to/honda-civic-type-r/den-90289a39-g3.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/honda-civic-type-r/den-90289a39-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 3
     },
     {
      "name": "Đỏ",
      "hex": "#cb180c",
-     "img": "/img/o-to/honda-civic-type-r/do-59a2bfaa.webp",
+     "img": "/img/o-to/honda-civic-type-r/do-59a2bfaa-g3.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/honda-civic-type-r/do-59a2bfaa-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 3
     },
     {
      "name": "Xanh",
      "hex": "#0b8ed4",
-     "img": "/img/o-to/honda-civic-type-r/xanh-41573785.webp",
+     "img": "/img/o-to/honda-civic-type-r/xanh-41573785-g3.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/honda-civic-type-r/xanh-41573785-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 3
     },
     {
      "name": "Ghi",
      "hex": "#6c8298",
-     "img": "/img/o-to/honda-civic-type-r/ghi-66b6bdaf.webp",
+     "img": "/img/o-to/honda-civic-type-r/ghi-66b6bdaf-g3.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/honda-civic-type-r/ghi-66b6bdaf-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 3
     },
     {
      "name": "Trắng",
      "hex": "#d7dbdc",
-     "img": "/img/o-to/honda-civic-type-r/trang-714ae877.webp",
+     "img": "/img/o-to/honda-civic-type-r/trang-714ae877-g3.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/honda-civic-type-r/trang-714ae877-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 3
     }
    ]
   },
@@ -876,62 +896,68 @@
     {
      "name": "Trắng ngà",
      "hex": "#bebdbc",
-     "img": "/img/o-to/honda-cr-v/trang-nga-25901c77.webp",
+     "img": "/img/o-to/honda-cr-v/trang-nga-25901c77-g2.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/honda-cr-v/trang-nga-25901c77-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 2
     },
     {
      "name": "Xám",
      "hex": "#333940",
-     "img": "/img/o-to/honda-cr-v/xam-9e53c7c9.webp",
+     "img": "/img/o-to/honda-cr-v/xam-9e53c7c9-g2.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/honda-cr-v/xam-9e53c7c9-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 2
     },
     {
      "name": "Đen",
      "hex": "#000000",
-     "img": "/img/o-to/honda-cr-v/den-3c96999a.webp",
+     "img": "/img/o-to/honda-cr-v/den-3c96999a-g2.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/honda-cr-v/den-3c96999a-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 2
     },
     {
      "name": "Xanh",
      "hex": "#161e2e",
-     "img": "/img/o-to/honda-cr-v/xanh-c583f74f.webp",
+     "img": "/img/o-to/honda-cr-v/xanh-c583f74f-g2.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/honda-cr-v/xanh-c583f74f-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 2
     },
     {
      "name": "Đỏ",
      "hex": "#570306",
-     "img": "/img/o-to/honda-cr-v/do-2d146715.webp",
+     "img": "/img/o-to/honda-cr-v/do-2d146715-g2.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/honda-cr-v/do-2d146715-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 2
     },
     {
      "name": "Trắng ngọc",
      "hex": "#b2b2ae",
-     "img": "/img/o-to/honda-cr-v/trang-ngoc-95e4ee77.webp",
+     "img": "/img/o-to/honda-cr-v/trang-ngoc-95e4ee77-g2.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/honda-cr-v/trang-ngoc-95e4ee77-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 2
     }
    ]
   },
@@ -946,42 +972,46 @@
     {
      "name": "Xám Phong Cách",
      "hex": "#30373f",
-     "img": "/img/o-to/honda-hr-v/xam-phong-cach-fcecbb46.webp",
+     "img": "/img/o-to/honda-hr-v/xam-phong-cach-fcecbb46-g2.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/honda-hr-v/xam-phong-cach-fcecbb46-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 2
     },
     {
      "name": "Đen Ánh Độc Tôn",
      "hex": "#272727",
-     "img": "/img/o-to/honda-hr-v/den-anh-doc-ton-11dd0e92.webp",
+     "img": "/img/o-to/honda-hr-v/den-anh-doc-ton-11dd0e92-g2.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/honda-hr-v/den-anh-doc-ton-11dd0e92-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 2
     },
     {
      "name": "Trắng Ngọc Quý Phái",
      "hex": "#d7dbdc",
-     "img": "/img/o-to/honda-hr-v/trang-ngoc-quy-phai-d35139be.webp",
+     "img": "/img/o-to/honda-hr-v/trang-ngoc-quy-phai-d35139be-g2.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/honda-hr-v/trang-ngoc-quy-phai-d35139be-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 2
     },
     {
      "name": "Đỏ Cá Tính",
      "hex": "#67060c",
-     "img": "/img/o-to/honda-hr-v/do-ca-tinh-ed017fda.webp",
+     "img": "/img/o-to/honda-hr-v/do-ca-tinh-ed017fda-g2.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/honda-hr-v/do-ca-tinh-ed017fda-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 2
     }
    ]
   },
@@ -1236,82 +1266,90 @@
     {
      "name": "Đỏ tươi",
      "hex": "#590e0e",
-     "img": "/img/o-to/kia-carens/do-tuoi-0eb3b012.webp",
+     "img": "/img/o-to/kia-carens/do-tuoi-0eb3b012-g21.webp",
      "w": 640,
      "h": 320,
      "spin": "/img/o-to/kia-carens/do-tuoi-0eb3b012-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 21
     },
     {
      "name": "Đỏ Sẫm",
      "hex": "#400909",
-     "img": "/img/o-to/kia-carens/do-sam-1aa37764.webp",
+     "img": "/img/o-to/kia-carens/do-sam-1aa37764-g21.webp",
      "w": 640,
      "h": 320,
      "spin": "/img/o-to/kia-carens/do-sam-1aa37764-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 21
     },
     {
      "name": "Vàng cát",
      "hex": "#d3c4a7",
-     "img": "/img/o-to/kia-carens/vang-cat-6e3bdea6.webp",
+     "img": "/img/o-to/kia-carens/vang-cat-6e3bdea6-g21.webp",
      "w": 640,
      "h": 320,
      "spin": "/img/o-to/kia-carens/vang-cat-6e3bdea6-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 21
     },
     {
      "name": "Trắng",
      "hex": "#ffffff",
-     "img": "/img/o-to/kia-carens/trang-ee45e758.webp",
+     "img": "/img/o-to/kia-carens/trang-ee45e758-g21.webp",
      "w": 640,
      "h": 320,
      "spin": "/img/o-to/kia-carens/trang-ee45e758-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 21
     },
     {
      "name": "Xám",
      "hex": "#2c2d2d",
-     "img": "/img/o-to/kia-carens/xam-60d867aa.webp",
+     "img": "/img/o-to/kia-carens/xam-60d867aa-g21.webp",
      "w": 640,
      "h": 320,
      "spin": "/img/o-to/kia-carens/xam-60d867aa-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 21
     },
     {
      "name": "Xanh Đậm",
      "hex": "#162034",
-     "img": "/img/o-to/kia-carens/xanh-dam-cfc3881b.webp",
+     "img": "/img/o-to/kia-carens/xanh-dam-cfc3881b-g21.webp",
      "w": 640,
      "h": 320,
      "spin": "/img/o-to/kia-carens/xanh-dam-cfc3881b-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 21
     },
     {
      "name": "Xanh",
      "hex": "#1a3f63",
-     "img": "/img/o-to/kia-carens/xanh-174aa256.webp",
+     "img": "/img/o-to/kia-carens/xanh-174aa256-g21.webp",
      "w": 640,
      "h": 320,
      "spin": "/img/o-to/kia-carens/xanh-174aa256-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 21
     },
     {
      "name": "Đen",
      "hex": "#000000",
-     "img": "/img/o-to/kia-carens/den-f77ecc94.webp",
+     "img": "/img/o-to/kia-carens/den-f77ecc94-g21.webp",
      "w": 640,
      "h": 320,
      "spin": "/img/o-to/kia-carens/den-f77ecc94-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 21
     }
    ]
   },
@@ -1422,82 +1460,90 @@
     {
      "name": "Xanh",
      "hex": "#0000ff",
-     "img": "/img/o-to/kia-k5/xanh-e62b0596.webp",
+     "img": "/img/o-to/kia-k5/xanh-e62b0596-g2.webp",
      "w": 640,
      "h": 361,
      "spin": "/img/o-to/kia-k5/xanh-e62b0596-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 2
     },
     {
      "name": "Đỏ",
      "hex": "#ff0000",
-     "img": "/img/o-to/kia-k5/do-71b9d49c.webp",
+     "img": "/img/o-to/kia-k5/do-71b9d49c-g2.webp",
      "w": 640,
      "h": 361,
      "spin": "/img/o-to/kia-k5/do-71b9d49c-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 2
     },
     {
      "name": "Đen",
      "hex": "#000000",
-     "img": "/img/o-to/kia-k5/den-294f2fa6.webp",
+     "img": "/img/o-to/kia-k5/den-294f2fa6-g2.webp",
      "w": 640,
      "h": 361,
      "spin": "/img/o-to/kia-k5/den-294f2fa6-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 2
     },
     {
      "name": "Bạc",
      "hex": "#979697",
-     "img": "/img/o-to/kia-k5/bac-48b76ddf.webp",
+     "img": "/img/o-to/kia-k5/bac-48b76ddf-g2.webp",
      "w": 640,
      "h": 361,
      "spin": "/img/o-to/kia-k5/bac-48b76ddf-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 2
     },
     {
      "name": "Xanh",
      "hex": "#1b2054",
-     "img": "/img/o-to/kia-k5/xanh-da276c23.webp",
+     "img": "/img/o-to/kia-k5/xanh-da276c23-g2.webp",
      "w": 640,
      "h": 361,
      "spin": "/img/o-to/kia-k5/xanh-da276c23-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 2
     },
     {
      "name": "Trắng",
      "hex": "#ffffff",
-     "img": "/img/o-to/kia-k5/trang-e0e4f106.webp",
+     "img": "/img/o-to/kia-k5/trang-e0e4f106-g2.webp",
      "w": 640,
      "h": 361,
      "spin": "/img/o-to/kia-k5/trang-e0e4f106-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 2
     },
     {
      "name": "Xám",
      "hex": "#303233",
-     "img": "/img/o-to/kia-k5/xam-d069e0fe.webp",
+     "img": "/img/o-to/kia-k5/xam-d069e0fe-g2.webp",
      "w": 640,
      "h": 361,
      "spin": "/img/o-to/kia-k5/xam-d069e0fe-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 2
     },
     {
      "name": "Xanh",
      "hex": "#032d50",
-     "img": "/img/o-to/kia-k5/xanh-6d4d061a.webp",
+     "img": "/img/o-to/kia-k5/xanh-6d4d061a-g2.webp",
      "w": 640,
      "h": 361,
      "spin": "/img/o-to/kia-k5/xanh-6d4d061a-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 2
     }
    ]
   },
@@ -1613,82 +1659,90 @@
     {
      "name": "Xanh rêu",
      "hex": "#616e48",
-     "img": "/img/o-to/kia-new-seltos/xanh-reu-76048aca.webp",
+     "img": "/img/o-to/kia-new-seltos/xanh-reu-76048aca-g21.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/kia-new-seltos/xanh-reu-76048aca-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 21
     },
     {
      "name": "Cam",
      "hex": "#b74701",
-     "img": "/img/o-to/kia-new-seltos/cam-d444fb88.webp",
+     "img": "/img/o-to/kia-new-seltos/cam-d444fb88-g21.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/kia-new-seltos/cam-d444fb88-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 21
     },
     {
      "name": "Đen",
      "hex": "#000000",
-     "img": "/img/o-to/kia-new-seltos/den-b9e8be23.webp",
+     "img": "/img/o-to/kia-new-seltos/den-b9e8be23-g21.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/kia-new-seltos/den-b9e8be23-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 21
     },
     {
      "name": "Đỏ",
      "hex": "#5f0102",
-     "img": "/img/o-to/kia-new-seltos/do-74ad63c9.webp",
+     "img": "/img/o-to/kia-new-seltos/do-74ad63c9-g21.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/kia-new-seltos/do-74ad63c9-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 21
     },
     {
      "name": "Trắng",
      "hex": "#ffffff",
-     "img": "/img/o-to/kia-new-seltos/trang-ca180845.webp",
+     "img": "/img/o-to/kia-new-seltos/trang-ca180845-g21.webp",
      "w": 640,
      "h": 426,
      "spin": "/img/o-to/kia-new-seltos/trang-ca180845-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 21
     },
     {
      "name": "Vàng",
      "hex": "#b1851b",
-     "img": "/img/o-to/kia-new-seltos/vang-9f381a24.webp",
+     "img": "/img/o-to/kia-new-seltos/vang-9f381a24-g21.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/kia-new-seltos/vang-9f381a24-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 21
     },
     {
      "name": "Xám",
      "hex": "#929292",
-     "img": "/img/o-to/kia-new-seltos/xam-0e08bc3b.webp",
+     "img": "/img/o-to/kia-new-seltos/xam-0e08bc3b-g21.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/kia-new-seltos/xam-0e08bc3b-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 21
     },
     {
      "name": "Xanh",
      "hex": "#113249",
-     "img": "/img/o-to/kia-new-seltos/xanh-db0d6eab.webp",
+     "img": "/img/o-to/kia-new-seltos/xanh-db0d6eab-g21.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/kia-new-seltos/xanh-db0d6eab-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 21
     },
     {
      "name": "Cam đen",
@@ -1759,52 +1813,57 @@
     {
      "name": "Xanh đô thị",
      "hex": "#313c37",
-     "img": "/img/o-to/kia-new-sorento/xanh-do-thi-2b1f3b7a.webp",
+     "img": "/img/o-to/kia-new-sorento/xanh-do-thi-2b1f3b7a-g2.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/kia-new-sorento/xanh-do-thi-2b1f3b7a-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 2
     },
     {
      "name": "Trắng",
      "hex": "#e8e8e8",
-     "img": "/img/o-to/kia-new-sorento/trang-c2a58ee3.webp",
+     "img": "/img/o-to/kia-new-sorento/trang-c2a58ee3-g2.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/kia-new-sorento/trang-c2a58ee3-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 2
     },
     {
      "name": "Xám Kim Loại",
      "hex": "#4b4b4b",
-     "img": "/img/o-to/kia-new-sorento/xam-kim-loai-25a6921b.webp",
+     "img": "/img/o-to/kia-new-sorento/xam-kim-loai-25a6921b-g2.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/kia-new-sorento/xam-kim-loai-25a6921b-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 2
     },
     {
      "name": "Xanh Dương",
      "hex": "#1c405d",
-     "img": "/img/o-to/kia-new-sorento/xanh-duong-3e872c3d.webp",
+     "img": "/img/o-to/kia-new-sorento/xanh-duong-3e872c3d-g2.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/kia-new-sorento/xanh-duong-3e872c3d-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 2
     },
     {
      "name": "Đen",
      "hex": "#0a0a0a",
-     "img": "/img/o-to/kia-new-sorento/den-133bf35a.webp",
+     "img": "/img/o-to/kia-new-sorento/den-133bf35a-g2.webp",
      "w": 640,
      "h": 427,
      "spin": "/img/o-to/kia-new-sorento/den-133bf35a-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 2
     }
    ]
   },
@@ -1980,82 +2039,90 @@
     {
      "name": "Xanh rêu",
      "hex": "#616e48",
-     "img": "/img/o-to/kia-sportage/xanh-reu-b5ed7ab3.webp",
+     "img": "/img/o-to/kia-sportage/xanh-reu-b5ed7ab3-g3.webp",
      "w": 640,
      "h": 233,
      "spin": "/img/o-to/kia-sportage/xanh-reu-b5ed7ab3-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 3
     },
     {
      "name": "Xanh Đậm",
      "hex": "#162034",
-     "img": "/img/o-to/kia-sportage/xanh-dam-ea4b6ade.webp",
+     "img": "/img/o-to/kia-sportage/xanh-dam-ea4b6ade-g3.webp",
      "w": 640,
      "h": 233,
      "spin": "/img/o-to/kia-sportage/xanh-dam-ea4b6ade-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 3
     },
     {
      "name": "Đỏ Tươi",
      "hex": "#400909",
-     "img": "/img/o-to/kia-sportage/do-tuoi-c25d6f83.webp",
+     "img": "/img/o-to/kia-sportage/do-tuoi-c25d6f83-g3.webp",
      "w": 640,
      "h": 233,
      "spin": "/img/o-to/kia-sportage/do-tuoi-c25d6f83-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 3
     },
     {
      "name": "Đỏ Sẫm",
      "hex": "#590e0e",
-     "img": "/img/o-to/kia-sportage/do-sam-c7e01628.webp",
+     "img": "/img/o-to/kia-sportage/do-sam-c7e01628-g3.webp",
      "w": 640,
      "h": 233,
      "spin": "/img/o-to/kia-sportage/do-sam-c7e01628-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 3
     },
     {
      "name": "Đen",
      "hex": "#000000",
-     "img": "/img/o-to/kia-sportage/den-f78a5741.webp",
+     "img": "/img/o-to/kia-sportage/den-f78a5741-g3.webp",
      "w": 640,
      "h": 233,
      "spin": "/img/o-to/kia-sportage/den-f78a5741-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 3
     },
     {
      "name": "Nâu",
      "hex": "#4a4446",
-     "img": "/img/o-to/kia-sportage/nau-264d4f58.webp",
+     "img": "/img/o-to/kia-sportage/nau-264d4f58-g3.webp",
      "w": 640,
      "h": 233,
      "spin": "/img/o-to/kia-sportage/nau-264d4f58-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 3
     },
     {
      "name": "Trắng",
      "hex": "#ffffff",
-     "img": "/img/o-to/kia-sportage/trang-bb6406d3.webp",
+     "img": "/img/o-to/kia-sportage/trang-bb6406d3-g3.webp",
      "w": 640,
      "h": 233,
      "spin": "/img/o-to/kia-sportage/trang-bb6406d3-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 3
     },
     {
      "name": "Xanh nước biển",
      "hex": "#1a3f63",
-     "img": "/img/o-to/kia-sportage/xanh-nuoc-bien-a0207f6e.webp",
+     "img": "/img/o-to/kia-sportage/xanh-nuoc-bien-a0207f6e-g3.webp",
      "w": 640,
      "h": 233,
      "spin": "/img/o-to/kia-sportage/xanh-nuoc-bien-a0207f6e-360.webp",
      "frames": 24,
-     "cols": 6
+     "cols": 6,
+     "start": 3
     }
    ]
   },
@@ -2717,10 +2784,7 @@
      "hex": "#ffffff",
      "img": "/img/o-to/mg-hs/trang-5a51fda6.webp",
      "w": 640,
-     "h": 375,
-     "spin": "/img/o-to/mg-hs/trang-5a51fda6-360.webp",
-     "frames": 6,
-     "cols": 6
+     "h": 375
     },
     {
      "name": "Xám",
@@ -2765,62 +2829,68 @@
     {
      "name": "Bạc",
      "hex": "#af86d8",
-     "img": "/img/o-to/mg-urban/bac-305d96dd.webp",
+     "img": "/img/o-to/mg-urban/bac-305d96dd-g1.webp",
      "w": 640,
      "h": 360,
      "spin": "/img/o-to/mg-urban/bac-305d96dd-360.webp",
      "frames": 7,
-     "cols": 6
+     "cols": 6,
+     "start": 1
     },
     {
      "name": "Bạc 2",
      "hex": "#6fb7b0",
-     "img": "/img/o-to/mg-urban/bac-2-b1647323.webp",
+     "img": "/img/o-to/mg-urban/bac-2-b1647323-g1.webp",
      "w": 640,
      "h": 360,
      "spin": "/img/o-to/mg-urban/bac-2-b1647323-360.webp",
      "frames": 7,
-     "cols": 6
+     "cols": 6,
+     "start": 1
     },
     {
      "name": "Trắng",
      "hex": "#ffffff",
-     "img": "/img/o-to/mg-urban/trang-282570c1.webp",
+     "img": "/img/o-to/mg-urban/trang-282570c1-g1.webp",
      "w": 640,
      "h": 360,
      "spin": "/img/o-to/mg-urban/trang-282570c1-360.webp",
      "frames": 7,
-     "cols": 6
+     "cols": 6,
+     "start": 1
     },
     {
      "name": "Đen",
      "hex": "#000000",
-     "img": "/img/o-to/mg-urban/den-b5339d94.webp",
+     "img": "/img/o-to/mg-urban/den-b5339d94-g1.webp",
      "w": 640,
      "h": 360,
      "spin": "/img/o-to/mg-urban/den-b5339d94-360.webp",
      "frames": 7,
-     "cols": 6
+     "cols": 6,
+     "start": 1
     },
     {
      "name": "Nâu",
      "hex": "#424440",
-     "img": "/img/o-to/mg-urban/nau-20f11a5f.webp",
+     "img": "/img/o-to/mg-urban/nau-20f11a5f-g1.webp",
      "w": 640,
      "h": 360,
      "spin": "/img/o-to/mg-urban/nau-20f11a5f-360.webp",
      "frames": 8,
-     "cols": 6
+     "cols": 6,
+     "start": 1
     },
     {
      "name": "Đỏ",
      "hex": "#dd3333",
-     "img": "/img/o-to/mg-urban/do-a20ab5ef.webp",
+     "img": "/img/o-to/mg-urban/do-a20ab5ef-g1.webp",
      "w": 640,
      "h": 360,
      "spin": "/img/o-to/mg-urban/do-a20ab5ef-360.webp",
      "frames": 8,
-     "cols": 6
+     "cols": 6,
+     "start": 1
     }
    ]
   },
@@ -2997,50 +3067,35 @@
      "hex": "#ffffff",
      "img": "/img/o-to/mg7/trang-54a54952.webp",
      "w": 640,
-     "h": 386,
-     "spin": "/img/o-to/mg7/trang-54a54952-360.webp",
-     "frames": 6,
-     "cols": 6
+     "h": 386
     },
     {
      "name": "Xanh lá",
      "hex": "#10683f",
      "img": "/img/o-to/mg7/xanh-la-a15aa1b3.webp",
      "w": 640,
-     "h": 386,
-     "spin": "/img/o-to/mg7/xanh-la-a15aa1b3-360.webp",
-     "frames": 4,
-     "cols": 4
+     "h": 386
     },
     {
      "name": "Đỏ",
      "hex": "#dd3333",
      "img": "/img/o-to/mg7/do-12941c37.webp",
      "w": 640,
-     "h": 386,
-     "spin": "/img/o-to/mg7/do-12941c37-360.webp",
-     "frames": 6,
-     "cols": 6
+     "h": 386
     },
     {
      "name": "Đen",
      "hex": "#0a0a0a",
      "img": "/img/o-to/mg7/den-13654c00.webp",
      "w": 640,
-     "h": 386,
-     "spin": "/img/o-to/mg7/den-13654c00-360.webp",
-     "frames": 6,
-     "cols": 6
+     "h": 386
     },
     {
      "name": "Xám",
      "hex": "#8e8e8e",
      "img": "/img/o-to/mg7/xam-0ffe01df.webp",
      "w": 640,
-     "h": 386,
-     "spin": "/img/o-to/mg7/xam-0ffe01df-360.webp",
-     "frames": 6,
-     "cols": 6
+     "h": 386
     }
    ]
   },

@@ -2,47 +2,33 @@
 // Mở từ link có sẵn lựa chọn (?xe=toyota-vios&ban=0&kv=tinh-khac&cho=tu6&tb=0.12); đổi lựa chọn thì ghi lại vào địa chỉ.
 import { useEffect, useState } from 'react';
 import type { Route } from './+types/lan-banh-oto';
-import type { ViewData } from '../types/page';
-import { oto } from '../lib/legacy';
+import type { PageData } from '../types/page';
+import { otoTools } from '../lib/legacy';
 import { XeKind } from '../components/ui/XeKind';
+import { CarPick } from '../components/oto/CarPick';
+import { FeeNote, type Rule } from '../components/oto/FeeNote';
+import type { Area, Group } from '../components/oto/types';
 import { rollOnOto, ratePct } from '../../../app/models/lanbanh-oto.model.js';
 import { formatVND } from '../../../app/models/so.js';
 
 type Car = { name: string; banTai: boolean; cho: 'duoi6' | 'tu6'; versions: { name: string; price: number; dien: boolean }[] };
-type Rule = { label: string; rule: string; sources: { name: string; url: string; date: string }[] };
+type Data = PageData & { groups: Group[]; areas: Area[]; rates: { value: number; label: string }[]; feeRules: Rule[]; note: string; fees: any; cars: Record<string, Car>; def: { xe: string; area: string } }; // eslint-disable-line @typescript-eslint/no-explicit-any
 type St = { xe: string; ban: number; kv: string; cho: 'duoi6' | 'tu6'; tb: number | null };
 
-export const loader = () => {
-  const { clientJson, ...d } = oto.lanBanh().data as ViewData;
-  return { ...d, lb: JSON.parse(clientJson) } as ViewData;
-};
-
-export function OtoFeeNote({ rules, note }: { rules: Rule[]; note: string }) {
-  return (
-    <details className="tk-note">
-      <summary>Chưa gồm chênh giá đại lý · Nguồn và cách tính</summary>
-      <p>{note}</p>
-      <ul>{rules.map((r) => <li key={r.label}>{r.label}: {r.rule} Nguồn: {r.sources.map((s, i) => <span key={s.url}>{i > 0 && '; '}<a href={s.url} rel="noopener" target="_blank">{s.name}</a> (tra {s.date})</span>)}.</li>)}</ul>
-    </details>
-  );
-}
+export const loader = () => otoTools.lanBanh().data as unknown as Data;
 
 export default function LanBanhOto({ loaderData: d }: Route.ComponentProps) {
-  const D = d.lb as { fees: any; cars: Record<string, Car> }; // eslint-disable-line @typescript-eslint/no-explicit-any
-  const f = D.fees;
-  const groups = d.groups as { brand: string; cars: { slug: string; label: string }[] }[];
-  const areas = d.areas as { value: string; label: string }[];
-  const rates = d.rates as { value: number; label: string }[];
-  const [st, setSt] = useState<St>({ xe: d.def.xe, ban: 0, kv: d.def.area, cho: D.cars[d.def.xe].cho, tb: null });
+  const { fees: f, cars, groups, areas, rates } = d;
+  const [st, setSt] = useState<St>({ xe: d.def.xe, ban: 0, kv: d.def.area, cho: cars[d.def.xe].cho, tb: null });
   const [active, setActive] = useState(false); // đã có lựa chọn của người dùng → địa chỉ mang theo lựa chọn
 
   useEffect(() => {
     if (!location.search) return;
     const p = new URLSearchParams(location.search);
-    const xe = D.cars[p.get('xe')!] ? p.get('xe')! : st.xe;
-    const ban = D.cars[xe].versions[Number(p.get('ban'))] ? Number(p.get('ban')) : 0;
+    const xe = cars[p.get('xe')!] ? p.get('xe')! : st.xe;
+    const ban = cars[xe].versions[Number(p.get('ban'))] ? Number(p.get('ban')) : 0;
     const tb = rates.some((r) => String(r.value) === p.get('tb')) ? Number(p.get('tb')) : null;
-    setSt({ xe, ban, kv: f.areas[p.get('kv')!] ? p.get('kv')! : st.kv, cho: p.get('cho') === 'tu6' || p.get('cho') === 'duoi6' ? p.get('cho') as St['cho'] : D.cars[xe].cho, tb });
+    setSt({ xe, ban, kv: f.areas[p.get('kv')!] ? p.get('kv')! : st.kv, cho: p.get('cho') === 'tu6' || p.get('cho') === 'duoi6' ? p.get('cho') as St['cho'] : cars[xe].cho, tb });
     setActive(true);
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => {
@@ -53,7 +39,7 @@ export default function LanBanhOto({ loaderData: d }: Route.ComponentProps) {
   }, [st, active]);
   const pick = (n: Partial<St>) => { setActive(true); setSt({ ...st, ...n }); };
 
-  const car = D.cars[st.xe], v = car.versions[st.ban];
+  const car = cars[st.xe], v = car.versions[st.ban];
   const rate = st.tb ?? f.areas[st.kv].truocBa;
   const opts = (x: Car['versions'][number], kv: string) => ({ area: kv, rate: kv === st.kv ? rate : undefined, banTai: car.banTai, dien: x.dien, cho: st.cho });
   const r = rollOnOto(v.price, opts(v, st.kv), f);
@@ -64,16 +50,13 @@ export default function LanBanhOto({ loaderData: d }: Route.ComponentProps) {
   const tag = v.dien ? 'Xe điện chạy pin: trước bạ 0%' : car.banTai ? 'Bán tải: trước bạ 60% mức xe con' : '';
 
   return (
-    <div className="container tool-page">
+    <div className="container tool-page oto-page">
       <h1 className="pg-h1">Giá lăn bánh ô tô</h1>
       <XeKind current="o-to" page="lan-banh" />
 
       <div className="tk-grid">
         <form id="lan-banh" className="tk-form" noValidate onSubmit={(e) => e.preventDefault()}>
-          <div className="field">
-            <label className="field__label" htmlFor="xe">Mẫu xe</label>
-            <select className="select" id="xe" name="xe" value={st.xe} onChange={(e) => pick({ xe: e.target.value, ban: 0, cho: D.cars[e.target.value].cho })}>{groups.map((g) => <optgroup label={g.brand} key={g.brand}>{g.cars.map((c) => <option value={c.slug} key={c.slug}>{c.label}</option>)}</optgroup>)}</select>
-          </div>
+          <CarPick id="xe" label="Mẫu xe" groups={groups} value={st.xe} onChange={(xe) => pick({ xe, ban: 0, cho: cars[xe].cho })} />
           <div className="field">
             <label className="field__label" htmlFor="ban">Phiên bản</label>
             <select className="select" id="ban" name="ban" value={st.ban} onChange={(e) => pick({ ban: Number(e.target.value) })}>{car.versions.map((x, i) => <option value={i} key={i}>{x.name} · {formatVND(x.price)}</option>)}</select>
@@ -85,7 +68,7 @@ export default function LanBanhOto({ loaderData: d }: Route.ComponentProps) {
           {!v.dien && <div className="field">
             <label className="field__label" htmlFor="tb">Mức trước bạ xe con của tỉnh</label>
             <select className="select" id="tb" name="tb" value={rate} onChange={(e) => pick({ tb: Number(e.target.value) })}>{rates.map((x) => <option value={x.value} key={x.value}>{x.label}{x.value === f.areas[st.kv].truocBa ? ` (${f.areas[st.kv].label})` : ''}</option>)}</select>
-            <p className="field__hint">Mức chung 10%, mỗi tỉnh được tăng đến 15%. Tỉnh bạn thu khác thì chọn lại.{car.banTai && ' Bán tải nộp 60% mức này.'}</p>
+            <p className="field__hint">Tỉnh bạn thu khác thì chọn lại.{car.banTai && ' Bán tải nộp 60% mức này.'}</p>
           </div>}
           {!car.banTai && <fieldset className="tk-set">
             <legend className="field__label">Số chỗ ngồi</legend>
@@ -101,21 +84,19 @@ export default function LanBanhOto({ loaderData: d }: Route.ComponentProps) {
               <div><dt>Giá niêm yết</dt><dd>{formatVND(v.price)}</dd></div>
               {r.items.map((i) => <div key={i.key}><dt>{label[i.key]}</dt><dd>{i.cost == null ? 'Chưa tính' : formatVND(i.cost)}</dd></div>)}
             </dl>
-            {tag && <p className="t-small muted">{tag}.</p>}
-            {r.missing.length > 0 && <p className="t-small muted">Bán tải đăng ký là xe tải: phí đường bộ, đăng kiểm tính theo khối lượng xe, web chưa có nguồn nên chưa cộng vào tổng.</p>}
-            <OtoFeeNote rules={d.feeRules} note={d.note} />
+            {(tag || r.missing.length > 0) && <p className="t-small muted oto-pad">{tag}.{r.missing.length > 0 && ' Chưa cộng phí đường bộ, đăng kiểm của bán tải.'}</p>}
+            <FeeNote rules={d.feeRules} note={d.note} />
           </section>
 
           <section className="tk-card" aria-labelledby="lb-all">
             <div className="tk-card__h"><h2 id="lb-all">Mọi phiên bản</h2></div>
-            <div className="table-wrap"><table className="table">
+            <div className="table-wrap"><table className="table oto-money">
               <caption className="visually-hidden">Giá lăn bánh từng phiên bản theo nơi đăng ký</caption>
-              <thead><tr><th scope="col">Phiên bản</th>{areas.map((a) => <th scope="col" className="is-num" key={a.value}>{a.label}</th>)}</tr></thead>
-              <tbody>{car.versions.map((x, i) => <tr key={i}><th scope="row">{x.name}</th>{areas.map((a) => <td className="is-num" key={a.value}>{formatVND(rollOnOto(x.price, opts(x, a.value), f).total)}</td>)}</tr>)}</tbody>
+              <thead><tr><th scope="col">Phiên bản</th><th scope="col" className="is-num">Giá niêm yết</th>{areas.map((a) => <th scope="col" className={`is-num${a.value === st.kv ? '' : ' hide-sm'}`} key={a.value}>Lăn bánh {a.label}</th>)}</tr></thead>
+              <tbody>{car.versions.map((x, i) => <tr key={i}><th scope="row">{x.name}</th><td className="is-num">{formatVND(x.price)}</td>{areas.map((a) => <td className={`is-num${a.value === st.kv ? '' : ' hide-sm'}`} key={a.value}>{formatVND(rollOnOto(x.price, opts(x, a.value), f).total)}</td>)}</tr>)}</tbody>
             </table></div>
           </section>
-          <p className="t-small muted">Chưa tính lăn bánh cho: {d.skipped}. Thuế phí tra ngày {d.dataDate}.</p>
-          <p className="tk-links"><a href={`/o-to/${st.xe}`}>Giá {car.name} từng phiên bản</a><a href="/o-to">Bảng giá ô tô</a></p>
+          <p className="tk-links"><a href={`/o-to/${st.xe}`}>Giá {car.name} từng phiên bản</a><a href={`/tra-gop-o-to?xe=${st.xe}&ban=${st.ban}`}>Tính trả góp</a>{!car.banTai && <a href={`/chi-phi-nuoi-o-to?xe=${st.xe}`}>Chi phí nuôi xe</a>}</p>
         </div>
       </div>
     </div>

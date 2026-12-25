@@ -62,7 +62,7 @@ export async function build({ react = process.env.NO_REACT !== '1' } = {}) {
 
   const pages = [];
   for (const route of routes) {
-    if (!route.draft && !route.nositemap && !route.noindex) pages.push(route.lastmod ? { path: route.path, lastmod: route.lastmod } : route.path); // bài nháp, trang trùng (canonical nơi khác), trang noindex không vào sitemap
+    if (!route.draft && !route.nositemap && !route.noindex) pages.push(route.lastmod || route.images ? { path: route.path, lastmod: route.lastmod, images: route.images } : route.path); // bài nháp, trang trùng (canonical nơi khác), trang noindex không vào sitemap
   }
   write(path.join(DIST, 'sitemap.xml'), sitemap(pages));
   write(path.join(DIST, 'robots.txt'), robots());

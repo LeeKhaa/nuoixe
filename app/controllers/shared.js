@@ -34,6 +34,13 @@ export const MENU = [
     { label: 'Xe điện hay xe xăng', href: '/xe-dien-hay-xe-xang' },
     { label: 'Phí sang tên xe cũ', href: '/phi-sang-ten-xe' },
   ] },
+  { title: 'Ô tô', links: [
+    { label: 'Bảng giá ô tô', href: '/o-to' },
+    { label: 'Giá lăn bánh ô tô', href: '/gia-lan-banh-o-to' },
+    { label: 'Trả góp ô tô', href: '/tra-gop-o-to' },
+    { label: 'Chi phí nuôi ô tô', href: '/chi-phi-nuoi-o-to' },
+    { label: 'So sánh 2 ô tô', href: '/so-sanh-o-to' },
+  ] },
   { title: 'Tra cứu', links: [
     { label: 'Danh sách xe', href: '/xe' },
     { label: 'Giá xăng hôm nay', href: '/gia-xang' },
@@ -58,7 +65,7 @@ export const NAV = [
 
 
 // Ảnh chia sẻ link (og:image) của từng trang, tạo bằng npm run og vào public/img/og/.
-// Trang xe và giá lăn bánh của xe dùng ảnh xe; trang con (câu hỏi, bài blog) dùng ảnh mục cha; chưa có ảnh → ảnh trang chủ.
+// Trang xe máy và giá lăn bánh của xe dùng ảnh xe; trang con (câu hỏi, bài blog) dùng ảnh mục cha; chưa có ảnh → ảnh trang chủ.
 const OG_DIR = new URL('../../public/img/og/', import.meta.url);
 const ogHas = (name) => fs.existsSync(new URL(`${name}.jpg`, OG_DIR));
 export function ogImage(path) {
@@ -105,7 +112,8 @@ export const websiteLd = () => ({
 // ld: dữ liệu có cấu trúc riêng của trang (Product, FAQPage…). BreadcrumbList tự thêm từ crumbs.
 // Trang công cụ thuộc một cụm chủ đề (tools của content/cum/*.md): đường dẫn tự thêm cấp cụm,
 // vd. Trang chủ › Chọn xe máy › Xe máy › Honda Vision.
-export function meta({ title, description, path, current, crumbs = [], ld = [], canonical }) {
+// css: tệp CSS riêng của nhóm trang (vd. /css/oto.css), chỉ trang đó tải.
+export function meta({ title, description, path, current, crumbs = [], ld = [], canonical, css }) {
   const hub = crumbs.length ? cum.ofTool(crumbs[0].path) : null;
   if (hub) crumbs = [{ name: hub.short, path: hub.path }, ...crumbs];
   const trail = [{ name: 'Trang chủ', path: '/' }, ...crumbs];
@@ -125,6 +133,7 @@ export function meta({ title, description, path, current, crumbs = [], ld = [], 
     canonical: site.url + (canonical || path), // canonical khác path: trang trùng nội dung trỏ về bản gốc
     ogImage: ogImage(path),
     path,
+    ...(css ? { css } : {}),
     nav: NAV.map((n) => ({ ...n, current: n.href === current })),
     menu: MENU.map((g) => ({ ...g, links: g.links.map((l) => ({ ...l, current: l.href === current })) })),
     menuCurrent: MENU.some((g) => g.links.some((l) => l.href === current)),

@@ -8,7 +8,7 @@ import { parse as parseYaml } from 'yaml';
 const DIR = new URL('../../content/cum/', import.meta.url);
 
 // Thứ tự hiện trên trang chủ, blog, chân trang
-export const ORDER = ['chon-xe-may', 'mua-xe-tra-gop', 'nuoi-xe-may', 'luat-xe-may', 'thi-bang-lai'];
+export const ORDER = ['chon-xe-may', 'mua-xe-tra-gop', 'nuoi-xe-may', 'luat-xe-may', 'o-to', 'thi-bang-lai'];
 
 // Chuyên mục blog → cụm mặc định
 export const CATEGORY_HUB = {
@@ -17,10 +17,16 @@ export const CATEGORY_HUB = {
   'chi-phi': 'nuoi-xe-may',
   'kien-thuc': 'nuoi-xe-may',
   'luat-xe': 'luat-xe-may',
+  'o-to': 'o-to',
 };
 
-// Cụm có sẵn trang riêng (không sinh từ content/cum): thi bằng lái dùng trang chọn hạng bằng /thi-bang-lai
+// Cụm có sẵn trang riêng (không sinh từ content/cum): thi bằng lái dùng trang chọn hạng bằng, ô tô dùng bảng giá ô tô
 const BUILT_IN = {
+  'o-to': {
+    slug: 'o-to', path: '/o-to', short: 'Ô tô', builtIn: true,
+    lead: 'Bảng giá, lăn bánh, trả góp, chi phí nuôi và thông số ô tô đang bán ở Việt Nam.',
+    tools: ['/o-to', '/gia-lan-banh-o-to', '/tra-gop-o-to', '/chi-phi-nuoi-o-to', '/so-sanh-o-to'],
+  },
   'thi-bang-lai': {
     slug: 'thi-bang-lai', path: '/thi-bang-lai', short: 'Thi bằng lái', builtIn: true,
     lead: 'Thi thử đề như thi thật, học theo chương, mẹo nhớ và lệ phí thi bằng lái mọi hạng.',

@@ -730,7 +730,7 @@ test('trang quản trị: noindex, không vào sitemap, robots chặn, có dữ 
   assert.equal(m.numbers['xang.gia'], formatVND(PRICE));
   assert.ok(m.paths.includes('/chi-phi-nuoi-xe') && m.paths.includes('/blog'));
   assert.ok(m.cars.some((c) => c.slug === 'vision'));
-  assert.deepEqual(Object.keys(m.categories), ['chi-phi', 'tra-gop', 'chon-xe', 'kien-thuc', 'luat-xe']);
+  assert.deepEqual(Object.keys(m.categories), ['chi-phi', 'tra-gop', 'chon-xe', 'kien-thuc', 'luat-xe', 'o-to']);
   // Kiểm bài cũ: link + số tiền gõ tay của từng bài tính sẵn lúc dựng
   const one = Object.values(m.posts)[0];
   assert.ok(Array.isArray(one.links.in) && Array.isArray(one.links.out) && typeof one.fixed.n === 'number');

@@ -5,6 +5,9 @@ import fs from 'node:fs';
 import raw from '../data/o-to.json' with { type: 'json' };
 import * as oto from '../app/models/oto.model.js';
 import * as ctrl from '../app/controllers/oto.controller.js';
+import * as view from '../app/controllers/oto-view.js';
+import * as tools from '../app/controllers/oto-congcu.controller.js';
+import { routes } from '../app/routes.js';
 import { formatGia, formatGiaRange } from '../app/models/so.js';
 
 test('data/o-to.json hợp lệ: mọi hãng có nguồn https + ngày tra, giá trong khoảng', () => {
@@ -30,7 +33,7 @@ test('validate bắt lỗi nguồn thiếu, slug trùng, giá sai, hãng lạ', 
 test('hãng lấy giá ở đại lý: trang ghi rõ giá thấp nhất trong các đại lý đã tra', () => {
   const m = oto.all().find((x) => x.sources.filter((s) => s.kind === 'dai-ly').length > 1);
   assert.ok(m, 'có hãng nhiều đại lý');
-  assert.match(ctrl.detail(m.slug).data.priceFrom, /thấp nhất trong các đại lý .* đã tra/);
+  assert.match(ctrl.detail(m.slug).data.note, /Giá thấp nhất trong \d+ đại lý .* đã tra/);
 });
 
 test('tên đầy đủ, giá gọn', () => {
@@ -43,7 +46,9 @@ test('tên đầy đủ, giá gọn', () => {
 });
 
 test('tiêu đề ≤ 60 ký tự, mô tả 120–160 ký tự cho mọi trang ô tô', () => {
-  for (const page of [ctrl.list(), ...oto.all().map((m) => ctrl.detail(m.slug))]) {
+  const pages = routes.filter((r) => /^\/(o-to|(gia-lan-banh|tra-gop|chi-phi-nuoi|so-sanh)-o-to)(\/|$)/.test(r.path));
+  assert.ok(pages.length > 250);
+  for (const page of pages.map((r) => r.handler())) {
     const { pageTitle, description, canonical } = page.data;
     const title = pageTitle.replace(/ [|–-] Cẩm Nang Xe Việt$/, "");
     assert.ok(title.length <= 60, `${canonical}: tiêu đề ${title.length} ký tự`);
@@ -87,12 +92,13 @@ test('lăn bánh ô tô: Hà Nội 12%, nơi khác 10%, bán tải 60%, xe đi�
   assert.deepEqual(rollOnOto(p, { area: 'ha-noi', banTai: true }, fees).missing, ['duongBo', 'dangKiem']);
 });
 
-test('trang ô tô có bảng lăn bánh; xe tải, xe 16 chỗ không tính', () => {
-  assert.ok(ctrl.detail('toyota-vios').data.lanBanh.rows.length === 3);
-  assert.ok(ctrl.detail('ford-transit').data.lanBanh.skip);
-  const lb = ctrl.lanBanh().data;
-  assert.ok(lb.description.length >= 120 && lb.description.length <= 160, lb.description);
-  assert.ok(!JSON.parse(lb.clientJson).cars['ford-transit']);
+test('trang ô tô có giá lăn bánh từng bản; xe tải, xe 16 chỗ không tính', () => {
+  const vios = ctrl.detail('toyota-vios').data;
+  assert.equal(vios.areas.length, 3);
+  for (const r of vios.rows) for (const a of vios.areas) assert.match(r[a.value], /\sđ$/);
+  assert.ok(ctrl.detail('ford-transit').data.lbSkip);
+  const lb = tools.lanBanh().data;
+  assert.ok(lb.cars['toyota-vios'] && !lb.cars['ford-transit']);
 });
 
 // ---------- Thông số kỹ thuật (VnExpress V-Car) ----------
@@ -149,10 +155,9 @@ test('bảng thông số gộp phiên bản thành cột, thông số chính có
   const t = ts.table(slug);
   assert.equal(t.versions.length, specs.models[slug].versions.length);
   for (const g of t.groups) for (const r of g.rows) assert.equal(r.values.length, t.versions.length);
-  const view = ctrl.specView(slug);
-  assert.ok(view.facts.some((f) => f.label === 'Số chỗ'));
-  assert.ok(view.groups.find((g) => g.name === 'Động cơ/hộp số')?.open);
-  assert.equal(ctrl.specView('khong-co'), null);
+  const s = view.specView(oto.bySlug(slug));
+  assert.ok(s.facts.some((f) => f.label === 'Số chỗ'));
+  assert.ok(s.groups.find((g) => g.name === 'Động cơ/hộp số')?.open);
 });
 
 // ---------- Ảnh ô tô ----------
@@ -279,7 +284,90 @@ test('thông số V-Car: bản Maybach chỉ gán cho mẫu Maybach; đời cũ 
 });
 
 test('ô công suất tóm tắt: giữ kW khi nguồn ghi kW, bỏ dòng công suất sạc', () => {
-  const kw = ctrl.specView('suzuki-eeco').facts.find((f) => f.label === 'Công suất');
+  const kw = view.specView(oto.bySlug('suzuki-eeco')).facts.find((f) => f.label === 'Công suất');
   assert.equal(kw.value, '59,4 kW');
-  assert.equal(ctrl.specView('volvo-ec40').facts.find((f) => f.label === 'Công suất').value, '408 mã lực');
+  assert.equal(view.specView(oto.bySlug('volvo-ec40')).facts.find((f) => f.label === 'Công suất').value, '408 mã lực');
+});
+
+// ---------- Thông số khớp với bản đang bán, công cụ trả góp, chi phí, so sánh ----------
+import { carLoan, byYear } from '../app/models/tragop-oto.model.js';
+import { carCost } from '../app/models/chiphi-oto.model.js';
+import { summary } from '../app/models/oto-sosanh.model.js';
+import * as loc from '../app/models/oto-loc.model.js';
+import power from '../data/dien.json' with { type: 'json' };
+
+test('cột thông số dùng tên bản đang bán, bản chưa có thông số ghi ở missing', () => {
+  let n = 0;
+  for (const m of oto.all().filter((x) => x.versions)) {
+    const s = ts.sold(m);
+    if (!s) continue;
+    n++;
+    const names = m.versions.map((v) => v.name);
+    for (const { name: col } of s.versions) for (const x of col.split(' / ')) assert.ok(names.includes(x) || names.includes(col), `${m.slug}: ${col}`);
+    for (const x of s.missing) assert.ok(names.includes(x), `${m.slug}: ${x}`);
+  }
+  assert.ok(n > 140, `chỉ khớp ${n} mẫu`);
+});
+
+test('mọi mẫu có kiểu dáng và nhiên liệu để lọc', () => {
+  for (const m of oto.all()) {
+    assert.ok(loc.KIEU[loc.bodyOf(m)], `${m.slug}: thiếu kiểu dáng`);
+    assert.ok(loc.fuelsOf(m).length, `${m.slug}: thiếu nhiên liệu`);
+  }
+});
+
+test('trả góp ô tô: gốc đều giảm dần, trả đều bằng nhau, hết nợ ở tháng cuối', () => {
+  const o = { price: 1000e6, down: 0.2, months: 60, rate1: 0.08, months1: 12, rate2: 0.12 };
+  const a = carLoan({ ...o, kind: 'goc-deu' });
+  assert.equal(a.loan, 800e6);
+  assert.equal(a.downPay, 200e6);
+  // Tháng đầu: gốc 800/60 triệu + lãi 800 triệu × 8%/12
+  assert.ok(Math.abs(a.first - (800e6 / 60 + (800e6 * 0.08) / 12)) < 2);
+  // Tháng 13: còn 640 triệu, lãi 12%/năm
+  assert.ok(Math.abs(a.afterPromo - (800e6 / 60 + (640e6 * 0.12) / 12)) < 100);
+  const b = carLoan({ ...o, rate2: 0.08, kind: 'tra-deu' });
+  const r = 0.08 / 12, annuity = (800e6 * r) / (1 - (1 + r) ** -60);
+  assert.ok(Math.abs(b.first - annuity) < 2);
+  for (const x of [a, b]) {
+    assert.equal(x.rows.length, 60);
+    assert.equal(x.rows.at(-1).balance, 0);
+    assert.equal(x.rows.reduce((s, y) => s + y.principal, 0), 800e6);
+    const years = byYear(x.rows);
+    assert.equal(years.length, 5);
+    assert.equal(years.reduce((s, y) => s + y.interest, 0), x.interest);
+  }
+});
+
+test('chi phí nuôi ô tô: xăng theo km, ô chưa nhập không cộng, xe điện tính tiền sạc', () => {
+  const v = { km: 1000, use: 6, fuel: 20000, home: 200, parking: 1.5e6, toll: null, wash: null, service: 12e6, hull: null };
+  const r = carCost(v, { dien: false, cho: 'duoi6' }, fees, power);
+  const cost = (k) => r.items.find((i) => i.key === k).cost;
+  assert.equal(cost('fuel'), 1.2e6);
+  assert.equal(cost('road'), 130000);
+  assert.equal(cost('service'), 1e6);
+  assert.equal(cost('toll'), null);
+  assert.equal(r.month, 1.2e6 + 130000 + cost('tnds') + 1.5e6 + 1e6);
+  assert.equal(r.year, r.month * 12);
+  const e = carCost({ ...v, use: 15 }, { dien: true, cho: 'duoi6' }, fees, power);
+  assert.ok(e.items[0].key === 'charge' && e.items[0].cost > 0);
+});
+
+test('câu so sánh: chỉ nói điều có số ở cả hai xe', () => {
+  const x = { name: 'A', num: { min: 500e6, lb: null, l100: 5.5, hp: 100, seats: 5, coSo: null } };
+  const y = { name: 'B', num: { min: 600e6, lb: 700e6, l100: 6, hp: 120, seats: 5, coSo: 2600 } };
+  const s = summary(x, y);
+  assert.equal(s.length, 3);
+  assert.match(s[0], /^A rẻ hơn 100 triệu/);
+  assert.match(s[2], /^B mạnh hơn: 120 so với 100/);
+});
+
+test('trang cặp so sánh: hai xe khác nhau, có trong danh sách, không lặp cặp', () => {
+  const seen = new Set();
+  for (const p of tools.pairList()) {
+    assert.notEqual(p[0], p[1]);
+    for (const s of p) assert.ok(oto.bySlug(s), s);
+    const key = [...p].sort().join('|');
+    assert.ok(!seen.has(key), key);
+    seen.add(key);
+  }
 });

@@ -353,15 +353,18 @@
    "versions": [
     {
      "name": "1.5E-MT",
-     "price": 458000000
+     "price": 458000000,
+     "spec": "E MT 3AB"
     },
     {
      "name": "1.5E-CVT",
-     "price": 488000000
+     "price": 488000000,
+     "spec": "E CVT 3AB"
     },
     {
      "name": "1.5G-CVT",
-     "price": 545000000
+     "price": 545000000,
+     "spec": "G CVT"
     }
    ]
   },
@@ -413,7 +416,8 @@
    "versions": [
     {
      "name": "Xăng",
-     "price": 650000000
+     "price": 650000000,
+     "spec": "V"
     },
     {
      "name": "HEV",
@@ -428,7 +432,8 @@
    "versions": [
     {
      "name": "Xăng",
-     "price": 820000000
+     "price": 820000000,
+     "spec": "1.8 V"
     },
     {
      "name": "HEV",
@@ -482,7 +487,8 @@
    "versions": [
     {
      "name": "2.7AT 4x2",
-     "price": 1155000000
+     "price": 1155000000,
+     "spec": "2.7 AT 4x2"
     },
     {
      "name": "Legender 2.7AT 4x2",
@@ -538,11 +544,13 @@
    "versions": [
     {
      "name": "300",
-     "price": 4580000000
+     "price": 4580000000,
+     "spec": "LC300"
     },
     {
      "name": "HEV",
-     "price": 4710000000
+     "price": 4710000000,
+     "spec": "LC300 HEV"
     }
    ]
   },
@@ -689,11 +697,13 @@
    "versions": [
     {
      "name": "MT CBU MY26",
-     "price": 568000000
+     "price": 568000000,
+     "spec": "MT"
     },
     {
      "name": "AT-CKD MY25",
-     "price": 598000000
+     "price": 598000000,
+     "spec": "AT"
     },
     {
      "name": "AT Premium MY26",
@@ -1087,7 +1097,8 @@
     },
     {
      "name": "550",
-     "price": 6450000000
+     "price": 6450000000,
+     "spec": "GX 550"
     }
    ]
   },
@@ -1104,7 +1115,8 @@
      "name": "500h 4 chỗ",
      "price": 8950000000
     }
-   ]
+   ],
+   "kieu": "mpv"
   },
   {
    "slug": "lexus-ls",
@@ -1113,7 +1125,8 @@
    "versions": [
     {
      "name": "500h",
-     "price": 8030000000
+     "price": 8030000000,
+     "spec": "LS500h"
     }
    ]
   },
@@ -1308,7 +1321,8 @@
      "name": "1.6 Turbo Signature AWD",
      "price": 1009000000
     }
-   ]
+   ],
+   "kieu": "suv"
   },
   {
    "slug": "kia-new-sportage",
@@ -1346,7 +1360,8 @@
      "name": "1.6L Premium",
      "price": 1149000000
     }
-   ]
+   ],
+   "kieu": "suv"
   },
   {
    "slug": "kia-sorento-plug-in-hybrid",
@@ -1357,7 +1372,8 @@
      "name": "1.6L Premium (nội thất đen)",
      "price": 1399000000
     }
-   ]
+   ],
+   "kieu": "suv"
   },
   {
    "slug": "kia-new-sorento",
@@ -1437,7 +1453,8 @@
    "range": {
     "min": 2629000000,
     "max": 2629000000
-   }
+   },
+   "kieu": "coupe"
   },
   {
    "slug": "bmw-4-series-convertible",
@@ -1537,7 +1554,8 @@
     "min": 2445000000,
     "max": 2445000000
    },
-   "dien": true
+   "dien": true,
+   "kieu": "suv"
   },
   {
    "slug": "bmw-i4",
@@ -1594,7 +1612,8 @@
     },
     {
      "name": "PRO-4X",
-     "price": 960000000
+     "price": 960000000,
+     "spec": "Pro4X"
     }
    ],
    "loai": "ban-tai",
@@ -1671,7 +1690,8 @@
      "price": 588000000
     }
    ],
-   "src": 3
+   "src": 3,
+   "kieu": "suv"
   },
   {
    "slug": "mg-g50",
@@ -1732,7 +1752,8 @@
      "price": 749000000
     }
    ],
-   "src": 6
+   "src": 6,
+   "kieu": "suv"
   },
   {
    "slug": "mg7",
@@ -2013,11 +2034,13 @@
     },
     {
      "name": "Plus 7 chỗ",
-     "price": 1529000000
+     "price": 1529000000,
+     "spec": "Plus"
     },
     {
      "name": "Plus ghế cơ trưởng",
-     "price": 1561000000
+     "price": 1561000000,
+     "spec": "Plus"
     }
    ],
    "dien": true
@@ -2041,7 +2064,8 @@
    "versions": [
     {
      "name": "Standard",
-     "price": 248000000
+     "price": 248000000,
+     "spec": "Tiêu chuẩn"
     },
     {
      "name": "Plus có cửa trượt",
@@ -2053,7 +2077,8 @@
     }
    ],
    "lanBanh": "xe tải van",
-   "dien": true
+   "dien": true,
+   "kieu": "van"
   },
   {
    "slug": "vinfast-herio-green",
@@ -2062,11 +2087,13 @@
    "versions": [
     {
      "name": "Standard 2",
-     "price": 450000000
+     "price": 450000000,
+     "spec": "Tiêu chuẩn"
     },
     {
      "name": "Standard 1",
-     "price": 469000000
+     "price": 469000000,
+     "spec": "Tiêu chuẩn"
     }
    ],
    "dien": true
@@ -2090,14 +2117,17 @@
    "versions": [
     {
      "name": "2025",
-     "price": 310000000
+     "price": 310000000,
+     "spec": "Van"
     },
     {
      "name": "2026",
-     "price": 330000000
+     "price": 330000000,
+     "spec": "Van"
     }
    ],
-   "lanBanh": "xe van"
+   "lanBanh": "xe van",
+   "kieu": "van"
   },
   {
    "slug": "suzuki-super-carry-pro",
@@ -2113,7 +2143,8 @@
      "price": 340378000
     }
    ],
-   "lanBanh": "xe tải"
+   "lanBanh": "xe tải",
+   "kieu": "van"
   },
   {
    "slug": "suzuki-fronx",
@@ -2160,11 +2191,13 @@
     },
     {
      "name": "GLX 1 tông màu",
-     "price": 599900000
+     "price": 599900000,
+     "spec": "GLX"
     },
     {
      "name": "GLX 2 tông màu",
-     "price": 607900000
+     "price": 607900000,
+     "spec": "GLX"
     }
    ]
   },
@@ -2175,11 +2208,13 @@
    "versions": [
     {
      "name": "1 tông màu",
-     "price": 789000000
+     "price": 789000000,
+     "spec": "Jimny tiêu chuẩn"
     },
     {
      "name": "2 tông màu",
-     "price": 799000000
+     "price": 799000000,
+     "spec": "Jimny tiêu chuẩn"
     }
    ]
   },
@@ -2282,7 +2317,8 @@
    "versions": [
     {
      "name": "GLE 400 e 4MATIC",
-     "price": 4669000000
+     "price": 4669000000,
+     "spec": "400 e 4Matic"
     },
     {
      "name": "GLE 450 4MATIC",
@@ -2297,7 +2333,8 @@
    "versions": [
     {
      "name": "GLS 450 4MATIC",
-     "price": 5689000000
+     "price": 5689000000,
+     "spec": "450 4 Matic"
     },
     {
      "name": "GLS 450 4MATIC Edition 140",
@@ -2371,11 +2408,13 @@
     },
     {
      "name": "Maybach S 480",
-     "price": 8639000000
+     "price": 8639000000,
+     "spec": "Mercedes-Maybach S 480"
     },
     {
      "name": "Maybach S 580 e 4MATIC",
-     "price": 8899000000
+     "price": 8899000000,
+     "spec": "Mercedes-Maybach S 580 e"
     }
    ]
   },
@@ -2392,7 +2431,8 @@
      "name": "Maybach GLS 600",
      "price": 12379000000
     }
-   ]
+   ],
+   "kieu": "suv"
   },
   {
    "slug": "mercedes-benz-amg-gt",
@@ -2403,7 +2443,8 @@
      "name": "AMG GT 63 4MATIC+",
      "price": 10970000000
     }
-   ]
+   ],
+   "kieu": "coupe"
   },
   {
    "slug": "mercedes-benz-sl",
@@ -2418,7 +2459,8 @@
      "name": "Maybach SL 680",
      "price": 14890000000
     }
-   ]
+   ],
+   "kieu": "coupe"
   },
   {
    "slug": "peugeot-2008",
@@ -2456,7 +2498,8 @@
      "name": "GT",
      "price": 1109000000
     }
-   ]
+   ],
+   "kieu": "suv"
   },
   {
    "slug": "peugeot-3008-hoan-toan-moi",
@@ -2524,7 +2567,8 @@
      "name": "GT",
      "price": 1209000000
     }
-   ]
+   ],
+   "kieu": "suv"
   },
   {
    "slug": "peugeot-5008-hoan-toan-moi",
@@ -2816,7 +2860,8 @@
      "name": "Cayenne Turbo E-Hybrid Coupé",
      "price": 11800000000
     }
-   ]
+   ],
+   "kieu": "suv"
   },
   {
    "slug": "porsche-cayenne-dien",
@@ -2825,7 +2870,8 @@
    "versions": [
     {
      "name": "Cayenne",
-     "price": 4720000000
+     "price": 4720000000,
+     "spec": "Tiêu chuẩn SUV"
     },
     {
      "name": "Cayenne Coupé",
@@ -2865,7 +2911,8 @@
     },
     {
      "name": "UTZ 800 1.9L 4x4 MT",
-     "price": 656000000
+     "price": 656000000,
+     "spec": "UTZ 4x4 MT"
     },
     {
      "name": "Prestige 1.9L 4x2 AT",
@@ -2941,7 +2988,8 @@
      "name": "1.2 AT",
      "price": 455000000
     }
-   ]
+   ],
+   "kieu": "sedan"
   },
   {
    "slug": "hyundai-accent",
@@ -2974,7 +3022,8 @@
     {
      "name": "Giá từ (bản thấp nhất)",
      "price": 489000000,
-     "src": 1
+     "src": 1,
+     "spec": "Tiêu chuẩn"
     },
     {
      "name": "Đặc biệt",
@@ -3129,7 +3178,8 @@
     "max": 1080000000
    },
    "src": 1,
-   "lanBanh": "xe 16 chỗ"
+   "lanBanh": "xe 16 chỗ",
+   "kieu": "van"
   },
   {
    "slug": "hyundai-palisade",
@@ -3188,7 +3238,8 @@
     },
     {
      "name": "Wildtrak 3.0 V6",
-     "price": 1093000000
+     "price": 1093000000,
+     "spec": "Wildtrak 3.0 4x4 AT"
     }
    ],
    "loai": "ban-tai"
@@ -3279,7 +3330,8 @@
      "price": 1091000000
     }
    ],
-   "lanBanh": "xe 16–18 chỗ"
+   "lanBanh": "xe 16–18 chỗ",
+   "kieu": "van"
   },
   {
    "slug": "ford-mustang-mach-e",
@@ -3314,7 +3366,8 @@
      "price": 1779000000
     }
    ],
-   "dien": true
+   "dien": true,
+   "kieu": "suv"
   },
   {
    "slug": "volvo-xc60",
@@ -3323,11 +3376,13 @@
    "versions": [
     {
      "name": "B5 AWD Mild Hybrid",
-     "price": 2299000000
+     "price": 2299000000,
+     "spec": "Ultra"
     },
     {
      "name": "T8 AWD Plug-in Hybrid",
-     "price": 2750000000
+     "price": 2750000000,
+     "spec": "XC60 Plug-in Hybrid Ultra"
     }
    ]
   },

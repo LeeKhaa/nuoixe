@@ -9,6 +9,7 @@ import * as xe from '../models/xe.model.js';
 import { formatSo, formatVND, formatTr } from '../models/so.js';
 import { meta, formatDate, organizationLd, websiteLd } from './shared.js';
 import { ICONS } from './blog.controller.js';
+import * as oto from '../models/oto.model.js';
 import * as cum from '../models/cum.model.js';
 
 const WEEKDAYS = ['Chủ nhật', 'Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sáu', 'Thứ Bảy'];
@@ -126,8 +127,14 @@ export function home(today = moc.vnToday()) {
           { name: 'Xe điện hay xe xăng', note: 'giá điện bậc thang', href: '/xe-dien-hay-xe-xang' },
           { name: 'Giá lăn bánh', note: 'trước bạ, biển số, bảo hiểm', href: '/gia-lan-banh' },
         ] },
+        { title: 'Ô tô', items: [
+          { name: 'Bảng giá ô tô', note: `${oto.all().length} mẫu, ${oto.brands().length} hãng`, href: '/o-to' },
+          { name: 'Giá lăn bánh ô tô', note: 'theo tỉnh, từng phiên bản', href: '/gia-lan-banh-o-to' },
+          { name: 'Trả góp ô tô', note: 'tiền mỗi tháng, tổng lãi', href: '/tra-gop-o-to' },
+          { name: 'So sánh 2 ô tô', note: 'giá, thông số', href: '/so-sanh-o-to' },
+        ] },
         { title: 'Tra cứu', items: [
-          { name: 'Danh sách xe', note: `giá, ăn xăng ${cars.length} xe`, href: '/xe' },
+          { name: 'Danh sách xe máy', note: `giá, ăn xăng ${cars.length} xe`, href: '/xe' },
           { name: 'Chọn xe', note: 'tìm theo ngân sách, so 2 xe', href: '/tim-xe' },
           { name: 'Mức phạt xe máy', note: 'tiền phạt, trừ điểm', href: '/muc-phat-xe-may' },
           { name: 'Mức phạt ô tô', note: 'xe con, khách, tải', href: '/muc-phat-o-to' },
@@ -139,16 +146,20 @@ export function home(today = moc.vnToday()) {
           { name: 'Kiểm định khí thải', note: 'khi nào phải làm', href: '/kiem-dinh-khi-thai' },
         ] },
       ],
-      // Điện thoại: lưới 4×4 công cụ: tên ngắn trong ô, tên đầy đủ khi rê chuột / đọc màn hình
+      // Điện thoại: lưới 4 cột, 5 hàng công cụ: tên ngắn trong ô, tên đầy đủ khi rê chuột / đọc màn hình
       tools: [
         { short: 'Nuôi xe', name: 'Chi phí nuôi xe', icon: 'wallet', href: '/chi-phi-nuoi-xe' },
         { short: 'Trả góp', name: 'Tính trả góp xe máy', icon: 'installment', href: '/tra-gop-xe-may' },
         { short: 'Lăn bánh', name: 'Giá lăn bánh', icon: 'receipt', href: '/gia-lan-banh' },
         { short: 'Xe điện', name: 'Xe điện hay xe xăng', icon: 'battery', href: '/xe-dien-hay-xe-xang' },
         { short: 'Giá xăng', name: 'Giá xăng hôm nay', icon: 'fuel', href: '/gia-xang' },
-        { short: 'Danh sách xe', name: `Danh sách xe: giá, ăn xăng ${cars.length} xe`, icon: 'tag', href: '/xe' },
+        { short: 'Giá xe máy', name: `Danh sách xe máy: giá, ăn xăng ${cars.length} xe`, icon: 'tag', href: '/xe' },
         { short: 'Tìm xe', name: 'Tìm xe theo ngân sách', icon: 'search', href: '/tim-xe' },
         { short: 'So sánh xe', name: 'So sánh 2 xe', icon: 'scale', href: '/so-sanh-xe' },
+        { short: 'Giá ô tô', name: `Bảng giá ${oto.all().length} mẫu ô tô`, icon: 'car', href: '/o-to' },
+        { short: 'Nuôi ô tô', name: 'Chi phí nuôi ô tô', icon: 'wallet', href: '/chi-phi-nuoi-o-to' },
+        { short: 'Trả góp ô tô', name: 'Trả góp ô tô', icon: 'installment', href: '/tra-gop-o-to' },
+        { short: 'So sánh ô tô', name: 'So sánh 2 ô tô', icon: 'scale', href: '/so-sanh-o-to' },
         { short: 'Phạt xe máy', name: 'Mức phạt xe máy', icon: 'bikeFine', href: '/muc-phat-xe-may' },
         { short: 'Phạt ô tô', name: 'Mức phạt ô tô', icon: 'carFine', href: '/muc-phat-o-to' },
         { short: 'Thi xe máy', name: 'Thi thử bằng lái xe máy A1, A', icon: 'helmet', href: '/thi-bang-lai-xe-may' },

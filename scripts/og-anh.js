@@ -20,6 +20,11 @@ export const PAGES = {
   'xe-dien-hay-xe-xang': ['Công cụ tính', 'Xe điện hay xe xăng?', 'So tiền sạc theo giá điện bậc thang với tiền xăng'],
   'phi-sang-ten-xe': ['Công cụ tính', 'Phí sang tên xe máy cũ', 'Lệ phí trước bạ và lệ phí đăng ký theo số năm đã dùng'],
   xe: ['Tra cứu', 'Giá và mức ăn xăng các xe máy', 'Giá niêm yết từng phiên bản, bình xăng, Honda và Yamaha'],
+  'o-to': ['Ô tô', 'Bảng giá ô tô tại Việt Nam', 'Giá niêm yết, lăn bánh, ảnh và thông số từng phiên bản'],
+  'gia-lan-banh-o-to': ['Ô tô', 'Giá lăn bánh ô tô', 'Trước bạ theo tỉnh, biển số, đăng kiểm, bảo hiểm'],
+  'tra-gop-o-to': ['Ô tô', 'Mua ô tô trả góp', 'Lãi ưu đãi, lãi sau ưu đãi, tiền trả từng năm'],
+  'chi-phi-nuoi-o-to': ['Ô tô', 'Chi phí nuôi ô tô mỗi tháng', 'Xăng, phí đường bộ, bảo hiểm, gửi xe, bảo dưỡng'],
+  'so-sanh-o-to': ['Ô tô', 'So sánh 2 ô tô', 'Giá, lăn bánh, thông số từng phiên bản'],
   'gia-xang': ['Tra cứu', 'Giá xăng hôm nay', 'Giá vùng 1, vùng 2 và lịch sử các kỳ điều chỉnh'],
   'kiem-dinh-khi-thai': ['Tra cứu', 'Xe máy có phải kiểm định khí thải?', 'Ngày bắt đầu, mức khí thải và hạn cuối theo năm sản xuất'],
   'muc-phat-xe-may': ['Tra cứu', 'Mức phạt lỗi xe máy', 'Vượt đèn đỏ, nồng độ cồn, mũ bảo hiểm, trừ điểm bằng lái'],
@@ -55,7 +60,9 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   const tmp = new URL('_og.html', OUT);
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: 1200, height: 630 } });
-  const all = { ...PAGES, ...carPages() };
+  // npm run og -- o-to tra-gop-o-to: chỉ tạo các ảnh có tên này
+  const only = process.argv.slice(2);
+  const all = Object.fromEntries(Object.entries({ ...PAGES, ...carPages() }).filter(([name]) => !only.length || only.includes(name)));
   for (const [name, text] of Object.entries(all)) {
     fs.writeFileSync(tmp, html(text));
     await p.goto(tmp.href);

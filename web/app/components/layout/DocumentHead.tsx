@@ -52,6 +52,7 @@ export function DocumentHead({ d }: { d: PageData }) {
     <link rel="stylesheet" href={asset('/css/tokens.css')} />
     <link rel="stylesheet" href={asset('/css/components.css')} />
     <link rel="stylesheet" href={asset('/css/main.css')} />
+    {d.css && <link rel="stylesheet" href={asset(d.css)} />}
     <link rel="stylesheet" href={asset('/css/mobile.css')} media="(max-width: 899px)" />
   </>;
 }

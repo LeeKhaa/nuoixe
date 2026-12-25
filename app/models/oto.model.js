@@ -4,6 +4,11 @@
 import raw from '../../data/o-to.json' with { type: 'json' };
 
 export const KINDS = { 'chinh-hang': 'trang chính hãng', 'dai-ly': 'trang đại lý' };
+// Kiểu dáng (data/o-to.json ghi "kieu" khi nguồn thông số không có hoặc ghi sai)
+export const KIEU = {
+  suv: 'SUV, crossover', sedan: 'Sedan', hatchback: 'Hatchback', mpv: 'MPV',
+  'ban-tai': 'Bán tải', coupe: 'Coupe, mui trần', van: 'Van, xe tải nhẹ',
+};
 // Khoảng giá để lọc trên trang danh sách (đồng)
 export const BANDS = [
   { value: 'duoi-500', label: 'Dưới 500 triệu', min: 0, max: 500e6 },
@@ -57,6 +62,7 @@ export function validate(data) {
     if (!srcOk(m.src)) errors.push(`${id}: src không trỏ tới nguồn nào của hãng`);
     if (m.url && !/^https:\/\//.test(m.url)) errors.push(`${id}: url phải là link https`);
     if (m.loai != null && m.loai !== 'ban-tai') errors.push(`${id}: loai chỉ nhận "ban-tai"`);
+    if (m.kieu != null && !KIEU[m.kieu]) errors.push(`${id}: kieu phải là ${Object.keys(KIEU).join(' | ')}`);
     if (m.dien != null && typeof m.dien !== 'boolean') errors.push(`${id}: dien phải là true/false`);
     if (m.lanBanh != null && typeof m.lanBanh !== 'string') errors.push(`${id}: lanBanh ghi lý do không tính lăn bánh (chữ)`);
     if (m.versions) {
@@ -100,7 +106,8 @@ export function all() {
 }
 export function bySlug(slug) { return all().find((m) => m.slug === slug) || null; }
 export function brands() { return load().brands; }
-export function brand(name) { return load().brands.find((b) => b.name === name) || null; }
+// Mercedes-Benz → mercedes-benz (đường dẫn trang hãng)
+export const brandSlug = (name) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-');
 export function updated() { return load().updated; }
 export const bandOf = (price) => BANDS.find((b) => price >= b.min && price < b.max).value;
 

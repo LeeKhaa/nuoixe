@@ -5,6 +5,7 @@ import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import type { Route } from './+types/chi-phi';
 import type { ViewData } from '../types/page';
 import { chiphi } from '../lib/legacy';
+import { XeKind } from '../components/ui/XeKind';
 import { Field, type FieldView } from '../components/tool/Field';
 import { Bar } from '../components/tool/Bar';
 import { WarnIcon } from '../components/ui/Warn';
@@ -245,6 +246,7 @@ export default function ChiPhi({ loaderData: d }: Route.ComponentProps) {
   return (
     <div className="container pg cp cpn">
       <h1 className="pg-h1">Tính chi phí nuôi xe máy mỗi tháng</h1>
+      <XeKind current="xe-may" page="chi-phi" />
 
       <form id="chiphi" className="cp-form" noValidate onSubmit={(e) => e.preventDefault()}>
         <section className="cp-sec cp-in" aria-labelledby="cp-1">

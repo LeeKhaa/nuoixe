@@ -1,11 +1,11 @@
 // Ảnh ô tô: đọc data/o-to-anh.json (scripts/tai-anh-o-to.js tải ảnh từ trang hãng/đại lý về public/img/o-to/).
 // Mỗi mẫu: nguồn ảnh (tên, link, ngày tra), phiên bản lấy ảnh, các màu. Mỗi màu có ảnh tĩnh (img)
-// và nếu nguồn có ảnh xoay: ảnh ghép các khung (spin, frames khung, cols cột).
+// và nếu nguồn có ảnh xoay: ảnh ghép các khung (spin, frames khung, cols cột). Màu đầu có thêm ảnh nhỏ <img>-nho.webp.
 import fs from 'node:fs';
 import raw from '../../data/o-to-anh.json' with { type: 'json' };
 
 export const bySlug = (slug) => raw.models[slug] || null;
-export const updated = () => raw.updated;
+export const thumbOf = (slug) => raw.models[slug]?.colors[0].img.replace(/\.webp$/, '-nho.webp') || null; // ảnh nhỏ 240px
 
 // Trả về danh sách lỗi (rỗng = hợp lệ). checkFiles: kiểm cả tệp ảnh có trong public/
 export function validate(data, { checkFiles = false } = {}) {
@@ -16,6 +16,7 @@ export function validate(data, { checkFiles = false } = {}) {
     if (!m.src?.name || !/^https:\/\//.test(m.src?.url || '')) errors.push(`${slug}: thiếu nguồn ảnh`);
     if (!isDate(m.src?.accessed)) errors.push(`${slug}: thiếu ngày tra ảnh`);
     if (!m.colors?.length) errors.push(`${slug}: không có ảnh`);
+    if (checkFiles && m.colors?.length && !exists(m.colors[0].img.replace(/\.webp$/, '-nho.webp'))) errors.push(`${slug}: thiếu ảnh nhỏ`);
     for (const c of m.colors || []) {
       if (!c.name) errors.push(`${slug}: màu thiếu tên`);
       if (c.hex != null && !/^#[0-9a-f]{6}$/i.test(c.hex)) errors.push(`${slug} ${c.name}: mã màu sai`);

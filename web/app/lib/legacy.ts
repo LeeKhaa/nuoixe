@@ -8,6 +8,7 @@ export * as thongtin from '../../../app/controllers/thongtin.controller.js';
 export * as congcu from '../../../app/controllers/congcu.controller.js';
 export * as xe from '../../../app/controllers/xe.controller.js';
 export * as oto from '../../../app/controllers/oto.controller.js';
+export * as otoTools from '../../../app/controllers/oto-congcu.controller.js';
 export * as xeModel from '../../../app/models/xe.model.js';
 export * as chiphi from '../../../app/controllers/chiphi.controller.js';
 export * as tragop from '../../../app/controllers/tragop.controller.js';

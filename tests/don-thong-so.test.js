@@ -26,3 +26,11 @@ test('Dọn thông số: bỏ phiên bản "(clone)" của trang nguồn', () =>
   const v = (name) => ({ name, groups: [['Nhóm', [['Số chỗ', '7']]]] });
   assert.deepEqual(tidyVersions([v('Ultimate'), v('Ultimate (clone)')]).map((x) => x.name), ['Ultimate']);
 });
+
+test('Dọn thông số: bỏ dòng phí lăn bánh lẫn trong bảng, đổi nhãn về tên chung', () => {
+  const [v] = tidyVersions([{ name: 'A', groups: [['An toàn', [
+    ['Hệ thống chống bó cứng phanh ABS', true], ['Chống bó cứng phanh (ABS)', null],
+    ['Giá niêm yết: 799.000.000 Phí trước bạ (10%) : 79.900.000 Phí sử dụng đường bộ (01 năm):', '1.560.000'],
+    ['Phí đăng kí biển số: 14.000.000 Phí đăng kiểm:', '340.000'], ['', 'x']]]] }]);
+  assert.deepEqual(v.groups, [['An toàn', [['Chống bó cứng phanh (ABS)', true]]]]);
+});

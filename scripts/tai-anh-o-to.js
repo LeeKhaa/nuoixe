@@ -5,7 +5,8 @@
 //   node scripts/tai-anh-o-to.js --do             chỉ đọc trang, in số màu/khung (không tải ảnh)
 //
 // Trang hãng có ảnh xoay (Honda 36 khung, Kia 72, MG ~26) thì lấy đủ màu + khung xoay của phiên bản đầu trang.
-// Mẫu không có ảnh hãng: ảnh đại diện trang VnExpress V-Car của mẫu đó (link lấy từ data/o-to-thong-so.json).
+// Còn lại: ảnh chỉ định (STILL, khi trang V-Car thiếu ảnh hoặc sai đời xe), rồi ảnh đại diện trang VnExpress V-Car.
+// Mẫu nào cũng có thêm ảnh nhỏ <màu>-<băm>-nho.webp (danh sách xe); --nho: chỉ tạo ảnh nhỏ còn thiếu.
 // Mỗi màu: <màu>-<băm>.webp (khung đầu) + <màu>-<băm>-360.webp (các khung ghép lưới COLS cột). Băm theo link ảnh nguồn:
 // nguồn không đổi thì không tải lại, không đổi tệp.
 import fs from 'node:fs';
@@ -186,32 +187,40 @@ async function swatchHex(sharp, url) {
   return '#' + [raw[p], raw[p + 1], raw[p + 2]].map((v) => v.toString(16).padStart(2, '0')).join('');
 }
 
+// Khung làm ảnh đại diện (góc chéo đầu xe). Không ghi = khung đầu của hãng; xe ở đây có khung đầu chụp thẳng hoặc ngang
+const START = {
+  'honda-br-v': 3, 'honda-city': 1, 'honda-civic': 2, 'honda-civic-type-r': 3, 'honda-cr-v': 2, 'honda-hr-v': 2,
+  'kia-carens': 21, 'kia-k5': 2, 'kia-new-seltos': 21, 'kia-new-sorento': 2, 'kia-sportage': 3, 'mg-urban': 1,
+};
+const MIN_SPIN = 6; // ít góc khác nhau hơn thì không gọi là xoay 360° (MG đăng lặp 1–2 ảnh cho vài màu)
+
 // 1 màu → ảnh tĩnh + (nếu nhiều khung) ảnh ghép. Trả về mục màu cho data/o-to-anh.json
 async function buildColor(sharp, slug, c, old, spinOk = true) {
   const frames = spinOk ? thin(c.frames) : c.frames.slice(0, 1);
+  const start = frames.length > (START[slug] || 0) ? START[slug] || 0 : 0;
   const key = `${slugify(c.name)}-${hash(frames.join('|'))}`;
   const dir = path.join(IMG, slug);
-  const img = `/img/o-to/${slug}/${key}.webp`;
-  let spin = frames.length > 1 ? `/img/o-to/${slug}/${key}-360.webp` : undefined;
+  const img = `/img/o-to/${slug}/${key}${start ? `-g${start}` : ''}.webp`;
+  const spin = `/img/o-to/${slug}/${key}-360.webp`;
   const hex = c.hex || (c.swatch ? await swatchHex(sharp, c.swatch).catch(() => null) : null);
   const prev = old?.colors?.find((x) => x.img === img);
-  if (prev && [img, spin].filter(Boolean).every((p) => fs.existsSync(path.join(ROOT, 'public', p)))) return { ...prev, name: c.name, hex: hex || prev.hex, ...(c.hex2 ? { hex2: c.hex2 } : {}) };
+  if (prev && [img, prev.spin].filter(Boolean).every((p) => fs.existsSync(path.join(ROOT, 'public', p)))) return { ...prev, name: c.name, hex: hex || prev.hex, ...(c.hex2 ? { hex2: c.hex2 } : {}) };
   fs.mkdirSync(dir, { recursive: true });
   // Khung hỏng (định dạng lạ, tải lỗi) thì bỏ khung đó; không còn khung nào mới tính là lỗi
   const bufs = (await pool(frames, 6, async (u) => sharp(await download(u)).resize({ width: W, withoutEnlargement: false }).png().toBuffer().catch(() => null))).filter(Boolean);
   if (!bufs.length) throw new Error(`màu ${c.name}: không đọc được khung ảnh nào`);
   const { width: w, height: h } = await sharp(bufs[0]).metadata();
-  await sharp(bufs[0]).webp({ quality: 78 }).toFile(path.join(ROOT, 'public', img));
+  const isSpin = new Set(bufs.map((b) => hash(b))).size >= MIN_SPIN;
+  await sharp(bufs[isSpin ? start : 0] || bufs[0]).webp({ quality: 78 }).toFile(path.join(ROOT, 'public', img));
   const out = { name: c.name, hex, ...(c.hex2 ? { hex2: c.hex2 } : {}), img, w, h };
-  if (bufs.length < 2) spin = undefined;
-  if (spin) {
+  if (isSpin) {
     const cols = Math.min(COLS, bufs.length), rows = Math.ceil(bufs.length / cols);
     // Khung lệch cỡ (hiếm): ép về cỡ khung đầu
     const same = await Promise.all(bufs.map(async (b) => { const m = await sharp(b).metadata(); return m.height === h ? b : sharp(b).resize(w, h, { fit: 'contain', background: { r: 0, g: 0, b: 0, alpha: 0 } }).png().toBuffer(); }));
     await sharp({ create: { width: cols * w, height: rows * h, channels: 4, background: { r: 0, g: 0, b: 0, alpha: 0 } } })
       .composite(same.map((b, i) => ({ input: b, left: (i % cols) * w, top: Math.floor(i / cols) * h })))
       .webp({ quality: 62, effort: 5 }).toFile(path.join(ROOT, 'public', spin));
-    Object.assign(out, { spin, frames: bufs.length, cols });
+    Object.assign(out, { spin, frames: bufs.length, cols, ...(start ? { start } : {}) });
   }
   return out;
 }
@@ -220,9 +229,18 @@ async function buildColor(sharp, slug, c, old, spinOk = true) {
 function prune(slug, entry) {
   const dir = path.join(IMG, slug);
   if (!fs.existsSync(dir)) return;
-  const keep = new Set((entry?.colors || []).flatMap((c) => [c.img, c.spin]).filter(Boolean).map((p) => path.basename(p)));
+  const keep = new Set((entry?.colors || []).flatMap((c, i) => [c.img, c.spin, i === 0 && thumbOf(c.img)]).filter(Boolean).map((p) => path.basename(p)));
   for (const f of fs.readdirSync(dir)) if (!keep.has(f)) fs.rmSync(path.join(dir, f));
   if (!fs.readdirSync(dir).length) fs.rmdirSync(dir);
+}
+
+// Ảnh nhỏ của màu đầu tiên, dùng ở bảng danh sách (chưa có thì tạo)
+export const thumbOf = (img) => img.replace(/\.webp$/, '-nho.webp');
+async function makeThumbs(sharp, models) {
+  for (const m of Object.values(models)) {
+    const [src, out] = [m.colors[0].img, thumbOf(m.colors[0].img)].map((p) => path.join(ROOT, 'public', p));
+    if (!fs.existsSync(out)) await sharp(src).resize({ width: 240 }).webp({ quality: 72 }).toFile(out);
+  }
 }
 
 async function main() {
@@ -234,6 +252,8 @@ async function main() {
   const models = { ...old.models };
   const errors = [];
   const sharp = dry ? null : (await import('sharp')).default;
+
+  if (args.includes('--nho')) return makeThumbs(sharp, models);
 
   const done = new Set();
   for (const [key, b] of Object.entries(BRANDS)) {
@@ -287,6 +307,7 @@ async function main() {
   const cars = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/o-to.json'), 'utf8')).models.map((m) => m.slug);
   for (const slug of Object.keys(models)) if (!cars.includes(slug)) delete models[slug];
   for (const slug of new Set([...Object.keys(old.models), ...Object.keys(models)])) prune(slug, models[slug]);
+  await makeThumbs(sharp, models);
   const spin = Object.values(models).filter((m) => m.colors.some((c) => c.spin)).length;
   const summary = `${Object.keys(models).length}/${cars.length} mẫu có ảnh, ${spin} mẫu xoay 360°; chưa có: ${cars.filter((s) => !models[s]).join(', ') || 'không'}`;
   console.log(summary);

@@ -57,10 +57,13 @@ export function pickPages(sitemap) {
   const all = [...sitemap.matchAll(/<loc>https?:\/\/[^/]+([^<]*)<\/loc>/g)].map((m) => m[1] || '/');
   const blog = all.filter((p) => p.startsWith('/blog/'));
   const cau = all.filter((p) => /\/cau-\d+$/.test(p));
-  const xe = all.filter((p) => /^\/(xe|o-to|gia-lan-banh)\/[^/]+$/.test(p));
-  const rest = all.filter((p) => !blog.includes(p) && !cau.includes(p) && !xe.includes(p));
+  const xe = all.filter((p) => /^\/(xe|gia-lan-banh)\/[^/]+$/.test(p));
+  const oto = all.filter((p) => /^\/o-to\/[^/]+$/.test(p));
+  const hang = all.filter((p) => /^\/(o-to\/hang|so-sanh-o-to)\/[^/]+$/.test(p));
+  const mau = new Set([...blog, ...cau, ...xe, ...oto, ...hang]);
+  const rest = all.filter((p) => !mau.has(p));
   const every = (list, n) => list.filter((_, i) => i % Math.max(1, Math.floor(list.length / n)) === 0).slice(0, n);
-  return [...rest, ...every(blog, 12), ...every(cau, 4), ...every(xe, 10), '/khong-co-trang-nay'];
+  return [...rest, ...every(blog, 12), ...every(cau, 4), ...every(xe, 8), ...every(oto, 8), ...every(hang, 4), '/khong-co-trang-nay'];
 }
 
 const IGNORE_CONSOLE = /Failed to load resource|net::ERR|cloudflareinsights|challenges\.cloudflare/;
@@ -187,6 +190,12 @@ async function flowOffline(browser, base, problems) {
   await ctx.close();
 }
 
+// Chạy n việc cùng lúc; số xê dịch bố cục không đổi vì mỗi trang mở ở tab riêng
+async function pool(list, n, fn) {
+  const queue = [...list];
+  await Promise.all(Array.from({ length: n }, async () => { while (queue.length) await fn(queue.shift()); }));
+}
+
 export async function main() {
   const { chromium } = loadPlaywright();
   const server = await serve();
@@ -198,15 +207,16 @@ export async function main() {
   const t = Date.now();
   const main = pages.filter((p) => !p.startsWith('/blog/') && !/\/cau-\d+$/.test(p));
   // Điện thoại 390 (mọi trang) + 360 (máy nhỏ, trang chính) + máy tính 1440
-  for (const [w, h, mobile, list] of [[390, 844, true, pages], [360, 740, true, main], [1440, 900, false, main]]) {
+  const pass = async ([w, h, mobile, list]) => {
     const ctx = await browser.newContext({ viewport: { width: w, height: h } });
     ctx.__w = w;
     await ctx.addInitScript(INIT);
     await ctx.route((u) => !u.href.startsWith(base), (r) => r.abort()); // không gọi ra ngoài (Cloudflare Analytics, Turnstile)
-    for (const p of list) await checkPage(ctx, base, p, mobile, problems, links);
+    await pool(list, 3, (p) => checkPage(ctx, base, p, mobile, problems, links));
     if (!mobile) await flowExam(ctx, base, problems);
     await ctx.close();
-  }
+  };
+  await Promise.all([[390, 844, true, pages], [360, 740, true, main], [1440, 900, false, main]].map(pass));
   await flowOffline(browser, base, problems);
   await flowMenu(browser, base, problems);
   for (const l of links) {

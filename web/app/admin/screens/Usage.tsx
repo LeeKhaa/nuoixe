@@ -19,7 +19,8 @@ function label(name: string, m: any) {
   const p = pathOf(name);
   if (m.tools?.[p]) return m.tools[p];
   if (name === 'trang-chu') return 'Trang chủ';
-  if (name === 'gia-lan-banh.xe') return 'Giá lăn bánh từng xe';
+  if (name === 'gia-lan-banh.xe') return 'Giá lăn bánh từng xe máy';
+  if (name === 'so-sanh-o-to.xe') return 'So sánh từng cặp ô tô';
   const g = name.match(/^thi-bang-lai-(xe-may|o-to)(?:\.(.+))?$/);
   if (g) {
     const sub = ({ 'thi-thu': 'Thi thử', 'on-tap': 'Ôn câu sai', 'luyen-sa-hinh': 'Luyện sa hình', 'meo-nho': 'Mẹo nhớ', cau: 'Trang từng câu' } as Record<string, string>)[g[2]] || (g[2] ? `Chương ${g[2].replace(/-/g, ' ')}` : 'Tổng quan');
@@ -90,7 +91,7 @@ export default function Usage({ q }: ScreenProps) {
         <div className="ad-card__head"><h2>Công cụ</h2><span className="ad-muted">{d.start.split('-').reverse().join('/')} – hôm nay · sắp theo lượt mở</span></div>
         {tools.length ? <div className="table-wrap"><table className="table ad-table">
           <thead><tr><th>Trang</th><th className="is-num">Mở trang</th><th className="is-num">Dùng</th><th className="is-num">Tỉ lệ dùng</th><th className="is-num">Dùng so với kỳ trước</th></tr></thead>
-          <tbody>{tools.map((x: any) => <tr key={x.name}><td><b>{label(x.name, m)}</b><small className="ad-muted ad-luot__path"><a href={pathOf(x.name).replace('/gia-lan-banh/xe', '/gia-lan-banh')} target="_blank" rel="noopener">{pathOf(x.name)}</a></small></td>
+          <tbody>{tools.map((x: any) => <tr key={x.name}><td><b>{label(x.name, m)}</b><small className="ad-muted ad-luot__path"><a href={pathOf(x.name).replace(/^\/(gia-lan-banh|so-sanh-o-to)\/xe$/, '/$1')} target="_blank" rel="noopener">{pathOf(x.name)}</a></small></td>
             <td className="is-num">{money(x.xem)}</td><td className="is-num">{money(x.dung)}</td><td className="is-num">{pct(x.dung, x.xem)}</td><td className="is-num"><Change cur={x.dung} prev={x.prev.dung} /></td></tr>)}</tbody>
         </table></div> : <p className="ad-empty">Chưa có lượt mở trang công cụ.</p>}
       </section>

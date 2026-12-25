@@ -1,0 +1,14 @@
+[
+ ["toyota-vios", "honda-city"], ["toyota-vios", "hyundai-accent"], ["honda-city", "hyundai-accent"],
+ ["kia-morning", "hyundai-grand-i10-hatchback"], ["toyota-wigo", "hyundai-grand-i10-hatchback"],
+ ["kia-new-sonet", "toyota-raize"], ["hyundai-venue", "kia-new-sonet"],
+ ["kia-new-seltos", "hyundai-creta"], ["mitsubishi-xforce", "hyundai-creta"], ["mitsubishi-xforce", "toyota-yaris-cross"],
+ ["vinfast-vf-6", "hyundai-creta"], ["vinfast-vf-5", "kia-new-sonet"], ["vinfast-vf-7", "mazda-cx-5"],
+ ["mazda-cx-5", "honda-cr-v"], ["mazda-cx-5", "hyundai-tucson"], ["hyundai-tucson", "kia-new-sportage"], ["honda-cr-v", "hyundai-tucson"], ["ford-territory", "mazda-cx-5"],
+ ["kia-k3", "mazda3"], ["honda-civic", "mazda3"], ["hyundai-elantra", "kia-k3"], ["toyota-corolla-cross", "honda-hr-v"],
+ ["mitsubishi-xpander", "toyota-veloz-cross"], ["mitsubishi-xpander", "suzuki-xl7"], ["mitsubishi-xpander", "hyundai-stargazer-x"], ["toyota-innova-cross", "mitsubishi-xpander"],
+ ["toyota-fortuner", "ford-everest"], ["hyundai-santa-fe", "ford-everest"], ["hyundai-santa-fe", "kia-new-sorento"],
+ ["ford-ranger", "mitsubishi-triton"], ["ford-ranger", "toyota-hilux"], ["ford-ranger", "nissan-navara"],
+ ["kia-new-carnival", "hyundai-custin"], ["toyota-camry", "kia-k5"],
+ ["mercedes-benz-c-class", "bmw-3-series"], ["mercedes-benz-glc", "bmw-x3"], ["mercedes-benz-glc", "audi-q5"], ["mercedes-benz-e-class", "bmw-5-series"]
+]

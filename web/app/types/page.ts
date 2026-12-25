@@ -11,6 +11,7 @@ export interface PageData {
   pageTitle: string;
   description: string;
   canonical: string;
+  css?: string;
   ogImage: string;
   ogImageAlt?: string;
   ogType?: string;
@@ -23,7 +24,7 @@ export interface PageData {
   menuCurrent?: boolean;
   hubs: Link[];
   dataUpdated?: string;
-  toolPosts?: import('./blog').PostCard[] & { dateText: string }[];
+  toolPosts?: (import('./blog').PostCard & { dateText: string })[];
   toolHub?: { href: string; title: string } | null;
 }
 

@@ -4,7 +4,7 @@ import { Marked } from 'marked';
 
 export const DATE = /^\d{4}-\d{2}-\d{2}(T\d{2}:\d{2})?$/;
 
-export const CATEGORIES = { 'chi-phi': 'Chi phí', 'tra-gop': 'Trả góp', 'chon-xe': 'Chọn xe', 'kien-thuc': 'Kiến thức xe', 'luat-xe': 'Luật và giấy tờ' };
+export const CATEGORIES = { 'chi-phi': 'Chi phí', 'tra-gop': 'Trả góp', 'chon-xe': 'Chọn xe', 'kien-thuc': 'Kiến thức xe', 'luat-xe': 'Luật và giấy tờ', 'o-to': 'Ô tô' };
 export const TOOLS = {
   '/chi-phi-nuoi-xe': { title: 'Tính chi phí nuôi xe', desc: 'So tối đa 4 xe, tiền xăng, nhớt, gửi xe mỗi tháng' },
   '/tra-gop-xe-may': { title: 'Tính trả góp xe máy', desc: 'So tối đa 3 gói, ra lãi suất thật' },
@@ -18,6 +18,11 @@ export const TOOLS = {
   '/muc-phat-o-to': { title: 'Mức phạt lỗi ô tô', desc: 'Đủ lỗi ô tô, xe khách, xe tải theo NĐ 168, NĐ 238' },
   '/kiem-dinh-khi-thai': { title: 'Kiểm định khí thải xe máy', desc: 'Ngày bắt đầu và hạn theo năm sản xuất' },
   '/thi-bang-lai-xe-may': { title: 'Thi thử bằng lái xe máy', desc: 'Đề ngẫu nhiên như thi thật, có đáp án' },
+  '/o-to': { title: 'Bảng giá ô tô', desc: 'Giá niêm yết, lăn bánh, thông số từng phiên bản' },
+  '/gia-lan-banh-o-to': { title: 'Tính giá lăn bánh ô tô', desc: 'Trước bạ theo tỉnh, biển số, đăng kiểm, bảo hiểm' },
+  '/tra-gop-o-to': { title: 'Tính trả góp ô tô', desc: 'Lãi ưu đãi, lãi thả nổi, tiền trả từng năm' },
+  '/chi-phi-nuoi-o-to': { title: 'Chi phí nuôi ô tô', desc: 'Xăng, phí đường bộ, bảo hiểm, gửi xe mỗi tháng' },
+  '/so-sanh-o-to': { title: 'So sánh 2 ô tô', desc: 'Giá, lăn bánh, thông số từng phiên bản' },
   '/le-phi-thi-bang-lai': { title: 'Lệ phí thi bằng lái', desc: 'Phí sát hạch và cấp bằng xe máy, ô tô' },
 };
 
@@ -113,6 +118,8 @@ export function guessCategory(text) {
   const count = (re) => (t.match(re) || []).length;
   const gop = count(/trả góp|lãi suất|lãi phẳng|trả trước|góp \d+ tháng|vay/g);
   const chon = count(/nên mua|nên chọn|so sánh|chọn xe|hay hơn|đáng mua/g);
+  const oto = count(/ô tô|xe hơi/g), xeMay = count(/xe máy|xe ga|xe số|tay ga/g);
+  if (oto >= 3 && oto > xeMay * 2) return 'o-to';
   if (gop >= 2 && gop >= chon) return 'tra-gop';
   if (chon >= 2) return 'chon-xe';
   return 'chi-phi';

@@ -17,7 +17,7 @@ on:
       chuyen_muc:
         description: 'Chuyên mục'
         type: choice
-        options: [chon-xe, chi-phi, tra-gop]
+        options: [chon-xe, chi-phi, tra-gop, o-to]
         default: chon-xe
       xe:
         description: 'Mã xe liên quan, cách nhau bằng dấu cách (vd. vision lead-125)'

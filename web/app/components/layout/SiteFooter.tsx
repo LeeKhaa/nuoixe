@@ -6,7 +6,8 @@ import { Logo } from './Logo';
 type L = { label: string; href: string };
 
 export function SiteFooter({ site, menu, nav, hubs }: Pick<PageData, 'site' | 'menu' | 'nav' | 'hubs'>) {
-  const [tinh, tra] = menu;
+  const of = (title: string) => menu.find((g) => g.title === title);
+  const tinh = of('Tính toán'), oto = of('Ô tô'), tra = of('Tra cứu');
   const more = tra?.more || [];
   const isThi = (l: L) => l.href.startsWith('/thi-bang-lai');
   const col = (label: string, links: L[], cls = '') => links.length > 0 &&
@@ -16,10 +17,11 @@ export function SiteFooter({ site, menu, nav, hubs }: Pick<PageData, 'site' | 'm
       <div className="container ft-pc">
         <div className="ft-links">
           {col('Mục chính', [{ label: 'Trang chủ', href: '/' }, ...nav], 'ft-col--main')}
-          {col(tinh?.title || 'Tính toán', tinh?.links || [])}
+          {col('Tính toán', tinh?.links || [])}
+          {col('Ô tô', oto?.links || [])}
           {col('Tra cứu', [...(tra?.links || []), ...more.filter((l) => !isThi(l))])}
           {col('Thi bằng lái', more.filter(isThi))}
-          {col('Cẩm nang', hubs.filter((h) => !nav.some((n) => n.href === h.href)), 'ft-col--hub')}
+          {col('Cẩm nang', hubs.filter((h) => ![...nav, ...(oto?.links || [])].some((n) => n.href === h.href)), 'ft-col--hub')}
         </div>
         <div className="ft-bar">
           <a className="brand" href="/" aria-label={`Trang chủ ${site.name}`}><Logo /></a>

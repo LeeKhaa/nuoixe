@@ -8,7 +8,9 @@ import * as thongtin from './controllers/thongtin.controller.js';
 import * as xeCtrl from './controllers/xe.controller.js';
 import * as xe from './models/xe.model.js';
 import * as otoCtrl from './controllers/oto.controller.js';
+import * as otoTools from './controllers/oto-congcu.controller.js';
 import * as oto from './models/oto.model.js';
+import * as otoAnh from './models/oto-anh.model.js';
 import * as legal from './controllers/legal.controller.js';
 import * as blogCtrl from './controllers/blog.controller.js';
 import * as blog from './models/blog.model.js';
@@ -50,11 +52,15 @@ export const routes = [
   { path: '/xe', handler: xeCtrl.list },
   // Mỗi xe đủ dữ liệu một trang /xe/[ma]
   ...xe.withPage().map((m) => ({ path: `/xe/${m.slug}`, handler: () => xeCtrl.detail(m.slug) })),
-  // Ô tô: danh sách + mỗi mẫu xe một trang (data/o-to.json)
-  { path: '/o-to', handler: otoCtrl.list },
-  { path: '/gia-lan-banh-o-to', handler: otoCtrl.lanBanh },
-  { path: '/so-sanh-o-to', handler: otoCtrl.soSanh },
-  ...oto.all().map((m) => ({ path: `/o-to/${m.slug}`, handler: () => otoCtrl.detail(m.slug) })),
+  // Ô tô (data/o-to.json): danh sách, mỗi hãng một trang, mỗi mẫu xe một trang, công cụ, các cặp so sánh
+  { path: '/o-to', handler: otoCtrl.list, lastmod: oto.updated() },
+  ...oto.brands().map((b) => oto.brandSlug(b.name)).map((slug) => ({ path: `/o-to/hang/${slug}`, handler: () => otoCtrl.brand(slug), lastmod: oto.updated() })),
+  { path: '/gia-lan-banh-o-to', handler: otoTools.lanBanh },
+  { path: '/tra-gop-o-to', handler: otoTools.traGop },
+  { path: '/chi-phi-nuoi-o-to', handler: otoTools.chiPhi },
+  { path: '/so-sanh-o-to', handler: () => otoTools.soSanh() },
+  ...otoTools.pairList().map((p) => ({ path: otoTools.pairPath(p), handler: () => otoTools.soSanh(p), lastmod: oto.updated() })),
+  ...oto.all().map((m) => ({ path: `/o-to/${m.slug}`, handler: () => otoCtrl.detail(m.slug), lastmod: oto.updated(), images: otoAnh.bySlug(m.slug)?.colors.map((c) => c.img) })),
   { path: '/blog', handler: () => blogCtrl.list() },
   // Quá 30 bài: /blog/trang/2, /blog/trang/3… (trang 1 là /blog)
   ...Array.from({ length: blogCtrl.pageCount() - 1 }, (_, i) => ({ path: blogCtrl.pagePath(i + 2), handler: () => blogCtrl.list(i + 2) })),

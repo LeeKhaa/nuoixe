@@ -4,8 +4,8 @@ description: "Giá xe ô tô nào rẻ nhất cuối năm 2026, ra biển số h
 date: 2026-12-25T16:30
 reviewed: 2026-12-25
 keyword: "giá xe ô tô nào rẻ nhất"
-category: chon-xe
-tool: /le-phi-thi-bang-lai
+category: o-to
+tool: /o-to
 cars: []
 anh:
   - pexels: "36292820"
