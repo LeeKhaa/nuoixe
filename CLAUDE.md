@@ -1,6 +1,6 @@
 # Cẩm Nang Xe Việt (repo nuoixe)
 
-Web tiếng Việt https://camnangxeviet.com: công cụ tính chi phí nuôi xe máy, trả góp, giá lăn bánh, so sánh xe,
+Web tiếng Việt https://camnangxeviet.com về xe máy và ô tô: công cụ tính chi phí nuôi xe, trả góp, giá lăn bánh, so sánh xe,
 tra cứu (giá xăng, mức phạt, kiểm định khí thải), thi thử bằng lái A1/A/B1/B…E, blog. Repo: github.com/LeeKhaa/nuoixe.
 Trả lời chủ web bằng tiếng Việt. Xem thêm README.md (chi tiết dữ liệu, blog), PLAN.md (kế hoạch gốc).
 
@@ -24,7 +24,7 @@ public/js                JS trình duyệt còn lại: chat.js (trợ lý)
 worker/                  index.js (cửa vào), admin*.js (admin-log.js: nhật ký, dò link), nhac-gio.js (nhắc chạy workflow), sao-luu.js, so-lieu.js
 scripts/                 build.js, serve.js, kiem-seo.js, kiem-trinh-duyet.mjs, cap-nhat-*.js, doi-ngay.js
                          (trang hãng chặn máy chủ: workflow tay "Dò trang hãng xe" tải HTML về nhánh do/trang-hang)
-tests/                   node:test (~283 test)
+tests/                   node:test (~350 test)
 .github/workflows/       ci.yml + việc tự động (giá xăng, giá xe, mốc quy định, dựng lại ngày đổi, IndexNow…)
 ```
 
@@ -62,7 +62,7 @@ web/app/admin/              /admin: lib.ts (api, toast, chặn rời trang), ui.
 ## Chạy, kiểm tra, deploy
 ```bash
 npm ci
-npm run build                         # ~1030 trang (React) + 404 vào dist/
+npm run build                         # ~1310 trang (React) + 404 vào dist/
 npm run dev                           # build + http://localhost:8080
 npm test                              # toàn bộ test (tự build)
 node scripts/kiem-seo.js              # P0/P1 phải = 0
@@ -126,17 +126,20 @@ npx wrangler deploy --dry-run         # kiểm cấu hình Worker
   Yamaha, Yadea; Yadea đọc từ yadea.com.vn mỗi thứ Hai bằng `scripts/cap-nhat-xe-dien.js`, Wh/km chỉ khi hãng ghi), phí sang tên,
   kiểm định khí thải, lệ phí thi bằng lái. Trang xe `/xe/<mã>` (giá, ăn xăng, xe cùng tầm giá).
 - Ô tô: /o-to (194 mẫu, 20 hãng, data/o-to.json, src = chỉ số nguồn của hãng), /o-to/<mã> (giá, lăn bánh, ảnh, thông số),
-  /gia-lan-banh-o-to, /so-sanh-o-to (đổi xe thì tải tệp .data dựng sẵn của /o-to/<mã>). Việc tự động:
+  /o-to/hang/<hãng>, /o-to/loai/<nhóm> (theo nhu cầu, khai ở `NHOM` trong oto-loc.model.js), /gia-lan-banh-o-to, /tra-gop-o-to,
+  /chi-phi-nuoi-o-to, /so-sanh-o-to (đổi xe thì tải tệp .data dựng sẵn của /o-to/<mã>), /so-sanh-o-to/<a>-vs-<b> (cặp ở data/o-to-so-sanh.json).
+  Thông số chép tay (nguồn tự động không có hoặc là đời cũ): data/o-to-thong-so-tay.json. Worker không được import o-to-thong-so.json (gần 2 MB). Việc tự động:
   `cap-nhat-gia-o-to.yml` (thứ Ba: giá còn trên trang nguồn → làm mới ngày tra; giá từng thấy mà mất → Issue; Honda tự ghi giá;
   nhớ giá đã thấy ở data/o-to-gia-kiem.json), `cap-nhat-thong-so-o-to.yml` (ngày 3: thông số VnExpress V-Car → data/o-to-thong-so.json),
   `tai-anh-o-to.yml` (ngày 5: ảnh xoay 360° theo màu Honda/Kia/MG, còn lại ảnh V-Car → public/img/o-to + data/o-to-anh.json,
-  cần sharp, chỉ chạy trên GitHub). Sửa giá ở /admin Nội dung → Ô tô (`worker/admin-noidung.js` mergeOto).
+  cần sharp, chỉ chạy trên GitHub). /admin Nội dung → Ô tô (`ContentOto.tsx`, `worker/admin-oto.js`, dữ liệu dựng sẵn dist/admin/o-to.json): thêm/sửa/xoá mẫu, hãng + nguồn, cặp so sánh.
 - Tra cứu: giá xăng hôm nay (tự cập nhật từ Petrolimex), mức phạt xe máy / ô tô (NĐ 168 + sửa đổi NĐ 238),
   mốc quy định trên trang chủ (tự dò tin, cần ≥ 2 báo).
 - Thi bằng lái: A1/A (250 câu), B1, ô tô B…DE (600 câu); học theo chương, trang từng câu, ôn câu sai,
   sa hình, mẹo nhớ, thi thử như thật, thi khi mất mạng (service worker), tự đổi đề theo ngày.
 - Blog + 4 trang trụ cột (nuôi xe, trả góp, chọn xe, luật xe máy); số trong bài điền từ `{{khóa}}`.
-- Trợ lý chat (Gemini/Groq, giới hạn lượt, Turnstile), 👍/👎.
+- Trợ lý chat (Gemini/Groq, giới hạn lượt, Turnstile), 👍/👎. Công cụ xe máy ở app/models/chat.tools.js, ô tô ở chat.oto.js.
+- Ghi chú, nguồn, cách tính trên trang (trừ blog) gom vào một nút gập `SrcFold` / `Sources`, không để dòng chữ nhỏ rải rác.
 - /admin (Cloudflare Access): soạn bài trực quan kiểu Word (`web/app/admin/screens/Editor.tsx` + `soan.js`, lưu xuống vẫn là Markdown; tab "Mã" sửa thẳng Markdown), viết/sửa/xoá/khôi phục bài, ảnh, hẹn giờ đăng, kế hoạch bài, số liệu,
   lượt dùng công cụ + link 404, Search Console, trạng thái bản dựng và việc tự động; Việc cần xử lý (gom lỗi ở Tổng quan),
   sửa nhanh giá (#/so-lieu?sua=xang|<mã xe>), Kiểm bài cũ (> 6 tháng, số tiền gõ tay, link hỏng), Nhật ký (commit theo nguồn:

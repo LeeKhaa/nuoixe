@@ -9,6 +9,7 @@ import * as xeCtrl from './controllers/xe.controller.js';
 import * as xe from './models/xe.model.js';
 import * as otoCtrl from './controllers/oto.controller.js';
 import * as otoTools from './controllers/oto-congcu.controller.js';
+import { NHOM } from './models/oto-loc.model.js';
 import * as oto from './models/oto.model.js';
 import * as otoAnh from './models/oto-anh.model.js';
 import * as legal from './controllers/legal.controller.js';
@@ -55,6 +56,7 @@ export const routes = [
   // Ô tô (data/o-to.json): danh sách, mỗi hãng một trang, mỗi mẫu xe một trang, công cụ, các cặp so sánh
   { path: '/o-to', handler: otoCtrl.list, lastmod: oto.updated() },
   ...oto.brands().map((b) => oto.brandSlug(b.name)).map((slug) => ({ path: `/o-to/hang/${slug}`, handler: () => otoCtrl.brand(slug), lastmod: oto.updated() })),
+  ...NHOM.map(({ slug }) => ({ path: `/o-to/loai/${slug}`, handler: () => otoCtrl.group(slug), lastmod: oto.updated() })),
   { path: '/gia-lan-banh-o-to', handler: otoTools.lanBanh },
   { path: '/tra-gop-o-to', handler: otoTools.traGop },
   { path: '/chi-phi-nuoi-o-to', handler: otoTools.chiPhi },

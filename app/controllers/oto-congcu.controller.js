@@ -7,11 +7,10 @@ import * as xang from '../models/xang.model.js';
 import { ratePct } from '../models/lanbanh-oto.model.js';
 import * as loan from '../models/tragop-oto.model.js';
 import { meta, formatDate, fitDesc } from './shared.js';
-import { CSS, AREAS, lbVersions, choOf, specSource } from './oto-view.js';
+import { CSS, AREAS, lbVersions, choOf, specSource, pairs, pairPath, pairLink } from './oto-view.js';
 import { detail } from './oto.controller.js';
 import fees from '../../data/phi-lan-banh-o-to.json' with { type: 'json' };
 import power from '../../data/dien.json' with { type: 'json' };
-import pairs from '../../data/o-to-so-sanh.json' with { type: 'json' };
 
 const DEFAULT_CAR = 'toyota-vios';
 // Ô chọn xe: nhóm theo hãng, trong hãng xếp theo giá
@@ -115,9 +114,8 @@ export function chiPhi() {
 // ---------- So sánh 2 ô tô ----------
 // /so-sanh-o-to: chọn xe bất kỳ (đổi xe thì trình duyệt tải dữ liệu trang /o-to/<mã>).
 // /so-sanh-o-to/<a>-vs-<b>: cặp hay được cân nhắc cạnh nhau (data/o-to-so-sanh.json), dựng sẵn từng trang.
-export const pairPath = ([a, b]) => `/so-sanh-o-to/${a}-vs-${b}`;
+export { pairPath };
 export const pairList = () => pairs;
-const pairLink = (p) => ({ href: pairPath(p), label: p.map((s) => oto.bySlug(s).name).join(' và ') });
 
 export function soSanh(pair) {
   const cars = oto.all();

@@ -1,4 +1,4 @@
-// Trang ô tô: danh sách /o-to, trang hãng /o-to/hang/<hãng>, trang mẫu xe /o-to/<mã>.
+// Trang ô tô: danh sách /o-to, trang hãng /o-to/hang/<hãng>, theo nhu cầu /o-to/loai/<nhóm>, trang mẫu xe /o-to/<mã>.
 // Mọi giá lấy từ data/o-to.json (có nguồn + ngày tra). Công cụ (lăn bánh, so sánh, trả góp…): oto-congcu.controller.js.
 import * as oto from '../models/oto.model.js';
 import * as loc from '../models/oto-loc.model.js';
@@ -71,6 +71,7 @@ export function detail(slug) {
       specSource: v.specSource(m.slug),
       images,
       peers: peers.map(v.card),
+      pairs: v.pairsOf(m.slug),
       sameBrand: sameBrand.slice(0, 8).map(v.card),
       sameBrandCount: sameBrand.length + 1,
       links: {
@@ -106,6 +107,7 @@ export function list() {
       }),
       cars,
       brands,
+      groups: groupLinks(),
       bands: oto.BANDS.map(({ value, label }) => ({ value, label })),
       bodies: options(loc.KIEU, 'kieu'),
       fuels: options(loc.FUELS, 'fuels'),
@@ -113,6 +115,11 @@ export function list() {
     },
   };
 }
+
+const listLd = (name, models) => ({
+  '@context': 'https://schema.org', '@type': 'ItemList', name, numberOfItems: models.length,
+  itemListElement: models.map((m, i) => ({ '@type': 'ListItem', position: i + 1, name: m.fullName, url: `${site.url}/o-to/${m.slug}` })),
+});
 
 // /o-to/hang/<hãng>: bảng giá mọi phiên bản của một hãng (giá niêm yết + lăn bánh)
 export function brand(slug) {
@@ -122,10 +129,7 @@ export function brand(slug) {
   const nam = YEAR(), lo = models[0], hi = models.reduce((a, x) => (x.max > a.max ? x : a));
   const n = models.reduce((s, m) => s + v.versionCount(m), 0);
   const path = brandHref(b.name);
-  const ld = [{
-    '@context': 'https://schema.org', '@type': 'ItemList', name: `Bảng giá xe ô tô ${b.name} ${nam}`, numberOfItems: models.length,
-    itemListElement: models.map((m, i) => ({ '@type': 'ListItem', position: i + 1, name: m.fullName, url: `${site.url}/o-to/${m.slug}` })),
-  }];
+  const ld = [listLd(`Bảng giá xe ô tô ${b.name} ${nam}`, models)];
   return {
     view: 'pages/oto-hang',
     data: {
@@ -146,6 +150,36 @@ export function brand(slug) {
       models: models.map((m) => ({ ...v.card(m), rows: v.priceRows(m) })),
       sources: b.sources.map(v.sourceView),
       brands: brandLinks(),
+    },
+  };
+}
+
+// /o-to/loai/<nhóm>: xe theo nhu cầu (tầm giá, số chỗ, kiểu dáng, nhiên liệu), sắp theo giá thấp nhất
+const groupHref = (g) => `/o-to/loai/${g.slug}`;
+const groupLinks = () => loc.NHOM.map((g) => ({ name: g.short, href: groupHref(g), count: loc.inNhom(g, oto.all()).length }));
+export function group(slug) {
+  const g = loc.NHOM.find((x) => x.slug === slug);
+  if (!g) throw new Error(`Không có nhóm ${slug}`);
+  const models = loc.inNhom(g, oto.all()).sort(byPrice), lo = models[0], nam = YEAR(), path = groupHref(g);
+  const brands = [...new Set(models.map((m) => m.brand))];
+  return {
+    view: 'pages/oto-loai',
+    data: {
+      ...meta({
+        css: v.CSS,
+        title: fitTitle([`${g.name} ${nam}: giá ${models.length} mẫu, giá lăn bánh`, `${g.name} ${nam}: bảng giá ${models.length} mẫu`]),
+        description: fitDesc(`${g.name} ${nam}: ${models.length} mẫu của ${brands.length} hãng, rẻ nhất ${lo.fullName} từ ${formatGia(lo.min)}.`,
+          ['Giá niêm yết, giá lăn bánh ở Hà Nội, kiểu dáng, nhiên liệu và số chỗ từng xe.', 'Kèm số chỗ, giá lăn bánh ở Hà Nội.', 'So giá niêm yết từng xe.']),
+        path,
+        current: '/xe',
+        crumbs: [{ name: 'Ô tô', path: '/o-to' }, { name: g.name, path }],
+        ld: [listLd(`${g.name} ${nam}`, models)],
+      }),
+      name: g.name,
+      href: path,
+      cars: models.map(v.card),
+      groups: groupLinks(),
+      dataDate: formatDate(oto.updated()),
     },
   };
 }

@@ -407,3 +407,18 @@ test('trang cặp so sánh: hai xe khác nhau, có trong danh sách, không lặ
     seen.add(key);
   }
 });
+
+test('nhóm xe theo nhu cầu: nhóm nào cũng có xe; nhóm nhiên liệu chỉ tính giá các bản đúng loại', () => {
+  for (const g of loc.NHOM) assert.ok(loc.inNhom(g, oto.all()).length >= 5, g.slug);
+  const hybrid = loc.inNhom(loc.NHOM.find((g) => g.slug === 'hybrid'), oto.all());
+  const yaris = hybrid.find((m) => m.slug === 'toyota-yaris-cross');
+  assert.ok(yaris.min > oto.bySlug('toyota-yaris-cross').min, 'giá từ bản hybrid, không phải bản xăng');
+  for (const m of hybrid) if (m.versions) assert.deepEqual(loc.fuelsOf(m), ['hybrid'], m.slug);
+  const bands = loc.NHOM.filter((g) => /trieu|ty$/.test(g.slug));
+  assert.equal(bands.reduce((n, g) => n + loc.inNhom(g, oto.all()).length, 0), oto.all().length);
+});
+
+test('trang xe dẫn tới trang so sánh có xe đó', () => {
+  const [a, b] = tools.pairList()[0];
+  assert.ok(ctrl.detail(a).data.pairs.some((p) => p.href === tools.pairPath([a, b]) && p.label.includes(oto.bySlug(b).fullName)));
+});

@@ -58,6 +58,11 @@ export default function Oto({ loaderData: d }: Route.ComponentProps) {
             {d.links.lanBanh && <p className="tk-links"><a href={d.links.lanBanh}>Xem từng khoản lăn bánh, chọn tỉnh</a>{d.links.chiPhi && <a href={d.links.chiPhi}>Chi phí nuôi xe mỗi tháng</a>}</p>}
           </section>
 
+          {d.pairs.length > 0 && <section className="xe-section" aria-labelledby="so-sanh">
+            <h2 className="t-h2" id="so-sanh">So sánh {d.name}</h2>
+            <p className="tk-links">{d.pairs.map((p) => <a href={p.href} key={p.href}>{p.label}</a>)}</p>
+          </section>}
+
           <section className="xe-section" aria-labelledby="thong-so">
             <h2 className="t-h2" id="thong-so">Thông số kỹ thuật</h2>
             <SpecTables specs={d.specs} name={d.name} />

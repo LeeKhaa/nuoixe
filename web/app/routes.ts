@@ -20,6 +20,7 @@ export default [
   route('xe/:slug', 'routes/xe.tsx'),
   route('o-to', 'routes/oto-list.tsx'),
   route('o-to/hang/:hang', 'routes/oto-hang.tsx'),
+  route('o-to/loai/:nhom', 'routes/oto-loai.tsx'),
   route('o-to/:slug', 'routes/oto.tsx'),
   route('kiem-dinh-khi-thai', 'routes/khi-thai.tsx'),
   route('phi-sang-ten-xe', 'routes/sang-ten.tsx'),

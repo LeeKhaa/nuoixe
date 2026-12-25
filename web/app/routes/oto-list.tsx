@@ -5,13 +5,13 @@ import type { Route } from './+types/oto-list';
 import type { PageData } from '../types/page';
 import { oto } from '../lib/legacy';
 import { XeKind } from '../components/ui/XeKind';
-import { CarCell } from '../components/oto/CarCell';
+import { CarTable } from '../components/oto/CarTable';
 import type { Card } from '../components/oto/types';
-import { BrandLinks } from './oto-hang';
+import { BrandLinks, type LinkCount } from '../components/oto/BrandLinks';
 
 type Car = Card & { min: number; band: string; kieu: string; fuels: string[]; maxSeats: number };
 type Opt = { value: string; label: string };
-type Data = PageData & { cars: Car[]; brands: { name: string; href: string; count: number }[]; bands: Opt[]; bodies: Opt[]; fuels: Opt[]; dataDate: string };
+type Data = PageData & { cars: Car[]; brands: LinkCount[]; groups: LinkCount[]; bands: Opt[]; bodies: Opt[]; fuels: Opt[]; dataDate: string };
 
 export const loader = () => oto.list().data as Data;
 
@@ -77,22 +77,13 @@ export default function OtoList({ loaderData: d }: Route.ComponentProps) {
       </form>
       <p className="oto-count js-only" role="status"><b>{rows.length}</b> mẫu xe{rows.length < d.cars.length && <button className="btn btn--ghost btn--sm" type="button" onClick={() => set(EMPTY)}>Bỏ lọc</button>}</p>
 
-      {rows.length > 0 ? <div className="table-wrap"><table className="table oto-table oto-money">
-        <caption className="visually-hidden">Giá niêm yết các mẫu ô tô, tra ngày {d.dataDate}</caption>
-        <thead><tr><th scope="col">Mẫu xe</th><th scope="col" className="hide-sm">Kiểu dáng</th><th scope="col" className="hide-sm">Nhiên liệu</th><th scope="col" className="hide-sm">Số chỗ</th><th scope="col" className="is-num">Giá niêm yết</th><th scope="col" className="is-num hide-sm">Lăn bánh Hà Nội từ</th></tr></thead>
-        <tbody>
-          {rows.map((c, i) => <tr key={c.slug} className={i >= size ? 'is-more' : undefined}>
-            <th scope="row"><CarCell car={c} sub={<><span className="oto-cell__n">{c.versions > 1 && `${c.versions} phiên bản`}</span><span className="oto-cell__body">{c.body}</span></>} /></th>
-            <td className="hide-sm">{c.body}</td>
-            <td className="hide-sm">{c.fuel}</td>
-            <td className="hide-sm">{c.seats?.replace(' chỗ', '') || '–'}</td>
-            <td className="is-num is-strong">{c.price}</td>
-            <td className="is-num hide-sm">{c.lb || '–'}</td>
-          </tr>)}
-        </tbody>
-      </table></div> : <p className="muted xe-list__empty">Không có xe nào khớp bộ lọc.</p>}
+      {rows.length > 0 ? <CarTable cars={rows} show={size} caption={`Giá niêm yết các mẫu ô tô, tra ngày ${d.dataDate}`} /> : <p className="muted xe-list__empty">Không có xe nào khớp bộ lọc.</p>}
       {rows.length > size && <button className="btn btn--secondary oto-more js-only" type="button" onClick={() => setSize(size + PAGE)}>Xem thêm {Math.min(PAGE, rows.length - size)} xe</button>}
 
+      <section aria-labelledby="theo-nhu-cau">
+        <h2 className="t-h3" id="theo-nhu-cau">Theo nhu cầu</h2>
+        <BrandLinks brands={d.groups} label="Xe theo nhu cầu" />
+      </section>
       <section aria-labelledby="theo-hang">
         <h2 className="t-h3" id="theo-hang">Bảng giá theo hãng</h2>
         <BrandLinks brands={d.brands} />

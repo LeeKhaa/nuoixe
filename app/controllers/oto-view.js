@@ -2,15 +2,16 @@
 import * as ts from '../models/oto-thongso.model.js';
 import * as anh from '../models/oto-anh.model.js';
 import * as loc from '../models/oto-loc.model.js';
-import { KINDS } from '../models/oto.model.js';
+import * as oto from '../models/oto.model.js';
 import { formatGia, formatGiaRange, formatVND } from '../models/so.js';
 import { rollOnOto } from '../models/lanbanh-oto.model.js';
 import { formatDate } from './shared.js';
 import fees from '../../data/phi-lan-banh-o-to.json' with { type: 'json' };
+import pairs from '../../data/o-to-so-sanh.json' with { type: 'json' };
 
 export const CSS = '/css/oto.css'; // mọi trang ô tô tải thêm tệp này
 export const host = (url) => new URL(url).hostname.replace(/^www\./, '');
-export const sourceView = (s) => ({ name: s.name, url: s.url, host: host(s.url), date: formatDate(s.accessed), kind: KINDS[s.kind] });
+export const sourceView = (s) => ({ name: s.name, url: s.url, host: host(s.url), date: formatDate(s.accessed), kind: oto.KINDS[s.kind] });
 export const versionCount = (m) => (m.versions ? m.versions.length : 0);
 // Phiên bản trùng tên mẫu xe (mẫu chỉ có 1 bản) thì không ghi tên bản
 const versionName = (m, v) => (v.name === m.name ? 'Giá từ' : v.name);
@@ -98,6 +99,15 @@ export const specSource = (slug) => {
   const m = ts.bySlug(slug);
   return m && { name: m.source?.name || ts.source().name, url: m.url, date: formatDate(m.accessed) };
 };
+
+// ---------- Cặp so sánh dựng sẵn (data/o-to-so-sanh.json) ----------
+export { pairs };
+export const pairPath = ([a, b]) => `/so-sanh-o-to/${a}-vs-${b}`;
+export const pairLink = (p) => ({ href: pairPath(p), label: p.map((s) => oto.bySlug(s).name).join(' và ') });
+export const pairsOf = (slug) => pairs.filter((p) => p.includes(slug)).map((p) => {
+  const other = oto.bySlug(p.find((s) => s !== slug));
+  return { href: pairPath(p), label: `So với ${other.fullName}` };
+});
 
 // ---------- Đặc điểm và thẻ xe ----------
 export const bodyLabel = (m) => loc.KIEU[loc.bodyOf(m)] || null;

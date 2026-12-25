@@ -146,7 +146,7 @@ html.js .oto-table .is-more { display: none; }
   .oto-cell__body { display: inline; }
   .oto-cell__n { display: none; }
   .oto-cell__img { width: 80px; height: 48px; }
-  .oto-cell__text a { display: inline-flex; align-items: center; min-height: 40px; min-width: 44px; }
+  .oto-cell__text a { display: inline-flex; align-items: center; padding-block: var(--space-2); min-height: 40px; min-width: 44px; }
   .oto-cell__sub { margin-top: calc(var(--space-2) * -1); }
   .oto-brand tbody tr:not(.oto-brand__model) th { padding-left: 0; }
   .spec-table { --cot-dau: 128px; --cot: 118px; }

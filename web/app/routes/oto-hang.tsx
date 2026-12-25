@@ -3,20 +3,15 @@ import type { Route } from './+types/oto-hang';
 import type { PageData } from '../types/page';
 import { oto } from '../lib/legacy';
 import { CarCell } from '../components/oto/CarCell';
+import { BrandLinks, type LinkCount } from '../components/oto/BrandLinks';
 import { Sources } from '../components/oto/Sources';
 import type { Area, Card, PriceRow, Src } from '../components/oto/types';
 
-type Data = PageData & { brand: string; note: string; areas: Area[]; models: (Card & { rows: PriceRow[] })[]; sources: Src[]; brands: { name: string; href: string; count: number }[] };
+type Data = PageData & { brand: string; note: string; areas: Area[]; models: (Card & { rows: PriceRow[] })[]; sources: Src[]; brands: LinkCount[] };
 
 export const loader = ({ params }: Route.LoaderArgs) => {
   try { return oto.brand(params.hang).data as Data; } catch { throw new Response('Không có', { status: 404 }); }
 };
-
-export const BrandLinks = ({ brands, current }: { brands: Data['brands']; current?: string }) => (
-  <nav className="oto-brands" aria-label="Bảng giá theo hãng">
-    {brands.map((b) => <a key={b.name} href={b.href} aria-current={b.name === current ? 'page' : undefined}>{b.name} <span className="muted">{b.count}</span></a>)}
-  </nav>
-);
 
 export default function OtoHang({ loaderData: d }: Route.ComponentProps) {
   return (
