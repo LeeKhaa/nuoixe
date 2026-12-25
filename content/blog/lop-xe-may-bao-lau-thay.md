@@ -10,12 +10,12 @@ cars: [air-blade-125, air-blade-160]
 anh:
   - pexels: "18715304"
     alt: "Thợ kiểm tra lốp sau xe máy bên vỉa hè"
-  - tim: "scooter wheel tire close up saigon"
-    alt: "Bánh sau xe máy đỗ bên đường"
+  - pexels: "10030491"
+    alt: "Lốp sau xe tay ga Honda SH đỗ trên vỉa hè"
   - pexels: "31582427"
     alt: "Hai người đi chung xe tay ga trên đường có hàng dừa"
-  - tim: "tire repair shop street vietnam motorbike"
-    alt: "Thợ sửa bánh xe máy tại tiệm"
+  - pexels: "12741630"
+    alt: "Hai thợ làm bánh xe máy trên bàn trong xưởng Honda"
 summary: "Lốp mòn không kêu, không báo đèn, chỉ lộ ra đúng lúc bạn bóp phanh trên đường ướt. Hỏi lốp xe máy bao lâu thay thì mỗi nơi nói một mốc, còn sách của hãng xe lại đo bằng một thứ khác hẳn số km. Dắt xe ra chỗ sáng và xem ngay cách tự kiểm tra trong vài phút, trước khi chở cả nhà đi chơi xa."
 faq:
   - q: "Xe máy thủng lốp có nên đi tiếp không?"
@@ -66,7 +66,7 @@ Sách hướng dẫn của Honda Vario 160, [Winner X](/xe/winner-x) và [Air Bl
 
 Lốp sau vừa kéo xe đi vừa gánh phần lớn trọng lượng người ngồi nên thường mòn nhanh hơn. Vậy mà nhiều người chỉ nhìn lốp trước, vì đứng đâu cũng thấy.
 
-![Bánh sau xe máy đỗ bên đường](anh-2)
+![Lốp sau xe tay ga Honda SH đỗ trên vỉa hè](anh-2)
 
 Xe khác hãng, khác đời có thể ghi số khác. Bạn tìm dòng "Độ sâu gai lốp tối thiểu" trong phần thông số cuối sách hướng dẫn.
 
@@ -120,7 +120,7 @@ Trước khi thợ lắp, hỏi và nhìn đủ bốn điều:
 - **Năm sản xuất gần đây.** Lốp để kho lâu thì phần tuổi thọ còn lại cũng ngắn đi.
 - **Đúng chiều quay**, nếu hông lốp có mũi tên chỉ hướng.
 
-![Thợ sửa bánh xe máy tại tiệm](anh-4)
+![Hai thợ làm bánh xe máy trên bàn trong xưởng Honda](anh-4)
 
 Lắp xong, chạy chậm và tránh phanh gấp, ôm cua gắt trong những km đầu để quen độ bám của lốp mới.
 
