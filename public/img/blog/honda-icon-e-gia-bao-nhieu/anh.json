@@ -1,0 +1,142 @@
+{
+  "hash": "40328cf50694",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:electric scooter vietnam:1:",
+      "nguon": "pexels",
+      "query": "electric scooter vietnam",
+      "chon": 1,
+      "chosen": "pexels:6426067",
+      "ungVien": [
+        "pexels:6426067",
+        "pexels:33267414",
+        "pexels:39048219",
+        "pexels:29799285",
+        "pexels:32831400",
+        "pexels:39325708",
+        "pexels:29756701",
+        "pexels:19488234",
+        "pixabay:1161817",
+        "pixabay:4983759",
+        "pixabay:6958508",
+        "pixabay:6572974"
+      ],
+      "moTa": "Man sitting on a scooter parked by a city street, captured in a candid moment.",
+      "credit": "Ảnh: Lan Yao · Pexels",
+      "artist": "Lan Yao",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/a-man-on-a-scooter-6426067/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:honda motorbike shop vietnam:1:",
+      "nguon": "pexels",
+      "query": "honda motorbike shop vietnam",
+      "chon": 1,
+      "chosen": "pexels:40890665",
+      "ungVien": [
+        "pexels:40890665",
+        "pexels:12741630",
+        "pexels:2044869",
+        "pexels:37981415",
+        "pexels:34884118",
+        "pexels:2830762",
+        "pexels:2044868",
+        "pexels:2044873",
+        "pixabay:8104131",
+        "pixabay:5843476",
+        "pixabay:7379683",
+        "pixabay:4559795"
+      ],
+      "moTa": "A vintage Honda motorcycle on display in a garage shop in Vietnam, exuding retro charm and nostalgia.",
+      "credit": "Ảnh: 🇻🇳🇻🇳 Việt Anh Nguyễn 🇻🇳🇻🇳 · Pexels",
+      "artist": "🇻🇳🇻🇳 Việt Anh Nguyễn 🇻🇳🇻🇳",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/vintage-honda-motorcycle-display-in-vietnamese-shop-40890665/"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:woman riding scooter hanoi street:1:",
+      "nguon": "pexels",
+      "query": "woman riding scooter hanoi street",
+      "chon": 1,
+      "chosen": "pexels:5235168",
+      "ungVien": [
+        "pexels:5235168",
+        "pexels:6491783",
+        "pexels:15818869",
+        "pexels:37098544",
+        "pexels:11495686",
+        "pexels:31387021",
+        "pexels:3300834",
+        "pexels:40664547",
+        "pixabay:6753797",
+        "pixabay:7767517",
+        "pixabay:4436914",
+        "pixabay:7396608"
+      ],
+      "moTa": "Vibrant Hanoi street scene with motorbikes, trees, and urban life in Vietnam.",
+      "credit": "Ảnh: Markus Winkler · Pexels",
+      "artist": "Markus Winkler",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/city-street-in-summer-5235168/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:students scooter vietnam school:1:",
+      "nguon": "pexels",
+      "query": "students scooter vietnam school",
+      "chon": 1,
+      "chosen": "pexels:34022704",
+      "ungVien": [
+        "pexels:34022704",
+        "pexels:34022739",
+        "pexels:37976703",
+        "pexels:36961706",
+        "pexels:36971446",
+        "pexels:34022698",
+        "pexels:34022740",
+        "pexels:33852210",
+        "pixabay:876543",
+        "pixabay:8104131",
+        "pixabay:1093758",
+        "pixabay:1822474"
+      ],
+      "moTa": "Young Vietnamese students in uniform enjoying a cheerful moment together with a scooter outdoors.",
+      "credit": "Ảnh: KYMCO Việt Nam · Pexels",
+      "artist": "KYMCO Việt Nam",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/vietnamese-students-with-scooter-smiling-outdoors-34022704/"
+    }
+  ]
+}
