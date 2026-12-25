@@ -1,4 +1,4 @@
-// Mở từng link bằng Chromium thật (trang hãng chặn curl / nạp giá bằng JS), lưu HTML đã chạy JS.
+// Mở từng link bằng Chromium, lưu HTML đã chạy JS: cho trang nạp giá bằng JS (không dùng để vượt trang chặn bot).
 // Dùng trong workflow "Dò trang hãng xe" (chế độ trình duyệt): node scripts/tai-trang.mjs <thư mục> <link...>
 import { chromium } from 'playwright';
 import fs from 'node:fs';
@@ -16,8 +16,7 @@ for (const u of urls) {
   try {
     const res = await pg.goto(u, { waitUntil: 'domcontentloaded', timeout: 45000 });
     await pg.waitForLoadState('networkidle', { timeout: 15000 }).catch(() => {});
-    // trang chặn bot kiểu "đang kiểm tra trình duyệt" thường tự chuyển sau vài giây
-    await pg.waitForTimeout(4000);
+    await pg.waitForTimeout(2000); // giá nạp trễ sau networkidle
     const html = await pg.content();
     fs.writeFileSync(path.join(dir, ten(u)), html);
     dong = `${u} → ${res ? res.status() : '?'} ${pg.url()} (${html.length} ký tự, tiêu đề: ${(await pg.title()).slice(0, 60)})`;

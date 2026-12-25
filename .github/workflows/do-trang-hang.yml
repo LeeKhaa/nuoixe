@@ -8,7 +8,7 @@ on:
         description: 'Các link cần tải, cách nhau bằng dấu cách'
         default: 'https://vinfastauto.com/vn_vi/xe-may-dien https://www.vespa.com/vn_VI/ https://www.piaggio.com/vn_VI/ https://suzuki.com.vn/ https://sym.com.vn/ https://kymco.com.vn/ https://yadea.com.vn/ https://datbike.vn/'
       trinh_duyet:
-        description: 'Mở bằng Chromium thật (trang chặn curl hoặc nạp giá bằng JS)'
+        description: 'Mở bằng Chromium (trang không chặn nhưng nạp giá bằng JS). Không dùng để vượt trang chặn bot'
         type: boolean
         default: false
 permissions:
