@@ -1,5 +1,5 @@
 {
-  "hash": "40328cf50694",
+  "hash": "a38e520dae30",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,30 +11,30 @@
         800,
         1200
       ],
-      "spec": "tim:electric scooter vietnam:1:",
+      "spec": "tim:honda electric scooter:1:",
       "nguon": "pexels",
-      "query": "electric scooter vietnam",
+      "query": "honda electric scooter",
       "chon": 1,
-      "chosen": "pexels:6426067",
+      "chosen": "pexels:41352630",
       "ungVien": [
-        "pexels:6426067",
-        "pexels:33267414",
-        "pexels:39048219",
-        "pexels:29799285",
-        "pexels:32831400",
-        "pexels:39325708",
-        "pexels:29756701",
-        "pexels:19488234",
-        "pixabay:1161817",
+        "pexels:41352630",
+        "pexels:2044873",
+        "pexels:38296448",
+        "pexels:2830762",
+        "pexels:2044868",
+        "pexels:31353695",
+        "pexels:40973949",
+        "pexels:6762742",
         "pixabay:4983759",
         "pixabay:6958508",
-        "pixabay:6572974"
+        "pixabay:6572974",
+        "pixabay:7885965"
       ],
-      "moTa": "Man sitting on a scooter parked by a city street, captured in a candid moment.",
-      "credit": "Ảnh: Lan Yao · Pexels",
-      "artist": "Lan Yao",
+      "moTa": "A motorcycle parked on the edge of a green park in Ho Chi Minh City, providing a serene urban scene.",
+      "credit": "Ảnh: Khải Nguyễn Thanh · Pexels",
+      "artist": "Khải Nguyễn Thanh",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/a-man-on-a-scooter-6426067/"
+      "source": "https://www.pexels.com/photo/motorbike-parked-in-ho-chi-minh-city-park-41352630/"
     },
     {
       "file": "2.jpg",
@@ -45,30 +45,30 @@
         800,
         1200
       ],
-      "spec": "tim:honda motorbike shop vietnam:1:",
+      "spec": "tim:motorbike showroom vietnam:1:",
       "nguon": "pexels",
-      "query": "honda motorbike shop vietnam",
+      "query": "motorbike showroom vietnam",
       "chon": 1,
-      "chosen": "pexels:40890665",
+      "chosen": "pexels:38935130",
       "ungVien": [
-        "pexels:40890665",
-        "pexels:12741630",
-        "pexels:2044869",
-        "pexels:37981415",
-        "pexels:34884118",
-        "pexels:2830762",
-        "pexels:2044868",
-        "pexels:2044873",
-        "pixabay:8104131",
+        "pexels:38935130",
+        "pexels:5622296",
+        "pexels:38764816",
+        "pexels:5622286",
+        "pexels:30396826",
+        "pexels:7509255",
+        "pexels:33267420",
+        "pexels:33267442",
         "pixabay:5843476",
         "pixabay:7379683",
+        "pixabay:8104131",
         "pixabay:4559795"
       ],
-      "moTa": "A vintage Honda motorcycle on display in a garage shop in Vietnam, exuding retro charm and nostalgia.",
-      "credit": "Ảnh: 🇻🇳🇻🇳 Việt Anh Nguyễn 🇻🇳🇻🇳 · Pexels",
-      "artist": "🇻🇳🇻🇳 Việt Anh Nguyễn 🇻🇳🇻🇳",
+      "moTa": "Image of vintage motorcycles and scooters in a classic indoor garage setting with retro vibes.",
+      "credit": "Ảnh: Dale  Olivier · Pexels",
+      "artist": "Dale  Olivier",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/vintage-honda-motorcycle-display-in-vietnamese-shop-40890665/"
+      "source": "https://www.pexels.com/photo/vintage-motorcycles-and-scooters-in-classic-garage-38935130/"
     },
     {
       "file": "3.jpg",
@@ -79,30 +79,13 @@
         800,
         1200
       ],
-      "spec": "tim:woman riding scooter hanoi street:1:",
+      "spec": "pexels:6491783",
       "nguon": "pexels",
-      "query": "woman riding scooter hanoi street",
-      "chon": 1,
-      "chosen": "pexels:5235168",
-      "ungVien": [
-        "pexels:5235168",
-        "pexels:6491783",
-        "pexels:15818869",
-        "pexels:37098544",
-        "pexels:11495686",
-        "pexels:31387021",
-        "pexels:3300834",
-        "pexels:40664547",
-        "pixabay:6753797",
-        "pixabay:7767517",
-        "pixabay:4436914",
-        "pixabay:7396608"
-      ],
-      "moTa": "Vibrant Hanoi street scene with motorbikes, trees, and urban life in Vietnam.",
-      "credit": "Ảnh: Markus Winkler · Pexels",
-      "artist": "Markus Winkler",
+      "moTa": "Vibrant Hanoi street with scooters and pedestrians, capturing daily urban life.",
+      "credit": "Ảnh: Tuvictor . · Pexels",
+      "artist": "Tuvictor .",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/city-street-in-summer-5235168/"
+      "source": "https://www.pexels.com/photo/people-riding-motorcycles-on-the-road-6491783/"
     },
     {
       "file": "4.jpg",
@@ -113,30 +96,13 @@
         800,
         1200
       ],
-      "spec": "tim:students scooter vietnam school:1:",
+      "spec": "pexels:34022739",
       "nguon": "pexels",
-      "query": "students scooter vietnam school",
-      "chon": 1,
-      "chosen": "pexels:34022704",
-      "ungVien": [
-        "pexels:34022704",
-        "pexels:34022739",
-        "pexels:37976703",
-        "pexels:36961706",
-        "pexels:36971446",
-        "pexels:34022698",
-        "pexels:34022740",
-        "pexels:33852210",
-        "pixabay:876543",
-        "pixabay:8104131",
-        "pixabay:1093758",
-        "pixabay:1822474"
-      ],
-      "moTa": "Young Vietnamese students in uniform enjoying a cheerful moment together with a scooter outdoors.",
+      "moTa": "Three young adults in Vietnam with motorbikes, in traditional attire and backpacks, in a city setting.",
       "credit": "Ảnh: KYMCO Việt Nam · Pexels",
       "artist": "KYMCO Việt Nam",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/vietnamese-students-with-scooter-smiling-outdoors-34022704/"
+      "source": "https://www.pexels.com/photo/vietnamese-students-on-scooters-in-urban-setting-34022739/"
     }
   ]
 }
