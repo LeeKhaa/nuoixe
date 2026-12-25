@@ -7,15 +7,33 @@ on:
       urls:
         description: 'Các link cần tải, cách nhau bằng dấu cách'
         default: 'https://vinfastauto.com/vn_vi/xe-may-dien https://www.vespa.com/vn_VI/ https://www.piaggio.com/vn_VI/ https://suzuki.com.vn/ https://sym.com.vn/ https://kymco.com.vn/ https://yadea.com.vn/ https://datbike.vn/'
+      trinh_duyet:
+        description: 'Mở bằng Chromium thật (trang chặn curl hoặc nạp giá bằng JS)'
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency: do-trang-hang
 jobs:
   tai:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
+      - uses: actions/checkout@v7
+        if: ${{ inputs.trinh_duyet }}
+      - uses: actions/setup-node@v7
+        if: ${{ inputs.trinh_duyet }}
+        with: { node-version: 22 }
+      - name: Tải trang bằng trình duyệt
+        if: ${{ inputs.trinh_duyet }}
+        env:
+          URLS: ${{ inputs.urls }}
+        run: |
+          npm i --no-save playwright@1.63.0
+          npx playwright install --with-deps chromium
+          node scripts/tai-trang.mjs /tmp/trang $URLS
       - name: Tải trang
+        if: ${{ !inputs.trinh_duyet }}
         env:
           URLS: ${{ inputs.urls }}
         run: |
