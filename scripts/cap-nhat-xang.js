@@ -189,14 +189,16 @@ export function previousOf(ron95) {
   return { price: ron95.price, priceRegion2: ron95.priceRegion2, effective: ron95.effective, url: ron95.source?.url };
 }
 
-// Lịch sử giá xăng: mỗi kỳ điều chỉnh 1 dòng, mới nhất trước, không trùng kỳ.
+// Lịch sử giá: mỗi kỳ điều chỉnh 1 dòng (price = xăng, dau = dầu DO 0,05S-II), mới nhất trước, không trùng kỳ.
+// Kỳ đã có thì gộp thêm, để ghi giá xăng không làm mất giá dầu và ngược lại.
 export const HISTORY = 'data/lich-su-xang.json';
 export function addHistory(hist, item) {
-  const items = (hist?.items || []).filter((x) => x.effective !== item.effective);
-  items.push(item);
+  const cu = hist?.items || [];
+  const items = cu.filter((x) => x.effective !== item.effective);
+  items.push({ ...cu.find((x) => x.effective === item.effective), ...item });
   items.sort((a, b) => b.effective.localeCompare(a.effective));
   return {
-    note: 'Lịch sử giá xăng E10 RON 95-III theo từng kỳ điều chỉnh, ghi tự động bởi scripts/cap-nhat-xang.js từ thông cáo Petrolimex. Bắt đầu lưu từ kỳ 26/11/2026.',
+    note: 'Lịch sử giá xăng E10 RON 95-III và dầu DO 0,05S-II (dau) theo từng kỳ điều chỉnh, ghi tự động bởi scripts/cap-nhat-xang.js từ thông cáo Petrolimex. Bắt đầu lưu từ kỳ 26/11/2026.',
     items,
   };
 }
@@ -302,6 +304,27 @@ async function fillHistory() {
   if (added) out('summary', `thêm ${added} kỳ cũ vào lịch sử`);
 }
 
+// Đọc bù giá dầu cho các kỳ đã có giá xăng. Đi từ mới về cũ để luôn có kỳ sát bên mà so mức đổi.
+async function fillDau() {
+  const out = (k, v) => process.env.GITHUB_OUTPUT && fs.appendFileSync(process.env.GITHUB_OUTPUT, `${k}=${v}\n`);
+  const { items } = JSON.parse(fs.readFileSync(HISTORY, 'utf8'));
+  let added = 0, near = null, lan = 0;
+  for (const i of items) {
+    if (i.dau) { near = { price: i.dau }; continue; }
+    if (lan++) await new Promise((r) => setTimeout(r, 30000)); // AI miễn phí giới hạn lượt/phút
+    try {
+      const r = await readNotice(i, near, 'dau');
+      saveHistory({ effective: i.effective, dau: r.v1, dauRegion2: r.v2 });
+      near = { price: r.v1 };
+      added++;
+      console.log(`Thêm giá dầu kỳ ${i.effective}: ${r.v1}/${r.v2}`);
+    } catch (e) { console.log(`Bỏ qua kỳ ${i.effective}: ${e.message}`); }
+  }
+  console.log(`Đã thêm giá dầu ${added} kỳ.`);
+  out('changed', String(added > 0));
+  if (added) out('summary', `thêm giá dầu ${added} kỳ cũ vào lịch sử`);
+}
+
 const vnd = (n) => n.toLocaleString('vi-VN');
 const save = (data) => fs.writeFileSync(FILE, JSON.stringify(data, null, 2) + '\n');
 
@@ -332,6 +355,7 @@ async function main() {
       const r = await readNotice(notice, previous, 'dau');
       data = record({ data, loai: 'dau', ...r, notice, today, previous });
       save(data);
+      saveHistory({ effective: notice.effective, dau: r.v1, dauRegion2: r.v2 });
       done.push(`dầu ${vnd(r.v1)} đ/lít`);
     } catch (e) {
       if (!done.length) throw e;
@@ -344,7 +368,7 @@ async function main() {
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
-  (process.argv.includes('--do') ? probe() : process.argv.includes('--ky-truoc') ? fillPrevious() : process.argv.includes('--lich-su') ? fillHistory() : main()).catch((e) => {
+  (process.argv.includes('--do') ? probe() : process.argv.includes('--ky-truoc') ? fillPrevious() : process.argv.includes('--lich-su') ? fillHistory() : process.argv.includes('--lich-su-dau') ? fillDau() : main()).catch((e) => {
     console.error(`Lỗi: ${e.message}`);
     if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `error<<EOF\n${e.message}\nEOF\n`);
     process.exit(e.code === 2 ? 2 : 1);

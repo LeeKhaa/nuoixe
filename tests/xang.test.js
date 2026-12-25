@@ -102,7 +102,10 @@ test('xăng: Gemini lỗi thì đọc ảnh bằng Groq', async () => {
 test('lịch sử giá xăng: thêm kỳ mới, không trùng kỳ, mới nhất trước', () => {
   let h = addHistory(null, { effective: '2026-11-26T15:00', price: 19050, priceRegion2: 19430, url: 'a' });
   h = addHistory(h, { effective: '2026-12-03T15:00', price: 18580, priceRegion2: 18950, url: 'b' });
+  h = addHistory(h, { effective: '2026-12-03T15:00', dau: 22000, dauRegion2: 22440 }); // ghi giá dầu không làm mất giá xăng
+  assert.deepEqual(h.items[0], { effective: '2026-12-03T15:00', price: 18580, priceRegion2: 18950, url: 'b', dau: 22000, dauRegion2: 22440 });
   h = addHistory(h, { effective: '2026-12-03T15:00', price: 18580, priceRegion2: 18950, url: 'b' });
+  assert.equal(h.items[0].dau, 22000);
   assert.deepEqual(h.items.map((x) => x.effective), ['2026-12-03T15:00', '2026-11-26T15:00']);
 });
 

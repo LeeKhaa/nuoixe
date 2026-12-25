@@ -19,6 +19,10 @@ on:
         description: 'Đọc bù các kỳ cũ còn trên trang Petrolimex vào lịch sử giá'
         type: boolean
         default: false
+      lich_su_dau:
+        description: 'Đọc bù giá dầu cho các kỳ đã có giá xăng trong lịch sử'
+        type: boolean
+        default: false
 permissions:
   contents: write
   issues: write
@@ -53,7 +57,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-        run: node scripts/cap-nhat-xang.js ${{ inputs.ky_truoc && '--ky-truoc' || '' }} ${{ inputs.lich_su && '--lich-su' || '' }}
+        run: node scripts/cap-nhat-xang.js ${{ inputs.ky_truoc && '--ky-truoc' || '' }} ${{ inputs.lich_su && '--lich-su' || '' }} ${{ inputs.lich_su_dau && '--lich-su-dau' || '' }}
       - name: Kiểm tra và đẩy lên
         if: ${{ steps.xang.outputs.changed == 'true' }}
         env:

@@ -99,7 +99,7 @@ export function editXang(xang, lich, input, today) {
     return r;
   };
   const ron95 = next(xang.ron95, price, region2);
-  const item = { effective, price, ...(ron95.priceRegion2 ? { priceRegion2: ron95.priceRegion2 } : {}), url };
+  const item = { ...lich.items.find((x) => x.effective === effective), ...(dau ? { dau, ...(dau2 != null ? { dauRegion2: dau2 } : {}) } : {}), effective, price, ...(ron95.priceRegion2 ? { priceRegion2: ron95.priceRegion2 } : {}), url };
   const items = [item, ...lich.items.filter((x) => x.effective !== effective)].sort((a, b) => b.effective.localeCompare(a.effective));
   return { xang: { ...xang, ron95, ...(dau ? { dau: next(xang.dau, dau, dau2 ?? null) } : {}) }, lich: { ...lich, items }, message: `Sửa giá xăng: ${fmt(price)} đ từ ${dmy(effective)}` };
 }
