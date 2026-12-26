@@ -12,12 +12,18 @@ anh:
     ghi_cong: "Honda Việt Nam"
     trang: "https://www.honda.com.vn/xe-may/khuyen-mai/honda-viet-nam-gioi-thieu-sh-mode-2027-hoan-toan-moi-voi-thiet-ke-thoi-thuong-va-dong-co-dat-tieu-chuan-khi-thai-euro-4-xung-dang-la-bieu-tuong-chuan-sang-moi"
     alt: "Hai chiếc Honda SH Mode 2027 màu xanh và trắng"
-  - pexels: "12741630"
-    alt: "Thợ trong một cửa hàng Honda ở Việt Nam"
-  - pixabay: "6950344"
-    alt: "Xe máy dừng sau vạch ở ngã tư, Nha Trang"
-  - pexels: "24851361"
-    alt: "Người phụ nữ đi xe tay ga qua bức tường gạch cũ"
+  - url: "https://cdn.honda.com.vn/motorbikes/September2026/qq16N9LcEphXvWd04dvq.jpg"
+    ghi_cong: "Honda Việt Nam"
+    trang: "https://www.honda.com.vn/xe-may/san-pham/sh-mode-125?category=2"
+    alt: "Honda SH Mode 2027 màu trắng và xanh trên phố"
+  - url: "https://cdn.honda.com.vn/motorbike-strong-points/September2026/pEskyIm5SNkGMOlB4ls7.jpg"
+    ghi_cong: "Honda Việt Nam"
+    trang: "https://www.honda.com.vn/xe-may/san-pham/sh-mode-125?category=2"
+    alt: "Bánh trước SH Mode 2027 với phanh đĩa ABS"
+  - url: "https://cdn.honda.com.vn/motorbike-strong-points/September2026/7jQD9FCHWv1QYv5ga6nO.jpg"
+    ghi_cong: "Honda Việt Nam"
+    trang: "https://www.honda.com.vn/xe-may/san-pham/sh-mode-125?category=2"
+    alt: "Đồng hồ màn hình màu TFT trên SH Mode 2027"
 summary: "Biết SH Mode 2027 giá bao nhiêu trên bảng của hãng vẫn chưa đủ, vì ra cửa hàng bạn thường nghe một con số khác. Có nơi báo giá đã gồm giấy tờ, có nơi chưa, mà thuế lại sắp đổi. Xem bảng giá từng bản, mức chênh ba tháng qua và năm câu nên hỏi trước khi đưa tiền cọc."
 faq:
   - q: "SH Mode 2027 có mấy phiên bản?"
@@ -57,7 +63,7 @@ Phần thuế làm mỗi bản đắt thêm **hơn 1 triệu đồng**. Bộ Tà
 
 Cột tháng 10 theo CafeF ngày 15/10/2026, cột tháng 11 theo Doanh nghiệp và Kinh tế Xanh. Hai nơi có thể hỏi những cửa hàng khác nhau, nên hãy xem đây là mặt bằng chung, không phải giá của một đại lý cố định.
 
-![Thợ trong một cửa hàng Honda ở Việt Nam](anh-2)
+![Honda SH Mode 2027 màu trắng và xanh trên phố](anh-2)
 
 Đến ngày 16/12/2026, Doanh nghiệp và Kinh tế Xanh ghi mức chênh phổ biến còn {{sl.shmode-chenh-tu}} đến {{sl.shmode-chenh-den}} so với giá đề xuất, tùy bản, màu và khu vực. Cũng có nơi báo cao hơn: Việt Giải Trí ngày 6/12/2026 vẫn nêu mức chênh cao nhất hơn 7 triệu đồng ở bản Thể thao.
 
@@ -86,7 +92,7 @@ Câu đó là: **"Giá này đã gồm giấy tờ chưa?"** Doanh nghiệp và 
 
 **Với đa số người mua, bản Cao cấp đáng tiền nhất, vì đó là bản rẻ nhất có ABS.** Theo Honda Việt Nam, ABS trên SH Mode chống bó cứng bánh trước, giúp xe giữ cân bằng khi phanh gấp. Bản Tiêu chuẩn dùng CBS, tức hệ thống chia lực phanh cho cả hai bánh, không chống bó cứng.
 
-![Xe máy dừng sau vạch ở ngã tư, Nha Trang](anh-3)
+![Bánh trước SH Mode 2027 với phanh đĩa ABS](anh-3)
 
 Điểm hay nằm ở giá thật. Trên bảng của hãng, từ Tiêu chuẩn lên Cao cấp phải thêm 5 triệu đồng. Nhưng trong cả hai lần báo ghi giá đại lý ở trên, khoảng cách này chỉ còn **3 triệu đồng**, vì bản Tiêu chuẩn bị bán chênh nhiều hơn. Hỏi mua bản Tiêu chuẩn mà không hỏi luôn giá bản Cao cấp là bỏ lỡ chỗ này.
 
@@ -103,6 +109,8 @@ Theo Honda Việt Nam, Dân trí tháng 9/2026 và bảng so hai đời của c�
 - **Khóa thông minh nhắc khi quên tắt khóa điện**, lần đầu có trên SH Mode.
 - **Cổng sạc USB-C** ở hộc trước.
 
+![Đồng hồ màn hình màu TFT trên SH Mode 2027](anh-4)
+
 Cốp vẫn là {{sl.shmode-cop}}, chỉ bằng khoảng một nửa Lead 125. Nếu cửa hàng còn đời cũ, bạn hãy đòi mức giảm tương xứng: thứ mất đi là màn hình màu, chuẩn khí thải mới và vài tiện ích, còn khung xe và cỡ cốp thì như nhau. Chúng tôi chưa tìm được bảng giá đại lý nào đáng tin cho đời cũ nên không đưa số ở đây.
 
 ## Cùng tiền đó mua được xe gì khác?
@@ -115,8 +123,6 @@ Cốp vẫn là {{sl.shmode-cop}}, chỉ bằng khoảng một nửa Lead 125. N
 | [Vision](/xe/vision) | {{vision.gia}} | {{vision.gia-cao}} | {{vision.xang30}} |
 
 Giá và mức ăn xăng do Honda, Yamaha công bố, tiền xăng bài tự tính cho 26 ngày đi mỗi tháng theo {{xang.ghi-chu}}.
-
-![Người phụ nữ đi xe tay ga qua bức tường gạch cũ](anh-4)
 
 Tiền xăng bốn xe gần như ngang nhau, nên **đừng chọn SH Mode vì nghĩ nó tiết kiệm xăng**. Phần trả thêm là cho kiểu dáng, bánh trước lớn và thương hiệu SH. Cần cốp rộng thì Lead 125 hợp hơn. Bản Grande có ABS cũng rẻ hơn bản Cao cấp của SH Mode.
 
