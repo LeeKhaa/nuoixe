@@ -240,7 +240,7 @@ async function probe() {
 }
 
 // Đọc giá trong ảnh bảng giá của một kỳ bằng 2 cách; không khớp hoặc bất thường thì ném lỗi
-async function readNotice(notice, prev, loai = 'ron95') {
+async function readNotice(notice, prev, loai = 'ron95', aiOpts = {}) {
   const imgs = priceImages((await get(notice.url)).body);
   if (!imgs.length) throw Object.assign(new Error(`Không thấy ảnh bảng giá trong ${notice.url}`), { code: 2 });
   // Thử từng ảnh (tối đa 3): ảnh nào OCR thấy dòng cần đọc thì dùng; không ảnh nào thấy thì để AI đọc ảnh đầu
@@ -254,7 +254,7 @@ async function readNotice(notice, prev, loai = 'ron95') {
     }
     if (ocr) { img = u; buf = b; break; }
   }
-  ai = await aiRead(buf, { loai });
+  ai = await aiRead(buf, { loai, ...aiOpts });
   console.log('AI đọc ảnh:', ai);
   const errors = verify({ ocr, ai, previous: prev, loai });
   if (errors.length) throw Object.assign(new Error(`Kỳ ${notice.effective}: chưa cập nhật giá ${LOAI[loai].ten} vì ${errors.join('; ')}. Ảnh: ${img} · Thông cáo: ${notice.url}`), { code: 2 });
@@ -305,15 +305,20 @@ async function fillHistory() {
 }
 
 // Đọc bù giá dầu cho các kỳ đã có giá xăng. Đi từ mới về cũ để luôn có kỳ sát bên mà so mức đổi.
+// Quá 10 phút thì dừng, ghi những kỳ đã đọc (việc bị huỷ ở phút 20 là mất hết); chạy lại sẽ đọc tiếp phần còn thiếu.
+const HET_GIO = 10 * 60e3;
+const nhanh = { gemini: (buf, o) => geminiRead(buf, { ...o, tries: 1 }) }; // Gemini bận thì sang Groq ngay, không chờ
 async function fillDau() {
   const out = (k, v) => process.env.GITHUB_OUTPUT && fs.appendFileSync(process.env.GITHUB_OUTPUT, `${k}=${v}\n`);
   const { items } = JSON.parse(fs.readFileSync(HISTORY, 'utf8'));
+  const het = Date.now() + HET_GIO;
   let added = 0, near = null, lan = 0;
   for (const i of items) {
     if (i.dau) { near = { price: i.dau }; continue; }
-    if (lan++) await new Promise((r) => setTimeout(r, 30000)); // AI miễn phí giới hạn lượt/phút
+    if (Date.now() > het) { console.log('Hết giờ, các kỳ còn lại để lượt sau.'); break; }
+    if (lan++) await new Promise((r) => setTimeout(r, 15000)); // AI miễn phí giới hạn lượt/phút
     try {
-      const r = await readNotice(i, near, 'dau');
+      const r = await readNotice(i, near, 'dau', nhanh);
       saveHistory({ effective: i.effective, dau: r.v1, dauRegion2: r.v2 });
       near = { price: r.v1 };
       added++;
