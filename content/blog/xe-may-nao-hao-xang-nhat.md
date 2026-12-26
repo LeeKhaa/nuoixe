@@ -1,8 +1,8 @@
 ---
 title: "Xe máy nào hao xăng nhất? Có xe bị mang tiếng oan"
 description: "Xe máy nào hao xăng nhất trong các mẫu đang bán, mỗi tháng tốn thêm bao nhiêu? Vì sao có xe đứng gần đầu bảng mà vẫn bị oan? Xem bảng trước khi chọn mua."
-date: 2026-12-26T16:35
-draft: true
+date: 2026-12-26T16:28
+reviewed: 2026-12-26
 keyword: "xe máy nào hao xăng nhất"
 category: chon-xe
 tool: /chi-phi-nuoi-xe
