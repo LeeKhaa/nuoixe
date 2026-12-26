@@ -1,5 +1,5 @@
 {
-  "hash": "a794046ae64a",
+  "hash": "d5482724db81",
   "cover": "cover.jpg",
   "items": [
     {
@@ -28,13 +28,13 @@
         800,
         1200
       ],
-      "spec": "ai:back view of a Vietnamese woman customer standing beside a row of parked automatic scooters inside a bright small motorbike shop in Vietnam, a salesman in plain shirt pointing at a scooter, plain white walls, no signboards, no text anywhere:1",
-      "nguon": "ai",
-      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): back view of a Vietnamese woman customer standing beside a row of parked automatic scooters inside a bright small motorbike shop in Vietnam, a salesman in plain shirt pointing at a scooter, plain white walls, no signboards, no text anywhere",
-      "credit": "Ảnh minh họa tạo bằng AI",
-      "artist": "AI",
-      "license": "Ảnh tạo bằng AI",
-      "source": ""
+      "spec": "pexels:12741630",
+      "nguon": "pexels",
+      "moTa": "Mechanics wearing uniforms work on motorcycles inside a Honda service center.",
+      "credit": "Ảnh: Quang Nguyen Vinh · Pexels",
+      "artist": "Quang Nguyen Vinh",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/honda-mechanics-at-work-12741630/"
     },
     {
       "file": "3.jpg",
