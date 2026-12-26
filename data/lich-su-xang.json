@@ -1,5 +1,5 @@
 {
-  "note": "Lịch sử giá xăng E10 RON 95-III theo từng kỳ điều chỉnh, ghi tự động bởi scripts/cap-nhat-xang.js từ thông cáo Petrolimex. Bắt đầu lưu từ kỳ 26/11/2026.",
+  "note": "Lịch sử giá xăng E10 RON 95-III và dầu DO 0,05S-II (dau) theo từng kỳ điều chỉnh, ghi tự động bởi scripts/cap-nhat-xang.js từ thông cáo Petrolimex. Bắt đầu lưu từ kỳ 26/11/2026.",
   "items": [
     {
       "effective": "2026-12-24T15:00",
@@ -37,7 +37,9 @@
       "effective": "2026-11-26T15:00",
       "price": 19050,
       "priceRegion2": 19430,
-      "url": "https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-26-11-2026.html"
+      "url": "https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-26-11-2026.html",
+      "dau": 24960,
+      "dauRegion2": 25450
     },
     {
       "effective": "2026-11-19T15:00",
@@ -83,7 +85,9 @@
       "effective": "2026-10-29T15:00",
       "price": 25730,
       "priceRegion2": 26240,
-      "url": "https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-29-10-2026.html"
+      "url": "https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-29-10-2026.html",
+      "dau": 30240,
+      "dauRegion2": 30840
     }
   ]
 }
