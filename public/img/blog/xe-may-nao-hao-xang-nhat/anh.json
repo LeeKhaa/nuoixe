@@ -1,0 +1,74 @@
+{
+  "hash": "15d8b047b108",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:35022880",
+      "nguon": "pexels",
+      "moTa": "Aerial view of a gas station with people fueling motorcycles at night.",
+      "credit": "Ảnh: Pham Huynh  Tuan Vy · Pexels",
+      "artist": "Pham Huynh  Tuan Vy",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/nighttime-gas-station-with-motorcyclists-35022880/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "url:https://cdn.honda.com.vn/motorbikes/December2026/ZPQW0Fp0KtJQAdbqgePs.png",
+      "nguon": "url",
+      "moTa": "",
+      "credit": "Ảnh: Honda Việt Nam",
+      "artist": "Honda Việt Nam",
+      "license": "Ảnh báo chí của hãng",
+      "source": "https://www.honda.com.vn/xe-may/san-pham/sh350i?category=2"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "url:https://cdn.honda.com.vn/motorbikes/September2025/erlfYlFlxAtGmCytceIn.jpg",
+      "nguon": "url",
+      "moTa": "",
+      "credit": "Ảnh: Honda Việt Nam",
+      "artist": "Honda Việt Nam",
+      "license": "Ảnh báo chí của hãng",
+      "source": "https://www.honda.com.vn/xe-may/san-pham/winner-r"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:41067372",
+      "nguon": "pexels",
+      "moTa": "Candid street scene of a mechanic working on a motorcycle in Vietnam city street.",
+      "credit": "Ảnh: ORKUN SATICI · Pexels",
+      "artist": "ORKUN SATICI",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/motorcycle-repairs-on-vietnamese-street-41067372/"
+    }
+  ]
+}

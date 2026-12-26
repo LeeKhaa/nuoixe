@@ -22,8 +22,8 @@ faq:
     a: "Theo mức Honda Việt Nam công bố ({{wave-alpha-110.l100}} lít/100 km), {{wave-alpha-110.ten}} đi được khoảng {{wave-alpha-110.kml}} km mỗi lít xăng trong điều kiện thử của hãng."
   - q: "1 lít xăng xe Vision đi được bao nhiêu km?"
     a: "Khoảng {{vision.kml}} km, quy đổi từ mức {{vision.l100}} lít/100 km Honda Việt Nam công bố. Đi phố đông, chở nặng thì thường được ít hơn."
-  - q: "Xe máy nào hao xăng nhất?"
-    a: "Trong 30 mẫu xe trên site, {{cbr150r.ten}} có mức hãng công bố cao nhất: {{cbr150r.l100}} lít/100 km, tức khoảng {{cbr150r.kml}} km mỗi lít. Nhóm tay ga cao nhất là {{sh160i.ten}} ({{sh160i.l100}})."
+  - q: "Xe nào đi được ít km nhất với 1 lít xăng?"
+    a: "Trong các mẫu có số liệu trên site là {{sh350i.ten}}: hãng công bố {{sh350i.l100}} lít/100 km, tức khoảng {{sh350i.kml}} km mỗi lít. Kế đó là {{cbr150r.ten}} ({{cbr150r.l100}})."
   - q: "Xe tay ga nào đi được nhiều km nhất với 1 lít xăng?"
     a: "Theo số hãng công bố, {{gear-125-hybrid.ten}} đi được khoảng {{gear-125-hybrid.kml}} km mỗi lít, nhiều nhất nhóm tay ga trên site. Bên Honda, {{vision.ten}} khoảng {{vision.kml}} km."
   - q: "Đổi lít/100 km sang km/lít thế nào?"
@@ -88,14 +88,14 @@ Bảng chia theo loại xe, trong mỗi nhóm xếp từ đi được xa nhất 
 
 Ngoài 30 mẫu đang bán trên, site còn trang {{winner-x.ten}} (đã ngừng bán, hãng ghi {{winner-x.l100}} lít/100 km, khoảng {{winner-x.kml}} km mỗi lít).
 
-## Xe máy nào hao xăng nhất?
+## Xe nào đi được ít km nhất với 1 lít xăng?
 
-**Trong các mẫu đang bán có trên site, {{cbr150r.ten}} hao xăng nhất: {{cbr150r.l100}} lít/100 km, tức chỉ khoảng {{cbr150r.kml}} km mỗi lít**, chỉ khoảng một nửa quãng đường của {{future-125-fi.ten}} với cùng một lít xăng. Nhìn chung, hao xăng nhất là xe côn tay dáng thể thao như {{cbr150r.ten}}, {{yzf-r15.ten}} và các mẫu tay ga máy lớn.
+**Trong các mẫu đang bán có trên site, {{sh350i.ten}} đi được ít km nhất: {{sh350i.l100}} lít/100 km, tức khoảng {{sh350i.kml}} km mỗi lít**, chưa tới một nửa quãng đường của {{future-125-fi.ten}}. Kế đó là {{cbr150r.ten}} với khoảng {{cbr150r.kml}} km mỗi lít. Nhìn chung, hao xăng nhất là xe côn tay dáng thể thao như {{cbr150r.ten}}, {{yzf-r15.ten}} và các mẫu tay ga máy lớn.
 
 Theo từng nhóm, xe hao nhất là:
 
 - **Xe số**: {{sirius.ten}} bản thường, {{sirius.l100}} lít/100 km, hao hơn cả {{vision.ten}} và {{grande.ten}}. Bản phun xăng {{sirius-fi.ten}} chỉ {{sirius-fi.l100}}.
-- **Xe tay ga**: {{sh160i.ten}} ({{sh160i.l100}}), sát sau là {{nmax.ten}} ({{nmax.l100}}) và {{air-blade-160.ten}} ({{air-blade-160.l100}}).
+- **Xe tay ga**: {{sh350i.ten}} ({{sh350i.l100}}). Trong nhóm máy nhỏ hơn là {{sh160i.ten}} ({{sh160i.l100}}), sát sau là {{nmax.ten}} ({{nmax.l100}}) và {{air-blade-160.ten}} ({{air-blade-160.l100}}).
 - **Xe côn tay**: {{cbr150r.ten}} ({{cbr150r.l100}}). {{winner-r.ten}} ghi {{winner-r.l100}} nhưng đo theo cách khác nên không xếp chung. So riêng nhóm này ở bài [xe côn tay nào tiết kiệm xăng nhất](/blog/xe-con-tay-nao-tiet-kiem-xang-nhat).
 
 ![Xe côn tay đỗ thành hàng trên phố TP.HCM](anh-2)
