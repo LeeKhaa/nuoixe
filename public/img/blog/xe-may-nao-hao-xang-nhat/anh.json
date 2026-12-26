@@ -1,0 +1,142 @@
+{
+  "hash": "623a6f42fe87",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:vietnam gas station motorbike:1:",
+      "nguon": "pexels",
+      "query": "vietnam gas station motorbike",
+      "chon": 1,
+      "chosen": "pexels:33046834",
+      "ungVien": [
+        "pexels:33046834",
+        "pexels:19059918",
+        "pexels:21930909",
+        "pexels:19708425",
+        "pexels:14024410",
+        "pexels:35022880",
+        "pexels:19571388",
+        "pexels:5594382",
+        "pixabay:5843476",
+        "pixabay:7379683",
+        "pixabay:8104131",
+        "pixabay:4559795"
+      ],
+      "moTa": "Night view of a Petrolimex gas station illuminated by neon lights with people and motorbikes.",
+      "credit": "Ảnh: meomupmofilm · Pexels",
+      "artist": "meomupmofilm",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/petrolimex-gas-station-at-night-with-neon-lights-33046834/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:honda sh scooter vietnam street:1:",
+      "nguon": "pexels",
+      "query": "honda sh scooter vietnam street",
+      "chon": 1,
+      "chosen": "pexels:41352630",
+      "ungVien": [
+        "pexels:41352630",
+        "pexels:25533404",
+        "pexels:2044869",
+        "pexels:2044868",
+        "pexels:10030491",
+        "pexels:1878211",
+        "pexels:2044876",
+        "pexels:33821467",
+        "pixabay:8104131",
+        "pixabay:6753797",
+        "pixabay:6950344",
+        "pixabay:7776847"
+      ],
+      "moTa": "A motorcycle parked on the edge of a green park in Ho Chi Minh City, providing a serene urban scene.",
+      "credit": "Ảnh: Khải Nguyễn Thanh · Pexels",
+      "artist": "Khải Nguyễn Thanh",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/motorbike-parked-in-ho-chi-minh-city-park-41352630/"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:yamaha sirius motorbike vietnam:1:",
+      "nguon": "pexels",
+      "query": "yamaha sirius motorbike vietnam",
+      "chon": 1,
+      "chosen": "pexels:35774329",
+      "ungVien": [
+        "pexels:35774329",
+        "pexels:40611561",
+        "pexels:25533404",
+        "pexels:37811562",
+        "pexels:37787492",
+        "pexels:10982896",
+        "pexels:37773433",
+        "pexels:37773389",
+        "pixabay:5843476",
+        "pixabay:7379683",
+        "pixabay:8104131",
+        "pixabay:4559795"
+      ],
+      "moTa": "A delivery rider on a motorbike taking a break in Dĩ An, Vietnam.",
+      "credit": "Ảnh: Vy Van Bui · Pexels",
+      "artist": "Vy Van Bui",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/motorbike-delivery-rider-in-di-an-vietnam-35774329/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:motorbike repair shop vietnam mechanic:1:",
+      "nguon": "pexels",
+      "query": "motorbike repair shop vietnam mechanic",
+      "chon": 1,
+      "chosen": "pexels:12741656",
+      "ungVien": [
+        "pexels:12741656",
+        "pexels:41067372",
+        "pexels:12741630",
+        "pexels:18652019",
+        "pexels:37145330",
+        "pexels:12741644",
+        "pexels:9919451",
+        "pexels:3817913",
+        "pixabay:407186",
+        "pixabay:1868726",
+        "pixabay:8104131",
+        "pixabay:5843476"
+      ],
+      "moTa": "Mechanic performing maintenance on a scooter in an indoor repair shop setting.",
+      "credit": "Ảnh: Quang Nguyen Vinh · Pexels",
+      "artist": "Quang Nguyen Vinh",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/a-mechanic-checking-the-gray-motorcycle-12741656/"
+    }
+  ]
+}
