@@ -183,7 +183,7 @@ test('nhận tên xe trần, viết liền, viết tắt, gõ sai; tên chung tr
   const names = (q) => findCars(q).map((m) => m.cars.map((c) => c.slug).sort().join('+'));
   for (const q of ['Air Blade', 'air blade', 'airblade', 'AB', 'tìm xe Air Blade', 'Honda Air Blade']) assert.deepEqual(names(q), ['air-blade-125+air-blade-160'], q);
   assert.deepEqual(names('ab160'), ['air-blade-160']);
-  assert.deepEqual(names('sh'), ['sh-mode-125+sh160i']);
+  assert.deepEqual(names('sh'), ['sh-mode-125+sh160i+sh350i']);
   assert.deepEqual(names('vison đi 30km'), ['vision']);
   assert.deepEqual(names('exiter'), ['exciter-155-vva']);
   assert.deepEqual(names('rsx'), ['wave-rsx']);

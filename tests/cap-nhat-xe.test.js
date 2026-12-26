@@ -80,3 +80,11 @@ test('merge: bỏ xe phân khối lớn', () => {
   const r = merge(base(), [sc({ key: 'sh350i', name: 'SH350i', specs: { ...specsFrom({}), cc: 329.6, l100: 3.2, tank: 9 } })], '2026-12-06');
   assert.equal(r.data.models.length, 1);
 });
+
+test('merge: xe phân khối lớn đã thêm tay vẫn được cập nhật giá', () => {
+  const data = base();
+  data.models.push({ ...data.models[0], slug: 'sh350i', name: 'SH350i', cc: 330, official: { key: 'sh350i', url: 'https://www.honda.com.vn/x' }, price: { min: 150000000, max: 150000000 }, versions: [{ name: 'Cao cấp', price: 150000000 }] });
+  const r = merge(data, [sc({ key: 'sh350i', name: 'SH350i', specs: { ...specsFrom({}), cc: 330, l100: 3.49, tank: 9.3 }, versions: [{ name: 'Cao cấp', price: 153890000 }] })], '2026-12-26');
+  assert.equal(r.data.models.length, 2);
+  assert.equal(r.data.models[1].price.min, 153890000);
+});

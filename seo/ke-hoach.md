@@ -96,7 +96,7 @@ Site mới (Google bắt đầu hiển thị từ 8/12), nên tháng này lo **n
 - /dang-bai: 24/12 trưa `quy-dinh-giao-thong-moi-tu-1-1-2027`, 24/12 chiều `mu-bao-hiem-dat-chuan`, 25/12 sáng `honda-icon-e-gia-bao-nhieu`. Đọc lại: bảng thuê pin + điện so với xăng của ICON e tính lại khớp. Phần VAT của bài quy định và ICON e đã cũ sau tin 24–25/12 → đã sửa.
 - GSC (Windsor): 14–20/12 **19 nhấp / 2.640 hiển thị**; 07–13/12 10 / 1.226 (không đổi so với 24/12). 21–23/12 lần lượt 19, 3, 0 hiển thị: chưa kết luận, chờ rà soát 28/12.
 - Tăng trưởng: cập nhật VAT + 3 link ngữ cảnh (xem trên).
-- /dang-bai: 25/12 giữ kế hoạch trong `seo-log.md` (trưa lốp xe máy, chiều ô tô rẻ nhất; giá ô tô xăng/điện nhớ xét VAT từ 1/1/2027). 26/12: sáng, thời sự: "Honda SH 350i 2027 giá bao nhiêu" (VnExpress 25/12: 153,89–155,39 triệu đồng, tăng 2,7 triệu, bán từ 9/1/2027; xe chưa có trong `data/xe.json`, giá đi qua ô `sl.*`); trưa #10 đăng ký xe máy online; chiều #12 xe hao xăng nhất (bài nhóm xăng gần nhất 19/12). Không viết bài VAT riêng: đã có trong bài quy định 1/1/2027.
+- /dang-bai: 25/12 giữ kế hoạch trong `seo-log.md` (trưa lốp xe máy, chiều ô tô rẻ nhất; giá ô tô xăng/điện nhớ xét VAT từ 1/1/2027). 26/12: sáng, thời sự: "Honda SH 350i 2027 giá bao nhiêu" (VnExpress 25/12: 153,89–155,39 triệu đồng, tăng 2,7 triệu, bán từ 9/1/2027; lượt 26/12 chưa viết; xe đã thêm vào `data/xe.json` ngày 26/12, bài để cho một lượt thường lệ sau); trưa #10 đăng ký xe máy online; chiều #12 xe hao xăng nhất (bài nhóm xăng gần nhất 19/12). Không viết bài VAT riêng: đã có trong bài quy định 1/1/2027.
 
 ### 2026-12-24 (thứ Năm, ngày thường)
 - Sức khỏe: `main` 75014a9, `npm test` 302/302, build 764 trang + 404. /seo-ky-thuat NHANH: P0 0 · P1 0 · P2 0.
