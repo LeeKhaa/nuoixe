@@ -23,7 +23,7 @@ export default function GiaXang({ loaderData: d }: Route.ComponentProps) {
       <div className="tk-col">
         <section className="tk-card" aria-labelledby="gx-now">
           <div className="tk-card__h"><h2 id="gx-now">Giá đang áp dụng</h2></div>
-          <FuelPair fuels={d.fuels as Fuel[]} showDate={false} />
+          <FuelPair fuels={d.fuels as Fuel[]} />
           <dl className="tk-rows">
             <div><dt>Áp dụng từ</dt><dd>{d.since}</dd></div>
             {d.next && <div><dt>Kỳ điều chỉnh tới</dt><dd>Thứ Năm {d.next}</dd></div>}

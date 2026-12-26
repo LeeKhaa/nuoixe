@@ -188,12 +188,12 @@ html.js .bl-rail { display: none; }
 .hm-fuel__i + .hm-fuel__i { padding-left: var(--space-3); }
 .hm-fuel__i:not(:last-child) { padding-right: var(--space-3); }
 .hm-fuel__n { margin-bottom: var(--space-1); font-size: 14px; }
-/* Mức tăng giảm nằm cùng hàng "Vùng 1" (chỗ của ngày áp dụng), giá + đ/lít một hàng */
+/* Mức tăng giảm nằm cùng hàng "Vùng 1", giá + đ/lít một hàng */
 .hm-fuel__d { position: relative; }
 .hm-fuel__price { flex-wrap: nowrap; column-gap: 6px; }
 .hm-fuel__price strong { font-size: clamp(22px, 7.5vw, 28px); line-height: 36px; }
 .hm-fuel__price .hm-delta { position: absolute; top: 0; right: 0; font-size: 13px; line-height: 20px; }
-.hm-fuel__date { display: none; } /* chủ web 26/12: điện thoại không ghi ngày áp dụng */
+.hm-fuel__foot { display: none; } /* chủ web 26/12: điện thoại không ghi ngày áp dụng */
 /* Công cụ trang chủ: lưới 4×4 thay danh sách chữ */
 .hm-tlist { display: none; }
 .hm-tools .hm-tgrid { display: grid; grid-auto-rows: 1fr; }

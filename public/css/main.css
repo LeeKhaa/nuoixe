@@ -37,12 +37,13 @@
 .hm-fuel__i:not(:last-child) { padding-right: var(--space-5); }
 .hm-fuel__n { margin: 0 0 var(--space-2); font: 700 15px/20px var(--font-sans); }
 .hm-fuel__d, .hm-fuel__d dd { margin: 0; }
-.hm-fuel__d dt { display: flex; flex-wrap: wrap; justify-content: space-between; column-gap: var(--space-2); font-size: 13px; line-height: 20px; color: var(--muted); }
-.hm-fuel__date { font-variant-numeric: tabular-nums; }
+.hm-fuel__d dt { font-size: 13px; line-height: 20px; color: var(--muted); }
 .hm-fuel__price { display: flex; align-items: baseline; flex-wrap: wrap; column-gap: var(--space-2); }
 .hm-fuel__price strong { font-size: 40px; line-height: 52px; font-variant-numeric: tabular-nums; letter-spacing: -.01em; }
 .hm-fuel__price > span:not(.hm-delta) { font-size: 15px; color: var(--muted); }
 .hm-fuel__price .hm-delta { margin-left: auto; }
+.hm-fuel__foot { margin: var(--space-2) 0 0; padding-top: var(--space-2); border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+.hm-fuel__foot b { color: var(--ink); font-variant-numeric: tabular-nums; }
 .hm-delta { font-size: 14px; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .hm-delta--down { color: var(--success); }
 .hm-delta--up { color: var(--danger); }

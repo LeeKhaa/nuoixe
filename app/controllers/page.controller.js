@@ -13,9 +13,6 @@ import { ICONS } from './blog.controller.js';
 import * as oto from '../models/oto.model.js';
 import * as cum from '../models/cum.model.js';
 
-const WEEKDAYS = ['Chủ nhật', 'Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sáu', 'Thứ Bảy'];
-const weekday = (iso) => WEEKDAYS[new Date(`${iso.slice(0, 10)}T00:00:00Z`).getUTCDay()];
-
 // Khối thuế phí khi mua xe mới: bảng theo khu vực
 function feesBlock() {
   const kv1 = fees.bienSo.areas.kv1, kv2 = fees.bienSo.areas.kv2;

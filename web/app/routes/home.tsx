@@ -97,6 +97,7 @@ export default function Home({ loaderData: d }: Route.ComponentProps) {
   useEffect(() => setToday(new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10)), []);
   const lead = d.lead as PostCard | undefined;
   const fuels = d.fuel as Fuel[], fees = d.fees;
+  const cungKy = fuels.every((x) => x.date === fuels[0].date && x.time === fuels[0].time); // giá dầu có lúc đọc được chậm hơn xăng một kỳ
   const topics = d.topics as { label: string; href: string; posts: { href: string; title: string }[] }[];
 
   return (
@@ -108,6 +109,7 @@ export default function Home({ loaderData: d }: Route.ComponentProps) {
           <section className="hm-fuel" aria-labelledby="gia-xang">
             <div className="hm-panel__h"><h2 id="gia-xang">Giá xăng, dầu hôm nay</h2><a href="/gia-xang">Lịch sử giá</a></div>
             <FuelPair fuels={fuels} />
+            <p className="hm-fuel__foot">Áp dụng từ {cungKy ? <><b>{fuels[0].date}</b> {fuels[0].time} · {fuels[0].weekday}</> : fuels.map((x, i) => <span key={x.name}>{i ? ', dầu ' : 'xăng '}<b>{x.date}</b> {x.time}</span>)}</p>
           </section>
         </div>
       </section>

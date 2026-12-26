@@ -51,7 +51,7 @@ test('trang chủ: giá xăng kỳ này, thuế phí khi mua xe, mốc quy đị
   const fees = JSON.parse(fs.readFileSync(new URL('../data/phi-lan-banh.json', import.meta.url), 'utf8'));
   const x = ron95();
   assert.ok(html.includes(`<strong>${formatSo(x.price)}</strong>`), 'giá xăng');
-  assert.match(html, /<dt>Vùng 1 <span class="hm-fuel__date">từ \d{2}:\d{2} \d{2}\/\d{2}\/\d{4}<\/span><\/dt>/);
+  assert.match(html, /<p class="hm-fuel__foot">Áp dụng từ <b>\d{2}\/\d{2}\/\d{4}<\/b>|<p class="hm-fuel__foot">Áp dụng từ <span>xăng /);
   if (dau()) assert.ok(html.includes(`<strong>${formatSo(dau().price)}</strong>`), 'giá dầu');
   assert.doesNotMatch(html, /Kỳ trước|<dt>Vùng 2/);
   assert.doesNotMatch(html, /hm-next|Kỳ điều chỉnh tới/);
