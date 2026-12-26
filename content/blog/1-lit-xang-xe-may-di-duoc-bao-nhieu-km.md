@@ -90,7 +90,7 @@ Ngoài 30 mẫu đang bán trên, site còn trang {{winner-x.ten}} (đã ngừng
 
 ## Xe nào đi được ít km nhất với 1 lít xăng?
 
-**Trong các mẫu đang bán có trên site, {{sh350i.ten}} đi được ít km nhất: {{sh350i.l100}} lít/100 km, tức khoảng {{sh350i.kml}} km mỗi lít**, chưa tới một nửa quãng đường của {{future-125-fi.ten}}. Kế đó là {{cbr150r.ten}} với khoảng {{cbr150r.kml}} km mỗi lít. Nhìn chung, hao xăng nhất là xe côn tay dáng thể thao như {{cbr150r.ten}}, {{yzf-r15.ten}} và các mẫu tay ga máy lớn.
+**Trong các mẫu đang bán có trên site, {{sh350i.ten}} đi được ít km nhất: {{sh350i.l100}} lít/100 km, tức khoảng {{sh350i.kml}} km mỗi lít**, chưa tới một nửa quãng đường của {{future-125-fi.ten}}. Kế đó là {{cbr150r.ten}} với khoảng {{cbr150r.kml}} km mỗi lít. Nhìn chung, hao xăng nhất là xe côn tay dáng thể thao như {{cbr150r.ten}}, {{yzf-r15.ten}} và các mẫu tay ga máy lớn. Bảng xếp hạng và tiền xăng mỗi tháng của từng xe có ở bài [xe máy nào hao xăng nhất](/blog/xe-may-nao-hao-xang-nhat).
 
 Theo từng nhóm, xe hao nhất là:
 
