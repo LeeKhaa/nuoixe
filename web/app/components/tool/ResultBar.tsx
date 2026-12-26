@@ -71,7 +71,7 @@ export function ResultBar() {
   };
   return (
     <div className="result-bar">
-      <div className="result-bar__items" aria-hidden="true">{parts.map(([l, v], i) => <span className="result-bar__item" key={i}>{l && <span className="result-bar__label">{l}</span>}<b className="result-bar__value">{v}</b></span>)}</div>
+      <div className="result-bar__items" aria-hidden="true">{parts.map(([l, v], i) => <span className={`result-bar__item${v.length <= 6 ? ' is-short' : ''}`} key={i}>{l && <span className="result-bar__label">{l}</span>}<b className="result-bar__value">{v}</b></span>)}</div>
       <a className="btn btn--primary result-bar__btn" href="#ket-qua" onClick={go}>Chi tiết</a>
     </div>
   );

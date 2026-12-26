@@ -347,6 +347,7 @@ body > main { flex: 1 0 auto; }
 .result-bar[hidden] { display: none; }
 .result-bar__items { flex: 1; min-width: 0; display: flex; gap: var(--space-3); }
 .result-bar__item { display: flex; flex-direction: column; min-width: 0; }
+.result-bar__item.is-short { flex: none; } /* "7 xe": không nhường chỗ cho tên xe dài */
 .result-bar__label { font-size: 13px; line-height: 18px; color: var(--panel-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .result-bar__value { font-size: 17px; line-height: 24px; font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .result-bar__btn { flex: none; min-height: var(--touch-min); padding-inline: var(--space-4); }
