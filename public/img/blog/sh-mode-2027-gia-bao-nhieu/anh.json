@@ -1,5 +1,5 @@
 {
-  "hash": "7e27c926afe6",
+  "hash": "f8b2ceaace3f",
   "cover": "cover.jpg",
   "items": [
     {
@@ -28,30 +28,30 @@
         800,
         1200
       ],
-      "spec": "tim:honda motorbike shop vietnam:1:",
+      "spec": "tim:new scooters showroom vietnam dealership:1:",
       "nguon": "pexels",
-      "query": "honda motorbike shop vietnam",
+      "query": "new scooters showroom vietnam dealership",
       "chon": 1,
-      "chosen": "pexels:40890665",
+      "chosen": "pexels:28655133",
       "ungVien": [
-        "pexels:40890665",
-        "pexels:12741630",
-        "pexels:2044869",
-        "pexels:37981415",
-        "pexels:34884118",
-        "pexels:2830762",
-        "pexels:2044868",
-        "pexels:2044873",
+        "pexels:28655133",
+        "pexels:5622286",
+        "pexels:5622291",
+        "pexels:33267420",
+        "pexels:33267442",
+        "pexels:38935130",
+        "pexels:5622296",
+        "pexels:24729155",
         "pixabay:8104131",
-        "pixabay:5843476",
-        "pixabay:7379683",
-        "pixabay:4559795"
+        "pixabay:6753797",
+        "pixabay:5927265",
+        "pixabay:6950344"
       ],
-      "moTa": "A vintage Honda motorcycle on display in a garage shop in Vietnam, exuding retro charm and nostalgia.",
-      "credit": "Ảnh: 🇻🇳🇻🇳 Việt Anh Nguyễn 🇻🇳🇻🇳 · Pexels",
-      "artist": "🇻🇳🇻🇳 Việt Anh Nguyễn 🇻🇳🇻🇳",
+      "moTa": "A lineup of colorful motor scooters parked outdoors at a service area, showcasing modern design.",
+      "credit": "Ảnh: Jepret Pret · Pexels",
+      "artist": "Jepret Pret",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/vintage-honda-motorcycle-display-in-vietnamese-shop-40890665/"
+      "source": "https://www.pexels.com/photo/row-of-modern-motor-scooters-for-sale-outdoors-28655133/"
     },
     {
       "file": "3.jpg",
@@ -62,30 +62,13 @@
         800,
         1200
       ],
-      "spec": "tim:honda sh scooter vietnam street:1:",
-      "nguon": "pexels",
-      "query": "honda sh scooter vietnam street",
-      "chon": 1,
-      "chosen": "pexels:41352630",
-      "ungVien": [
-        "pexels:41352630",
-        "pexels:25533404",
-        "pexels:2044869",
-        "pexels:2044868",
-        "pexels:10030491",
-        "pexels:1878211",
-        "pexels:2044876",
-        "pexels:33821467",
-        "pixabay:8104131",
-        "pixabay:6753797",
-        "pixabay:6950344",
-        "pixabay:7776847"
-      ],
-      "moTa": "A motorcycle parked on the edge of a green park in Ho Chi Minh City, providing a serene urban scene.",
-      "credit": "Ảnh: Khải Nguyễn Thanh · Pexels",
-      "artist": "Khải Nguyễn Thanh",
-      "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/motorbike-parked-in-ho-chi-minh-city-park-41352630/"
+      "spec": "pixabay:6950344",
+      "nguon": "pixabay",
+      "moTa": "street, city life, vietnam, nha trang, traffic",
+      "credit": "Ảnh: harveyzoka · Pixabay",
+      "artist": "harveyzoka",
+      "license": "Giấy phép Pixabay",
+      "source": "https://pixabay.com/photos/street-city-life-vietnam-nha-trang-6950344/"
     },
     {
       "file": "4.jpg",
@@ -96,30 +79,13 @@
         800,
         1200
       ],
-      "spec": "tim:vietnamese woman riding scooter city:1:",
+      "spec": "pexels:24851361",
       "nguon": "pexels",
-      "query": "vietnamese woman riding scooter city",
-      "chon": 1,
-      "chosen": "pexels:1368554",
-      "ungVien": [
-        "pexels:1368554",
-        "pexels:28899695",
-        "pexels:5235168",
-        "pexels:34095207",
-        "pexels:24851361",
-        "pexels:24503816",
-        "pexels:6426067",
-        "pexels:40611556",
-        "pixabay:6572974",
-        "pixabay:7776847",
-        "pixabay:4436914",
-        "pixabay:7396608"
-      ],
-      "moTa": "Elegant woman in Vietnamese hat on Vespa, captured on a bustling street in Vietnam.",
-      "credit": "Ảnh: Phil Nguyen · Pexels",
-      "artist": "Phil Nguyen",
+      "moTa": "A woman in a purple jacket rides a scooter past a brick wall with vibrant street art.",
+      "credit": "Ảnh: Q. Hưng Phạm · Pexels",
+      "artist": "Q. Hưng Phạm",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/woman-sitting-on-motor-scooter-1368554/"
+      "source": "https://www.pexels.com/photo/woman-riding-scooter-in-city-24851361/"
     }
   ]
 }
