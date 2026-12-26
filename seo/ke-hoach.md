@@ -52,7 +52,7 @@ Site mới (Google bắt đầu hiển thị từ 8/12), nên tháng này lo **n
 | 7 | camera phạt nguội: lỗi nào bị ghi, bao lâu có thông báo | luat-giay-to | /muc-phat-xe-may | theoNhom 21/12 "camera phạt nguội 2026". KHÔNG lặp bài phat-nguoi-xe-may (tra cứu, nộp phạt): nhắm góc camera ghi lỗi gì, thời hạn gửi thông báo. Kiểm trùng trước khi viết. |
 | 8 | ~~xe máy bán chạy nhất 2026~~ (đã đăng 22/12) | mua-ban-gia-xe / Chọn xe | /so-sanh-xe, /xe | Ngân hàng chủ đề (VnEconomy 11 tháng 2026); chờ số cả năm VAMM nếu ra trước 27/12. |
 | 9 | ~~Honda ICON e: giá, đi bao xa, cần bằng không~~ (đã đăng 25/12) | xe-dien | /xe-dien-hay-xe-xang | theoNhom 21/12 "honda icon e giá". Thông số lấy trang Honda VN. |
-| 10 | đăng ký xe máy online 2026: các bước trên VNeID | luat-giay-to | /phi-sang-ten-xe | theoNhom 21/12. Kiểm trùng bài mua-xe-may-bao-nhieu-ngay-co-bien-so; nhắm thủ tục online. |
+| 10 | ~~đăng ký xe máy online 2026: các bước trên VNeID~~ (đã đăng 26/12) | luat-giay-to | /phi-sang-ten-xe | theoNhom 21/12. Kiểm trùng bài mua-xe-may-bao-nhieu-ngay-co-bien-so; nhắm thủ tục online. |
 | 11 | ~~thi bằng lái B (ô tô) từ 2027: số câu, thời gian, điểm đạt~~ (đã đăng 21/12) | o-to / Thi bằng lái | /thi-bang-lai-o-to | Ngân hàng chủ đề. Dùng số đã có nguồn trong data (50 câu, 33 phút, đạt 45); hạng khác chưa có thì ghi rõ. |
 | 12 | xe máy nào hao xăng nhất (bảng theo số hãng) | xang-chi-phi | /chi-phi-nuoi-xe, /so-sanh-xe | Nhóm xăng, chỉ từ 23/12 và chỉ 1 bài trong 3 ngày. Dùng số L/100 km trong xe.json. |
 | 13 | bugi xe máy bao lâu thay | sua-chua-bao-duong | /chi-phi-nuoi-xe | theoNhom 21/12. Mốc theo sách hãng. |

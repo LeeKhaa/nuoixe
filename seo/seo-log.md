@@ -60,6 +60,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 | 2026-12-25 | lop-xe-may-bao-lau-thay | lốp xe máy bao lâu thay |
 | 2026-12-25 | gia-xe-o-to-nao-re-nhat | giá xe ô tô nào rẻ nhất |
 | 2026-12-26 | sh-mode-2027-gia-bao-nhieu | SH Mode 2027 giá bao nhiêu |
+| 2026-12-26 | dang-ky-xe-may-online | đăng ký xe máy online |
 
 ## Title/meta đã sửa (để đo lại sau ≥ 14 ngày)
 
@@ -95,6 +96,11 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
   - Kiểm trùng: chưa bài nào nhắm giá một mẫu SH; trang /xe/sh-mode-125 là trang thông số, bài link về đó.
   - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: hai cột giá VAT 8% và 10%, giá đại lý tháng 10 so với tháng 11, chênh Tiêu chuẩn lên Cao cấp là 5 triệu theo hãng nhưng chỉ 3 triệu ở đại lý, phân biệt giá bao giấy với giá xe trần; (3) số có nguồn, phần tự tính ghi rõ; (4) VAT 8% hết 31/12/2026, Bộ Tài chính trả lời không kéo dài; (4b) khác nhóm 2 bài còn lại; (4c) giá đối chiếu thông báo của hãng, giá đại lý ghi rõ ngày và nơi đăng, nói rõ chưa có giá đời cũ; (5) không trùng; (6) link /gia-lan-banh, /tra-gop-xe-may, /chon-xe-may, 4 trang xe, 2 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: mở seo-research; các skill còn lại rà theo tiêu chí trong dang-bai.md, không chạy gói.
   - Ảnh: ảnh bìa từ trang tin Honda Việt Nam. Chủ web (26/12) yêu cầu 3 ảnh trong bài phải là đúng SH Mode 2027, đã thay bằng ảnh trang sản phẩm Honda Việt Nam: hai xe trắng và xanh, bánh trước có ABS, màn hình TFT.
+- **Trưa (12:13)**: đăng dang-ky-xe-may-online (từ khóa "đăng ký xe máy online", phụ "đăng ký xe online như nào", "đăng ký xe máy online hết bao nhiêu tiền", "đăng ký xe online đã trả kết quả"; https://camnangxeviet.com/blog/dang-ky-xe-may-online, PR #131), chủ đề 2 của kế hoạch (14/25), nhóm luat-giay-to, cụm Luật xe máy. Không thêm ô số mới, dùng lại `bien-*`.
+  - Title, 3 phương án: "…: thiếu tờ này là phải dắt xe đi" (chọn: cụm tìm kiếm ở đầu, hậu quả có thật theo Điều 14, không nói tờ nào); "…: hỏi cửa hàng câu này trước"; "… 2026: có biển rồi vẫn chưa được chạy".
+  - Kiểm trùng: mua-xe-may-bao-nhieu-ngay-co-bien-so nhắm thời hạn và cách mang xe đi; bài này nhắm thủ tục toàn trình, hai bài link nhau.
+  - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: bảng toàn trình và một phần, bốn câu hỏi cửa hàng về phiếu xuất xưởng, thời hạn chỉ chạy sau khi trả lệ phí, chờ biển qua bưu chính thì xe phải nằm nhà; (3) số có nguồn; (4) Thông tư 79/2024 đọc qua bản đăng ở Luật Minh Khuê và tóm tắt của Thư Viện Pháp Luật (đã tính Thông tư 13/2025), chưa đọc được nguyên văn Thông tư 13/2025; (4b) khác nhóm 2 bài còn lại; (4c) nêu rõ hướng dẫn về xe nhập khẩu đang lệch nhau, bài VnExpress 2024 viết theo thông tư cũ; (5) không trùng; (6) link /gia-lan-banh, /muc-phat-xe-may, /luat-xe-may, 2 trang xe, 2 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: mở seo-research; các skill còn lại rà theo tiêu chí trong dang-bai.md, không chạy gói.
+  - Ảnh (Pexels, xem lưới rồi ghim): 40611561 (thumbnail), 33267442 (đã dùng ở bài khác), 38550798, 39948199.
 - **Việc dở**: sau 01/01/2027 đổi câu mở đầu và cột giá của bài SH Mode sang mức VAT 10%, xem lại giá đại lý.
 - **Đã thêm SH350i** vào data/xe.json (giá, thông số từ trang Honda Việt Nam, tra 26/12/2026), kiem-bai không còn bắt số trong tên xe. Bài "SH 350i 2027 giá bao nhiêu" để cho một lượt đăng thường lệ sau (bán từ 9/1/2027), không đăng thêm ngoài lịch.
 
