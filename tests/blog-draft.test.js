@@ -164,3 +164,15 @@ test('checkPost: chặn bài còn chữ [CẦN KIỂM TRA]', async () => {
   const post = { title: 'Giá xăng tăng thì tốn thêm bao nhiêu', description: 'x'.repeat(100), html: '<h2>A</h2><p>Giá 20.000 đ [CẦN KIỂM TRA]</p>' };
   assert.ok(checkPost(post, { paths: new Set(['/']) }).some((e) => e.includes('CẦN KIỂM TRA')));
 });
+
+test('ô số ô tô trong bài: cùng giá, cùng cách tính lăn bánh với trang /o-to', async () => {
+  const oto = await import('../app/models/oto.model.js');
+  const { lbFrom } = await import('../app/controllers/oto-view.js');
+  const { formatVND } = await import('../app/models/so.js');
+  const n = numbers();
+  for (const [k, slug] of [['morning', 'kia-morning'], ['i10', 'hyundai-grand-i10-hatchback']]) {
+    const m = oto.bySlug(slug);
+    assert.equal(n[`oto.${k}.lb-hn`], formatVND(lbFrom(m)), slug);
+    assert.match(n[`oto.${k}.gia`], /^[\d.,]+ triệu đồng$/);
+  }
+});

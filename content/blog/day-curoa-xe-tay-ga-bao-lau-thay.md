@@ -132,6 +132,6 @@ Mở đồng hồ xem số km, nhớ lại lần thay dây gần nhất. Đã qu
 
 ![Số km đã chạy trên mặt đồng hồ xe máy Yamaha](anh-2)
 
-Có thể gộp luôn một buổi với [thay nhớt đúng mốc km](/blog/thay-nhot-xe-may-bao-nhieu-km) và [đo bình ắc quy](/blog/ac-quy-xe-may-bao-lau-thay). Sau khi thay, chụp lại mặt đồng hồ để lần sau khỏi đoán.
+Có thể gộp luôn một buổi với [thay nhớt đúng mốc km](/blog/thay-nhot-xe-may-bao-nhieu-km), [đo bình ắc quy](/blog/ac-quy-xe-may-bao-lau-thay) và [xem lốp đã tới lúc thay chưa](/blog/lop-xe-may-bao-lau-thay). Sau khi thay, chụp lại mặt đồng hồ để lần sau khỏi đoán.
 
 Muốn biết mỗi tháng nên để dành bao nhiêu cho phụ tùng và xăng, nhập quãng đường của bạn vào [công cụ tính chi phí nuôi xe máy](/chi-phi-nuoi-xe). Các khoản định kỳ khác có trong [cẩm nang nuôi xe máy](/nuoi-xe-may).

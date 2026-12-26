@@ -9,6 +9,9 @@ import phi from '../../data/phi-lan-banh.json' with { type: 'json' };
 import sangTen from '../../data/phi-sang-ten.json' with { type: 'json' };
 import lePhi from '../../data/le-phi-thi-bang-lai.json' with { type: 'json' };
 import { transfer } from './sangten.model.js';
+import { bySlug as otoBySlug } from './oto.model.js';
+import { rollOnOto } from './lanbanh-oto.model.js';
+import phiOto from '../../data/phi-lan-banh-o-to.json' with { type: 'json' };
 import fs from 'node:fs';
 
 // Số research cho blog (data/so-lieu-blog.json): mỗi số có nguồn, đoạn trích nguyên văn và ngày tra.
@@ -43,6 +46,7 @@ export function researched(file = SL_FILE) {
 const show = (it) => (it.unit === 'đ' ? formatVND(it.value) : `${formatSo(it.value, Number.isInteger(it.value) ? 0 : 1)} ${it.unit}`);
 
 const xang = ron95();
+const trieu = (v) => `${formatSo(v / 1e6, v % 1e6 ? 1 : 0)} triệu đồng`;
 const pct = (x, d = 1) => `${formatSo(x * 100, d)}%`;
 const fuel = (km, l100) => monthly({ kmPerDay: km, daysPerMonth: 26, l100, fuelPrice: xang.price });
 
@@ -232,6 +236,19 @@ export function numbers() {
       set(`sangten.${slug}.${tag}-tong`, formatVND(t.total));
     });
   }
+  // Ô tô xăng giá rẻ: cùng giá và công thức với /o-to/<mã>, /gia-lan-banh-o-to (bản rẻ nhất của mẫu)
+  for (const [k, slug] of Object.entries(OTO_CARS)) {
+    const m = otoBySlug(slug);
+    if (!m) continue;
+    const lb = (area) => rollOnOto(m.min, { area }, phiOto);
+    const tb = (area) => lb(area).items.find((i) => i.key === 'truocBa').cost;
+    set(`oto.${k}.gia`, trieu(m.min));
+    set(`oto.${k}.lb-hn`, formatVND(lb('ha-noi').total));
+    set(`oto.${k}.lb-hcm`, formatVND(lb('tp-hcm').total));
+    set(`oto.${k}.lb-tinh`, formatVND(lb('tinh-khac').total));
+    set(`oto.${k}.tb-hn`, trieu(tb('ha-noi')));
+    set(`oto.${k}.tb-hcm`, trieu(tb('tp-hcm')));
+  }
   return n;
 }
 
@@ -250,7 +267,9 @@ export const CAR_KEYS = {
   kg: 'khối lượng bản thân, kèm "kg" (chỉ xe có số hãng công bố)', yen: 'chiều cao yên, kèm "mm" (chỉ xe có số hãng công bố)',
 };
 const SANGTEN_CARS = ['vision', 'wave-alpha-110', 'air-blade-125', 'lead-125', 'sh-mode-125', 'winner-x', 'exciter-155-vva'];
+const OTO_CARS = { morning: 'kia-morning', i10: 'hyundai-grand-i10-hatchback' };
 export const GENERAL_KEYS = {
+  'oto.morning.gia': 'giá niêm yết Kia Morning bản rẻ nhất (data/o-to.json); có oto.morning, oto.i10 × gia/lb-hn/lb-hcm/lb-tinh (lăn bánh)/tb-hn/tb-hcm (trước bạ)',
   'sangten.truoc-ba': 'lệ phí trước bạ xe máy từ lần 2 (sang tên xe cũ), % giá tính lệ phí',
   'sangten.giu-bien': 'lệ phí cấp đổi đăng ký khi sang tên, giữ biển cũ (Thông tư 155/2025/TT-BTC)',
   'sangten.doi-bien': 'lệ phí cấp đổi đăng ký kèm biển số mới khi sang tên (xe mô tô)',

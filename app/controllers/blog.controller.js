@@ -213,6 +213,7 @@ const GROUPS = [
   ['Giá xăng, phí nhà nước', /^(xang|phi)\./],
   ['Tiền xăng mẫu', /^(xang25|xang20k|xang60|ab30|ab)\./],
   ['Trả góp mẫu (Air Blade 160)', /^(vay|lai|phang|giam|giam24|chenh|0|0sach|tt\d*|ky\d*|ab160)\./],
+  ['Ô tô', /^oto\./],
   ['Số có nguồn', /^sl\./],
   ['Khác', /./],
 ];

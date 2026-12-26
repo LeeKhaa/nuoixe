@@ -90,7 +90,7 @@ Tăng bao nhiêu? Thuế từ 8% lên 10% làm giá cuối tăng **chưa tới 2
 
 Nhưng câu chuyện khi đó có đoạn sau: Nghị định 180/2024/NĐ-CP kéo dài mức 8% ngay từ 1/1/2025, và giá niêm yết lại hạ xuống (CafeF ngày 10/01/2025). Năm nay thì khác: Bộ Tài chính đã trả lời thẳng là không kéo dài, nên đừng chờ một văn bản gia hạn vào phút chót.
 
-Dù vậy, **đừng vội xuống tiền chỉ vì sợ thuế**. Giá đại lý cuối năm chênh với giá niêm yết nhiều khi còn lớn hơn phần thuế. Hãy hỏi cửa hàng một câu: hóa đơn xuất ngày nào và ghi VAT bao nhiêu, vì đặt cọc trong tháng 12 mà nhận xe, xuất hóa đơn sang tháng 1 thì phải theo mức 10%. Sau đó tính đủ các khoản bằng [công cụ giá lăn bánh](/gia-lan-banh).
+Dù vậy, **đừng vội xuống tiền chỉ vì sợ thuế**. Giá đại lý cuối năm chênh với giá niêm yết nhiều khi còn lớn hơn phần thuế, như trường hợp trong bài [SH Mode 2027 giá bao nhiêu](/blog/sh-mode-2027-gia-bao-nhieu). Hãy hỏi cửa hàng một câu: hóa đơn xuất ngày nào và ghi VAT bao nhiêu, vì đặt cọc trong tháng 12 mà nhận xe, xuất hóa đơn sang tháng 1 thì phải theo mức 10%. Sau đó tính đủ các khoản bằng [công cụ giá lăn bánh](/gia-lan-banh).
 
 ## Giá xăng từ 1/1/2027 có tăng không?
 

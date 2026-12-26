@@ -86,10 +86,17 @@ Site mới (Google bắt đầu hiển thị từ 8/12), nên tháng này lo **n
 - [x] 23/12: link ngữ cảnh tới 6 bài còn 0 link vào (gửi xe tàu hỏa, bán chạy 2026, Vespa điện, khối lượng xe, côn tay, lãi suất trả góp; ghi `seo/thu-nghiem.md`). Mọi bài blog nay đều có ít nhất 1 link vào từ thân bài khác; bài mới đăng thì kiểm lại mỗi ngày.
 - [x] 24/12: link ngữ cảnh tới 3 bài còn 0 link vào (dây curoa, thuê pin VinFast, cửa chui; ghi `seo/thu-nghiem.md`); kiểm bài không còn bắt nhầm số hiệu biển báo.
 - [x] 25/12: cập nhật VAT xe máy về 10% từ 1/1/2027 ở `quy-dinh-giao-thong-moi-tu-1-1-2027` và `honda-icon-e-gia-bao-nhieu` (Bộ Tài chính trả lời không kéo dài mức 8%); link ngữ cảnh tới 3 bài còn 0 link vào (ghi `seo/thu-nghiem.md`).
+- [x] 26/12: sửa giá Kia Morning và bảng lăn bánh ở `gia-xe-o-to-nao-re-nhat`; nối bài này với khu ô tô mới; link ngữ cảnh tới 3 bài còn 0 link vào (ghi `seo/thu-nghiem.md`).
 - [ ] Từ 28/12 đến 2/1: khi Chính phủ chốt thuế xăng từ 1/1/2027 thì sửa mục "Giá xăng từ 1/1/2027" của `quy-dinh-giao-thong-moi-tu-1-1-2027`; sau 1/1 đổi giá ICON e sang cột VAT 10%.
 - [ ] Off-page (làm trong báo cáo tuần thứ Hai 28/12): tìm 1–3 câu hỏi diễn đàn/báo về tiền xăng, trả góp mà công cụ trả lời trực tiếp; soạn sẵn cho chủ web
 
 ## Nhật ký điều hành (mới nhất ở trên)
+
+### 2026-12-26 (thứ Bảy, ngày thường)
+- Sức khỏe: `main` b96d466, `npm test` 0 lỗi, sitemap 1.044 URL. /seo-ky-thuat NHANH: P0 0 · P1 0 · P2 81 (ảnh xoay ô tô).
+- /dang-bai: 25/12 trưa `lop-xe-may-bao-lau-thay`, 25/12 chiều `gia-xe-o-to-nao-re-nhat`, 26/12 sáng `sh-mode-2027-gia-bao-nhieu`. Đọc lại: bảng đổi km của bài lốp tính lại khớp. Bài ô tô ghi giá Kia Morning cũ của đại lý (349 triệu, hãng đang bán 325 triệu) và gộp Hà Nội với TP.HCM dù trước bạ khác nhau (12% và 10%) → đã sửa.
+- GSC (Windsor): 14–20/12 **19 nhấp / 2.640 hiển thị**; 07–13/12 10 / 1.226 (không đổi so với 25/12). 21–24/12: 19, 3, 0, 2 hiển thị, vẫn chưa kết luận. 9 bài hôm qua Google chưa biết nay đã vào chỉ mục.
+- /dang-bai: 26/12 giữ kế hoạch trong `seo-log.md` (trưa đăng ký xe máy online, chiều xe hao xăng nhất). 27/12: sáng, thời sự, mua-ban-gia-xe "SH 350i 2027 giá bao nhiêu" (xe đã có trong `data/xe.json`, bán từ 9/1/2027); trưa #7 camera phạt nguội (góc camera ghi lỗi gì, không lặp `phat-nguoi-xe-may`); chiều #13 bugi xe máy bao lâu thay. Viết về ô tô thì lấy giá ở trang hãng trước, đối chiếu `data/o-to.json`, và link tới trang /o-to/<mã>.
 
 ### 2026-12-25 (thứ Sáu, ngày thường)
 - Sức khỏe: `main` 162643c, `npm test` 308/308, build 767 URL + 404. /seo-ky-thuat NHANH: P0 0 · P1 0 · P2 0.
