@@ -4,7 +4,7 @@ import { site } from '../config.js';
 import { ron95, dau, fuelNote } from '../models/xang.model.js';
 import * as xe from '../models/xe.model.js';
 import { rollOn, plateTier } from '../models/lanbanh.model.js';
-import { bikeGroups, BIKE_BUDGETS, YEARS, DAYS } from '../models/timxe.model.js';
+import { bikeGroups, BIKE_STOPS, YEARS, DAYS } from '../models/timxe.model.js';
 import { bikes } from '../models/timxe.data.js';
 import { check, describe } from '../models/khithai.model.js';
 import { vnToday } from '../models/moc.model.js';
@@ -105,7 +105,7 @@ export function giaLanBanhXe(slug) {
 }
 
 // ---------- Tìm xe ----------
-export const TX_DEFAULT = { budget: '25-40', uu: 'tong', type: 'tay-ga', km: '30', area: 'kv1', fuel: '', bang: '', dang: [], antoan: [], hang: [] };
+export const TX_DEFAULT = { tu: '25', den: '40', uu: 'tong', type: 'tay-ga', km: '30', area: 'kv1', fuel: '', bang: '', dang: [], antoan: [], hang: [] };
 // Giá xăng, dầu, điện để tính tiền đi lại (chung với trang tìm ô tô)
 export const energy = () => ({ prices: { xang: xang.price, dau: dau()?.price ?? null }, power: { tiers: power.tiers, vat: power.vat, home: power.defaultKwh } });
 
@@ -122,7 +122,7 @@ export function timXe() {
         crumbs: [{ name: 'Tìm xe', path: '/tim-xe' }],
       }),
       groups: bikeGroups({ types: xe.TYPES, areas: AREAS, brandNames: [...new Set(cars.map((c) => c.brand))] }),
-      def: TX_DEFAULT, cars, ctx: { kind: 'xe-may', budgets: BIKE_BUDGETS, fees, ...energy() },
+      def: TX_DEFAULT, stops: BIKE_STOPS, cars, ctx: { kind: 'xe-may', fees, ...energy() },
       petrolCount: n, electricCount: cars.length - n, years: YEARS, days: DAYS, homeKwh: power.defaultKwh,
       fuelPrice: formatVND(xang.price), fuelNote: fuelNote(), feeRules: feeRules(),
     },

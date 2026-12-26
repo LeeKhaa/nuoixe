@@ -1,21 +1,23 @@
 // Bộ lọc tìm xe theo nhu cầu, chung cho /tim-xe (xe máy) và /tim-o-to (ô tô). Công thức ở app/models/timxe.model.js.
-// Lựa chọn khác mặc định được giữ trong địa chỉ (?budget=…&hang=Honda,Yamaha) để gửi link cho người khác.
+// Lựa chọn khác mặc định được giữ trong địa chỉ (?tu=30&den=45&hang=Honda,Yamaha) để gửi link cho người khác.
 import { useEffect, useState, type ReactNode } from 'react';
-import { find, YEARS } from '../../../../app/models/timxe.model.js';
+import { BudgetRange } from './BudgetRange';
+import { find, oldBudget, YEARS } from '../../../../app/models/timxe.model.js';
 import { formatVND, formatSo, formatTr, formatGia } from '../../../../app/models/so.js';
 
 type Group = { id: string; legend: string; multi?: boolean; more?: boolean; options: { value: string; label: string }[] };
 type State = Record<string, string | string[]>;
 type Car = { slug: string; name: string; href: string; version: string; fuel: string | null; use: number | null; udc?: boolean; electric?: boolean; rollon: number; fuelMonth: number | null; total: number | null; power: number | null; why: string[]; lack: string[] };
-export type FinderData = { groups: Group[]; def: State; cars: unknown[]; ctx: { kind: 'xe-may' | 'o-to' } & Record<string, unknown> };
+export type FinderData = { groups: Group[]; def: State; stops: string[]; cars: unknown[]; ctx: { kind: 'xe-may' | 'o-to' } & Record<string, unknown> };
 
+const PRICE = ['tu', 'den'];
 const TOP = 5, STEP = 10;
 const FUEL: Record<string, string> = { dien: 'Điện', hybrid: 'Hybrid', dau: 'Dầu' };
 const SORT: Record<string, string> = { tong: `xếp theo tổng chi phí ${YEARS} năm`, xang: 'xếp theo tiền xăng, điện mỗi tháng', may: 'xếp theo công suất máy' };
 const sameVal = (a: unknown, b: unknown) => String(a) === String(b);
 
 export function Finder({ data, children }: { data: FinderData; children: ReactNode }) {
-  const { groups, def, cars, ctx } = data;
+  const { groups, def, stops, cars, ctx } = data;
   const car = ctx.kind === 'o-to';
   const [st, setSt] = useState<State>(def);
   const [touched, setTouched] = useState(false);
@@ -23,7 +25,8 @@ export function Finder({ data, children }: { data: FinderData; children: ReactNo
   const [more, setMore] = useState(false);
 
   useEffect(() => {
-    const p = new URLSearchParams(location.search), n: State = { ...def };
+    const p = new URLSearchParams(location.search), n: State = { ...def, ...oldBudget(p.get('budget')) };
+    for (const k of PRICE) if (/^(\d+(\.\d+)?)?$/.test(p.get(k) ?? 'x')) n[k] = p.get(k)!;
     for (const g of groups) {
       const v = p.get(g.id), ok = (x: string) => g.options.some((o) => o.value === x);
       if (v === null) continue;
@@ -35,9 +38,13 @@ export function Finder({ data, children }: { data: FinderData; children: ReactNo
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => {
     if (!touched) return;
-    const q = new URLSearchParams();
-    for (const g of groups) if (!sameVal(st[g.id], def[g.id])) q.set(g.id, String(st[g.id]));
-    history.replaceState(null, '', q.size ? `?${q}` : location.pathname);
+    // Chờ kéo xong mới ghi: Safari chặn khi đổi địa chỉ quá nhiều lần liền nhau
+    const t = setTimeout(() => {
+      const q = new URLSearchParams();
+      for (const k of [...PRICE, ...groups.map((g) => g.id)]) if (!sameVal(st[k], def[k])) q.set(k, String(st[k]));
+      history.replaceState(null, '', q.size ? `?${q}` : location.pathname);
+    }, 300);
+    return () => clearTimeout(t);
   }, [st, touched]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const set = (n: State) => { setTouched(true); setTop(TOP); setSt({ ...st, ...n }); };
@@ -69,6 +76,7 @@ export function Finder({ data, children }: { data: FinderData; children: ReactNo
   return (
     <div className="tk-grid">
       <form id="tim-xe" className="tk-form tx-form" noValidate onSubmit={(e) => e.preventDefault()}>
+        <BudgetRange from={st.tu as string} to={st.den as string} stops={stops} onChange={(tu, den) => set({ tu, den })} />
         {groups.filter((g) => !g.more).map(field)}
         <details className="tx-more" open={more} onToggle={(e) => setMore(e.currentTarget.open)}>
           <summary>Thêm nhu cầu{picked > 0 && <span className="badge badge--neutral">đang chọn {picked}</span>}</summary>

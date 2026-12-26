@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { rollOn, plateTier } from '../app/models/lanbanh.model.js';
-import { find, BIKE_BUDGETS, bikeGroups, carGroups } from '../app/models/timxe.model.js';
+import { find, bikeGroups, carGroups, BIKE_STOPS, CAR_STOPS, nearestStop, oldBudget } from '../app/models/timxe.model.js';
 import { bikes, cars as finderCars } from '../app/models/timxe.data.js';
 import * as oto from '../app/models/oto.model.js';
 import otoFees from '../data/phi-lan-banh-o-to.json' with { type: 'json' };
@@ -19,24 +19,24 @@ test('giá lăn bánh: bậc biển số Hà Nội, TP.HCM theo giá xe; tỉnh 
 });
 
 const TX = { prices: { xang: 20000, dau: 22000 }, power: { tiers: dien.tiers, vat: dien.vat, home: 250 } };
-const bikeCtx = { kind: 'xe-may', budgets: BIKE_BUDGETS, fees, ...TX };
-const carCtx = { kind: 'o-to', budgets: oto.BANDS, fees: otoFees, ...TX };
-const bikeSt = { budget: '25-40', uu: 'tong', km: '30', type: 'tay-ga', area: 'kv1', fuel: '', bang: '', dang: [], antoan: [], hang: [] };
-const carSt = { budget: '500-800', uu: 'tong', km: '30', type: '', cho: '', area: 'ha-noi', fuel: '', antoan: [], hang: [] };
+const bikeCtx = { kind: 'xe-may', fees, ...TX };
+const carCtx = { kind: 'o-to', fees: otoFees, ...TX };
+const bikeSt = { tu: '25', den: '40', uu: 'tong', km: '30', type: 'tay-ga', area: 'kv1', fuel: '', bang: '', dang: [], antoan: [], hang: [] };
+const carSt = { tu: '500', den: '800', uu: 'tong', km: '30', type: '', cho: '', area: 'ha-noi', fuel: '', antoan: [], hang: [] };
 
 test('tìm xe máy: đúng ngân sách và loại, xếp theo tổng 3 năm; xe thiếu số liệu để riêng', () => {
   const { list, missing } = find(bikes(), bikeSt, bikeCtx);
   assert.ok(list.length > 0);
-  for (const c of [...list, ...missing]) { assert.equal(c.type, 'tay-ga'); assert.ok(c.price >= 25e6 && c.price < 40e6); }
+  for (const c of [...list, ...missing]) { assert.equal(c.type, 'tay-ga'); assert.ok(c.price >= 25e6 && c.price <= 40e6); }
   for (let i = 1; i < list.length; i++) assert.ok(list[i].total >= list[i - 1].total);
   const c = list.find((x) => x.fuel === 'xang');
   assert.equal(Math.round(c.total), Math.round(rollOn(c.price, 'kv1', fees).total + 30 * 26 * c.use / 100 * 20000 * 36));
   assert.ok(missing.every((x) => x.lack.length > 0));
-  assert.equal(find(bikes(), { ...bikeSt, budget: 'tren-100', type: 'xe-so' }, bikeCtx).list.length, 0);
+  assert.equal(find(bikes(), { ...bikeSt, tu: '100', den: '', type: 'xe-so' }, bikeCtx).list.length, 0);
 });
 
 test('tìm xe máy: bằng lái, vóc dáng, ABS, hãng lọc đúng số của xe', () => {
-  const all = (st) => BIKE_BUDGETS.flatMap((b) => find(bikes(), { ...bikeSt, type: '', ...st, budget: b.value }, bikeCtx).list);
+  const all = (st) => find(bikes(), { ...bikeSt, type: '', tu: '', den: '', ...st }, bikeCtx).list;
   const a1 = all({ bang: 'a1', fuel: 'xang' });
   assert.ok(a1.length && a1.every((c) => c.cc <= 125) && !a1.some((c) => c.slug === 'air-blade-160'));
   const old = all({ bang: 'a1-cu', fuel: 'xang' });
@@ -51,7 +51,7 @@ test('tìm xe máy: bằng lái, vóc dáng, ABS, hãng lọc đúng số của 
 
 test('tìm ô tô: số người, nhiên liệu, an toàn xét theo từng phiên bản; ưu tiên đổi cách xếp', () => {
   const run = (st) => find(finderCars(), { ...carSt, ...st }, carCtx);
-  const seven = run({ cho: 'c7', budget: '800-1200' }).list;
+  const seven = run({ cho: 'c7', tu: '800', den: '1200' }).list;
   assert.ok(seven.length && seven.every((c) => /[78] chỗ/.test(c.why[0])));
   const ev = run({ fuel: 'dien' }).list;
   assert.ok(ev.length && ev.every((c) => c.fuel === 'dien'));
@@ -65,10 +65,25 @@ test('tìm ô tô: số người, nhiên liệu, an toàn xét theo từng phiê
   assert.ok(!finderCars().some((c) => ['ford-transit', 'suzuki-super-carry-pro'].includes(c.slug)));
 });
 
+test('tìm xe: ngân sách theo khoảng tự chọn, nấc kéo tăng dần, link cũ vẫn đúng', () => {
+  const { list, missing } = find(finderCars(), { ...carSt, tu: '620', den: '655' }, carCtx);
+  assert.ok(list.length && [...list, ...missing].every((c) => c.price >= 620e6 && c.price <= 655e6));
+  for (const stops of [BIKE_STOPS, CAR_STOPS]) {
+    assert.equal(stops[0] + stops.at(-1), '');
+    const n = stops.slice(1, -1).map(Number);
+    assert.ok(n.every((x, i) => !i || x > n[i - 1]));
+  }
+  assert.equal(CAR_STOPS[nearestStop(CAR_STOPS, '654')], '650');
+  assert.deepEqual(oldBudget('25-40'), { tu: '25', den: '40' });
+  assert.deepEqual(oldBudget('duoi-500'), { tu: '', den: '500' });
+  assert.deepEqual(oldBudget('tren-100'), { tu: '100', den: '' });
+  assert.equal(oldBudget('linh-tinh'), null);
+});
+
 test('tìm xe: mọi lựa chọn trong câu hỏi đều chạy, mỗi câu có mặc định hợp lệ', () => {
   const opt = { areas: [{ value: 'kv1', label: '' }], brandNames: ['Honda'] };
   const sets = [[bikeGroups({ types: { 'tay-ga': 'Tay ga' }, ...opt }), bikeSt, bikes(), bikeCtx],
-    [carGroups({ budgets: oto.BANDS, types: oto.KIEU, areas: [{ value: 'tp-hcm', label: '' }], brandNames: ['Toyota'] }), carSt, finderCars(), carCtx]];
+    [carGroups({ types: oto.KIEU, areas: [{ value: 'tp-hcm', label: '' }], brandNames: ['Toyota'] }), carSt, finderCars(), carCtx]];
   for (const [groups, st, cars, ctx] of sets) for (const g of groups) {
     assert.ok(g.id in st, g.id);
     for (const o of g.options) assert.doesNotThrow(() => find(cars, { ...st, [g.id]: g.multi ? [o.value] : o.value }, ctx), `${g.id}=${o.value}`);

@@ -11,24 +11,27 @@ export const YEARS = 3;
 export const LOW_SEAT = 770; // mm
 export const LIGHT = 100; // kg
 
-export const BIKE_BUDGETS = [
-  { value: 'duoi-25', label: 'Dưới 25 tr', min: 0, max: 25e6 },
-  { value: '25-40', label: '25–40 tr', min: 25e6, max: 40e6 },
-  { value: '40-60', label: '40–60 tr', min: 40e6, max: 60e6 },
-  { value: '60-100', label: '60–100 tr', min: 60e6, max: 100e6 },
-  { value: 'tren-100', label: 'Trên 100 tr', min: 100e6, max: null },
-];
+// Nấc của thanh kéo ngân sách (triệu đồng, dạng chữ; '' = không chặn đầu đó)
+const steps = (...parts) => ['', ...parts.flatMap(([lo, hi, by]) => Array.from({ length: Math.floor((hi - lo) / by) + 1 }, (_, i) => String(lo + i * by))), ''];
+export const BIKE_STOPS = steps([12, 100, 1], [105, 160, 5]);
+export const CAR_STOPS = steps([200, 1000, 10], [1050, 2000, 50], [2250, 5000, 250], [6000, 15000, 1000]);
+export const nearestStop = (stops, v) => stops.reduce((best, s, i) => (s !== '' && Math.abs(s - v) < Math.abs(stops[best] - v) ? i : best), 1);
+// Link cũ ghi ngân sách theo nhóm: "25-40", "duoi-25", "tren-100" → { tu, den }
+export function oldBudget(v) {
+  const m = String(v || '').match(/^(?:(duoi|tren)|(\d+))-(\d+)$/);
+  return m && { tu: m[1] === 'tren' ? m[3] : m[2] || '', den: m[1] === 'tren' ? '' : m[3] };
+}
+
 const FUEL = { xang: 'Xăng', dau: 'Dầu', hybrid: 'Hybrid', dien: 'Điện' };
 const opts = (o) => Object.entries(o).map(([value, label]) => ({ value, label }));
 
 const PRIORITY = { id: 'uu', legend: 'Ưu tiên nhất', options: opts({ tong: `Rẻ nhất sau ${YEARS} năm`, xang: 'Ít tốn xăng, điện', may: 'Máy khỏe' }) };
 const KM = { id: 'km', legend: 'Mỗi ngày đi', options: KMS.map((k) => ({ value: String(k), label: `${k} km` })) };
-const budget = (list) => ({ id: 'budget', legend: 'Ngân sách mua xe', options: list.map(({ value, label }) => ({ value, label })) });
 const brands = (list) => ({ id: 'hang', legend: 'Hãng', multi: true, more: true, options: list.map((b) => ({ value: b, label: b })) });
 
-// Câu hỏi của từng loại xe. more: nằm trong "Thêm nhu cầu"; multi: chọn được nhiều (giá trị là mảng)
+// Câu hỏi của từng loại xe (ngoài ngân sách: components/tool/BudgetRange.tsx). more: nằm trong "Thêm nhu cầu"; multi: chọn được nhiều (giá trị là mảng)
 export const bikeGroups = ({ types, areas, brandNames }) => [
-  budget(BIKE_BUDGETS), PRIORITY,
+  PRIORITY,
   { id: 'type', legend: 'Loại xe', options: [{ value: '', label: 'Tất cả' }, ...opts(types)] },
   KM,
   { id: 'area', legend: 'Nơi đăng ký', options: areas },
@@ -38,8 +41,8 @@ export const bikeGroups = ({ types, areas, brandNames }) => [
   { id: 'antoan', legend: 'An toàn', multi: true, more: true, options: opts({ abs: 'Có phanh ABS' }) },
   brands(brandNames),
 ];
-export const carGroups = ({ budgets, types, areas, brandNames }) => [
-  budget(budgets), PRIORITY,
+export const carGroups = ({ types, areas, brandNames }) => [
+  PRIORITY,
   { id: 'cho', legend: 'Số người thường đi', options: opts({ '': 'Tất cả', c4: '1–4 người', c5: '5 người', c7: '6–7 người' }) },
   { id: 'type', legend: 'Kiểu dáng', options: [{ value: '', label: 'Tất cả' }, ...opts(types)] },
   KM,
@@ -96,15 +99,16 @@ const METRIC = {
 };
 
 // cars: [{ slug, name, brand, type, banTai?, cc?, seat?, kg?, fuels?, versions: [{ name, price, fuel, use, power, seats?, abs?, bags?, aeb?, bsm? }] }]
-// ctx: { kind: 'xe-may' | 'o-to', budgets, fees, prices: { xang, dau }, power: { tiers, vat, home } }
+// st: { tu, den (triệu đồng, '' = không chặn), uu, km, area… theo id câu hỏi }
+// ctx: { kind: 'xe-may' | 'o-to', fees, prices: { xang, dau }, power: { tiers, vat, home } }
 export function find(cars, st, ctx) {
-  const b = ctx.budgets.find((x) => x.value === st.budget) || ctx.budgets[0];
+  const min = st.tu ? st.tu * 1e6 : 0, max = st.den ? st.den * 1e6 : Infinity;
   const km = Number(st.km), rules = rulesOf(st), metric = METRIC[st.uu] || METRIC.tong;
   const list = [], missing = [];
   for (const c of cars) {
     const fit = [];
     for (const v of c.versions) {
-      if (v.price < b.min || (b.max != null && v.price >= b.max)) continue;
+      if (v.price < min || v.price > max) continue;
       const res = rules.map((r) => r.test(c, v));
       if (res.includes(false)) continue;
       const month = fuelMonth(v, km, ctx), rollon = rolling(ctx.kind, c, v, st.area, ctx.fees);

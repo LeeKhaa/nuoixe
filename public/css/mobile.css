@@ -398,3 +398,6 @@ form.mp-filter.tk-card {
 .site-footer { margin-top: 0; }
 .rp--pg { padding-bottom: var(--space-6); }
 .text-page, .pg, .cm, .xe-page, .sl-page, .hm-body { padding-bottom: var(--space-6); }
+
+/* Tìm xe: núm kéo ngân sách to hơn cho ngón tay */
+.bg-range { --th: 30px; }
