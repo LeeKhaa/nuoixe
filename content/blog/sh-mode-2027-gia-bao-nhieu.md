@@ -1,8 +1,8 @@
 ---
 title: "SH Mode 2027 giá bao nhiêu? Hỏi câu này trước khi cọc"
 description: "SH Mode 2027 giá bao nhiêu, ra biển số hết bao nhiêu, đại lý đang bán chênh thế nào? Xem bảng giá trước và sau 1/1/2027 rồi hãy quyết định đặt cọc."
-date: 2026-12-26T08:30
-draft: true
+date: 2026-12-26T08:31
+reviewed: 2026-12-26
 keyword: "SH Mode 2027 giá bao nhiêu"
 category: chon-xe
 tool: /gia-lan-banh
