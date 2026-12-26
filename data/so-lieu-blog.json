@@ -5131,6 +5131,370 @@
           "quote": "giá từ 153,89 triệu đồng"
         }
       ]
+    },
+    {
+      "key": "shmode-tc-8",
+      "value": 59684727,
+      "unit": "đ",
+      "note": "Giá đề xuất SH Mode 2027 bản Tiêu chuẩn, VAT 8%",
+      "checked": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://www.honda.com.vn/xe-may/khuyen-mai/honda-viet-nam-gioi-thieu-sh-mode-2027-hoan-toan-moi-voi-thiet-ke-thoi-thuong-va-dong-co-dat-tieu-chuan-khi-thai-euro-4-xung-dang-la-bieu-tuong-chuan-sang-moi",
+          "quote": "Tiêu chuẩn | 59.684.727 | 60.790.000"
+        }
+      ]
+    },
+    {
+      "key": "shmode-tc-10",
+      "value": 60790000,
+      "unit": "đ",
+      "note": "Giá đề xuất SH Mode 2027 bản Tiêu chuẩn, VAT 10%",
+      "checked": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://www.honda.com.vn/xe-may/khuyen-mai/honda-viet-nam-gioi-thieu-sh-mode-2027-hoan-toan-moi-voi-thiet-ke-thoi-thuong-va-dong-co-dat-tieu-chuan-khi-thai-euro-4-xung-dang-la-bieu-tuong-chuan-sang-moi",
+          "quote": "Tiêu chuẩn | 59.684.727 | 60.790.000"
+        }
+      ]
+    },
+    {
+      "key": "shmode-dl10-tc",
+      "value": 66200000,
+      "unit": "đ",
+      "note": "Giá đại lý SH Mode 2027 bản Tiêu chuẩn, 15/10/2026 (CafeF)",
+      "checked": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://cafef.vn/bang-gia-xe-may-honda-sh-mode-2027-moi-nhat-thang-10-2026-188261015070756361.chn",
+          "quote": "Tiêu chuẩn | 59.684.727 | 66.200.000"
+        }
+      ]
+    },
+    {
+      "key": "shmode-dl11-tc",
+      "value": 62000000,
+      "unit": "đ",
+      "note": "Giá đại lý SH Mode 2027 bản Tiêu chuẩn, 20/11/2026",
+      "checked": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://doanhnghiepkinhtexanh.vn/bang-gia-xe-honda-sh-mode-thang-112026-dai-ly-ban-tu-62-trieu-dong-a56224.html",
+          "quote": "59.684.727 | 60.790.000 | 62.000.000"
+        }
+      ]
+    },
+    {
+      "key": "shmode-lb1-tc",
+      "value": 63744000,
+      "unit": "đ",
+      "note": "Lăn bánh ước tính SH Mode 2027 bản Tiêu chuẩn ở Hà Nội, TP.HCM (16/12/2026)",
+      "checked": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://doanhnghiepkinhtexanh.vn/bang-gia-xe-honda-sh-mode-thang-122026-niem-yet-tu-597-trieu-dong-a57563.html",
+          "quote": "59.684.727 | 63.744.000 | 61.049.000"
+        }
+      ]
+    },
+    {
+      "key": "shmode-lb2-tc",
+      "value": 61049000,
+      "unit": "đ",
+      "note": "Lăn bánh ước tính SH Mode 2027 bản Tiêu chuẩn ở khu vực II (16/12/2026)",
+      "checked": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://doanhnghiepkinhtexanh.vn/bang-gia-xe-honda-sh-mode-thang-122026-niem-yet-tu-597-trieu-dong-a57563.html",
+          "quote": "59.684.727 | 63.744.000 | 61.049.000"
+        }
+      ]
+    },
+    {
+      "key": "shmode-cc-8",
+      "value": 64692000,
+      "unit": "đ",
+      "note": "Giá đề xuất SH Mode 2027 bản Cao cấp, VAT 8%",
+      "checked": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://www.honda.com.vn/xe-may/khuyen-mai/honda-viet-nam-gioi-thieu-sh-mode-2027-hoan-toan-moi-voi-thiet-ke-thoi-thuong-va-dong-co-dat-tieu-chuan-khi-thai-euro-4-xung-dang-la-bieu-tuong-chuan-sang-moi",
+          "quote": "Cao cấp | 64.692.000 | 65.890.000"
+        }
+      ]
+    },
+    {
+      "key": "shmode-cc-10",
+      "value": 65890000,
+      "unit": "đ",
+      "note": "Giá đề xuất SH Mode 2027 bản Cao cấp, VAT 10%",
+      "checked": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://www.honda.com.vn/xe-may/khuyen-mai/honda-viet-nam-gioi-thieu-sh-mode-2027-hoan-toan-moi-voi-thiet-ke-thoi-thuong-va-dong-co-dat-tieu-chuan-khi-thai-euro-4-xung-dang-la-bieu-tuong-chuan-sang-moi",
+          "quote": "Cao cấp | 64.692.000 | 65.890.000"
+        }
+      ]
+    },
+    {
+      "key": "shmode-dl10-cc",
+      "value": 69200000,
+      "unit": "đ",
+      "note": "Giá đại lý SH Mode 2027 bản Cao cấp, 15/10/2026 (CafeF)",
+      "checked": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://cafef.vn/bang-gia-xe-may-honda-sh-mode-2027-moi-nhat-thang-10-2026-188261015070756361.chn",
+          "quote": "Cao cấp | 64.692.000 | 69.200.000"
+        }
+      ]
+    },
+    {
+      "key": "shmode-dl11-cc",
+      "value": 65000000,
+      "unit": "đ",
+      "note": "Giá đại lý SH Mode 2027 bản Cao cấp, 20/11/2026",
+      "checked": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://doanhnghiepkinhtexanh.vn/bang-gia-xe-honda-sh-mode-thang-112026-dai-ly-ban-tu-62-trieu-dong-a56224.html",
+          "quote": "64.692.000 | 65.890.000 | 65.000.000"
+        }
+      ]
+    },
+    {
+      "key": "shmode-lb1-cc",
+      "value": 68852000,
+      "unit": "đ",
+      "note": "Lăn bánh ước tính SH Mode 2027 bản Cao cấp ở Hà Nội, TP.HCM (16/12/2026)",
+      "checked": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://doanhnghiepkinhtexanh.vn/bang-gia-xe-honda-sh-mode-thang-122026-niem-yet-tu-597-trieu-dong-a57563.html",
+          "quote": "64.692.000 | 68.852.000 | 66.157.000"
+        }
+      ]
+    },
+    {
+      "key": "shmode-lb2-cc",
+      "value": 66157000,
+      "unit": "đ",
+      "note": "Lăn bánh ước tính SH Mode 2027 bản Cao cấp ở khu vực II (16/12/2026)",
+      "checked": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://doanhnghiepkinhtexanh.vn/bang-gia-xe-honda-sh-mode-thang-122026-niem-yet-tu-597-trieu-dong-a57563.html",
+          "quote": "64.692.000 | 68.852.000 | 66.157.000"
+        }
+      ]
+    },
+    {
+      "key": "shmode-db-8",
+      "value": 65870182,
+      "unit": "đ",
+      "note": "Giá đề xuất SH Mode 2027 bản Đặc biệt, VAT 8%",
+      "checked": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://www.honda.com.vn/xe-may/khuyen-mai/honda-viet-nam-gioi-thieu-sh-mode-2027-hoan-toan-moi-voi-thiet-ke-thoi-thuong-va-dong-co-dat-tieu-chuan-khi-thai-euro-4-xung-dang-la-bieu-tuong-chuan-sang-moi",
+          "quote": "Đặc biệt | 65.870.182 | 67.090.000"
+        }
+      ]
+    },
+    {
+      "key": "shmode-db-10",
+      "value": 67090000,
+      "unit": "đ",
+      "note": "Giá đề xuất SH Mode 2027 bản Đặc biệt, VAT 10%",
+      "checked": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://www.honda.com.vn/xe-may/khuyen-mai/honda-viet-nam-gioi-thieu-sh-mode-2027-hoan-toan-moi-voi-thiet-ke-thoi-thuong-va-dong-co-dat-tieu-chuan-khi-thai-euro-4-xung-dang-la-bieu-tuong-chuan-sang-moi",
+          "quote": "Đặc biệt | 65.870.182 | 67.090.000"
+        }
+      ]
+    },
+    {
+      "key": "shmode-dl10-db",
+      "value": 71800000,
+      "unit": "đ",
+      "note": "Giá đại lý SH Mode 2027 bản Đặc biệt, 15/10/2026 (CafeF)",
+      "checked": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://cafef.vn/bang-gia-xe-may-honda-sh-mode-2027-moi-nhat-thang-10-2026-188261015070756361.chn",
+          "quote": "Đặc biệt | 65.870.182 | 71.800.000"
+        }
+      ]
+    },
+    {
+      "key": "shmode-dl11-db",
+      "value": 67500000,
+      "unit": "đ",
+      "note": "Giá đại lý SH Mode 2027 bản Đặc biệt, 20/11/2026",
+      "checked": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://doanhnghiepkinhtexanh.vn/bang-gia-xe-honda-sh-mode-thang-112026-dai-ly-ban-tu-62-trieu-dong-a56224.html",
+          "quote": "65.870.182 | 67.090.000 | 67.500.000"
+        }
+      ]
+    },
+    {
+      "key": "shmode-lb1-db",
+      "value": 70054000,
+      "unit": "đ",
+      "note": "Lăn bánh ước tính SH Mode 2027 bản Đặc biệt ở Hà Nội, TP.HCM (16/12/2026)",
+      "checked": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://doanhnghiepkinhtexanh.vn/bang-gia-xe-honda-sh-mode-thang-122026-niem-yet-tu-597-trieu-dong-a57563.html",
+          "quote": "65.870.182 | 70.054.000 | 67.359.000"
+        }
+      ]
+    },
+    {
+      "key": "shmode-lb2-db",
+      "value": 67359000,
+      "unit": "đ",
+      "note": "Lăn bánh ước tính SH Mode 2027 bản Đặc biệt ở khu vực II (16/12/2026)",
+      "checked": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://doanhnghiepkinhtexanh.vn/bang-gia-xe-honda-sh-mode-thang-122026-niem-yet-tu-597-trieu-dong-a57563.html",
+          "quote": "65.870.182 | 70.054.000 | 67.359.000"
+        }
+      ]
+    },
+    {
+      "key": "shmode-tt-8",
+      "value": 66361091,
+      "unit": "đ",
+      "note": "Giá đề xuất SH Mode 2027 bản Thể thao, VAT 8%",
+      "checked": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://www.honda.com.vn/xe-may/khuyen-mai/honda-viet-nam-gioi-thieu-sh-mode-2027-hoan-toan-moi-voi-thiet-ke-thoi-thuong-va-dong-co-dat-tieu-chuan-khi-thai-euro-4-xung-dang-la-bieu-tuong-chuan-sang-moi",
+          "quote": "Thể thao | 66.361.091 | 67.590.000"
+        }
+      ]
+    },
+    {
+      "key": "shmode-tt-10",
+      "value": 67590000,
+      "unit": "đ",
+      "note": "Giá đề xuất SH Mode 2027 bản Thể thao, VAT 10%",
+      "checked": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://www.honda.com.vn/xe-may/khuyen-mai/honda-viet-nam-gioi-thieu-sh-mode-2027-hoan-toan-moi-voi-thiet-ke-thoi-thuong-va-dong-co-dat-tieu-chuan-khi-thai-euro-4-xung-dang-la-bieu-tuong-chuan-sang-moi",
+          "quote": "Thể thao | 66.361.091 | 67.590.000"
+        }
+      ]
+    },
+    {
+      "key": "shmode-dl10-tt",
+      "value": 73400000,
+      "unit": "đ",
+      "note": "Giá đại lý SH Mode 2027 bản Thể thao, 15/10/2026 (CafeF)",
+      "checked": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://cafef.vn/bang-gia-xe-may-honda-sh-mode-2027-moi-nhat-thang-10-2026-188261015070756361.chn",
+          "quote": "Thể thao | 66.361.091 | 73.400.000"
+        }
+      ]
+    },
+    {
+      "key": "shmode-dl11-tt",
+      "value": 69000000,
+      "unit": "đ",
+      "note": "Giá đại lý SH Mode 2027 bản Thể thao, 20/11/2026",
+      "checked": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://doanhnghiepkinhtexanh.vn/bang-gia-xe-honda-sh-mode-thang-112026-dai-ly-ban-tu-62-trieu-dong-a56224.html",
+          "quote": "66.361.091 | 67.590.000 | 69.000.000"
+        }
+      ]
+    },
+    {
+      "key": "shmode-lb1-tt",
+      "value": 70554000,
+      "unit": "đ",
+      "note": "Lăn bánh ước tính SH Mode 2027 bản Thể thao ở Hà Nội, TP.HCM (16/12/2026)",
+      "checked": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://doanhnghiepkinhtexanh.vn/bang-gia-xe-honda-sh-mode-thang-122026-niem-yet-tu-597-trieu-dong-a57563.html",
+          "quote": "66.361.091 | 70.554.000 | 67.859.000"
+        }
+      ]
+    },
+    {
+      "key": "shmode-lb2-tt",
+      "value": 67859000,
+      "unit": "đ",
+      "note": "Lăn bánh ước tính SH Mode 2027 bản Thể thao ở khu vực II (16/12/2026)",
+      "checked": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://doanhnghiepkinhtexanh.vn/bang-gia-xe-honda-sh-mode-thang-122026-niem-yet-tu-597-trieu-dong-a57563.html",
+          "quote": "66.361.091 | 70.554.000 | 67.859.000"
+        }
+      ]
+    },
+    {
+      "key": "shmode-chenh-tu",
+      "value": 1300000,
+      "unit": "đ",
+      "note": "Mức đại lý bán cao hơn giá đề xuất SH Mode, thấp nhất (16/12/2026)",
+      "checked": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://doanhnghiepkinhtexanh.vn/bang-gia-xe-honda-sh-mode-thang-122026-niem-yet-tu-597-trieu-dong-a57563.html",
+          "quote": "cao hơn giá đề xuất khoảng 1.300.000-3.200.000 đồng"
+        }
+      ]
+    },
+    {
+      "key": "shmode-chenh-den",
+      "value": 3200000,
+      "unit": "đ",
+      "note": "Mức đại lý bán cao hơn giá đề xuất SH Mode, cao nhất (16/12/2026)",
+      "checked": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://doanhnghiepkinhtexanh.vn/bang-gia-xe-honda-sh-mode-thang-122026-niem-yet-tu-597-trieu-dong-a57563.html",
+          "quote": "cao hơn giá đề xuất khoảng 1.300.000-3.200.000 đồng"
+        }
+      ]
+    },
+    {
+      "key": "shmode-bao-giay",
+      "value": 65.8,
+      "unit": "triệu đồng",
+      "note": "Giá SH Mode 2027 bản Tiêu chuẩn đã gồm giấy tờ theo một khảo sát (20/11/2026)",
+      "checked": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://doanhnghiepkinhtexanh.vn/bang-gia-xe-honda-sh-mode-thang-112026-dai-ly-ban-tu-62-trieu-dong-a56224.html",
+          "quote": "ghi nhận giá đại lý cao hơn, ở mức 65,8 triệu đồng cho bản Tiêu chuẩn"
+        }
+      ]
+    },
+    {
+      "key": "shmode-cop",
+      "value": 18.5,
+      "unit": "lít",
+      "note": "Dung tích cốp SH Mode 2027",
+      "checked": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://www.honda.com.vn/xe-may/khuyen-mai/honda-viet-nam-gioi-thieu-sh-mode-2027-hoan-toan-moi-voi-thiet-ke-thoi-thuong-va-dong-co-dat-tieu-chuan-khi-thai-euro-4-xung-dang-la-bieu-tuong-chuan-sang-moi",
+          "quote": "Hộc đựng đồ dưới cốp rộng rãi với dung tích 18,5 lít"
+        }
+      ]
     }
   ]
 }
