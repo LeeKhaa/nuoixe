@@ -20,6 +20,13 @@ Công cụ rà: `npm run build && node scripts/kiem-seo.js` (thêm `--chi-tiet` 
 
 ## Nhật ký
 
+### 2026-12-26 — NHANH (SEO Executive, thứ Bảy)
+- **Build/test**: `main` b96d466, `npm test` 356 test, 0 lỗi (1 bỏ qua), 1.314 file HTML, sitemap 1.044 URL (hôm qua 767, thêm khu ô tô), 7 redirect, sâu nhất 3 click. Check GitHub của `main` đều xanh.
+- **Trang đổi 24 giờ**: khu ô tô (/o-to, hãng, nhóm nhu cầu, từng mẫu, so sánh, 5 công cụ), tìm xe, giá dầu, SH350i, 3 bài mới. Rà toàn site: P0 0 · P1 0 · P2 81 (ảnh ghép xoay 360° ô tô 200–400 KB; chỉ tải sau khi trang nạp xong, mỗi lần mở một ảnh, không ảnh hưởng ảnh chính). Chưa sửa: muốn nhẹ hơn thì chỉ tải khi người xem chạm vào ảnh, là đổi giao diện nên cần chủ web duyệt.
+- **Lập chỉ mục** (`inspect_url`): cả 9 bài hôm qua "unknown to Google" nay "Submitted and indexed", Google đọc 25/12. Chưa biết: /o-to, lop-xe-may-bao-lau-thay, gia-xe-o-to-nao-re-nhat. Sitemap Google tải 25/12, 0 lỗi.
+- **GSC** (Windsor): ngày đủ số mới nhất vẫn 20/12; 21–24/12 lần lượt 19, 3, 0, 2 hiển thị. Không có thư Search Console mới sau 17/12, chưa thấy Google công bố sự cố số liệu tháng 12.
+- **Đã sửa**: bài ô tô rẻ nhất ghi giá Kia Morning cũ (349 triệu), lệch với trang /o-to/kia-morning (325 triệu, giá hãng). Thêm ô `oto.morning.*`, `oto.i10.*` lấy thẳng từ `data/o-to.json` và công thức lăn bánh của web, có test, để bài và công cụ không lệch nhau nữa.
+
 ### 2026-12-25 — NHANH (SEO Executive, thứ Sáu)
 - **Build/test**: `main` 162643c, `npm test` 308/308, 1.037 file HTML, sitemap 767 URL, 6 redirect, sâu nhất 3 click. Check GitHub của `main` đều xanh.
 - **Trang đổi 24 giờ**: 3 bài mới (quy định 1/1/2027, mũ bảo hiểm, Honda ICON e), 32 xe máy điện Yadea, giao diện điện thoại giai đoạn 7, đổi tên trang /xe. Rà toàn site: P0 0 · P1 0 · P2 0.
