@@ -998,6 +998,81 @@
       }
     },
     {
+      "slug": "sh350i",
+      "brand": "Honda",
+      "name": "SH350i",
+      "type": "tay-ga",
+      "status": "dang-ban",
+      "years": null,
+      "cc": 330,
+      "fuel": {
+        "l100": 3.49,
+        "method": "cu"
+      },
+      "tank": 9.3,
+      "price": {
+        "min": 153890000,
+        "max": 155390000
+      },
+      "priceNote": "Giá đời 2027, Honda bán từ 09/01/2027.",
+      "sources": [
+        {
+          "name": "Honda Việt Nam – trang sản phẩm",
+          "url": "https://www.honda.com.vn/xe-may/san-pham/sh350i?category=2",
+          "accessed": "2026-12-26"
+        },
+        {
+          "name": "Honda Việt Nam – bảng giá xe máy",
+          "url": "https://www.honda.com.vn/xe-may/bang-gia",
+          "accessed": "2026-12-26"
+        },
+        {
+          "name": "Honda Việt Nam – giới thiệu SH350i 2027",
+          "url": "https://www.honda.com.vn/xe-may/tin-tuc/honda-viet-nam-gioi-thieu-sh350i-2027-phien-ban-moi",
+          "accessed": "2026-12-26"
+        }
+      ],
+      "verified": true,
+      "versions": [
+        {
+          "name": "Cao cấp",
+          "price": 153890000
+        },
+        {
+          "name": "Đặc biệt",
+          "price": 154890000
+        },
+        {
+          "name": "Thể thao",
+          "price": 155390000
+        }
+      ],
+      "specs": {
+        "power": {
+          "kw": 21.5,
+          "rpm": 7500
+        },
+        "torque": {
+          "nm": 31.8,
+          "rpm": 5250
+        },
+        "weight": {
+          "kg": 171,
+          "label": "Khối lượng bản thân"
+        },
+        "seatHeight": 805,
+        "brake": {
+          "text": "ABS 2 kênh (bánh trước và bánh sau)",
+          "abs": "co"
+        },
+        "source": "https://www.honda.com.vn/xe-may/san-pham/sh350i?category=2"
+      },
+      "official": {
+        "key": "sh350i",
+        "url": "https://www.honda.com.vn/xe-may/san-pham/sh350i?category=2"
+      }
+    },
+    {
       "slug": "super-cub-c125",
       "brand": "Honda",
       "name": "Super Cub C125",

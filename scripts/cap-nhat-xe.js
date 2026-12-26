@@ -321,10 +321,10 @@ export function merge(data, scraped, today) {
   const models = data.models.map((m) => ({ ...m }));
   for (const sc of scraped) {
     const s = sc.specs;
-    if (s.cc && s.cc > MAX_CC) continue; // phân khối lớn
     const vers = sc.versions.filter((v) => v.price);
     let m = models.find((x) => x.official?.key === sc.key && x.brand === sc.brand);
     const isNew = !m;
+    if (isNew && s.cc && s.cc > MAX_CC) continue; // phân khối lớn: không tự thêm, xe đã thêm tay (SH350i) vẫn cập nhật
     if (isNew && !s.cc && !s.l100) { // xe điện, hoặc nửa không có bảng thông số của trang gộp 2 xe
       if (sc.key.includes('#')) skipped.push(`${sc.brand} ${sc.name}: trang hãng chỉ có bảng thông số của bản kia`);
       continue;

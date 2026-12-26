@@ -23,7 +23,9 @@ test('tìm xe: lọc đúng ngân sách và loại, xếp theo tổng 3 năm tă
   for (let i = 1; i < list.length; i++) assert.ok(list[i].total >= list[i - 1].total);
   const c = list[0];
   assert.equal(Math.round(c.total), Math.round(rollOn(c.price, 'kv1', fees).total + 30 * 26 * c.l100 / 100 * 20000 * 36));
-  assert.equal(rank(txCars(), { budget: 'tren-100', km: 30, type: '', area: 'kv1' }, { fuelPrice: 20000, fees }).length, 0);
+  const over = rank(txCars(), { budget: 'tren-100', km: 30, type: '', area: 'kv1' }, { fuelPrice: 20000, fees });
+  assert.ok(over.length > 0 && over.every((x) => x.price >= 100e6));
+  assert.equal(rank(txCars(), { budget: 'tren-100', km: 30, type: 'xe-so', area: 'kv1' }, { fuelPrice: 20000, fees }).length, 0);
 });
 
 test('khí thải: ngày bắt đầu theo nơi, hạn 18 tháng, mức theo năm sản xuất (Quyết định 13/2026)', () => {
