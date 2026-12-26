@@ -44,7 +44,6 @@ function QuickFuel({ q }: { q: Quick }) {
             <div><small>Đổ xăng</small><b data-qk-r="litres">{formatSo(r.litres, 1)} lít</b></div>
             <div><small>Mỗi km</small><b data-qk-r="perKm">{formatVND((l100 / 100) * q.price)}</b></div>
           </dd>
-          <dd className="hm-quick__n">Chưa gồm gửi xe, thay nhớt, bảo hiểm. Đi {q.days} ngày mỗi tháng.</dd>
         </dl>
       </div>
     </section>

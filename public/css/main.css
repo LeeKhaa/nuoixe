@@ -30,7 +30,6 @@
 .hm-quick__m div { display: flex; flex-direction: column; gap: 2px; }
 .hm-quick__m small { font-size: 13px; color: var(--muted); }
 .hm-quick__m b { font-size: 15px; font-variant-numeric: tabular-nums; }
-.hm-quick__n { margin-top: var(--space-3) !important; font-size: 13px; color: var(--muted); }
 .hm-fuel__g { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); border-top: 1px solid var(--line); }
 .hm-fuel__i { padding-top: var(--space-3); }
 .hm-fuel__i + .hm-fuel__i { padding-left: var(--space-5); border-left: 1px solid var(--line); }
