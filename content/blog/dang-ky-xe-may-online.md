@@ -11,7 +11,7 @@ anh:
   - pexels: "40611561"
     alt: "Người đàn ông nằm trên xe máy xem điện thoại"
   - pexels: "33267442"
-    alt: "Dãy xe tay ga mới chưa gắn biển số chờ người mua"
+    alt: "Dãy xe tay ga mới bày bán, chờ người mua nhận xe"
   - pexels: "38550798"
     alt: "Người đàn ông ngồi quán cà phê bấm điện thoại"
   - pexels: "39948199"
@@ -50,7 +50,7 @@ Không nộp, hoặc bản chà không khớp với hồ sơ, bạn phải mang 
 
 Chuyện này từng xảy ra thật. Ngày 7/8/2024, ngay tuần đầu mở đăng ký qua VNeID, VnExpress ghi nhận nhiều hãng không đưa phiếu có bản chà số khung, số máy kèm dấu giáp lai khi bán xe. Bài báo viết theo thông tư cũ, nhưng yêu cầu nộp bản chà vẫn nằm trong thông tư hiện hành.
 
-![Dãy xe tay ga mới chưa gắn biển số chờ người mua](anh-2)
+![Dãy xe tay ga mới bày bán, chờ người mua nhận xe](anh-2)
 
 Vì vậy, trước khi trả nốt tiền, hãy hỏi cửa hàng bốn câu:
 
