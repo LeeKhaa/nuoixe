@@ -21,13 +21,17 @@
       "effective": "2026-12-10T15:00",
       "price": 18730,
       "priceRegion2": 19100,
-      "url": "https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-10-12-2026.html"
+      "url": "https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-10-12-2026.html",
+      "dau": 23800,
+      "dauRegion2": 24270
     },
     {
       "effective": "2026-12-03T15:00",
       "price": 18580,
       "priceRegion2": 18950,
-      "url": "https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-03-12-2026.html"
+      "url": "https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-03-12-2026.html",
+      "dau": 24780,
+      "dauRegion2": 25270
     },
     {
       "effective": "2026-11-26T15:00",
@@ -39,31 +43,41 @@
       "effective": "2026-11-19T15:00",
       "price": 19100,
       "priceRegion2": 19480,
-      "url": "https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-19-11-2026.html"
+      "url": "https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-19-11-2026.html",
+      "dau": 26340,
+      "dauRegion2": 26860
     },
     {
       "effective": "2026-11-12T15:00",
       "price": 19840,
       "priceRegion2": 20230,
-      "url": "https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-12-11-2026.html"
+      "url": "https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-12-11-2026.html",
+      "dau": 26820,
+      "dauRegion2": 27350
     },
     {
       "effective": "2026-11-05T15:00",
       "price": 21150,
       "priceRegion2": 21570,
-      "url": "https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-05-11-2026.html"
+      "url": "https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-05-11-2026.html",
+      "dau": 28690,
+      "dauRegion2": 29260
     },
     {
       "effective": "2026-11-03T22:00",
       "price": 23230,
       "priceRegion2": 23690,
-      "url": "https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-22-gio-00-phut-ngay-03-11-2026.html"
+      "url": "https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-22-gio-00-phut-ngay-03-11-2026.html",
+      "dau": 28870,
+      "dauRegion2": 29440
     },
     {
       "effective": "2026-11-01T00:00",
       "price": 24150,
       "priceRegion2": 24630,
-      "url": "https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-00-gio-00-phut-ngay-01-11-2026.html"
+      "url": "https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-00-gio-00-phut-ngay-01-11-2026.html",
+      "dau": 30240,
+      "dauRegion2": 30840
     },
     {
       "effective": "2026-10-29T15:00",

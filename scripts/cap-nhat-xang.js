@@ -70,9 +70,9 @@ export const LOAI = {
     ten: 'RON 95-III', product: 'Xăng E10 RON 95 Mức 3 (RON 95-III)',
     dong: /E\s?1\s?0/i, muc: /95\s*(M[ứưu]c\s*3\b|[-–]\s*(III|Ill|lll|IIl|lIl)\b)/i,
   },
-  dau: { // OCR hay đọc "0,05S" thành "0,058", "0/058"
+  dau: { // OCR hay đọc "0,05S" thành "0,058", "0/058", "0,055"
     ten: 'DO 0,05S-II', product: 'Dầu điêzen 0,05S Mức 2 (DO 0,05S-II)',
-    dong: /[ĐD]i[êeéèẽ]\s?[zs]en|\bDO\b/i, muc: /0[.,/]\s?05\s?[S8]\s*(M[ứưu]c\s*2\b|[-–]\s*(II|ll|Il|lI)\b)/i,
+    dong: /[ĐD]i[êeéèẽ]\s?[zs]en|\bDO\b/i, muc: /0[.,/]\s?05\s?[S85]\s*(M[ứưu]c\s*2\b|[-–]\s*(II|ll|Il|lI)\b)/i,
   },
 };
 const PROMPT = Object.fromEntries(Object.entries({
