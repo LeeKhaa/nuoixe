@@ -68,11 +68,11 @@ Hai xe cùng chu trình thử thì cứ so số lít. Khác chu trình thì coi 
 | Xe số | {{sirius.ten}} | {{sirius.l100}} | {{future-125-fi.ten}} | {{future-125-fi.l100}} |
 | Tay ga máy nhỏ | {{sh-mode-125.ten}} | {{sh-mode-125.l100}} | {{gear-125-hybrid.ten}} | {{gear-125-hybrid.l100}} |
 | Tay ga cỡ 155–160 | {{sh160i.ten}} | {{sh160i.l100}} | {{lexi.ten}} | {{lexi.l100}} |
-| Côn tay (cùng cách đo) | {{cbr150r.ten}} | {{cbr150r.l100}} | {{exciter-155-vva.ten}} | {{exciter-155-vva.l100}} |
+| Côn tay (cùng cách đo) | {{cbr150r.ten}} | {{cbr150r.l100}} | Yamaha MT-15 | {{sl.mt15-l100}} |
 
 ![Xe số chạy trên phố Việt Nam](anh-3)
 
-Bảng này cho thấy hai điều dễ bất ngờ:
+Số của MT-15 tra ngày {{sl.mt15-l100.ngay}}, đã làm tròn; cả nhóm có ở bài [xe côn tay nào tiết kiệm xăng nhất](/blog/xe-con-tay-nao-tiet-kiem-xang-nhat). Hai hãng có thể đo khác nhau, nên so trong cùng một hãng vẫn chắc hơn. Bảng cho thấy hai điều dễ bất ngờ:
 
 - **Nhóm tay ga 155–160 gần như ngang nhau.** Xe hao nhất và xe ít hao nhất nhóm chỉ lệch hơn một phần mười lít cho 100 km. Chọn xe trong nhóm này vì tiết kiệm xăng gần như không có ý nghĩa.
 - **Xe số không mặc nhiên ít hao.** {{sirius.ten}} bản chế hòa khí tốn xăng hơn cả {{vision.ten}} ({{vision.l100}}) theo số hãng công bố.
