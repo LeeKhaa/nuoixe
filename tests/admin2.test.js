@@ -257,23 +257,25 @@ test('sửa giá xăng: kỳ mới đẩy kỳ cũ thành kỳ trước, ghi l�
   // Ngày lấy theo dữ liệu thật (kỳ mới = 1 ngày sau kỳ đang có), để việc tự cập nhật giá xăng không làm hỏng test
   const day = (n) => new Date(Date.parse(XANG.ron95.effective.slice(0, 10)) + n * 864e5).toISOString().slice(0, 10);
   const NOW = day(1), NEW = `${NOW}T15:00`, LATER = `${day(10)}T15:00`;
-  const r = editXang(XANG, LICH, { price: 19000, priceRegion2: 19380, effective: NEW, url }, NOW);
+  const r = editXang(XANG, LICH, { price: 19000, effective: NEW, url }, NOW);
   assert.equal(r.xang.ron95.price, 19000);
   assert.equal(r.xang.ron95.previous.price, XANG.ron95.price);
   assert.deepEqual(r.xang.ron95.source, { name: 'Petrolimex', url, accessed: NOW });
   assert.equal(r.lich.items[0].effective, NEW);
   assert.equal(r.lich.items.length, LICH.items.length + 1);
-  const same = editXang(XANG, LICH, { price: 18700, priceRegion2: '', effective: XANG.ron95.effective, url }, NOW);
+  const same = editXang(XANG, LICH, { price: 18700, effective: XANG.ron95.effective, url }, NOW);
   assert.deepEqual(same.xang.ron95.previous, XANG.ron95.previous);
   assert.equal(same.lich.items.length, LICH.items.length);
   assert.equal(same.lich.items[0].price, 18700);
+  assert.equal(same.lich.items[0].priceRegion2, undefined, 'sửa tay chỉ có vùng 1');
+  assert.equal(same.lich.items[0].dau, LICH.items[0].dau, 'sửa giá xăng không đụng giá dầu');
   assert.ok(editXang(XANG, LICH, { price: 1873, effective: NEW, url }, NOW).errors);
   assert.ok(editXang(XANG, LICH, { price: 19000, effective: NEW, url: 'http://x' }, NOW).errors);
   assert.ok(editXang(XANG, LICH, { price: 19000, effective: LATER, url }, NOW).errors, 'ngày tương lai');
   // Giá dầu: nhập thì sửa kèm, bỏ trống thì giữ nguyên
   const co = { ...XANG, dau: { price: 22000, priceRegion2: 22440, effective: XANG.ron95.effective, source: XANG.ron95.source } };
-  const d = editXang(co, LICH, { price: 19000, priceRegion2: 19380, dau: 22500, dauRegion2: 22950, effective: NEW, url }, NOW).xang.dau;
-  assert.deepEqual([d.price, d.priceRegion2, d.previous.price, d.effective], [22500, 22950, 22000, NEW]);
+  const d = editXang(co, LICH, { price: 19000, dau: 22500, effective: NEW, url }, NOW).xang.dau;
+  assert.deepEqual([d.price, d.priceRegion2, d.previous.price, d.effective], [22500, undefined, 22000, NEW]);
   assert.deepEqual(editXang(co, LICH, { price: 19000, effective: NEW, url }, NOW).xang.dau, co.dau);
   assert.ok(editXang(co, LICH, { price: 19000, dau: 225, effective: NEW, url }, NOW).errors);
 });

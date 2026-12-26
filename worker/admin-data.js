@@ -77,31 +77,29 @@ async function overview(env) {
 const intIn = (v, lo, hi) => Number.isInteger(v) && v >= lo && v <= hi;
 export const LIMITS = { xang: [10000, 60000], xe: [5e6, 3e9] };
 
-// Giá xăng mới: kỳ khác thì kỳ đang dùng thành “kỳ trước”; ghi lại lịch sử
+// Giá xăng, dầu mới (vùng 1): kỳ khác thì kỳ đang dùng thành “kỳ trước”; ghi lại lịch sử
 export function editXang(xang, lich, input, today) {
-  const price = Number(input.price), region2 = input.priceRegion2 === '' || input.priceRegion2 == null ? null : Number(input.priceRegion2);
-  const dau = input.dau && xang.dau ? Number(input.dau) : null, dau2 = input.dauRegion2 ? Number(input.dauRegion2) : null; // bỏ trống: giữ giá dầu cũ
+  const price = Number(input.price);
+  const dau = input.dau && xang.dau ? Number(input.dau) : null; // bỏ trống: giữ giá dầu cũ
   const effective = String(input.effective || ''), url = String(input.url || '').trim();
   const errors = [];
-  if ([dau, dau2].some((n) => n != null && !intIn(n, ...LIMITS.xang))) errors.push('Giá dầu không hợp lệ.');
-  if (!intIn(price, ...LIMITS.xang)) errors.push(`Giá vùng 1 phải là số nguyên ${fmt(LIMITS.xang[0])}–${fmt(LIMITS.xang[1])} đ/lít.`);
-  if (region2 != null && !intIn(region2, ...LIMITS.xang)) errors.push('Giá vùng 2 không hợp lệ.');
+  if (dau != null && !intIn(dau, ...LIMITS.xang)) errors.push('Giá dầu không hợp lệ.');
+  if (!intIn(price, ...LIMITS.xang)) errors.push(`Giá xăng phải là số nguyên ${fmt(LIMITS.xang[0])}–${fmt(LIMITS.xang[1])} đ/lít.`);
   if (!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(effective) || effective.slice(0, 10) > today) errors.push('Thời điểm áp dụng không hợp lệ (không được ở tương lai).');
   if (!httpsUrl(url)) errors.push('Cần link nguồn https (thông cáo giá xăng).');
   if (errors.length) return { errors };
-  const next = (cur, p, p2) => {
-    const r = {
-      ...cur, price: p, example: false, effective,
-      source: { name: host(url) === host(cur.source?.url || 'https://x') ? cur.source.name : host(url), url, accessed: today },
-      previous: cur.effective === effective ? cur.previous : { price: cur.price, priceRegion2: cur.priceRegion2, effective: cur.effective, url: cur.source?.url },
-    };
-    if (p2 == null) delete r.priceRegion2; else r.priceRegion2 = p2;
-    return r;
-  };
-  const ron95 = next(xang.ron95, price, region2);
-  const item = { ...lich.items.find((x) => x.effective === effective), ...(dau ? { dau, ...(dau2 != null ? { dauRegion2: dau2 } : {}) } : {}), effective, price, ...(ron95.priceRegion2 ? { priceRegion2: ron95.priceRegion2 } : {}), url };
+  // Giá vùng 2 do việc tự động ghi để đối chiếu; sửa tay chỉ có vùng 1 nên bỏ số vùng 2 của kỳ đó (không còn khớp)
+  const next = ({ priceRegion2, ...cur }, p) => ({
+    ...cur, price: p, example: false, effective,
+    source: { name: host(url) === host(cur.source?.url || 'https://x') ? cur.source.name : host(url), url, accessed: today },
+    previous: cur.effective === effective ? cur.previous : { price: cur.price, priceRegion2, effective: cur.effective, url: cur.source?.url },
+  });
+  const ron95 = next(xang.ron95, price);
+  const { priceRegion2, ...cu } = lich.items.find((x) => x.effective === effective) || {};
+  if (dau) delete cu.dauRegion2;
+  const item = { ...cu, ...(dau ? { dau } : {}), effective, price, url };
   const items = [item, ...lich.items.filter((x) => x.effective !== effective)].sort((a, b) => b.effective.localeCompare(a.effective));
-  return { xang: { ...xang, ron95, ...(dau ? { dau: next(xang.dau, dau, dau2 ?? null) } : {}) }, lich: { ...lich, items }, message: `Sửa giá xăng: ${fmt(price)} đ từ ${dmy(effective)}` };
+  return { xang: { ...xang, ron95, ...(dau ? { dau: next(xang.dau, dau) } : {}) }, lich: { ...lich, items }, message: `Sửa giá xăng: ${fmt(price)} đ từ ${dmy(effective)}` };
 }
 
 // Giá xe: sửa giá từng phiên bản (hoặc giá thấp/cao nếu xe không chia bản); ghi nguồn + ngày tra

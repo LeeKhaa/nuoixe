@@ -26,17 +26,15 @@ function EditDialog({ title, intro, children, save, onClose }: { title: string; 
 
 function EditXang({ d, onClose, done }: { d: any; onClose: () => void; done: () => void }) {
   const x = d.xang.current, dau = d.xang.dau;
-  const [v, setV] = useState({ p: money(x.price), p2: money(x.priceRegion2), d: dau ? money(dau.price) : '', d2: dau?.priceRegion2 ? money(dau.priceRegion2) : '', t: x.effective || '', u: x.source?.url || '' });
+  const [v, setV] = useState({ p: money(x.price), d: dau ? money(dau.price) : '', t: x.effective || '', u: x.source?.url || '' });
   const on = (k: keyof typeof v) => (e: React.ChangeEvent<HTMLInputElement>) => setV({ ...v, [k]: e.target.value });
-  return <EditDialog title="Sửa giá xăng, dầu" onClose={onClose} intro="Dùng khi việc tự động lấy sai hoặc chưa lấy được giá mới. Kỳ áp dụng mới thì kỳ đang dùng chuyển thành “kỳ trước”."
+  return <EditDialog title="Sửa giá xăng, dầu" onClose={onClose} intro="Giá vùng 1. Dùng khi việc tự động lấy sai hoặc chưa lấy được giá mới. Kỳ áp dụng mới thì kỳ đang dùng chuyển thành “kỳ trước”."
     save={async () => {
-      await api('data', { method: 'POST', body: { kind: 'xang', sha: d.xang.sha, price: parseMoney(v.p), priceRegion2: v.p2.trim() ? parseMoney(v.p2) : '', dau: v.d.trim() ? parseMoney(v.d) : '', dauRegion2: v.d2.trim() ? parseMoney(v.d2) : '', effective: v.t.slice(0, 16), url: v.u.trim() } });
+      await api('data', { method: 'POST', body: { kind: 'xang', sha: d.xang.sha, price: parseMoney(v.p), dau: v.d.trim() ? parseMoney(v.d) : '', effective: v.t.slice(0, 16), url: v.u.trim() } });
       toast('Đã lưu giá xăng. Web cập nhật sau 1–2 phút.', 'success'); done();
     }}>
-    <label className="ad-lbl" htmlFor="x-p">Xăng vùng 1 (đ/lít)</label><input className="ad-input ad-input--num" id="x-p" inputMode="numeric" value={v.p} onChange={on('p')} autoFocus />
-    <label className="ad-lbl" htmlFor="x-p2">Xăng vùng 2 (đ/lít)</label><input className="ad-input ad-input--num" id="x-p2" inputMode="numeric" value={v.p2} onChange={on('p2')} />
-    {dau && <><label className="ad-lbl" htmlFor="x-d">Dầu DO 0,05S-II vùng 1 (đ/lít)</label><input className="ad-input ad-input--num" id="x-d" inputMode="numeric" value={v.d} onChange={on('d')} />
-      <label className="ad-lbl" htmlFor="x-d2">Dầu DO 0,05S-II vùng 2 (đ/lít)</label><input className="ad-input ad-input--num" id="x-d2" inputMode="numeric" value={v.d2} onChange={on('d2')} /></>}
+    <label className="ad-lbl" htmlFor="x-p">Xăng E10 RON 95-III (đ/lít)</label><input className="ad-input ad-input--num" id="x-p" inputMode="numeric" value={v.p} onChange={on('p')} autoFocus />
+    {dau && <><label className="ad-lbl" htmlFor="x-d">Dầu DO 0,05S-II (đ/lít)</label><input className="ad-input ad-input--num" id="x-d" inputMode="numeric" value={v.d} onChange={on('d')} /></>}
     <label className="ad-lbl" htmlFor="x-t">Áp dụng từ</label><input className="ad-input" id="x-t" type="datetime-local" value={v.t} onChange={on('t')} />
     <label className="ad-lbl" htmlFor="x-u">Link nguồn (thông cáo giá)</label><input className="ad-input" id="x-u" type="url" value={v.u} onChange={on('u')} placeholder="https://…" />
   </EditDialog>;
@@ -173,7 +171,7 @@ export default function Data({ q: params }: ScreenProps) {
   const head = <Head title="Số liệu" sub="Số dùng để tính trên toàn web. Việc tự động cập nhật theo lịch; thấy sai thì sửa tay ở đây, mỗi lần sửa ghi kèm nguồn và hoàn tác được."><NewPostBtn /><ReloadBtn reload={() => L.reload()} /></Head>;
   if (L.error) return <>{head}<ErrorBox e={L.error} /></>;
   if (!d) return <>{head}<Loading /></>;
-  const x = d.xang.current;
+  const x = d.xang.current, dau = d.xang.dau;
   const undoable = new Set([d.xang.commits[0], d.xe.commits[0]].filter((c: any) => c && /^Sửa giá (xăng|xe):/.test(c.message)).map((c: any) => c.sha));
   const commits = [...d.xang.commits.map((c: any) => ({ ...c, kind: 'Giá xăng' })), ...d.xe.commits.map((c: any) => ({ ...c, kind: 'Giá xe' }))]
     .sort((a, b) => String(b.at).localeCompare(String(a.at))).slice(0, 8);
@@ -187,18 +185,17 @@ export default function Data({ q: params }: ScreenProps) {
       : <div className="alert alert--success ad-warns"><p>Số liệu đều mới, các việc cập nhật chạy bình thường.</p></div>}
     <div className="ad-grid2 ad-grid2--wide">
       <section className="ad-card">
-        <div className="ad-card__head ad-card__head--btn"><h2>Giá xăng, dầu</h2><span className="ad-muted">{x.product || 'RON 95'}</span><button className="btn btn--secondary btn--sm" type="button" onClick={() => setEdit('xang')}>Sửa giá</button></div>
+        <div className="ad-card__head ad-card__head--btn"><h2>Giá xăng, dầu</h2><span className="ad-muted">Vùng 1</span><button className="btn btn--secondary btn--sm" type="button" onClick={() => setEdit('xang')}>Sửa giá</button></div>
         <div className="ad-kpis">
-          <div><span className="ad-kpi__l">Vùng 1</span><b className="ad-kpi__v">{money(x.price)} <small>đ/lít</small></b><span className="ad-kpi__n">{x.previous ? <><Diff a={x.price} b={x.previous.price} /> so với kỳ trước</> : null}</span></div>
-          <div><span className="ad-kpi__l">Vùng 2</span><b className="ad-kpi__v">{x.priceRegion2 ? <>{money(x.priceRegion2)} <small>đ/lít</small></> : '—'}</b><span className="ad-kpi__n">{x.previous?.priceRegion2 ? <><Diff a={x.priceRegion2} b={x.previous.priceRegion2} /> so với kỳ trước</> : null}</span></div>
+          <div><span className="ad-kpi__l">Xăng E10 RON 95-III</span><b className="ad-kpi__v">{money(x.price)} <small>đ/lít</small></b><span className="ad-kpi__n">{x.previous ? <><Diff a={x.price} b={x.previous.price} /> so với kỳ trước</> : null}</span></div>
+          <div><span className="ad-kpi__l">Dầu DO 0,05S-II</span><b className="ad-kpi__v">{dau ? <>{money(dau.price)} <small>đ/lít</small></> : '—'}</b><span className="ad-kpi__n">{dau?.previous ? <><Diff a={dau.price} b={dau.previous.price} /> so với kỳ trước</> : null}</span></div>
           <div><span className="ad-kpi__l">Áp dụng từ</span><b className="ad-kpi__v ad-kpi__v--sm">{when(x.effective)}</b><span className="ad-kpi__n">{ago(`${x.effective}:00+07:00`)}</span></div>
         </div>
-        {d.xang.dau && <p>Dầu DO 0,05S-II: <b>{money(d.xang.dau.price)}</b> đ/lít (vùng 1), <b>{money(d.xang.dau.priceRegion2)}</b> đ/lít (vùng 2), từ {when(d.xang.dau.effective)}</p>}
         <p className="ad-src">Nguồn: <a href={x.source?.url} target="_blank" rel="noopener">{x.source?.name || host(x.source?.url)} ↗</a> · tra ngày {dmy(x.source?.accessed)}</p>
         <h3 className="ad-h3">Các kỳ điều chỉnh</h3>
         <Table className="ad-table--num">
-          <thead><tr><th>Áp dụng từ</th><th>Vùng 1</th><th>Chênh</th><th>Vùng 2</th><th></th></tr></thead>
-          <tbody>{d.xang.history.map((h: any, i: number) => <tr key={h.effective}><td>{when(h.effective)}</td><td><b>{money(h.price)}</b></td><td><Diff a={h.price} b={d.xang.history[i + 1]?.price} /></td><td>{h.priceRegion2 ? money(h.priceRegion2) : '—'}</td>
+          <thead><tr><th>Áp dụng từ</th><th>Xăng</th><th>Chênh</th><th>Dầu</th><th>Chênh</th><th></th></tr></thead>
+          <tbody>{d.xang.history.map((h: any, i: number) => <tr key={h.effective}><td>{when(h.effective)}</td><td><b>{money(h.price)}</b></td><td><Diff a={h.price} b={d.xang.history[i + 1]?.price} /></td><td>{h.dau ? <b>{money(h.dau)}</b> : '—'}</td><td><Diff a={h.dau} b={d.xang.history[i + 1]?.dau} /></td>
             <td className="ad-cell-act">{h.url ? <a className="ad-ext" href={h.url} target="_blank" rel="noopener" title="Thông cáo" aria-label={`Thông cáo giá kỳ ${dmy(h.effective)}`}>↗</a> : null}</td></tr>)}</tbody>
         </Table>
       </section>
