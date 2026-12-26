@@ -8,14 +8,14 @@ category: luat-xe
 tool: /gia-lan-banh
 cars: [vision, wave-alpha-110]
 anh:
-  - tim: "honda motorbike shop vietnam customer"
-    alt: "Xe máy mới bày trong cửa hàng ở Việt Nam"
-  - tim: "vietnam motorcycle showroom scooters"
-    alt: "Xe tay ga mới trong cửa hàng, chờ khách nhận xe"
-  - tim: "vietnamese person using smartphone sitting on motorbike"
-    alt: "Người ngồi trên xe máy dùng điện thoại"
-  - tim: "vietnam delivery man motorbike parcel"
-    alt: "Người giao hàng chở bưu kiện bằng xe máy"
+  - pexels: "40611561"
+    alt: "Người đàn ông nằm trên xe máy xem điện thoại"
+  - pexels: "33267442"
+    alt: "Dãy xe tay ga mới chưa gắn biển số chờ người mua"
+  - pexels: "38550798"
+    alt: "Người đàn ông ngồi quán cà phê bấm điện thoại"
+  - pexels: "39948199"
+    alt: "Người giao hàng chở thùng bưu kiện bằng xe máy"
 summary: "Bấm vài lần trên điện thoại rồi ngồi nhà chờ biển số gửi về, nghe thì nhàn. Vậy mà có người đăng ký xe máy online xong vẫn phải dắt xe ra công an, chỉ vì một tờ giấy cửa hàng không đưa. Xem tờ đó là gì và hỏi cho đủ trước khi bạn dắt xe khỏi tiệm."
 faq:
   - q: "Đăng ký xe máy online như thế nào?"
@@ -50,7 +50,7 @@ Không nộp, hoặc bản chà không khớp với hồ sơ, bạn phải mang 
 
 Chuyện này từng xảy ra thật. Ngày 7/8/2024, ngay tuần đầu mở đăng ký qua VNeID, VnExpress ghi nhận nhiều hãng không đưa phiếu có bản chà số khung, số máy kèm dấu giáp lai khi bán xe. Bài báo viết theo thông tư cũ, nhưng yêu cầu nộp bản chà vẫn nằm trong thông tư hiện hành.
 
-![Xe tay ga mới trong cửa hàng, chờ khách nhận xe](anh-2)
+![Dãy xe tay ga mới chưa gắn biển số chờ người mua](anh-2)
 
 Vì vậy, trước khi trả nốt tiền, hãy hỏi cửa hàng bốn câu:
 
@@ -70,7 +70,7 @@ Bạn cần tài khoản định danh điện tử (VNeID) **mức độ 2** c�
 5. **Trả lệ phí biển số** qua đường dẫn thanh toán trên hệ thống.
 6. **Nhận bưu phẩm và nộp phiếu xuất xưởng** có bản chà số. Kiểm tra số khung, số máy trên giấy đăng ký với xe thật ngay khi nhận.
 
-![Người ngồi trên xe máy dùng điện thoại](anh-3)
+![Người đàn ông ngồi quán cà phê bấm điện thoại](anh-3)
 
 Tên nút trên ứng dụng có thể đổi theo bản cập nhật, nên hãy bám theo thứ tự việc hơn là vị trí nút. Lạc mất mã hồ sơ trước bạ thì tra lại ở mục "Tra cứu", "Lệ phí trước bạ" trên trang thuế điện tử, theo Thư Viện Pháp Luật ngày 8/5/2026.
 
@@ -82,7 +82,7 @@ Giấy đăng ký xe cấp mới trong **không quá 2 ngày làm việc**, theo
 
 Thời gian bưu phẩm đi đường cộng thêm ở ngoài. VnExpress (tháng 8/2024) ước tính cả quá trình có thể từ vài ngày tới một tuần hoặc hơn.
 
-![Người giao hàng chở bưu kiện bằng xe máy](anh-4)
+![Người giao hàng chở thùng bưu kiện bằng xe máy](anh-4)
 
 **Thấy số biển trên điện thoại chưa có nghĩa là được chạy.** Biển thật chưa gắn lên xe thì vẫn là lỗi không gắn biển số: phạt 4 đến 6 triệu đồng và trừ 6 điểm bằng lái, theo điểm a khoản 3 Điều 14 Nghị định 168/2024/NĐ-CP. Bạn tra lỗi này ở trang [mức phạt xe máy](/muc-phat-xe-may).
 
