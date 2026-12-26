@@ -1,5 +1,5 @@
 {
-  "hash": "d5482724db81",
+  "hash": "2d29d44d88e5",
   "cover": "cover.jpg",
   "items": [
     {
@@ -28,13 +28,13 @@
         800,
         1200
       ],
-      "spec": "pexels:12741630",
-      "nguon": "pexels",
-      "moTa": "Mechanics wearing uniforms work on motorcycles inside a Honda service center.",
-      "credit": "Ảnh: Quang Nguyen Vinh · Pexels",
-      "artist": "Quang Nguyen Vinh",
-      "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/honda-mechanics-at-work-12741630/"
+      "spec": "url:https://cdn.honda.com.vn/motorbikes/September2026/qq16N9LcEphXvWd04dvq.jpg",
+      "nguon": "url",
+      "moTa": "",
+      "credit": "Ảnh: Honda Việt Nam",
+      "artist": "Honda Việt Nam",
+      "license": "Ảnh báo chí của hãng",
+      "source": "https://www.honda.com.vn/xe-may/san-pham/sh-mode-125?category=2"
     },
     {
       "file": "3.jpg",
@@ -45,13 +45,13 @@
         800,
         1200
       ],
-      "spec": "pixabay:6950344",
-      "nguon": "pixabay",
-      "moTa": "street, city life, vietnam, nha trang, traffic",
-      "credit": "Ảnh: harveyzoka · Pixabay",
-      "artist": "harveyzoka",
-      "license": "Giấy phép Pixabay",
-      "source": "https://pixabay.com/photos/street-city-life-vietnam-nha-trang-6950344/"
+      "spec": "url:https://cdn.honda.com.vn/motorbike-strong-points/September2026/pEskyIm5SNkGMOlB4ls7.jpg",
+      "nguon": "url",
+      "moTa": "",
+      "credit": "Ảnh: Honda Việt Nam",
+      "artist": "Honda Việt Nam",
+      "license": "Ảnh báo chí của hãng",
+      "source": "https://www.honda.com.vn/xe-may/san-pham/sh-mode-125?category=2"
     },
     {
       "file": "4.jpg",
@@ -62,13 +62,13 @@
         800,
         1200
       ],
-      "spec": "pexels:24851361",
-      "nguon": "pexels",
-      "moTa": "A woman in a purple jacket rides a scooter past a brick wall with vibrant street art.",
-      "credit": "Ảnh: Q. Hưng Phạm · Pexels",
-      "artist": "Q. Hưng Phạm",
-      "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/woman-riding-scooter-in-city-24851361/"
+      "spec": "url:https://cdn.honda.com.vn/motorbike-strong-points/September2026/7jQD9FCHWv1QYv5ga6nO.jpg",
+      "nguon": "url",
+      "moTa": "",
+      "credit": "Ảnh: Honda Việt Nam",
+      "artist": "Honda Việt Nam",
+      "license": "Ảnh báo chí của hãng",
+      "source": "https://www.honda.com.vn/xe-may/san-pham/sh-mode-125?category=2"
     }
   ]
 }
