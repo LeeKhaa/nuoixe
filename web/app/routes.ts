@@ -29,6 +29,7 @@ export default [
   route('gia-lan-banh', 'routes/lan-banh.tsx'),
   route('gia-lan-banh-o-to', 'routes/lan-banh-oto.tsx'),
   route('tra-gop-o-to', 'routes/tra-gop-oto.tsx'),
+  route('tim-o-to', 'routes/tim-oto.tsx'),
   route('chi-phi-nuoi-o-to', 'routes/chi-phi-oto.tsx'),
   route('so-sanh-o-to', 'routes/so-sanh-oto.tsx', { id: 'so-sanh-o-to' }),
   route('so-sanh-o-to/:cap', 'routes/so-sanh-oto.tsx', { id: 'so-sanh-o-to/cap' }),

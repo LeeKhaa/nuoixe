@@ -25,7 +25,7 @@ const BUILT_IN = {
   'o-to': {
     slug: 'o-to', path: '/o-to', short: 'Ô tô', builtIn: true,
     lead: 'Bảng giá, lăn bánh, trả góp, chi phí nuôi và thông số ô tô đang bán ở Việt Nam.',
-    tools: ['/o-to', '/gia-lan-banh-o-to', '/tra-gop-o-to', '/chi-phi-nuoi-o-to', '/so-sanh-o-to'],
+    tools: ['/o-to', '/tim-o-to', '/gia-lan-banh-o-to', '/tra-gop-o-to', '/chi-phi-nuoi-o-to', '/so-sanh-o-to'],
   },
   'thi-bang-lai': {
     slug: 'thi-bang-lai', path: '/thi-bang-lai', short: 'Thi bằng lái', builtIn: true,

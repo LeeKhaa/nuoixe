@@ -1,15 +1,17 @@
 // 3 công cụ nhỏ: Giá lăn bánh, Tìm xe hợp với bạn, Kiểm định khí thải.
 // Kết quả dựng sẵn bằng model (trang có số ngay cả khi chưa chạy JavaScript); JS trên trang tính lại khi đổi lựa chọn.
 import { site } from '../config.js';
-import { ron95, fuelNote } from '../models/xang.model.js';
+import { ron95, dau, fuelNote } from '../models/xang.model.js';
 import * as xe from '../models/xe.model.js';
 import { rollOn, plateTier } from '../models/lanbanh.model.js';
-import { rank, BUDGETS, KMS, YEARS, DAYS } from '../models/timxe.model.js';
+import { bikeGroups, BIKE_BUDGETS, YEARS, DAYS } from '../models/timxe.model.js';
+import { bikes } from '../models/timxe.data.js';
 import { check, describe } from '../models/khithai.model.js';
 import { vnToday } from '../models/moc.model.js';
 import fees from '../../data/phi-lan-banh.json' with { type: 'json' };
 import rules from '../../data/khi-thai.json' with { type: 'json' };
-import { formatVND, formatSo, formatTr } from '../models/so.js';
+import power from '../../data/dien.json' with { type: 'json' };
+import { formatVND, formatSo } from '../models/so.js';
 import { meta, formatDate } from './shared.js';
 
 const xang = ron95();
@@ -103,40 +105,26 @@ export function giaLanBanhXe(slug) {
 }
 
 // ---------- Tìm xe ----------
-export const TX_DEFAULT = { budget: '25-40', km: 30, type: 'tay-ga', area: 'kv1' };
-const TYPES = [{ value: '', label: 'Tất cả' }, ...Object.entries(xe.TYPES).map(([value, label]) => ({ value, label }))];
-export const txCars = () => onSale().map((m) => ({ slug: m.slug, name: m.fullName, type: m.type, price: Math.min(...versionsOf(m).map((v) => v.price)), l100: m.fuel.l100, method: m.fuel.method }));
-
-export function txView(list) {
-  return list.map((c, i) => ({
-    n: i + 1, top: !i, name: c.name, href: `/xe/${c.slug}`, udc: c.method === 'udc',
-    meta: `Lăn bánh ${formatTr(c.rollon)} tr · xăng ${formatVND(Math.round(c.fuelMonth / 1000) * 1000)}/tháng · ${formatSo(c.l100, 2)} L/100 km`,
-    total: `${formatTr(c.total)} tr`,
-  }));
-}
+export const TX_DEFAULT = { budget: '25-40', uu: 'tong', type: 'tay-ga', km: '30', area: 'kv1', fuel: '', bang: '', dang: [], antoan: [], hang: [] };
+// Giá xăng, dầu, điện để tính tiền đi lại (chung với trang tìm ô tô)
+export const energy = () => ({ prices: { xang: xang.price, dau: dau()?.price ?? null }, power: { tiers: power.tiers, vat: power.vat, home: power.defaultKwh } });
 
 export function timXe() {
-  const d = TX_DEFAULT;
-  const list = rank(txCars(), d, { fuelPrice: xang.price, fees });
+  const cars = bikes(), n = cars.filter((c) => !c.electric).length;
   return {
     view: 'pages/tim-xe',
     data: {
       ...meta({
-        title: 'Tìm xe máy hợp với bạn theo ngân sách và quãng đường',
-        description: 'Chọn ngân sách, số km đi mỗi ngày và loại xe: web xếp 5 xe máy Honda, Yamaha rẻ nhất theo tổng chi phí 3 năm (giá lăn bánh + tiền xăng). Số theo hãng công bố.',
+        title: 'Tìm xe máy hợp với bạn theo ngân sách và nhu cầu',
+        description: `Chọn ngân sách, quãng đường, loại xe, bằng lái, vóc dáng, phanh ABS, hãng: web lọc ${cars.length} xe máy xăng và điện, xếp theo tổng chi phí ${YEARS} năm. Số theo hãng công bố.`,
         path: '/tim-xe',
         current: '/tim-xe',
         crumbs: [{ name: 'Tìm xe', path: '/tim-xe' }],
       }),
-      budgets: BUDGETS.map((b) => ({ value: b.value, label: b.label, on: b.value === d.budget })),
-      kms: KMS.map((k) => ({ value: k, on: k === d.km })),
-      types: TYPES.map((t) => ({ ...t, on: t.value === d.type })),
-      areas: AREAS.map((a) => ({ ...a, on: a.value === d.area })),
-      list: txView(list), count: list.length, years: YEARS, days: DAYS, km: d.km,
-      fuelPrice: formatVND(xang.price), fuelNote: fuelNote(),
-      carCount: formatSo(txCars().length),
-      feeRules: feeRules(),
-      clientJson: json({ defaults: d, fees, fuelPrice: xang.price, cars: txCars() }),
+      groups: bikeGroups({ types: xe.TYPES, areas: AREAS, brandNames: [...new Set(cars.map((c) => c.brand))] }),
+      def: TX_DEFAULT, cars, ctx: { kind: 'xe-may', budgets: BIKE_BUDGETS, fees, ...energy() },
+      petrolCount: n, electricCount: cars.length - n, years: YEARS, days: DAYS, homeKwh: power.defaultKwh,
+      fuelPrice: formatVND(xang.price), fuelNote: fuelNote(), feeRules: feeRules(),
     },
   };
 }

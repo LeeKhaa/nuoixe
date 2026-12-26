@@ -127,7 +127,8 @@ npx wrangler deploy --dry-run         # kiểm cấu hình Worker
   kiểm định khí thải, lệ phí thi bằng lái. Trang xe `/xe/<mã>` (giá, ăn xăng, xe cùng tầm giá).
 - Ô tô: /o-to (194 mẫu, 20 hãng, data/o-to.json, src = chỉ số nguồn của hãng), /o-to/<mã> (giá, lăn bánh, ảnh, thông số),
   /o-to/hang/<hãng>, /o-to/loai/<nhóm> (theo nhu cầu, khai ở `NHOM` trong oto-loc.model.js), /gia-lan-banh-o-to, /tra-gop-o-to,
-  /chi-phi-nuoi-o-to, /so-sanh-o-to (đổi xe thì tải tệp .data dựng sẵn của /o-to/<mã>), /so-sanh-o-to/<a>-vs-<b> (cặp ở data/o-to-so-sanh.json).
+  /chi-phi-nuoi-o-to, /tim-o-to (chung bộ lọc nhu cầu với /tim-xe: timxe.model.js xét từng phiên bản, timxe.data.js gom dữ liệu,
+  `components/tool/Finder.tsx`; thiếu số liệu thì để danh sách riêng, không loại), /so-sanh-o-to (đổi xe thì tải tệp .data dựng sẵn của /o-to/<mã>), /so-sanh-o-to/<a>-vs-<b> (cặp ở data/o-to-so-sanh.json).
   Thông số chép tay (nguồn tự động không có hoặc là đời cũ): data/o-to-thong-so-tay.json. Worker không được import o-to-thong-so.json (gần 2 MB). Việc tự động:
   `cap-nhat-gia-o-to.yml` (thứ Ba: giá còn trên trang nguồn → làm mới ngày tra; giá từng thấy mà mất → Issue; Honda tự ghi giá;
   nhớ giá đã thấy ở data/o-to-gia-kiem.json), `cap-nhat-thong-so-o-to.yml` (ngày 3: thông số VnExpress V-Car → data/o-to-thong-so.json),

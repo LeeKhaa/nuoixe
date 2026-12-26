@@ -36,6 +36,7 @@ export const MENU = [
   ] },
   { title: 'Ô tô', links: [
     { label: 'Bảng giá ô tô', href: '/o-to' },
+    { label: 'Chọn ô tô', href: '/tim-o-to' },
     { label: 'Giá lăn bánh ô tô', href: '/gia-lan-banh-o-to' },
     { label: 'Trả góp ô tô', href: '/tra-gop-o-to' },
     { label: 'Chi phí nuôi ô tô', href: '/chi-phi-nuoi-o-to' },

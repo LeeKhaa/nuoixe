@@ -38,20 +38,12 @@ export function imageView(slug) {
 // ---------- Thông số kỹ thuật ----------
 const cell = (v) => (v === true ? { text: 'Có', kind: 'yes' } : v === false ? { text: 'Không', kind: 'no' } : v == null || v === '' ? { text: '–', kind: 'none' } : { text: v, kind: 'text' });
 const OPEN = ['Động cơ/hộp số', 'Kích thước/trọng lượng'];
-// "113/6.300" (mã lực / vòng tua), "408 hp (300 kW)", "1.497" → số đầu
-const num = (x) => Number((String(x).match(/^\s*([\d.,]+)/)?.[1] || '').replace(/\./g, '').replace(',', '.'));
 const span = (n, unit) => {
   if (!n.length) return null;
   const [lo, hi] = [Math.min(...n), Math.max(...n)].map((x) => x.toLocaleString('vi-VN'));
   return `${lo === hi ? lo : `${lo}–${hi}`} ${unit}`;
 };
-// Công suất từng bản: bỏ dòng công suất sạc; nguồn ghi kW ("130 kW…", nhãn "(kW)") thì giữ kW, không đổi ra mã lực
-function powerOf(spec) {
-  const rows = ts.rowsOf(spec, (l) => l.startsWith('Công suất') && !/sạc|trọng lượng/i.test(l)).filter((r) => num(r[1]) > 0);
-  const kw = ([l, v]) => /^\s*[\d.,]+\s*kW/i.test(String(v)) || (/^Công suất[^(]*\(\s*kW/i.test(l) && !/^\s*[\d.,]+\s*(hp|mã lực|ps)/i.test(String(v)));
-  const allKw = rows.length > 0 && rows.every(kw);
-  return { unit: allKw ? 'kW' : 'mã lực', values: rows.filter((r) => allKw || !kw(r)).map((r) => num(r[1])) };
-}
+const { num, powerOf } = loc;
 // Thông số chính (đầu trang xe, trang so sánh): giá trị khác nhau giữa các bản thì ghi nối "/", hơn 3 giá trị thì "…"
 function specFacts(m, spec) {
   const list = (k) => { const v = ts.distinct(spec, k); return (v.length > 3 ? [...v.slice(0, 3), '…'] : v).join(' / ') || null; };

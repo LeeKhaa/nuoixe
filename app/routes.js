@@ -59,6 +59,7 @@ export const routes = [
   ...NHOM.map(({ slug }) => ({ path: `/o-to/loai/${slug}`, handler: () => otoCtrl.group(slug), lastmod: oto.updated() })),
   { path: '/gia-lan-banh-o-to', handler: otoTools.lanBanh },
   { path: '/tra-gop-o-to', handler: otoTools.traGop },
+  { path: '/tim-o-to', handler: otoTools.timXe },
   { path: '/chi-phi-nuoi-o-to', handler: otoTools.chiPhi },
   { path: '/so-sanh-o-to', handler: () => otoTools.soSanh() },
   ...otoTools.pairList().map((p) => ({ path: otoTools.pairPath(p), handler: () => otoTools.soSanh(p), lastmod: oto.updated() })),

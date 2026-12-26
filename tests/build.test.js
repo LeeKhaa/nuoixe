@@ -410,6 +410,10 @@ test('3 trang công cụ có kết quả dựng sẵn, nguồn; trang chủ và 
   assert.match(lb, /Chưa gồm chênh giá đại lý/);
   const tx = read('/tim-xe/index.html');
   assert.equal((tx.match(/<li class="tk-car/g) || []).length, 5);
+  assert.match(tx, /xe-kind[\s\S]*href="\/tim-o-to"/);
+  const txo = read('/tim-o-to/index.html');
+  assert.equal((txo.match(/<li class="tk-car/g) || []).length, 5);
+  assert.match(txo, /thiếu số liệu/);
   const kt = read('/kiem-dinh-khi-thai/index.html');
   assert.match(kt, /Có\. Phải kiểm định khí thải từ 01\/07\/2027/);
   assert.match(kt, /ketoananpha\.vn\/quyet-dinh-13-2026-qd-ttg/);

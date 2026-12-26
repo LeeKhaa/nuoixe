@@ -16,7 +16,7 @@ import khiThai from '../../data/khi-thai.json' with { type: 'json' };
 // Tên và mô tả ngắn của trang công cụ (dùng cho thẻ công cụ trên trang trụ cột)
 const TOOL_INFO = {
   ...blog.TOOLS,
-  '/tim-xe': { title: 'Tìm xe hợp với bạn', desc: 'Lọc xe theo ngân sách, kiểu xe, mức ăn xăng' },
+  '/tim-xe': { title: 'Tìm xe hợp với bạn', desc: 'Lọc xe theo ngân sách, bằng lái, vóc dáng, hãng' },
   '/thi-bang-lai-o-to': { title: 'Thi thử bằng lái ô tô', desc: 'Đề hạng B, C, D, E như thi thật, có đáp án' },
 };
 

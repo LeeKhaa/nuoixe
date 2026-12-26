@@ -52,6 +52,55 @@ export function fuelUseOf(m) {
   });
 }
 
+// "113/6.300" (mã lực / vòng tua), "408 hp (300 kW)", "1.497" → số đầu
+export const num = (x) => Number((String(x).match(/^\s*([\d.,]+)/)?.[1] || '').replace(/\./g, '').replace(',', '.'));
+// Công suất từng bản: bỏ dòng công suất sạc; nguồn ghi kW ("130 kW…", nhãn "(kW)") thì giữ kW, không đổi ra mã lực
+export function powerOf(spec) {
+  const rows = ts.rowsOf(spec, (l) => l.startsWith('Công suất') && !/sạc|trọng lượng/i.test(l)).filter((r) => num(r[1]) > 0);
+  const kw = ([l, v]) => /^\s*[\d.,]+\s*kW/i.test(String(v)) || (/^Công suất[^(]*\(\s*kW/i.test(l) && !/^\s*[\d.,]+\s*(hp|mã lực|ps)/i.test(String(v)));
+  const allKw = rows.length > 0 && rows.every(kw);
+  return { unit: allKw ? 'kW' : 'mã lực', values: rows.filter((r) => allKw || !kw(r)).map((r) => num(r[1])) };
+}
+
+// Mức điện của xe điện (kWh/100 km) = dung lượng pin / tầm hoạt động hãng công bố
+export function kwh100(spec, i = null) {
+  const n = (k) => parseFloat(String(ts.pick(spec, k, i) || '').replace(/\./g, '').replace(',', '.'));
+  const pin = n('Dung lượng pin'), km = n('Tầm hoạt động');
+  return pin > 5 && km > 50 ? Math.round((pin / km) * 1000) / 10 : null;
+}
+
+// Số liệu từng bản đang bán để tìm xe theo nhu cầu: { name, price, fuel, use, power, seats, bags, aeb, bsm }.
+// Bản không có cột riêng ở nguồn thì để null; mẫu chỉ có khoảng giá thì lấy số khi mọi bản của nguồn ghi giống nhau.
+const PLUGIN = /phev|em-i|dm-i|erev|\b\d{3} ?e\b/i; // hybrid sạc điện: mức hãng ghi chưa kể điện đã sạc nên không dùng tính tiền
+function factsAt(m, spec, i, v) {
+  const one = { ...spec, versions: [spec.versions[i]] };
+  const flag = (label) => { for (const [, rows] of one.versions[0].groups) for (const [l, x] of rows) if (l.startsWith(label) && typeof x === 'boolean') return x; return null; };
+  const seats = ts.distinct(one, 'Số chỗ').map((s) => (/^5\+2/.test(s) ? 7 : Math.max(...(s.replace(/\(.*\)/, '').match(/\d+/g) || [0]).map(Number))))[0];
+  // Hybrid: chỉ lấy công suất kết hợp; nguồn chỉ ghi máy xăng thì để null (thấp hơn sức thật của xe)
+  const both = num(ts.pick(one, 'Công suất kết hợp') || ''), p = powerOf(one), bags = num(ts.pick(one, 'Số túi khí') || '');
+  const l100 = parseFloat(String(ts.pick(one, 'Mức tiêu thụ nhiên liệu đường hỗn hợp') || '').replace(',', '.'));
+  return {
+    use: v.fuel === 'dien' ? kwh100(one) : l100 > 0 && l100 < 30 && !PLUGIN.test(`${m.name} ${v.name}`) ? l100 : null,
+    power: both || (v.fuel !== 'hybrid' && p.unit === 'mã lực' ? p.values[0] : null) || null,
+    seats: seats || null,
+    bags: bags > 1 ? bags : null, // nguồn ghi "1" cho cả BMW X5: coi như chưa rõ
+    aeb: flag('Hỗ trợ phanh tự động giảm thiểu va chạm'), bsm: flag('Cảnh báo điểm mù'),
+  };
+}
+const NONE = { use: null, power: null, seats: null, bags: null, aeb: null, bsm: null };
+const same = (rows) => Object.fromEntries(Object.keys(NONE).map((k) => [k, rows.every((r) => r[k] === rows[0][k]) ? rows[0][k] : null]));
+export function versionFacts(m) {
+  const spec = specOf(m), fuels = fuelsOf(m);
+  const all = (v) => (spec ? same(spec.versions.map((_, i) => factsAt(m, spec, i, v))) : NONE);
+  if (!m.versions) { const v = { name: '', price: m.min, fuel: fuels.length === 1 ? fuels[0] : null }; return [{ ...v, ...all(v) }]; }
+  const list = fuelList(m);
+  return m.versions.map((x, k) => {
+    const v = { name: x.name, price: x.price, fuel: list[k] };
+    const i = spec ? spec.versions.findIndex((s) => s.name.split(' / ').includes(x.name)) : -1;
+    return { ...v, ...(i >= 0 ? factsAt(m, spec, i, v) : { ...NONE, seats: all(v).seats }) };
+  });
+}
+
 // Nhóm xe theo nhu cầu, mỗi nhóm một trang /o-to/loai/<slug>. name: tên trang; short: chữ trên link.
 const seats = (m) => seatsOf(m)?.max || 0;
 const body = (k) => (m) => bodyOf(m) === k;

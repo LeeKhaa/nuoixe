@@ -6,7 +6,11 @@ import * as ts from '../models/oto-thongso.model.js';
 import * as xang from '../models/xang.model.js';
 import { ratePct } from '../models/lanbanh-oto.model.js';
 import * as loan from '../models/tragop-oto.model.js';
+import { carGroups, YEARS, DAYS } from '../models/timxe.model.js';
+import { cars as finderCars } from '../models/timxe.data.js';
+import { formatVND } from '../models/so.js';
 import { meta, formatDate, fitDesc } from './shared.js';
+import { energy } from './congcu.controller.js';
 import { CSS, AREAS, lbVersions, choOf, specSource, pairs, pairPath, pairLink } from './oto-view.js';
 import { detail } from './oto.controller.js';
 import fees from '../../data/phi-lan-banh-o-to.json' with { type: 'json' };
@@ -74,18 +78,12 @@ export function traGop() {
   };
 }
 
-// Mức điện của xe điện (kWh/100 km) = dung lượng pin / tầm hoạt động hãng công bố
-function kwh100(spec) {
-  const n = (k) => parseFloat(String(ts.pick(spec, k) || '').replace(/\./g, '').replace(',', '.'));
-  const pin = n('Dung lượng pin'), km = n('Tầm hoạt động');
-  return pin > 5 && km > 50 ? Math.round((pin / km) * 1000) / 10 : null;
-}
 // /chi-phi-nuoi-o-to
 export function chiPhi() {
   const cars = oto.all().filter((m) => !m.lanBanh && m.loai !== 'ban-tai');
   const view = (c) => {
     const dien = loc.fuelsOf(c).includes('dien') && loc.fuelsOf(c).length === 1, l100 = loc.fuelUseOf(c).map((x) => x.l100);
-    return { name: c.fullName, dien, dau: loc.fuelsOf(c)[0] === 'dau', cho: choOf(c), use: dien ? kwh100(loc.specOf(c)) : l100.length ? Math.max(...l100) : null };
+    return { name: c.fullName, dien, dau: loc.fuelsOf(c)[0] === 'dau', cho: choOf(c), use: dien ? loc.kwh100(loc.specOf(c)) : l100.length ? Math.max(...l100) : null };
   };
   const x = xang.ron95();
   return {
@@ -107,6 +105,32 @@ export function chiPhi() {
       fees: { duongBo: { monthly: fees.duongBo.monthly }, baoHiem: { duoi6: fees.baoHiem.duoi6, tu6: fees.baoHiem.tu6, vat: fees.baoHiem.vat } },
       power: { tiers: power.tiers, vat: power.vat },
       cars: bySlug(cars, view),
+    },
+  };
+}
+
+// /tim-o-to: tìm ô tô theo nhu cầu, cùng bộ lọc với /tim-xe
+export const FIND_DEFAULT = { budget: '500-800', uu: 'tong', cho: 'c5', type: '', km: '30', area: 'ha-noi', fuel: '', antoan: [], hang: [] };
+export function timXe() {
+  const cars = finderCars(), x = xang.ron95(), d = xang.dau();
+  const types = Object.fromEntries(Object.entries(oto.KIEU).filter(([k]) => cars.some((c) => c.type === k)));
+  return {
+    view: 'pages/tim-o-to',
+    data: {
+      ...meta({
+        css: CSS,
+        title: 'Tìm ô tô hợp với bạn theo ngân sách và nhu cầu',
+        description: fitDesc(`Chọn ngân sách, số người, kiểu dáng, nhiên liệu, trang bị an toàn, hãng: web lọc ${cars.length} mẫu ô tô, xếp theo giá lăn bánh cộng tiền xăng ${YEARS} năm.`, ['Số nào thiếu nguồn thì ghi rõ.']),
+        path: '/tim-o-to',
+        current: '/tim-o-to',
+        crumbs: [{ name: 'Ô tô', path: '/o-to' }, { name: 'Tìm ô tô', path: '/tim-o-to' }],
+      }),
+      groups: carGroups({ budgets: oto.BANDS, types, areas: AREAS, brandNames: [...new Set(cars.map((c) => c.brand))].sort((a, b) => a.localeCompare(b, 'vi')) }),
+      def: FIND_DEFAULT, cars,
+      ctx: { kind: 'o-to', budgets: oto.BANDS.map((b) => ({ ...b, max: Number.isFinite(b.max) ? b.max : null })), fees, ...energy() },
+      carCount: cars.length, years: YEARS, days: DAYS, homeKwh: power.defaultKwh,
+      fuelPrice: formatVND(x.price), dieselPrice: d ? formatVND(d.price) : '', fuelNote: xang.fuelNote(),
+      specSource: ts.source(), feeRules: feeRules(),
     },
   };
 }

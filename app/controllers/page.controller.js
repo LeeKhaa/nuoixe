@@ -103,7 +103,7 @@ export function home(today = moc.vnToday()) {
         ] },
         { title: 'Tra cứu', items: [
           { name: 'Danh sách xe máy', note: `giá, ăn xăng ${cars.length} xe`, href: '/xe' },
-          { name: 'Chọn xe', note: 'tìm theo ngân sách, so 2 xe', href: '/tim-xe' },
+          { name: 'Chọn xe', note: 'xe máy, ô tô theo nhu cầu', href: '/tim-xe' },
           { name: 'Mức phạt xe máy', note: 'tiền phạt, trừ điểm', href: '/muc-phat-xe-may' },
           { name: 'Mức phạt ô tô', note: 'xe con, khách, tải', href: '/muc-phat-o-to' },
         ] },
@@ -122,7 +122,7 @@ export function home(today = moc.vnToday()) {
         { short: 'Xe điện', name: 'Xe điện hay xe xăng', icon: 'battery', href: '/xe-dien-hay-xe-xang' },
         { short: 'Giá xăng', name: 'Giá xăng, dầu hôm nay', icon: 'fuel', href: '/gia-xang' },
         { short: 'Giá xe máy', name: `Danh sách xe máy: giá, ăn xăng ${cars.length} xe`, icon: 'tag', href: '/xe' },
-        { short: 'Tìm xe', name: 'Tìm xe theo ngân sách', icon: 'search', href: '/tim-xe' },
+        { short: 'Tìm xe', name: 'Tìm xe máy, ô tô theo nhu cầu', icon: 'search', href: '/tim-xe' },
         { short: 'So sánh xe', name: 'So sánh 2 xe', icon: 'scale', href: '/so-sanh-xe' },
         { short: 'Giá ô tô', name: `Bảng giá ${oto.all().length} mẫu ô tô`, icon: 'car', href: '/o-to' },
         { short: 'Nuôi ô tô', name: 'Chi phí nuôi ô tô', icon: 'wallet', href: '/chi-phi-nuoi-o-to' },

@@ -19,6 +19,7 @@ export const TOOLS = {
   '/kiem-dinh-khi-thai': { title: 'Kiểm định khí thải xe máy', desc: 'Ngày bắt đầu và hạn theo năm sản xuất' },
   '/thi-bang-lai-xe-may': { title: 'Thi thử bằng lái xe máy', desc: 'Đề ngẫu nhiên như thi thật, có đáp án' },
   '/o-to': { title: 'Bảng giá ô tô', desc: 'Giá niêm yết, lăn bánh, thông số từng phiên bản' },
+  '/tim-o-to': { title: 'Tìm ô tô hợp với bạn', desc: 'Lọc theo ngân sách, số người, kiểu dáng, an toàn' },
   '/gia-lan-banh-o-to': { title: 'Tính giá lăn bánh ô tô', desc: 'Trước bạ theo tỉnh, biển số, đăng kiểm, bảo hiểm' },
   '/tra-gop-o-to': { title: 'Tính trả góp ô tô', desc: 'Lãi ưu đãi, lãi thả nổi, tiền trả từng năm' },
   '/chi-phi-nuoi-o-to': { title: 'Chi phí nuôi ô tô', desc: 'Xăng, phí đường bộ, bảo hiểm, gửi xe mỗi tháng' },
