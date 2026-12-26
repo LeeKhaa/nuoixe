@@ -107,7 +107,7 @@ Ngoại lệ là xe đã **đăng ký tạm thời**: trong thời hạn, tuyế
 
 ## Mẹo để có biển nhanh
 
-- **Kê khai online trước** trên Cổng dịch vụ công hoặc VNeID, ghi lại mã hồ sơ, để khi tới nơi chỉ còn kiểm tra xe.
+- **Kê khai online trước** trên Cổng dịch vụ công hoặc VNeID, ghi lại mã hồ sơ, để khi tới nơi chỉ còn kiểm tra xe. Xe mới còn có cách làm trọn trên mạng, không phải mang xe đi: xem [đăng ký xe máy online](/blog/dang-ky-xe-may-online).
 - **Nộp lệ phí trước bạ xong rồi mới đi đăng ký**, vì chứng từ này nằm trong hồ sơ bắt buộc.
 - **Kiểm tra hóa đơn và giấy tờ nguồn gốc ngay tại cửa hàng**: tên, số căn cước, số khung, số máy phải khớp.
 - **Đi vào đầu tuần** nếu muốn nhận giấy đăng ký sớm, vì thời hạn tính theo ngày làm việc.
