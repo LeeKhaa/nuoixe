@@ -12,8 +12,9 @@ anh:
     ghi_cong: "Honda Việt Nam"
     trang: "https://www.honda.com.vn/xe-may/khuyen-mai/honda-viet-nam-gioi-thieu-sh-mode-2027-hoan-toan-moi-voi-thiet-ke-thoi-thuong-va-dong-co-dat-tieu-chuan-khi-thai-euro-4-xung-dang-la-bieu-tuong-chuan-sang-moi"
     alt: "Hai chiếc Honda SH Mode 2027 màu xanh và trắng"
-  - tim: "new scooters showroom vietnam dealership"
-    alt: "Xe máy trong cửa hàng ở Việt Nam"
+  - ai: "back view of a Vietnamese woman customer standing beside a row of parked automatic scooters inside a bright small motorbike shop in Vietnam, a salesman in plain shirt pointing at a scooter, plain white walls, no signboards, no text anywhere"
+    seed: 1
+    alt: "Khách hỏi giá xe tay ga trong cửa hàng xe máy"
   - pixabay: "6950344"
     alt: "Xe tay ga dừng trước vạch đèn đỏ ở Nha Trang"
   - pexels: "24851361"
@@ -57,7 +58,7 @@ Phần thuế làm mỗi bản đắt thêm **hơn 1 triệu đồng**. Bộ Tà
 
 Cột tháng 10 theo CafeF ngày 15/10/2026, cột tháng 11 theo Doanh nghiệp và Kinh tế Xanh. Hai nơi có thể hỏi những cửa hàng khác nhau, nên hãy xem đây là mặt bằng chung, không phải giá của một đại lý cố định.
 
-![Xe máy trong cửa hàng ở Việt Nam](anh-2)
+![Khách hỏi giá xe tay ga trong cửa hàng xe máy](anh-2)
 
 Đến ngày 16/12/2026, Doanh nghiệp và Kinh tế Xanh ghi mức chênh phổ biến còn {{sl.shmode-chenh-tu}} đến {{sl.shmode-chenh-den}} so với giá đề xuất, tùy bản, màu và khu vực. Cũng có nơi báo cao hơn: Việt Giải Trí ngày 6/12/2026 vẫn nêu mức chênh cao nhất hơn 7 triệu đồng ở bản Thể thao.
 
