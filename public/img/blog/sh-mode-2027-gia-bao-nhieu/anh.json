@@ -1,0 +1,74 @@
+{
+  "hash": "d5482724db81",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "url:https://cdn.honda.com.vn/news-motorbike/September2026/2u6DY6ZCXDYrlq7kvK2c9oRvfyU3SnB5KRakQvXZ.jpeg",
+      "nguon": "url",
+      "moTa": "",
+      "credit": "Ảnh: Honda Việt Nam",
+      "artist": "Honda Việt Nam",
+      "license": "Ảnh báo chí của hãng",
+      "source": "https://www.honda.com.vn/xe-may/khuyen-mai/honda-viet-nam-gioi-thieu-sh-mode-2027-hoan-toan-moi-voi-thiet-ke-thoi-thuong-va-dong-co-dat-tieu-chuan-khi-thai-euro-4-xung-dang-la-bieu-tuong-chuan-sang-moi"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:12741630",
+      "nguon": "pexels",
+      "moTa": "Mechanics wearing uniforms work on motorcycles inside a Honda service center.",
+      "credit": "Ảnh: Quang Nguyen Vinh · Pexels",
+      "artist": "Quang Nguyen Vinh",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/honda-mechanics-at-work-12741630/"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pixabay:6950344",
+      "nguon": "pixabay",
+      "moTa": "street, city life, vietnam, nha trang, traffic",
+      "credit": "Ảnh: harveyzoka · Pixabay",
+      "artist": "harveyzoka",
+      "license": "Giấy phép Pixabay",
+      "source": "https://pixabay.com/photos/street-city-life-vietnam-nha-trang-6950344/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:24851361",
+      "nguon": "pexels",
+      "moTa": "A woman in a purple jacket rides a scooter past a brick wall with vibrant street art.",
+      "credit": "Ảnh: Q. Hưng Phạm · Pexels",
+      "artist": "Q. Hưng Phạm",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/woman-riding-scooter-in-city-24851361/"
+    }
+  ]
+}
