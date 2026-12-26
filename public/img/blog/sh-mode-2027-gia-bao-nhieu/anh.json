@@ -1,5 +1,5 @@
 {
-  "hash": "f8b2ceaace3f",
+  "hash": "a794046ae64a",
   "cover": "cover.jpg",
   "items": [
     {
@@ -28,30 +28,13 @@
         800,
         1200
       ],
-      "spec": "tim:new scooters showroom vietnam dealership:1:",
-      "nguon": "pexels",
-      "query": "new scooters showroom vietnam dealership",
-      "chon": 1,
-      "chosen": "pexels:28655133",
-      "ungVien": [
-        "pexels:28655133",
-        "pexels:5622286",
-        "pexels:5622291",
-        "pexels:33267420",
-        "pexels:33267442",
-        "pexels:38935130",
-        "pexels:5622296",
-        "pexels:24729155",
-        "pixabay:8104131",
-        "pixabay:6753797",
-        "pixabay:5927265",
-        "pixabay:6950344"
-      ],
-      "moTa": "A lineup of colorful motor scooters parked outdoors at a service area, showcasing modern design.",
-      "credit": "Ảnh: Jepret Pret · Pexels",
-      "artist": "Jepret Pret",
-      "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/row-of-modern-motor-scooters-for-sale-outdoors-28655133/"
+      "spec": "ai:back view of a Vietnamese woman customer standing beside a row of parked automatic scooters inside a bright small motorbike shop in Vietnam, a salesman in plain shirt pointing at a scooter, plain white walls, no signboards, no text anywhere:1",
+      "nguon": "ai",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): back view of a Vietnamese woman customer standing beside a row of parked automatic scooters inside a bright small motorbike shop in Vietnam, a salesman in plain shirt pointing at a scooter, plain white walls, no signboards, no text anywhere",
+      "credit": "Ảnh minh họa tạo bằng AI",
+      "artist": "AI",
+      "license": "Ảnh tạo bằng AI",
+      "source": ""
     },
     {
       "file": "3.jpg",
