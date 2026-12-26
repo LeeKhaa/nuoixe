@@ -61,6 +61,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 | 2026-12-25 | gia-xe-o-to-nao-re-nhat | giá xe ô tô nào rẻ nhất |
 | 2026-12-26 | sh-mode-2027-gia-bao-nhieu | SH Mode 2027 giá bao nhiêu |
 | 2026-12-26 | dang-ky-xe-may-online | đăng ký xe máy online |
+| 2026-12-26 | xe-may-nao-hao-xang-nhat | xe máy nào hao xăng nhất |
 
 ## Title/meta đã sửa (để đo lại sau ≥ 14 ngày)
 
@@ -101,6 +102,11 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
   - Kiểm trùng: mua-xe-may-bao-nhieu-ngay-co-bien-so nhắm thời hạn và cách mang xe đi; bài này nhắm thủ tục toàn trình, hai bài link nhau.
   - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: bảng toàn trình và một phần, bốn câu hỏi cửa hàng về phiếu xuất xưởng, thời hạn chỉ chạy sau khi trả lệ phí, chờ biển qua bưu chính thì xe phải nằm nhà; (3) số có nguồn; (4) Thông tư 79/2024 đọc qua bản đăng ở Luật Minh Khuê và tóm tắt của Thư Viện Pháp Luật (đã tính Thông tư 13/2025), chưa đọc được nguyên văn Thông tư 13/2025; (4b) khác nhóm 2 bài còn lại; (4c) nêu rõ hướng dẫn về xe nhập khẩu đang lệch nhau, bài VnExpress 2024 viết theo thông tư cũ; (5) không trùng; (6) link /gia-lan-banh, /muc-phat-xe-may, /luat-xe-may, 2 trang xe, 2 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: mở seo-research; các skill còn lại rà theo tiêu chí trong dang-bai.md, không chạy gói.
   - Ảnh (Pexels, xem lưới rồi ghim): 40611561 (thumbnail), 33267442 (đã dùng ở bài khác), 38550798, 39948199.
+- **Chiều (16:13)**: đăng xe-may-nao-hao-xang-nhat (từ khóa "xe máy nào hao xăng nhất", phụ "xe máy hao xăng là do đâu"; https://camnangxeviet.com/blog/xe-may-nao-hao-xang-nhat, PR #132), chủ đề 3 của kế hoạch (15/25), nhóm xang-chi-phi (bài nhóm này gần nhất 19/12), cụm Chọn xe. Không thêm ô số mới.
+  - Title, 3 phương án: "…? Có xe bị mang tiếng oan" (chọn: nguyên cụm tìm kiếm, tò mò, bài có giải thích, không lộ tên xe); "…? Xem bảng trước khi chọn mua"; "…? Tính thử tiền xăng cả tháng".
+  - Kiểm trùng: bài 1-lit-xang-xe-may-di-duoc-bao-nhieu-km có một mục H2 trùng nguyên từ khóa và đã cũ (chưa tính SH350i mới thêm hôm nay). Đã sửa số, đổi H2 đó sang "Xe nào đi được ít km nhất với 1 lít xăng?" để hai bài không tranh nhau.
+  - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: Winner R bị xếp oan vì đo UDC, đọc dòng Chu trình thử trên nhãn năng lượng, bao lâu tiền xăng ăn hết phần rẻ của Sirius chế hòa khí, sách Honda cấm tự vệ sinh lọc gió; (3) số có nguồn, phần tự tính ghi rõ giả định; (4) Thông tư 69/2025/TT-BXD đọc bản trên cổng Chính phủ, mẫu nhãn xe máy ở Phụ lục II; (4b) khác nhóm 2 bài còn lại; (4c) nêu rõ bảng thiếu Vespa, SYM, Suzuki, mô tô nhập; (5) đã xử lý trùng như trên; (6) link /chi-phi-nuoi-xe, /so-sanh-xe, /chon-xe-may, 8 trang xe, 3 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: mở seo-research; các skill còn lại rà theo tiêu chí trong dang-bai.md, không chạy gói.
+  - Ảnh: Pexels 35022880 (thumbnail) và 41067372 (đều đã dùng ở bài khác), ảnh trang sản phẩm Honda Việt Nam cho SH350i và Winner R.
 - **Việc dở**: sau 01/01/2027 đổi câu mở đầu và cột giá của bài SH Mode sang mức VAT 10%, xem lại giá đại lý.
 - **Đã thêm SH350i** vào data/xe.json (giá, thông số từ trang Honda Việt Nam, tra 26/12/2026), kiem-bai không còn bắt số trong tên xe. Bài "SH 350i 2027 giá bao nhiêu" để cho một lượt đăng thường lệ sau (bán từ 9/1/2027), không đăng thêm ngoài lịch.
 

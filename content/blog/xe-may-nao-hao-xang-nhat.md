@@ -8,19 +8,19 @@ category: chon-xe
 tool: /chi-phi-nuoi-xe
 cars: [sh350i, cbr150r, winner-r, sh160i, sirius, sirius-fi]
 anh:
-  - tim: "refueling motorcycle petrol pump vietnam"
-    alt: "Người đi xe máy đổ xăng ở cây xăng"
+  - pexels: "35022880"
+    alt: "Người đi xe máy ghé cây xăng Petrolimex buổi tối"
   - url: "https://cdn.honda.com.vn/motorbikes/December2026/ZPQW0Fp0KtJQAdbqgePs.png"
     ghi_cong: "Honda Việt Nam"
     trang: "https://www.honda.com.vn/xe-may/san-pham/sh350i?category=2"
-    alt: "Xe tay ga Honda SH350i đời 2027"
+    alt: "Xe tay ga Honda SH350i đời 2027 màu bạc"
   - url: "https://cdn.honda.com.vn/motorbikes/September2025/erlfYlFlxAtGmCytceIn.jpg"
     ghi_cong: "Honda Việt Nam"
     trang: "https://www.honda.com.vn/xe-may/san-pham/winner-r"
-    alt: "Honda Winner R chụp ở góc nghiêng"
+    alt: "Hai chiếc Honda Winner R màu đỏ và màu xanh rêu"
   - pexels: "41067372"
     alt: "Thợ ngồi kiểm tra xe máy bên vỉa hè"
-summary: "Hỏi xe máy nào hao xăng nhất, mỗi người chỉ một xe, và thường là chiếc họ từng bực mình ở cây xăng. Xếp theo số hãng công bố thì có mẫu đứng gần đầu bảng chỉ vì được đo theo cách khác, còn có mẫu xe số bình dân lại tốn hơn nhiều xe ga. Tìm thử xe của bạn trong bảng dưới đây, rồi xem nó tốn thật hay bị oan."
+summary: "Hỏi xe máy nào hao xăng nhất, mỗi người chỉ một xe, và thường là chiếc họ từng bực mình ở cây xăng. Xếp theo số hãng công bố thì có mẫu đứng gần đầu bảng chỉ vì được đo theo cách khác, còn có mẫu xe số bình dân lại tốn hơn cả vài mẫu xe ga. Tìm thử xe của bạn trong bảng dưới đây, rồi xem nó tốn thật hay bị oan."
 faq:
   - q: "Xe số nào hao xăng nhất?"
     a: "Trong các xe số có số liệu trên site, {{sirius.ten}} bản dùng chế hòa khí có mức hãng công bố cao nhất: {{sirius.l100}} lít/100 km. Bản phun xăng {{sirius-fi.ten}} chỉ {{sirius-fi.l100}}."
@@ -56,7 +56,7 @@ Nhìn bảng, nhiều người sẽ nghĩ {{winner-r.ten}} tốn xăng hơn hẳ
 
 Hai con số đo bằng hai cách thì không so trực tiếp được. Honda cũng cho biết mức tiêu thụ thực tế của hai đời xe không chênh nhiều. Phần giải thích đầy đủ nằm ở bài [Winner R ăn xăng bao nhiêu](/blog/vi-sao-winner-r-an-xang-cao-hon-winner-x).
 
-![Honda Winner R chụp ở góc nghiêng](anh-3)
+![Hai chiếc Honda Winner R màu đỏ và màu xanh rêu](anh-3)
 
 **Mẹo khi đi xem xe:** đọc nhãn năng lượng trên xe, đừng chỉ nghe người bán. Theo Thông tư 69/2025/TT-BXD, áp dụng từ 01/01/2026, mẫu nhãn dành cho xe máy chạy xăng có hai dòng đáng đọc cùng lúc:
 
@@ -99,7 +99,7 @@ Như vậy, **người đi xa hoặc định giữ xe lâu nên nghiêng về b�
 
 Không hẳn. Đi 30 km mỗi ngày, {{sh350i.ten}} tốn khoảng {{sh350i.xang30}} tiền xăng một tháng, còn {{vision.ten}} khoảng {{vision.xang30}}. Phần chênh đó nhỏ so với giá mua, vì {{sh350i.ten}} có giá đề xuất từ {{sh350i.gia}}, gấp nhiều lần {{vision.gia}} của {{vision.ten}}.
 
-![Xe tay ga Honda SH350i đời 2027](anh-2)
+![Xe tay ga Honda SH350i đời 2027 màu bạc](anh-2)
 
 Cách nghĩ thực tế hơn là chia theo quãng đường:
 
