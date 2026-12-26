@@ -427,6 +427,8 @@ test('trang giá xăng, xe điện, phí sang tên: kết quả dựng sẵn, c�
   // Bảng đổ N nghìn được bao nhiêu lít, đổ đầy bình từng xe (link tới trang xe)
   assert.match(gx, /id="gx-lit"/);
   assert.match(gx, /<th scope="row">20\.000\sđ<\/th><td class="is-num"[^>]*>[\d,]+<\/td>/);
+  assert.match(gx, /<h1[^>]*>Giá xăng, dầu hôm nay/);
+  assert.doesNotMatch(gx, /[Vv]ùng 2/); // chủ web 26/12: chỉ dùng giá vùng 1
   assert.match(gx, /id="gx-tank"/);
   assert.match(gx, /<a href="\/xe\/vision">Honda Vision<\/a><\/th><td class="is-num"[^>]*>4,8<\/td><td class="is-num"[^>]*>khoảng [\d.]+\s?đ</);
   const xd = read('/xe-dien-hay-xe-xang/index.html');
@@ -741,12 +743,13 @@ test('trang quản trị: noindex, không vào sitemap, robots chặn, có dữ 
 
 test('fuelTables: số lít = tiền ÷ giá, tiền đổ đầy = bình × giá làm tròn 100 đ', async () => {
   const { fuelTables } = await import('../app/controllers/thongtin.controller.js');
-  const t = fuelTables(20000, [
+  const t = fuelTables(20000, { priceDau: 25000, models: [
     { slug: 'vision', fullName: 'Honda Vision', tank: 4.8, fuel: { l100: 1.88 } },
     { slug: 'wave-alpha-110', fullName: 'Honda Wave Alpha 110', tank: 3.7, fuel: { l100: 1.72 } },
     { slug: 'khong-binh', fullName: 'Xe X', tank: null, fuel: { l100: 2 } },
-  ]);
+  ] });
   assert.equal(t.byAmount[0].lit, '1');
+  assert.equal(t.byAmount[0].litDau, '0,8');
   assert.deepEqual(t.byAmount[0].km.map((k) => k.v), [53, 58]);
   assert.deepEqual(t.fullTank.map((x) => x.slug), ['wave-alpha-110', 'vision']);
   assert.match(t.fullTank[1].money, /^96\.000\s?đ$/);

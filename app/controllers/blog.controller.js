@@ -33,7 +33,7 @@ const TOOL_LINKS = [
   { href: '/tra-gop-xe-may', name: 'Tính trả góp', icon: ICONS.calc },
   { href: '/so-sanh-xe', name: 'So sánh xe', icon: ICONS['chon-xe'] },
   { href: '/gia-lan-banh', name: 'Giá lăn bánh', icon: ICONS.doc },
-  { href: '/gia-xang', name: 'Giá xăng hôm nay', icon: ICONS.fuel },
+  { href: '/gia-xang', name: 'Giá xăng, dầu hôm nay', icon: ICONS.fuel },
 ];
 // Bỏ dấu để tìm "lai phang" ra "Lãi phẳng"
 export const fold = (s) => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase();
@@ -255,7 +255,7 @@ export const AI_LINKS = {
   '/gia-lan-banh': 'giá lăn bánh (giá xe + trước bạ + biển số + bảo hiểm)',
   '/tim-xe': 'tìm xe theo ngân sách',
   '/xe': 'bảng giá và mức ăn xăng các xe',
-  '/gia-xang': 'giá xăng hiện tại và các kỳ điều chỉnh',
+  '/gia-xang': 'giá xăng, dầu hiện tại và các kỳ điều chỉnh',
   '/xe-dien-hay-xe-xang': 'so xe điện và xe xăng',
   '/phi-sang-ten-xe': 'phí sang tên xe máy',
   '/muc-phat-xe-may': 'mức phạt vi phạm giao thông xe máy',

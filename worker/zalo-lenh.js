@@ -4,7 +4,7 @@ import { adminCall } from './admin.js';
 import { buildStatus } from './admin-flow.js';
 import { gh, mainHead, commitFiles, toB64, vnNow, tokenInfo } from './admin-core.js';
 import { slugify } from '../app/models/blog.rules.js';
-import { ron95 } from '../app/models/xang.model.js';
+import { ron95, dau } from '../app/models/xang.model.js';
 import { list as mocList, vnToday } from '../app/models/moc.model.js';
 import { decide } from './bot-viec.js';
 
@@ -179,7 +179,7 @@ export async function lenh(env, chat, text, now = new Date()) {
       if (c.arg && !/^#?\d+$/.test(c.arg)) return `Ghi số việc, vd. "${c.cmd === 'duyet' ? 'duyệt' : 'từ chối'} 12".`;
       return (await decide(env, c.arg.replace('#', ''), c.cmd === 'duyet', now)).text;
     }
-    case 'xang': { const x = ron95(); return `Giá xăng trên web: ${x.product}\n${money(x.price)} (vùng 1), ${money(x.priceRegion2)} (vùng 2)\nÁp dụng từ ${x.effective.replace('T', ' ')}. Nguồn: ${x.source?.name || 'Petrolimex'}`; }
+    case 'xang': { const x = ron95(), y = dau(); return `Giá trên web (vùng 1)\n${x.product}: ${money(x.price)}${y ? `\n${y.product}: ${money(y.price)}` : ''}\nÁp dụng từ ${x.effective.replace('T', ' ')}. Nguồn: ${x.source?.name || 'Petrolimex'}`; }
     case 'cao-xang': return caoXang(env, chat, now);
     case 'tinh-hinh': return tinhHinh(env);
     case 'luot': return luot(env);

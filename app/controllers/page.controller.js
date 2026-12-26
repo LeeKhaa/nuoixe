@@ -1,7 +1,8 @@
 // Controller: nhận yêu cầu → (gọi model) → chọn view + dữ liệu cho view.
 // Không tự tính toán; công thức nằm trong app/models.
 import * as blog from '../models/blog.model.js';
-import { ron95, dau, change } from '../models/xang.model.js';
+import { ron95 } from '../models/xang.model.js';
+import { fuelBlock } from './khoi-xang.js';
 import { fuelMonthly } from '../models/chiphi.model.js';
 import * as moc from '../models/moc.model.js';
 import fees from '../../data/phi-lan-banh.json' with { type: 'json' };
@@ -14,17 +15,6 @@ import * as cum from '../models/cum.model.js';
 
 const WEEKDAYS = ['Chủ nhật', 'Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sáu', 'Thứ Bảy'];
 const weekday = (iso) => WEEKDAYS[new Date(`${iso.slice(0, 10)}T00:00:00Z`).getUTCDay()];
-
-// Khối giá xăng, dầu (vùng 1): mỗi loại một nửa khung, kèm chênh so với kỳ trước
-function fuelItem(name, x) {
-  if (!x) return null;
-  const d = change(x)?.diff;
-  return {
-    name, price: formatSo(x.price), date: formatDate(x.effective.slice(0, 10)), time: x.effective.slice(11, 16),
-    ...(d ? { dir: d < 0 ? 'down' : 'up', arrow: d < 0 ? '▼' : '▲', word: d < 0 ? 'giảm' : 'tăng', diff: formatSo(Math.abs(d)) } : {}),
-  };
-}
-const fuelBlock = () => [fuelItem('Xăng E10 RON 95-III', ron95()), fuelItem('Dầu DO 0,05S-II', dau())].filter(Boolean);
 
 // Khối thuế phí khi mua xe mới: bảng theo khu vực
 function feesBlock() {
@@ -133,7 +123,7 @@ export function home(today = moc.vnToday()) {
         { short: 'Trả góp', name: 'Tính trả góp xe máy', icon: 'installment', href: '/tra-gop-xe-may' },
         { short: 'Lăn bánh', name: 'Giá lăn bánh', icon: 'receipt', href: '/gia-lan-banh' },
         { short: 'Xe điện', name: 'Xe điện hay xe xăng', icon: 'battery', href: '/xe-dien-hay-xe-xang' },
-        { short: 'Giá xăng', name: 'Giá xăng hôm nay', icon: 'fuel', href: '/gia-xang' },
+        { short: 'Giá xăng', name: 'Giá xăng, dầu hôm nay', icon: 'fuel', href: '/gia-xang' },
         { short: 'Giá xe máy', name: `Danh sách xe máy: giá, ăn xăng ${cars.length} xe`, icon: 'tag', href: '/xe' },
         { short: 'Tìm xe', name: 'Tìm xe theo ngân sách', icon: 'search', href: '/tim-xe' },
         { short: 'So sánh xe', name: 'So sánh 2 xe', icon: 'scale', href: '/so-sanh-xe' },

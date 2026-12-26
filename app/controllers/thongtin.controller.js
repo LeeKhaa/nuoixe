@@ -1,7 +1,7 @@
 // 3 trang: Giá xăng và lịch sử, Xe điện hay xe xăng, Phí sang tên xe cũ.
 // Kết quả dựng sẵn bằng model; JS trên trang tính lại khi đổi lựa chọn.
 import { site } from '../config.js';
-import { ron95, nextAdjustment } from '../models/xang.model.js';
+import { ron95, dau, nextAdjustment } from '../models/xang.model.js';
 import * as xe from '../models/xe.model.js';
 import { lineChart } from '../models/bieudo.js';
 import { chargeCost, monthKwh, DAYS } from '../models/dien.model.js';
@@ -16,6 +16,7 @@ import phat from '../../data/phat-xe-may.json' with { type: 'json' };
 import phatOto from '../../data/phat-o-to.json' with { type: 'json' };
 import { formatVND, formatSo } from '../models/so.js';
 import { meta, formatDate } from './shared.js';
+import { fuelBlock, delta, TEN } from './khoi-xang.js';
 
 const json = (o) => JSON.stringify(o).replace(/</g, '\\u003c');
 const src = (s) => ({ ...s, date: s.accessed ? formatDate(s.accessed) : '' });
@@ -38,36 +39,35 @@ export function giaXang(today = vnToday()) {
   const chart = (n, opts) => {
     const ky = old.slice(-n);
     return lineChart(ky.map((i) => dm(i.effective)), [
-      { id: 'xang', name: 'Xăng E10 RON 95-III', values: ky.map((i) => i.price) },
-      { id: 'dau', name: 'Dầu DO 0,05S-II', values: ky.map((i) => i.dau ?? null) },
+      { id: 'xang', name: TEN.xang, values: ky.map((i) => i.price) },
+      { id: 'dau', name: TEN.dau, values: ky.map((i) => i.dau ?? null) },
     ], opts);
   };
-  const prev = items[1];
+  const y = dau();
+  const luc = (e) => `${e.slice(11, 16)} ${formatDate(e.slice(0, 10))}`;
+  const ngay = formatDate(x.effective.slice(0, 10));
   const next = nextAdjustment(x.effective, today);
   return {
     view: 'pages/gia-xang',
     data: {
       ...meta({
-        title: `Giá xăng hôm nay: E10 RON 95 ${formatVND(x.price)}/lít (từ ${formatDate(x.effective.slice(0, 10))})`,
-        description: `Giá xăng E10 RON 95-III kỳ này ${formatVND(x.price)}/lít (vùng 1, Petrolimex, từ ${formatDate(x.effective.slice(0, 10))}). Biểu đồ và bảng giá qua từng kỳ điều chỉnh, mỗi kỳ có link thông cáo gốc.`,
+        title: `Giá xăng hôm nay ${formatVND(x.price)}${y ? `, giá dầu ${formatVND(y.price)}` : ''} (từ ${ngay})`,
+        description: `Giá xăng E10 RON 95-III ${formatVND(x.price)}/lít${y ? `, dầu DO 0,05S-II ${formatVND(y.price)}/lít` : ''} (vùng 1, Petrolimex, từ ${ngay}). Biểu đồ và bảng giá từng kỳ, có link thông cáo.`,
         path: '/gia-xang',
         current: '/gia-xang',
-        crumbs: [{ name: 'Giá xăng', path: '/gia-xang' }],
+        crumbs: [{ name: 'Giá xăng, dầu', path: '/gia-xang' }],
       }),
-      price: formatVND(x.price), region2: formatVND(x.priceRegion2),
-      time: x.effective.slice(11, 16), date: formatDate(x.effective.slice(0, 10)),
-      product: x.product, source: x.source,
-      change: prev ? { down: x.price < prev.price, same: x.price === prev.price, diff: formatVND(Math.abs(x.price - prev.price)), date: formatDate(prev.effective.slice(0, 10)) } : null,
+      price: formatVND(x.price), fuels: fuelBlock(),
+      // Giá dầu đọc riêng, có lúc chậm hơn giá xăng một kỳ: khi đó ghi rõ từng loại
+      since: y && y.effective !== x.effective ? `xăng ${luc(x.effective)}, dầu ${luc(y.effective)}` : luc(x.effective),
       next: next ? formatDate(next) : null,
       chartD: chart(12, { w: 1160, h: 260 }), chartM: chart(8, { w: 360, h: 230, labelAll: 4 }), // điện thoại: chỉ ghi số ở điểm cao, thấp, kỳ mới nhất (khỏi đè chữ)
-      count: items.length,
       rows: items.map((i, k) => {
         const p = items[k + 1];
-        return { time: i.effective.slice(11, 16), date: formatDate(i.effective.slice(0, 10)), iso: i.effective.slice(0, 10), v1: formatVND(i.price), v2: formatVND(i.priceRegion2), url: i.url,
-          delta: p ? (i.price === p.price ? 'không đổi' : `${i.price < p.price ? '▼' : '▲'} ${formatVND(Math.abs(i.price - p.price))}`) : '–', down: p && i.price < p.price, up: p && i.price > p.price };
+        const o = (gia, truoc) => (gia ? { price: formatVND(gia), ...delta(truoc ? gia - truoc : 0) } : null);
+        return { time: i.effective.slice(11, 16), date: formatDate(i.effective.slice(0, 10)), iso: i.effective.slice(0, 10), url: i.url, xang: o(i.price, p?.price), dau: o(i.dau, p?.dau) };
       }),
-      since: formatDate(items.at(-1).effective.slice(0, 10)),
-      ...fuelTables(x.price),
+      ...fuelTables(x.price, { priceDau: y?.price }),
     },
   };
 }
@@ -75,13 +75,13 @@ export function giaXang(today = vnToday()) {
 // Bảng tính từ giá kỳ này: đổ N nghìn được bao nhiêu lít; đổ đầy bình từng xe hết bao nhiêu (dung tích bình theo hãng).
 const AMOUNTS = [20000, 30000, 50000, 100000];
 const POPULAR = ['vision', 'wave-alpha-110'];
-export function fuelTables(price, models = onSale()) {
-  const lit = (v) => (Math.round((v / price) * 100) / 100).toLocaleString('vi-VN');
+export function fuelTables(price, { models = onSale(), priceDau = null } = {}) {
+  const lit = (v, gia = price) => (Math.round((v / gia) * 100) / 100).toLocaleString('vi-VN');
   const pop = POPULAR.map((s) => models.find((m) => m.slug === s)).filter((m) => m?.fuel?.l100);
   const km = (v, m) => Math.round(((v / price) / m.fuel.l100) * 100);
   return {
-    popular: pop.map((m) => ({ name: m.fullName })),
-    byAmount: AMOUNTS.map((v) => ({ money: formatVND(v), lit: lit(v), km: pop.map((m) => ({ v: km(v, m) })) })),
+    popular: pop.map((m) => ({ name: m.name })),
+    byAmount: AMOUNTS.map((v) => ({ money: formatVND(v), lit: lit(v), litDau: priceDau ? lit(v, priceDau) : null, km: pop.map((m) => ({ v: km(v, m) })) })),
     fullTank: models.filter((m) => m.tank).sort((a, b) => a.tank - b.tank || a.fullName.localeCompare(b.fullName, 'vi'))
       .map((m) => ({ slug: m.slug, name: m.fullName, tank: m.tank.toLocaleString('vi-VN'), money: formatVND(Math.round((m.tank * price) / 100) * 100) })),
   };

@@ -11,7 +11,7 @@ export const TOOLS = {
   '/xe': { title: 'Danh sách xe', desc: 'Giá niêm yết hãng, mức ăn xăng, bình xăng' },
   '/so-sanh-xe': { title: 'So sánh 2 xe máy', desc: 'Giá lăn bánh, ăn xăng, tổng chi phí sau 3 năm' },
   '/gia-lan-banh': { title: 'Tính giá lăn bánh', desc: 'Giá xe + trước bạ + biển số + bảo hiểm' },
-  '/gia-xang': { title: 'Giá xăng hôm nay', desc: 'Giá vùng 1, vùng 2 và các kỳ điều chỉnh' },
+  '/gia-xang': { title: 'Giá xăng, dầu hôm nay', desc: 'Giá vùng 1 và các kỳ điều chỉnh' },
   '/xe-dien-hay-xe-xang': { title: 'Xe điện hay xe xăng', desc: 'So tiền sạc với tiền xăng mỗi tháng' },
   '/phi-sang-ten-xe': { title: 'Phí sang tên xe máy', desc: 'Lệ phí trước bạ và đăng ký khi mua xe cũ' },
   '/muc-phat-xe-may': { title: 'Mức phạt lỗi xe máy', desc: 'Tra mức phạt và trừ điểm bằng lái' },

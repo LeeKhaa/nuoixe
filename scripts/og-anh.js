@@ -25,7 +25,7 @@ export const PAGES = {
   'tra-gop-o-to': ['Ô tô', 'Mua ô tô trả góp', 'Lãi ưu đãi, lãi sau ưu đãi, tiền trả từng năm'],
   'chi-phi-nuoi-o-to': ['Ô tô', 'Chi phí nuôi ô tô mỗi tháng', 'Xăng, phí đường bộ, bảo hiểm, gửi xe, bảo dưỡng'],
   'so-sanh-o-to': ['Ô tô', 'So sánh 2 ô tô', 'Giá, lăn bánh, thông số từng phiên bản'],
-  'gia-xang': ['Tra cứu', 'Giá xăng hôm nay', 'Giá vùng 1, vùng 2 và lịch sử các kỳ điều chỉnh'],
+  'gia-xang': ['Tra cứu', 'Giá xăng, dầu hôm nay', 'Giá vùng 1 và lịch sử các kỳ điều chỉnh'],
   'kiem-dinh-khi-thai': ['Tra cứu', 'Xe máy có phải kiểm định khí thải?', 'Ngày bắt đầu, mức khí thải và hạn cuối theo năm sản xuất'],
   'muc-phat-xe-may': ['Tra cứu', 'Mức phạt lỗi xe máy', 'Vượt đèn đỏ, nồng độ cồn, mũ bảo hiểm, trừ điểm bằng lái'],
   'muc-phat-o-to': ['Tra cứu', 'Mức phạt lỗi ô tô', 'Đủ lỗi ô tô, xe khách, xe tải theo NĐ 168, sửa đổi NĐ 238'],

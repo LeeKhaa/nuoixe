@@ -335,6 +335,15 @@ form.mp-filter.tk-card {
 .t-cards tbody td[data-l]::before { content: attr(data-l); display: block; font-size: 13px; line-height: 18px; color: var(--muted); font-weight: 400; }
 .t-cards tbody td[data-l=""]::before { display: none; }
 .t-cards tbody td.is-num { font-size: 16px; line-height: 24px; }
+/* Thẻ 2 cột bằng nhau: ô bên phải căn sát mép phải */
+.t-cards--2 tbody tr { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.t-cards--2 tbody td:nth-child(odd) { text-align: right !important; }
+.tk-card__h .t-small { flex: none; }
+/* Giá qua các kỳ: mỗi ô có giá bên trái, mức tăng giảm sát mép phải như khung giá đầu trang */
+.gx-ky tbody td:nth-child(odd) { text-align: left !important; }
+.gx-gia { display: flex; justify-content: space-between; }
+.gx-gia__d { min-width: 0; }
+.gx-gia .hm-delta { font-size: 13px; }
 /* Bảng số liệu: nút Chép nằm cuối hàng, bên phải */
 .sl-t.t-cards tbody td:last-child { justify-self: end; align-self: end; }
 .sl-grp { gap: 0; border-top: 1px solid var(--line); }

@@ -43,7 +43,7 @@ export const MENU = [
   ] },
   { title: 'Tra cứu', links: [
     { label: 'Danh sách xe', href: '/xe' },
-    { label: 'Giá xăng hôm nay', href: '/gia-xang' },
+    { label: 'Giá xăng, dầu hôm nay', href: '/gia-xang' },
     { label: 'Kiểm định khí thải', href: '/kiem-dinh-khi-thai' },
   ],
   // Chỉ ở chân trang (trên menu đã có mục riêng)

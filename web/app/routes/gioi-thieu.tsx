@@ -18,7 +18,7 @@ export default function GioiThieu({ loaderData: d }: Route.ComponentProps) {
         <ul>
           <li><b>Công cụ tính</b>: <a href="/chi-phi-nuoi-xe">chi phí nuôi xe</a>, <a href="/tra-gop-xe-may">trả góp xe máy</a>, <a href="/gia-lan-banh">giá lăn bánh</a>, <a href="/so-sanh-xe">so sánh 2 xe</a>, <a href="/xe-dien-hay-xe-xang">xe điện hay xe xăng</a>, <a href="/phi-sang-ten-xe">phí sang tên xe cũ</a>.</li>
           <li><b>Ô tô</b>: <a href="/o-to">bảng giá và thông số</a>, <a href="/gia-lan-banh-o-to">giá lăn bánh</a>, <a href="/tra-gop-o-to">trả góp</a>, <a href="/chi-phi-nuoi-o-to">chi phí nuôi</a>, <a href="/so-sanh-o-to">so sánh 2 xe</a>.</li>
-          <li><b>Tra cứu</b>: <a href="/gia-xang">giá xăng hôm nay</a>, <a href="/muc-phat-xe-may">mức phạt xe máy</a>, <a href="/muc-phat-o-to">mức phạt ô tô</a>, <a href="/xe">giá và mức ăn xăng các mẫu xe</a>, <a href="/kiem-dinh-khi-thai">kiểm định khí thải</a>.</li>
+          <li><b>Tra cứu</b>: <a href="/gia-xang">giá xăng, dầu hôm nay</a>, <a href="/muc-phat-xe-may">mức phạt xe máy</a>, <a href="/muc-phat-o-to">mức phạt ô tô</a>, <a href="/xe">giá và mức ăn xăng các mẫu xe</a>, <a href="/kiem-dinh-khi-thai">kiểm định khí thải</a>.</li>
           <li><b>Thi bằng lái</b>: ôn và thi thử <a href="/thi-bang-lai-xe-may">bằng lái xe máy A1, A</a>, <a href="/thi-bang-lai-mo-to-b1">mô tô B1</a>, <a href="/thi-bang-lai-o-to">ô tô</a>; thi được cả khi mất mạng.</li>
           <li><b><a href="/blog">Blog</a></b>: hướng dẫn mua xe, bảo dưỡng, luật giao thông, có nguồn và ngày cập nhật.</li>
         </ul>

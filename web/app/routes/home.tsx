@@ -7,25 +7,13 @@ import { page } from '../lib/legacy';
 import { PostThumb } from '../components/blog/PostThumb';
 import { fuelMonthly } from '../../../app/models/chiphi.model.js';
 import { parseSo, formatSo, formatVND } from '../../../app/models/so.js';
+import { FuelPair, type Fuel } from '../components/FuelPair';
 
 type QCar = { slug: string; name: string; l100: number; selected: boolean };
 type Quick = { km: number; days: number; price: number; brands: { brand: string; cars: QCar[] }[] };
-type Fuel = { name: string; price: string; date: string; time: string; dir?: string; arrow?: string; word?: string; diff?: string };
 type Mile = { date: string; dateText: string; title: string; desc: string; done: boolean };
 
 export const loader = () => page.home().data as ViewData;
-
-// Một nửa khung giá: tên loại, vùng 1 + ngày áp dụng cùng hàng, giá và mức tăng giảm
-const FuelItem = ({ x }: { x: Fuel }) => (
-  <div className="hm-fuel__i">
-    <h3 className="hm-fuel__n">{x.name}</h3>
-    <dl className="hm-fuel__d">
-      <dt>Vùng 1 <span className="hm-fuel__date">từ {x.time} {x.date}</span></dt>
-      <dd className="hm-fuel__price"><strong>{x.price}</strong><span>đ/lít</span>
-        {x.dir && <span className={`hm-delta hm-delta--${x.dir}`}><span aria-hidden="true">{x.arrow}</span><span className="visually-hidden">{x.word}</span> {x.diff}</span>}</dd>
-    </dl>
-  </div>
-);
 
 // Khung "Tiền xăng mỗi tháng": tính lại bằng model của trang Chi phí khi đổi xe hoặc quãng đường
 function QuickFuel({ q }: { q: Quick }) {
@@ -119,7 +107,7 @@ export default function Home({ loaderData: d }: Route.ComponentProps) {
           {d.quick && <QuickFuel q={d.quick} />}
           <section className="hm-fuel" aria-labelledby="gia-xang">
             <div className="hm-panel__h"><h2 id="gia-xang">Giá xăng, dầu hôm nay</h2><a href="/gia-xang">Lịch sử giá</a></div>
-            <div className="hm-fuel__g">{fuels.map((x) => <FuelItem x={x} key={x.name} />)}</div>
+            <FuelPair fuels={fuels} />
           </section>
         </div>
       </section>
