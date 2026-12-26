@@ -12,11 +12,10 @@ anh:
     ghi_cong: "Honda Việt Nam"
     trang: "https://www.honda.com.vn/xe-may/khuyen-mai/honda-viet-nam-gioi-thieu-sh-mode-2027-hoan-toan-moi-voi-thiet-ke-thoi-thuong-va-dong-co-dat-tieu-chuan-khi-thai-euro-4-xung-dang-la-bieu-tuong-chuan-sang-moi"
     alt: "Hai chiếc Honda SH Mode 2027 màu xanh và trắng"
-  - ai: "back view of a Vietnamese woman customer standing beside a row of parked automatic scooters inside a bright small motorbike shop in Vietnam, a salesman in plain shirt pointing at a scooter, plain white walls, no signboards, no text anywhere"
-    seed: 1
-    alt: "Khách hỏi giá xe tay ga trong cửa hàng xe máy"
+  - pexels: "12741630"
+    alt: "Bên trong một cửa hàng ủy nhiệm Honda ở Việt Nam"
   - pixabay: "6950344"
-    alt: "Xe tay ga dừng trước vạch đèn đỏ ở Nha Trang"
+    alt: "Xe máy dừng sau vạch ở ngã tư, Nha Trang"
   - pexels: "24851361"
     alt: "Người phụ nữ đi xe tay ga qua bức tường gạch cũ"
 summary: "Biết SH Mode 2027 giá bao nhiêu trên bảng của hãng vẫn chưa đủ, vì ra cửa hàng bạn thường nghe một con số khác. Có nơi báo giá đã gồm giấy tờ, có nơi chưa, mà thuế lại sắp đổi. Xem bảng giá từng bản, mức chênh ba tháng qua và năm câu nên hỏi trước khi đưa tiền cọc."
@@ -58,7 +57,7 @@ Phần thuế làm mỗi bản đắt thêm **hơn 1 triệu đồng**. Bộ Tà
 
 Cột tháng 10 theo CafeF ngày 15/10/2026, cột tháng 11 theo Doanh nghiệp và Kinh tế Xanh. Hai nơi có thể hỏi những cửa hàng khác nhau, nên hãy xem đây là mặt bằng chung, không phải giá của một đại lý cố định.
 
-![Khách hỏi giá xe tay ga trong cửa hàng xe máy](anh-2)
+![Bên trong một cửa hàng ủy nhiệm Honda ở Việt Nam](anh-2)
 
 Đến ngày 16/12/2026, Doanh nghiệp và Kinh tế Xanh ghi mức chênh phổ biến còn {{sl.shmode-chenh-tu}} đến {{sl.shmode-chenh-den}} so với giá đề xuất, tùy bản, màu và khu vực. Cũng có nơi báo cao hơn: Việt Giải Trí ngày 6/12/2026 vẫn nêu mức chênh cao nhất hơn 7 triệu đồng ở bản Thể thao.
 
@@ -87,7 +86,7 @@ Câu đó là: **"Giá này đã gồm giấy tờ chưa?"** Doanh nghiệp và 
 
 **Với đa số người mua, bản Cao cấp đáng tiền nhất, vì đó là bản rẻ nhất có ABS.** Theo Honda Việt Nam, ABS trên SH Mode chống bó cứng bánh trước, giúp xe giữ cân bằng khi phanh gấp. Bản Tiêu chuẩn dùng CBS, tức hệ thống chia lực phanh cho cả hai bánh, không chống bó cứng.
 
-![Xe tay ga dừng trước vạch đèn đỏ ở Nha Trang](anh-3)
+![Xe máy dừng sau vạch ở ngã tư, Nha Trang](anh-3)
 
 Điểm hay nằm ở giá thật. Trên bảng của hãng, từ Tiêu chuẩn lên Cao cấp phải thêm 5 triệu đồng. Nhưng trong cả hai lần báo ghi giá đại lý ở trên, khoảng cách này chỉ còn **3 triệu đồng**, vì bản Tiêu chuẩn bị bán chênh nhiều hơn. Hỏi mua bản Tiêu chuẩn mà không hỏi luôn giá bản Cao cấp là bỏ lỡ chỗ này.
 
