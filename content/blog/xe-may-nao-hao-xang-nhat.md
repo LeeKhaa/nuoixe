@@ -8,14 +8,18 @@ category: chon-xe
 tool: /chi-phi-nuoi-xe
 cars: [sh350i, cbr150r, winner-r, sh160i, sirius, sirius-fi]
 anh:
-  - tim: "vietnam gas station motorbike"
+  - tim: "refueling motorcycle petrol pump vietnam"
     alt: "Người đi xe máy đổ xăng ở cây xăng"
-  - tim: "honda sh scooter vietnam street"
-    alt: "Xe tay ga Honda SH trên phố"
-  - tim: "yamaha sirius motorbike vietnam"
-    alt: "Xe số chạy trên phố Việt Nam"
-  - tim: "motorbike repair shop vietnam mechanic"
-    alt: "Thợ kiểm tra xe máy ở tiệm sửa xe"
+  - url: "https://cdn.honda.com.vn/motorbikes/December2026/ZPQW0Fp0KtJQAdbqgePs.png"
+    ghi_cong: "Honda Việt Nam"
+    trang: "https://www.honda.com.vn/xe-may/san-pham/sh350i?category=2"
+    alt: "Xe tay ga Honda SH350i đời 2027"
+  - url: "https://cdn.honda.com.vn/motorbikes/September2025/erlfYlFlxAtGmCytceIn.jpg"
+    ghi_cong: "Honda Việt Nam"
+    trang: "https://www.honda.com.vn/xe-may/san-pham/winner-r"
+    alt: "Honda Winner R chụp ở góc nghiêng"
+  - pexels: "41067372"
+    alt: "Thợ ngồi kiểm tra xe máy bên vỉa hè"
 summary: "Hỏi xe máy nào hao xăng nhất, mỗi người chỉ một xe, và thường là chiếc họ từng bực mình ở cây xăng. Xếp theo số hãng công bố thì có mẫu đứng gần đầu bảng chỉ vì được đo theo cách khác, còn có mẫu xe số bình dân lại tốn hơn nhiều xe ga. Tìm thử xe của bạn trong bảng dưới đây, rồi xem nó tốn thật hay bị oan."
 faq:
   - q: "Xe số nào hao xăng nhất?"
@@ -52,6 +56,8 @@ Nhìn bảng, nhiều người sẽ nghĩ {{winner-r.ten}} tốn xăng hơn hẳ
 
 Hai con số đo bằng hai cách thì không so trực tiếp được. Honda cũng cho biết mức tiêu thụ thực tế của hai đời xe không chênh nhiều. Phần giải thích đầy đủ nằm ở bài [Winner R ăn xăng bao nhiêu](/blog/vi-sao-winner-r-an-xang-cao-hon-winner-x).
 
+![Honda Winner R chụp ở góc nghiêng](anh-3)
+
 **Mẹo khi đi xem xe:** đọc nhãn năng lượng trên xe, đừng chỉ nghe người bán. Theo Thông tư 69/2025/TT-BXD, áp dụng từ 01/01/2026, mẫu nhãn dành cho xe máy chạy xăng có hai dòng đáng đọc cùng lúc:
 
 - **Tiêu thụ nhiên liệu**: số lít cho 100 km.
@@ -69,8 +75,6 @@ Hai xe cùng chu trình thử thì cứ so số lít. Khác chu trình thì coi 
 | Tay ga máy nhỏ | {{sh-mode-125.ten}} | {{sh-mode-125.l100}} | {{gear-125-hybrid.ten}} | {{gear-125-hybrid.l100}} |
 | Tay ga cỡ 155–160 | {{sh160i.ten}} | {{sh160i.l100}} | {{lexi.ten}} | {{lexi.l100}} |
 | Côn tay (cùng cách đo) | {{cbr150r.ten}} | {{cbr150r.l100}} | Yamaha MT-15 | {{sl.mt15-l100}} |
-
-![Xe số chạy trên phố Việt Nam](anh-3)
 
 Số của MT-15 tra ngày {{sl.mt15-l100.ngay}}, đã làm tròn; cả nhóm có ở bài [xe côn tay nào tiết kiệm xăng nhất](/blog/xe-con-tay-nao-tiet-kiem-xang-nhat). Hai hãng có thể đo khác nhau, nên so trong cùng một hãng vẫn chắc hơn. Bảng cho thấy hai điều dễ bất ngờ:
 
@@ -95,7 +99,7 @@ Như vậy, **người đi xa hoặc định giữ xe lâu nên nghiêng về b�
 
 Không hẳn. Đi 30 km mỗi ngày, {{sh350i.ten}} tốn khoảng {{sh350i.xang30}} tiền xăng một tháng, còn {{vision.ten}} khoảng {{vision.xang30}}. Phần chênh đó nhỏ so với giá mua, vì {{sh350i.ten}} có giá đề xuất từ {{sh350i.gia}}, gấp nhiều lần {{vision.gia}} của {{vision.ten}}.
 
-![Xe tay ga Honda SH trên phố](anh-2)
+![Xe tay ga Honda SH350i đời 2027](anh-2)
 
 Cách nghĩ thực tế hơn là chia theo quãng đường:
 
@@ -109,7 +113,7 @@ Nhập đúng số km của bạn vào [công cụ tính chi phí nuôi xe](/chi
 
 Nếu xe không thuộc nhóm hao mà vẫn phải đổ xăng dày hơn, hãy đo lại trước khi sửa. Đổ đầy bình, ghi số km, đi như thường ngày rồi đổ đầy lại ở cùng cây xăng. Lấy số lít vừa đổ chia cho số km đã đi, nhân 100. Làm hai lần, so với chính xe mình trước đây.
 
-![Thợ kiểm tra xe máy ở tiệm sửa xe](anh-4)
+![Thợ ngồi kiểm tra xe máy bên vỉa hè](anh-4)
 
 Nếu đúng là hao hơn, kiểm tra theo thứ tự từ rẻ đến tốn tiền:
 
