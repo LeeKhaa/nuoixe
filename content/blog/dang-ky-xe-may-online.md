@@ -1,8 +1,8 @@
 ---
 title: "Đăng ký xe máy online: thiếu tờ này là phải dắt xe đi"
 description: "Đăng ký xe máy online có phải mang xe tới công an không? Tờ giấy nào cửa hàng hay quên đưa, chờ biển có được chạy xe? Xem ngay trước khi nhận xe mới."
-date: 2026-12-26T12:30
-draft: true
+date: 2026-12-26T12:24
+reviewed: 2026-12-26
 keyword: "đăng ký xe máy online"
 category: luat-xe
 tool: /gia-lan-banh
