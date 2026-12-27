@@ -64,6 +64,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 | 2026-12-26 | xe-may-nao-hao-xang-nhat | xe máy nào hao xăng nhất |
 | 2026-12-27 | sh350i-2027-gia-bao-nhieu | SH350i 2027 giá bao nhiêu |
 | 2026-12-27 | camera-phat-nguoi | camera phạt nguội |
+| 2026-12-27 | bugi-xe-may-bao-nhieu-km-thi-nen-thay | bugi xe máy bao nhiêu km thì nên thay |
 
 ## Title/meta đã sửa (để đo lại sau ≥ 14 ngày)
 
@@ -103,6 +104,12 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
   - Kiểm trùng: phat-nguoi-xe-may nhắm tra cứu và nộp phạt; bài này nhắm lỗi camera ghi, ai duyệt, ai chịu phạt. Hai bài link một chiều từ bài mới.
   - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: ghép số vi phạm từng lỗi với mức phạt xe máy, vượt đèn đỏ thật ra ít hơn ngược chiều nhiều lần, tiền phạt dồn theo số lần còn điểm thì không khi xử trong cùng một lần, bảng việc cần làm khi cho mượn/cho thuê/đã bán xe; (3) số có nguồn; (4) mức phạt theo Nghị định 168/2024 và 238/2026, đề xuất phạt tăng dần ghi rõ chưa áp dụng; khoản 8 Điều 47 đọc qua Đại biểu Nhân dân và cổng Hà Tĩnh, chưa mở được nguyên văn nghị định; (4b) khác nhóm 2 bài còn lại; (4c) nói rõ số liệu là một tuần ở Hà Nội và tính cả ô tô; (5) không trùng; (6) link /muc-phat-xe-may, /luat-xe-may, 3 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: mở seo-aeo, áp tiêu chí mục trả lời; các skill còn lại rà theo dang-bai.md, không chạy gói.
   - Ảnh (Pexels, xem lưới rồi ghim, chưa dùng ở bài nào): 32123175 (thumbnail), 36660884, 14824983, 34992126.
+- **Chiều (16:13)**: đăng bugi-xe-may-bao-nhieu-km-thi-nen-thay (từ khóa "bugi xe máy bao nhiêu km thì nên thay", phụ "có nên thay bugi xe máy định kỳ không", "bugi xe máy giá bao nhiêu tiền", "xe máy hay chết bugi"; https://camnangxeviet.com/blog/bugi-xe-may-bao-nhieu-km-thi-nen-thay, PR #137), chủ đề 3 của kế hoạch (17/25), nhóm sua-chua-bao-duong, cụm Nuôi xe. Đổi từ khóa kế hoạch "bugi xe máy bao lâu thay" sang đúng câu trong goiY. 14 số mới `bugi-*`, tra 27/12/2026 (Honda Việt Nam, Honda toàn cầu 25/9/2025, Yamaha Motor Việt Nam, HEAD Phát Tiến, Shop2banh 27/3/2026).
+  - GSC đọc lại buổi chiều: 21–25/12 vẫn 19, 3, 0, 2, 3 hiển thị, chưa có số mới.
+  - Title, 3 phương án: "…? Coi chừng mua nhầm" (chọn: nguyên câu tìm kiếm, lời cảnh báo có thật trong bài về mã bugi, không lộ mốc km); "…? Mỗi hãng nói một kiểu"; "…? Xem trước khi ra tiệm".
+  - Kiểm trùng: chưa bài nào nhắm bugi; bài ngập nước, ắc quy chỉ nhắc qua, bài mới link sang.
+  - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: các trang của Honda ghi ba mốc khác nhau, hai bản sách Vision ghi hai mã bugi khác nhau, tiền bugi thường và iridium tính trên mỗi km; (3) số có nguồn; (4) không có nội dung luật; (4b) khác nhóm 2 bài còn lại; (4c) mốc cho người mất sách ghi là cách bài tự gộp, chưa có nguồn tiền công thay thì nói thẳng, có ngoại lệ (iridium không hợp mọi xe); lịch trong sách Honda đọc qua HEAD Phát Tiến vì bảng PDF không đọc được ký hiệu; (5) không trùng; (6) link /chi-phi-nuoi-xe, /nuoi-xe-may, 4 trang xe, 4 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: mở seo-content, seo-aeo, áp tiêu chí; các skill còn lại rà theo dang-bai.md, không chạy gói.
+  - Ảnh: Pexels 18652019 (thumbnail), 30726390; ảnh động cơ Vision và ảnh bugi từ trang Honda Việt Nam. Ảnh AI vẽ bugi sai hình nên bỏ.
 - **Việc dở**: sau 9/1/2027 thêm giá đại lý của SH350i 2027 vào bài này; sau 01/01/2027 đổi bài SH Mode sang mức VAT 10%.
 
 ### 2026-12-26

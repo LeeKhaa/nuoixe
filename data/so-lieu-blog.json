@@ -5911,6 +5911,188 @@
           "quote": "gửi thông báo phạt nguội đối với 135 trường hợp điều khiển xe máy"
         }
       ]
+    },
+    {
+      "key": "bugi-honda-chung",
+      "value": 8000,
+      "unit": "km",
+      "note": "Mốc thay bugi xe máy Honda, khuyến cáo chung trên trang phụ tùng Honda Việt Nam",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://www.honda.com.vn/xe-may/phu-tung/phu-tung-detail?id_pt=15",
+          "quote": "Honda khuyến cáo cứ 8000 km bạn nên thay thế định kì 1 lần"
+        }
+      ]
+    },
+    {
+      "key": "bugi-honda-sach",
+      "value": 12000,
+      "unit": "km",
+      "note": "Mốc thay bugi theo lịch bảo dưỡng trong sách Honda Wave Alpha, Wave RSX FI, Vario 160 (HEAD Phát Tiến dẫn, cập nhật 14/12/2026)",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://phattien.com/bugi-xe-may-tac-dung-dau-hieu-hong-bao-lau-thay.html/",
+          "quote": "Cả ba đều ghi kiểm tra bugi tại 6.000, 18.000, 30.000 km và thay tại 12.000, 24.000, 36.000 km"
+        }
+      ]
+    },
+    {
+      "key": "bugi-honda-kiem",
+      "value": 6000,
+      "unit": "km",
+      "note": "Mốc kiểm tra bugi lần đầu theo lịch bảo dưỡng Honda (HEAD Phát Tiến dẫn)",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://phattien.com/bugi-xe-may-tac-dung-dau-hieu-hong-bao-lau-thay.html/",
+          "quote": "Cả ba đều ghi kiểm tra bugi tại 6.000, 18.000, 30.000 km và thay tại 12.000, 24.000, 36.000 km"
+        }
+      ]
+    },
+    {
+      "key": "bugi-yamaha",
+      "value": 10000,
+      "unit": "km",
+      "note": "Mốc thay bugi xe máy, trang tin Yamaha Motor Việt Nam (đăng 30/09/2022)",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://yamaha-motor.com.vn/tin-tuc/khi-nao-nen-thay-bugi-xe-may-dinh-ky/",
+          "quote": "thời điểm thay bugi xe máy phù hợp là sau 10.000km sử dụng."
+        }
+      ]
+    },
+    {
+      "key": "bugi-yamaha-kiem",
+      "value": 2000,
+      "unit": "km",
+      "note": "Mốc tháo bugi kiểm tra, trang tin Yamaha Motor Việt Nam",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://yamaha-motor.com.vn/tin-tuc/khi-nao-nen-thay-bugi-xe-may-dinh-ky/",
+          "quote": "Sau khi xe chạy được 2.000km, hãy tháo rời bugi để kiểm tra cực nến sạch."
+        }
+      ]
+    },
+    {
+      "key": "bugi-honda-toan-cau",
+      "value": 20000,
+      "unit": "km",
+      "note": "Mốc thay bugi thường, trang hậu mãi xe máy Honda toàn cầu 25/09/2025",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://global.honda/en/motorcycle-aftersales/plusone/202509.html",
+          "quote": "regular plugs are recommended to be replaced approximately every 20,000 kilometers"
+        }
+      ]
+    },
+    {
+      "key": "bugi-iridium-honda",
+      "value": 40000,
+      "unit": "km",
+      "note": "Mốc thay bugi iridium, trang hậu mãi xe máy Honda toàn cầu 25/09/2025",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://global.honda/en/motorcycle-aftersales/plusone/202509.html",
+          "quote": "iridium plugs are recommended to be replaced every 40,000 kilometers"
+        }
+      ]
+    },
+    {
+      "key": "bugi-iridium-shop",
+      "value": 50000,
+      "unit": "km",
+      "note": "Tuổi thọ bugi NGK Iridium, Shop2banh ghi theo khuyến cáo NGK (27/03/2026)",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://shop2banh.vn/tu-van/thay-bugi-iridium-cho-xe-honda-winner-r-gia-bao-nhieu-tien-8858.html",
+          "quote": "Bugi NGK Iridium khuyến cáo sử dụng được 50.000 km."
+        }
+      ]
+    },
+    {
+      "key": "bugi-gia-honda",
+      "value": 77000,
+      "unit": "đ",
+      "note": "Giá khởi điểm bugi trên trang phụ tùng Honda Việt Nam, chưa gồm VAT",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://www.honda.com.vn/xe-may/phu-tung/phu-tung-detail?id_pt=15",
+          "quote": "Giá từ: 77.000 VNĐ"
+        }
+      ]
+    },
+    {
+      "key": "bugi-gia-yamaha-tu",
+      "value": 57926,
+      "unit": "đ",
+      "note": "Giá bán lẻ đề xuất thấp nhất của bugi Yamaha, trang phụ tùng Yamaha Motor Việt Nam",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://yamaha-motor.com.vn/phu-tung/buzi-1/",
+          "quote": "Giá bán lẻ đề xuất: từ 57.926 đến 59.891"
+        }
+      ]
+    },
+    {
+      "key": "bugi-gia-yamaha-den",
+      "value": 59891,
+      "unit": "đ",
+      "note": "Giá bán lẻ đề xuất cao nhất của bugi Yamaha, trang phụ tùng Yamaha Motor Việt Nam",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://yamaha-motor.com.vn/phu-tung/buzi-1/",
+          "quote": "Giá bán lẻ đề xuất: từ 57.926 đến 59.891"
+        }
+      ]
+    },
+    {
+      "key": "bugi-gia-iridium",
+      "value": 285000,
+      "unit": "đ",
+      "note": "Giá bugi NGK Iridium CPR9EAIX-9 tại Shop2banh (bài 27/03/2026; các mã NGK Iridium khác cho xe máy phổ thông cùng giá)",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://shop2banh.vn/tu-van/thay-bugi-iridium-cho-xe-honda-winner-r-gia-bao-nhieu-tien-8858.html",
+          "quote": "Giá: 285.000 đ"
+        }
+      ]
+    },
+    {
+      "key": "bugi-khe-tu",
+      "value": 0.8,
+      "unit": "mm",
+      "note": "Khe hở bugi nhỏ nhất của Honda Vision, sách hướng dẫn sử dụng trang 145",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://cdn.honda.com.vn/motorbike-manual/December2025/FgO9EU07CB768QM5Adl7.pdf",
+          "quote": "Khe hở bugi 0,8 - 0,9 mm (0.03 - 0.04 in)"
+        }
+      ]
+    },
+    {
+      "key": "bugi-khe-den",
+      "value": 0.9,
+      "unit": "mm",
+      "note": "Khe hở bugi lớn nhất của Honda Vision, sách hướng dẫn sử dụng trang 145",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://cdn.honda.com.vn/motorbike-manual/December2025/FgO9EU07CB768QM5Adl7.pdf",
+          "quote": "Khe hở bugi 0,8 - 0,9 mm (0.03 - 0.04 in)"
+        }
+      ]
     }
   ]
 }
