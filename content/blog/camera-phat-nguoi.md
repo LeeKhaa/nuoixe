@@ -8,14 +8,14 @@ category: luat-xe
 tool: /muc-phat-xe-may
 cars: []
 anh:
-  - tim: "traffic camera intersection vietnam motorbikes"
-    alt: "Ngã tư đông xe máy, nơi có camera phạt nguội"
-  - tim: "vietnam motorbikes street traffic from behind"
-    alt: "Dòng xe máy trên phố, nhìn từ phía sau"
-  - tim: "vietnam man phone sitting motorbike"
-    alt: "Người đi xe máy dừng bên đường xem điện thoại"
-  - tim: "vietnam motorbike rear license plate"
-    alt: "Biển số phía sau xe máy trên đường phố"
+  - pexels: "32123175"
+    alt: "Ngã tư đông xe máy nhìn từ trên cao như camera phạt nguội"
+  - pexels: "36660884"
+    alt: "Người ngồi sau xe máy không đội mũ bảo hiểm"
+  - pexels: "14824983"
+    alt: "Người đàn ông ngồi quán xem điện thoại, cạnh xe máy"
+  - pexels: "34992126"
+    alt: "Xe máy chở bó hoa lớn phía sau, biển số vẫn lộ rõ"
 summary: "Không ai thổi còi, không ai chặn xe, nên nhiều người đinh ninh mình đi đúng cho tới ngày thông báo về dồn dập. Camera phạt nguội thật ra bắt đi bắt lại vài thói quen rất quen. Xem thử thói quen nào của bạn đang nằm trong danh sách đó."
 faq:
   - q: "Camera phạt nguội tự động hay có người giám sát?"
@@ -31,7 +31,7 @@ faq:
 ---
 ## Camera phạt nguội 2026 bắt lỗi gì nhiều nhất?
 
-**Đi ngược chiều và không đội mũ bảo hiểm là hai lỗi camera phạt nguội ghi được nhiều nhất**, theo số liệu một tuần ở Hà Nội. Từ 17 đến 23/9/2026, camera AI của thành phố phát hiện {{sl.cam-tuan}}, riêng hai lỗi này chiếm gần {{sl.cam-hai-loi}}, VietnamPlus đưa tin ngày 28/9/2026.
+**Đi ngược chiều và không đội mũ bảo hiểm là hai lỗi camera phạt nguội ghi được nhiều nhất**, theo số liệu một tuần ở Hà Nội. Từ 17/9 đến 23/9/2026, camera AI của thành phố phát hiện {{sl.cam-tuan}}, riêng hai lỗi này chiếm gần {{sl.cam-hai-loi}}, VietnamPlus đưa tin ngày 28/9/2026.
 
 Bảng dưới ghép số vi phạm của tuần đó (tính cả ô tô) với mức phạt dành cho **xe máy** theo Nghị định 168/2024/NĐ-CP, đã sửa bởi Nghị định 238/2026/NĐ-CP:
 
@@ -47,7 +47,7 @@ Bảng dưới ghép số vi phạm của tuần đó (tính cả ô tô) với 
 
 Đây là số của một tuần, ở một thành phố. Nơi khác đặt camera ở vị trí khác thì thứ tự lỗi có thể khác.
 
-![Dòng xe máy trên phố, nhìn từ phía sau](anh-2)
+![Người ngồi sau xe máy không đội mũ bảo hiểm](anh-2)
 
 Xe máy cũng không hề "khó bắt" như lời đồn. Trong tháng 9/2026, camera AI Hà Nội ghi {{sl.cam-t9-tong}} vi phạm thì {{sl.cam-t9-xm}} là của mô tô, xe gắn máy, theo Tiền Phong ngày 11/10/2026.
 
@@ -87,7 +87,7 @@ Theo Điều 24 Thông tư 73/2024/TT-BCA, **trong 10 ngày kể từ ngày phá
 
 Qua 10 ngày chưa thấy gì **không có nghĩa là bạn đã thoát**. Thông báo giấy có thể gửi về địa chỉ cũ, hoặc về người đứng tên cũ nếu xe chưa sang tên.
 
-![Người đi xe máy dừng bên đường xem điện thoại](anh-3)
+![Người đàn ông ngồi quán xem điện thoại, cạnh xe máy](anh-3)
 
 Cách chắc hơn là tự tra: lần đầu sau khoảng một tuần, lần nữa sau nửa tháng. Có thông báo rồi thì đừng để quá {{sl.phat-nguoi-han-giai-quyet}}, vì sau mốc đó xe bị đưa vào diện cảnh báo. Từng bước tra và nộp tiền có ở bài [phạt nguội xe máy](/blog/phat-nguoi-xe-may).
 
@@ -118,7 +118,7 @@ Bạn có quyền xem lại và giải trình trước khi bị ra quyết đị
 
 Không, vì tiền phạt bằng đúng lỗi đi ngược chiều mà điểm mất nhiều hơn hẳn. Từ 15/8/2026, Nghị định 238/2026/NĐ-CP mô tả rõ hơn các kiểu can thiệp biển số: che lấp, bẻ cong, dán thêm, dùng vật liệu làm khó nhận diện. Xe máy bị phạt **4 đến 6 triệu đồng và trừ 6 điểm**.
 
-![Biển số phía sau xe máy trên đường phố](anh-4)
+![Xe máy chở bó hoa lớn phía sau, biển số vẫn lộ rõ](anh-4)
 
 Nói cách khác, che biển để né một lỗi không mũ {{sl.phat-xm-400-tu}} là tự đổi lấy một lỗi nặng gấp nhiều lần. Người không cố ý cũng nên để ý: túi hàng thả sau xe, áo mưa phủ xuống hay bùn đất dính kín đều có thể làm biển khó đọc. Lau biển số mất chưa tới một phút.
 
