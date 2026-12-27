@@ -1,0 +1,108 @@
+{
+  "hash": "2b31cfca994a",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:vietnam motorcycle mechanic repairing engine:1:",
+      "nguon": "pexels",
+      "query": "vietnam motorcycle mechanic repairing engine",
+      "chon": 1,
+      "chosen": "pexels:41067372",
+      "ungVien": [
+        "pexels:41067372",
+        "pexels:12741656",
+        "pexels:18652019",
+        "pexels:11890959",
+        "pexels:12741630",
+        "pexels:8550664",
+        "pexels:11890958",
+        "pexels:3806255",
+        "pixabay:407186",
+        "pixabay:1868726",
+        "pixabay:2651286",
+        "pixabay:459594"
+      ],
+      "moTa": "Candid street scene of a mechanic working on a motorcycle in Vietnam city street.",
+      "credit": "Ảnh: ORKUN SATICI · Pexels",
+      "artist": "ORKUN SATICI",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/motorcycle-repairs-on-vietnamese-street-41067372/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "url:https://cdn.honda.com.vn/motorbike-strong-points/December2025/b24H3oAxFDRZgP6OqZFk.png",
+      "nguon": "url",
+      "moTa": "",
+      "credit": "Ảnh: Honda Việt Nam",
+      "artist": "Honda Việt Nam",
+      "license": "Ảnh báo chí của hãng",
+      "source": "https://www.honda.com.vn/xe-may/san-pham/vision"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "ai:close-up of a mechanic's oily hand holding one small used motorcycle spark plug with brown insulator tip, blurred scooter engine in a small Vietnamese repair shop behind, daylight, no signboards, no text anywhere:1",
+      "nguon": "ai",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): close-up of a mechanic's oily hand holding one small used motorcycle spark plug with brown insulator tip, blurred scooter engine in a small Vietnamese repair shop behind, daylight, no signboards, no text anywhere",
+      "credit": "Ảnh minh họa tạo bằng AI",
+      "artist": "AI",
+      "license": "Ảnh tạo bằng AI",
+      "source": ""
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:hanoi motorbikes traffic jam rush hour:1:",
+      "nguon": "pexels",
+      "query": "hanoi motorbikes traffic jam rush hour",
+      "chon": 1,
+      "chosen": "pexels:38095509",
+      "ungVien": [
+        "pexels:38095509",
+        "pexels:30726387",
+        "pexels:30726385",
+        "pexels:36660890",
+        "pexels:36660883",
+        "pexels:30726394",
+        "pexels:36634656",
+        "pexels:30726390",
+        "pixabay:7859033",
+        "pixabay:599202",
+        "pixabay:400811",
+        "pixabay:7569067"
+      ],
+      "moTa": "Busy Hanoi street with motorbikes and cars in a traffic jam during the day.",
+      "credit": "Ảnh: Talha Kılıç · Pexels",
+      "artist": "Talha Kılıç",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/hanoi-traffic-jam-with-motorbikes-and-cars-38095509/"
+    }
+  ]
+}
