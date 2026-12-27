@@ -5404,6 +5404,305 @@
           "quote": "Hộc đựng đồ dưới cốp rộng rãi với dung tích 18,5 lít"
         }
       ]
+    },
+    {
+      "key": "sh350-moi-db",
+      "value": 154890000,
+      "unit": "đ",
+      "note": "Giá đề xuất SH350i 2027 bản Đặc biệt, gồm VAT 10%",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://www.honda.com.vn/xe-may/tin-tuc/honda-viet-nam-gioi-thieu-sh350i-2027-phien-ban-moi",
+          "quote": "154.890.000 VND"
+        }
+      ]
+    },
+    {
+      "key": "sh350-cu-cc",
+      "value": 151390000,
+      "unit": "đ",
+      "note": "Giá đề xuất SH350i đời trước bản Cao cấp (09/12/2026)",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://doanhnghiepkinhtexanh.vn/bang-gia-xe-honda-sh-thang-122026-sh350i-re-hon-niem-yet-549-trieu-a57143.html",
+          "quote": "SH350i Cao cấp | 151.390.000"
+        }
+      ]
+    },
+    {
+      "key": "sh350-dl12-cc",
+      "value": 145900000,
+      "unit": "đ",
+      "note": "Giá đại lý SH350i đời trước bản Cao cấp (09/12/2026)",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://doanhnghiepkinhtexanh.vn/bang-gia-xe-honda-sh-thang-122026-sh350i-re-hon-niem-yet-549-trieu-a57143.html",
+          "quote": "SH350i Cao cấp | 145.900.000"
+        }
+      ]
+    },
+    {
+      "key": "sh350-cu-db",
+      "value": 152390000,
+      "unit": "đ",
+      "note": "Giá đề xuất SH350i đời trước bản Đặc biệt (09/12/2026)",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://doanhnghiepkinhtexanh.vn/bang-gia-xe-honda-sh-thang-122026-sh350i-re-hon-niem-yet-549-trieu-a57143.html",
+          "quote": "SH350i Đặc biệt | 152.390.000"
+        }
+      ]
+    },
+    {
+      "key": "sh350-dl12-db",
+      "value": 148800000,
+      "unit": "đ",
+      "note": "Giá đại lý SH350i đời trước bản Đặc biệt (09/12/2026)",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://doanhnghiepkinhtexanh.vn/bang-gia-xe-honda-sh-thang-122026-sh350i-re-hon-niem-yet-549-trieu-a57143.html",
+          "quote": "SH350i Đặc biệt | 148.800.000"
+        }
+      ]
+    },
+    {
+      "key": "sh350-cu-tt",
+      "value": 152890000,
+      "unit": "đ",
+      "note": "Giá đề xuất SH350i đời trước bản Thể thao (09/12/2026)",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://doanhnghiepkinhtexanh.vn/bang-gia-xe-honda-sh-thang-122026-sh350i-re-hon-niem-yet-549-trieu-a57143.html",
+          "quote": "SH350i Thể thao | 152.890.000"
+        }
+      ]
+    },
+    {
+      "key": "sh350-dl12-tt",
+      "value": 149400000,
+      "unit": "đ",
+      "note": "Giá đại lý SH350i đời trước bản Thể thao (09/12/2026)",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://doanhnghiepkinhtexanh.vn/bang-gia-xe-honda-sh-thang-122026-sh350i-re-hon-niem-yet-549-trieu-a57143.html",
+          "quote": "SH350i Thể thao | 149.400.000"
+        }
+      ]
+    },
+    {
+      "key": "sh350-dl11-cc",
+      "value": 135,
+      "unit": "triệu đồng",
+      "note": "Giá đại lý thấp nhất SH350i đời trước bản Cao cấp, HEAD Hà Nội và TP.HCM (20/11/2026)",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://cafef.vn/gia-xe-may-honda-sh-thang-11-2026-mot-chiec-xe-duoc-dai-ly-ban-re-hon-gia-hang-16-trieu-dong-188261120065401809.chn",
+          "quote": "135 - 145,9"
+        }
+      ]
+    },
+    {
+      "key": "sh350-dl11-db",
+      "value": 136,
+      "unit": "triệu đồng",
+      "note": "Giá đại lý thấp nhất SH350i đời trước bản Đặc biệt, HEAD Hà Nội và TP.HCM (20/11/2026)",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://cafef.vn/gia-xe-may-honda-sh-thang-11-2026-mot-chiec-xe-duoc-dai-ly-ban-re-hon-gia-hang-16-trieu-dong-188261120065401809.chn",
+          "quote": "136 - 148,9"
+        }
+      ]
+    },
+    {
+      "key": "sh350-dl11-tt",
+      "value": 138,
+      "unit": "triệu đồng",
+      "note": "Giá đại lý thấp nhất SH350i đời trước bản Thể thao, HEAD Hà Nội và TP.HCM (20/11/2026)",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://cafef.vn/gia-xe-may-honda-sh-thang-11-2026-mot-chiec-xe-duoc-dai-ly-ban-re-hon-gia-hang-16-trieu-dong-188261120065401809.chn",
+          "quote": "138 - 149,4"
+        }
+      ]
+    },
+    {
+      "key": "sh350-xa25-gia",
+      "value": 128,
+      "unit": "triệu đồng",
+      "note": "Giá đại lý SH350i đời cũ bản Thể thao khi SH 2026 ra mắt (06/11/2025)",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://cafef.vn/honda-ra-mat-sh-air-blade-2026-dai-ly-xa-kho-doi-cu-gia-xe-giam-kich-san-sh-350i-mat-hon-24-trieu-188251106160347372.chn",
+          "quote": "giá đại lý chỉ còn 128 triệu đồng"
+        }
+      ]
+    },
+    {
+      "key": "sh350-xa25-giam",
+      "value": 24.49,
+      "unit": "triệu đồng",
+      "note": "Mức thấp hơn niêm yết của SH350i đời cũ bản Thể thao (06/11/2025)",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://cafef.vn/honda-ra-mat-sh-air-blade-2026-dai-ly-xa-kho-doi-cu-gia-xe-giam-kich-san-sh-350i-mat-hon-24-trieu-188251106160347372.chn",
+          "quote": "tức thấp hơn tới 24,49 triệu đồng"
+        }
+      ]
+    },
+    {
+      "key": "sh350-lb1-cc",
+      "value": 159834000,
+      "unit": "đ",
+      "note": "Giá lăn bánh ước tính SH350i 2027 bản Cao cấp ở TP.HCM (Honda Khánh An)",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://hondakhanhan.com/xe-may/sh350i",
+          "quote": "159.834.000"
+        }
+      ]
+    },
+    {
+      "key": "sh350-lb2-cc",
+      "value": 157139000,
+      "unit": "đ",
+      "note": "Giá lăn bánh ước tính SH350i 2027 bản Cao cấp ở Tây Ninh (Honda Khánh An)",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://hondakhanhan.com/xe-may/sh350i",
+          "quote": "157.139.000"
+        }
+      ]
+    },
+    {
+      "key": "sh350-lb1-db",
+      "value": 160854000,
+      "unit": "đ",
+      "note": "Giá lăn bánh ước tính SH350i 2027 bản Đặc biệt ở TP.HCM (Honda Khánh An)",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://hondakhanhan.com/xe-may/sh350i",
+          "quote": "160.854.000"
+        }
+      ]
+    },
+    {
+      "key": "sh350-lb2-db",
+      "value": 158159000,
+      "unit": "đ",
+      "note": "Giá lăn bánh ước tính SH350i 2027 bản Đặc biệt ở Tây Ninh (Honda Khánh An)",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://hondakhanhan.com/xe-may/sh350i",
+          "quote": "158.159.000"
+        }
+      ]
+    },
+    {
+      "key": "sh350-lb1-tt",
+      "value": 161364000,
+      "unit": "đ",
+      "note": "Giá lăn bánh ước tính SH350i 2027 bản Thể thao ở TP.HCM (Honda Khánh An)",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://hondakhanhan.com/xe-may/sh350i",
+          "quote": "161.364.000"
+        }
+      ]
+    },
+    {
+      "key": "sh350-lb2-tt",
+      "value": 158669000,
+      "unit": "đ",
+      "note": "Giá lăn bánh ước tính SH350i 2027 bản Thể thao ở Tây Ninh (Honda Khánh An)",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://hondakhanhan.com/xe-may/sh350i",
+          "quote": "158.669.000"
+        }
+      ]
+    },
+    {
+      "key": "sh350-tang-vne",
+      "value": 2.7,
+      "unit": "triệu đồng",
+      "note": "Mức tăng giá SH350i 2027 so với đời trước theo VnExpress (25/12/2026)",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://vnexpress.net/honda-sh-350i-2027-ra-mat-viet-nam-gia-tu-153-89-trieu-dong-5159789.html",
+          "quote": "Thể thao | Trắng, Bạc | 155,39 | 152,69 | 2,7"
+        }
+      ]
+    },
+    {
+      "key": "sh350-sh160-dl-tu",
+      "value": 98000000,
+      "unit": "đ",
+      "note": "Giá đại lý SH160i bản Tiêu chuẩn (02/12/2026)",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://www.24h.com.vn/xe-may-xe-dap/gia-vua-tay-ga-honda-sh-thang-12-2026-sh350i-thap-hon-de-xuat-sh125i-dat-hon-toi-6-trieu-dong-c748a1815491.html",
+          "quote": "98,000,000"
+        }
+      ]
+    },
+    {
+      "key": "sh350-sh160-dl-den",
+      "value": 108000000,
+      "unit": "đ",
+      "note": "Giá đại lý SH160i bản Thể thao (02/12/2026)",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://www.24h.com.vn/xe-may-xe-dap/gia-vua-tay-ga-honda-sh-thang-12-2026-sh350i-thap-hon-de-xuat-sh125i-dat-hon-toi-6-trieu-dong-c748a1815491.html",
+          "quote": "108,000,000"
+        }
+      ]
+    },
+    {
+      "key": "sh350-cc",
+      "value": 330,
+      "unit": "cc",
+      "note": "Dung tích động cơ SH350i",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://www.honda.com.vn/xe-may/tin-tuc/honda-viet-nam-gioi-thieu-sh350i-2027-phien-ban-moi",
+          "quote": "dung tích 330cc"
+        }
+      ]
+    },
+    {
+      "key": "sh350-tft",
+      "value": 4.2,
+      "unit": "inch",
+      "note": "Cỡ màn hình TFT trên SH350i 2027",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://www.honda.com.vn/xe-may/tin-tuc/honda-viet-nam-gioi-thieu-sh350i-2027-phien-ban-moi",
+          "quote": "TFT 4,2 inch hoàn toàn mới"
+        }
+      ]
     }
   ]
 }

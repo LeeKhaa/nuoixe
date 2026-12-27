@@ -62,6 +62,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 | 2026-12-26 | sh-mode-2027-gia-bao-nhieu | SH Mode 2027 giá bao nhiêu |
 | 2026-12-26 | dang-ky-xe-may-online | đăng ký xe máy online |
 | 2026-12-26 | xe-may-nao-hao-xang-nhat | xe máy nào hao xăng nhất |
+| 2026-12-27 | sh350i-2027-gia-bao-nhieu | SH350i 2027 giá bao nhiêu |
 
 ## Title/meta đã sửa (để đo lại sau ≥ 14 ngày)
 
@@ -87,6 +88,16 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 - **Việc dở**: …
 - **Việc cần quyết định**: …
 -->
+
+### 2026-12-27
+- **GSC** (gói trial không đọc được kỳ trước nên không so sánh): 07–25/12 tổng 29 nhấp / 3.893 hiển thị. Ngày đủ số mới nhất vẫn là 20/12 (515 hiển thị, 4 nhấp); 21–25/12 lần lượt 19, 3, 0, 2, 3 hiển thị. GSC thường chỉ trễ 2–3 ngày, nay đã 6 ngày: **chưa rõ do Windsor chậm số hay hiển thị giảm thật**, cần mở thẳng Search Console để đối chiếu. Không cặp query×trang nào ≥ 50 hiển thị nên không sửa title/meta.
+- **Kế hoạch** (Giao bot: không có việc chờ), theo ke-hoach.md ngày 26/12: (1) sáng, **thời sự**, mua-ban-gia-xe: "SH350i 2027 giá bao nhiêu" (ra mắt 24/12, 5 báo đưa tin) — nhu cầu 4 / thời sự 5 / thắng 5 / đa dạng 1 / không trùng 4 = 19/25. (2) trưa, luat-giay-to: "camera phạt nguội" (ưu tiên #7, goiY "camera phạt nguội 2026") — 4 / 2 / 3 / 1 / 3 = 13/25, nhắm camera ghi lỗi gì, bao lâu có thông báo, không lặp phat-nguoi-xe-may. (3) chiều, sua-chua-bao-duong: "bugi xe máy bao lâu thay" (ưu tiên #13, goiY "xe máy hay chết bugi") — 4 / 1 / 4 / 3 / 5 = 17/25.
+- **Sáng (8:13)**: đăng sh350i-2027-gia-bao-nhieu (từ khóa "SH350i 2027 giá bao nhiêu", phụ "giá lăn bánh SH350i", "SH350i đời cũ giá đại lý"; https://camnangxeviet.com/blog/sh350i-2027-gia-bao-nhieu, PR #134), cụm Chọn xe. 23 số mới `sh350-*`, tra 27/12/2026 (Honda Việt Nam 24/12, VnExpress 25/12, Doanh nghiệp và Kinh tế Xanh 09/12, 24h 02/12, CafeF 20/11/2026 và 06/11/2025, Honda Khánh An).
+  - Title, 3 phương án: "…? Hỏi giá đời cũ rồi hãy cọc" (chọn: cụm tìm kiếm ở đầu, lời khuyên có thật trong bài, không lộ số); "…? Bảng giá hãng chưa nói hết"; "…? Đọc trước ngày mở bán".
+  - Kiểm trùng: /xe/sh350i là trang thông số, bài link về đó; sh-mode-2027-gia-bao-nhieu là mẫu khác, hai bài link nhau một chiều.
+  - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: giá đề xuất đời 2027 đặt cạnh giá đại lý đời trước, lần đổi đời 11/2025 giá rơi thế nào, xe đời trước có thể thuộc nhóm khí thải mức 3, bằng A1 cũ không lái được; (3) số có nguồn; (4) mốc mức 4 theo Quyết định 13/2026/QĐ-TTg, mức phạt theo Nghị định 168/2024; (4b) khác nhóm 2 bài còn lại; (4c) nói rõ giá đại lý ghi trước khi đời 2027 ra mắt, chưa có giá đại lý của đời mới, phần "chờ sẽ có ưu đãi" ghi là nhận định; nguồn lệch về giá cũ (VnExpress ghi tăng 2,7 triệu) có nêu trong bài; (5) không trùng; (6) link /gia-lan-banh, /tra-gop-xe-may, /chon-xe-may, 2 trang xe, 4 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: mở seo-research; các skill còn lại rà theo tiêu chí trong dang-bai.md, không chạy gói.
+  - Ảnh: 4 ảnh SH350i 2027 từ trang sản phẩm Honda Việt Nam (đúng mẫu, đúng đời theo yêu cầu chủ web 26/12).
+- **Việc dở**: sau 9/1/2027 thêm giá đại lý của SH350i 2027 vào bài này; sau 01/01/2027 đổi bài SH Mode sang mức VAT 10%.
 
 ### 2026-12-26
 - **GSC** (gói trial không đọc được kỳ trước nên không so sánh): ngày đủ số mới nhất vẫn là 20/12 (515 hiển thị, 4 nhấp); 21–24/12 lần lượt 19, 3, 0, 2 hiển thị, chưa đủ số. Cặp query×trang nhiều hiển thị nhất: "cẩm nang xe" (37, vị trí 6,3), "cửa chui" (/cau-376, 24), "trả góp xe máy" (23), đều 0 nhấp. Không cặp nào ≥ 50 hiển thị nên không sửa title/meta. Dữ liệu chưa đủ để kết luận.
