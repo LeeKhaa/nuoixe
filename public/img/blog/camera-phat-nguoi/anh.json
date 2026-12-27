@@ -1,5 +1,5 @@
 {
-  "hash": "7a4c35f92f06",
+  "hash": "c3449b06becf",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,30 +11,13 @@
         800,
         1200
       ],
-      "spec": "tim:traffic camera intersection vietnam motorbikes:1:",
+      "spec": "pexels:32123175",
       "nguon": "pexels",
-      "query": "traffic camera intersection vietnam motorbikes",
-      "chon": 1,
-      "chosen": "pexels:14020941",
-      "ungVien": [
-        "pexels:14020941",
-        "pexels:37375272",
-        "pexels:19957304",
-        "pexels:37350267",
-        "pexels:33193604",
-        "pexels:36714004",
-        "pexels:32123175",
-        "pexels:30407660",
-        "pixabay:599202",
-        "pixabay:6950344",
-        "pixabay:3989110",
-        "pixabay:6564874"
-      ],
-      "moTa": "A bustling city intersection filled with motorbikes under an overpass, capturing urban transportation.",
-      "credit": "Ảnh: Quang Nguyen Vinh · Pexels",
-      "artist": "Quang Nguyen Vinh",
+      "moTa": "Vibrant street scene showcasing traffic flow with multiple motorbikes and pedestrians.",
+      "credit": "Ảnh: Pew Nguyen · Pexels",
+      "artist": "Pew Nguyen",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/people-riding-motorbikes-on-a-busy-city-street-14020941/"
+      "source": "https://www.pexels.com/photo/busy-urban-street-with-motorbike-traffic-32123175/"
     },
     {
       "file": "2.jpg",
@@ -45,30 +28,13 @@
         800,
         1200
       ],
-      "spec": "tim:vietnam motorbikes street traffic from behind:1:",
+      "spec": "pexels:36660884",
       "nguon": "pexels",
-      "query": "vietnam motorbikes street traffic from behind",
-      "chon": 1,
-      "chosen": "pexels:33821467",
-      "ungVien": [
-        "pexels:33821467",
-        "pexels:14020941",
-        "pexels:30407660",
-        "pexels:36660890",
-        "pexels:19957304",
-        "pexels:36660884",
-        "pexels:28899312",
-        "pexels:3716667",
-        "pixabay:599202",
-        "pixabay:6950344",
-        "pixabay:3989110",
-        "pixabay:5843476"
-      ],
-      "moTa": "A busy urban street in Hà Nội, Vietnam, filled with cars and motorbikes during sunset.",
+      "moTa": "A busy urban street with traffic, featuring two people on a motorbike wearing helmets.",
       "credit": "Ảnh: Thang Nguyen · Pexels",
       "artist": "Thang Nguyen",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/bustling-street-traffic-in-ha-n-i-at-sunset-33821467/"
+      "source": "https://www.pexels.com/photo/crowded-urban-street-scene-with-traffic-36660884/"
     },
     {
       "file": "3.jpg",
@@ -79,30 +45,13 @@
         800,
         1200
       ],
-      "spec": "tim:vietnam man phone sitting motorbike:1:",
+      "spec": "pexels:14824983",
       "nguon": "pexels",
-      "query": "vietnam man phone sitting motorbike",
-      "chon": 1,
-      "chosen": "pexels:41550557",
-      "ungVien": [
-        "pexels:41550557",
-        "pexels:28902773",
-        "pexels:29940640",
-        "pexels:14824983",
-        "pexels:17595415",
-        "pexels:41778481",
-        "pexels:34594121",
-        "pexels:28219465",
-        "pixabay:3639100",
-        "pixabay:5207984",
-        "pixabay:5843476",
-        "pixabay:7379683"
-      ],
-      "moTa": "A man leans on a motorcycle while using a phone in bustling Xuan Truong, Da Lat, Vietnam.",
-      "credit": "Ảnh: Thinh Phan Quoc · Pexels",
-      "artist": "Thinh Phan Quoc",
+      "moTa": "An older man sits outside a cafe using his phone, with wooden chairs and a parked motorcycle nearby.",
+      "credit": "Ảnh: Xuân Thống Trần · Pexels",
+      "artist": "Xuân Thống Trần",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/man-on-motorcycle-in-busy-da-lat-street-scene-41550557/"
+      "source": "https://www.pexels.com/photo/a-man-busy-using-cellphone-while-sitting-on-a-wooden-chair-outside-an-establishment-14824983/"
     },
     {
       "file": "4.jpg",
@@ -113,30 +62,13 @@
         800,
         1200
       ],
-      "spec": "tim:vietnam motorbike rear license plate:1:",
+      "spec": "pexels:34992126",
       "nguon": "pexels",
-      "query": "vietnam motorbike rear license plate",
-      "chon": 1,
-      "chosen": "pexels:18715304",
-      "ungVien": [
-        "pexels:18715304",
-        "pexels:35602520",
-        "pexels:12164175",
-        "pexels:41067372",
-        "pexels:37811590",
-        "pexels:34992126",
-        "pexels:12746747",
-        "pexels:38803871",
-        "pixabay:5795128",
-        "pixabay:5843476",
-        "pixabay:3639100",
-        "pixabay:7379683"
-      ],
-      "moTa": "A mechanic working outdoors repairing a motorbike rear wheel with tools scattered around.",
-      "credit": "Ảnh: Hiep Nguyen · Pexels",
-      "artist": "Hiep Nguyen",
+      "moTa": "A person on a motorbike carrying a large flower arrangement down a quiet street in Kon Tum, Vietnam.",
+      "credit": "Ảnh: Thái Trường Giang · Pexels",
+      "artist": "Thái Trường Giang",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/man-fixing-rear-wheel-of-motorbike-18715304/"
+      "source": "https://www.pexels.com/photo/motorbike-transporting-flowers-in-kon-tum-vietnam-34992126/"
     }
   ]
 }
