@@ -8,17 +8,18 @@ category: kien-thuc
 tool: /chi-phi-nuoi-xe
 cars: [vision, air-blade-160, wave-alpha-110]
 anh:
-  - tim: "vietnam motorcycle mechanic repairing engine"
-    alt: "Thợ sửa xe máy trong tiệm"
+  - pexels: "18652019"
+    alt: "Thợ ngồi sửa xe máy trong tiệm, xem bugi và máy"
   - url: "https://cdn.honda.com.vn/motorbike-strong-points/December2025/b24H3oAxFDRZgP6OqZFk.png"
     ghi_cong: "Honda Việt Nam"
     trang: "https://www.honda.com.vn/xe-may/san-pham/vision"
-    alt: "Động cơ xe Honda Vision"
-  - ai: "close-up of a mechanic's oily hand holding one small used motorcycle spark plug with brown insulator tip, blurred scooter engine in a small Vietnamese repair shop behind, daylight, no signboards, no text anywhere"
-    seed: 1
-    alt: "Thợ cầm bugi cũ để xem màu ở đầu bugi"
-  - tim: "hanoi motorbikes traffic jam rush hour"
-    alt: "Xe máy nhích từng chút giờ tan tầm"
+    alt: "Khối động cơ eSP trên xe Honda Vision"
+  - url: "https://cdn.honda.com.vn/spare-parts/November2019/UH9foJbR9vdARzbsUEkz.jpg"
+    ghi_cong: "Honda Việt Nam"
+    trang: "https://www.honda.com.vn/xe-may/phu-tung/phu-tung-detail?id_pt=15"
+    alt: "Bugi mới của Honda, đầu sứ còn sạch"
+  - pexels: "30726390"
+    alt: "Hàng trăm xe máy chen kín đường phố giờ cao điểm"
 summary: "Bugi nhỏ bằng ngón tay, giá không cao, nhưng hỏng là cả chiếc xe nằm im. Hỏi bugi xe máy bao nhiêu km thì nên thay thì chính các trang của một hãng cũng trả lời khác nhau, còn mua nhầm mã lại dễ hơn bạn nghĩ. Xem ngay cách chọn đúng mốc, đúng loại cho xe mình trước khi gật đầu với thợ."
 faq:
   - q: "Có nên thay bugi xe máy định kỳ khi xe vẫn chạy bình thường?"
@@ -78,7 +79,7 @@ Mẹo dễ nhớ: sau lần thay đầu, đèn báo thay dầu trên Honda Lead 
 
 Hai bản sách cùng tên Vision mà con số trong mã khác nhau. Với bugi NGK, số đó cho biết dải nhiệt, tức là khả năng thoát nhiệt của bugi. Sách Vision cảnh báo: dùng bugi không đúng dải nhiệt có thể gây hư hỏng động cơ.
 
-![Động cơ xe Honda Vision](anh-2)
+![Khối động cơ eSP trên xe Honda Vision](anh-2)
 
 Vì vậy câu "cho tôi bugi Vision" là chưa đủ. Một bài tư vấn của cửa hàng Shop2banh (tháng 3/2024) gợi ý cho Vision mã CPR8EAIX-9, trong khi hai quyển sách ở trên ghi mã dòng MR. Bài đó không chia theo đời xe, nên xe đời khác có thể đúng, xe của bạn thì chưa chắc.
 
@@ -116,7 +117,7 @@ Khi thợ tháo bugi ra, hãy xin xem đầu bugi trước khi họ bỏ đi. B�
 | Trắng bệch | Máy quá nóng, có thể do bugi sai dải nhiệt | Đối chiếu lại mã bugi ngay |
 | Điện cực mòn, bám bẩn nhiều | Bugi hết tuổi | Thay mới |
 
-![Thợ cầm bugi cũ để xem màu ở đầu bugi](anh-3)
+![Bugi mới của Honda, đầu sứ còn sạch](anh-3)
 
 Màu bugi là gợi ý, không phải kết luận. Đại lý Phát Tiến cũng lưu ý xe ì hay tốn xăng có thể do lọc gió, dầu máy hoặc hệ thống nhiên liệu. Riêng chuyện tốn xăng, bạn có thể tự đo theo cách trong bài [xe máy nào hao xăng nhất](/blog/xe-may-nao-hao-xang-nhat).
 
@@ -129,7 +130,7 @@ Nếu bugi mới vài tháng đã đen hoặc ướt, lỗi thường không n�
 - **Hòa khí thừa xăng.** Lọc gió bẩn hoặc hệ thống phun xăng trục trặc.
 - **Dầu lọt vào buồng đốt.** Hay đi kèm hao nhớt và khói xanh. Trường hợp này cần thợ mở máy.
 
-![Xe máy nhích từng chút giờ tan tầm](anh-4)
+![Hàng trăm xe máy chen kín đường phố giờ cao điểm](anh-4)
 
 Còn khi đề mà xe không nổ, đừng mua bugi ngay. Bài hướng dẫn của Yamaha Motor Việt Nam (tháng 9/2026) xếp ắc quy yếu lên đầu danh sách, rồi mới tới bugi. Đề nghe tạch tạch, đèn mờ thì xem [ắc quy xe máy bao lâu thay](/blog/ac-quy-xe-may-bao-lau-thay) trước. Xe vừa lội nước thì làm theo bài [xe máy bị ngập nước](/blog/xe-may-bi-ngap-nuoc-co-nen-no-may-khong).
 
