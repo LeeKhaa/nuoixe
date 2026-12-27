@@ -5703,6 +5703,214 @@
           "quote": "TFT 4,2 inch hoàn toàn mới"
         }
       ]
+    },
+    {
+      "key": "cam-tuan",
+      "value": 4007,
+      "unit": "trường hợp",
+      "note": "Tổng vi phạm camera AI Hà Nội phát hiện 17–23/9/2026, VietnamPlus 28/9/2026",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://www.vietnamplus.vn/camera-ai-ha-noi-phat-hien-4007-truong-hop-vi-pham-chi-trong-7-ngay-post1138732.vnp",
+          "quote": "hệ thống camera AI đã phát hiện và gửi thông báo phạt nguội đến 4.007 trường hợp vi phạm"
+        }
+      ]
+    },
+    {
+      "key": "cam-nguoc",
+      "value": 2130,
+      "unit": "trường hợp",
+      "note": "Đi ngược chiều, camera AI Hà Nội phát hiện 17–23/9/2026, VietnamPlus 28/9/2026",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://www.vietnamplus.vn/camera-ai-ha-noi-phat-hien-4007-truong-hop-vi-pham-chi-trong-7-ngay-post1138732.vnp",
+          "quote": "chiếm nhiều nhất với 2.130 trường hợp"
+        }
+      ]
+    },
+    {
+      "key": "cam-mu",
+      "value": 1390,
+      "unit": "trường hợp",
+      "note": "Không đội mũ bảo hiểm, camera AI Hà Nội phát hiện 17–23/9/2026, VietnamPlus 28/9/2026",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://www.vietnamplus.vn/camera-ai-ha-noi-phat-hien-4007-truong-hop-vi-pham-chi-trong-7-ngay-post1138732.vnp",
+          "quote": "tiếp đến là 1.390 trường hợp không đội mũ bảo hiểm"
+        }
+      ]
+    },
+    {
+      "key": "cam-hai-loi",
+      "value": 88,
+      "unit": "%",
+      "note": "Tỷ lệ hai lỗi ngược chiều và không mũ (gần), camera AI Hà Nội phát hiện 17–23/9/2026, VietnamPlus 28/9/2026",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://www.vietnamplus.vn/camera-ai-ha-noi-phat-hien-4007-truong-hop-vi-pham-chi-trong-7-ngay-post1138732.vnp",
+          "quote": "chiếm gần 88% tổng số vi phạm được hệ thống phát hiện"
+        }
+      ]
+    },
+    {
+      "key": "cam-do-cam",
+      "value": 203,
+      "unit": "trường hợp",
+      "note": "Dừng, đỗ nơi cấm, camera AI Hà Nội phát hiện 17–23/9/2026, VietnamPlus 28/9/2026",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://www.vietnamplus.vn/camera-ai-ha-noi-phat-hien-4007-truong-hop-vi-pham-chi-trong-7-ngay-post1138732.vnp",
+          "quote": "Camera AI cũng ghi nhận 203 trường hợp dừng, đỗ xe tại nơi cấm dừng, cấm đỗ"
+        }
+      ]
+    },
+    {
+      "key": "cam-den-do",
+      "value": 162,
+      "unit": "trường hợp",
+      "note": "Không chấp hành đèn tín hiệu, camera AI Hà Nội phát hiện 17–23/9/2026, VietnamPlus 28/9/2026",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://www.vietnamplus.vn/camera-ai-ha-noi-phat-hien-4007-truong-hop-vi-pham-chi-trong-7-ngay-post1138732.vnp",
+          "quote": "162 trường hợp không chấp hành hiệu lệnh đèn tín hiệu giao thông"
+        }
+      ]
+    },
+    {
+      "key": "cam-den-do-xm",
+      "value": 67,
+      "unit": "trường hợp",
+      "note": "Mô tô không chấp hành đèn tín hiệu, camera AI Hà Nội phát hiện 17–23/9/2026, VietnamPlus 28/9/2026",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://www.vietnamplus.vn/camera-ai-ha-noi-phat-hien-4007-truong-hop-vi-pham-chi-trong-7-ngay-post1138732.vnp",
+          "quote": "95 trường hợp ôtô và 67 trường hợp mô tô"
+        }
+      ]
+    },
+    {
+      "key": "cam-bien-cam",
+      "value": 74,
+      "unit": "trường hợp",
+      "note": "Đi vào đường cấm loại phương tiện, camera AI Hà Nội phát hiện 17–23/9/2026, VietnamPlus 28/9/2026",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://www.vietnamplus.vn/camera-ai-ha-noi-phat-hien-4007-truong-hop-vi-pham-chi-trong-7-ngay-post1138732.vnp",
+          "quote": "74 trường hợp đi vào đường có biển báo cấm đối với loại phương tiện đang điều khiển"
+        }
+      ]
+    },
+    {
+      "key": "cam-t9-tong",
+      "value": 18512,
+      "unit": "trường hợp",
+      "note": "Vi phạm camera AI Hà Nội ghi nhận trong tháng 9/2026, Tiền Phong 11/10/2026",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://tienphong.vn/ha-noi-hon-18000-truong-hop-bi-phat-nguoi-co-phuong-tien-vi-pham-9-lanthang-post1884224.tpo",
+          "quote": "hệ thống camera AI của Công an TP Hà Nội đã ghi nhận 18.512 trường hợp vi phạm trật tự, an toàn giao thông đường bộ"
+        }
+      ]
+    },
+    {
+      "key": "cam-t9-xm",
+      "value": 16510,
+      "unit": "trường hợp",
+      "note": "Trong đó của mô tô, xe gắn máy, tháng 9/2026, Tiền Phong 11/10/2026",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://tienphong.vn/ha-noi-hon-18000-truong-hop-bi-phat-nguoi-co-phuong-tien-vi-pham-9-lanthang-post1884224.tpo",
+          "quote": "trong đó có 16.510 trường hợp liên quan đến xe mô tô, xe gắn máy"
+        }
+      ]
+    },
+    {
+      "key": "cam-ky-luc",
+      "value": 43,
+      "unit": "lần",
+      "note": "Số lần vi phạm trong năm 2026 của một xe mô tô biển 29E2, Tiền Phong 11/10/2026",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://tienphong.vn/ha-noi-hon-18000-truong-hop-bi-phat-nguoi-co-phuong-tien-vi-pham-9-lanthang-post1884224.tpo",
+          "quote": "xe mô tô BKS 29E2-362.XX có đến 43 lần vi phạm"
+        }
+      ]
+    },
+    {
+      "key": "cam-oto-lan",
+      "value": 96,
+      "unit": "lần",
+      "note": "Số lần vi phạm của một ô tô biển Hà Nội tại Phú Thọ, VOV 17/8/2026",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://vov.vn/xa-hoi/ky-luc-buon-ve-phat-nguoi-bai-hoc-tu-nhung-giay-lo-denh-post1324714.vov",
+          "quote": "bị phạt 474,6 triệu đồng với 96 lần vi phạm giao thông"
+        }
+      ]
+    },
+    {
+      "key": "cam-oto-tien",
+      "value": 474.6,
+      "unit": "triệu đồng",
+      "note": "Tổng tiền phạt của ô tô đó, VOV 17/8/2026",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://vov.vn/xa-hoi/ky-luc-buon-ve-phat-nguoi-bai-hoc-tu-nhung-giay-lo-denh-post1324714.vov",
+          "quote": "bị phạt 474,6 triệu đồng với 96 lần vi phạm giao thông"
+        }
+      ]
+    },
+    {
+      "key": "cam-doi-soat",
+      "value": 90,
+      "unit": "%",
+      "note": "Độ chính xác khi AI đối soát biển số mờ, Cục CSGT, Tiền Phong 16/11/2026",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://tienphong.vn/mat-than-ai-khong-chi-de-phat-nguoi-post1894735.tpo",
+          "quote": "AI có thể đối soát dữ liệu để đưa ra biển số chuẩn với độ chính xác được đại diện Cục CSGT thông tin ở mức 90%"
+        }
+      ]
+    },
+    {
+      "key": "cam-hanh-vi",
+      "value": 20,
+      "unit": "hành vi",
+      "note": "Số hành vi camera AI tự nhận diện (hơn), Cục CSGT, Tiền Phong 16/11/2026",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://tienphong.vn/mat-than-ai-khong-chi-de-phat-nguoi-post1894735.tpo",
+          "quote": "camera AI hiện có khả năng nhận diện tự động hơn 20 hành vi vi phạm giao thông"
+        }
+      ]
+    },
+    {
+      "key": "cam-cao-toc",
+      "value": 135,
+      "unit": "trường hợp",
+      "note": "Xe máy đi vào cao tốc Đại lộ Thăng Long bị gửi thông báo phạt nguội 1–21/12/2026, Dân trí 22/12/2026",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://dantri.com.vn/thoi-su/csgt-dung-camera-ghi-hinh-xu-ly-135-xe-may-di-vao-duong-cao-toc-20261222125602275.htm",
+          "quote": "gửi thông báo phạt nguội đối với 135 trường hợp điều khiển xe máy"
+        }
+      ]
     }
   ]
 }

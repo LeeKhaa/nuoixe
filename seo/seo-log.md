@@ -63,6 +63,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 | 2026-12-26 | dang-ky-xe-may-online | đăng ký xe máy online |
 | 2026-12-26 | xe-may-nao-hao-xang-nhat | xe máy nào hao xăng nhất |
 | 2026-12-27 | sh350i-2027-gia-bao-nhieu | SH350i 2027 giá bao nhiêu |
+| 2026-12-27 | camera-phat-nguoi | camera phạt nguội |
 
 ## Title/meta đã sửa (để đo lại sau ≥ 14 ngày)
 
