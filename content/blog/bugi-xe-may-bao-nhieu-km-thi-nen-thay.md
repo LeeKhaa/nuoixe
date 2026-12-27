@@ -9,7 +9,7 @@ tool: /chi-phi-nuoi-xe
 cars: [vision, air-blade-160, wave-alpha-110]
 anh:
   - pexels: "18652019"
-    alt: "Thợ ngồi sửa xe máy trong tiệm, xem bugi và máy"
+    alt: "Thợ ngồi sửa xe máy giữa đồ nghề trong tiệm"
   - url: "https://cdn.honda.com.vn/motorbike-strong-points/December2025/b24H3oAxFDRZgP6OqZFk.png"
     ghi_cong: "Honda Việt Nam"
     trang: "https://www.honda.com.vn/xe-may/san-pham/vision"
@@ -17,7 +17,7 @@ anh:
   - url: "https://cdn.honda.com.vn/spare-parts/November2019/UH9foJbR9vdARzbsUEkz.jpg"
     ghi_cong: "Honda Việt Nam"
     trang: "https://www.honda.com.vn/xe-may/phu-tung/phu-tung-detail?id_pt=15"
-    alt: "Bugi mới của Honda, đầu sứ còn sạch"
+    alt: "Bugi Honda còn mới, điện cực nằm ở phần đầu có ren"
   - pexels: "30726390"
     alt: "Hàng trăm xe máy chen kín đường phố giờ cao điểm"
 summary: "Bugi nhỏ bằng ngón tay, giá không cao, nhưng hỏng là cả chiếc xe nằm im. Hỏi bugi xe máy bao nhiêu km thì nên thay thì chính các trang của một hãng cũng trả lời khác nhau, còn mua nhầm mã lại dễ hơn bạn nghĩ. Xem ngay cách chọn đúng mốc, đúng loại cho xe mình trước khi gật đầu với thợ."
@@ -117,7 +117,7 @@ Khi thợ tháo bugi ra, hãy xin xem đầu bugi trước khi họ bỏ đi. B�
 | Trắng bệch | Máy quá nóng, có thể do bugi sai dải nhiệt | Đối chiếu lại mã bugi ngay |
 | Điện cực mòn, bám bẩn nhiều | Bugi hết tuổi | Thay mới |
 
-![Bugi mới của Honda, đầu sứ còn sạch](anh-3)
+![Bugi Honda còn mới, điện cực nằm ở phần đầu có ren](anh-3)
 
 Màu bugi là gợi ý, không phải kết luận. Đại lý Phát Tiến cũng lưu ý xe ì hay tốn xăng có thể do lọc gió, dầu máy hoặc hệ thống nhiên liệu. Riêng chuyện tốn xăng, bạn có thể tự đo theo cách trong bài [xe máy nào hao xăng nhất](/blog/xe-may-nao-hao-xang-nhat).
 

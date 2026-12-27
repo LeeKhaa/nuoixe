@@ -109,6 +109,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
   - Title, 3 phương án: "…? Coi chừng mua nhầm" (chọn: nguyên câu tìm kiếm, lời cảnh báo có thật trong bài về mã bugi, không lộ mốc km); "…? Mỗi hãng nói một kiểu"; "…? Xem trước khi ra tiệm".
   - Kiểm trùng: chưa bài nào nhắm bugi; bài ngập nước, ắc quy chỉ nhắc qua, bài mới link sang.
   - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: các trang của Honda ghi ba mốc khác nhau, hai bản sách Vision ghi hai mã bugi khác nhau, tiền bugi thường và iridium tính trên mỗi km; (3) số có nguồn; (4) không có nội dung luật; (4b) khác nhóm 2 bài còn lại; (4c) mốc cho người mất sách ghi là cách bài tự gộp, chưa có nguồn tiền công thay thì nói thẳng, có ngoại lệ (iridium không hợp mọi xe); lịch trong sách Honda đọc qua HEAD Phát Tiến vì bảng PDF không đọc được ký hiệu; (5) không trùng; (6) link /chi-phi-nuoi-xe, /nuoi-xe-may, 4 trang xe, 4 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: mở seo-content, seo-aeo, áp tiêu chí; các skill còn lại rà theo dang-bai.md, không chạy gói.
+  - Ảnh: Pexels 18652019 (thumbnail), 30726390; ảnh động cơ Vision và ảnh bugi từ trang Honda Việt Nam. Ảnh AI vẽ bugi sai hình nên bỏ.
 - **Việc dở**: sau 9/1/2027 thêm giá đại lý của SH350i 2027 vào bài này; sau 01/01/2027 đổi bài SH Mode sang mức VAT 10%.
 
 ### 2026-12-26
