@@ -1,8 +1,8 @@
 ---
 title: "Bugi xe máy bao nhiêu km thì nên thay? Coi chừng mua nhầm"
 description: "Bugi xe máy bao nhiêu km thì nên thay khi mỗi trang của hãng ghi một mốc? Bugi iridium có đáng tiền, vì sao xe hay chết bugi? Xem trước khi ra tiệm."
-date: 2026-12-27T16:40
-draft: true
+date: 2026-12-27T16:29
+reviewed: 2026-12-27
 keyword: "bugi xe máy bao nhiêu km thì nên thay"
 category: kien-thuc
 tool: /chi-phi-nuoi-xe
