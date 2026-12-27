@@ -77,7 +77,7 @@ Hai thành phố lớn đang chuẩn bị mạng lưới như sau:
 - **Hà Nội**: dự kiến phát triển khoảng {{sl.kdkt-co-so-hn-tu}} đến {{sl.kdkt-co-so-hn-den}} kiểm định khí thải xe máy theo 4 giai đoạn đến năm 2029. Giai đoạn đầu gồm các cơ sở đăng kiểm xe cơ giới và đại lý ủy quyền của hãng xe (Thanh Niên, 26/11/2026).
 - **TP.HCM**: phấn đấu có khoảng {{sl.kdkt-co-so-hcm-2027}} và địa điểm kiểm định trước 30/6/2027, khoảng {{sl.kdkt-co-so-hcm-cuoi-2027}} vào cuối năm 2027. Ngoài các đơn vị đăng kiểm hiện có, thành phố huy động cơ sở bảo hành, bảo dưỡng, đại lý ủy quyền và mở điểm kiểm định lưu động (VOV, 01/12/2026). Mục tiêu là mỗi phường, xã, đặc khu có ít nhất một cơ sở cố định hoặc một điểm lưu động, nơi đông dân và khu công nghiệp có ít nhất hai điểm lưu động (Tuổi Trẻ, 26/12/2026).
 
-Nghĩa là trong vài năm tới, nơi bạn hay thay nhớt hoặc đại lý bán xe có thể cũng là nơi kiểm định khí thải. Danh sách do Sở Xây dựng từng nơi công bố.
+Vài năm tới, nơi bạn hay thay nhớt hoặc đại lý bán xe có thể cũng là nơi kiểm định khí thải. Danh sách do Sở Xây dựng từng nơi công bố.
 
 ## Cần mang gì và quy trình ra sao?
 
