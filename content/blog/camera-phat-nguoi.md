@@ -1,8 +1,8 @@
 ---
 title: "Camera phạt nguội 2026: hai lỗi nhiều người dính nhất"
 description: "Camera phạt nguội bắt lỗi gì ở xe máy, máy tự phạt hay có người duyệt, cho mượn xe thì ai chịu? Xem hai lỗi dính nhiều nhất và tự kiểm biển số ngay nhé."
-date: 2026-12-27T12:40
-draft: true
+date: 2026-12-27T12:27
+reviewed: 2026-12-27
 keyword: "camera phạt nguội"
 category: luat-xe
 tool: /muc-phat-xe-may
