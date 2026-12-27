@@ -104,7 +104,7 @@ Nhờ cửa hàng cho xem giấy tờ xe có ghi thời điểm sản xuất tr�
 | Đặc biệt | {{sl.sh350-lb1-db}} | {{sl.sh350-lb2-db}} |
 | Thể thao | {{sl.sh350-lb1-tt}} | {{sl.sh350-lb2-tt}} |
 
-Phần cộng thêm gồm lệ phí trước bạ 2%, lệ phí biển số và bảo hiểm bắt buộc {{phi.bao-hiem}} một năm. Hà Nội cùng mức biển số với TP.HCM là {{sl.bien-kv1-tren-40tr}}, nhiều tỉnh khác chỉ {{sl.bien-kv2}}.
+Phần cộng thêm gồm lệ phí trước bạ 2%, lệ phí biển số và bảo hiểm bắt buộc {{phi.bao-hiem}} một năm. Hà Nội cùng mức biển số với TP.HCM là {{sl.bien-kv1-tren-40tr}}, nhiều tỉnh khác chỉ {{sl.bien-kv2}}. Muốn tự làm biển ở nhà, xem [đăng ký xe máy online](/blog/dang-ky-xe-may-online) cần xin cửa hàng giấy gì.
 
 Có giá thật của cửa hàng rồi thì nhập vào [công cụ tính giá lăn bánh](/gia-lan-banh) để ra tổng tiền ở nơi bạn đăng ký. Lưu ý: cơ quan thuế tính trước bạ theo bảng giá của tỉnh, thành. Mua được giá thấp không chắc trước bạ cũng giảm theo.
 
