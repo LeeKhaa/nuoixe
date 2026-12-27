@@ -47,7 +47,7 @@ faq:
 
 Giá đời 2027 lấy từ Honda Việt Nam. Giá đời trước theo Doanh nghiệp và Kinh tế Xanh ngày 9/12/2026.
 
-Trên giấy, xe mới chỉ đắt hơn **chưa tới 3 triệu đồng** mỗi bản. VnExpress ghi mức tăng là {{sl.sh350-tang-vne}}, nhỉnh hơn bảng trên một chút vì lấy mốc giá cũ khác. Nhưng đó là so giá niêm yết với giá niêm yết. Ra cửa hàng thì câu chuyện khác hẳn.
+Trên giấy, xe mới chỉ đắt hơn **chưa tới 3 triệu đồng** mỗi bản. VnExpress ngày 25/12/2026 ghi mức tăng là {{sl.sh350-tang-vne}}, nhỉnh hơn bảng trên một chút vì lấy mốc giá cũ khác. Nhưng đó là so giá niêm yết với giá niêm yết. Ra cửa hàng thì câu chuyện khác hẳn.
 
 ## Đời cũ ở đại lý đang rẻ hơn bao nhiêu?
 
@@ -61,7 +61,7 @@ Trên giấy, xe mới chỉ đắt hơn **chưa tới 3 triệu đồng** mỗi
 
 Cột tháng 12 theo Doanh nghiệp và Kinh tế Xanh ngày 9/12/2026, 24h ngày 2/12/2026 cũng ghi đúng các mức này. Cột tháng 11 là đầu thấp trong khoảng giá CafeF hỏi được ở các HEAD tại Hà Nội và TP.HCM, đăng ngày 20/11/2026. Hai cột cho thấy **cùng một chiếc xe, giá giữa các cửa hàng lệch nhau rất xa**.
 
-Các mức trên được ghi trước khi đời 2027 ra mắt. Giá xe mới tại đại lý thì chưa ai có, vì xe chưa mở bán.
+Các mức trên được ghi trước khi đời 2027 ra mắt. Giá đại lý của đời 2027 thì bài chưa tìm được nguồn nào ghi, vì xe chưa mở bán.
 
 ### Lần đổi đời trước, giá xe cũ đã rơi thế nào?
 
