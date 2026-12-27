@@ -87,10 +87,17 @@ Site mới (Google bắt đầu hiển thị từ 8/12), nên tháng này lo **n
 - [x] 24/12: link ngữ cảnh tới 3 bài còn 0 link vào (dây curoa, thuê pin VinFast, cửa chui; ghi `seo/thu-nghiem.md`); kiểm bài không còn bắt nhầm số hiệu biển báo.
 - [x] 25/12: cập nhật VAT xe máy về 10% từ 1/1/2027 ở `quy-dinh-giao-thong-moi-tu-1-1-2027` và `honda-icon-e-gia-bao-nhieu` (Bộ Tài chính trả lời không kéo dài mức 8%); link ngữ cảnh tới 3 bài còn 0 link vào (ghi `seo/thu-nghiem.md`).
 - [x] 26/12: sửa giá Kia Morning và bảng lăn bánh ở `gia-xe-o-to-nao-re-nhat`; nối bài này với khu ô tô mới; link ngữ cảnh tới 3 bài còn 0 link vào (ghi `seo/thu-nghiem.md`).
+- [x] 27/12: cập nhật `kiem-dinh-khi-thai-xe-may-bao-nhieu-tien` theo tin TP.HCM 26/12 (giá trần chưa có, miễn phí lần đầu mới đề nghị, điểm kiểm ở mỗi phường xã, mốc phạt 1/1/2029); link ngữ cảnh tới SH350i 2027 (bài duy nhất còn 0 link vào) và thêm link thứ hai tới bài đăng ký xe online (ghi `seo/thu-nghiem.md`).
 - [ ] Từ 28/12 đến 2/1: khi Chính phủ chốt thuế xăng từ 1/1/2027 thì sửa mục "Giá xăng từ 1/1/2027" của `quy-dinh-giao-thong-moi-tu-1-1-2027`; sau 1/1 đổi giá ICON e sang cột VAT 10%.
 - [ ] Off-page (làm trong báo cáo tuần thứ Hai 28/12): tìm 1–3 câu hỏi diễn đàn/báo về tiền xăng, trả góp mà công cụ trả lời trực tiếp; soạn sẵn cho chủ web
 
 ## Nhật ký điều hành (mới nhất ở trên)
+
+### 2026-12-27 (Chủ nhật, ngày thường)
+- Sức khỏe: `main` a2121f8, `npm test` 0 lỗi, sitemap 1.047 URL. /seo-ky-thuat NHANH: P0 0 · P1 0 · P2 81 (ảnh xoay ô tô).
+- /dang-bai: 26/12 trưa `dang-ky-xe-may-online`, 26/12 chiều `xe-may-nao-hao-xang-nhat`, 27/12 sáng `sh350i-2027-gia-bao-nhieu`. Đọc lại: 3 nhóm khác nhau, mục đầu trả lời thẳng, bảng giá và bảng tiền xăng đã điền đủ số, chênh giá hai đời SH350i khớp lời văn. Không phải sửa nội dung.
+- GSC (Windsor): 14–20/12 **19 nhấp / 2.640 hiển thị**; 07–13/12 10 / 1.226 (không đổi so với 26/12). 21–25/12: 19, 3, 0, 2, 3 hiển thị, đã 5 ngày liền gần 0. Các trang chính vẫn trong chỉ mục và Google vẫn đọc đều (26–27/12); chưa kết luận, chờ `/ra-soat-3-ngay` 28/12.
+- /dang-bai: 27/12 giữ kế hoạch trong `seo-log.md` (trưa camera phạt nguội, chiều bugi). 28/12 sáng, thời sự: xe máy mới ra mắt cuối năm 2026, xe điện chiếm đa số (Tuổi Trẻ 26/12, đọc bài gốc và trang hãng trước khi viết, không lặp ICON e và SH350i); trưa, chiều theo kế hoạch tuần mới lập trưa 28/12. Không viết bài khí thải riêng: tin TP.HCM 26/12 đã vào bài kiểm định khí thải.
 
 ### 2026-12-26 (thứ Bảy, ngày thường)
 - Sức khỏe: `main` b96d466, `npm test` 0 lỗi, sitemap 1.044 URL. /seo-ky-thuat NHANH: P0 0 · P1 0 · P2 81 (ảnh xoay ô tô).

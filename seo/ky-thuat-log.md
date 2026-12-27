@@ -20,6 +20,13 @@ Công cụ rà: `npm run build && node scripts/kiem-seo.js` (thêm `--chi-tiet` 
 
 ## Nhật ký
 
+### 2026-12-27 — NHANH (SEO Executive, Chủ nhật)
+- **Build/test**: `main` a2121f8, `npm test` 357 test, 0 lỗi (1 bỏ qua), 1.317 file HTML, sitemap 1.047 URL, 7 redirect, sâu nhất 3 click. Check GitHub của `main` đều xanh.
+- **Trang đổi 24 giờ**: 3 bài mới (đăng ký xe online, xe hao xăng nhất, SH350i 2027). Rà toàn site: P0 0 · P1 0 · P2 81 (ảnh xoay 360° ô tô, như hôm qua, cần chủ web duyệt nếu muốn đổi cách tải).
+- **Lập chỉ mục** (`inspect_url`, 7 URL): trang chủ (Google đọc 24/12), cach-tinh-tien-xang (26/12), /tra-gop-xe-may (27/12 giờ VN), xe-may-bao-nhieu-kg (19/12) đều "Submitted and indexed", canonical đúng. lop-xe-may-bao-lau-thay và dang-ky-xe-may-online "Discovered - currently not indexed" (đã biết, chờ đọc). /o-to và sh350i-2027 (đăng sáng nay) Google chưa biết. Sitemap Google tải 26/12, 0 lỗi.
+- **GSC** (Windsor): ngày đủ số mới nhất vẫn 20/12; 21–25/12 lần lượt 19, 3, 0, 2, 3 hiển thị. Không có thư Search Console mới sau 17/12. Tìm tin không thấy Google xác nhận sự cố số liệu cho các ngày này, nên không loại trừ được tụt thật: `/ra-soat-3-ngay` 28/12 kết luận.
+- **Đã sửa**: không có lỗi kỹ thuật cần sửa.
+
 ### 2026-12-26 — NHANH (SEO Executive, thứ Bảy)
 - **Build/test**: `main` b96d466, `npm test` 356 test, 0 lỗi (1 bỏ qua), 1.314 file HTML, sitemap 1.044 URL (hôm qua 767, thêm khu ô tô), 7 redirect, sâu nhất 3 click. Check GitHub của `main` đều xanh.
 - **Trang đổi 24 giờ**: khu ô tô (/o-to, hãng, nhóm nhu cầu, từng mẫu, so sánh, 5 công cụ), tìm xe, giá dầu, SH350i, 3 bài mới. Rà toàn site: P0 0 · P1 0 · P2 81 (ảnh ghép xoay 360° ô tô 200–400 KB; chỉ tải sau khi trang nạp xong, mỗi lần mở một ảnh, không ảnh hưởng ảnh chính). Chưa sửa: muốn nhẹ hơn thì chỉ tải khi người xem chạm vào ảnh, là đổi giao diện nên cần chủ web duyệt.

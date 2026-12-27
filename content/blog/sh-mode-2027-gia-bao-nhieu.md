@@ -111,7 +111,7 @@ Theo Honda Việt Nam, Dân trí tháng 9/2026 và bảng so hai đời của c�
 
 ![Đồng hồ màn hình màu TFT trên SH Mode 2027](anh-4)
 
-Cốp vẫn là {{sl.shmode-cop}}, chỉ bằng khoảng một nửa Lead 125. Nếu cửa hàng còn đời cũ, bạn hãy đòi mức giảm tương xứng: thứ mất đi là màn hình màu, chuẩn khí thải mới và vài tiện ích, còn khung xe và cỡ cốp thì như nhau. Chúng tôi chưa tìm được bảng giá đại lý nào đáng tin cho đời cũ nên không đưa số ở đây.
+Cốp vẫn là {{sl.shmode-cop}}, chỉ bằng khoảng một nửa Lead 125. Nếu cửa hàng còn đời cũ, bạn hãy đòi mức giảm tương xứng: thứ mất đi là màn hình màu, chuẩn khí thải mới và vài tiện ích, còn khung xe và cỡ cốp thì như nhau. Chúng tôi chưa tìm được bảng giá đại lý nào đáng tin cho đời cũ nên không đưa số ở đây. Riêng mẫu SH lớn nhất thì có đủ giá cả hai đời, xem ở bài [SH350i 2027 giá bao nhiêu](/blog/sh350i-2027-gia-bao-nhieu).
 
 ## Cùng tiền đó mua được xe gì khác?
 

@@ -31,16 +31,14 @@ faq:
 ---
 ## Kiểm định khí thải xe máy bao nhiêu tiền?
 
-**Hiện chưa có giá chính thức**: đến ngày tra {{sl.kdkt-gia-han.ngay}}, Bộ Xây dựng mới đưa ra dự thảo cho cơ sở đăng kiểm tự định giá nhưng không được vượt giá tối đa do nhà nước quy định, còn Quyết định 13/2026/QĐ-TTg yêu cầu các tỉnh, thành lo nguồn lực để **miễn phí lần kiểm định đầu tiên**. Việc kiểm định bắt buộc bắt đầu ở Hà Nội và TP.HCM từ **01/07/2027**, nên người đi xe còn thời gian chuẩn bị. Dưới đây là những gì đã có văn bản: khi nào phải làm, bao lâu một lần, làm ở đâu, mang gì và không làm thì bị phạt bao nhiêu.
+**Hiện chưa có giá chính thức**: đến ngày tra {{sl.kdkt-gia-han.ngay}}, Bộ Xây dựng mới đưa ra dự thảo cho cơ sở đăng kiểm tự định giá nhưng không được vượt giá tối đa do nhà nước quy định, còn Quyết định 13/2026/QĐ-TTg yêu cầu các tỉnh, thành lo nguồn lực để **miễn phí lần kiểm định đầu tiên**. Việc kiểm định bắt buộc bắt đầu ở Hà Nội và TP.HCM từ **01/07/2027**, nên người đi xe còn thời gian chuẩn bị.
 
-Có ba điều đã rõ về chi phí, và một điều chưa rõ.
-
-- **Lần đầu có thể được miễn phí.** Điều 5 khoản 8 Quyết định 13/2026/QĐ-TTg giao UBND tỉnh, thành phố "có giải pháp huy động, bố trí nguồn lực để miễn phí kiểm định khí thải lần đầu". Miễn bằng cách nào, cho xe nào, trong bao lâu là việc từng địa phương sẽ công bố.
+- **Lần đầu có thể được miễn phí.** Điều 5 khoản 8 Quyết định 13/2026/QĐ-TTg giao UBND tỉnh, thành phố "có giải pháp huy động, bố trí nguồn lực để miễn phí kiểm định khí thải lần đầu". Miễn bằng cách nào, cho xe nào, trong bao lâu là việc từng địa phương sẽ công bố. Ở TP.HCM, theo Tuổi Trẻ ngày 26/12/2026, Sở Xây dựng mới đề nghị Sở Tài chính tham mưu để thành phố trình HĐND bố trí ngân sách cho lần kiểm đầu, tức **chưa được duyệt**.
 - **Giá các lần sau có trần.** Theo dự thảo thông tư về cơ chế quản lý giá mà Bộ Xây dựng lấy ý kiến hồi tháng 9/2026 (VOV, VietnamPlus đưa tin ngày 03/09/2026), cơ sở đăng kiểm được tự định giá cụ thể nhưng không cao hơn giá tối đa do nhà nước quy định, và phải niêm yết giá. Thuế giá trị gia tăng và các dịch vụ khách tự yêu cầu thêm nằm ngoài mức giá đó.
 - **Giấy chứng nhận là bản điện tử**, cấp trên hệ thống trực tuyến theo Thông tư 30/2026/TT-BXD, nên bạn không phải giữ giấy hay tem dán xe.
-- **Chưa rõ: con số cụ thể.** Đến ngày tra {{sl.kdkt-gia-han.ngay}}, chúng tôi chưa thấy văn bản nào công bố giá tối đa kiểm định khí thải xe máy. Mức giá tối đa Bộ Xây dựng ban hành ngày 26/10/2026 chỉ áp dụng cho xe cơ giới và xe máy chuyên dùng, không phải xe mô tô, xe gắn máy thông thường. Nếu gặp con số cụ thể ở đâu đó, hãy xem nó dựa trên văn bản nào.
+- **Chưa rõ: con số cụ thể.** Đến ngày tra {{sl.kdkt-gia-han.ngay}}, chúng tôi chưa thấy văn bản nào công bố giá tối đa kiểm định khí thải xe máy. Mức giá tối đa Bộ Xây dựng ban hành ngày 26/10/2026 chỉ áp dụng cho xe cơ giới và xe máy chuyên dùng, không phải xe mô tô, xe gắn máy thông thường. Tin mới nhất (Tuổi Trẻ, 26/12/2026) cho thấy giá trần vẫn đang ở bước chuẩn bị: Sở Xây dựng TP.HCM đề nghị Cục Đăng kiểm phối hợp xây dựng khung giá tối đa để trình Bộ Xây dựng ban hành.
 
-Chúng tôi sẽ cập nhật bài khi có giá chính thức. Trong lúc chờ, khoản đáng tính hơn là tiền bảo dưỡng để xe đạt chuẩn ngay lần đầu (mục cuối bài).
+Trong lúc chờ, khoản đáng tính hơn là tiền bảo dưỡng để xe đạt chuẩn ngay lần đầu (mục cuối bài).
 
 ## Khi nào xe máy phải kiểm định khí thải?
 
@@ -77,9 +75,9 @@ Theo Điều 14 Thông tư 30/2026/TT-BXD, chủ xe được **chọn bất kỳ
 Hai thành phố lớn đang chuẩn bị mạng lưới như sau:
 
 - **Hà Nội**: dự kiến phát triển khoảng {{sl.kdkt-co-so-hn-tu}} đến {{sl.kdkt-co-so-hn-den}} kiểm định khí thải xe máy theo 4 giai đoạn đến năm 2029. Giai đoạn đầu gồm các cơ sở đăng kiểm xe cơ giới và đại lý ủy quyền của hãng xe (Thanh Niên, 26/11/2026).
-- **TP.HCM**: phấn đấu có khoảng {{sl.kdkt-co-so-hcm-2027}} và địa điểm kiểm định trước 30/6/2027, khoảng {{sl.kdkt-co-so-hcm-cuoi-2027}} vào cuối năm 2027. Ngoài các đơn vị đăng kiểm hiện có, thành phố huy động cơ sở bảo hành, bảo dưỡng, đại lý ủy quyền và mở điểm kiểm định lưu động, ít nhất một điểm ở mỗi phường, xã (VOV, 01/12/2026).
+- **TP.HCM**: phấn đấu có khoảng {{sl.kdkt-co-so-hcm-2027}} và địa điểm kiểm định trước 30/6/2027, khoảng {{sl.kdkt-co-so-hcm-cuoi-2027}} vào cuối năm 2027. Ngoài các đơn vị đăng kiểm hiện có, thành phố huy động cơ sở bảo hành, bảo dưỡng, đại lý ủy quyền và mở điểm kiểm định lưu động (VOV, 01/12/2026). Mục tiêu là mỗi phường, xã, đặc khu có ít nhất một cơ sở cố định hoặc một điểm lưu động, nơi đông dân và khu công nghiệp có ít nhất hai điểm lưu động (Tuổi Trẻ, 26/12/2026).
 
-Nghĩa là trong vài năm tới, nơi bạn hay thay nhớt hoặc đại lý bán xe có thể cũng là nơi kiểm định khí thải. Danh sách cơ sở chính thức sẽ do Sở Xây dựng từng địa phương công bố.
+Vài năm tới, nơi bạn hay thay nhớt hoặc đại lý bán xe có thể cũng là nơi kiểm định khí thải. Danh sách do Sở Xây dựng từng nơi công bố.
 
 ## Cần mang gì và quy trình ra sao?
 
@@ -101,7 +99,7 @@ Theo **điểm b khoản 1 Điều 32 Nghị định 168/2024/NĐ-CP**, cá nhâ
 
 ![Cảnh sát giao thông bên đường, xử phạt lỗi không kiểm định](anh-4)
 
-Mức phạt này chỉ có ý nghĩa khi lộ trình ở địa phương đã bắt đầu và hết {{sl.kdkt-gia-han}} để hoàn thành. Ví dụ ở Hà Nội, TP.HCM, lộ trình bắt đầu từ 01/07/2027 nên hiện nay lỗi này chưa bị xử phạt ở hai thành phố. Còn lỗi xe không có ống xả hoặc ống xả không đạt chuẩn khí thải, tiếng ồn thì đang áp dụng và nặng hơn nhiều: xem [bảng mức phạt lỗi xe máy](/muc-phat-xe-may) để tra đủ.
+Mức phạt này chỉ có ý nghĩa khi lộ trình ở địa phương đã bắt đầu và hết {{sl.kdkt-gia-han}} để hoàn thành. Ví dụ ở Hà Nội, TP.HCM, lộ trình bắt đầu từ 01/07/2027 nên hiện nay lỗi này chưa bị xử phạt ở hai thành phố. Cộng đủ thời hạn hoàn thành thì mốc bắt đầu phạt là **01/01/2029**, đúng ngày Tuổi Trẻ (26/12/2026) nêu cho TP.HCM. Còn lỗi xe không có ống xả hoặc ống xả không đạt chuẩn khí thải, tiếng ồn thì đang áp dụng và nặng hơn nhiều: xem [bảng mức phạt lỗi xe máy](/muc-phat-xe-may) để tra đủ.
 
 ## Xe của bạn phải đạt mức khí thải nào?
 
