@@ -1,8 +1,8 @@
 ---
 title: "SH350i 2027 giá bao nhiêu? Hỏi giá đời cũ rồi hãy cọc"
 description: "SH350i 2027 giá bao nhiêu, ra biển số hết bao nhiêu, hơn đời cũ những gì? Xem bảng giá hãng cạnh giá đại lý rồi hãy quyết định đặt cọc hay chờ."
-date: 2026-12-27T08:30
-draft: true
+date: 2026-12-27T08:23
+reviewed: 2026-12-27
 keyword: "SH350i 2027 giá bao nhiêu"
 category: chon-xe
 tool: /gia-lan-banh
