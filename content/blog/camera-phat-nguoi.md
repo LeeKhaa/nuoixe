@@ -43,7 +43,7 @@ Bảng dưới ghép số vi phạm của tuần đó (tính cả ô tô) với 
 | Vượt đèn đỏ | {{sl.cam-den-do}} | {{sl.phat-xm-den-do-tu}} đến {{sl.phat-xm-den-do-den}} | 4 điểm |
 | Đi vào đường cấm loại xe đang đi | {{sl.cam-bien-cam}} | 2 đến 3 triệu đồng | 2 điểm |
 
-Điều đáng chú ý nằm ở dòng thứ tư. Nhiều người nghĩ camera chủ yếu để bắt vượt đèn đỏ, nhưng cả tuần chỉ có {{sl.cam-den-do}}, trong đó xe máy là {{sl.cam-den-do-xm}}. Số vụ đi ngược chiều cao hơn gấp nhiều lần. Đó thường là đoạn đường ngắn mà người ta tặc lưỡi: ngược vài chục mét để vào ngõ, để khỏi vòng lên chỗ quay đầu.
+Điều đáng chú ý nằm ở dòng thứ tư. Nhiều người nghĩ camera chủ yếu để bắt vượt đèn đỏ, nhưng cả tuần chỉ có {{sl.cam-den-do}}, trong đó xe máy là {{sl.cam-den-do-xm}}. Số vụ đi ngược chiều cao hơn gấp nhiều lần. Một lý do có thể là đoạn đường quá ngắn nên người ta tặc lưỡi: ngược vài chục mét để vào ngõ, để khỏi vòng lên chỗ quay đầu.
 
 Đây là số của một tuần, ở một thành phố. Nơi khác đặt camera ở vị trí khác thì thứ tự lỗi có thể khác.
 
