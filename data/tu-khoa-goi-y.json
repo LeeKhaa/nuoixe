@@ -1,55 +1,157 @@
 {
  "note": "Gợi ý tìm kiếm Google (hl=vi, gl=vn) cho các từ khóa gốc về xe, xếp theo điểm phổ biến, gắn nhóm chủ đề (theoNhom); xu hướng Google Trends VN liên quan xe; tinMoi = tin xe 7 ngày qua từ RSS báo lớn. Tạo bởi scripts/tu-khoa-hot.js.",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "xuHuong": [],
  "xuHuongTatCa": [
   {
-   "q": "donald trump",
+   "q": "công an xã",
    "traffic": "200+"
   },
   {
-   "q": "miền bắc (việt nam)",
-   "traffic": "100000+"
-  },
-  {
-   "q": "kênh 14",
+   "q": "tesla",
    "traffic": "100+"
   },
   {
-   "q": "bayer 04 leverkusen",
-   "traffic": "200+"
-  },
-  {
-   "q": "franco mastantuono",
+   "q": "vũng tàu",
    "traffic": "100+"
   },
   {
-   "q": "chiến lợn hải dương bị bắt",
-   "traffic": "1000+"
-  },
-  {
-   "q": "lễ cưới",
-   "traffic": "500+"
-  },
-  {
-   "q": "park hang-seo",
+   "q": "brazil",
    "traffic": "200+"
   },
   {
-   "q": "cầu",
+   "q": "chung cư",
+   "traffic": "200+"
+  },
+  {
+   "q": "cà phê",
    "traffic": "500+"
   },
   {
-   "q": "câu lạc bộ bóng đá manchester united",
+   "q": "thủ tướng yêu cầu gộp tiền lương và trợ cấp tháng 1, 2/2027 vào kỳ chi trả tháng 1",
+   "traffic": "100+"
+  },
+  {
+   "q": "lịch cúp điện",
+   "traffic": "100+"
+  },
+  {
+   "q": "newcastle united f.c. vs man city standings",
+   "traffic": "500+"
+  },
+  {
+   "q": "bệnh viện",
    "traffic": "1000+"
   }
  ],
  "tinMoi": [
   {
-   "tieuDe": "Phóng như bay, người đi xe máy đâm đổ một xe máy khác",
-   "link": "https://vnexpress.net/phong-nhu-bay-nguoi-di-xe-may-dam-do-mot-xe-may-khac-5160172.html",
+   "tieuDe": "Bị kiện 'sao chép', xe BYD được hỏi mua gấp 3 lần Defender ngay trên sân nhà Land Rover",
+   "link": "https://tuoitre.vn/bi-kien-sao-chep-xe-byd-duoc-hoi-mua-gap-3-lan-defender-ngay-tren-san-nha-land-rover-100261227010152854.htm",
+   "ngay": "2026-12-27",
+   "nguon": "tuoitre.vn"
+  },
+  {
+   "tieuDe": "Chiếc Hummer hai tầng, có cả phòng tắm bên trong",
+   "link": "https://dantri.com.vn/o-to-xe-may/chiec-hummer-hai-tang-co-ca-phong-tam-ben-trong-20261227000246496.htm",
+   "ngay": "2026-12-27",
+   "nguon": "dantri.com.vn"
+  },
+  {
+   "tieuDe": "Sedan dần mất chỗ đứng trên thị trường ô tô Việt Nam",
+   "link": "https://dantri.com.vn/o-to-xe-may/sedan-dan-mat-cho-dung-tren-thi-truong-o-to-viet-nam-20261226114346305.htm",
+   "ngay": "2026-12-27",
+   "nguon": "dantri.com.vn"
+  },
+  {
+   "tieuDe": "Lỗi tay nắm cửa khiến ngành xe Trung Quốc triệu hồi kỷ lục",
+   "link": "https://vnexpress.net/loi-tay-nam-cua-khien-nganh-xe-trung-quoc-trieu-hoi-ky-luc-5160416.html",
    "ngay": "2026-12-26",
    "nguon": "vnexpress.net"
+  },
+  {
+   "tieuDe": "Yamaha YZF-R1M Final Edition 2027 - bản sản xuất cuối cùng",
+   "link": "https://vnexpress.net/yamaha-yzf-r1m-final-edition-2027-ban-san-xuat-cuoi-cung-5160165.html",
+   "ngay": "2026-12-26",
+   "nguon": "vnexpress.net"
+  },
+  {
+   "tieuDe": "iCaur V23, V27 giá từ 869 triệu và 1,36 tỷ đồng tại Việt Nam",
+   "link": "https://vnexpress.net/icaur-v23-v27-gia-tu-869-trieu-va-1-36-ty-dong-tai-viet-nam-5159988.html",
+   "ngay": "2026-12-26",
+   "nguon": "vnexpress.net"
+  },
+  {
+   "tieuDe": "Hong Kong cảnh báo các hãng taxi điện vì tình trạng 'tăng tốc bất ngờ'",
+   "link": "https://vnexpress.net/hong-kong-canh-bao-cac-hang-taxi-dien-vi-tinh-trang-tang-toc-bat-ngo-5159954.html",
+   "ngay": "2026-12-26",
+   "nguon": "vnexpress.net"
+  },
+  {
+   "tieuDe": "Xe máy vượt ẩu đâm ngã người sang đường",
+   "link": "https://vnexpress.net/xe-may-vuot-au-dam-nga-nguoi-sang-duong-5160172.html",
+   "ngay": "2026-12-26",
+   "nguon": "vnexpress.net"
+  },
+  {
+   "tieuDe": "Mỗi phường, xã ở TP.HCM dự kiến có ít nhất một cơ sở kiểm định khí thải xe máy",
+   "link": "https://tuoitre.vn/moi-phuong-xa-o-tphcm-du-kien-co-it-nhat-mot-co-so-kiem-dinh-khi-thai-xe-may-100261226171942968.htm",
+   "ngay": "2026-12-26",
+   "nguon": "tuoitre.vn"
+  },
+  {
+   "tieuDe": "Xe Nga có bản 'limousine chủ tịch', giá chỉ như xe phổ thông",
+   "link": "https://tuoitre.vn/xe-nga-co-ban-limousine-chu-tich-gia-chi-nhu-xe-pho-thong-100261226104430741.htm",
+   "ngay": "2026-12-26",
+   "nguon": "tuoitre.vn"
+  },
+  {
+   "tieuDe": "Cầm lái Jaecoo J5 EV trên đường cao nguyên để thấy xe điện cỡ nhỏ không chỉ hợp đi phố",
+   "link": "https://tuoitre.vn/cam-lai-jaecoo-j5-ev-tren-duong-cao-nguyen-de-thay-xe-dien-co-nho-khong-chi-hop-di-pho-100261226114158751.htm",
+   "ngay": "2026-12-26",
+   "nguon": "tuoitre.vn"
+  },
+  {
+   "tieuDe": "Mua xe 7 chỗ nào dưới 1 tỉ đồng dịp Tết: Không chỉ nhìn vào giá bán",
+   "link": "https://tuoitre.vn/mua-xe-7-cho-nao-duoi-1-ti-dong-dip-tet-khong-chi-nhin-vao-gia-ban-100261226083126645.htm",
+   "ngay": "2026-12-26",
+   "nguon": "tuoitre.vn"
+  },
+  {
+   "tieuDe": "Hàng loạt xe máy mới dồn dập ra mắt cuối năm, xe điện vẫn chiếm sóng",
+   "link": "https://tuoitre.vn/hang-loat-xe-may-moi-don-dap-ra-mat-cuoi-nam-xe-dien-van-chiem-song-100261225152543244.htm",
+   "ngay": "2026-12-26",
+   "nguon": "tuoitre.vn"
+  },
+  {
+   "tieuDe": "Tin tức giá xe: Xe sang Mercedes giảm giá hàng trăm triệu, thực tế ngang nhiều mẫu phổ thông",
+   "link": "https://tuoitre.vn/tin-tuc-gia-xe-xe-sang-mercedes-giam-gia-hang-tram-trieu-thuc-te-ngang-nhieu-mau-pho-thong-1002612251617452.htm",
+   "ngay": "2026-12-26",
+   "nguon": "tuoitre.vn"
+  },
+  {
+   "tieuDe": "SUV, crossover cỡ trung: Mazda CX-5 giảm doanh số vẫn dẫn đầu phân khúc",
+   "link": "https://thanhnien.vn/suv-crossover-co-trung-mazda-cx-5-giam-doanh-so-van-dan-dau-phan-khuc-185261226115921723.htm",
+   "ngay": "2026-12-26",
+   "nguon": "thanhnien.vn"
+  },
+  {
+   "tieuDe": "Bộ đôi SUV 'ăn chơi' iCaur V23 và V27 chốt giá từ 869 triệu đồng",
+   "link": "https://thanhnien.vn/bo-doi-suv-an-choi-icaur-v23-va-v27-chot-gia-tu-869-trieu-dong-185261226170401783.htm",
+   "ngay": "2026-12-26",
+   "nguon": "thanhnien.vn"
+  },
+  {
+   "tieuDe": "Vì sao động cơ xe máy thường có những lá kim loại nhô ra bên ngoài?",
+   "link": "https://thanhnien.vn/vi-sao-dong-co-xe-may-thuong-co-nhung-la-kim-loai-nho-ra-ben-ngoai-185261225121155624.htm",
+   "ngay": "2026-12-26",
+   "nguon": "thanhnien.vn"
+  },
+  {
+   "tieuDe": "5 vụ triệu hồi ô tô lớn nhất Việt Nam năm 2026",
+   "link": "https://thanhnien.vn/5-vu-trieu-hoi-o-to-lon-nhat-viet-nam-nam-2026-hyundai-dan-dau-185261225145526224.htm",
+   "ngay": "2026-12-26",
+   "nguon": "thanhnien.vn"
   },
   {
    "tieuDe": "Kiểm định khí thải xe máy từ 2027: Xe đời nào phải đạt mức nào?",
@@ -64,6 +166,30 @@
    "nguon": "thanhnien.vn"
   },
   {
+   "tieuDe": "Lãnh đạo hãng xe Trung Quốc không đánh giá cao xe điện Nhật Bản và châu Âu",
+   "link": "https://dantri.com.vn/o-to-xe-may/lanh-dao-hang-xe-trung-quoc-khong-danh-gia-cao-xe-dien-nhat-ban-va-chau-au-20261225234510591.htm",
+   "ngay": "2026-12-26",
+   "nguon": "dantri.com.vn"
+  },
+  {
+   "tieuDe": "iCAUR V23, V27 chốt giá từ 869 triệu đồng, kỳ vọng bán 6.000 xe năm 2027",
+   "link": "https://dantri.com.vn/o-to-xe-may/icaur-v23-v27-chot-gia-tu-869-trieu-dong-ky-vong-ban-6000-xe-nam-2027-20261226074136363.htm",
+   "ngay": "2026-12-26",
+   "nguon": "dantri.com.vn"
+  },
+  {
+   "tieuDe": "Loạt ô tô dừng bán tại Việt Nam trong năm 2026: Chủ yếu là xe gầm thấp",
+   "link": "https://dantri.com.vn/o-to-xe-may/loat-o-to-dung-ban-tai-viet-nam-trong-nam-2026-chu-yeu-la-xe-gam-thap-20261225172010443.htm",
+   "ngay": "2026-12-26",
+   "nguon": "dantri.com.vn"
+  },
+  {
+   "tieuDe": "Trung Quốc ghi nhận hơn 10,8 triệu lượt ô tô triệu hồi, Tesla dẫn đầu",
+   "link": "https://dantri.com.vn/o-to-xe-may/trung-quoc-ghi-nhan-hon-108-trieu-luot-o-to-trieu-hoi-tesla-dan-dau-20261226095250596.htm",
+   "ngay": "2026-12-26",
+   "nguon": "dantri.com.vn"
+  },
+  {
    "tieuDe": "Những trường hợp ô tô không phải đóng phí đường bộ",
    "link": "https://dantri.com.vn/o-to-xe-may/nhung-truong-hop-o-to-khong-phai-dong-phi-duong-bo-20261225150755686.htm",
    "ngay": "2026-12-26",
@@ -74,6 +200,48 @@
    "link": "https://dantri.com.vn/o-to-xe-may/hong-kong-canh-bao-xe-dien-saic-sau-tai-nan-chet-nguoi-20261224170601781.htm",
    "ngay": "2026-12-26",
    "nguon": "dantri.com.vn"
+  },
+  {
+   "tieuDe": "Green SM tích hợp dịch vụ trên Nền tảng Giao thông tập trung của VNeID",
+   "link": "https://dantri.com.vn/o-to-xe-may/green-sm-tich-hop-dich-vu-tren-nen-tang-giao-thong-tap-trung-cua-vneid-20261226165744452.htm",
+   "ngay": "2026-12-26",
+   "nguon": "dantri.com.vn"
+  },
+  {
+   "tieuDe": "Thiết kế đẹp, tiện dụng: VinFast Feliz 2027 hợp giới trẻ năng động",
+   "link": "https://dantri.com.vn/o-to-xe-may/thiet-ke-dep-tien-dung-vinfast-feliz-2027-hop-gioi-tre-nang-dong-20261226113953196.htm",
+   "ngay": "2026-12-26",
+   "nguon": "dantri.com.vn"
+  },
+  {
+   "tieuDe": "V-Green khai trương 10 “siêu trạm sạc” đầu tiên",
+   "link": "https://dantri.com.vn/o-to-xe-may/v-green-khai-truong-10-sieu-tram-sac-dau-tien-20261226092041896.htm",
+   "ngay": "2026-12-26",
+   "nguon": "dantri.com.vn"
+  },
+  {
+   "tieuDe": "Loạt chính sách mới tác động mạnh mẽ đến người dùng ô tô, xe máy từ năm 2027",
+   "link": "https://vietnamnet.vn/loat-chinh-sach-moi-tac-dong-manh-me-den-nguoi-dung-o-to-xe-may-2588523.html",
+   "ngay": "2026-12-26",
+   "nguon": "vietnamnet.vn"
+  },
+  {
+   "tieuDe": "Ô tô Honda chạy ngược chiều trên đường có dải phân cách, camera ghi lại",
+   "link": "https://vietnamnet.vn/o-to-honda-chay-nguoc-chieu-tren-duong-camera-ghi-lai-2588709.html",
+   "ngay": "2026-12-26",
+   "nguon": "vietnamnet.vn"
+  },
+  {
+   "tieuDe": "Chiếc SUV Land Rover Defender nằm trên nóc xe Honda sau va chạm nghiêm trọng",
+   "link": "https://vietnamnet.vn/chiec-suv-land-rover-defender-nam-tren-noc-xe-honda-sau-va-cham-nghiem-trong-2588710.html",
+   "ngay": "2026-12-26",
+   "nguon": "vietnamnet.vn"
+  },
+  {
+   "tieuDe": "Dàn 30 xe sang mạ vàng của đại gia Chiến lợn ở Hải Phòng",
+   "link": "https://vietnamnet.vn/dan-30-xe-sang-ma-vang-cua-dai-gia-chien-lon-o-hai-phong-2588671.html",
+   "ngay": "2026-12-26",
+   "nguon": "vietnamnet.vn"
   },
   {
    "tieuDe": "Honda SH Ý cũ 14 năm tuổi giá 200 triệu, đắt gấp đôi SH160i mới",
@@ -356,174 +524,6 @@
    "link": "https://vnexpress.net/hai-nguoi-di-xe-may-bi-xe-tai-huc-khi-qua-nga-tu-ai-sai-5159360.html",
    "ngay": "2026-12-24",
    "nguon": "vnexpress.net"
-  },
-  {
-   "tieuDe": "Jaguar Land Rover thua kiện BYD",
-   "link": "https://vnexpress.net/jaguar-land-rover-thua-kien-byd-5159533.html",
-   "ngay": "2026-12-24",
-   "nguon": "vnexpress.net"
-  },
-  {
-   "tieuDe": "Đề xuất cho tài xế tự thỏa thuận sau va chạm để giảm ùn tắc",
-   "link": "https://vnexpress.net/de-xuat-cho-tai-xe-tu-thoa-thuan-sau-va-cham-de-giam-un-tac-5159540.html",
-   "ngay": "2026-12-24",
-   "nguon": "vnexpress.net"
-  },
-  {
-   "tieuDe": "Thiết bị an toàn cho trẻ em trên xe theo tiêu chí nào?",
-   "link": "https://vnexpress.net/thiet-bi-an-toan-cho-tre-em-tren-xe-theo-tieu-chi-nao-5159339.html",
-   "ngay": "2026-12-24",
-   "nguon": "vnexpress.net"
-  },
-  {
-   "tieuDe": "Honda X-ADV lần đầu về Việt Nam, giá từ 369,9 triệu đồng",
-   "link": "https://vnexpress.net/honda-x-adv-lan-dau-ve-viet-nam-gia-tu-369-9-trieu-dong-5159620.html",
-   "ngay": "2026-12-24",
-   "nguon": "vnexpress.net"
-  },
-  {
-   "tieuDe": "MPV cỡ nhỏ đua giảm giá hàng chục triệu đồng cận Tết",
-   "link": "https://vnexpress.net/mpv-co-nho-dua-giam-gia-hang-chuc-trieu-dong-can-tet-5159584.html",
-   "ngay": "2026-12-24",
-   "nguon": "vnexpress.net"
-  },
-  {
-   "tieuDe": "Ôtô gặp tai nạn bị chế ảnh bằng AI, gây tranh cãi về chất lượng",
-   "link": "https://vnexpress.net/oto-gap-tai-nan-bi-che-anh-bang-ai-gay-tranh-cai-ve-chat-luong-5159601.html",
-   "ngay": "2026-12-24",
-   "nguon": "vnexpress.net"
-  },
-  {
-   "tieuDe": "Toyota Vios giữ vững vị thế trong phân khúc sedan cỡ B",
-   "link": "https://vnexpress.net/toyota-vios-giu-vung-vi-the-trong-phan-khuc-sedan-co-b-5158478.html",
-   "ngay": "2026-12-24",
-   "nguon": "vnexpress.net"
-  },
-  {
-   "tieuDe": "Jaecoo J5 và hành trình khám phá cao nguyên dịp Giáng sinh",
-   "link": "https://vnexpress.net/jaecoo-j5-va-hanh-trinh-kham-pha-cao-nguyen-dip-giang-sinh-5159525.html",
-   "ngay": "2026-12-24",
-   "nguon": "vnexpress.net"
-  },
-  {
-   "tieuDe": "Motul nâng cấp hệ thống nhận diện dầu nhớt chính hãng",
-   "link": "https://vnexpress.net/motul-nang-cap-he-thong-nhan-dien-dau-nhot-chinh-hang-5155939.html",
-   "ngay": "2026-12-24",
-   "nguon": "vnexpress.net"
-  },
-  {
-   "tieuDe": "Cú 'hat-trick' tại Mobility Awards - dấu ấn Hyundai Thành Công năm 2026",
-   "link": "https://vnexpress.net/cu-hat-trick-tai-mobility-awards-dau-an-hyundai-thanh-cong-nam-2026-5151326.html",
-   "ngay": "2026-12-24",
-   "nguon": "vnexpress.net"
-  },
-  {
-   "tieuDe": "Tin tức giá xe: Ford Territory giảm giá gần 90 triệu đồng, gây áp lực cho Mazda CX-5",
-   "link": "https://tuoitre.vn/tin-tuc-gia-xe-ford-territory-giam-gia-gan-90-trieu-dong-gay-ap-luc-cho-mazda-cx-5-100261224104522227.htm",
-   "ngay": "2026-12-24",
-   "nguon": "tuoitre.vn"
-  },
-  {
-   "tieuDe": "Siết chuẩn xe thuần điện, Đan Mạch vẫn đạt mục tiêu sớm 3 năm",
-   "link": "https://tuoitre.vn/siet-chuan-xe-thuan-dien-dan-mach-van-dat-muc-tieu-som-3-nam-100261224113719311.htm",
-   "ngay": "2026-12-24",
-   "nguon": "tuoitre.vn"
-  },
-  {
-   "tieuDe": "Xe buýt miễn vé ở TP.HCM tăng 44% khách, metro tăng 25%",
-   "link": "https://tuoitre.vn/xe-buyt-mien-ve-o-tphcm-tang-44-khach-metro-tang-25-100261224162655556.htm",
-   "ngay": "2026-12-24",
-   "nguon": "tuoitre.vn"
-  },
-  {
-   "tieuDe": "Toyota muốn sản xuất 10 triệu ô tô trong năm 2027, quá nửa là xe hybrid",
-   "link": "https://tuoitre.vn/toyota-muon-san-xuat-10-trieu-o-to-trong-nam-2027-qua-nua-la-xe-hybrid-10026122323052097.htm",
-   "ngay": "2026-12-24",
-   "nguon": "tuoitre.vn"
-  },
-  {
-   "tieuDe": "Honda SH350i 2027 ra mắt Việt Nam: Thêm công nghệ, giá từ gần 154 triệu đồng",
-   "link": "https://tuoitre.vn/honda-sh350i-2027-ra-mat-viet-nam-them-cong-nghe-gia-tu-gan-154-trieu-dong-100261224145105176.htm",
-   "ngay": "2026-12-24",
-   "nguon": "tuoitre.vn"
-  },
-  {
-   "tieuDe": "Xe điện lập kỷ lục Guinness 'ăn' ít điện nhất",
-   "link": "https://tuoitre.vn/xe-dien-lap-ky-luc-guinness-an-it-dien-nhat-100261224085401737.htm",
-   "ngay": "2026-12-24",
-   "nguon": "tuoitre.vn"
-  },
-  {
-   "tieuDe": "Dưới nhà phân phối mới, Bentley giới thiệu xe điện đầu tiên ở Việt Nam",
-   "link": "https://tuoitre.vn/duoi-nha-phan-phoi-moi-bentley-gioi-thieu-xe-dien-dau-tien-o-viet-nam-100261224114810114.htm",
-   "ngay": "2026-12-24",
-   "nguon": "tuoitre.vn"
-  },
-  {
-   "tieuDe": "Vụ Land Rover tố BYD sao chép: Tòa án nhận định Ti 7 có 'mặt hoàn toàn khác' Defender",
-   "link": "https://tuoitre.vn/vu-land-rover-to-byd-sao-chep-toa-an-nhan-dinh-ti-7-co-mat-hoan-toan-khac-defender-100261224011449006.htm",
-   "ngay": "2026-12-24",
-   "nguon": "tuoitre.vn"
-  },
-  {
-   "tieuDe": "Ai quyết định giá vé cao tốc, người dân có quyền giám sát?",
-   "link": "https://tuoitre.vn/ai-quyet-dinh-gia-ve-cao-toc-nguoi-dan-co-quyen-giam-sat-100261224111001088.htm",
-   "ngay": "2026-12-24",
-   "nguon": "tuoitre.vn"
-  },
-  {
-   "tieuDe": "Từ lò xo thép đến công nghệ 800V: Khi ô tô có thể 'đọc' trước mặt đường",
-   "link": "https://tuoitre.vn/tu-lo-xo-thep-den-cong-nghe-800v-khi-o-to-co-the-doc-truoc-mat-duong-100261223230134959.htm",
-   "ngay": "2026-12-24",
-   "nguon": "tuoitre.vn"
-  },
-  {
-   "tieuDe": "Toyota Innova Cross hybrid thêm bản giá rẻ chạy dịch vụ",
-   "link": "https://tuoitre.vn/toyota-innova-cross-hybrid-them-ban-gia-re-chay-dich-vu-100261223161528936.htm",
-   "ngay": "2026-12-24",
-   "nguon": "tuoitre.vn"
-  },
-  {
-   "tieuDe": "Volkswagen ID. Era 9X ngập tràn công nghệ 'xịn', chốt giá từ 2,999 tỉ đồng",
-   "link": "https://thanhnien.vn/volkswagen-id-era-9x-ngap-tran-cong-nghe-xin-chot-gia-tu-2999-ti-dong-185261224195712111.htm",
-   "ngay": "2026-12-24",
-   "nguon": "thanhnien.vn"
-  },
-  {
-   "tieuDe": "SUV điện của iCaur biến dạng sau tai nạn, hãng xe Trung Quốc lên tiếng",
-   "link": "https://thanhnien.vn/suv-dien-cua-icaur-bien-dang-sau-tai-nan-hang-xe-trung-quoc-len-tieng-185261224114040099.htm",
-   "ngay": "2026-12-24",
-   "nguon": "thanhnien.vn"
-  },
-  {
-   "tieuDe": "Người đứng sau những thiết kế gây tranh cãi của BMW sắp 'rời ghế'",
-   "link": "https://thanhnien.vn/nguoi-dung-sau-nhung-thiet-ke-gay-tranh-cai-cua-bmw-sap-roi-ghe-185261223110849925.htm",
-   "ngay": "2026-12-24",
-   "nguon": "thanhnien.vn"
-  },
-  {
-   "tieuDe": "4 chính sách tác động đến người dùng ô tô, xe máy tại Việt Nam năm 2026",
-   "link": "https://thanhnien.vn/4-chinh-sach-tac-dong-den-nguoi-dung-o-to-xe-may-tai-viet-nam-nam-2026-185261224095641598.htm",
-   "ngay": "2026-12-24",
-   "nguon": "thanhnien.vn"
-  },
-  {
-   "tieuDe": "Ô tô tạt đầu xe khác ở vòng xuyến, tài xế bị phạt 5 triệu đồng",
-   "link": "https://thanhnien.vn/o-to-tat-dau-xe-khac-o-vong-xuyen-tai-xe-bi-phat-5-trieu-dong-185261224114839013.htm",
-   "ngay": "2026-12-24",
-   "nguon": "thanhnien.vn"
-  },
-  {
-   "tieuDe": "Công dụng ít người biết của lỗ tròn kèm nắp che trên hộp xích xe máy",
-   "link": "https://thanhnien.vn/cong-dung-it-nguoi-biet-cua-lo-tron-kem-nap-che-tren-hop-xich-xe-may-185261223113436984.htm",
-   "ngay": "2026-12-24",
-   "nguon": "thanhnien.vn"
-  },
-  {
-   "tieuDe": "4 quy định mới áp dụng từ 1.1.2027, người dùng ô tô cần biết",
-   "link": "https://thanhnien.vn/4-quy-dinh-moi-ap-dung-tu-112027-nguoi-dung-o-to-can-biet-185261223102111167.htm",
-   "ngay": "2026-12-24",
-   "nguon": "thanhnien.vn"
   }
  ],
  "theoNhom": {
@@ -531,10 +531,10 @@
    "xe máy điện học sinh giá rẻ",
    "evo200 giá hiện tại",
    "ô tô điện vinfast giá",
+   "xe máy điện honda",
    "đổi xe xăng sang xe điện vinfast 2026",
    "pin xe máy điện bao nhiêu kw",
    "vinfast feliz 2026 giá",
-   "xe máy điện honda",
    "thuê pin vinfast bao nhiêu tiền",
    "xe máy điện học sinh giá bao nhiêu",
    "honda icon e giá mua pin",
@@ -595,7 +595,7 @@
    "xăng e10 2026",
    "xăng e10 hay e5",
    "xăng e10 giá hiện tại",
-   "giá xăng dầu ngày 25 tháng 12",
+   "giá xăng dầu ngày 26 tháng 12",
    "giá xăng nào giảm",
    "giá xăng bao nhiêu tiền 1 l",
    "giá xăng dầu có nên nữa không",
@@ -766,6 +766,11 @@
    "nhom": "xe-dien"
   },
   {
+   "q": "xe máy điện honda",
+   "diem": 19,
+   "nhom": "xe-dien"
+  },
+  {
    "q": "xe máy cho nữ",
    "diem": 19,
    "nhom": "khac"
@@ -809,11 +814,6 @@
    "q": "dầu phanh giá bao nhiêu",
    "diem": 19,
    "nhom": "sua-chua-bao-duong"
-  },
-  {
-   "q": "xe máy điện honda",
-   "diem": 18,
-   "nhom": "xe-dien"
   },
   {
    "q": "air blade 2026 bình xăng bao nhiêu lít",
@@ -2036,7 +2036,7 @@
    "nhom": "xang-chi-phi"
   },
   {
-   "q": "giá xăng dầu ngày 25 tháng 12",
+   "q": "giá xăng dầu ngày 26 tháng 12",
    "diem": 10,
    "nhom": "xang-chi-phi"
   },
@@ -2531,7 +2531,7 @@
    "nhom": "xe-dien"
   },
   {
-   "q": "yadea gs70 max",
+   "q": "yadea osta 2",
    "diem": 10,
    "nhom": "xe-dien"
   },
@@ -3091,11 +3091,6 @@
    "nhom": "luat-giay-to"
   },
   {
-   "q": "xe máy điện vinfast evo grand",
-   "diem": 9,
-   "nhom": "xe-dien"
-  },
-  {
    "q": "xe máy nào chạy được xăng e10",
    "diem": 9,
    "nhom": "xang-chi-phi"
@@ -3136,7 +3131,7 @@
    "nhom": "mua-ban-gia-xe"
   },
   {
-   "q": "giá xe vf2",
+   "q": "giá xe future 125 fi 2027",
    "diem": 9,
    "nhom": "mua-ban-gia-xe"
   },
@@ -3714,6 +3709,11 @@
    "q": "vario 160 hay ab 160",
    "diem": 9,
    "nhom": "khac"
+  },
+  {
+   "q": "vario 160 giá bao nhiêu 2026",
+   "diem": 9,
+   "nhom": "mua-ban-gia-xe"
   }
  ]
 }
