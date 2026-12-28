@@ -1,5 +1,5 @@
 {
-  "hash": "72fe71d64c9f",
+  "hash": "9dbd68387468",
   "cover": "cover.jpg",
   "items": [
     {
@@ -62,30 +62,13 @@
         800,
         1200
       ],
-      "spec": "tim:vietnam expressway:1:",
+      "spec": "pexels:2171326",
       "nguon": "pexels",
-      "query": "vietnam expressway",
-      "chon": 1,
-      "chosen": "pexels:790076",
-      "ungVien": [
-        "pexels:790076",
-        "pexels:33563533",
-        "pexels:2171326",
-        "pexels:38675156",
-        "pexels:6347295",
-        "pexels:6347297",
-        "pexels:25485220",
-        "pexels:8228865",
-        "pixabay:6934677",
-        "pixabay:3358841",
-        "pixabay:6567271",
-        "pixabay:3373277"
-      ],
-      "moTa": "A straight, empty highway under a bright sky in Nha Trang, Vietnam, with distant views and clear road markings.",
-      "credit": "Ảnh: Nam Phong Bùi · Pexels",
-      "artist": "Nam Phong Bùi",
+      "moTa": "Scenic twilight view of an illuminated city bridge and road, capturing vibrant evening traffic.",
+      "credit": "Ảnh: Quang Nguyen Vinh · Pexels",
+      "artist": "Quang Nguyen Vinh",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/hi-way-road-790076/"
+      "source": "https://www.pexels.com/photo/vehicles-on-gray-concrete-bridge-2171326/"
     }
   ]
 }
