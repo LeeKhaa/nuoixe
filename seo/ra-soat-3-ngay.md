@@ -4,6 +4,32 @@
 
 ## Các lần rà
 
+### 2026-12-28 (D = 26/12): hiển thị rơi về gần 0 từ 21/12, là tụt thật
+
+Nguồn: Search Console qua Windsor.ai (`sc-domain:camnangxeviet.com`), đọc sáng 28/12. Đọc thêm bản có số chưa chốt (`include_fresh_data`) đến 27/12: giống hệt. Vị trí TB tính trung bình theo hiển thị.
+
+| Kỳ | Nhấp | Hiển thị | CTR | Vị trí TB |
+|---|---|---|---|---|
+| 3 ngày 24–26/12 | 0 | 5 | 0% | 40,2 (quá ít số) |
+| 3 ngày trước 21–23/12 | 0 | 22 | 0% | 12,5 (quá ít số) |
+| 7 ngày 20–26/12 | 4 | 542 (riêng 20/12 là 515) | 0,74% | 16,8 |
+| 7 ngày trước 13–19/12 | 16 | 2.479 | 0,65% | 16,9 |
+
+- **Theo ngày**: 20/12 515 hiển thị, 21/12 19, 22/12 3, 23/12 0, 24/12 2, 25/12 3, 26/12 0, 27/12 0 (chưa chốt).
+- **Sửa kết luận ngày 25/12.** Hôm đó nghiêng về "Google chậm số". Nay đã qua 7 ngày, số 21/12 vẫn 19 và Google đã trả số tới 26/12, nên coi là **tụt thật**.
+- **Không phải mất chỉ mục, chưa thấy lỗi kỹ thuật.** `inspect_url` 28/12: trang chủ (đọc 27/12), cach-tinh-tien-xang-di-lam (đọc 26/12), /xe/vision (đọc 09/12) đều "Submitted and indexed", canonical đúng, tải trang thành công. Sitemap được tải 27/12, 0 lỗi. robots.txt mở. kiem-seo P0/P1 = 0. Gmail không có thư Search Console mới sau 17/12. 24/12 có một loạt 30 URL xếp đúng hạng 1–30, mỗi URL 1 hiển thị: giống một lượt tìm `site:`, tức các trang vẫn nằm trong chỉ mục.
+- **Nguyên nhân: chưa chứng minh được.** Giả thuyết hợp số liệu nhất là hệ thống xếp hạng của Google hạ cả site. Lý do nghĩ vậy: mọi loại trang mất hiển thị cùng một ngày trong khi vẫn được index và đọc đều. Search Engine Roundtable 22/12/2026 gom ví dụ các site rơi "gần như về 0", nhiều site là tên miền mới đăng bài tự động dày; đó là lời kể trên X, không phải số đo. Site mình có nét giống: tên miền có hiển thị từ 08/12, blog 3 bài/ngày, sitemap 1.050 URL, trong đó 632 URL thuộc các khu thi bằng lái và 229 URL /o-to.
+  - Điểm chưa khớp: core update Google chạy 02–18/12, spam update 08–09/12, đều xong trước 21/12. Cũng chưa loại trừ được việc Google cho site mới hiển thị thử rồi rút lại.
+- **Sắp tới**: Google báo trước một core update trong tháng 1/2027, chưa có ngày.
+- **Lập chỉ mục bài mới**: 9 bài báo thiếu hôm 25/12 nay đã index đủ (Google đọc 25/12, sau khi chủ web bấm yêu cầu); mu-bao-hiem-dat-chuan và honda-icon-e cũng đã index. Trong 11 bài khác đã hỏi, 9 bài chưa: "unknown" thi-bang-lai-b-2027-co-gi-moi, tre-em-ngoi-truoc-xe-may-co-bi-phat-khong, day-curoa-xe-tay-ga-bao-lau-thay, cua-chui, lop-xe-may-bao-lau-thay, sh-mode-2027-gia-bao-nhieu, dang-ky-xe-may-online; "discovered, not indexed" ac-quy-xe-may-bao-lau-thay, gui-xe-may-bang-tau-hoa. /o-to cũng "discovered". Chưa hỏi: gia-xe-o-to-nao-re-nhat, xe-may-nao-hao-xang-nhat và các bài từ 27/12.
+- **Biến động thật, trang rơi**: mọi trang; lớn nhất cach-tinh-tien-xang-di-lam 389 hiển thị (18–20/12) → 6 (21–23/12) → 1 (24–26/12).
+- **Thử nghiệm đến hạn**: thêm mục 20k / 60 km ở cach-tinh-tien-xang-di-lam (12/12): giữ, xem `seo/thu-nghiem.md`. lai-phang-va-lai-giam-dan + mua-xe-may-cho-sinh-vien (14/12): 1 và 4 hiển thị, chưa đủ số, gia hạn 11/01.
+- **CTR thấp, gần trang 1, ăn thịt từ khóa**: các trang đạt ngưỡng đều đang đo đến 05/01 và 15/01. Từ 21/12 không có số nên không mở thêm thử nghiệm.
+- **Đã hiệu chỉnh**: không sửa trang nào. Sửa title/meta không chữa được việc cả site mất hiển thị, lại làm khó tìm nguyên nhân.
+- **Chờ chủ web quyết định**: có giảm nhịp đăng bài (đang 3 bài/ngày) và dồn sức vào trang cũ hay không.
+- **Dữ liệu thiếu**: Lượt dùng (/admin); chưa nối GA4. Windsor bản dùng thử chỉ đọc được 30 ngày gần nhất: khi gọi, đặt `date_from` trong 30 ngày.
+- Lần sau (01/01): xem hiển thị từ 27/12 trở đi trước tiên; các thử nghiệm title chỉ đo khi hiển thị trở lại.
+
 ### 2026-12-25 (chiều, chủ web yêu cầu tìm nguyên nhân tụt 21/12)
 
 - **Kết luận: nghiêng mạnh về Google chưa xử lý xong số 21–23/12, chưa thấy lỗi web hay React.** Báo cáo Hiệu suất của chủ web cũng rơi như Windsor. Bằng chứng:
