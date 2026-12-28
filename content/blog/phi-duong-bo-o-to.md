@@ -1,8 +1,8 @@
 ---
 title: "Phí đường bộ ô tô bao nhiêu? Xem trước kỳ đăng kiểm"
 description: "Phí đường bộ ô tô bao nhiêu một năm, quên đóng thì sao, xe để gara có được miễn không? Xem bảng mức nộp từng kỳ và tính thử trước khi đi đăng kiểm."
-date: 2026-12-28T16:30
-draft: true
+date: 2026-12-28T16:50
+reviewed: 2026-12-28
 keyword: "phí đường bộ ô tô"
 category: o-to
 tool: /chi-phi-nuoi-o-to
