@@ -11,7 +11,7 @@ anh:
   - pexels: "27296896"
     alt: "Ô tô chạy trên đường lớn ở TP.HCM lúc chập tối"
   - pexels: "15225314"
-    alt: "Nhìn qua kính lái ô tô không dán tem phí đường bộ"
+    alt: "Tài xế lái ô tô trên phố, nhìn từ ghế sau"
   - pexels: "34144065"
     alt: "Ô tô gầm cao đỗ trước dãy nhà phố"
   - pexels: "2171326"
@@ -76,7 +76,7 @@ Cái đáng lo là **quên luôn hạn đăng kiểm**. Với xe đã đi trên 
 
 Việc này càng dễ xảy ra khi tem kiểm định trên kính cũng hết bắt buộc từ 1/1/2027. Trên xe sẽ không còn gì nhắc bạn. Cách tự tra là mở VNeID xem giấy kiểm định, hoặc vào cổng tra cứu của Cục Đăng kiểm, nhập biển số và 6 ký tự cuối của số khung. Tra xong, đặt lịch nhắc trong điện thoại trước hạn một tháng. Những thay đổi khác cùng đợt có trong bài [quy định giao thông mới từ 1/1/2027](/blog/quy-dinh-giao-thong-moi-tu-1-1-2027).
 
-![Nhìn qua kính lái ô tô không dán tem phí đường bộ](anh-2)
+![Tài xế lái ô tô trên phố, nhìn từ ghế sau](anh-2)
 
 ## Xe để gara không đi có phải đóng không?
 
