@@ -31,7 +31,7 @@ faq:
 
 **Xe con gia đình đóng {{sl.pdb-thang}} mỗi tháng, tức {{sl.oto-duong-bo}} một năm.** Mức này áp dụng cho xe chở người đến 8 chỗ, chưa tính ghế lái, không kinh doanh vận tải. Cũng chiếc xe đó mà chạy dịch vụ thì mức là {{sl.pdb-thang-kd}} mỗi tháng, theo VnExpress ngày 8/1/2026.
 
-Tên đầy đủ của khoản này là phí sử dụng đường bộ thu qua đầu phương tiện, quy định tại Nghị định 364/2025/NĐ-CP, áp dụng từ 1/1/2026. Mọi ô tô đã đăng ký và có giấy kiểm định đều phải nộp, dù đi nhiều hay ít.
+Tên đầy đủ của khoản này là phí sử dụng đường bộ thu qua đầu phương tiện, quy định tại Nghị định 364/2025/NĐ-CP, áp dụng từ 1/1/2026. Ô tô đã đăng ký và có giấy kiểm định thì phải nộp, dù đi nhiều hay ít, trừ vài trường hợp nêu bên dưới.
 
 ![Ô tô chạy qua cầu Nhật Tân, Hà Nội lúc chập tối](anh-4)
 
