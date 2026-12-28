@@ -15,13 +15,13 @@ anh:
   - url: "https://cdn.honda.com.vn/motorbike-strong-points/August2026/AQJKur2JZq3KSF1gNKKN.jpg"
     ghi_cong: "Honda Việt Nam"
     trang: "https://www.honda.com.vn/xe-may/san-pham/vario-125?category=2"
-    alt: "Honda Vario 125 dùng phanh kết hợp CBS"
+    alt: "Bánh trước Honda Vario 125 dùng phanh CBS"
   - pexels: "27167637"
-    alt: "Xe máy đi trên đường phố ướt mưa"
+    alt: "Người mặc áo mưa đi xe ga trên đường phố ướt"
   - url: "https://cdn.honda.com.vn/motorbike-strong-points/November2025/aVzoh0nFcfxL7pXNDI3m.png"
     ghi_cong: "Honda Việt Nam"
     trang: "https://www.honda.com.vn/xe-may/san-pham/air-blade-160125?category=2"
-    alt: "Phanh ABS bánh trước trên Honda Air Blade"
+    alt: "Bánh trước Honda Air Blade 160 với phanh ABS"
 summary: "Cùng một mẫu xe, bản có ABS luôn đắt hơn hẳn, còn người bán thường chỉ nói gọn là \"an toàn hơn\". Phanh ABS hay CBS an toàn hơn thì đã có người đem xe ra đường ướt đo, nhưng chính sách hướng dẫn của hãng lại có một câu khiến nhiều người giật mình. Xem hết rồi hãy quyết có trả thêm tiền hay không."
 faq:
   - q: "Phanh ABS có phải phanh đĩa không?"
@@ -54,7 +54,7 @@ Hai cái tên hay bị đặt cạnh nhau như hai mức của một món đồ.
 
 Phần cách làm trong bảng lấy từ trang công nghệ phanh của Honda toàn cầu. Trang này xếp phanh kết hợp vào nhóm dành cho đi phố trên xe nhỏ và xe ga. Còn ABS chỉ gắn bánh trước được giải thích bằng một lý do ngắn: bánh trước mà khóa thì xe rất dễ ngã.
 
-![Honda Vario 125 dùng phanh kết hợp CBS](anh-2)
+![Bánh trước Honda Vario 125 dùng phanh CBS](anh-2)
 
 Hai hệ thống không loại trừ nhau, có xe lắp cả hai. Vì vậy câu cần hỏi ở cửa hàng là "bản này có ABS không, mấy bánh", thay vì "xe này ABS hay CBS". Cùng tên xe mà khác bản là đã khác phanh: sách Honda Vario 160 in chung cho hai bản, một bản dán nhãn CBS, một bản có ABS bánh trước.
 
@@ -70,7 +70,7 @@ Hai hệ thống không loại trừ nhau, có xe lắp cả hai. Vì vậy câu
 | KTM Duke 125 | ABS | {{sl.abs-uot-duke}} |
 | Peugeot Satelis 125 | ABS kèm CBS | **{{sl.abs-uot-ca-hai}}** |
 
-![Xe máy đi trên đường phố ướt mưa](anh-3)
+![Người mặc áo mưa đi xe ga trên đường phố ướt](anh-3)
 
 Khoảng 3 m là hơn chiều dài một chiếc xe máy. Khi có người bất ngờ băng qua, đó có thể là ranh giới giữa dừng kịp và đâm phải.
 
@@ -109,7 +109,9 @@ Nói cách khác, **mua ABS mới là một nửa, nửa còn lại là dám bó
 | [Honda Air Blade 125](/xe/air-blade-125) | {{air-blade-125.gia}} | {{air-blade-125.gia-cao}} (Thể thao) | Hơn 5 triệu |
 | [Honda Lead 125](/xe/lead-125) | {{lead-125.gia}} | {{lead-125.gia-cao}} (Đặc biệt) | Hơn 6 triệu |
 
-![Phanh ABS bánh trước trên Honda Air Blade](anh-4)
+![Bánh trước Honda Air Blade 160 với phanh ABS](anh-4)
+
+So với ảnh bánh xe Vario 125 ở trên, bánh có ABS thêm một vành xẻ rãnh nhỏ sát trục để cảm biến đọc tốc độ bánh. Ra cửa hàng, bạn có thể nhìn chỗ đó để nhận ra bản ABS.
 
 Đừng coi cả khoản chênh là tiền phanh. Bản cao thường kèm màu sơn và trang bị khác. Với Lead, nếu bạn vốn đã định lấy bản Cao cấp thì lên bản có ABS chỉ thêm chưa tới 4 triệu đồng.
 
