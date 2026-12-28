@@ -1,0 +1,91 @@
+{
+  "hash": "b264b69da154",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "url:https://cdn.honda.com.vn/motorbike-strong-points/November2025/om7rIW6YcfwwijqrgARY.png",
+      "nguon": "url",
+      "moTa": "",
+      "credit": "Ảnh: Honda Việt Nam",
+      "artist": "Honda Việt Nam",
+      "license": "Ảnh báo chí của hãng",
+      "source": "https://www.honda.com.vn/xe-may/san-pham/lead-abs?category=2"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "url:https://cdn.honda.com.vn/motorbike-strong-points/August2026/dgsycgpHXg8C5oOu5rXb.jpg",
+      "nguon": "url",
+      "moTa": "",
+      "credit": "Ảnh: Honda Việt Nam",
+      "artist": "Honda Việt Nam",
+      "license": "Ảnh báo chí của hãng",
+      "source": "https://www.honda.com.vn/xe-may/san-pham/vario-125?category=2"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:vietnam motorbike rain wet street:1:",
+      "nguon": "pexels",
+      "query": "vietnam motorbike rain wet street",
+      "chon": 1,
+      "chosen": "pexels:37876897",
+      "ungVien": [
+        "pexels:37876897",
+        "pexels:34884114",
+        "pexels:27167637",
+        "pexels:9999921",
+        "pexels:15413777",
+        "pexels:34538427",
+        "pexels:9999925",
+        "pexels:39982289",
+        "pixabay:5843476",
+        "pixabay:4559795",
+        "pixabay:6753797",
+        "pixabay:6759684"
+      ],
+      "moTa": "Motorcyclists navigate a rainy intersection in Ho Chi Minh City, showcasing urban resilience and mobility.",
+      "credit": "Ảnh: Elijah _photo · Pexels",
+      "artist": "Elijah _photo",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/motorcyclists-braving-a-ho-chi-minh-city-downpour-37876897/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "url:https://cdn.honda.com.vn/motorbike-strong-points/November2025/xtut0FbuGS9klKF6GjoN.png",
+      "nguon": "url",
+      "moTa": "",
+      "credit": "Ảnh: Honda Việt Nam",
+      "artist": "Honda Việt Nam",
+      "license": "Ảnh báo chí của hãng",
+      "source": "https://www.honda.com.vn/xe-may/san-pham/air-blade-160125?category=2"
+    }
+  ]
+}
