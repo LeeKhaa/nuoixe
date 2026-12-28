@@ -1,0 +1,74 @@
+{
+  "hash": "85f3f80aef0a",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "url:https://static-cms-prod.vinfastauto.com/statics/e-scooter/feliz-2027/hinh-anh-vinfast-feliz-2027-hero-banner-desktop.webp",
+      "nguon": "url",
+      "moTa": "",
+      "credit": "Ảnh: VinFast",
+      "artist": "VinFast",
+      "license": "Ảnh báo chí của hãng",
+      "source": "https://vinfastauto.com/vn_vi/xe-may-dien-feliz-the-he-moi"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "url:https://static-cms-prod.vinfastauto.com/statics/e-scooter/feliz-2027/feliz-2027-highlight-04-battery-position-mobile.webp",
+      "nguon": "url",
+      "moTa": "",
+      "credit": "Ảnh: VinFast",
+      "artist": "VinFast",
+      "license": "Ảnh báo chí của hãng",
+      "source": "https://vinfastauto.com/vn_vi/xe-may-dien-feliz-the-he-moi"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "url:https://static-cms-prod.vinfastauto.com/statics/e-scooter/feliz-2027/feliz-2027-highlight-03-decal-mobile.webp",
+      "nguon": "url",
+      "moTa": "",
+      "credit": "Ảnh: VinFast",
+      "artist": "VinFast",
+      "license": "Ảnh báo chí của hãng",
+      "source": "https://vinfastauto.com/vn_vi/xe-may-dien-feliz-the-he-moi"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "url:https://static-cms-prod.vinfastauto.com/statics/e-scooter/feliz-2027/hinh-anh-vinfast-feliz-2027-slider-banner-mobile.webp",
+      "nguon": "url",
+      "moTa": "",
+      "credit": "Ảnh: VinFast",
+      "artist": "VinFast",
+      "license": "Ảnh báo chí của hãng",
+      "source": "https://vinfastauto.com/vn_vi/xe-may-dien-feliz-the-he-moi"
+    }
+  ]
+}
