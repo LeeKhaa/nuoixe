@@ -6093,6 +6093,227 @@
           "quote": "Khe hở bugi 0,8 - 0,9 mm (0.03 - 0.04 in)"
         }
       ]
+    },
+    {
+      "key": "feliz27-gia",
+      "value": 23.9,
+      "unit": "triệu đồng",
+      "note": "Giá niêm yết VinFast Feliz 2027 kèm 1 pin (VAT 8%), từ 02/12/2026, Công Thương 26/12/2026",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://congthuong.vn/vinfast-feliz-2027-chi-phi-sac-chi-bang-1-4-tien-xang-486813.html",
+          "quote": "Giá niêm yết 23,9 triệu đồng của Feliz 2027 đã bao gồm một pin LFP dung lượng 2,4 kWh đặt dưới sàn để chân."
+        }
+      ]
+    },
+    {
+      "key": "feliz27-gia-cu",
+      "value": 26900000,
+      "unit": "đ",
+      "note": "Giá niêm yết cũ của VinFast Feliz 2027 trước 02/12/2026, 2banh 22/10/2026",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://giaxe.2banh.vn/thi-truong/so-sanh-feliz-2027-voi-feliz-2025-co-gi-khac-biet-747.html",
+          "quote": "26.900.000 đ"
+        }
+      ]
+    },
+    {
+      "key": "feliz27-pin-kwh",
+      "value": 2.4,
+      "unit": "kWh",
+      "note": "Dung lượng pin chính VinFast Feliz 2027, Công Thương 26/12/2026",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://congthuong.vn/vinfast-feliz-2027-chi-phi-sac-chi-bang-1-4-tien-xang-486813.html",
+          "quote": "Giá niêm yết 23,9 triệu đồng của Feliz 2027 đã bao gồm một pin LFP dung lượng 2,4 kWh đặt dưới sàn để chân."
+        }
+      ]
+    },
+    {
+      "key": "feliz27-pin-phu",
+      "value": 5,
+      "unit": "triệu đồng",
+      "note": "Giá pin phụ 2,4 kWh cho Feliz khi hãng ra mắt bản 2 pin, VnEconomy 09/2025",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://vneconomy.vn/automotive/vinfast-ra-mat-3-mau-xe-may-dien-2-pin.htm",
+          "quote": "Pin phụ được bán với giá 5 triệu đồng"
+        }
+      ]
+    },
+    {
+      "key": "feliz27-pin-le",
+      "value": 5300000,
+      "unit": "đ",
+      "note": "Giá pin phụ mua lẻ (không mua cùng xe) tại một đại lý VinFast, 14/12/2026",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://xedienmanhphat.vn/so-sanh-vinfast-evo-grand-va-feliz-2027",
+          "quote": "(giá mua lẻ riêng 5.300.000 ₫)"
+        }
+      ]
+    },
+    {
+      "key": "feliz27-dai-ly",
+      "value": 23400000,
+      "unit": "đ",
+      "note": "Giá Feliz 2027 sau khi giảm tại một đại lý VinFast, tháng 12/2026",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://xedienmanhphat.vn/so-sanh-vinfast-evo-grand-va-feliz-2027",
+          "quote": "Giảm 500k còn 23.400.000 ₫"
+        }
+      ]
+    },
+    {
+      "key": "feliz27-km-1",
+      "value": 134,
+      "unit": "km",
+      "note": "Quãng đường VinFast Feliz 2027 với 1 pin theo công bố, 2banh 22/10/2026",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://giaxe.2banh.vn/thi-truong/so-sanh-feliz-2027-voi-feliz-2025-co-gi-khac-biet-747.html",
+          "quote": "134 km (1pin) - 262 km (2pin)"
+        }
+      ]
+    },
+    {
+      "key": "feliz27-km-2",
+      "value": 262,
+      "unit": "km",
+      "note": "Quãng đường VinFast Feliz 2027 với 2 pin theo công bố, 2banh 22/10/2026",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://giaxe.2banh.vn/thi-truong/so-sanh-feliz-2027-voi-feliz-2025-co-gi-khac-biet-747.html",
+          "quote": "134 km (1pin) - 262 km (2pin)"
+        }
+      ]
+    },
+    {
+      "key": "feliz27-vt",
+      "value": 70,
+      "unit": "km/h",
+      "note": "Tốc độ tối đa VinFast Feliz 2027, VnExpress 25/12/2026",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://vnexpress.net/tam-di-chuyen-262-km-yeu-to-hut-khach-cua-vinfast-feliz-2027-5160251.html",
+          "quote": "Feliz 2027 có công suất đến 2.800 W, tốc độ tối đa 70 km/h."
+        }
+      ]
+    },
+    {
+      "key": "feliz27-w",
+      "value": 2800,
+      "unit": "W",
+      "note": "Công suất tối đa động cơ VinFast Feliz 2027, VnExpress 25/12/2026",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://vnexpress.net/tam-di-chuyen-262-km-yeu-to-hut-khach-cua-vinfast-feliz-2027-5160251.html",
+          "quote": "Feliz 2027 có công suất đến 2.800 W, tốc độ tối đa 70 km/h."
+        }
+      ]
+    },
+    {
+      "key": "feliz27-cop",
+      "value": 34,
+      "unit": "lít",
+      "note": "Dung tích cốp VinFast Feliz 2027 khi chưa lắp pin phụ, Dân trí 26/12/2026",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://dantri.com.vn/o-to-xe-may/thiet-ke-dep-tien-dung-vinfast-feliz-2027-hop-gioi-tre-nang-dong-20261226113953196.htm",
+          "quote": "Dưới yên xe là khoang cốp rộng 34 lít"
+        }
+      ]
+    },
+    {
+      "key": "feliz27-km-thang",
+      "value": 700,
+      "unit": "km",
+      "note": "Quãng đường mỗi tháng của người dùng Feliz 2027 trong bài VnExpress 25/12/2026",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://vnexpress.net/tam-di-chuyen-262-km-yeu-to-hut-khach-cua-vinfast-feliz-2027-5160251.html",
+          "quote": "Với nhu cầu di chuyển trung bình khoảng 700 km mỗi tháng, anh ước tính chi phí sạc điện khoảng 53.000 đồng"
+        }
+      ]
+    },
+    {
+      "key": "feliz27-tien-dien",
+      "value": 53000,
+      "unit": "đ",
+      "note": "Tiền sạc Feliz 2027 ước tính cho 700 km mỗi tháng, VnExpress 25/12/2026",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://vnexpress.net/tam-di-chuyen-262-km-yeu-to-hut-khach-cua-vinfast-feliz-2027-5160251.html",
+          "quote": "Với nhu cầu di chuyển trung bình khoảng 700 km mỗi tháng, anh ước tính chi phí sạc điện khoảng 53.000 đồng"
+        }
+      ]
+    },
+    {
+      "key": "feliz27-tiet-kiem",
+      "value": 180000,
+      "unit": "đ",
+      "note": "Tiền tiết kiệm mỗi tháng so với xe ga xăng khi đi 700 km, VnExpress 25/12/2026",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://vnexpress.net/tam-di-chuyen-262-km-yeu-to-hut-khach-cua-vinfast-feliz-2027-5160251.html",
+          "quote": "tiết kiệm gần 180.000 đồng mỗi tháng, tương đương hơn 2,1 triệu đồng mỗi năm."
+        }
+      ]
+    },
+    {
+      "key": "feliz27-gio-sac",
+      "value": 6.5,
+      "unit": "giờ",
+      "note": "Thời gian sạc đầy pin tiêu chuẩn của Feliz 2025 bằng bộ sạc 400W, Tuổi Trẻ 23/10/2025",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://tuoitre.vn/chi-tiet-vinfast-feliz-hai-pin-dang-cao-rao-hop-nhieu-nguoi-dung-chay-toi-262km-sac-cop-34-lit-2025102315054914.htm",
+          "quote": "Thời gian sạc đầy pin tiêu chuẩn từ 0 - 100% là 6,5 giờ bằng bộ sạc 400W cắm trực tiếp vào ổ điện dân dụng."
+        }
+      ]
+    },
+    {
+      "key": "feliz27-ii-km-1",
+      "value": 82,
+      "unit": "km",
+      "note": "Quãng đường VinFast Feliz II với 1 pin, CafeF 06/12/2026",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://cafef.vn/chiec-xe-may-dien-dang-mua-bac-nhat-hien-nay-188261206085117271.chn",
+          "quote": "Dùng một pin, xe đi được khoảng 82 km."
+        }
+      ]
+    },
+    {
+      "key": "feliz27-ii-km-2",
+      "value": 156,
+      "unit": "km",
+      "note": "Quãng đường VinFast Feliz II với 2 pin, CafeF 06/12/2026",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://cafef.vn/chiec-xe-may-dien-dang-mua-bac-nhat-hien-nay-188261206085117271.chn",
+          "quote": "Lắp đủ hai pin, quãng đường đạt khoảng 156 km mỗi lần sạc trong điều kiện tiêu chuẩn của hãng."
+        }
+      ]
     }
   ]
 }
