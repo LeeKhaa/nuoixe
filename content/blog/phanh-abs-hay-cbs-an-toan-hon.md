@@ -1,8 +1,8 @@
 ---
 title: "Phanh ABS hay CBS an toàn hơn? Xem trước khi chọn bản xe"
 description: "Phanh ABS hay CBS an toàn hơn khi đường ướt, phanh gấp? Trả thêm tiền cho bản ABS được gì, sách của hãng dặn điều gì ít ai đọc? Xem trước khi chốt xe."
-date: 2026-12-28T12:30
-draft: true
+date: 2026-12-28T12:27
+reviewed: 2026-12-28
 keyword: "phanh ABS hay CBS an toàn hơn"
 category: chon-xe
 tool: /so-sanh-xe
