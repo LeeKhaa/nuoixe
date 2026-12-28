@@ -33,7 +33,7 @@ Trả trước bao nhiêu khi mua xe trả góp phụ thuộc vào số tiền b
 
 ![Xe máy trước cửa hàng, trả trước nhiều hay ít khác nhau](anh-4)
 
-Ví dụ trong bài: {{ab160.ten}} giá hãng đề xuất {{ab160.gia}}, vay lãi giảm dần 1,5%/tháng. Đây là gói minh họa, không phải gói của cửa hàng hay công ty tài chính nào.
+Ví dụ trong bài: {{ab160.ten}} giá hãng đề xuất {{ab160.gia}}, vay lãi giảm dần 1,5%/tháng. Mức 1,5%/tháng là giả định của bài để năm mức trả trước so được với nhau, không phải gói của cửa hàng hay công ty tài chính nào. Mức các công ty công bố nằm ở mục ngay dưới.
 
 Bảng dưới đặt 5 mức trả trước cạnh nhau, cùng một xe, cùng lãi suất:
 
@@ -57,6 +57,19 @@ Với lãi giảm dần 1,5%/tháng, tiền lãi tỉ lệ thuận với số va
 
 - Mỗi **{{tt.trieu}}** vay trong 12 tháng tốn **{{tt.lai-moi-trieu12}}** tiền lãi.
 - Mỗi **{{tt.trieu}}** vay trong 24 tháng tốn **{{tt.lai-moi-trieu24}}** tiền lãi.
+
+Đó là với lãi giả định. Gói thật có thể khác xa, nên trả trước thêm đáng giá tới đâu là tùy gói:
+
+| Cách tính lãi, vay 12 tháng | Mỗi triệu trả trước thêm bớt được |
+|---|---:|
+| Giảm dần 1,5%/tháng (ví dụ của bài) | {{tt.lai-moi-trieu12}} |
+| Lãi phẳng 1,5%/tháng | {{tt.phang-moi-trieu12}} |
+| Lãi phẳng {{sl.fe-lai-xm-max}}, mức cao nhất FE Credit công bố | {{tt.fe-moi-trieu12}} |
+| Gói 0% không kèm phí nào | Không bớt được gì |
+
+Mức của FE Credit lấy trên trang của công ty, tra ngày {{sl.fe-lai-xm-max.ngay}}. Đây là mức trần, công ty ghi lãi cụ thể tùy hồ sơ và giá trị món hàng. Home Credit thì nêu từ 0% đến {{sl.hc-lai-xm-max}}, tính trên dư nợ giảm dần. Cột bên phải do bài tự tính, chưa gồm phí bảo hiểm khoản vay.
+
+Vì vậy, **hỏi lãi suất trước rồi mới quyết trả trước bao nhiêu**. Lãi gần mức trần thì gom thêm tiền trả trước, hoặc chờ thêm vài tháng, đều đáng. Lãi bằng 0 thật thì giữ tiền lại hợp lý hơn. Cách so hai gói vay có ở bài [lãi suất mua xe máy trả góp](/blog/lai-suat-mua-xe-may-tra-gop).
 
 Nói cách khác, mỗi đồng bạn đưa vào trả trước đang "sinh lời" đúng bằng lãi vay bạn tránh được. Lãi giảm dần 1,5%/tháng tương đương khoảng **{{giam.lai-that-nam}}/năm**. Nếu gói vay tính lãi phẳng hoặc kèm bảo hiểm khoản vay, phí thu hộ, lãi thật còn cao hơn (xem [lãi phẳng và lãi giảm dần khác nhau thế nào](/blog/lai-phang-va-lai-giam-dan)).
 

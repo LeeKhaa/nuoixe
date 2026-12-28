@@ -207,6 +207,19 @@ export function numbers() {
     set(`sl.${it.key}`, show(it));
     set(`sl.${it.key}.ngay`, it.checked.split('-').reverse().join('/'));
   }
+  // Vay mẫu 24 tháng, tất toán sau tháng 12 hoặc 6: lãi khỏi trả so với phí 5% (Home Credit, coi là tính trên số vay ban đầu)
+  const phiSom = Math.round((red24.loan * researched().find((it) => it.key === 'hc-phi-tat-toan').value) / 100);
+  set('som.phi', formatVND(phiSom));
+  for (const m of [6, 12]) {
+    const laiCon = red24.schedule.slice(m).reduce((t, r) => t + r.interest, 0);
+    set(`som${m}.con-no`, formatVND(red24.schedule[m - 1].balance));
+    set(`som${m}.lai-con`, formatVND(laiCon));
+    set(`som${m}.loi`, formatVND(laiCon - phiSom));
+  }
+  // Lãi phẳng của mỗi 1 triệu đồng vay 12 tháng: mức mẫu 1,5%/tháng và mức trần FE Credit công bố
+  const phangTrieu = (ratePct) => plan({ price: 1e6, downPct: 0, months: 12, ratePct, method: 'phang' }).interest;
+  set('tt.phang-moi-trieu12', formatVND(phangTrieu(1.5)));
+  set('tt.fe-moi-trieu12', formatVND(phangTrieu(researched().find((it) => it.key === 'fe-lai-xm-max').value)));
   // Gửi xe Hà Nội: tính từ số research (vé tháng, lượt cả ngày và đêm)
   const slv = Object.fromEntries(researched().map((it) => [it.key, it.value]));
   const thang = slv['gui-xe-thang-hn'], thangLoi = slv['gui-xe-thang-hn-loi'], luot = slv['gui-xe-luot-hn'];

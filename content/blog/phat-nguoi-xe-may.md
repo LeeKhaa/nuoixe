@@ -44,6 +44,8 @@ Mức tiền phạt nguội giống hệt phạt tại chỗ, tính theo Nghị 
 - **Nghị định 61/2026/NĐ-CP**, hiệu lực từ 1/4/2026, thay Nghị định 135/2021/NĐ-CP về danh mục thiết bị kỹ thuật và dữ liệu do người dân, tổ chức cung cấp. Người dân cũng có thể gửi phản ánh vi phạm qua ứng dụng VNeID.
 - **Nghị định 168/2024/NĐ-CP** (sửa bởi Nghị định 238/2026/NĐ-CP) cho mức tiền phạt và điểm bị trừ.
 
+Muốn biết máy hay ghi lỗi nào nhất và ai chịu phạt khi cho mượn xe, xem bài [camera phạt nguội](/blog/camera-phat-nguoi).
+
 Nói gọn: phạt nguội không phải một loại phạt riêng. Đó chỉ là cách phát hiện và gửi thông báo khác, còn lỗi và tiền phạt vẫn như khi bị dừng xe.
 
 ## Tra cứu phạt nguội xe máy ở đâu?

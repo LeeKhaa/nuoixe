@@ -75,7 +75,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 | 2026-12-18 | /blog/tra-truoc-bao-nhieu-khi-mua-xe-tra-gop | "Trả trước bao nhiêu khi mua xe trả góp thì lợi nhất?" → "Mua xe trả góp trả trước bao nhiêu phần trăm là lợi nhất?" | mở đầu "Vay mua xe máy trả trước bao nhiêu phần trăm" | query "vay mua xe trả trước bao nhiêu phần trăm": vt 87, 7 hiển thị | 2027-01-01 |
 | 2026-12-18 | /blog/mua-xe-may-cu-co-nen-sang-ten-khong | "Mua xe máy cũ có nên sang tên không? Phí, hạn và rủi ro" → "Mua xe máy cũ có cần sang tên đổi chủ không? Phí 2026" | giữ | query "mua xe máy cũ có cần sang tên đổi chủ không": vt 29, 1 hiển thị | 2027-01-01 |
 | 2026-12-18 | /blog/thi-bang-lai-a1-bao-nhieu-tien | "Thi bằng lái A1 bao nhiêu tiền? Đủ các khoản năm 2026" → "Thi bằng lái xe máy A1 bao nhiêu tiền? Đủ các khoản 2026" | mở đầu "Thi bằng lái xe máy A1 bao nhiêu tiền" | query "thi bằng lái xe máy bao nhiêu tiền 2026": vt 68, 1 hiển thị; gợi ý Google "thi bằng lái xe máy giá bao nhiêu" | 2027-01-01 |
-| 2026-12-14 | /blog/lai-phang-va-lai-giam-dan | giữ | "…Cách tính, ví dụ trả góp {{ab160.ten}} và cách nhận biết." (159 ký tự) → "…Cách tính, lịch trả nợ, bảng quy đổi dễ hiểu." (≤ 155) | 0 hiển thị có query | 2026-12-28 |
+| 2026-12-14 | /blog/lai-phang-va-lai-giam-dan | giữ | "…Cách tính, ví dụ trả góp {{ab160.ten}} và cách nhận biết." (159 ký tự) → "…Cách tính, lịch trả nợ, bảng quy đổi dễ hiểu." (≤ 155) | 0 hiển thị có query | 28/12: 1 hiển thị, chưa đủ số → 2027-01-11 |
 
 ## Nhật ký
 
@@ -100,6 +100,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
   - Kiểm trùng: thue-pin-vinfast-bao-nhieu-tien nhắm phí thuê pin, chỉ có dòng Feliz II trong bảng; bài mới link sang.
   - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: quãng đường quảng cáo cần pin phụ không có trong giá, mức giảm 3 triệu đã nằm trong giá mới, pin phụ mất hơn 2 năm tiền tiết kiệm mới bù được, tính lại tiền sạc báo đăng thì thấy dùng quãng đường công bố; (3) số có nguồn, phần tự tính ghi rõ giả định; (4) VAT 8% hết 31/12/2026, phí biển số theo Thông tư 155/2025, ngưỡng xe gắn máy dùng ô có sẵn; (4b) khác nhóm 2 bài còn lại; (4c) nói rõ hãng chưa ghi giá pin phụ và thời gian sạc của đời 2027; (5) không trùng; (6) link /gia-lan-banh, /xe-dien-hay-xe-xang, /chon-xe-may, 1 trang xe, 3 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: mở seo-aeo, áp tiêu chí mục trả lời; các skill còn lại rà theo dang-bai.md, không chạy gói.
   - Ảnh: 4 ảnh Feliz 2027 từ trang sản phẩm VinFast (đúng mẫu, đúng đời theo yêu cầu chủ web 26/12): toàn thân (thumbnail), đầu xe và sàn để chân, decal, góc chéo trước.
+- **Báo cáo tuần** (/seo-executive): 19–25/12 7 nhấp / 944 hiển thị (T−1: 15 / 2.369); cập nhật 2 bài trả góp, 3 link ngữ cảnh. Chi tiết `seo/bao-cao-tuan.md`.
 - **Việc dở**: sau 01/01/2027 xem VinFast có đổi giá theo VAT 10% không để sửa bài Feliz; các việc của SH350i, SH Mode ghi ở khối 27/12.
 
 ### 2026-12-27

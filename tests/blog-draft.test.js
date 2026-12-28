@@ -176,3 +176,19 @@ test('ô số ô tô trong bài: cùng giá, cùng cách tính lăn bánh với 
     assert.match(n[`oto.${k}.gia`], /^[\d.,]+ triệu đồng$/);
   }
 });
+
+test('ô số tất toán sớm: lãi khỏi trả trừ phí, trả càng muộn lợi càng ít', async () => {
+  const { plan } = await import('../app/models/tragop.model.js');
+  const { formatVND } = await import('../app/models/so.js');
+  const { bySlug } = await import('../app/models/xe.model.js');
+  const n = numbers();
+  const p = plan({ price: bySlug('air-blade-160').price.min, downPct: 30, months: 24, ratePct: 1.5 });
+  const phi = Math.round((p.loan * 5) / 100);
+  const loi = (m) => p.interest - p.schedule.slice(0, m).reduce((t, r) => t + r.interest, 0) - phi;
+  assert.equal(n['som.phi'], formatVND(phi));
+  const so = (v) => Number(v.replace(/\D/g, ''));
+  for (const m of [6, 12]) assert.ok(Math.abs(so(n[`som${m}.loi`]) - loi(m)) <= 2, `sau ${m} tháng`); // lịch trả nợ làm tròn từng tháng
+  assert.ok(loi(6) > loi(12));
+  // Lãi phẳng: 1 triệu × 1,5% × 12 tháng
+  assert.equal(n['tt.phang-moi-trieu12'], formatVND(180000));
+});

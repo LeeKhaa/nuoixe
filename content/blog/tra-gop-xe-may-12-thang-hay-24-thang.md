@@ -24,7 +24,7 @@ faq:
   - q: "Có nên trả góp xe máy 36 tháng không?"
     a: "Chỉ khi thật sự cần. Với khoản vay ví dụ, 36 tháng chỉ nhẹ hơn 24 tháng {{ky.nhe-24-36}} mỗi tháng nhưng tốn thêm {{ky.them-lai-24-36}} tiền lãi."
   - q: "Vay 24 tháng rồi trả hết sớm có bớt lãi không?"
-    a: "Với lãi giảm dần, lãi tính trên dư nợ còn lại nên trả hết sớm thì không phải trả lãi những tháng sau. Nhưng nhiều hợp đồng có phí trả trước hạn, cần hỏi và xin ghi rõ trước khi ký."
+    a: "Với lãi giảm dần, lãi tính trên dư nợ còn lại nên trả hết sớm thì không phải trả lãi những tháng sau. Nhưng Home Credit thu thêm {{sl.hc-phi-tat-toan}} giá trị khoản vay nếu gói có lãi trên 0% (tra ngày {{sl.hc-phi-tat-toan.ngay}}), nên trả càng muộn thì phần lợi càng nhỏ."
   - q: "Mỗi triệu vay thêm 12 tháng tốn bao nhiêu lãi?"
     a: "Lãi giảm dần 1,5%/tháng: mỗi {{tt.trieu}} vay tốn {{tt.lai-moi-trieu12}} tiền lãi trong 12 tháng, {{tt.lai-moi-trieu24}} trong 24 tháng và {{tt.lai-moi-trieu36}} trong 36 tháng."
 ---
@@ -34,7 +34,9 @@ Trả góp xe máy 12 tháng hay 24 tháng phụ thuộc vào việc bạn trả
 
 ![Cụ bà đếm tiền ở chợ, tính chênh lệch giữa các kỳ hạn](anh-4)
 
-Ví dụ trong bài: {{ab160.ten}} giá hãng đề xuất {{ab160.gia}}, trả trước 30% ({{vay.tra-truoc}}), vay {{vay.so-vay}}, lãi giảm dần 1,5%/tháng. Đây là gói minh họa, không phải gói của cửa hàng hay công ty tài chính nào.
+Ví dụ trong bài: {{ab160.ten}} giá hãng đề xuất {{ab160.gia}}, trả trước 30% ({{vay.tra-truoc}}), vay {{vay.so-vay}}, lãi giảm dần 1,5%/tháng. Mức 1,5%/tháng là giả định của bài để ba kỳ hạn so được với nhau, không phải gói của cửa hàng hay công ty tài chính nào.
+
+Gói thật có thể đắt hơn nhiều. Tra ngày {{sl.hc-lai-xm-max.ngay}}, trang của Home Credit nêu lãi từ 0% đến {{sl.hc-lai-xm-max}}, tính trên dư nợ giảm dần; trang của FE Credit ghi từ 0% đến {{sl.fe-lai-xm-max}}, tính trên số vay ban đầu. Lãi càng cao thì khoản tốn thêm khi kéo dài kỳ hạn càng lớn. Cách đọc các mức này có ở bài [lãi suất mua xe máy trả góp](/blog/lai-suat-mua-xe-may-tra-gop).
 
 | Kỳ hạn | Góp mỗi tháng | Tổng tiền lãi | Tổng tiền bỏ ra (gồm trả trước) |
 |---|---:|---:|---:|
@@ -100,9 +102,20 @@ Nếu đang phân vân giữa kéo dài kỳ hạn và trả trước nhiều h�
 
 ## Vay 24 tháng rồi trả sớm có được không?
 
-Có một cách khác: ký 24 tháng cho tiền góp nhẹ, khi dư tiền thì trả bớt hoặc trả hết. Với lãi giảm dần, trả hết sớm thì không phải trả lãi những tháng còn lại.
+**Được, nhưng phí trả trước hạn có thể ăn gần hết phần lãi tiết kiệm.** Nhiều người ký 24 tháng cho tiền góp nhẹ, định bụng khi dư tiền thì trả hết. Với lãi giảm dần, trả hết sớm đúng là khỏi trả lãi những tháng còn lại. Chỗ hay bị bỏ qua là phí.
 
-Nhưng cách này chỉ lợi khi hợp đồng **cho trả trước hạn** và **phí trả trước hạn thấp**. Hỏi rõ hai điều đó, xin ghi vào giấy trước khi ký. Nếu gói tính lãi phẳng, cách tính khi tất toán sớm có thể khác, cũng phải hỏi kỹ.
+Trang hỏi đáp của Home Credit ghi khoản vay có lãi trên 0% phải đóng thêm {{sl.hc-phi-tat-toan}} giá trị khoản vay khi tất toán sớm, còn khoản vay 0% thì miễn phí (tra ngày {{sl.hc-phi-tat-toan.ngay}}). Trang của FE Credit chỉ nói có phí theo từng thời kỳ, không ghi con số.
+
+Lấy khoản vay {{vay.so-vay}} ở trên, kỳ hạn 24 tháng, và coi phí {{sl.hc-phi-tat-toan}} tính trên số vay ban đầu. Bài tự tính ra:
+
+| Trả hết sau | Gốc còn nợ | Lãi khỏi phải trả | Phí trả trước hạn | Thật sự lợi |
+|---|---:|---:|---:|---:|
+| 6 tháng | {{som6.con-no}} | {{som6.lai-con}} | {{som.phi}} | {{som6.loi}} |
+| 12 tháng | {{som12.con-no}} | {{som12.lai-con}} | {{som.phi}} | {{som12.loi}} |
+
+Càng về cuối kỳ, lãi còn lại càng ít mà phí không giảm theo. Đợi tới giữa kỳ mới trả hết thì gần như hòa. Nếu biết chắc một năm nữa có đủ tiền, chọn thẳng 12 tháng thường gọn hơn, miễn là bạn trả nổi tiền góp mỗi tháng.
+
+Hợp đồng của bạn có thể tính phí trên dư nợ còn lại, khi đó phí nhẹ hơn. Vì vậy, trước khi ký hãy hỏi ba câu và xin ghi vào giấy: có được trả trước hạn không, phí bao nhiêu phần trăm, tính trên số vay ban đầu hay trên số còn nợ. Nếu gói tính lãi phẳng, cách tính khi tất toán sớm có thể khác, cũng phải hỏi kỹ.
 
 ## Tự tính với xe của bạn
 

@@ -20,6 +20,14 @@ Công cụ rà: `npm run build && node scripts/kiem-seo.js` (thêm `--chi-tiet` 
 
 ## Nhật ký
 
+### 2026-12-28 — SÂU (SEO Executive, thứ Hai)
+- **Build/test**: `main` 0156575, `npm test` 357 test, 0 lỗi (1 bỏ qua), 1.320 file HTML, sitemap 1.050 URL, 7 redirect, sâu nhất 3 click. Workers Builds và bao của `main` xanh; việc tự động 24 giờ qua không lỗi (2 lần "Kiểm tra" đỏ là ở nhánh nháp bài bugi, đã sửa trước khi đăng).
+- **Rà toàn site**: P0 0 · P1 0 · P2 81 (ảnh xoay 360° ô tô > 200 KB, chờ chủ web nếu muốn đổi cách tải).
+- **Link nội bộ theo cụm**: mọi bài blog có khối "Bài này thuộc cẩm nang" dẫn về trụ cột. 3 bài mới chưa có link vào từ thân bài khác (camera phạt nguội, bugi, Feliz 2027) → đã thêm.
+- **GSC** (Windsor): 21–26/12 lần lượt 19, 3, 0, 2, 3, 0 hiển thị. Không thấy nguyên nhân kỹ thuật (kết luận ở `seo/ra-soat-3-ngay.md` cùng ngày). Gmail không có thư Search Console mới sau 17/12.
+- **Lập chỉ mục** (`inspect_url`): 3 bài blog và /o-to Google chưa biết, chi tiết ở `seo/bao-cao-tuan.md`.
+- **Đã sửa**: 3 link ngữ cảnh. Không có PR chờ duyệt từ lượt này.
+
 ### 2026-12-27 — NHANH (SEO Executive, Chủ nhật)
 - **Build/test**: `main` a2121f8, `npm test` 357 test, 0 lỗi (1 bỏ qua), 1.317 file HTML, sitemap 1.047 URL, 7 redirect, sâu nhất 3 click. Check GitHub của `main` đều xanh.
 - **Trang đổi 24 giờ**: 3 bài mới (đăng ký xe online, xe hao xăng nhất, SH350i 2027). Rà toàn site: P0 0 · P1 0 · P2 81 (ảnh xoay 360° ô tô, như hôm qua, cần chủ web duyệt nếu muốn đổi cách tải).
