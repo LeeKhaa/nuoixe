@@ -644,28 +644,28 @@
       },
       "tank": 5.4,
       "price": {
-        "min": 48200000,
-        "max": 55200000
+        "min": 60900000,
+        "max": 60900000
       },
       "sources": [
         {
           "name": "Yamaha Motor Việt Nam – trang sản phẩm",
-          "url": "https://yamaha-motor.com.vn/xe/exciter-155-vva-phien-ban-gioi-han-moi-bnv5/",
+          "url": "https://yamaha-motor.com.vn/xe/exciter-155-vva-tcs-phien-ban-monster-d199/",
           "accessed": "2026-12-28"
         }
       ],
       "verified": true,
       "specs": {
         "power": {
-          "kw": 13.2,
+          "kw": 13.6,
           "rpm": 9500
         },
         "torque": {
           "nm": 14.4,
-          "rpm": 8000
+          "rpm": 8500
         },
         "weight": {
-          "kg": 123,
+          "kg": 124,
           "label": "Trọng lượng ướt"
         },
         "seatHeight": 795,
@@ -677,39 +677,19 @@
           "text": "Đĩa trước, đĩa sau, không ABS (bản Tiêu chuẩn)",
           "abs": "khong"
         },
-        "source": "https://yamaha-motor.com.vn/xe/exciter-155-vva-phien-ban-gioi-han-moi-bnv5/",
+        "source": "https://yamaha-motor.com.vn/xe/exciter-155-vva-tcs-phien-ban-monster-d199/",
         "brakeManual": true
       },
       "official": {
         "key": "exciter",
-        "url": "https://yamaha-motor.com.vn/xe/exciter-155-vva-phien-ban-gioi-han-moi-bnv5/",
+        "url": "https://yamaha-motor.com.vn/xe/exciter-155-vva-tcs-phien-ban-monster-d199/",
         "category": "https://yamaha-motor.com.vn/xe/loai-xe/exciter/"
       },
       "versions": [
         {
-          "name": "Tiêu chuẩn",
-          "price": 48200000,
-          "brake": "Phanh đĩa đơn thủy lực / Phanh đĩa, cơ khí"
-        },
-        {
-          "name": "Cao cấp",
-          "price": 51200000,
-          "brake": "Phanh đĩa đơn thủy lực / Phanh đĩa, cơ khí"
-        },
-        {
-          "name": "Giới hạn ABS",
-          "price": 54200000,
-          "brake": "Phanh đĩa đơn thủy lực / Phanh đĩa, cơ khí"
-        },
-        {
-          "name": "Giới hạn ABS GP",
-          "price": 55200000,
-          "brake": "Phanh đĩa đơn thủy lực / Phanh đĩa, cơ khí"
-        },
-        {
-          "name": "Giới hạn ABS Monster",
-          "price": 55200000,
-          "brake": "Phanh đĩa đơn thủy lực / Phanh đĩa, cơ khí"
+          "name": "Monster",
+          "price": 60900000,
+          "brake": "Phanh đĩa, trang bị ABS / Phanh đĩa"
         }
       ]
     },
@@ -727,7 +707,7 @@
       },
       "tank": 5.5,
       "price": {
-        "min": 55300000,
+        "min": 69000000,
         "max": 69000000
       },
       "sources": [
@@ -771,21 +751,6 @@
       },
       "versions": [
         {
-          "name": "ABS",
-          "price": 55300000,
-          "brake": "Phanh đĩa thuỷ lực, trang bị ABS, đường kính 230mm / Phanh cơ (đùm), đường kính 130mm"
-        },
-        {
-          "name": "Tiêu chuẩn",
-          "price": 56500000,
-          "brake": "Phanh đĩa đơn, dẫn động thuỷ lực, ABS / Phanh đĩa đơn, dẫn động thuỷ lực"
-        },
-        {
-          "name": "Thể thao SP",
-          "price": 68000000,
-          "brake": "Phanh đĩa đơn, dẫn động thuỷ lực, ABS / Phanh đĩa đơn, dẫn động thuỷ lực"
-        },
-        {
           "name": "GP",
           "price": 69000000,
           "brake": "Phanh đĩa đơn, dẫn động thuỷ lực, ABS / Phanh đĩa đơn, dẫn động thuỷ lực"
@@ -806,8 +771,8 @@
       },
       "tank": 4.2,
       "price": {
-        "min": 29160000,
-        "max": 33579000
+        "min": 33382000,
+        "max": 33382000
       },
       "sources": [
         {
@@ -849,18 +814,8 @@
       },
       "versions": [
         {
-          "name": "Tiêu chuẩn",
-          "price": 29160000,
-          "brake": "Phanh đĩa dẫn động thủy lực / Phanh tang trống dẫn động cơ khí"
-        },
-        {
           "name": "Đặc biệt",
           "price": 33382000,
-          "brake": "Phanh đĩa dẫn động thủy lực / Phanh tang trống dẫn động cơ khí"
-        },
-        {
-          "name": "Giới hạn",
-          "price": 33579000,
           "brake": "Phanh đĩa dẫn động thủy lực / Phanh tang trống dẫn động cơ khí"
         }
       ]
@@ -1493,7 +1448,7 @@
       },
       "tank": 5.1,
       "price": {
-        "min": 30437000,
+        "min": 34364000,
         "max": 34364000
       },
       "sources": [
@@ -1505,11 +1460,6 @@
       ],
       "verified": true,
       "versions": [
-        {
-          "name": "Tiêu chuẩn",
-          "price": 30437000,
-          "brake": "Phanh đĩa đơn thủy lực / Phanh tang trống dẫn động cơ khí"
-        },
         {
           "name": "Cao cấp",
           "price": 34364000,
@@ -1555,7 +1505,7 @@
       },
       "tank": 7.1,
       "price": {
-        "min": 69000000,
+        "min": 79000000,
         "max": 79000000
       },
       "sources": [
@@ -1567,11 +1517,6 @@
       ],
       "verified": true,
       "versions": [
-        {
-          "name": "Tiêu chuẩn",
-          "price": 69000000,
-          "brake": "Phanh đĩa, ABS / Phanh đĩa, ABS"
-        },
         {
           "name": "TECH MAX",
           "price": 79000000,
@@ -1593,7 +1538,7 @@
         },
         "seatHeight": 770,
         "trunk": {
-          "litres": 24
+          "litres": 22.3
         },
         "brake": {
           "text": "Đĩa trước, đĩa sau, ABS",
@@ -1621,7 +1566,7 @@
       },
       "tank": 4.2,
       "price": {
-        "min": 48900000,
+        "min": 49900000,
         "max": 49900000
       },
       "sources": [
@@ -1633,11 +1578,6 @@
       ],
       "verified": true,
       "versions": [
-        {
-          "name": "Tiêu chuẩn",
-          "price": 48900000,
-          "brake": "Phanh đĩa, dẫn động thuỷ lực, trang bị ABS / Phanh tang trống, cơ khí"
-        },
         {
           "name": "Cao cấp",
           "price": 49900000,
@@ -1659,8 +1599,7 @@
         },
         "seatHeight": 768,
         "trunk": {
-          "litres": 25,
-          "note": "lên tới 25 lít"
+          "litres": 27
         },
         "brake": {
           "text": "Đĩa trước, tang trống sau, ABS",
@@ -1689,7 +1628,7 @@
       "tank": 4,
       "price": {
         "min": 46637000,
-        "max": 52037000
+        "max": 46637000
       },
       "sources": [
         {
@@ -1704,16 +1643,6 @@
           "name": "Tiêu chuẩn",
           "price": 46637000,
           "brake": "Phanh đĩa đơn thủy lực / Phanh tang trống"
-        },
-        {
-          "name": "Đặc biệt",
-          "price": 51546000,
-          "brake": "Phanh đĩa đơn thủy lực, ABS / Phanh tang trống"
-        },
-        {
-          "name": "Giới hạn",
-          "price": 52037000,
-          "brake": "Phanh đĩa đơn thủy lực, ABS / Phanh tang trống"
         }
       ],
       "specs": {
@@ -1733,8 +1662,8 @@
           "litres": 27
         },
         "brake": {
-          "text": "Đĩa trước, tang trống sau; ABS ở bản Đặc biệt, Giới hạn",
-          "abs": "mot-so-ban"
+          "text": "Đĩa trước, tang trống sau, không ABS",
+          "abs": "khong"
         },
         "source": "https://yamaha-motor.com.vn/xe/grande-phien-ban-tieu-chuan-mau-moi-nhat-2025-bjjd/"
       },
@@ -1758,7 +1687,7 @@
       },
       "tank": 3.9,
       "price": {
-        "min": 30731000,
+        "min": 34855000,
         "max": 34855000
       },
       "sources": [
@@ -1770,11 +1699,6 @@
       ],
       "verified": true,
       "versions": [
-        {
-          "name": "Tiêu chuẩn",
-          "price": 30731000,
-          "brake": "Đĩa thuỷ lực / Phanh tang trống, cơ khí"
-        },
         {
           "name": "S ABS đặc biệt",
           "price": 34855000,
@@ -1799,8 +1723,8 @@
           "litres": 25
         },
         "brake": {
-          "text": "Đĩa trước, tang trống sau; ABS ở bản S ABS đặc biệt",
-          "abs": "mot-so-ban"
+          "text": "Đĩa trước, tang trống sau, ABS",
+          "abs": "co"
         },
         "source": "https://yamaha-motor.com.vn/xe/freego-s-abs-phien-ban-dac-biet-mau-moi-b4uc/"
       },
@@ -1825,7 +1749,7 @@
       "tank": 5,
       "price": {
         "min": 38586000,
-        "max": 39077000
+        "max": 38586000
       },
       "sources": [
         {
@@ -1839,11 +1763,6 @@
         {
           "name": "Tiêu chuẩn",
           "price": 38586000,
-          "brake": "Phanh đĩa đơn thuỷ lực / Phanh cơ (đùm)"
-        },
-        {
-          "name": "Giới hạn",
-          "price": 39077000,
           "brake": "Phanh đĩa đơn thuỷ lực / Phanh cơ (đùm)"
         }
       ],
@@ -1890,7 +1809,7 @@
       },
       "tank": 4,
       "price": {
-        "min": 28277000,
+        "min": 28768000,
         "max": 28768000
       },
       "sources": [
@@ -1902,11 +1821,6 @@
       ],
       "verified": true,
       "versions": [
-        {
-          "name": "Tiêu chuẩn",
-          "price": 28277000,
-          "brake": "Đĩa đơn thuỷ lực / Tang trống"
-        },
         {
           "name": "Cao cấp",
           "price": 28768000,
@@ -1956,7 +1870,7 @@
       },
       "tank": 4.2,
       "price": {
-        "min": 19637000,
+        "min": 22975000,
         "max": 22975000
       },
       "sources": [
@@ -1968,16 +1882,6 @@
       ],
       "verified": true,
       "versions": [
-        {
-          "name": "Phanh cơ",
-          "price": 19637000,
-          "brake": "Phanh cơ (đùm) / Phanh cơ (đùm)"
-        },
-        {
-          "name": "Phanh đĩa",
-          "price": 22386000,
-          "brake": "Đĩa thủy lực / Phanh cơ (đùm)"
-        },
         {
           "name": "RC vành đúc",
           "price": 22975000,
@@ -1999,7 +1903,7 @@
         },
         "seatHeight": 770,
         "brake": {
-          "text": "Tang trống trước, tang trống sau, không ABS",
+          "text": "Đĩa trước, tang trống sau, không ABS",
           "abs": "khong"
         },
         "source": "https://yamaha-motor.com.vn/xe/sirius-rc-phien-ban-vanh-duc-mau-moi-2025-bgyf-g/",
@@ -2029,7 +1933,7 @@
       "tank": 4,
       "price": {
         "min": 21699000,
-        "max": 24840000
+        "max": 21699000
       },
       "sources": [
         {
@@ -2043,16 +1947,6 @@
         {
           "name": "Phanh cơ",
           "price": 21699000,
-          "brake": "Đĩa đơn thủy lực/ Tang trống / Tang trống/ Tang trống"
-        },
-        {
-          "name": "Phanh đĩa",
-          "price": 23662000,
-          "brake": "Đĩa đơn thủy lực/ Tang trống / Tang trống/ Tang trống"
-        },
-        {
-          "name": "Vành đúc",
-          "price": 24840000,
           "brake": "Đĩa đơn thủy lực/ Tang trống / Tang trống/ Tang trống"
         }
       ],
@@ -2096,7 +1990,7 @@
       },
       "tank": 11,
       "price": {
-        "min": 81000000,
+        "min": 89500000,
         "max": 89500000
       },
       "sources": [
@@ -2108,11 +2002,6 @@
       ],
       "verified": true,
       "versions": [
-        {
-          "name": "Tiêu chuẩn",
-          "price": 81000000,
-          "brake": "Đĩa thuỷ lực (đường kính 282 mm) / Đĩa thuỷ lực (đường kính 220 mm)"
-        },
         {
           "name": "YZF-R15M",
           "price": 89500000,
@@ -2134,12 +2023,12 @@
         },
         "seatHeight": 815,
         "trunk": {
-          "litres": 37,
-          "note": "lên đến 37 lít"
+          "litres": 25,
+          "note": "lên tới 25 lít"
         },
         "brake": {
-          "text": "Đĩa trước, đĩa sau; ABS ở bản YZF-R15M",
-          "abs": "mot-so-ban"
+          "text": "Đĩa trước, đĩa sau, ABS",
+          "abs": "co"
         },
         "source": "https://yamaha-motor.com.vn/xe/yzf-r15m-hoan-toan-moi-bnd2/"
       },
