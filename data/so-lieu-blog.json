@@ -6314,6 +6314,149 @@
           "quote": "Lắp đủ hai pin, quãng đường đạt khoảng 156 km mỗi lần sạc trong điều kiện tiêu chuẩn của hãng."
         }
       ]
+    },
+    {
+      "key": "abs-uot-thuong",
+      "value": 22.3,
+      "unit": "m",
+      "note": "Quãng đường dừng trên nhựa ướt từ 60 km/h (tính từ gia tốc phanh đo được), báo cáo thử xe 125 cc dự án FIA, tháng 01/2014: Piaggio Fly 125, phanh thường",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://movilidad.racc.es/wp-content/uploads/importfichas/fichasFundacion/Multimedia/1428320101276/blob/Test_Report_FIA_Project_Light_Motorcycle_Safety_ESP_AB_OK.pdf",
+          "quote": "Mojada 22,3"
+        }
+      ]
+    },
+    {
+      "key": "abs-uot-cbs",
+      "value": 20.5,
+      "unit": "m",
+      "note": "Quãng đường dừng trên nhựa ướt từ 60 km/h (tính từ gia tốc phanh đo được), báo cáo thử xe 125 cc dự án FIA, tháng 01/2014: Honda SH Mode 125, CBS",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://movilidad.racc.es/wp-content/uploads/importfichas/fichasFundacion/Multimedia/1428320101276/blob/Test_Report_FIA_Project_Light_Motorcycle_Safety_ESP_AB_OK.pdf",
+          "quote": "Mojada 20,5"
+        }
+      ]
+    },
+    {
+      "key": "abs-uot-xmax",
+      "value": 17.5,
+      "unit": "m",
+      "note": "Quãng đường dừng trên nhựa ướt từ 60 km/h (tính từ gia tốc phanh đo được), báo cáo thử xe 125 cc dự án FIA, tháng 01/2014: Yamaha X-Max 125, ABS",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://movilidad.racc.es/wp-content/uploads/importfichas/fichasFundacion/Multimedia/1428320101276/blob/Test_Report_FIA_Project_Light_Motorcycle_Safety_ESP_AB_OK.pdf",
+          "quote": "Mojada 17,5"
+        }
+      ]
+    },
+    {
+      "key": "abs-uot-duke",
+      "value": 17.1,
+      "unit": "m",
+      "note": "Quãng đường dừng trên nhựa ướt từ 60 km/h (tính từ gia tốc phanh đo được), báo cáo thử xe 125 cc dự án FIA, tháng 01/2014: KTM Duke 125, ABS",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://movilidad.racc.es/wp-content/uploads/importfichas/fichasFundacion/Multimedia/1428320101276/blob/Test_Report_FIA_Project_Light_Motorcycle_Safety_ESP_AB_OK.pdf",
+          "quote": "Mojada 17,1"
+        }
+      ]
+    },
+    {
+      "key": "abs-uot-ca-hai",
+      "value": 16.6,
+      "unit": "m",
+      "note": "Quãng đường dừng trên nhựa ướt từ 60 km/h (tính từ gia tốc phanh đo được), báo cáo thử xe 125 cc dự án FIA, tháng 01/2014: Peugeot Satelis 125, ABS kèm CBS",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://movilidad.racc.es/wp-content/uploads/importfichas/fichasFundacion/Multimedia/1428320101276/blob/Test_Report_FIA_Project_Light_Motorcycle_Safety_ESP_AB_OK.pdf",
+          "quote": "Mojada 16,6"
+        }
+      ]
+    },
+    {
+      "key": "abs-thu-toc-do",
+      "value": 60,
+      "unit": "km/h",
+      "note": "Tốc độ quy đổi trong bảng quãng đường dừng, báo cáo dự án FIA tháng 01/2014",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://movilidad.racc.es/wp-content/uploads/importfichas/fichasFundacion/Multimedia/1428320101276/blob/Test_Report_FIA_Project_Light_Motorcycle_Safety_ESP_AB_OK.pdf",
+          "quote": "60 km/h"
+        }
+      ]
+    },
+    {
+      "key": "abs-vn-giam-tu",
+      "value": 22.4,
+      "unit": "%",
+      "note": "Mức giảm số vụ tai nạn xe máy ước tính nếu có ABS, mức thấp (ACST và AIP Foundation, 7/2026)",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://doanhnghiephoinhap.vn/abs-co-the-giam-gan-30-tai-nan-xe-may-tai-viet-nam-146232.html",
+          "quote": "số vụ tai nạn có thể giảm 22,4-28,8%; số người chết giảm 22,3-28,7%"
+        }
+      ]
+    },
+    {
+      "key": "abs-vn-giam-den",
+      "value": 28.8,
+      "unit": "%",
+      "note": "Mức giảm số vụ tai nạn xe máy ước tính nếu có ABS, mức cao (ACST và AIP Foundation, 7/2026)",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://doanhnghiephoinhap.vn/abs-co-the-giam-gan-30-tai-nan-xe-may-tai-viet-nam-146232.html",
+          "quote": "số vụ tai nạn có thể giảm 22,4-28,8%; số người chết giảm 22,3-28,7%"
+        }
+      ]
+    },
+    {
+      "key": "abs-vn-so-vu",
+      "value": 5366,
+      "unit": "vụ",
+      "note": "Số vụ tai nạn được phân tích trong nghiên cứu ABS tại Việt Nam",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://vietbao.vn/trang-bi-phanh-abs-giup-giam-gan-30-tai-nan-xe-may-tai-viet-nam-601001.html",
+          "quote": "phân tích dữ liệu thực tế từ 5.366 vụ tai nạn giao thông trên 6 tuyến quốc lộ trọng điểm"
+        }
+      ]
+    },
+    {
+      "key": "abs-my-giam",
+      "value": 22,
+      "unit": "%",
+      "note": "Mức giảm tỷ lệ người lái mô tô dính tai nạn chết người khi xe có ABS, IIHS (Mỹ) 31/8/2021",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://www.iihs.org/news/detail/largest-study-of-its-kind-strengthens-argument-for-motorcycle-abs",
+          "quote": "a statistically significant 22 percent reduction in motorcycle driver fatal crash involvements"
+        }
+      ]
+    },
+    {
+      "key": "abs-du-thao-cc",
+      "value": 150,
+      "unit": "cc",
+      "note": "Ngưỡng dung tích đề xuất bắt buộc ABS trong dự thảo quy chuẩn của Bộ Xây dựng, 8/2026",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://baohatinh.vn/de-xuat-xe-phan-khoi-lon-bat-buoc-trang-bi-phanh-abs-post314878.html",
+          "quote": "xe mô tô sử dụng động cơ nhiệt có dung tích trên 150cm³"
+        }
+      ]
     }
   ]
 }
