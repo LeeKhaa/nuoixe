@@ -6457,6 +6457,175 @@
           "quote": "xe mô tô sử dụng động cơ nhiệt có dung tích trên 150cm³"
         }
       ]
+    },
+    {
+      "key": "pdb-thang",
+      "value": 130000,
+      "unit": "đ",
+      "note": "Phí sử dụng đường bộ xe con không kinh doanh vận tải, 1 tháng (Nghị định 364/2025)",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://vnexpress.net/them-nhieu-loai-xe-duoc-mien-phi-duong-bo-5003360.html",
+          "quote": "mức phí là 130.000 đồng/tháng"
+        }
+      ]
+    },
+    {
+      "key": "pdb-thang-kd",
+      "value": 180000,
+      "unit": "đ",
+      "note": "Phí sử dụng đường bộ xe con kinh doanh vận tải, 1 tháng (Nghị định 364/2025)",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://vnexpress.net/them-nhieu-loai-xe-duoc-mien-phi-duong-bo-5003360.html",
+          "quote": "xe kinh doanh vận tải là 180.000 đồng/tháng"
+        }
+      ]
+    },
+    {
+      "key": "pdb-l1-12",
+      "value": 1560,
+      "unit": "nghìn đồng",
+      "note": "Phí sử dụng đường bộ xe chở người đến 8 chỗ (không kể lái xe) không kinh doanh vận tải, nộp một lần 12 tháng (Nghị định 364/2025)",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://luatvietnam.vn/thue/nghi-dinh-364-2025-nd-cp-quy-dinh-muc-thu-che-do-thu-nop-mien-quan-ly-va-su-dung-phi-su-dung-duong-bo-thu-qua-dau-phuong-tien-doi-voi-xe-o-to-423244-d1.html",
+          "quote": "Phụ lục I, Loại 1 (nghìn đồng): 130 | 390 | 780 | 1.560 | 3.000 | 4.320"
+        }
+      ]
+    },
+    {
+      "key": "pdb-l1-24",
+      "value": 3000,
+      "unit": "nghìn đồng",
+      "note": "Phí sử dụng đường bộ xe chở người đến 8 chỗ (không kể lái xe) không kinh doanh vận tải, nộp một lần 24 tháng (Nghị định 364/2025)",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://luatvietnam.vn/thue/nghi-dinh-364-2025-nd-cp-quy-dinh-muc-thu-che-do-thu-nop-mien-quan-ly-va-su-dung-phi-su-dung-duong-bo-thu-qua-dau-phuong-tien-doi-voi-xe-o-to-423244-d1.html",
+          "quote": "Phụ lục I, Loại 1 (nghìn đồng): 130 | 390 | 780 | 1.560 | 3.000 | 4.320"
+        }
+      ]
+    },
+    {
+      "key": "pdb-l1-36",
+      "value": 4320,
+      "unit": "nghìn đồng",
+      "note": "Phí sử dụng đường bộ xe chở người đến 8 chỗ (không kể lái xe) không kinh doanh vận tải, nộp một lần 36 tháng (Nghị định 364/2025)",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://luatvietnam.vn/thue/nghi-dinh-364-2025-nd-cp-quy-dinh-muc-thu-che-do-thu-nop-mien-quan-ly-va-su-dung-phi-su-dung-duong-bo-thu-qua-dau-phuong-tien-doi-voi-xe-o-to-423244-d1.html",
+          "quote": "Phụ lục I, Loại 1 (nghìn đồng): 130 | 390 | 780 | 1.560 | 3.000 | 4.320"
+        }
+      ]
+    },
+    {
+      "key": "pdb-l2-12",
+      "value": 2160,
+      "unit": "nghìn đồng",
+      "note": "Phí sử dụng đường bộ xe đến 8 chỗ kinh doanh vận tải hoặc xe tải dưới 4.000 kg, nộp một lần 12 tháng (Nghị định 364/2025)",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://luatvietnam.vn/thue/nghi-dinh-364-2025-nd-cp-quy-dinh-muc-thu-che-do-thu-nop-mien-quan-ly-va-su-dung-phi-su-dung-duong-bo-thu-qua-dau-phuong-tien-doi-voi-xe-o-to-423244-d1.html",
+          "quote": "Phụ lục I, Loại 2 (nghìn đồng): 180 | 540 | 1.080 | 2.160 | 4.150 | 5.980"
+        }
+      ]
+    },
+    {
+      "key": "pdb-l2-24",
+      "value": 4150,
+      "unit": "nghìn đồng",
+      "note": "Phí sử dụng đường bộ xe đến 8 chỗ kinh doanh vận tải hoặc xe tải dưới 4.000 kg, nộp một lần 24 tháng (Nghị định 364/2025)",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://luatvietnam.vn/thue/nghi-dinh-364-2025-nd-cp-quy-dinh-muc-thu-che-do-thu-nop-mien-quan-ly-va-su-dung-phi-su-dung-duong-bo-thu-qua-dau-phuong-tien-doi-voi-xe-o-to-423244-d1.html",
+          "quote": "Phụ lục I, Loại 2 (nghìn đồng): 180 | 540 | 1.080 | 2.160 | 4.150 | 5.980"
+        }
+      ]
+    },
+    {
+      "key": "pdb-l2-36",
+      "value": 5980,
+      "unit": "nghìn đồng",
+      "note": "Phí sử dụng đường bộ xe đến 8 chỗ kinh doanh vận tải hoặc xe tải dưới 4.000 kg, nộp một lần 36 tháng (Nghị định 364/2025)",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://luatvietnam.vn/thue/nghi-dinh-364-2025-nd-cp-quy-dinh-muc-thu-che-do-thu-nop-mien-quan-ly-va-su-dung-phi-su-dung-duong-bo-thu-qua-dau-phuong-tien-doi-voi-xe-o-to-423244-d1.html",
+          "quote": "Phụ lục I, Loại 2 (nghìn đồng): 180 | 540 | 1.080 | 2.160 | 4.150 | 5.980"
+        }
+      ]
+    },
+    {
+      "key": "pdb-kiem-dinh",
+      "value": 281800,
+      "unit": "đ",
+      "note": "Giá kiểm định tối đa ô tô chở người đến 8 chỗ, từ 26/10/2026",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://vnexpress.net/gia-kiem-dinh-oto-toi-da-518-000-dong-5137607.html",
+          "quote": "Với ôtô chở người đến 8 chỗ và xe chở người bốn bánh có gắn động cơ, giá kiểm định tối đa là 281.800 đồng."
+        }
+      ]
+    },
+    {
+      "key": "pdb-cao-toc-900",
+      "value": 900,
+      "unit": "đồng/km",
+      "note": "Phí cao tốc Nhà nước đầu tư, xe con, mức 2",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://plo.vn/chi-tiet-ve-muc-thu-phi-tren-5-tuyen-cao-toc-bac-nam-tu-1-3-2026-post896940.html",
+          "quote": "mức 900 đồng/PCU (xe con)/km"
+        }
+      ]
+    },
+    {
+      "key": "pdb-cao-toc-1300",
+      "value": 1300,
+      "unit": "đồng/km",
+      "note": "Phí cao tốc Nhà nước đầu tư, xe con, đoạn Phan Thiết - Dầu Giây và Hòa Liên - Túy Loan",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://plo.vn/chi-tiet-ve-muc-thu-phi-tren-5-tuyen-cao-toc-bac-nam-tu-1-3-2026-post896940.html",
+          "quote": "1.300 đồng/PCU/km"
+        }
+      ]
+    },
+    {
+      "key": "pdb-nam-2",
+      "value": 92,
+      "unit": "%",
+      "note": "Phí đường bộ 1 tháng của năm thứ hai khi nộp dài hạn, so với mức 1 tháng",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://luatvietnam.vn/thue/nghi-dinh-364-2025-nd-cp-quy-dinh-muc-thu-che-do-thu-nop-mien-quan-ly-va-su-dung-phi-su-dung-duong-bo-thu-qua-dau-phuong-tien-doi-voi-xe-o-to-423244-d1.html",
+          "quote": "bằng 92% mức phí của 01 tháng"
+        }
+      ]
+    },
+    {
+      "key": "pdb-nam-3",
+      "value": 85,
+      "unit": "%",
+      "note": "Phí đường bộ 1 tháng của năm thứ ba khi nộp dài hạn, so với mức 1 tháng",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "url": "https://luatvietnam.vn/thue/nghi-dinh-364-2025-nd-cp-quy-dinh-muc-thu-che-do-thu-nop-mien-quan-ly-va-su-dung-phi-su-dung-duong-bo-thu-qua-dau-phuong-tien-doi-voi-xe-o-to-423244-d1.html",
+          "quote": "bằng 85% mức phí của 01 tháng"
+        }
+      ]
     }
   ]
 }

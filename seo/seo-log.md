@@ -67,6 +67,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 | 2026-12-27 | bugi-xe-may-bao-nhieu-km-thi-nen-thay | bugi xe máy bao nhiêu km thì nên thay |
 | 2026-12-28 | vinfast-feliz-2027-gia-bao-nhieu | VinFast Feliz 2027 giá bao nhiêu |
 | 2026-12-28 | phanh-abs-hay-cbs-an-toan-hon | phanh ABS hay CBS an toàn hơn |
+| 2026-12-28 | phi-duong-bo-o-to | phí đường bộ ô tô |
 
 ## Title/meta đã sửa (để đo lại sau ≥ 14 ngày)
 
@@ -106,6 +107,11 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
   - Kiểm trùng: chưa bài nào nhắm ABS/CBS; bài SH Mode chỉ nhắc qua, bài mới link sang.
   - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: số đo đường ướt với chính Honda SH Mode CBS, đối chiếu câu "ABS không làm giảm khoảng cách phanh" trong sách Vario 160, bảng tiền chênh bản ABS của 4 mẫu tay ga; (3) số có nguồn; chỉ lấy cột đường ướt của báo cáo FIA vì cột đường khô đọc ra không nhất quán; (4) quy chuẩn bắt buộc ABS ghi rõ là dự thảo, chưa thấy văn bản ban hành; (4b) khác nhóm 2 bài còn lại; (4c) nói rõ xe thử khác nhau về cân nặng, cỡ bánh, số giảm tai nạn ở Việt Nam là ước tính, bảng "ai nên chọn" là gợi ý của bài; (5) không trùng; (6) link /so-sanh-xe, /gia-lan-banh, /chon-xe-may, 4 trang xe, 2 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: không chạy gói, rà theo tiêu chí trong dang-bai.md.
   - Ảnh: trang sản phẩm Honda Việt Nam (Lead bản ABS làm thumbnail, Vario 125 phanh CBS, Air Blade phanh ABS) và Pexels 27167637 (phố mưa TP.HCM); đã xem từng ảnh.
+- **Chiều (16:13)**: đăng phi-duong-bo-o-to (từ khóa "phí đường bộ ô tô", phụ "phí đường bộ ô tô bao nhiêu", "quên đóng phí đường bộ có bị phạt không"; https://camnangxeviet.com/blog/phi-duong-bo-o-to, PR #143), chủ đề 3 của kế hoạch (19/25), nhóm o-to. 13 số mới `pdb-*`, tra 28/12/2026 (Nghị định 364/2025/NĐ-CP qua LuatVietnam, VnExpress 8/1 và 27/10/2026, Pháp Luật TP.HCM).
+  - Title, 3 phương án: "…bao nhiêu? Xem trước kỳ đăng kiểm" (chọn: nguyên cụm tìm kiếm ở đầu, đúng lúc phải nộp, không lộ đáp án); "…: quên đóng có sao không?"; "…: đừng nộp trước khi đọc bảng này".
+  - Kiểm trùng: bài ô tô rẻ nhất chỉ nhắc phí đường bộ một dòng, bài mới link sang. Chủ đề ưu tiên #1 (bỏ tem kiểm định) chỉ được nhắc một đoạn, vẫn để dành viết riêng.
+  - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: quy tiền bớt khi nộp dài hạn ra số tháng phí, điểm hòa vốn khi xin tạm dừng xe vì phải kiểm định lại; (3) số có nguồn, phần tự tính ghi rõ; (4) nghị định áp dụng từ 1/1/2026, mức phạt quá hạn kiểm định theo data/phat-o-to.json; (4b) khác nhóm 2 bài còn lại; (4c) bán tải nói rõ biểu phí không có dòng riêng, hồ sơ tạm dừng nhắc hỏi trước vì tem sắp bỏ; (5) không trùng; (6) link /chi-phi-nuoi-o-to, /gia-lan-banh-o-to, /muc-phat-o-to, /o-to, 2 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: không chạy gói, rà theo tiêu chí trong dang-bai.md.
+  - Ảnh: Pexels chụp ở Việt Nam: 27296896 (đường lớn TP.HCM, thumbnail), 2171326 (cầu Nhật Tân), 15225314 (nhìn qua kính lái), 34144065 (ô tô đỗ trước nhà phố). Kho ảnh không có trạm thu phí ở Việt Nam nên bỏ ý đó; đã xem từng ảnh.
 - **Báo cáo tuần** (/seo-executive): 19–25/12 7 nhấp / 944 hiển thị (T−1: 15 / 2.369); cập nhật 2 bài trả góp, 3 link ngữ cảnh. Chi tiết `seo/bao-cao-tuan.md`.
 - **Việc dở**: sau 01/01/2027 xem VinFast có đổi giá theo VAT 10% không để sửa bài Feliz; các việc của SH350i, SH Mode ghi ở khối 27/12.
 

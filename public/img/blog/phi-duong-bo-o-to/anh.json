@@ -1,0 +1,74 @@
+{
+  "hash": "9dbd68387468",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:27296896",
+      "nguon": "pexels",
+      "moTa": "Aerial view of cars on a highway in Ho Chi Minh City at night.",
+      "credit": "Ảnh: Theodore Nguyen · Pexels",
+      "artist": "Theodore Nguyen",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/cars-driving-on-a-highway-at-night-27296896/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:15225314",
+      "nguon": "pexels",
+      "moTa": "Street view from inside a car showcasing the bustling urban atmosphere with motorcycles and activity.",
+      "credit": "Ảnh: angie duong · Pexels",
+      "artist": "angie duong",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/interior-of-a-car-15225314/"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:34144065",
+      "nguon": "pexels",
+      "moTa": "A vibrant urban street scene featuring a white SUV parked beside colorful buildings with vivid facades.",
+      "credit": "Ảnh: NGUYỄN THÀNH NHƠN · Pexels",
+      "artist": "NGUYỄN THÀNH NHƠN",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/colorful-urban-street-with-parked-white-suv-34144065/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:2171326",
+      "nguon": "pexels",
+      "moTa": "Scenic twilight view of an illuminated city bridge and road, capturing vibrant evening traffic.",
+      "credit": "Ảnh: Quang Nguyen Vinh · Pexels",
+      "artist": "Quang Nguyen Vinh",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/vehicles-on-gray-concrete-bridge-2171326/"
+    }
+  ]
+}
