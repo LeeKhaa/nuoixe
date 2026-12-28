@@ -59,7 +59,7 @@ Kinet tính theo phí thuê 2 pin, các mẫu còn lại theo phí 1 pin. Phép 
 
 **Đọc bảng thế nào?** Định đổi xe trong khoảng 2 năm thì thuê pin tốn ít tiền hơn. Định đi 3 năm trở lên thì mua kèm pin rẻ hơn, nếu chỉ xét hai khoản này. Bù lại, người mua đứt phải tự chịu chuyện pin yếu đi khi hết bảo hành.
 
-Các mẫu khác trong bảng giá tháng 12/2026, như Evo Grand hay Feliz 2025, chỉ bán kèm pin. Hỏi thuê pin cho những xe này thì không có gói tương ứng.
+Các mẫu khác trong bảng giá tháng 12/2026, như Evo Grand hay Feliz 2025, chỉ bán kèm pin. Hỏi thuê pin cho những xe này thì không có gói tương ứng. Bản mới nhất của dòng này cũng vậy, xem [giá VinFast Feliz 2027](/blog/vinfast-feliz-2027-gia-bao-nhieu).
 
 ## Miễn phí đổi pin có làm bài toán đổi chiều?
 

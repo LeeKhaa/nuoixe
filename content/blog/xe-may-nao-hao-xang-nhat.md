@@ -120,7 +120,7 @@ Nếu đúng là hao hơn, kiểm tra theo thứ tự từ rẻ đến tốn ti�
 1. **Tay ga.** VTC News (tháng 6/2026) gọi cổ tay phải của người lái là thủ phạm lớn nhất. Tăng ga từ từ không mất đồng nào.
 2. **Hơi lốp.** Lốp non làm tăng lực cản lăn. Trang Bộ Công Thương (tháng 3/2022) nêu bơm đúng áp suất hãng khuyến cáo giúp tiết kiệm khoảng 6% xăng. Áp suất đúng ghi trong sách hướng dẫn của xe.
 3. **Lọc gió.** Lọc bám bụi thì máy thiếu khí. Nhưng đừng vội tự xịt bụi: sách hướng dẫn Honda Vision (bản 9/2025) ghi rõ nghiêm cấm vệ sinh tấm lọc gió vì đây là loại giấy tẩm dầu, thổi khí sẽ làm giảm tác dụng lọc. Lọc bẩn thì để cửa hàng thay.
-4. **Bugi, phanh bó, kim phun.** Tới bước này nên để thợ kiểm tra. Hãy nói rõ số lít bạn vừa đo được, thay vì chỉ nói "xe hao xăng".
+4. **Bugi, phanh bó, kim phun.** Tới bước này nên để thợ kiểm tra. Riêng bugi, bạn có thể tự đối chiếu [mốc km nên thay bugi xe máy](/blog/bugi-xe-may-bao-nhieu-km-thi-nen-thay) trước khi ra tiệm. Hãy nói rõ số lít bạn vừa đo được, thay vì chỉ nói "xe hao xăng".
 
 Xe có mùi xăng nồng hoặc rỉ xăng thì bỏ qua các bước trên, tắt máy và gọi thợ ngay vì có nguy cơ cháy.
 
