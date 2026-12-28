@@ -15,6 +15,8 @@ Site mới (Google bắt đầu hiển thị từ 8/12), nên tháng này lo **n
 
 **Cụm ưu tiên**: Luật xe máy (thời sự cuối năm: quy định mới từ 1/1/2027, vùng hạn chế xe xăng) và Sửa chữa/bảo dưỡng (mới 2 bài: thay nhớt, ngập nước). Phụ: Thi bằng lái (đã 6 bài, chỉ viết góc còn thiếu), Tết (đi xe về quê). Số GSC 12–18/12: 15 nhấp / 2.369 hiển thị; bài thi A1 bao nhiêu câu và /xe/* đang ở vị trí 6–10, cụm trả góp vẫn vị trí 30–70.
 
+> **28/12, đọc trước**: hiển thị Google rơi về gần 0 từ 21/12, trang vẫn trong chỉ mục (chi tiết `seo/ra-soat-3-ngay.md`). Đang chờ chủ web chọn nhịp đăng bài mới; chưa trả lời thì lịch giữ nguyên. Không sửa title/meta hàng loạt trong lúc này.
+
 ### Giao cho /dang-bai
 
 **Ngân hàng chủ đề đa dạng (chủ web 19/12: bớt bài quanh xăng, lấy tin + số liệu mới từ bên ngoài).** `/dang-bai` xen kẽ bảng này với bảng ưu tiên bên dưới theo luật "Đa dạng chủ đề" trong `dang-bai.md` (3 bài/ngày thuộc 3 nhóm khác nhau, nhóm xăng tối đa 1 bài/3 ngày, mỗi ngày ≥ 1 bài thời sự). Tin dẫn đường tra ngày 19/12/2026; trước khi viết phải đọc lại bài gốc và tìm tin mới hơn.
