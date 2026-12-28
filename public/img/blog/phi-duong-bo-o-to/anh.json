@@ -1,5 +1,5 @@
 {
-  "hash": "3b28feba5ee7",
+  "hash": "72fe71d64c9f",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,30 +11,13 @@
         800,
         1200
       ],
-      "spec": "tim:vietnam highway cars:1:",
+      "spec": "pexels:27296896",
       "nguon": "pexels",
-      "query": "vietnam highway cars",
-      "chon": 1,
-      "chosen": "pexels:33193604",
-      "ungVien": [
-        "pexels:33193604",
-        "pexels:10822385",
-        "pexels:34686854",
-        "pexels:37350272",
-        "pexels:34635214",
-        "pexels:27296896",
-        "pexels:15868199",
-        "pexels:32331813",
-        "pixabay:6934677",
-        "pixabay:599203",
-        "pixabay:7642285",
-        "pixabay:7213206"
-      ],
-      "moTa": "An aerial view of traffic and construction at a major intersection in Ho Chi Minh City, Vietnam.",
-      "credit": "Ảnh: Cầu Đường Việt Nam · Pexels",
-      "artist": "Cầu Đường Việt Nam",
+      "moTa": "Aerial view of cars on a highway in Ho Chi Minh City at night.",
+      "credit": "Ảnh: Theodore Nguyen · Pexels",
+      "artist": "Theodore Nguyen",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/aerial-view-of-busy-urban-intersection-in-vietnam-33193604/"
+      "source": "https://www.pexels.com/photo/cars-driving-on-a-highway-at-night-27296896/"
     },
     {
       "file": "2.jpg",
@@ -45,30 +28,13 @@
         800,
         1200
       ],
-      "spec": "tim:vietnam toll booth cars:1:",
+      "spec": "pexels:15225314",
       "nguon": "pexels",
-      "query": "vietnam toll booth cars",
-      "chon": 1,
-      "chosen": "pexels:34282750",
-      "ungVien": [
-        "pexels:34282750",
-        "pexels:39375955",
-        "pexels:16310595",
-        "pexels:38208380",
-        "pexels:38467904",
-        "pexels:10625324",
-        "pexels:20758194",
-        "pexels:16967276",
-        "pixabay:4168234",
-        "pixabay:6847412",
-        "pixabay:9295186",
-        "pixabay:1853361"
-      ],
-      "moTa": "Overhead photo of a busy toll plaza with multiple cars and lanes, featuring ETC lanes.",
-      "credit": "Ảnh: Chen EdisoN · Pexels",
-      "artist": "Chen EdisoN",
+      "moTa": "Street view from inside a car showcasing the bustling urban atmosphere with motorcycles and activity.",
+      "credit": "Ảnh: angie duong · Pexels",
+      "artist": "angie duong",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/aerial-view-of-toll-plaza-with-cars-in-lanes-34282750/"
+      "source": "https://www.pexels.com/photo/interior-of-a-car-15225314/"
     },
     {
       "file": "3.jpg",
@@ -79,30 +45,13 @@
         800,
         1200
       ],
-      "spec": "tim:vietnam parked car street house:1:",
+      "spec": "pexels:34144065",
       "nguon": "pexels",
-      "query": "vietnam parked car street house",
-      "chon": 1,
-      "chosen": "pexels:12495606",
-      "ungVien": [
-        "pexels:12495606",
-        "pexels:36160501",
-        "pexels:34144065",
-        "pexels:37025278",
-        "pexels:27625398",
-        "pexels:29813834",
-        "pexels:10508506",
-        "pexels:15889799",
-        "pixabay:405876",
-        "pixabay:3091234",
-        "pixabay:1093927",
-        "pixabay:1283801"
-      ],
-      "moTa": "Grayscale image of buildings and a car in Thái Bình, Vietnam, depicting urban life.",
-      "credit": "Ảnh: Dương Nguyễn · Pexels",
-      "artist": "Dương Nguyễn",
+      "moTa": "A vibrant urban street scene featuring a white SUV parked beside colorful buildings with vivid facades.",
+      "credit": "Ảnh: NGUYỄN THÀNH NHƠN · Pexels",
+      "artist": "NGUYỄN THÀNH NHƠN",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/white-car-parked-near-buildings-12495606/"
+      "source": "https://www.pexels.com/photo/colorful-urban-street-with-parked-white-suv-34144065/"
     },
     {
       "file": "4.jpg",
@@ -113,30 +62,30 @@
         800,
         1200
       ],
-      "spec": "tim:vietnam car driver steering wheel road:1:",
+      "spec": "tim:vietnam expressway:1:",
       "nguon": "pexels",
-      "query": "vietnam car driver steering wheel road",
+      "query": "vietnam expressway",
       "chon": 1,
-      "chosen": "pexels:19477337",
+      "chosen": "pexels:790076",
       "ungVien": [
-        "pexels:19477337",
-        "pexels:37421212",
-        "pexels:1405666",
-        "pexels:15225314",
-        "pexels:30697915",
-        "pexels:13633258",
-        "pexels:7828907",
-        "pexels:39701237",
-        "pixabay:887272",
-        "pixabay:887273",
-        "pixabay:1866521",
-        "pixabay:1876726"
+        "pexels:790076",
+        "pexels:33563533",
+        "pexels:2171326",
+        "pexels:38675156",
+        "pexels:6347295",
+        "pexels:6347297",
+        "pexels:25485220",
+        "pexels:8228865",
+        "pixabay:6934677",
+        "pixabay:3358841",
+        "pixabay:6567271",
+        "pixabay:3373277"
       ],
-      "moTa": "Close-up view of hands holding the steering wheel inside a car.",
-      "credit": "Ảnh: Sachu Zayn · Pexels",
-      "artist": "Sachu Zayn",
+      "moTa": "A straight, empty highway under a bright sky in Nha Trang, Vietnam, with distant views and clear road markings.",
+      "credit": "Ảnh: Nam Phong Bùi · Pexels",
+      "artist": "Nam Phong Bùi",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/hands-holding-steering-wheel-19477337/"
+      "source": "https://www.pexels.com/photo/hi-way-road-790076/"
     }
   ]
 }
