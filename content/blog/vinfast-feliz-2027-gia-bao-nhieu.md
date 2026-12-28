@@ -1,8 +1,8 @@
 ---
 title: "VinFast Feliz 2027 giá bao nhiêu? Hỏi rõ viên pin thứ hai"
 description: "VinFast Feliz 2027 giá bao nhiêu, ra biển số hết thêm mấy khoản, quãng đường quảng cáo cần điều kiện gì? Xem bảng so ba đời Feliz trước khi đặt cọc."
-date: 2026-12-28T08:40
-draft: true
+date: 2026-12-28T08:28
+reviewed: 2026-12-28
 keyword: "VinFast Feliz 2027 giá bao nhiêu"
 category: chon-xe
 tool: /xe-dien-hay-xe-xang
