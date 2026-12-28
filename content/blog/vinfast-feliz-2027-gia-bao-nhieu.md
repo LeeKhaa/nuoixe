@@ -11,19 +11,19 @@ anh:
   - url: "https://static-cms-prod.vinfastauto.com/statics/e-scooter/feliz-2027/hinh-anh-vinfast-feliz-2027-hero-banner-desktop.webp"
     ghi_cong: "VinFast"
     trang: "https://vinfastauto.com/vn_vi/xe-may-dien-feliz-the-he-moi"
-    alt: "Xe máy điện VinFast Feliz 2027"
+    alt: "Xe máy điện VinFast Feliz 2027 màu trắng"
   - url: "https://static-cms-prod.vinfastauto.com/statics/e-scooter/feliz-2027/feliz-2027-highlight-04-battery-position-mobile.webp"
     ghi_cong: "VinFast"
     trang: "https://vinfastauto.com/vn_vi/xe-may-dien-feliz-the-he-moi"
-    alt: "Vị trí lắp pin trên VinFast Feliz 2027"
+    alt: "Đầu xe và sàn để chân Feliz 2027, pin chính nằm dưới sàn"
   - url: "https://static-cms-prod.vinfastauto.com/statics/e-scooter/feliz-2027/feliz-2027-highlight-03-decal-mobile.webp"
     ghi_cong: "VinFast"
     trang: "https://vinfastauto.com/vn_vi/xe-may-dien-feliz-the-he-moi"
-    alt: "Dải decal trên thân VinFast Feliz 2027"
+    alt: "Bộ decal mới trên thân và đuôi xe VinFast Feliz 2027"
   - url: "https://static-cms-prod.vinfastauto.com/statics/e-scooter/feliz-2027/hinh-anh-vinfast-feliz-2027-slider-banner-mobile.webp"
     ghi_cong: "VinFast"
     trang: "https://vinfastauto.com/vn_vi/xe-may-dien-feliz-the-he-moi"
-    alt: "VinFast Feliz 2027 nhìn từ bên cạnh"
+    alt: "VinFast Feliz 2027 màu trắng nhìn chéo từ phía trước"
 summary: "Gõ VinFast Feliz 2027 giá bao nhiêu, bạn sẽ gặp hai mức giá khác nhau và một con số quãng đường rất đẹp. Chỗ dễ hụt hẫng là xe giao về nhà chưa chắc đi được chừng đó. Xem kỹ giá nào đang áp dụng, tiền bạn trả gồm những gì và bốn câu nên hỏi cửa hàng trước khi đặt cọc."
 faq:
   - q: "VinFast Feliz 2027 có thuê pin được không?"
@@ -64,7 +64,7 @@ Mức biển số theo Thông tư 155/2025/TT-BTC, mức trước bạ theo Ngh�
 
 **Muốn đạt {{sl.feliz27-km-2}}, bạn phải mua thêm viên pin thứ hai.** Xe giao theo giá niêm yết chỉ có một viên {{sl.feliz27-pin-kwh}} cố định dưới sàn, quãng đường công bố là {{sl.feliz27-km-1}}, theo chuyên trang 2banh ngày 22/10/2026.
 
-![Vị trí lắp pin trên VinFast Feliz 2027](anh-2)
+![Đầu xe và sàn để chân Feliz 2027, pin chính nằm dưới sàn](anh-2)
 
 Viên thứ hai kéo theo ba thay đổi:
 
@@ -107,7 +107,7 @@ Cũng trong bài báo ấy, tiền sạc được ước tính {{sl.feliz27-tien
 
 Giá theo VinFast, áp dụng từ 02/12/2026. Quãng đường Feliz II theo CafeF ngày 06/12/2026, hai mẫu còn lại theo 2banh ngày 22/10/2026.
 
-![Dải decal trên thân VinFast Feliz 2027](anh-3)
+![Bộ decal mới trên thân và đuôi xe VinFast Feliz 2027](anh-3)
 
 Feliz 2027 đắt hơn Feliz 2025 chưa tới 1 triệu đồng. Động cơ, pin, cốp và kích thước giống nhau. Phần tiền thêm đổi lấy **số lùi, hỗ trợ khởi hành ngang dốc**, bộ decal và màu mới. Nhà bạn có dốc hầm xe hay phải lùi xe ra khỏi ngõ thì đáng tiền. Không gặp hai cảnh đó thì bản 2025 vẫn đủ dùng.
 
@@ -121,7 +121,7 @@ Pin chính của Feliz 2027 **nằm cố định dưới sàn**, không xách l�
 
 **Định mua sẵn rồi thì mua trong tháng 12 lợi hơn một chút, nhưng không đáng để vội.** Giá hiện nay tính VAT 8%, mà mức này chỉ áp dụng đến hết 31/12/2026. Nếu VinFast giữ nguyên giá trước thuế, xe tăng chưa tới 1 triệu đồng khi VAT về 10%. Đến ngày {{sl.feliz27-gia.ngay}} chúng tôi chưa thấy hãng công bố giá cho tháng 1. Các thay đổi khác có trong bài [quy định mới từ 1/1/2027](/blog/quy-dinh-giao-thong-moi-tu-1-1-2027).
 
-![VinFast Feliz 2027 nhìn từ bên cạnh](anh-4)
+![VinFast Feliz 2027 màu trắng nhìn chéo từ phía trước](anh-4)
 
 Xe có công suất tối đa {{sl.feliz27-w}} và chạy tới {{sl.feliz27-vt}}, nên **không phải loại xe điện cho học sinh chưa có bằng**. Mua cho con thì đọc trước bài [xe máy điện bao nhiêu tuổi được đi](/blog/xe-may-dien-bao-nhieu-tuoi-duoc-di).
 
