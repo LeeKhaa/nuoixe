@@ -14,8 +14,7 @@ anh:
     alt: "Nhìn qua kính lái ô tô không dán tem phí đường bộ"
   - pexels: "34144065"
     alt: "Ô tô gầm cao đỗ trước dãy nhà phố"
-  - tim: "Vietnam expressway toll station"
-    nguon: commons
+  - tim: "vietnam expressway"
     alt: "Ô tô qua trạm thu phí cao tốc"
 summary: "Kính lái không còn tem phí đường bộ ô tô, nên nhiều chủ xe chẳng nhớ mình đã nộp tới tháng nào. Đến lúc đăng kiểm mới biết còn nợ, hoặc mới hay xe nằm gara cả mùa vẫn bị tính tiền. Xem bảng mức nộp và phép tính nhỏ dưới đây trước khi bạn mang xe đi kiểm định."
 faq:
