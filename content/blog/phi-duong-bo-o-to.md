@@ -8,14 +8,15 @@ category: o-to
 tool: /chi-phi-nuoi-o-to
 cars: []
 anh:
-  - tim: "vietnam highway cars"
-    alt: "Ô tô chạy trên đường ở Việt Nam"
-  - tim: "vietnam toll booth cars"
-    alt: "Ô tô qua trạm thu phí"
-  - tim: "vietnam parked car street house"
-    alt: "Ô tô đỗ trước nhà"
-  - tim: "vietnam car driver steering wheel road"
-    alt: "Lái ô tô trên đường"
+  - pexels: "27296896"
+    alt: "Ô tô chạy trên đường lớn ở TP.HCM lúc chập tối"
+  - pexels: "15225314"
+    alt: "Nhìn qua kính lái ô tô không dán tem phí đường bộ"
+  - pexels: "34144065"
+    alt: "Ô tô gầm cao đỗ trước dãy nhà phố"
+  - tim: "Vietnam expressway toll station"
+    nguon: commons
+    alt: "Ô tô qua trạm thu phí cao tốc"
 summary: "Kính lái không còn tem phí đường bộ ô tô, nên nhiều chủ xe chẳng nhớ mình đã nộp tới tháng nào. Đến lúc đăng kiểm mới biết còn nợ, hoặc mới hay xe nằm gara cả mùa vẫn bị tính tiền. Xem bảng mức nộp và phép tính nhỏ dưới đây trước khi bạn mang xe đi kiểm định."
 faq:
   - q: "Ô tô điện có phải đóng phí đường bộ không?"
@@ -72,7 +73,7 @@ Cái đáng lo là **quên luôn hạn đăng kiểm**. Với xe đã đi trên 
 
 Việc này càng dễ xảy ra khi tem kiểm định trên kính cũng hết bắt buộc từ 1/1/2027. Trên xe sẽ không còn gì nhắc bạn. Cách tự tra là mở VNeID xem giấy kiểm định, hoặc vào cổng tra cứu của Cục Đăng kiểm, nhập biển số và 6 ký tự cuối của số khung. Tra xong, đặt lịch nhắc trong điện thoại trước hạn một tháng. Những thay đổi khác cùng đợt có trong bài [quy định giao thông mới từ 1/1/2027](/blog/quy-dinh-giao-thong-moi-tu-1-1-2027).
 
-![Lái ô tô trên đường](anh-4)
+![Nhìn qua kính lái ô tô không dán tem phí đường bộ](anh-2)
 
 ## Xe để gara không đi có phải đóng không?
 
@@ -84,7 +85,7 @@ Việc này càng dễ xảy ra khi tem kiểm định trên kính cũng hết b
 
 Tem kiểm định sắp bị bỏ và giấy kiểm định đã chuyển sang bản điện tử, nên gọi hỏi trước xem hồ sơ hiện cần những gì.
 
-![Ô tô đỗ trước nhà](anh-3)
+![Ô tô gầm cao đỗ trước dãy nhà phố](anh-3)
 
 ### Tạm dừng bao lâu mới bõ công?
 
@@ -125,7 +126,7 @@ Dòng xe bị tạm giữ là điểm mới của nghị định này. Ai từng
 | Trạm BOT | Lượt hoặc quãng đường | Tài khoản thu phí tự động |
 | Cao tốc Nhà nước đầu tư | Số km thực chạy | Tài khoản thu phí tự động |
 
-![Ô tô qua trạm thu phí](anh-2)
+![Ô tô qua trạm thu phí cao tốc](anh-4)
 
 Khoản thứ ba còn khá mới. Theo Pháp Luật TP.HCM, xe con trả {{sl.pdb-cao-toc-900}} ở phần lớn tuyến thu từ tháng 3/2026, có đoạn {{sl.pdb-cao-toc-1300}}. CafeF ngày 14/8/2026 đưa tin thêm 5 đoạn từ Quảng Ngãi tới Nha Trang bắt đầu thu. Với mức thấp, chạy chừng một trăm rưỡi km cao tốc là đã hơn một tháng phí đường bộ. Nhà hay về quê bằng cao tốc nên tính riêng khoản này, đừng gộp vào phí đường bộ.
 
