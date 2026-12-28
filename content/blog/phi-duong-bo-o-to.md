@@ -14,8 +14,8 @@ anh:
     alt: "Nhìn qua kính lái ô tô không dán tem phí đường bộ"
   - pexels: "34144065"
     alt: "Ô tô gầm cao đỗ trước dãy nhà phố"
-  - tim: "vietnam expressway"
-    alt: "Ô tô qua trạm thu phí cao tốc"
+  - pexels: "2171326"
+    alt: "Ô tô chạy qua cầu Nhật Tân, Hà Nội lúc chập tối"
 summary: "Kính lái không còn tem phí đường bộ ô tô, nên nhiều chủ xe chẳng nhớ mình đã nộp tới tháng nào. Đến lúc đăng kiểm mới biết còn nợ, hoặc mới hay xe nằm gara cả mùa vẫn bị tính tiền. Xem bảng mức nộp và phép tính nhỏ dưới đây trước khi bạn mang xe đi kiểm định."
 faq:
   - q: "Ô tô điện có phải đóng phí đường bộ không?"
@@ -31,7 +31,11 @@ faq:
 
 **Xe con gia đình đóng {{sl.pdb-thang}} mỗi tháng, tức {{sl.oto-duong-bo}} một năm.** Mức này áp dụng cho xe chở người đến 8 chỗ, chưa tính ghế lái, không kinh doanh vận tải. Cũng chiếc xe đó mà chạy dịch vụ thì mức là {{sl.pdb-thang-kd}} mỗi tháng, theo VnExpress ngày 8/1/2026.
 
-Tên đầy đủ của khoản này là phí sử dụng đường bộ thu qua đầu phương tiện, quy định tại Nghị định 364/2025/NĐ-CP, áp dụng từ 1/1/2026. Bảng dưới lấy từ phụ lục của nghị định, tra ngày {{sl.pdb-l1-12.ngay}}:
+Tên đầy đủ của khoản này là phí sử dụng đường bộ thu qua đầu phương tiện, quy định tại Nghị định 364/2025/NĐ-CP, áp dụng từ 1/1/2026. Mọi ô tô đã đăng ký và có giấy kiểm định đều phải nộp, dù đi nhiều hay ít.
+
+![Ô tô chạy qua cầu Nhật Tân, Hà Nội lúc chập tối](anh-4)
+
+Bảng dưới lấy từ phụ lục của nghị định, tra ngày {{sl.pdb-l1-12.ngay}}:
 
 | Loại xe | Nộp 12 tháng | Nộp 24 tháng | Nộp 36 tháng |
 |---|---|---|---|
@@ -124,8 +128,6 @@ Dòng xe bị tạm giữ là điểm mới của nghị định này. Ai từng
 | Phí đường bộ | Số tháng, theo loại xe | Cơ sở đăng kiểm |
 | Trạm BOT | Lượt hoặc quãng đường | Tài khoản thu phí tự động |
 | Cao tốc Nhà nước đầu tư | Số km thực chạy | Tài khoản thu phí tự động |
-
-![Ô tô qua trạm thu phí cao tốc](anh-4)
 
 Khoản thứ ba còn khá mới. Theo Pháp Luật TP.HCM, xe con trả {{sl.pdb-cao-toc-900}} ở phần lớn tuyến thu từ tháng 3/2026, có đoạn {{sl.pdb-cao-toc-1300}}. CafeF ngày 14/8/2026 đưa tin thêm 5 đoạn từ Quảng Ngãi tới Nha Trang bắt đầu thu. Với mức thấp, chạy chừng một trăm rưỡi km cao tốc là đã hơn một tháng phí đường bộ. Nhà hay về quê bằng cao tốc nên tính riêng khoản này, đừng gộp vào phí đường bộ.
 
