@@ -91,9 +91,17 @@ Site mới (Google bắt đầu hiển thị từ 8/12), nên tháng này lo **n
 - [x] 26/12: sửa giá Kia Morning và bảng lăn bánh ở `gia-xe-o-to-nao-re-nhat`; nối bài này với khu ô tô mới; link ngữ cảnh tới 3 bài còn 0 link vào (ghi `seo/thu-nghiem.md`).
 - [x] 27/12: cập nhật `kiem-dinh-khi-thai-xe-may-bao-nhieu-tien` theo tin TP.HCM 26/12 (giá trần chưa có, miễn phí lần đầu mới đề nghị, điểm kiểm ở mỗi phường xã, mốc phạt 1/1/2029); link ngữ cảnh tới SH350i 2027 (bài duy nhất còn 0 link vào) và thêm link thứ hai tới bài đăng ký xe online (ghi `seo/thu-nghiem.md`).
 - [x] 28/12 (thứ Hai): báo cáo tuần; cập nhật 2 bài trả góp (nguồn lãi suất, tất toán sớm); link ngữ cảnh tới 3 bài mới; soạn 3 mục off-page ở `seo/off-page.md`.
+- [x] 29/12: link ngữ cảnh tới 2 bài còn 0 link vào (phanh ABS, bỏ tem kiểm định; ghi `seo/thu-nghiem.md`). Thuế xăng chưa chốt nên chưa sửa bài quy định 1/1/2027.
 - [ ] Từ 28/12 đến 2/1: khi Chính phủ chốt thuế xăng từ 1/1/2027 thì sửa mục "Giá xăng từ 1/1/2027" của `quy-dinh-giao-thong-moi-tu-1-1-2027`; sau 1/1 đổi giá ICON e sang cột VAT 10%.
 
 ## Nhật ký điều hành (mới nhất ở trên)
+
+### 2026-12-29 (thứ Ba, ngày thường)
+- Sức khỏe: `main` 3d6402d, `npm test` 0 lỗi, sitemap 1.054 URL. /seo-ky-thuat NHANH: P0 0 · P1 0 · P2 81 (ảnh xoay ô tô).
+- /dang-bai: 28/12 trưa `phanh-abs-hay-cbs-an-toan-hon`, 28/12 chiều `phi-duong-bo-o-to`, 29/12 sáng `bo-tem-kiem-dinh-o-to`. Đọc lại: phép so phí tạm dừng xe với tiền kiểm định lại và phép "gấp hơn 30 lần" đều khớp; mức phạt quá hạn kiểm định ở hai bài ô tô thống nhất. Không phải sửa số liệu.
+- GSC (Windsor): 21–27/12 **0 nhấp / 29 hiển thị**; 14–20/12 19 / 2.640. Tụt thật, chưa hồi, nguyên nhân chưa chứng minh được.
+- Thuế xăng từ 1/1/2027: các báo tới 28/12 vẫn ghi là dự thảo lấy ý kiến (An ninh Thủ đô 28/12), chưa thấy văn bản ban hành. Xem lại mỗi ngày tới 1/1.
+- /dang-bai: 29/12 giữ kế hoạch trong `seo-log.md` (trưa bảo dưỡng theo km, chiều xe điện tụt pin trời lạnh). 30/12: sáng, thời sự, #2 mua xe trước Tết 2027 (VAT về 10% từ 1/1, chỉ còn hai ngày); trưa #8 dừng xe và đỗ xe; chiều #6 đi xe máy đường dài về quê. Nhóm o-to nghỉ tới 31/12 vì đã có 2 bài liền. Nhịp đăng vẫn chờ chủ web chọn.
 
 ### 2026-12-28 (thứ Hai: /seo-ky-thuat SÂU + /bao-cao-tuan)
 - Sức khỏe: `main` 0156575, `npm test` 0 lỗi, sitemap 1.050 URL. /seo-ky-thuat SÂU: P0 0 · P1 0 · P2 81 (ảnh xoay ô tô).
