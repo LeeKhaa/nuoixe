@@ -1,5 +1,5 @@
 {
-  "hash": "0a44f8f348bd",
+  "hash": "a4836cf8758b",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,30 +11,30 @@
         800,
         1200
       ],
-      "spec": "tim:electric scooter hanoi street winter:1:",
+      "spec": "tim:vinfast electric scooter vietnam street rider:1:",
       "nguon": "pexels",
-      "query": "electric scooter hanoi street winter",
+      "query": "vinfast electric scooter vietnam street rider",
       "chon": 1,
-      "chosen": "pexels:39048219",
+      "chosen": "pexels:33267414",
       "ungVien": [
+        "pexels:33267414",
+        "pexels:6426067",
+        "pexels:34022690",
         "pexels:39048219",
+        "pexels:30726385",
+        "pexels:33771526",
+        "pexels:16462208",
         "pexels:19504817",
-        "pexels:10822385",
-        "pexels:36931044",
-        "pexels:38095529",
-        "pexels:40700990",
-        "pexels:30342241",
-        "pexels:18008781",
+        "pixabay:6950344",
         "pixabay:4983759",
         "pixabay:6958508",
-        "pixabay:6753797",
-        "pixabay:7885965"
+        "pixabay:8022334"
       ],
-      "moTa": "Elderly woman on a scooter navigating a park in Hanoi, Vietnam, wearing a hat and mask.",
-      "credit": "Ảnh: Henry Nguyen · Pexels",
-      "artist": "Henry Nguyen",
+      "moTa": "A vibrant outdoor display of pink, blue, and yellow VinFast scooters. Eye-catching and modern.",
+      "credit": "Ảnh: Sóc Năng Động · Pexels",
+      "artist": "Sóc Năng Động",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/elderly-woman-riding-scooter-in-hanoi-park-39048219/"
+      "source": "https://www.pexels.com/photo/colorful-vinfast-scooters-display-outdoors-33267414/"
     },
     {
       "file": "2.jpg",
@@ -62,25 +62,8 @@
         800,
         1200
       ],
-      "spec": "tim:vietnam motorbike rider winter jacket cold:1:",
+      "spec": "pexels:37881461",
       "nguon": "pexels",
-      "query": "vietnam motorbike rider winter jacket cold",
-      "chon": 1,
-      "chosen": "pexels:37881461",
-      "ungVien": [
-        "pexels:37881461",
-        "pexels:26806998",
-        "pexels:33944799",
-        "pexels:31821308",
-        "pexels:20565619",
-        "pexels:30407636",
-        "pexels:27349682",
-        "pexels:35246236",
-        "pixabay:4878696",
-        "pixabay:8227939",
-        "pixabay:6950344",
-        "pixabay:498473"
-      ],
       "moTa": "Commuters on motorbikes wearing masks wait in Hanoi, Vietnam traffic, capturing everyday street life.",
       "credit": "Ảnh: Talha Kılıç · Pexels",
       "artist": "Talha Kılıç",
@@ -96,30 +79,13 @@
         800,
         1200
       ],
-      "spec": "tim:vietnam motorbike tire repair pump roadside:1:",
-      "nguon": "pexels",
-      "query": "vietnam motorbike tire repair pump roadside",
-      "chon": 1,
-      "chosen": "pexels:12996982",
-      "ungVien": [
-        "pexels:12996982",
-        "pexels:36875807",
-        "pexels:18715304",
-        "pexels:19059918",
-        "pexels:41067372",
-        "pexels:36875808",
-        "pexels:20270814",
-        "pexels:12741630",
-        "pixabay:407186",
-        "pixabay:5843476",
-        "pixabay:7379683",
-        "pixabay:5833685"
-      ],
-      "moTa": "Close-up of a motorcycle tire being inflated using a portable air pump.",
-      "credit": "Ảnh: Srattha Nualsate · Pexels",
-      "artist": "Srattha Nualsate",
-      "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/close-up-of-bike-tire-and-pump-12996982/"
+      "spec": "ai:close-up of hands pressing an air hose onto the tire valve of a parked scooter wheel, small roadside repair spot in Vietnam, cool grey winter morning, no signboards, no text anywhere:1",
+      "nguon": "ai",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): close-up of hands pressing an air hose onto the tire valve of a parked scooter wheel, small roadside repair spot in Vietnam, cool grey winter morning, no signboards, no text anywhere",
+      "credit": "Ảnh minh họa tạo bằng AI",
+      "artist": "AI",
+      "license": "Ảnh tạo bằng AI",
+      "source": ""
     }
   ]
 }
