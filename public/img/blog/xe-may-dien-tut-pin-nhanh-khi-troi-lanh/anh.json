@@ -1,5 +1,5 @@
 {
-  "hash": "a4836cf8758b",
+  "hash": "9d9faee176bc",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,30 +11,13 @@
         800,
         1200
       ],
-      "spec": "tim:vinfast electric scooter vietnam street rider:1:",
-      "nguon": "pexels",
-      "query": "vinfast electric scooter vietnam street rider",
-      "chon": 1,
-      "chosen": "pexels:33267414",
-      "ungVien": [
-        "pexels:33267414",
-        "pexels:6426067",
-        "pexels:34022690",
-        "pexels:39048219",
-        "pexels:30726385",
-        "pexels:33771526",
-        "pexels:16462208",
-        "pexels:19504817",
-        "pixabay:6950344",
-        "pixabay:4983759",
-        "pixabay:6958508",
-        "pixabay:8022334"
-      ],
-      "moTa": "A vibrant outdoor display of pink, blue, and yellow VinFast scooters. Eye-catching and modern.",
-      "credit": "Ảnh: Sóc Năng Động · Pexels",
-      "artist": "Sóc Năng Động",
-      "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/colorful-vinfast-scooters-display-outdoors-33267414/"
+      "spec": "url:https://static-cms-prod.vinfastauto.com/statics/e-scooter/evo-grand-ii/hinh-anh-vinfast-evo-grand-ii-slider-banner-mobile.webp",
+      "nguon": "url",
+      "moTa": "",
+      "credit": "Ảnh: VinFast",
+      "artist": "VinFast",
+      "license": "Ảnh báo chí của hãng",
+      "source": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-evo-grand-ii"
     },
     {
       "file": "2.jpg",
@@ -79,13 +62,13 @@
         800,
         1200
       ],
-      "spec": "ai:close-up of hands pressing an air hose onto the tire valve of a parked scooter wheel, small roadside repair spot in Vietnam, cool grey winter morning, no signboards, no text anywhere:1",
-      "nguon": "ai",
-      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): close-up of hands pressing an air hose onto the tire valve of a parked scooter wheel, small roadside repair spot in Vietnam, cool grey winter morning, no signboards, no text anywhere",
-      "credit": "Ảnh minh họa tạo bằng AI",
-      "artist": "AI",
-      "license": "Ảnh tạo bằng AI",
-      "source": ""
+      "spec": "url:https://static-cms-prod.vinfastauto.com/statics/e-scooter/feliz-2027/feliz-2027-front-view-mobile.webp",
+      "nguon": "url",
+      "moTa": "",
+      "credit": "Ảnh: VinFast",
+      "artist": "VinFast",
+      "license": "Ảnh báo chí của hãng",
+      "source": "https://vinfastauto.com/vn_vi/xe-may-dien-feliz-the-he-moi"
     }
   ]
 }
