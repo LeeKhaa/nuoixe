@@ -15,8 +15,8 @@ anh:
     alt: "Người ngồi trong ô tô cầm điện thoại tra hạn kiểm định"
   - pixabay: "4968181"
     alt: "CSGT nói chuyện với một người bên đường, cạnh ô tô"
-  - pexels: "31842974"
-    alt: "Ô tô và xe máy nối đuôi trên phố giờ cao điểm"
+  - pixabay: "599203"
+    alt: "Ô tô và xe máy chạy trên một đường lớn ở Hà Nội"
 summary: "Bỏ tem kiểm định ô tô nghe như bớt được một việc, nhưng miếng tem nhỏ ấy lâu nay lại là thứ duy nhất nhắc bạn ngày phải đi đăng kiểm. Mất nó, người dễ dính phạt nhất có khi chính là người giữ xe kỹ nhất. Xem cách tra hạn và bảng mức phạt theo từng trường hợp trước khi bạn cầm lái."
 faq:
   - q: "Xe đang còn tem thì từ 1/1/2027 có phải đi đăng kiểm lại không?"
@@ -127,7 +127,7 @@ Mốc 30 ngày là gợi ý của bài, để còn thời gian sửa nếu phanh
 
 **Xe đời 2017 đến 2021 chạy ở Hà Nội và TP.HCM nên lo phần khí thải trước.** Theo Quyết định 43/2025/QĐ-TTg, nhóm xe này phải đạt khí thải mức 4 từ 1/1/2027. Xe còn hạn được chạy tiếp tới kỳ kiểm định kế tiếp. VOV Giao thông ngày 23/12/2026 lưu ý xe mang biển tỉnh khác mà vào hai thành phố này cũng thuộc diện áp dụng.
 
-![Ô tô và xe máy nối đuôi trên phố giờ cao điểm](anh-4)
+![Ô tô và xe máy chạy trên một đường lớn ở Hà Nội](anh-4)
 
 Ngoài ra còn ba việc nên xong trước khi lái xe đi:
 
