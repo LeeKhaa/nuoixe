@@ -110,7 +110,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
   - Kiểm trùng: thay-nhot-xe-may-bao-nhieu-km chỉ nói riêng nhớt; bài mới là lịch cả xe, link sang bài nhớt, bugi, lốp, dây curoa.
   - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: mốc nào dồn nhiều món nhất, bảng quy km ra tháng theo quãng đường, số mốc phải giữ trong hạn bảo hành, đối chiếu hai trang Yamaha ghi khác nhau; (3) số có nguồn, phần tự tính ghi giả định; (4) chính sách bảo hành Honda áp dụng từ 15/8/2025; (4b) khác nhóm bài sáng và chiều; (4c) bảng km trong sách Honda Vision không đọc được từng ô, nên bảng việc ghi rõ theo HEAD Phát Tiến, sách chỉ dùng đối chiếu mốc km và mục tính theo năm; (5) không trùng; (6) link /chi-phi-nuoi-xe, /nuoi-xe-may, 2 trang xe, 4 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: mở seo-aeo, áp tiêu chí mục trả lời; các skill còn lại rà theo dang-bai.md, không chạy gói.
   - Ảnh (Pexels): 12741630 (xưởng Honda, thumbnail, đã dùng trong 3 bài khác nhưng chưa làm thumbnail), 37773387 (đồng hồ xe), 37802925 (xích và nhông sau), 41067372 (thợ bên lề đường, đã dùng 2 bài). Kho ảnh thợ sửa xe ở Việt Nam sắp cạn.
-  - Sửa kèm: trang trụ cột /nuoi-xe-may thêm 1 link về bài mới.
+  - Chưa thêm link từ trang trụ cột /nuoi-xe-may: link tới bài còn nháp làm kiểm SEO báo hỏng, để lượt sau thêm vào câu "bảo dưỡng đúng lịch".
 - **Việc dở**: sau 1/1/2027 xem có hướng dẫn kiểm tra trên đường và việc bóc tem cũ không để bổ sung bài sáng nay. Bài bảo dưỡng: chưa có bảng giá công chính hãng, bổ sung khi HEAD hoặc Yamaha công bố.
 
 ### 2026-12-28

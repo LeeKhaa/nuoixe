@@ -57,6 +57,6 @@ Chênh lệch giữa xe số và xe tay ga chỉ rõ khi đi xa. Bài [cách tí
 ## Giảm chi phí nuôi xe
 
 - Chọn xe ăn ít xăng nếu đi trên 30 km/ngày: so tổng chi phí 3 năm bằng [so sánh 2 xe](/so-sanh-xe).
-- Bơm lốp đúng áp suất ghi trên xe và [bảo dưỡng đúng mốc km](/blog/bao-duong-xe-may-bao-nhieu-km) trong sổ bảo hành: xe chạy nhẹ và bền hơn.
+- Bơm lốp đúng áp suất ghi trên xe và bảo dưỡng đúng lịch trong sổ bảo hành: xe chạy nhẹ và bền hơn.
 - Tính thử [xe điện hay xe xăng](/xe-dien-hay-xe-xang) nếu đi đều mỗi ngày và sạc được ở nhà.
 - Theo dõi [giá xăng hôm nay](/gia-xang) để biết kỳ điều chỉnh tới.
