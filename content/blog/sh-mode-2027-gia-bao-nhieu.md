@@ -90,7 +90,7 @@ Câu đó là: **"Giá này đã gồm giấy tờ chưa?"** Doanh nghiệp và 
 
 ## Nên chọn bản nào trong bốn bản?
 
-**Với đa số người mua, bản Cao cấp đáng tiền nhất, vì đó là bản rẻ nhất có ABS.** Theo Honda Việt Nam, ABS trên SH Mode chống bó cứng bánh trước, giúp xe giữ cân bằng khi phanh gấp. Bản Tiêu chuẩn dùng CBS, tức hệ thống chia lực phanh cho cả hai bánh, không chống bó cứng.
+**Với đa số người mua, bản Cao cấp đáng tiền nhất, vì đó là bản rẻ nhất có ABS.** Theo Honda Việt Nam, ABS trên SH Mode chống bó cứng bánh trước, giúp xe giữ cân bằng khi phanh gấp. Bản Tiêu chuẩn dùng CBS, tức hệ thống chia lực phanh cho cả hai bánh, không chống bó cứng. Số đo trên đường ướt và trường hợp bản CBS là đủ có trong bài [phanh ABS hay CBS an toàn hơn](/blog/phanh-abs-hay-cbs-an-toan-hon).
 
 ![Bánh trước SH Mode 2027 với phanh đĩa ABS](anh-3)
 

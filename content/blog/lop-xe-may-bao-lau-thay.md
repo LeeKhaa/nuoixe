@@ -122,7 +122,7 @@ Trước khi thợ lắp, hỏi và nhìn đủ bốn điều:
 
 ![Hai thợ làm bánh xe máy trên bàn trong xưởng Honda](anh-4)
 
-Lắp xong, chạy chậm và tránh phanh gấp, ôm cua gắt trong những km đầu để quen độ bám của lốp mới.
+Lắp xong, chạy chậm và tránh phanh gấp, ôm cua gắt trong những km đầu để quen độ bám của lốp mới. Xe có chống bó cứng phanh cũng vậy, vì [phanh ABS](/blog/phanh-abs-hay-cbs-an-toan-hon) chỉ điều khiển lực phanh, còn bám đường là việc của lốp.
 
 ## Nên làm gì trước chuyến đi xa?
 

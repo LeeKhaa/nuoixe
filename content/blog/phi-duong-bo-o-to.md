@@ -76,7 +76,7 @@ Cái đáng lo là **quên luôn hạn đăng kiểm**. Với xe đã đi trên 
 
 Đó là mức khi lái xe của người khác. Chủ xe cá nhân tự lái xe mình thì chịu mức của chủ xe, nặng hơn: 4 đến 6 triệu đồng và 10 đến 12 triệu đồng.
 
-Việc này càng dễ xảy ra khi tem kiểm định trên kính cũng hết bắt buộc từ 1/1/2027. Trên xe sẽ không còn gì nhắc bạn. Cách tự tra là mở VNeID xem giấy kiểm định, hoặc vào cổng tra cứu của Cục Đăng kiểm, nhập biển số và 6 ký tự cuối của số khung. Tra xong, đặt lịch nhắc trong điện thoại trước hạn một tháng. Những thay đổi khác cùng đợt có trong bài [quy định giao thông mới từ 1/1/2027](/blog/quy-dinh-giao-thong-moi-tu-1-1-2027).
+Việc này càng dễ xảy ra khi [bỏ tem kiểm định ô tô](/blog/bo-tem-kiem-dinh-o-to) từ 1/1/2027. Trên xe sẽ không còn gì nhắc bạn. Cách tự tra là mở VNeID xem giấy kiểm định, hoặc vào cổng tra cứu của Cục Đăng kiểm, nhập biển số và 6 ký tự cuối của số khung. Tra xong, đặt lịch nhắc trong điện thoại trước hạn một tháng. Những thay đổi khác cùng đợt có trong bài [quy định giao thông mới từ 1/1/2027](/blog/quy-dinh-giao-thong-moi-tu-1-1-2027).
 
 ![Tài xế lái ô tô trên phố, nhìn từ ghế sau](anh-2)
 

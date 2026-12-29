@@ -107,7 +107,7 @@ Mức tăng thật còn tùy giá thế giới ở từng kỳ điều hành. Tr
 
 ## Tin nào về 1/1/2027 không phải của xe máy?
 
-- **Bỏ tem kiểm định trên kính lái**: Nghị định 89/2026/NĐ-CP, dành cho ô tô. Xe máy không có tem này.
+- **Bỏ tem kiểm định trên kính lái**: Nghị định 89/2026/NĐ-CP, dành cho ô tô. Xe máy không có tem này. Nhà có ô tô thì xem [cách tra hạn kiểm định khi không còn tem](/blog/bo-tem-kiem-dinh-o-to).
 - **Khí thải mức 4**: Quyết định 43/2025/QĐ-TTg, áp cho ô tô sản xuất từ 2017 đến hết 2021 ở Hà Nội và TP.HCM.
 - **Kiểm định khí thải xe máy**: có thật, nhưng bắt đầu từ **1/7/2027** ở Hà Nội và TP.HCM. Tra ngày áp dụng cho nơi bạn ở bằng [công cụ kiểm định khí thải](/kiem-dinh-khi-thai).
 - **Giảm mức phạt giao thông**: việc sửa Nghị định 168 còn đang soạn, xem bài [sửa đổi Nghị định 168](/blog/sua-doi-nghi-dinh-168) để biết lỗi nào được nhắc tới.
