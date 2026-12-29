@@ -1,0 +1,125 @@
+{
+  "hash": "0a44f8f348bd",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:electric scooter hanoi street winter:1:",
+      "nguon": "pexels",
+      "query": "electric scooter hanoi street winter",
+      "chon": 1,
+      "chosen": "pexels:39048219",
+      "ungVien": [
+        "pexels:39048219",
+        "pexels:19504817",
+        "pexels:10822385",
+        "pexels:36931044",
+        "pexels:38095529",
+        "pexels:40700990",
+        "pexels:30342241",
+        "pexels:18008781",
+        "pixabay:4983759",
+        "pixabay:6958508",
+        "pixabay:6753797",
+        "pixabay:7885965"
+      ],
+      "moTa": "Elderly woman on a scooter navigating a park in Hanoi, Vietnam, wearing a hat and mask.",
+      "credit": "Ảnh: Henry Nguyen · Pexels",
+      "artist": "Henry Nguyen",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/elderly-woman-riding-scooter-in-hanoi-park-39048219/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "url:https://static-cms-prod.vinfastauto.com/statics/e-scooter/evo-grand-ii/evo-grand-ii-highlight-05-led-display-mobile.webp",
+      "nguon": "url",
+      "moTa": "",
+      "credit": "Ảnh: VinFast",
+      "artist": "VinFast",
+      "license": "Ảnh báo chí của hãng",
+      "source": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-evo-grand-ii"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:vietnam motorbike rider winter jacket cold:1:",
+      "nguon": "pexels",
+      "query": "vietnam motorbike rider winter jacket cold",
+      "chon": 1,
+      "chosen": "pexels:37881461",
+      "ungVien": [
+        "pexels:37881461",
+        "pexels:26806998",
+        "pexels:33944799",
+        "pexels:31821308",
+        "pexels:20565619",
+        "pexels:30407636",
+        "pexels:27349682",
+        "pexels:35246236",
+        "pixabay:4878696",
+        "pixabay:8227939",
+        "pixabay:6950344",
+        "pixabay:498473"
+      ],
+      "moTa": "Commuters on motorbikes wearing masks wait in Hanoi, Vietnam traffic, capturing everyday street life.",
+      "credit": "Ảnh: Talha Kılıç · Pexels",
+      "artist": "Talha Kılıç",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/motorbike-commuters-in-hanoi-street-scene-37881461/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:vietnam motorbike tire repair pump roadside:1:",
+      "nguon": "pexels",
+      "query": "vietnam motorbike tire repair pump roadside",
+      "chon": 1,
+      "chosen": "pexels:12996982",
+      "ungVien": [
+        "pexels:12996982",
+        "pexels:36875807",
+        "pexels:18715304",
+        "pexels:19059918",
+        "pexels:41067372",
+        "pexels:36875808",
+        "pexels:20270814",
+        "pexels:12741630",
+        "pixabay:407186",
+        "pixabay:5843476",
+        "pixabay:7379683",
+        "pixabay:5833685"
+      ],
+      "moTa": "Close-up of a motorcycle tire being inflated using a portable air pump.",
+      "credit": "Ảnh: Srattha Nualsate · Pexels",
+      "artist": "Srattha Nualsate",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/close-up-of-bike-tire-and-pump-12996982/"
+    }
+  ]
+}
