@@ -16,6 +16,7 @@ anh:
   - pixabay: "4968181"
     alt: "CSGT nói chuyện với một người bên đường, cạnh ô tô"
   - pixabay: "599203"
+    cat: bottom
     alt: "Ô tô và xe máy chạy trên một đường lớn ở Hà Nội"
 summary: "Bỏ tem kiểm định ô tô nghe như bớt được một việc, nhưng miếng tem nhỏ ấy lâu nay lại là thứ duy nhất nhắc bạn ngày phải đi đăng kiểm. Mất nó, người dễ dính phạt nhất có khi chính là người giữ xe kỹ nhất. Xem cách tra hạn và bảng mức phạt theo từng trường hợp trước khi bạn cầm lái."
 faq:
