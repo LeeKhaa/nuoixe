@@ -1,0 +1,142 @@
+{
+  "hash": "fbbcacf5fea7",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:car windshield driving vietnam street:1:",
+      "nguon": "pexels",
+      "query": "car windshield driving vietnam street",
+      "chon": 1,
+      "chosen": "pexels:32418910",
+      "ungVien": [
+        "pexels:32418910",
+        "pexels:67088",
+        "pexels:38456268",
+        "pexels:8033643",
+        "pexels:34242746",
+        "pexels:2847906",
+        "pexels:19057544",
+        "pexels:9552584",
+        "pixabay:8342911",
+        "pixabay:5366584",
+        "pixabay:1048294",
+        "pixabay:916405"
+      ],
+      "moTa": "View of Bangkok traffic from inside a car, featuring buses, cars, and road signs.",
+      "credit": "Ảnh: lee starry · Pexels",
+      "artist": "lee starry",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/bangkok-city-traffic-scene-from-car-interior-32418910/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:driver using smartphone in car vietnam:1:",
+      "nguon": "pexels",
+      "query": "driver using smartphone in car vietnam",
+      "chon": 1,
+      "chosen": "pexels:5970300",
+      "ungVien": [
+        "pexels:5970300",
+        "pexels:5834970",
+        "pexels:7263902",
+        "pexels:12276543",
+        "pexels:5025637",
+        "pexels:4391231",
+        "pexels:12592624",
+        "pexels:4005059",
+        "pixabay:1048294",
+        "pixabay:1875813",
+        "pixabay:2507499",
+        "pixabay:763731"
+      ],
+      "moTa": "Young man with glasses using smartphone inside a parked car.",
+      "credit": "Ảnh: Ramin Aghaei · Pexels",
+      "artist": "Ramin Aghaei",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/a-man-using-his-smartphone-in-a-car-5970300/"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:vietnam traffic police:1:",
+      "nguon": "pexels",
+      "query": "vietnam traffic police",
+      "chon": 1,
+      "chosen": "pexels:28994779",
+      "ungVien": [
+        "pexels:28994779",
+        "pexels:27349702",
+        "pexels:32081868",
+        "pexels:27403219",
+        "pexels:33670373",
+        "pexels:30726383",
+        "pexels:27349704",
+        "pexels:33670389",
+        "pixabay:4968181",
+        "pixabay:1497298",
+        "pixabay:599202",
+        "pixabay:6950344"
+      ],
+      "moTa": "Vietnamese traffic officer checks information on the street. Urban setting with graffiti.",
+      "credit": "Ảnh: Mehrajul Karim · Pexels",
+      "artist": "Mehrajul Karim",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/urban-vietnamese-traffic-officer-in-action-28994779/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:car mechanic garage vietnam:1:",
+      "nguon": "pexels",
+      "query": "car mechanic garage vietnam",
+      "chon": 1,
+      "chosen": "pexels:34337558",
+      "ungVien": [
+        "pexels:34337558",
+        "pexels:4489776",
+        "pexels:4489772",
+        "pexels:8986035",
+        "pexels:8986132",
+        "pexels:4116231",
+        "pexels:474",
+        "pexels:4480505",
+        "pixabay:362150",
+        "pixabay:1868726",
+        "pixabay:4462878",
+        "pixabay:407186"
+      ],
+      "moTa": "An empty, rustic car workshop featuring tools, machinery, and car lifts in an industrial setting.",
+      "credit": "Ảnh: Paco DP · Pexels",
+      "artist": "Paco DP",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/rustic-car-workshop-with-tools-and-machinery-34337558/"
+    }
+  ]
+}
