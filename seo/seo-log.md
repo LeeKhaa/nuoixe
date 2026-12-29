@@ -69,6 +69,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 | 2026-12-28 | phanh-abs-hay-cbs-an-toan-hon | phanh ABS hay CBS an toàn hơn |
 | 2026-12-28 | phi-duong-bo-o-to | phí đường bộ ô tô |
 | 2026-12-29 | bo-tem-kiem-dinh-o-to | bỏ tem kiểm định ô tô |
+| 2026-12-29 | bao-duong-xe-may-bao-nhieu-km | bảo dưỡng xe máy bao nhiêu km |
 
 ## Title/meta đã sửa (để đo lại sau ≥ 14 ngày)
 
@@ -104,7 +105,13 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
   - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: chủ xe tự lái chịu mức của chủ xe chứ không phải mức người lái, tem cũ sẽ hiện sai ngày sau lần kiểm định tới, chọn cách tra theo việc có đứng tên xe hay không, ứng dụng TTDK đã dừng; (3) số có nguồn; (4) đối chiếu Nghị định 89/2026 (Điều 13, 26) và Nghị định 168/2024 (Điều 32, 47) qua bản đăng lại, không mở được vbpl.vn; (4b) khác nhóm 2 bài còn lại, nhưng o-to đã có bài hôm qua; (4c) nói rõ chưa tìm thấy quy định bóc tem cũ, chưa có hướng dẫn cụ thể cách CSGT kiểm tra, mốc nhắc 30 ngày là gợi ý của bài; (5) không trùng; (6) link /muc-phat-o-to, /chi-phi-nuoi-o-to, 2 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: mở seo-aeo, áp tiêu chí mục trả lời; các skill còn lại rà theo dang-bai.md, không chạy gói.
   - Ảnh: Pexels 37098546 (ô tô đỗ góc phố Trần Hưng Đạo, thumbnail), Pixabay 4968181 (CSGT bên đường), Pixabay 599203 (đường lớn ở Hà Nội), 1 ảnh AI (tay cầm điện thoại trong ô tô, kho ảnh chỉ có người nước ngoài). Kho không có ảnh trạm đăng kiểm ở Việt Nam. Đã xem từng ảnh. Lưu ý: đẩy hai commit sát nhau làm lượt ảnh sau trượt ở bước "Commit ảnh".
   - Sửa kèm: phi-duong-bo-o-to thêm một câu nói rõ mức phạt đang ghi là của người lái, chủ xe tự lái chịu mức cao hơn.
-- **Việc dở**: sau 1/1/2027 xem có hướng dẫn kiểm tra trên đường và việc bóc tem cũ không để bổ sung bài sáng nay.
+- **Trưa (12:13)**: đăng bao-duong-xe-may-bao-nhieu-km (từ khóa "bảo dưỡng xe máy bao nhiêu km", phụ "bảo dưỡng xe máy khi nào", "bảo dưỡng xe máy giá bao nhiêu", "nên bảo dưỡng xe máy trong hãng hay ở ngoài"; https://camnangxeviet.com/blog/bao-duong-xe-may-bao-nhieu-km, PR #146), nhóm sua-chua-bao-duong, cụm Nuôi xe. 22 số mới `bd-*`, tra 29/12/2026 (HEAD Phát Tiến 11 và 12/2026, Honda Việt Nam trang bảo hành, 2 trang Yamaha Motor Việt Nam, Shop2banh 2/2025, Dat Bike 12/2026). GSC không đọc lại, dùng số của lượt sáng.
+  - Title, 3 phương án: "…? Đừng chỉ nhìn đồng hồ" (chọn: nguyên cụm tìm kiếm ở đầu, đúng ý riêng của bài là có món tính theo thời gian, không lộ đáp án); "…? Mốc nhiều người bỏ qua" (bỏ: chưa có nguồn nói nhiều người bỏ qua); "…? Xem trước khi ra tiệm".
+  - Kiểm trùng: thay-nhot-xe-may-bao-nhieu-km chỉ nói riêng nhớt; bài mới là lịch cả xe, link sang bài nhớt, bugi, lốp, dây curoa.
+  - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: mốc nào dồn nhiều món nhất, bảng quy km ra tháng theo quãng đường, số mốc phải giữ trong hạn bảo hành, đối chiếu hai trang Yamaha ghi khác nhau; (3) số có nguồn, phần tự tính ghi giả định; (4) chính sách bảo hành Honda áp dụng từ 15/8/2025; (4b) khác nhóm bài sáng và chiều; (4c) bảng km trong sách Honda Vision không đọc được từng ô, nên bảng việc ghi rõ theo HEAD Phát Tiến, sách chỉ dùng đối chiếu mốc km và mục tính theo năm; (5) không trùng; (6) link /chi-phi-nuoi-xe, /nuoi-xe-may, 2 trang xe, 4 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: mở seo-aeo, áp tiêu chí mục trả lời; các skill còn lại rà theo dang-bai.md, không chạy gói.
+  - Ảnh (Pexels): 12741630 (xưởng Honda, thumbnail, đã dùng trong 3 bài khác nhưng chưa làm thumbnail), 37773387 (đồng hồ xe), 37802925 (xích và nhông sau), 41067372 (thợ bên lề đường, đã dùng 2 bài). Kho ảnh thợ sửa xe ở Việt Nam sắp cạn.
+  - Sửa kèm: trang trụ cột /nuoi-xe-may thêm 1 link về bài mới.
+- **Việc dở**: sau 1/1/2027 xem có hướng dẫn kiểm tra trên đường và việc bóc tem cũ không để bổ sung bài sáng nay. Bài bảo dưỡng: chưa có bảng giá công chính hãng, bổ sung khi HEAD hoặc Yamaha công bố.
 
 ### 2026-12-28
 - **GSC** (gói trial không đọc được kỳ trước nên không so sánh): ngày đủ số mới nhất vẫn là 20/12 (515 hiển thị, 4 nhấp); 21–26/12 lần lượt 19, 3, 0, 2, 3, 0 hiển thị. Đã 6 ngày liền gần như bằng 0. Trang và robots.txt đọc từ ngoài vẫn bình thường, không có noindex; kết luận nguyên nhân để lượt /ra-soat-3-ngay hôm nay. Trang ≥ 50 hiển thị mà CTR thấp nhất là cach-tinh-tien-xang-di-lam (1.154 hiển thị, 5 nhấp, vị trí 7,0), đã đổi title 25/12, đo 15/01 nên không sửa thêm.

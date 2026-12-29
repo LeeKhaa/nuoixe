@@ -8,8 +8,8 @@ category: kien-thuc
 tool: /chi-phi-nuoi-xe
 cars: [vision, wave-alpha-110]
 anh:
-  - pexels: "12741656"
-    alt: "Kỹ thuật viên bảo dưỡng xe máy tay ga trên bàn nâng"
+  - pexels: "12741630"
+    alt: "Kỹ thuật viên bảo dưỡng xe máy trong xưởng Honda"
   - pexels: "37773387"
     alt: "Đồng hồ xe máy, nơi xem số km trước khi bảo dưỡng"
   - pexels: "37802925"
@@ -113,7 +113,7 @@ Yamaha thì phát 9 phiếu bảo dưỡng miễn phí cho các dòng xe phổ t
 
 ## Bảo dưỡng xe máy hết bao nhiêu tiền?
 
-Bài chưa tìm thấy hãng nào đăng một bảng giá chung. Đại lý Phát Tiến nói thẳng là tùy món phải thay và tình trạng xe. Hai mức tham khảo từ nơi bán xe và phụ tùng:
+Bài chưa tìm thấy hãng nào đăng một bảng giá chung. Đại lý Phát Tiến nói thẳng là tùy món phải thay và tình trạng xe. Dưới đây là mức tham khảo từ một hãng xe điện và một cửa hàng phụ tùng:
 
 | Nguồn | Mức giá |
 |---|---|
