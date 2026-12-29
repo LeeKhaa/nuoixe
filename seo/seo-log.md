@@ -70,6 +70,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 | 2026-12-28 | phi-duong-bo-o-to | phí đường bộ ô tô |
 | 2026-12-29 | bo-tem-kiem-dinh-o-to | bỏ tem kiểm định ô tô |
 | 2026-12-29 | bao-duong-xe-may-bao-nhieu-km | bảo dưỡng xe máy bao nhiêu km |
+| 2026-12-29 | xe-may-dien-tut-pin-nhanh-khi-troi-lanh | xe máy điện tụt pin nhanh khi trời lạnh |
 
 ## Title/meta đã sửa (để đo lại sau ≥ 14 ngày)
 
@@ -111,6 +112,11 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
   - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: mốc nào dồn nhiều món nhất, bảng quy km ra tháng theo quãng đường, số mốc phải giữ trong hạn bảo hành, đối chiếu hai trang Yamaha ghi khác nhau; (3) số có nguồn, phần tự tính ghi giả định; (4) chính sách bảo hành Honda áp dụng từ 15/8/2025; (4b) khác nhóm bài sáng và chiều; (4c) bảng km trong sách Honda Vision không đọc được từng ô, nên bảng việc ghi rõ theo HEAD Phát Tiến, sách chỉ dùng đối chiếu mốc km và mục tính theo năm; (5) không trùng; (6) link /chi-phi-nuoi-xe, /nuoi-xe-may, 2 trang xe, 4 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: mở seo-aeo, áp tiêu chí mục trả lời; các skill còn lại rà theo dang-bai.md, không chạy gói.
   - Ảnh (Pexels): 12741630 (xưởng Honda, thumbnail, đã dùng trong 3 bài khác nhưng chưa làm thumbnail), 37773387 (đồng hồ xe), 37802925 (xích và nhông sau), 41067372 (thợ bên lề đường, đã dùng 2 bài). Kho ảnh thợ sửa xe ở Việt Nam sắp cạn.
   - Chưa thêm link từ trang trụ cột /nuoi-xe-may: link tới bài còn nháp làm kiểm SEO báo hỏng, để lượt sau thêm vào câu "bảo dưỡng đúng lịch".
+- **Chiều (16:13)**: đăng xe-may-dien-tut-pin-nhanh-khi-troi-lanh (từ khóa "xe máy điện tụt pin nhanh khi trời lạnh", phụ "sạc xe máy điện khi trời lạnh", "pin xe máy điện mùa đông", "pin lạnh hay pin hỏng"; https://camnangxeviet.com/blog/xe-may-dien-tut-pin-nhanh-khi-troi-lanh, PR #147), nhóm xe-dien, cụm Nuôi xe. 14 ô mới `ret-*`, tra 29/12/2026 (sách hướng dẫn VinFast Evo, Kyo, Kinet; tạp chí Batteries 11/2025; VietNamNet 24/11/2026). GSC không đọc lại, dùng số của lượt sáng.
+  - Title, 3 phương án: "…? Đừng vội thay pin" (chọn: nguyên cụm ở đầu, chạm nỗi lo tốn tiền); "…? Xem màn hình xe trước đã" (bỏ: lộ mẹo chính); "…: pin hỏng hay do rét?" (bỏ: hook yếu hơn).
+  - Kiểm trùng: các bài thuê pin, Feliz 2027, ICON e chỉ nói giá và quãng đường công bố; bài mới link sang hai bài đầu và bài lốp.
+  - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: ngưỡng 10 độ C là nhiệt độ trong pin và xem được trên màn hình, bảng tự kiểm theo 10% pin, đối chiếu mức hụt phòng thí nghiệm với mức báo nêu, ghép hai lời khuyên chờ sạc trái chiều; (3) số có nguồn, phần tự tính và nhận định ghi rõ; (4) không có nội dung luật; (4b) khác nhóm hai bài sáng, trưa; (4c) nói rõ chưa có mức hụt chung và VinFast không ghi nhiệt độ sạc thấp nhất; (5) không trùng; (6) link /xe-dien-hay-xe-xang và 3 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: mở seo-aeo, áp tiêu chí mục trả lời; các skill còn lại rà theo dang-bai.md, không chạy gói.
+  - Ảnh: 2 ảnh trang sản phẩm VinFast Evo Grand II (thumbnail, màn hình), Pexels 37881461 (người đi xe ở Hà Nội), 18715304 (thợ xem bánh sau, đã dùng ở bài khác). Ảnh AI cảnh bơm lốp vẽ sai bánh xe nên bỏ.
 - **Việc dở**: sau 1/1/2027 xem có hướng dẫn kiểm tra trên đường và việc bóc tem cũ không để bổ sung bài sáng nay. Bài bảo dưỡng: chưa có bảng giá công chính hãng, bổ sung khi HEAD hoặc Yamaha công bố.
 
 ### 2026-12-28

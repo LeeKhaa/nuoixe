@@ -1,0 +1,74 @@
+{
+  "hash": "300a8cad45df",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "url:https://static-cms-prod.vinfastauto.com/statics/e-scooter/evo-grand-ii/hinh-anh-vinfast-evo-grand-ii-slider-banner-mobile.webp",
+      "nguon": "url",
+      "moTa": "",
+      "credit": "Ảnh: VinFast",
+      "artist": "VinFast",
+      "license": "Ảnh báo chí của hãng",
+      "source": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-evo-grand-ii"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "url:https://static-cms-prod.vinfastauto.com/statics/e-scooter/evo-grand-ii/evo-grand-ii-highlight-05-led-display-mobile.webp",
+      "nguon": "url",
+      "moTa": "",
+      "credit": "Ảnh: VinFast",
+      "artist": "VinFast",
+      "license": "Ảnh báo chí của hãng",
+      "source": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-evo-grand-ii"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:37881461",
+      "nguon": "pexels",
+      "moTa": "Commuters on motorbikes wearing masks wait in Hanoi, Vietnam traffic, capturing everyday street life.",
+      "credit": "Ảnh: Talha Kılıç · Pexels",
+      "artist": "Talha Kılıç",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/motorbike-commuters-in-hanoi-street-scene-37881461/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:18715304",
+      "nguon": "pexels",
+      "moTa": "A mechanic working outdoors repairing a motorbike rear wheel with tools scattered around.",
+      "credit": "Ảnh: Hiep Nguyen · Pexels",
+      "artist": "Hiep Nguyen",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/man-fixing-rear-wheel-of-motorbike-18715304/"
+    }
+  ]
+}
