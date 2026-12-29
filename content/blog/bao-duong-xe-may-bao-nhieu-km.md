@@ -1,8 +1,8 @@
 ---
 title: "Bảo dưỡng xe máy bao nhiêu km? Đừng chỉ nhìn đồng hồ"
 description: "Bảo dưỡng xe máy bao nhiêu km một lần khi mỗi hãng ghi một mốc? Mốc nào tốn tiền nhất, đi ít có được bỏ qua? Xem lịch theo km trước khi ra tiệm."
-date: 2026-12-29T12:30
-draft: true
+date: 2026-12-29T12:36
+reviewed: 2026-12-29
 keyword: "bảo dưỡng xe máy bao nhiêu km"
 category: kien-thuc
 tool: /chi-phi-nuoi-xe
