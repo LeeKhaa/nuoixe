@@ -1,0 +1,75 @@
+{
+  "hash": "b35c7ce4af10",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:37098546",
+      "nguon": "pexels",
+      "moTa": "A sleek white minivan parked on a city street corner with tree-lined surroundings.",
+      "credit": "Ảnh: Thang Nguyen · Pexels",
+      "artist": "Thang Nguyen",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/modern-white-minivan-parked-on-urban-street-corner-37098546/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "ai:close-up of the hands of a Vietnamese man holding a smartphone while sitting in the driver seat of a parked car, blurred plain phone screen, steering wheel behind, daylight, no text anywhere:1",
+      "nguon": "ai",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): close-up of the hands of a Vietnamese man holding a smartphone while sitting in the driver seat of a parked car, blurred plain phone screen, steering wheel behind, daylight, no text anywhere",
+      "credit": "Ảnh minh họa tạo bằng AI",
+      "artist": "AI",
+      "license": "Ảnh tạo bằng AI",
+      "source": ""
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pixabay:4968181",
+      "nguon": "pixabay",
+      "moTa": "vietnam, cop, corona, virus, mouth guard, gloves",
+      "credit": "Ảnh: Tho-Ge · Pixabay",
+      "artist": "Tho-Ge",
+      "license": "Giấy phép Pixabay",
+      "source": "https://pixabay.com/photos/vietnam-cop-corona-virus-4968181/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pixabay:599203",
+      "nguon": "pixabay",
+      "cat": "bottom",
+      "moTa": "hanoi, vietnam, city, busy, bikes, traffic, cars, road, asia, travel, vietnamese, asian, capital, brown bike",
+      "credit": "Ảnh: Leon_Ting · Pixabay",
+      "artist": "Leon_Ting",
+      "license": "Giấy phép Pixabay",
+      "source": "https://pixabay.com/photos/hanoi-vietnam-city-busy-bikes-599203/"
+    }
+  ]
+}

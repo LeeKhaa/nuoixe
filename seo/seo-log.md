@@ -68,6 +68,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 | 2026-12-28 | vinfast-feliz-2027-gia-bao-nhieu | VinFast Feliz 2027 giá bao nhiêu |
 | 2026-12-28 | phanh-abs-hay-cbs-an-toan-hon | phanh ABS hay CBS an toàn hơn |
 | 2026-12-28 | phi-duong-bo-o-to | phí đường bộ ô tô |
+| 2026-12-29 | bo-tem-kiem-dinh-o-to | bỏ tem kiểm định ô tô |
 
 ## Title/meta đã sửa (để đo lại sau ≥ 14 ngày)
 
@@ -93,6 +94,17 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 - **Việc dở**: …
 - **Việc cần quyết định**: …
 -->
+
+### 2026-12-29
+- **GSC** (gói trial không đọc được kỳ trước nên không so sánh): ngày đủ số mới nhất vẫn là 20/12 (515 hiển thị, 4 nhấp); 21–27/12 lần lượt 19, 3, 0, 2, 3, 0, 2 hiển thị. Bảy ngày liền gần bằng 0, chưa có dấu hiệu hồi lại. Nguyên nhân chưa chứng minh được, xem `seo/ra-soat-3-ngay.md`. Không trang nào đủ số để sửa title/meta.
+- **Kế hoạch** (Giao bot: không có việc chờ; nhịp đăng chờ chủ web chọn nên giữ 3 bài/ngày): (1) sáng, **thời sự**, o-to: "bỏ tem kiểm định ô tô" (ưu tiên #1, hiệu lực 1/1/2027) — nhu cầu 4 / thời sự 5 / thắng 4 / đa dạng 1 / không trùng 4 = 18/25. (2) trưa, sua-chua-bao-duong: "bảo dưỡng xe máy bao nhiêu km" (ưu tiên #3, goiY) — 5 / 1 / 4 / 3 / 4 = 17/25. (3) chiều, xe-dien: "xe máy điện tụt pin nhanh khi trời lạnh" (ưu tiên #4, VnExpress 27/12) — 3 / 5 / 4 / 3 / 5 = 20/25.
+- **Sáng (8:13)**: đăng bo-tem-kiem-dinh-o-to (từ khóa "bỏ tem kiểm định ô tô", phụ "tra hạn đăng kiểm ô tô", "tem cũ có phải bóc không", "quá hạn kiểm định phạt bao nhiêu"; https://camnangxeviet.com/blog/bo-tem-kiem-dinh-o-to, PR #144), nhóm o-to. 2 số mới `tkd-phat-*`, tra 29/12/2026 (Điều 32 Nghị định 168/2024, Dân trí 17/8/2026).
+  - Title, 3 phương án: "…từ 1/1/2027: chủ xe dễ quên điều này" (chọn: cụm tìm kiếm và mốc thời sự ở đầu, không lộ đáp án); "…: tra hạn ở đâu cho đúng?"; "…: đừng vội mừng".
+  - Kiểm trùng: quy-dinh-giao-thong-moi-tu-1-1-2027 chỉ nhắc một dòng, phi-duong-bo-o-to nhắc một đoạn; bài mới link sang cả hai.
+  - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: chủ xe tự lái chịu mức của chủ xe chứ không phải mức người lái, tem cũ sẽ hiện sai ngày sau lần kiểm định tới, chọn cách tra theo việc có đứng tên xe hay không, ứng dụng TTDK đã dừng; (3) số có nguồn; (4) đối chiếu Nghị định 89/2026 (Điều 13, 26) và Nghị định 168/2024 (Điều 32, 47) qua bản đăng lại, không mở được vbpl.vn; (4b) khác nhóm 2 bài còn lại, nhưng o-to đã có bài hôm qua; (4c) nói rõ chưa tìm thấy quy định bóc tem cũ, chưa có hướng dẫn cụ thể cách CSGT kiểm tra, mốc nhắc 30 ngày là gợi ý của bài; (5) không trùng; (6) link /muc-phat-o-to, /chi-phi-nuoi-o-to, 2 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: mở seo-aeo, áp tiêu chí mục trả lời; các skill còn lại rà theo dang-bai.md, không chạy gói.
+  - Ảnh: Pexels 37098546 (ô tô đỗ góc phố Trần Hưng Đạo, thumbnail), Pixabay 4968181 (CSGT bên đường), Pixabay 599203 (đường lớn ở Hà Nội), 1 ảnh AI (tay cầm điện thoại trong ô tô, kho ảnh chỉ có người nước ngoài). Kho không có ảnh trạm đăng kiểm ở Việt Nam. Đã xem từng ảnh. Lưu ý: đẩy hai commit sát nhau làm lượt ảnh sau trượt ở bước "Commit ảnh".
+  - Sửa kèm: phi-duong-bo-o-to thêm một câu nói rõ mức phạt đang ghi là của người lái, chủ xe tự lái chịu mức cao hơn.
+- **Việc dở**: sau 1/1/2027 xem có hướng dẫn kiểm tra trên đường và việc bóc tem cũ không để bổ sung bài sáng nay.
 
 ### 2026-12-28
 - **GSC** (gói trial không đọc được kỳ trước nên không so sánh): ngày đủ số mới nhất vẫn là 20/12 (515 hiển thị, 4 nhấp); 21–26/12 lần lượt 19, 3, 0, 2, 3, 0 hiển thị. Đã 6 ngày liền gần như bằng 0. Trang và robots.txt đọc từ ngoài vẫn bình thường, không có noindex; kết luận nguyên nhân để lượt /ra-soat-3-ngay hôm nay. Trang ≥ 50 hiển thị mà CTR thấp nhất là cach-tinh-tien-xang-di-lam (1.154 hiển thị, 5 nhấp, vị trí 7,0), đã đổi title 25/12, đo 15/01 nên không sửa thêm.
