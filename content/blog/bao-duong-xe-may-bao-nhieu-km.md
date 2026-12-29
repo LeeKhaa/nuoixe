@@ -8,18 +8,14 @@ category: kien-thuc
 tool: /chi-phi-nuoi-xe
 cars: [vision, wave-alpha-110]
 anh:
-  - tim: "motorcycle mechanic workshop vietnam"
-    nguon: pexels
-    alt: "Thợ bảo dưỡng xe máy trong tiệm sửa xe"
-  - tim: "scooter speedometer odometer"
-    nguon: pexels
-    alt: "Đồng hồ xe máy hiện số km đã đi"
-  - tim: "motorcycle chain rear wheel vietnam"
-    nguon: pexels
-    alt: "Xích tải và bánh sau của xe máy"
-  - tim: "motorbike repair street vietnam"
-    nguon: pexels
-    alt: "Thợ sửa xe máy bên đường"
+  - pexels: "12741656"
+    alt: "Kỹ thuật viên bảo dưỡng xe máy tay ga trên bàn nâng"
+  - pexels: "37773387"
+    alt: "Đồng hồ xe máy, nơi xem số km trước khi bảo dưỡng"
+  - pexels: "37802925"
+    alt: "Xích tải và nhông sau xe máy, cần bôi trơn thường xuyên"
+  - pexels: "41067372"
+    alt: "Thợ ngồi sửa xe máy bên lề đường"
 summary: "Ra tiệm hỏi bảo dưỡng xe máy bao nhiêu km một lần, bạn dễ nhận ba câu trả lời khác nhau, kèm một danh sách món cần làm dài dằng dặc. Có mốc chỉ cần thay nhớt, có mốc dồn nhiều món một lúc, và có món tới hạn dù xe gần như nằm nhà. Xem bảng việc cần làm ở từng mốc để biết lần tới nên gật đầu với món nào."
 faq:
   - q: "Xe máy mới mua bao lâu thì bảo dưỡng lần đầu?"
@@ -55,7 +51,7 @@ Bảng dưới là lịch của [Honda Vision](/xe/vision), theo đại lý Phá
 
 Sau {{sl.bd-moc-36}}, lịch lặp lại từ đầu chu kỳ. Lốp và má phanh không có mốc thay cố định: thợ xem độ mòn rồi mới quyết.
 
-![Đồng hồ xe máy hiện số km đã đi](anh-2)
+![Đồng hồ xe máy, nơi xem số km trước khi bảo dưỡng](anh-2)
 
 Mốc {{sl.bd-moc-24}} đáng để dành tiền trước, vì ba món tới hạn cùng lúc. Riêng dây đai, giá theo từng xe có trong bài [dây curoa xe tay ga bao lâu thay](/blog/day-curoa-xe-tay-ga-bao-lau-thay). Bugi thì cần đúng mã, xem cách tra ở bài [bugi xe máy bao nhiêu km thì nên thay](/blog/bugi-xe-may-bao-nhieu-km-thi-nen-thay).
 
@@ -84,7 +80,7 @@ Chiều ngược lại, sách Vision dặn bảo dưỡng dày hơn nếu hay ch
 
 [Honda Wave Alpha](/xe/wave-alpha-110) dùng chung khung mốc với Vision, nhưng không có dây đai và nhớt láp. Đổi lại, xe số có **xích tải**. Đại lý Phát Tiến ghi xích thường cần kiểm và bôi trơn mỗi {{sl.bd-xich}}, tức là dày hơn mọi mốc khác trong lịch. Việc này tự làm ở nhà được.
 
-![Xích tải và bánh sau của xe máy](anh-3)
+![Xích tải và nhông sau xe máy, cần bôi trơn thường xuyên](anh-3)
 
 Với Yamaha, ngay các trang của hãng cũng ghi khác nhau. Honda cũng có hai con số cho nhớt:
 
@@ -127,7 +123,7 @@ Bài chưa tìm thấy hãng nào đăng một bảng giá chung. Đại lý Ph�
 
 Khoảng giá rộng như vậy vì mỗi mốc cần thay số món khác nhau. Xe không gấp thì đi sớm hoặc chờ qua Tết: Shop2banh cho biết giá cận Tết có thể nhích lên do đông khách.
 
-![Thợ sửa xe máy bên đường](anh-4)
+![Thợ ngồi sửa xe máy bên lề đường](anh-4)
 
 Trước khi gật đầu với một "gói bảo dưỡng", hỏi thợ bốn câu:
 
