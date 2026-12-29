@@ -1,5 +1,5 @@
 {
-  "hash": "9d9faee176bc",
+  "hash": "300a8cad45df",
   "cover": "cover.jpg",
   "items": [
     {
@@ -62,13 +62,13 @@
         800,
         1200
       ],
-      "spec": "url:https://static-cms-prod.vinfastauto.com/statics/e-scooter/feliz-2027/feliz-2027-front-view-mobile.webp",
-      "nguon": "url",
-      "moTa": "",
-      "credit": "Ảnh: VinFast",
-      "artist": "VinFast",
-      "license": "Ảnh báo chí của hãng",
-      "source": "https://vinfastauto.com/vn_vi/xe-may-dien-feliz-the-he-moi"
+      "spec": "pexels:18715304",
+      "nguon": "pexels",
+      "moTa": "A mechanic working outdoors repairing a motorbike rear wheel with tools scattered around.",
+      "credit": "Ảnh: Hiep Nguyen · Pexels",
+      "artist": "Hiep Nguyen",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/man-fixing-rear-wheel-of-motorbike-18715304/"
     }
   ]
 }
