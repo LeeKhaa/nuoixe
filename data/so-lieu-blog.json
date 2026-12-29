@@ -6946,6 +6946,188 @@
           "quote": "Giá bảo dưỡng xe máy thường dao động từ 100.000 – 900.000 đồng đối với combo bảo dưỡng xe máy cơ bản."
         }
       ]
+    },
+    {
+      "key": "ret-pin-am",
+      "value": 35,
+      "unit": "độ C",
+      "note": "Đầu trên dải nhiệt độ pin làm việc tốt nhất (từ 10 độ C), sách hướng dẫn VinFast Evo",
+      "checked": "2026-12-29",
+      "sources": [
+        {
+          "url": "https://static-cms-prod.vinfastauto.com/statics/owner-manual/e-scooter/ESPCNE9BOL001-07-VINFAST_EVO_VN_ESPC_BOL_OWNER_MANUAL_VIE.pdf",
+          "quote": "Pin Lithium-ion sẽ hoạt động tốt nhất khi ở dải nhiệt độ 10°C đến 35°C."
+        }
+      ]
+    },
+    {
+      "key": "ret-pin-nong",
+      "value": 45,
+      "unit": "độ C",
+      "note": "Nhiệt độ pin từ mức này trở lên thì không nên sạc, sách hướng dẫn VinFast Evo",
+      "checked": "2026-12-29",
+      "sources": [
+        {
+          "url": "https://static-cms-prod.vinfastauto.com/statics/owner-manual/e-scooter/ESPCNE9BOL001-07-VINFAST_EVO_VN_ESPC_BOL_OWNER_MANUAL_VIE.pdf",
+          "quote": "Không nên sạc khi nhiệt độ pin ≥ 45°C"
+        }
+      ]
+    },
+    {
+      "key": "ret-pin-yeu",
+      "value": 20,
+      "unit": "%",
+      "note": "Mức pin dưới đó hiệu năng xe giảm, sách hướng dẫn VinFast Kyo, Evo",
+      "checked": "2026-12-29",
+      "sources": [
+        {
+          "url": "https://static-cms-prod.vinfastauto.com/hdsd/ESPCNF3BOL002_KYO_BOL_OWNER_MANUAL_VN.pdf",
+          "quote": "Khi nhiệt độ bên trong pin dưới 10°C, hoặc trên 45°C, hoặc dung lượng pin dưới 20%"
+        }
+      ]
+    },
+    {
+      "key": "ret-pin-giu",
+      "value": 80,
+      "unit": "%",
+      "note": "Đầu trên mức pin nên giữ hằng ngày và khi cất xe trên 14 ngày, sách hướng dẫn VinFast Evo",
+      "checked": "2026-12-29",
+      "sources": [
+        {
+          "url": "https://static-cms-prod.vinfastauto.com/statics/owner-manual/e-scooter/ESPCNE9BOL001-07-VINFAST_EVO_VN_ESPC_BOL_OWNER_MANUAL_VIE.pdf",
+          "quote": "Duy trì dung lượng ở mức từ 20% đến 80%"
+        }
+      ]
+    },
+    {
+      "key": "ret-pin-cat",
+      "value": 50,
+      "unit": "%",
+      "note": "Đầu dưới mức pin khi cất xe trên 14 ngày, sách hướng dẫn VinFast Evo",
+      "checked": "2026-12-29",
+      "sources": [
+        {
+          "url": "https://static-cms-prod.vinfastauto.com/statics/owner-manual/e-scooter/ESPCNE9BOL001-07-VINFAST_EVO_VN_ESPC_BOL_OWNER_MANUAL_VIE.pdf",
+          "quote": "sạc pin trên 50% đến 80%"
+        }
+      ]
+    },
+    {
+      "key": "ret-cat-ngay",
+      "value": 14,
+      "unit": "ngày",
+      "note": "Đỗ xe quá số ngày này thì chuẩn bị mức pin trước, sách hướng dẫn VinFast Kinet",
+      "checked": "2026-12-29",
+      "sources": [
+        {
+          "url": "https://static-cms-prod.vinfastauto.com/statics/owner-manual/e-scooter/ESPCNF4BOL001-03-VINFAST_KINET_VN_ESPC_BOL_OWNER_MANUAL_VIE.pdf",
+          "quote": "Khi có kế hoạch đỗ xe trên 14 ngày, người dùng cần phải sạc pin trên 50% đến 80%."
+        }
+      ]
+    },
+    {
+      "key": "ret-lab-2",
+      "value": 5,
+      "unit": "%",
+      "note": "Dung lượng pin LFP hụt ở khoảng 2 độ C so với nhiệt độ phòng, Đại học Bách khoa Torino, tạp chí Batteries 11/2025",
+      "checked": "2026-12-29",
+      "sources": [
+        {
+          "url": "https://mdpi-res.com/d_attachment/batteries/batteries-11-00439/article_deploy/batteries-11-00439-v2.pdf?version=1764309716",
+          "quote": "a reduction of approximately 5% in the useful capacity"
+        }
+      ]
+    },
+    {
+      "key": "ret-lab-9",
+      "value": 15,
+      "unit": "%",
+      "note": "Dung lượng pin LFP hụt ở khoảng âm 9 độ C so với nhiệt độ phòng, Đại học Bách khoa Torino, tạp chí Batteries 11/2025",
+      "checked": "2026-12-29",
+      "sources": [
+        {
+          "url": "https://mdpi-res.com/d_attachment/batteries/batteries-11-00439/article_deploy/batteries-11-00439-v2.pdf?version=1764309716",
+          "quote": "approximately 15% and 35%, respectively"
+        }
+      ]
+    },
+    {
+      "key": "ret-km-tu",
+      "value": 10,
+      "unit": "%",
+      "note": "Mức giảm quãng đường xe máy điện khi trời lạnh, thấp (VietNamNet 24/11/2026, không ghi mốc nhiệt độ)",
+      "checked": "2026-12-29",
+      "sources": [
+        {
+          "url": "https://vietnamnet.vn/nhung-luu-y-khi-sac-va-bao-quan-xe-may-dien-trong-mua-dong-2578159.html",
+          "quote": "phạm vi di chuyển của xe máy điện có thể giảm khoảng 10-40% trong điều kiện thời tiết lạnh"
+        }
+      ]
+    },
+    {
+      "key": "ret-km-den",
+      "value": 40,
+      "unit": "%",
+      "note": "Mức giảm quãng đường xe máy điện khi trời lạnh, cao (VietNamNet 24/11/2026, không ghi mốc nhiệt độ)",
+      "checked": "2026-12-29",
+      "sources": [
+        {
+          "url": "https://vietnamnet.vn/nhung-luu-y-khi-sac-va-bao-quan-xe-may-dien-trong-mua-dong-2578159.html",
+          "quote": "phạm vi di chuyển của xe máy điện có thể giảm khoảng 10-40% trong điều kiện thời tiết lạnh"
+        }
+      ]
+    },
+    {
+      "key": "ret-lop-truoc",
+      "value": 29,
+      "unit": "PSI",
+      "note": "Áp suất lốp trước VinFast Evo, sách hướng dẫn",
+      "checked": "2026-12-29",
+      "sources": [
+        {
+          "url": "https://static-cms-prod.vinfastauto.com/statics/owner-manual/e-scooter/ESPCNE9BOL001-07-VINFAST_EVO_VN_ESPC_BOL_OWNER_MANUAL_VIE.pdf",
+          "quote": "200 kPa (2.00 kgf/cm², 29 psi)"
+        }
+      ]
+    },
+    {
+      "key": "ret-lop-sau",
+      "value": 33,
+      "unit": "PSI",
+      "note": "Áp suất lốp sau VinFast Evo, sách hướng dẫn",
+      "checked": "2026-12-29",
+      "sources": [
+        {
+          "url": "https://static-cms-prod.vinfastauto.com/statics/owner-manual/e-scooter/ESPCNE9BOL001-07-VINFAST_EVO_VN_ESPC_BOL_OWNER_MANUAL_VIE.pdf",
+          "quote": "225 kPa (2.25 kgf/cm², 33 psi)"
+        }
+      ]
+    },
+    {
+      "key": "ret-ma-sac",
+      "value": 35,
+      "unit": "(khi sạc)",
+      "note": "Mã lỗi pin quá lạnh, sách hướng dẫn VinFast Kyo mục 7.1",
+      "checked": "2026-12-29",
+      "sources": [
+        {
+          "url": "https://static-cms-prod.vinfastauto.com/hdsd/ESPCNF3BOL002_KYO_BOL_OWNER_MANUAL_VN.pdf",
+          "quote": "35: BMS bảo vệ do nhiệt độ quá thấp khi nạp"
+        }
+      ]
+    },
+    {
+      "key": "ret-ma-chay",
+      "value": 38,
+      "unit": "(khi chạy)",
+      "note": "Mã lỗi pin quá lạnh, sách hướng dẫn VinFast Kyo mục 7.1",
+      "checked": "2026-12-29",
+      "sources": [
+        {
+          "url": "https://static-cms-prod.vinfastauto.com/hdsd/ESPCNF3BOL002_KYO_BOL_OWNER_MANUAL_VN.pdf",
+          "quote": "38: BMS bảo vệ do nhiệt độ quá thấp khi xả"
+        }
+      ]
     }
   ]
 }
