@@ -1,0 +1,126 @@
+{
+  "hash": "39d6696fece9",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:motorcycle mechanic workshop vietnam:1:pexels",
+      "nguon": "pexels",
+      "query": "motorcycle mechanic workshop vietnam",
+      "chon": 1,
+      "chosen": "pexels:41067372",
+      "ungVien": [
+        "pexels:41067372",
+        "pexels:37145330",
+        "pexels:12741656",
+        "pexels:18652019",
+        "pexels:3817913",
+        "pexels:5252118",
+        "pexels:12741630",
+        "pexels:19426932"
+      ],
+      "moTa": "Candid street scene of a mechanic working on a motorcycle in Vietnam city street.",
+      "credit": "Ảnh: ORKUN SATICI · Pexels",
+      "artist": "ORKUN SATICI",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/motorcycle-repairs-on-vietnamese-street-41067372/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:scooter speedometer odometer:1:pexels",
+      "nguon": "pexels",
+      "query": "scooter speedometer odometer",
+      "chon": 1,
+      "chosen": "pexels:9384423",
+      "ungVien": [
+        "pexels:9384423",
+        "pexels:30369510",
+        "pexels:37773433",
+        "pexels:12996956",
+        "pexels:20341307",
+        "pexels:37773430",
+        "pexels:37773387",
+        "pexels:15893692"
+      ],
+      "moTa": "Detailed view of a speedometer and fuel gauge indicating measurement and fuel level.",
+      "credit": "Ảnh: Jayashankar Majhi · Pexels",
+      "artist": "Jayashankar Majhi",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/close-up-shot-of-a-analog-speedometer-9384423/"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:motorcycle chain rear wheel vietnam:1:pexels",
+      "nguon": "pexels",
+      "query": "motorcycle chain rear wheel vietnam",
+      "chon": 1,
+      "chosen": "pexels:37802925",
+      "ungVien": [
+        "pexels:37802925",
+        "pexels:10294569",
+        "pexels:38988840",
+        "pexels:9607388",
+        "pexels:32683778",
+        "pexels:5450165",
+        "pexels:7085151",
+        "pexels:35602520"
+      ],
+      "moTa": "Detailed view of a motorcycle's rear wheel showcasing the gear and chain in focus, captured outdoors.",
+      "credit": "Ảnh: Nguyễn  Bin  Exciter · Pexels",
+      "artist": "Nguyễn  Bin  Exciter",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/close-up-of-motorcycle-rear-wheel-and-gear-mechanism-37802925/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:motorbike repair street vietnam:1:pexels",
+      "nguon": "pexels",
+      "query": "motorbike repair street vietnam",
+      "chon": 1,
+      "chosen": "pexels:41067372",
+      "ungVien": [
+        "pexels:41067372",
+        "pexels:37113632",
+        "pexels:18715304",
+        "pexels:39015948",
+        "pexels:41872547",
+        "pexels:34154733",
+        "pexels:30372203",
+        "pexels:34154740"
+      ],
+      "moTa": "Candid street scene of a mechanic working on a motorcycle in Vietnam city street.",
+      "credit": "Ảnh: ORKUN SATICI · Pexels",
+      "artist": "ORKUN SATICI",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/motorcycle-repairs-on-vietnamese-street-41067372/"
+    }
+  ]
+}
