@@ -8,15 +8,15 @@ category: o-to
 tool: /chi-phi-nuoi-o-to
 cars: []
 anh:
-  - tim: "white car parked street vietnam"
-    alt: "Ô tô đỗ bên đường nhìn từ phía kính lái"
+  - pexels: "37098546"
+    alt: "Ô tô đỗ ở góc phố Trần Hưng Đạo, thấy rõ kính lái"
   - ai: "close-up of the hands of a Vietnamese man holding a smartphone while sitting in the driver seat of a parked car, blurred plain phone screen, steering wheel behind, daylight, no text anywhere"
     seed: 1
-    alt: "Chủ xe cầm điện thoại tra hạn kiểm định trong ô tô"
-  - pexels: "27349704"
-    alt: "CSGT đứng làm nhiệm vụ cạnh dòng ô tô trên đường"
-  - tim: "cars traffic hanoi road"
-    alt: "Ô tô chạy trên đường Hà Nội"
+    alt: "Người ngồi trong ô tô cầm điện thoại tra hạn kiểm định"
+  - pixabay: "4968181"
+    alt: "CSGT nói chuyện với một người bên đường, cạnh ô tô"
+  - pexels: "31842974"
+    alt: "Ô tô và xe máy nối đuôi trên phố giờ cao điểm"
 summary: "Bỏ tem kiểm định ô tô nghe như bớt được một việc, nhưng miếng tem nhỏ ấy lâu nay lại là thứ duy nhất nhắc bạn ngày phải đi đăng kiểm. Mất nó, người dễ dính phạt nhất có khi chính là người giữ xe kỹ nhất. Xem cách tra hạn và bảng mức phạt theo từng trường hợp trước khi bạn cầm lái."
 faq:
   - q: "Xe đang còn tem thì từ 1/1/2027 có phải đi đăng kiểm lại không?"
@@ -63,7 +63,7 @@ Nếu trang báo không có kết quả, hãy soát chữ T, X, V trước tiên
 
 Mở Ví giấy tờ, chọn Đăng kiểm phương tiện rồi xác thực. Chưa thấy xe thì vào mục Thông báo xem có yêu cầu tích hợp nào đang chờ bạn xác nhận.
 
-![Chủ xe cầm điện thoại tra hạn kiểm định trong ô tô](anh-2)
+![Người ngồi trong ô tô cầm điện thoại tra hạn kiểm định](anh-2)
 
 ## Tem cũ trên kính có phải bóc không?
 
@@ -90,7 +90,7 @@ Vì sao chủ xe tự lái lại nặng hơn? Khoản 3 Điều 47 quy định k
 
 Trường hợp cho mượn thì khác. Người lái và chủ xe là hai người, mỗi người chịu một khoản riêng. Cho người nhà mượn chiếc xe quá hạn hơn một tháng, người lái mất từ 4 triệu đồng và chủ xe mất thêm từ 10 triệu đồng.
 
-![CSGT đứng làm nhiệm vụ cạnh dòng ô tô trên đường](anh-3)
+![CSGT nói chuyện với một người bên đường, cạnh ô tô](anh-3)
 
 Đặt cạnh tiền kiểm định thì càng rõ. VnExpress ngày 27/10/2026 cho biết giá kiểm định xe con tối đa {{sl.pdb-kiem-dinh}}, chưa kể lệ phí cấp giấy. Mức phạt thấp nhất khi tự lái xe quá hạn từ một tháng gấp hơn 30 lần số đó. Quá hạn một ngày cũng đã là quá hạn, bảng phạt không có mấy ngày châm chước.
 
@@ -127,7 +127,7 @@ Mốc 30 ngày là gợi ý của bài, để còn thời gian sửa nếu phanh
 
 **Xe đời 2017 đến 2021 chạy ở Hà Nội và TP.HCM nên lo phần khí thải trước.** Theo Quyết định 43/2025/QĐ-TTg, nhóm xe này phải đạt khí thải mức 4 từ 1/1/2027. Xe còn hạn được chạy tiếp tới kỳ kiểm định kế tiếp. VOV Giao thông ngày 23/12/2026 lưu ý xe mang biển tỉnh khác mà vào hai thành phố này cũng thuộc diện áp dụng.
 
-![Ô tô chạy trên đường Hà Nội](anh-4)
+![Ô tô và xe máy nối đuôi trên phố giờ cao điểm](anh-4)
 
 Ngoài ra còn ba việc nên xong trước khi lái xe đi:
 
