@@ -6626,6 +6626,40 @@
           "quote": "bằng 85% mức phí của 01 tháng"
         }
       ]
+    },
+    {
+      "key": "tkd-phat-tc-tu",
+      "value": 20,
+      "unit": "triệu đồng",
+      "note": "Mức phạt thấp nhất với tổ chức là chủ ô tô hết hạn kiểm định từ 1 tháng trở lên (điểm a khoản 11 Điều 32 NĐ 168/2024)",
+      "checked": "2026-12-29",
+      "sources": [
+        {
+          "url": "https://hethongphapluat.com/nghi-dinh-168-2024-nd-cp-quy-dinh-xu-phat-vi-pham-hanh-chinh-ve-trat-tu-an-toan-giao-thong-trong-linh-vuc-giao-thong-duong-bo-tru-diem-phuc-hoi-diem-giay-phep-lai-xe/dieu-32",
+          "quote": "từ 20.000.000 đồng đến 24.000.000 đồng đối với tổ chức"
+        },
+        {
+          "url": "https://dantri.com.vn/ban-doc/muc-phat-khi-o-to-da-qua-han-dang-kiem-tham-gia-giao-thong-20260817082035498.htm",
+          "quote": "từ 20-24 triệu đồng đối với tổ chức"
+        }
+      ]
+    },
+    {
+      "key": "tkd-phat-tc-den",
+      "value": 24,
+      "unit": "triệu đồng",
+      "note": "Mức phạt cao nhất với tổ chức là chủ ô tô hết hạn kiểm định từ 1 tháng trở lên (điểm a khoản 11 Điều 32 NĐ 168/2024)",
+      "checked": "2026-12-29",
+      "sources": [
+        {
+          "url": "https://hethongphapluat.com/nghi-dinh-168-2024-nd-cp-quy-dinh-xu-phat-vi-pham-hanh-chinh-ve-trat-tu-an-toan-giao-thong-trong-linh-vuc-giao-thong-duong-bo-tru-diem-phuc-hoi-diem-giay-phep-lai-xe/dieu-32",
+          "quote": "từ 20.000.000 đồng đến 24.000.000 đồng đối với tổ chức"
+        },
+        {
+          "url": "https://dantri.com.vn/ban-doc/muc-phat-khi-o-to-da-qua-han-dang-kiem-tham-gia-giao-thong-20260817082035498.htm",
+          "quote": "từ 20-24 triệu đồng đối với tổ chức"
+        }
+      ]
     }
   ]
 }
