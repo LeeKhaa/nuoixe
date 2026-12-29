@@ -8,17 +8,20 @@ category: kien-thuc
 tool: /xe-dien-hay-xe-xang
 cars: [vision]
 anh:
-  - tim: "vinfast electric scooter vietnam street rider"
-    alt: "Xe máy điện trên phố ngày trời lạnh"
+  - url: "https://static-cms-prod.vinfastauto.com/statics/e-scooter/evo-grand-ii/hinh-anh-vinfast-evo-grand-ii-slider-banner-mobile.webp"
+    ghi_cong: "VinFast"
+    trang: "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-evo-grand-ii"
+    alt: "Xe máy điện VinFast Evo Grand II"
   - url: "https://static-cms-prod.vinfastauto.com/statics/e-scooter/evo-grand-ii/evo-grand-ii-highlight-05-led-display-mobile.webp"
     ghi_cong: "VinFast"
     trang: "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-evo-grand-ii"
     alt: "Màn hình trên xe máy điện VinFast Evo Grand II"
   - pexels: "37881461"
     alt: "Người đi xe máy ở Hà Nội mặc áo khoác, đeo khẩu trang"
-  - ai: "close-up of hands pressing an air hose onto the tire valve of a parked scooter wheel, small roadside repair spot in Vietnam, cool grey winter morning, no signboards, no text anywhere"
-    seed: 1
-    alt: "Bơm lốp xe tay ga bên đường buổi sáng"
+  - url: "https://static-cms-prod.vinfastauto.com/statics/e-scooter/feliz-2027/feliz-2027-front-view-mobile.webp"
+    ghi_cong: "VinFast"
+    trang: "https://vinfastauto.com/vn_vi/xe-may-dien-feliz-the-he-moi"
+    alt: "Bánh trước xe máy điện VinFast nhìn từ phía trước"
 summary: "Sáng rét, vẫn quãng đường cũ mà vạch pin vơi nhanh thấy rõ. Xe máy điện tụt pin nhanh khi trời lạnh khiến nhiều người lo pin đã hỏng, trong khi câu trả lời có thể nằm ngay trên màn hình xe. Xem cách tự kiểm tra bằng vài chuyến đi quen thuộc trước khi mang xe ra hãng."
 faq:
   - q: "Trời lạnh có nên sạc xe máy điện qua đêm không?"
@@ -115,7 +118,7 @@ Người mới mua xe càng nên để ý, vì quãng đường quảng cáo th�
 
 **Trời lạnh làm lốp tự non đi dù không thủng.** Theo AAA, hiệp hội ô tô của Mỹ, áp suất giảm khoảng 1 PSI mỗi khi nhiệt độ hạ 10 độ F, tức chưa tới 6 độ C. Từ một ngày 25 độ C xuống sáng 10 độ C, lốp mất gần 3 PSI. Lốp non lăn nặng hơn, xe tốn điện hơn.
 
-![Bơm lốp xe tay ga bên đường buổi sáng](anh-4)
+![Bánh trước xe máy điện VinFast nhìn từ phía trước](anh-4)
 
 Với VinFast Evo, sách hướng dẫn ghi {{sl.ret-lop-truoc}} cho bánh trước và {{sl.ret-lop-sau}} cho bánh sau, đo khi lốp nguội. Mất gần 3 PSI trên lốp trước nghĩa là hụt khoảng một phần mười. Xe khác thì xem tem trên xe. Bài [lốp xe máy bao lâu thay](/blog/lop-xe-may-bao-lau-thay) nói kỹ hơn về độ mòn và áp suất.
 
