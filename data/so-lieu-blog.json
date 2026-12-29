@@ -6660,6 +6660,292 @@
           "quote": "từ 20-24 triệu đồng đối với tổ chức"
         }
       ]
+    },
+    {
+      "key": "bd-moc-18",
+      "value": 18000,
+      "unit": "km",
+      "note": "Mốc bảo dưỡng Honda Vision, xe Honda từ 350cc trở xuống (HEAD Phát Tiến dẫn sách Honda, 11/2026)",
+      "checked": "2026-12-29",
+      "sources": [
+        {
+          "url": "https://phattien.com/bao-duong-xe-vision.html/",
+          "quote": "Các mốc tiếp theo là 6.000, 12.000, 18.000, 24.000, 30.000 và 36.000 km."
+        }
+      ]
+    },
+    {
+      "key": "bd-moc-24",
+      "value": 24000,
+      "unit": "km",
+      "note": "Mốc bảo dưỡng Honda Vision thay nhớt, bugi, đai truyền động (HEAD Phát Tiến)",
+      "checked": "2026-12-29",
+      "sources": [
+        {
+          "url": "https://phattien.com/bao-duong-xe-vision.html/",
+          "quote": "Các mốc tiếp theo là 6.000, 12.000, 18.000, 24.000, 30.000 và 36.000 km."
+        }
+      ]
+    },
+    {
+      "key": "bd-moc-30",
+      "value": 30000,
+      "unit": "km",
+      "note": "Mốc bảo dưỡng Honda Vision (HEAD Phát Tiến)",
+      "checked": "2026-12-29",
+      "sources": [
+        {
+          "url": "https://phattien.com/bao-duong-xe-vision.html/",
+          "quote": "Các mốc tiếp theo là 6.000, 12.000, 18.000, 24.000, 30.000 và 36.000 km."
+        }
+      ]
+    },
+    {
+      "key": "bd-moc-36",
+      "value": 36000,
+      "unit": "km",
+      "note": "Mốc cuối bảng lịch Honda, sau đó lặp lại chu kỳ (HEAD Phát Tiến)",
+      "checked": "2026-12-29",
+      "sources": [
+        {
+          "url": "https://phattien.com/lich-bao-duong-xe-may-honda-theo-km.html/",
+          "quote": "sau 36.000 km tiếp tục lặp lại chu kỳ"
+        }
+      ]
+    },
+    {
+      "key": "bd-xich",
+      "value": 500,
+      "unit": "km",
+      "note": "Chu kỳ kiểm và bôi trơn xích thường xe số Honda (HEAD Phát Tiến)",
+      "checked": "2026-12-29",
+      "sources": [
+        {
+          "url": "https://phattien.com/lich-bao-duong-xe-may-honda-theo-km.html/",
+          "quote": "kiểm và bôi trơn mỗi 500 km với xích thường"
+        }
+      ]
+    },
+    {
+      "key": "bd-pro-tu",
+      "value": 2000,
+      "unit": "km",
+      "note": "Chu kỳ thay nhớt theo tài liệu dầu nhờn Pro Honda, thấp (HEAD Phát Tiến dẫn)",
+      "checked": "2026-12-29",
+      "sources": [
+        {
+          "url": "https://phattien.com/lich-bao-duong-xe-may-honda-theo-km.html/",
+          "quote": "thay mỗi 2.000–2.500 km"
+        }
+      ]
+    },
+    {
+      "key": "bd-pro-den",
+      "value": 2500,
+      "unit": "km",
+      "note": "Chu kỳ thay nhớt theo tài liệu dầu nhờn Pro Honda, cao (HEAD Phát Tiến dẫn)",
+      "checked": "2026-12-29",
+      "sources": [
+        {
+          "url": "https://phattien.com/lich-bao-duong-xe-may-honda-theo-km.html/",
+          "quote": "thay mỗi 2.000–2.500 km"
+        }
+      ]
+    },
+    {
+      "key": "bd-yam-nhot",
+      "value": 1000,
+      "unit": "km",
+      "note": "Chu kỳ thay nhớt trong trang dịch vụ xe tay ga Yamaha Motor Việt Nam",
+      "checked": "2026-12-29",
+      "sources": [
+        {
+          "url": "https://yamaha-motor.com.vn/dich-vu/cach-bao-duong-xe-may-xe-tay-ga-yamaha/",
+          "quote": "thay nhớt định kỳ, cụ thể là mỗi 1.000 km/lần"
+        }
+      ]
+    },
+    {
+      "key": "bd-yam-nhot-tu",
+      "value": 2000,
+      "unit": "km",
+      "note": "Chu kỳ thay nhớt trong bài tin Yamaha Motor Việt Nam 01/06/2025, thấp",
+      "checked": "2026-12-29",
+      "sources": [
+        {
+          "url": "https://yamaha-motor.com.vn/tin-tuc/bao-duong-xe-may-dinh-ky-va-nhung-luu-y-quan-trong/",
+          "quote": "phải thay nhớt cho xe sau mỗi 2.000 – 3.000 km sử dụng"
+        }
+      ]
+    },
+    {
+      "key": "bd-yam-nhot-den",
+      "value": 3000,
+      "unit": "km",
+      "note": "Chu kỳ thay nhớt trong bài tin Yamaha Motor Việt Nam 01/06/2025, cao",
+      "checked": "2026-12-29",
+      "sources": [
+        {
+          "url": "https://yamaha-motor.com.vn/tin-tuc/bao-duong-xe-may-dinh-ky-va-nhung-luu-y-quan-trong/",
+          "quote": "phải thay nhớt cho xe sau mỗi 2.000 – 3.000 km sử dụng"
+        }
+      ]
+    },
+    {
+      "key": "bd-yam-loc-gio",
+      "value": 10000,
+      "unit": "km",
+      "note": "Chu kỳ kiểm tra lọc gió, Yamaha Motor Việt Nam 01/06/2025",
+      "checked": "2026-12-29",
+      "sources": [
+        {
+          "url": "https://yamaha-motor.com.vn/tin-tuc/bao-duong-xe-may-dinh-ky-va-nhung-luu-y-quan-trong/",
+          "quote": "kiểm tra lọc gió theo định kỳ 10.000 km"
+        }
+      ]
+    },
+    {
+      "key": "bd-yam-phanh-tu",
+      "value": 15000,
+      "unit": "km",
+      "note": "Mốc thay má phanh, dầu phanh, Yamaha Motor Việt Nam 01/06/2025, thấp",
+      "checked": "2026-12-29",
+      "sources": [
+        {
+          "url": "https://yamaha-motor.com.vn/tin-tuc/bao-duong-xe-may-dinh-ky-va-nhung-luu-y-quan-trong/",
+          "quote": "thay mới má phanh lẫn dầu phanh sau mỗi 15.000 – 20.000 km sử dụng"
+        }
+      ]
+    },
+    {
+      "key": "bd-yam-phanh-den",
+      "value": 20000,
+      "unit": "km",
+      "note": "Mốc thay má phanh, dầu phanh, Yamaha Motor Việt Nam 01/06/2025, cao",
+      "checked": "2026-12-29",
+      "sources": [
+        {
+          "url": "https://yamaha-motor.com.vn/tin-tuc/bao-duong-xe-may-dinh-ky-va-nhung-luu-y-quan-trong/",
+          "quote": "thay mới má phanh lẫn dầu phanh sau mỗi 15.000 – 20.000 km sử dụng"
+        }
+      ]
+    },
+    {
+      "key": "bd-yam-lap-tu",
+      "value": 6000,
+      "unit": "km",
+      "note": "Chu kỳ thay dầu láp xe tay ga Yamaha, thấp",
+      "checked": "2026-12-29",
+      "sources": [
+        {
+          "url": "https://yamaha-motor.com.vn/dich-vu/cach-bao-duong-xe-may-xe-tay-ga-yamaha/",
+          "quote": "thay dầu láp mỗi 6.000 – 8.000km"
+        }
+      ]
+    },
+    {
+      "key": "bd-yam-lap-den",
+      "value": 8000,
+      "unit": "km",
+      "note": "Chu kỳ thay dầu láp xe tay ga Yamaha, cao",
+      "checked": "2026-12-29",
+      "sources": [
+        {
+          "url": "https://yamaha-motor.com.vn/dich-vu/cach-bao-duong-xe-may-xe-tay-ga-yamaha/",
+          "quote": "thay dầu láp mỗi 6.000 – 8.000km"
+        }
+      ]
+    },
+    {
+      "key": "bd-bao-hanh-km",
+      "value": 30000,
+      "unit": "km",
+      "note": "Giới hạn km bảo hành xe máy Honda từ 350cc trở xuống (áp dụng từ 15/8/2025)",
+      "checked": "2026-12-29",
+      "sources": [
+        {
+          "url": "https://www.honda.com.vn/xe-may/dich-vu-sau-ban-hang/chinh-sach-bao-hanh-xe",
+          "quote": "36 tháng hoặc 30.000km (tùy điều kiện nào đến trước)"
+        }
+      ]
+    },
+    {
+      "key": "bd-tien-tet-tu",
+      "value": 400000,
+      "unit": "đ",
+      "note": "Chi phí bảo dưỡng trung bình trước Tết, thấp (Shop2banh 11/02/2025)",
+      "checked": "2026-12-29",
+      "sources": [
+        {
+          "url": "https://shop2banh.vn/tu-van/chi-phi-bao-duong-xe-may-truoc-va-sau-tet-co-gi-khac-nhau-6420.html",
+          "quote": "400.000 – 1.000.000 VNĐ"
+        }
+      ]
+    },
+    {
+      "key": "bd-tien-tet-den",
+      "value": 1000000,
+      "unit": "đ",
+      "note": "Chi phí bảo dưỡng trung bình trước Tết, cao (Shop2banh 11/02/2025)",
+      "checked": "2026-12-29",
+      "sources": [
+        {
+          "url": "https://shop2banh.vn/tu-van/chi-phi-bao-duong-xe-may-truoc-va-sau-tet-co-gi-khac-nhau-6420.html",
+          "quote": "400.000 – 1.000.000 VNĐ"
+        }
+      ]
+    },
+    {
+      "key": "bd-tien-sau-tu",
+      "value": 300000,
+      "unit": "đ",
+      "note": "Chi phí bảo dưỡng trung bình sau Tết, thấp (Shop2banh 11/02/2025)",
+      "checked": "2026-12-29",
+      "sources": [
+        {
+          "url": "https://shop2banh.vn/tu-van/chi-phi-bao-duong-xe-may-truoc-va-sau-tet-co-gi-khac-nhau-6420.html",
+          "quote": "300.000 – 800.000 VNĐ"
+        }
+      ]
+    },
+    {
+      "key": "bd-tien-sau-den",
+      "value": 800000,
+      "unit": "đ",
+      "note": "Chi phí bảo dưỡng trung bình sau Tết, cao (Shop2banh 11/02/2025)",
+      "checked": "2026-12-29",
+      "sources": [
+        {
+          "url": "https://shop2banh.vn/tu-van/chi-phi-bao-duong-xe-may-truoc-va-sau-tet-co-gi-khac-nhau-6420.html",
+          "quote": "300.000 – 800.000 VNĐ"
+        }
+      ]
+    },
+    {
+      "key": "bd-tien-goi-tu",
+      "value": 100000,
+      "unit": "đ",
+      "note": "Giá gói bảo dưỡng xe máy cơ bản, thấp (Dat Bike 02/12/2026)",
+      "checked": "2026-12-29",
+      "sources": [
+        {
+          "url": "https://dat.bike/bao-duong-xe-may-gom-nhung-gi-hang-muc-lich-trinh-va-chi-phi/",
+          "quote": "Giá bảo dưỡng xe máy thường dao động từ 100.000 – 900.000 đồng đối với combo bảo dưỡng xe máy cơ bản."
+        }
+      ]
+    },
+    {
+      "key": "bd-tien-goi-den",
+      "value": 900000,
+      "unit": "đ",
+      "note": "Giá gói bảo dưỡng xe máy cơ bản, cao (Dat Bike 02/12/2026)",
+      "checked": "2026-12-29",
+      "sources": [
+        {
+          "url": "https://dat.bike/bao-duong-xe-may-gom-nhung-gi-hang-muc-lich-trinh-va-chi-phi/",
+          "quote": "Giá bảo dưỡng xe máy thường dao động từ 100.000 – 900.000 đồng đối với combo bảo dưỡng xe máy cơ bản."
+        }
+      ]
     }
   ]
 }
