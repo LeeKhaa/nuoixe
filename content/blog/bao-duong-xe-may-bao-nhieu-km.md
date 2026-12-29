@@ -128,7 +128,7 @@ Khoảng giá rộng như vậy vì mỗi mốc cần thay số món khác nhau.
 Trước khi gật đầu với một "gói bảo dưỡng", hỏi thợ bốn câu:
 
 1. **Xe tôi đang ở mốc nào, món nào tới hạn?** Đưa luôn bảng ở trên ra đối chiếu.
-2. **Món này thay hay chỉ vệ sinh?** Hai việc khác tiền nhau nhiều.
+2. **Món này thay hay chỉ vệ sinh?** Thay thì tốn thêm tiền món mới, vệ sinh chủ yếu là tiền công.
 3. **Món ngoài lịch thì vì sao cần làm?** Ví dụ, lịch Vision của đại lý Phát Tiến không có dòng "vệ sinh nồi". Xe rung, ì hay kêu thì làm là hợp lý, còn xe đang êm thì bạn có quyền hỏi thêm.
 4. **Cho tôi xem đồ cũ được không?** Bugi, lọc gió, má phanh đều dễ xem bằng mắt.
 
