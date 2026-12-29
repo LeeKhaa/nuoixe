@@ -1,8 +1,8 @@
 ---
 title: "Bỏ tem kiểm định ô tô từ 1/1/2027: chủ xe dễ quên điều này"
 description: "Bỏ tem kiểm định ô tô rồi thì xem hạn ở đâu, tem cũ có phải bóc không, lỡ quá hạn ai bị phạt nặng hơn? Tra thử xe của bạn ngay trước khi ra đường."
-date: 2026-12-29T08:17
-draft: true
+date: 2026-12-29T08:31
+reviewed: 2026-12-29
 keyword: "bỏ tem kiểm định ô tô"
 category: o-to
 tool: /chi-phi-nuoi-o-to
