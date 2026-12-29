@@ -2,7 +2,7 @@
 title: "Xe máy điện tụt pin nhanh khi trời lạnh? Đừng vội thay pin"
 description: "Xe máy điện tụt pin nhanh khi trời lạnh là do pin hỏng hay do thời tiết? Hụt chừng nào thì đáng lo, sạc lúc nào mới đúng? Thử cách tự kiểm tra trong bài."
 date: 2026-12-29T16:30
-draft: true
+reviewed: 2026-12-29
 keyword: "xe máy điện tụt pin nhanh khi trời lạnh"
 category: kien-thuc
 tool: /xe-dien-hay-xe-xang
