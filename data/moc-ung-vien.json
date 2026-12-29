@@ -1,6 +1,20 @@
 {
   "note": "Do scripts/cap-nhat-moc.js ghi. pending: mốc mới thấy ở 1 báo, chờ báo thứ hai. seen: bài đã đọc. blocked: link không được dùng nữa (thêm tay khi một mốc tự đăng bị sai).",
-  "pending": [],
+  "pending": [
+    {
+      "date": "2027-02-05",
+      "title": "Thông tư 90/2026 về giá kiểm định khí thải xe máy có hiệu lực",
+      "desc": "Cơ sở đăng kiểm tự quyết định giá dịch vụ kiểm định khí thải xe máy.",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/co-so-dang-kiem-tu-quyet-gia-do-khi-thai-xe-may-5161253.html",
+          "quote": "Bộ Xây dựng vừa ban hành Thông tư 90/2026 về quản lý giá dịch vụ kiểm định khí thải xe môtô, xe gắn máy, có hiệu lực từ ngày 5/2/2027."
+        }
+      ],
+      "found": "2026-12-29"
+    }
+  ],
   "seen": [
     "https://tuoitre.vn/ha-noi-tinh-han-che-dang-ky-moi-o-to-xe-may-lieu-co-hieu-qua-100261207144242079.htm",
     "https://tuoitre.vn/ha-noi-lay-y-kien-ve-han-che-dang-ky-moi-o-to-xe-may-moi-nam-100261207074452667.htm",
@@ -53,7 +67,9 @@
     "https://www.vietnamplus.vn/tu-ngay-112027-se-dung-in-va-bo-dan-tem-kiem-dinh-tren-kinh-lai-xe-oto-post1156853.vnp",
     "https://tuoitre.vn/moi-phuong-xa-o-tphcm-du-kien-co-it-nhat-mot-co-so-kiem-dinh-khi-thai-xe-may-100261226171942968.htm",
     "https://dantri.com.vn/o-to-xe-may/o-to-xe-may-tuan-qua-bo-tem-kiem-dinh-tren-kinh-lai-tang-thue-xe-ban-tai-20261226164558991.htm",
-    "https://www.vietnamplus.vn/nam-2027-nguoi-dung-otoxe-may-can-luu-y-nhung-thay-doi-chinh-sach-nao-post1156984.vnp"
+    "https://www.vietnamplus.vn/nam-2027-nguoi-dung-otoxe-may-can-luu-y-nhung-thay-doi-chinh-sach-nao-post1156984.vnp",
+    "https://vnexpress.net/co-so-dang-kiem-tu-quyet-gia-do-khi-thai-xe-may-5161253.html",
+    "https://tuoitre.vn/kiem-dinh-khi-thai-xe-may-tai-tphcm-tu-1-7-2027-du-kien-muc-gia-ra-sao-100261229124220871.htm"
   ],
   "blocked": []
 }
