@@ -27,7 +27,7 @@ faq:
   - q: "Có nên ủ ấm pin xe máy điện bằng máy sấy hay chăn điện không?"
     a: "Không. VnExpress ngày 28/12/2026 lưu ý dùng máy sấy, lò sưởi hay nguồn nhiệt trực tiếp có thể làm hỏng pin và mất an toàn. Đưa xe hoặc viên pin tháo rời vào chỗ kín gió là đủ."
   - q: "Hết rét thì quãng đường có trở lại như cũ không?"
-    a: "Phần hụt do lạnh thì có. Nếu trời đã ấm nhiều ngày mà xe vẫn đi được ít hơn hẳn trước mùa rét, hãy nhờ xưởng dịch vụ đo pin."
+    a: "Phần hụt do lạnh thường hồi lại, theo thí nghiệm của Đại học Bách khoa Torino. Nếu trời đã ấm nhiều ngày mà xe vẫn đi được ít hơn hẳn trước mùa rét, hãy nhờ xưởng dịch vụ đo pin."
   - q: "Xe đạp điện, xe máy điện dùng ắc quy chì có giống vậy không?"
     a: "Ắc quy chì cũng yếu đi khi lạnh, nhưng các con số trong bài đo trên pin lithium nên không áp sang được. Xe dùng ắc quy thì theo sách hướng dẫn của xe đó."
 ---
@@ -39,7 +39,7 @@ Sách hướng dẫn của VinFast nói thẳng điều đó. Với Evo, Kyo và
 
 Mốc này không xa lạ với miền Bắc. Trung tâm Dự báo khí tượng thủy văn quốc gia dự báo Hà Nội thấp nhất 9 đến 11 độ C trong hai ngày 27/12 và 28/12/2026. Các xe đỗ ngoài trời cả đêm dễ chạm ngưỡng nhất.
 
-Tuy vậy, mốc 10 độ C là nhiệt độ **trong viên pin**, không phải nhiệt độ ngoài trời. Pin tự ấm lên khi chạy. Vì thế nhiều xe chỉ ì ở mấy cây số đầu buổi sáng rồi bình thường trở lại.
+Tuy vậy, mốc 10 độ C là nhiệt độ **trong viên pin**, không phải nhiệt độ ngoài trời. Pin tự ấm lên khi chạy. Vì thế xe có thể chỉ ì ở mấy cây số đầu buổi sáng rồi khá dần lên. Mốc cũng khác theo đời xe: sách của Feliz S đời 2022 ghi tới âm 10 độ C. Bạn mở đúng sách của xe mình để xem.
 
 ## Trời lạnh làm hụt bao nhiêu quãng đường?
 
@@ -51,7 +51,7 @@ Tuy vậy, mốc 10 độ C là nhiệt độ **trong viên pin**, không phải
 | Cùng thí nghiệm | Khoảng âm 9 độ C | khoảng {{sl.ret-lab-9}} dung lượng |
 | VietNamNet ngày 24/11/2026 | Quãng đường xe máy điện khi trời lạnh, không ghi rõ mấy độ | từ {{sl.ret-km-tu}} đến {{sl.ret-km-den}} |
 
-LFP là loại pin lithium sắt phốt phát, có trên nhiều xe máy điện VinFast. Theo thí nghiệm của Torino, riêng cái lạnh 9 đến 11 độ C của Hà Nội khó lấy đi quá {{sl.ret-lab-2}} dung lượng, vì ở 2 độ C mới hụt chừng đó.
+LFP là loại pin lithium sắt phốt phát, có trên nhiều xe máy điện VinFast. Theo thí nghiệm của Torino, riêng cái lạnh 9 đến 11 độ C của Hà Nội khó lấy đi quá {{sl.ret-lab-2}} dung lượng, vì ở 2 độ C mới hụt chừng đó. Đây chỉ là một loại pin được thử, pin trên xe bạn có thể khác.
 
 Vậy phần còn lại mất đi đâu? Viên pin trong phòng thí nghiệm được xả đều tay. Ngoài đường, bạn tăng ga, phanh, leo dốc cầu, đi ngược gió, lốp lại non hơn. **Nhận định của bài: ở mức rét của đồng bằng Bắc Bộ, cách chạy và lốp có thể ảnh hưởng không kém gì viên pin.** Đó cũng là hai thứ bạn sửa được ngay mà không tốn tiền.
 
