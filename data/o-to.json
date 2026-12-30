@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-30",
  "brands": [
   {
    "name": "Toyota",
@@ -8,7 +8,7 @@
     {
      "name": "Toyota Việt Nam – Danh sách xe",
      "url": "https://www.toyota.com.vn/danh-sach-xe",
-     "accessed": "2026-12-25",
+     "accessed": "2026-12-30",
      "kind": "chinh-hang"
     }
    ]
@@ -21,7 +21,7 @@
     {
      "name": "Honda Việt Nam – Bảng giá xe ô tô",
      "url": "https://www.honda.com.vn/o-to/bang-gia-xe",
-     "accessed": "2026-12-25",
+     "accessed": "2026-12-30",
      "kind": "chinh-hang"
     }
    ]
@@ -34,7 +34,7 @@
     {
      "name": "Mitsubishi Motors Việt Nam – Bảng giá",
      "url": "https://mitsubishi-motors.com.vn/bang-gia",
-     "accessed": "2026-12-25",
+     "accessed": "2026-12-30",
      "kind": "chinh-hang"
     }
    ]
@@ -46,7 +46,7 @@
     {
      "name": "Mazda Việt Nam – Bảng giá",
      "url": "https://mazdamotors.vn/price-board/",
-     "accessed": "2026-12-25",
+     "accessed": "2026-12-30",
      "kind": "chinh-hang"
     }
    ]
@@ -58,7 +58,7 @@
     {
      "name": "Lexus Việt Nam",
      "url": "https://www.lexus.com.vn/vn.html",
-     "accessed": "2026-12-25",
+     "accessed": "2026-12-30",
      "kind": "chinh-hang"
     }
    ]
@@ -70,7 +70,7 @@
     {
      "name": "Kia Việt Nam (THACO) – Giá xe",
      "url": "https://kiavietnam.com.vn/gia-xe",
-     "accessed": "2026-12-25",
+     "accessed": "2026-12-30",
      "kind": "chinh-hang"
     }
    ]
@@ -82,7 +82,7 @@
     {
      "name": "BMW Việt Nam – Các dòng xe",
      "url": "https://www.bmw.vn/vi/all-models.html",
-     "accessed": "2026-12-25",
+     "accessed": "2026-12-30",
      "kind": "chinh-hang"
     }
    ]
@@ -94,25 +94,25 @@
     {
      "name": "Nissan Việt Nam",
      "url": "https://www.nissanvietnam.vn/",
-     "accessed": "2026-12-25",
+     "accessed": "2026-12-30",
      "kind": "chinh-hang"
     },
     {
      "name": "Nissan Việt Nam – Almera",
      "url": "https://www.nissanvietnam.vn/almera.html",
-     "accessed": "2026-12-25",
+     "accessed": "2026-12-30",
      "kind": "chinh-hang"
     },
     {
      "name": "Nissan Việt Nam – Navara",
      "url": "https://www.nissanvietnam.vn/navara.html",
-     "accessed": "2026-12-25",
+     "accessed": "2026-12-30",
      "kind": "chinh-hang"
     },
     {
      "name": "Nissan Việt Nam – Kicks e-POWER",
      "url": "https://www.nissanvietnam.vn/kicks.html",
-     "accessed": "2026-12-25",
+     "accessed": "2026-12-30",
      "kind": "chinh-hang"
     }
    ]
@@ -124,49 +124,49 @@
     {
      "name": "MG Việt Nam",
      "url": "https://mgmotor.vn/",
-     "accessed": "2026-12-25",
+     "accessed": "2026-12-30",
      "kind": "chinh-hang"
     },
     {
      "name": "MG Việt Nam – MG5",
      "url": "https://mgmotor.vn/san-pham/mg5/",
-     "accessed": "2026-12-25",
+     "accessed": "2026-12-30",
      "kind": "chinh-hang"
     },
     {
      "name": "MG Việt Nam – GT",
      "url": "https://mgmotor.vn/san-pham/mg-gt/",
-     "accessed": "2026-12-25",
+     "accessed": "2026-12-30",
      "kind": "chinh-hang"
     },
     {
      "name": "MG Việt Nam – ZS",
      "url": "https://mgmotor.vn/san-pham/mg-zs/",
-     "accessed": "2026-12-25",
+     "accessed": "2026-12-30",
      "kind": "chinh-hang"
     },
     {
      "name": "MG Việt Nam – G50",
      "url": "https://mgmotor.vn/san-pham/g50/",
-     "accessed": "2026-12-25",
+     "accessed": "2026-12-30",
      "kind": "chinh-hang"
     },
     {
      "name": "MG Việt Nam – Urban",
      "url": "https://mgmotor.vn/san-pham/mg-urban/",
-     "accessed": "2026-12-25",
+     "accessed": "2026-12-30",
      "kind": "chinh-hang"
     },
     {
      "name": "MG Việt Nam – HS",
      "url": "https://mgmotor.vn/san-pham/mg-hs/",
-     "accessed": "2026-12-25",
+     "accessed": "2026-12-30",
      "kind": "chinh-hang"
     },
     {
      "name": "MG Việt Nam – MG7",
      "url": "https://mgmotor.vn/san-pham/mg7/",
-     "accessed": "2026-12-25",
+     "accessed": "2026-12-30",
      "kind": "chinh-hang"
     }
    ]
@@ -179,7 +179,7 @@
     {
      "name": "Geely Việt Nam – Sản phẩm",
      "url": "https://geelyauto.vn/san-pham/coolray-2026/",
-     "accessed": "2026-12-25",
+     "accessed": "2026-12-30",
      "kind": "chinh-hang"
     }
    ]
@@ -192,7 +192,7 @@
     {
      "name": "VinFast – Đặt cọc ô tô",
      "url": "https://shop.vinfastauto.com/vn_vi/dat-coc-o-to-dien-vinfast.html",
-     "accessed": "2026-12-25",
+     "accessed": "2026-12-30",
      "kind": "chinh-hang"
     }
    ]
@@ -244,7 +244,7 @@
     {
      "name": "Porsche Việt Nam – Các dòng xe",
      "url": "https://porsche-vietnam.vn/models/",
-     "accessed": "2026-12-25",
+     "accessed": "2026-12-30",
      "kind": "chinh-hang",
      "how": "Chủ web chép khối danh sách xe trên trang hãng (trang chặn máy chủ tải tự động)"
     }
@@ -272,13 +272,13 @@
     {
      "name": "Đại lý Hyundai – Bảng giá xe Hyundai (vn-hyundai.com)",
      "url": "https://vn-hyundai.com/bang-gia-xe-hyundai/",
-     "accessed": "2026-12-25",
+     "accessed": "2026-12-30",
      "kind": "dai-ly"
     },
     {
      "name": "Hyundai Ngọc An (hyundaitphcm.com.vn)",
      "url": "https://hyundaitphcm.com.vn/san-pham/xe-o-to-hyundai/",
-     "accessed": "2026-12-25",
+     "accessed": "2026-12-30",
      "kind": "dai-ly"
     },
     {
@@ -297,13 +297,13 @@
     {
      "name": "Ford Thủ Đô (fordthudo.com)",
      "url": "https://fordthudo.com/",
-     "accessed": "2026-12-25",
+     "accessed": "2026-12-30",
      "kind": "dai-ly"
     },
     {
      "name": "Western Ford (westernford.com.vn)",
      "url": "https://westernford.com.vn/",
-     "accessed": "2026-12-25",
+     "accessed": "2026-12-30",
      "kind": "dai-ly"
     }
    ]
@@ -315,7 +315,7 @@
     {
      "name": "Volvo Car Hà Nội – Dòng xe",
      "url": "https://volvocarhanoi.vn/dong-xe/",
-     "accessed": "2026-12-25",
+     "accessed": "2026-12-30",
      "kind": "dai-ly"
     }
    ]
@@ -328,7 +328,7 @@
     {
      "name": "Audi Sài Gòn (audisaigon.vn)",
      "url": "https://audisaigon.vn/",
-     "accessed": "2026-12-25",
+     "accessed": "2026-12-30",
      "kind": "dai-ly"
     }
    ]

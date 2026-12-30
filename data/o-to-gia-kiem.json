@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-30",
   "sources": {
     "https://www.toyota.com.vn/danh-sach-xe": [
       "toyota-alphard|HEV",
@@ -208,34 +208,14 @@
       "bmw-z4-roadster|giá thấp nhất"
     ],
     "https://www.nissanvietnam.vn/": [
-      "nissan-almera|giá cao nhất",
-      "nissan-almera|giá thấp nhất",
-      "nissan-kicks-e-power|giá cao nhất",
-      "nissan-kicks-e-power|giá thấp nhất",
-      "nissan-navara|giá cao nhất",
-      "nissan-navara|giá thấp nhất",
       "nissan-patrol|giá cao nhất",
       "nissan-patrol|giá thấp nhất"
     ],
     "https://mgmotor.vn/": [
       "mg-cyberster|giá cao nhất",
       "mg-cyberster|giá thấp nhất",
-      "mg-g50|giá cao nhất",
-      "mg-g50|giá thấp nhất",
-      "mg-gt|giá cao nhất",
-      "mg-gt|giá thấp nhất",
-      "mg-hs|giá cao nhất",
-      "mg-hs|giá thấp nhất",
-      "mg-urban|giá cao nhất",
-      "mg-urban|giá thấp nhất",
       "mg-zs-hoan-toan-moi|giá cao nhất",
-      "mg-zs-hoan-toan-moi|giá thấp nhất",
-      "mg-zs|giá cao nhất",
-      "mg-zs|giá thấp nhất",
-      "mg5|giá cao nhất",
-      "mg5|giá thấp nhất",
-      "mg7|giá cao nhất",
-      "mg7|giá thấp nhất"
+      "mg-zs-hoan-toan-moi|giá thấp nhất"
     ],
     "https://geelyauto.vn/san-pham/coolray-2026/": [
       "geely-coolray|giá cao nhất",
@@ -438,6 +418,50 @@
       "audi-q8-s-line|giá thấp nhất",
       "audi-s6-e-tron|giá cao nhất",
       "audi-s6-e-tron|giá thấp nhất"
+    ],
+    "https://www.nissanvietnam.vn/almera.html": [
+      "nissan-almera|EL",
+      "nissan-almera|V",
+      "nissan-almera|VL"
+    ],
+    "https://www.nissanvietnam.vn/navara.html": [
+      "nissan-navara|EL 2WD",
+      "nissan-navara|PRO-4X",
+      "nissan-navara|VL 4WD"
+    ],
+    "https://www.nissanvietnam.vn/kicks.html": [
+      "nissan-kicks-e-power|E",
+      "nissan-kicks-e-power|V"
+    ],
+    "https://mgmotor.vn/san-pham/mg5/": [
+      "mg5|1.5L LUX",
+      "mg5|1.5L STD"
+    ],
+    "https://mgmotor.vn/san-pham/mg-gt/": [
+      "mg-gt|1.5 Luxury",
+      "mg-gt|1.5T Premium"
+    ],
+    "https://mgmotor.vn/san-pham/mg-zs/": [
+      "mg-zs|LUX",
+      "mg-zs|STD"
+    ],
+    "https://mgmotor.vn/san-pham/g50/": [
+      "mg-g50|1.5 MT COM",
+      "mg-g50|1.5AT LUX",
+      "mg-g50|1.5T AT DEL"
+    ],
+    "https://mgmotor.vn/san-pham/mg-urban/": [
+      "mg-urban|Go",
+      "mg-urban|Style"
+    ],
+    "https://mgmotor.vn/san-pham/mg-hs/": [
+      "mg-hs|1.5T DEL",
+      "mg-hs|1.5T LUX"
+    ],
+    "https://mgmotor.vn/san-pham/mg7/": [
+      "mg7|1.5T Luxury",
+      "mg7|2.0T Luxury",
+      "mg7|2.0T Premium"
     ]
   }
 }
