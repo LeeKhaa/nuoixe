@@ -72,6 +72,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 | 2026-12-29 | bao-duong-xe-may-bao-nhieu-km | bảo dưỡng xe máy bao nhiêu km |
 | 2026-12-29 | xe-may-dien-tut-pin-nhanh-khi-troi-lanh | xe máy điện tụt pin nhanh khi trời lạnh |
 | 2026-12-30 | nen-mua-xe-may-truoc-hay-sau-tet | nên mua xe máy trước hay sau Tết |
+| 2026-12-30 | xe-may-di-vao-cao-toc-phat-bao-nhieu | xe máy đi vào cao tốc phạt bao nhiêu |
 
 ## Title/meta đã sửa (để đo lại sau ≥ 14 ngày)
 
@@ -106,6 +107,13 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
   - Kiểm trùng: quy-dinh-giao-thong-moi-tu-1-1-2027 chỉ có mục VAT, bài mới link sang và không chép lại danh sách xe.
   - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: đối chiếu giá đại lý hai mùa Tết, so phần chênh với phần thuế, phép trừ chênh giá và quà để chọn mua hay chờ; (3) số có nguồn, phần tự tính ghi giả định; (4) VAT 8% hết 31/12/2026, Bộ Tài chính đã trả lời không kéo dài; (4b) khác nhóm hai bài còn lại; (4c) nói rõ nguồn ghi khác nhau về giá sau Tết 2026, hai cửa hàng khác nhau, giá sau Tết không chắc giảm; (5) không trùng; (6) link /gia-lan-banh, /tra-gop-xe-may, /chon-xe-may, 1 trang xe, 2 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: không chạy gói, rà theo tiêu chí trong dang-bai.md.
   - Ảnh: Pixabay 5978350 (thumbnail), ảnh Vision và SH từ trang sản phẩm Honda Việt Nam, Pexels 8712823.
+- **Trưa (12:13)**: viết xe-may-di-vao-cao-toc-phat-bao-nhieu (từ khóa "xe máy đi vào cao tốc phạt bao nhiêu", phụ "xe máy đi vào đường cao tốc", "đi nhầm vào cao tốc có bị phạt không", "đường trên cao cấm xe máy"; https://camnangxeviet.com/blog/xe-may-di-vao-cao-toc-phat-bao-nhieu, PR #154), nhóm luat-giay-to, cụm Luật xe máy. 4 ô mới `xmct-*`, tra 30/12/2026 (Báo Xây dựng 22/12, Người Đưa Tin 6/12, CafeF 25/12/2026). GSC không đọc lại, dùng số của lượt sáng.
+  - Title, 3 phương án: "…? Lỡ nhầm đừng quay đầu" (chọn: nguyên cụm tìm kiếm ở đầu, lời nhắc an toàn đúng nội dung, không lộ mức phạt); "…? Đi nhầm có thoát không"; "…? Khác đường cấm ở đâu".
+  - Kiểm trùng: camera-phat-nguoi chỉ nhắc một câu về Đại lộ Thăng Long; tru-diem-bang-lai-xe-may không có lỗi này trong bảng. Bài mới link sang bài trừ điểm, phạt nguội, gắn điện thoại.
+  - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: so lỗi vào cao tốc với lỗi vào đường cấm (tiền, điểm, số lần thì hết điểm), cảnh báo mức cũ của Nghị định 100 còn trên mạng, ngoại lệ phân luồng tạm, chỗ lời khuyên chạy làn khẩn cấp vướng Điều 25; (3) số có nguồn; (4) đối chiếu Điều 7, 48 Nghị định 168/2024 qua bản đăng lại và Điều 25 luật ở văn bản hợp nhất 55 trên chinhphu.vn; (4b) khác nhóm hai bài còn lại; (4c) nói rõ hai số thống kê không cùng cách đếm, gọi cảnh sát không bảo đảm được miễn phạt; (5) không trùng; (6) link /muc-phat-xe-may, /luat-xe-may, trang biển báo, 3 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: không chạy gói, rà theo tiêu chí trong dang-bai.md.
+  - Ảnh (Pexels): 40293114 (thumbnail), 35662841, 37881461 (đã dùng ở bài xe điện trời lạnh), 32598872. Commons không ra ảnh Đại lộ Thăng Long dùng được.
+- **Việc dở**: sau 31/12/2026 xem Đại lộ Thăng Long còn phân luồng tạm không để sửa câu ngoại lệ trong bài trưa. Thêm câu dẫn từ trang trụ cột /luat-xe-may tới bài này khi bài đã bật.
+- **Việc cần quyết định (dữ liệu, ngoài quyền lượt viết bài)**: `data/phat-xe-may.json` chưa có lỗi "đi vào đường cao tốc" (4 đến 6 triệu đồng, trừ 6 điểm, điểm b khoản 7 Điều 7) nên /muc-phat-xe-may không tra được. `data/gplx-giai-thich.json` ghi quy định giao thông trên cao tốc là "Điều 30", văn bản hợp nhất ghi Điều 25; điểm bằng lái ghi "Điều 47" trong khi bài trừ điểm dẫn Điều 58. Cần rà lại số điều trong cả tệp.
 - **Sự cố đã xử lý**: test danh sách blog đọc nhầm tệp `2.data` làm mọi bài mới trượt CI; luồng SEO kỹ thuật sửa ở PR #149.
 - **Việc cần quyết định**: /bang-so-lieu đã khoảng 863 KB trên trần 900 KB, còn chỗ khoảng 25 ô `sl.*`.
 

@@ -7323,6 +7323,58 @@
           "quote": "có thể được điều chỉnh tăng hơn 1,4 triệu đồng lên mức 78,09 triệu đồng"
         }
       ]
+    },
+    {
+      "key": "xmct-oto-tu",
+      "value": 80,
+      "unit": "km/h",
+      "note": "Tốc độ ô tô trên Đại lộ Thăng Long, mức thấp (Báo Xây dựng 22/12/2026)",
+      "checked": "2026-12-30",
+      "sources": [
+        {
+          "url": "https://baoxaydung.vn/csgt-ha-noi-ghi-hinh-xu-ly-phat-nguoi-hang-loat-tai-xe-di-vao-cao-toc-dai-lo-thang-long-192261222120955708.htm",
+          "quote": "nhiều người đi xe máy vẫn bất chấp ô tô đang chạy tốc độ cao 80 - 100km/h, chạy vào tuyến cao tốc"
+        }
+      ]
+    },
+    {
+      "key": "xmct-oto-den",
+      "value": 100,
+      "unit": "km/h",
+      "note": "Tốc độ ô tô trên Đại lộ Thăng Long, mức cao (Báo Xây dựng 22/12/2026)",
+      "checked": "2026-12-30",
+      "sources": [
+        {
+          "url": "https://baoxaydung.vn/csgt-ha-noi-ghi-hinh-xu-ly-phat-nguoi-hang-loat-tai-xe-di-vao-cao-toc-dai-lo-thang-long-192261222120955708.htm",
+          "quote": "nhiều người đi xe máy vẫn bất chấp ô tô đang chạy tốc độ cao 80 - 100km/h, chạy vào tuyến cao tốc"
+        }
+      ]
+    },
+    {
+      "key": "xmct-mo-to-2026",
+      "value": 320,
+      "unit": "mô tô",
+      "note": "Mô tô trong số phương tiện vi phạm trên cao tốc năm 2026, Cục CSGT công bố 6/12/2026",
+      "checked": "2026-12-30",
+      "sources": [
+        {
+          "url": "https://gocnhinphaply.nguoiduatin.vn/phat-hien-hon-171000-vi-pham-tren-cao-toc-trong-nam-2026-xe-con-chiem-ap-dao-57595.html",
+          "quote": "Các phương tiện còn lại gồm 320 mô tô, 156 xe cứu thương, 3 xe máy chuyên dùng"
+        }
+      ]
+    },
+    {
+      "key": "xmct-vd3-hcm",
+      "value": 17,
+      "unit": "km",
+      "note": "Đoạn Vành đai 3 TP.HCM trên cao thông xe 28/12/2026",
+      "checked": "2026-12-30",
+      "sources": [
+        {
+          "url": "https://cafef.vn/17km-vanh-dai-3-tphcm-khai-thac-xe-nao-duoc-phep-luu-thong-188261225142723745.chn",
+          "quote": "từ 9h ngày 28/12, 17km đoạn trên cao"
+        }
+      ]
     }
   ]
 }
