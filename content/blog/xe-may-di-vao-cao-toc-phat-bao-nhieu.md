@@ -8,14 +8,14 @@ category: luat-xe
 tool: /muc-phat-xe-may
 cars: []
 anh:
-  - tim: "vietnam highway cars trucks daytime"
-    alt: "Đường lớn đông xe ở Hà Nội"
-  - pexels: "10098517"
-    alt: "Xe máy đi dưới gầm cầu cạn trên cao ở Hà Nội"
-  - tim: "motorbike driver using phone hanoi"
-    alt: "Người đi xe máy xem bản đồ trên điện thoại"
-  - tim: "highway hanoi cars bridge day"
-    alt: "Ô tô chạy trên đường cao tốc"
+  - pexels: "40293114"
+    alt: "Xe máy chạy ngay sau xe tải lớn trong đêm"
+  - pexels: "35662841"
+    alt: "Đường trên cao chạy qua hồ giữa khu dân cư Hà Nội"
+  - pexels: "37881461"
+    alt: "Người đi xe máy dừng xe, cúi xem điện thoại ở Hà Nội"
+  - pexels: "32598872"
+    alt: "Xe tải và ô tô chạy sát lan can trên đường trên cao"
 summary: "Bản đồ chỉ rẽ phải, đường trước mặt rộng và vắng, tới lúc ô tô vút qua sát tay lái mới biết mình đang ở trên cao tốc. Xe máy đi vào cao tốc phạt bao nhiêu là một chuyện, ra khỏi đó sao cho an toàn còn đáng lo hơn. Xem trước cách nhận ra đường cấm và việc cần làm nếu lỡ vào."
 faq:
   - q: "Mô tô dung tích lớn có được đi cao tốc không?"
@@ -51,7 +51,7 @@ Dòng "số lần" là phép chia của bài, tính cho các lần bị xử ph�
 
 Với Vành đai 2 trên cao, VOV Giao thông ngày 3/8/2026 trả lời thính giả rằng xe máy bị phạt theo lỗi đi vào đường cấm. Đường này dành riêng cho ô tô nhưng là đường trong đô thị. Nếu gây tai nạn ở đó, mức phạt nhảy lên {{sl.phat-dien-thoai-tai-nan-tu}} đến {{sl.phat-dien-thoai-tai-nan-den}} và trừ 10 điểm.
 
-![Xe máy đi dưới gầm cầu cạn trên cao ở Hà Nội](anh-2)
+![Đường trên cao chạy qua hồ giữa khu dân cư Hà Nội](anh-2)
 
 Người ở TP.HCM có thêm một đoạn cần nhớ. Ngày 28/12/2026, {{sl.xmct-vd3-hcm}} đường trên cao của Vành đai 3 vừa thông xe, từ nút Tân Vạn tới nút cao tốc TP.HCM – Long Thành – Dầu Giây. Theo Thanh Niên cùng ngày, xe mô tô, xe gắn máy và người đi bộ không được vào. Đường mới mở càng dễ nhầm, vì bản đồ trên điện thoại có thể chưa kịp cập nhật.
 
@@ -66,7 +66,7 @@ Znews ngày 14/2/2024 chỉ hai cài đặt giúp giảm nguy cơ bị dẫn nh�
 1. **Đổi phương tiện sang xe máy.** Lần đầu mở, Google Maps mặc định tìm đường cho ô tô. Để nguyên như vậy thì ứng dụng dẫn bạn lên cao tốc là đúng ý nó.
 2. **Bật "Tránh trạm thu phí".** Ứng dụng sẽ né đường có thu phí, trong đó có nhiều tuyến cao tốc. Cách này không chặn được hết, vì có tuyến không đặt trạm.
 
-![Người đi xe máy xem bản đồ trên điện thoại](anh-3)
+![Người đi xe máy dừng xe, cúi xem điện thoại ở Hà Nội](anh-3)
 
 Nên đặt xong hai mục này trước khi nổ máy. Vừa chạy vừa cầm điện thoại chỉnh đường lại là một lỗi khác, xem bài [gắn điện thoại lên xe máy có bị phạt không](/blog/gan-dien-thoai-len-xe-may-co-bi-phat-khong).
 
@@ -87,7 +87,7 @@ Còn chạy men theo làn khẩn cấp tới lối ra kế tiếp thì sao? Bài
 
 Gọi điện không bảo đảm bạn được miễn phạt. Dù vậy, so với một cú va chạm ở tốc độ đó thì tiền phạt là phần nhẹ. Ngày 14/2/2024, hai xe máy chạy ngược chiều trên cao tốc Nội Bài – Lào Cai va chạm với xe tải, 4 người chết (Znews dẫn VietNamNet, 11/5/2024).
 
-![Ô tô chạy trên đường cao tốc](anh-4)
+![Xe tải và ô tô chạy sát lan can trên đường trên cao](anh-4)
 
 ## Không bị chặn lại có phải là thoát?
 
