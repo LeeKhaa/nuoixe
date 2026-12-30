@@ -8,16 +8,18 @@ category: chon-xe
 tool: /gia-lan-banh
 cars: [vision, lead-125, sh160i, exciter-155-vva]
 anh:
-  - tim: "vietnam motorbike tet peach blossom"
-    alt: "Người đi xe máy chở cành đào ngày giáp Tết"
-  - url: "https://cdn.honda.com.vn/motorbikes/December2025/epbw7Vbu01B041an1TSE.png"
+  - pixabay: "5978350"
+    alt: "Hai người đi xe máy mua hoa cúc ngày giáp Tết"
+  - url: "https://cdn.honda.com.vn/motorbike-strong-points/December2025/QfAgt3OFje1KMgZ2zmsj.jpg"
     ghi_cong: "Honda Việt Nam"
     trang: "https://www.honda.com.vn/xe-may/san-pham/vision?category=2"
-    alt: "Honda Vision đời đang bán"
-  - tim: "vietnam motorcycles parked shop street"
-    alt: "Dãy xe máy trước cửa hàng"
-  - tim: "vietnam tet flower market motorbike"
-    alt: "Xe máy qua chợ hoa ngày giáp Tết"
+    alt: "Đuôi xe Honda Vision màu bạc, tem đỏ"
+  - url: "https://cdn.honda.com.vn/motorbikes/October2026/BBl6nQ6wZzWfAoe3zDR1.jpg"
+    ghi_cong: "Honda Việt Nam"
+    trang: "https://www.honda.com.vn/xe-may/san-pham/sh-160i125i?category=2"
+    alt: "Hai chiếc Honda SH màu đen và trắng trước tòa nhà"
+  - pexels: "8712823"
+    alt: "Xe máy chạy qua cửa hàng bán đồ trang trí Tết"
 summary: "Lương thưởng sắp về, xe cũ thì đã rệu rã, mà cửa hàng nào cũng giục chốt sớm kẻo tăng giá. Nên mua xe máy trước hay sau Tết để khỏi tiếc tiền? Xem lại giá thật của hai mùa Tết vừa qua rồi tự làm một phép trừ nhỏ, bạn sẽ biết mình nên chốt hay nên chờ."
 faq:
   - q: "Mua xe máy trước Tết có kịp biển số để về quê không?"
@@ -55,7 +57,7 @@ Khoản đầu tiên thường lớn nhất, nhưng lại ít khi được ghi t
 | 3/2/2026, trước Tết hai tuần | Vision bản Tiêu chuẩn {{sl.tet26-vision}} ở TP.HCM (Tiền Phong) | Cao hơn {{sl.tet26-vision-chenh}} |
 | 6/4/2026, sau Tết | Vision bản Tiêu chuẩn quanh {{sl.tet26-vision-sau}} (Người Quan Sát) | Thấp hơn một chút |
 
-![Honda Vision đời đang bán](anh-2)
+![Đuôi xe Honda Vision màu bạc, tem đỏ](anh-2)
 
 Cùng là Vision bản Tiêu chuẩn, giá báo ghi gần hai tháng sau Tết 2026 thấp hơn giá trước Tết khoảng 2 đến 3 triệu đồng. Đây là giá ở hai cửa hàng khác nhau, nên hãy xem như gợi ý về mức chênh. Với xe đắt tiền, khoảng cách còn rộng hơn: Tuổi Trẻ ngày 24/1/2026 ghi nhận SH160i ở TP.HCM tăng khoảng {{sl.tet26-sh160-tang}}, có người chờ hơn một tháng chưa nhận được xe.
 
@@ -67,7 +69,7 @@ Cũng cần nói rõ: không phải nguồn nào cũng thấy giá hạ sau Tế
 
 **Không, nếu cửa hàng đang bán chênh.** Mức giảm VAT còn 8% hết hạn ngày 31/12/2026. Từ hôm sau, xe từ 125 cc trở xuống về lại 10%. Giả sử Honda giữ nguyên giá trước thuế, bản rẻ nhất của [{{vision.ten}}](/xe/vision) (giá đề xuất {{vision.gia}}) tăng chừng hơn nửa triệu đồng. Với SH125i, Dân trí ngày 28/12/2026 tính ra hơn {{sl.tet27-vat-sh125}}.
 
-![Dãy xe máy trước cửa hàng](anh-3)
+![Hai chiếc Honda SH màu đen và trắng trước tòa nhà](anh-3)
 
 Đặt cạnh nhau sẽ thấy: riêng phần chênh của Vision hồi Tết 2026 đã gấp hơn ba lần khoản thuế tăng thêm. Vội mua để né thuế mà chịu giá chênh thì vẫn lỗ.
 
@@ -115,7 +117,7 @@ Mốc 2 triệu đồng là gợi ý của bài, dựa trên mức quà năm nay
 
 **Chốt giá cuối cùng gồm những gì và ngày giao xe, trước khi đưa tiền cọc.** Mùa cao điểm, nhân viên bận, lời hứa miệng rất dễ quên.
 
-![Xe máy qua chợ hoa ngày giáp Tết](anh-4)
+![Xe máy chạy qua cửa hàng bán đồ trang trí Tết](anh-4)
 
 1. **Giá này đã gồm giấy tờ chưa?** Hỏi riêng giá xe, lệ phí trước bạ, biển số và phí dịch vụ. Tự tính trước bằng [công cụ giá lăn bánh](/gia-lan-banh) để biết phần nào là chênh.
 2. **Hóa đơn xuất ngày nào, ghi đúng giá mình trả không?** Ngày trên hóa đơn quyết định mức VAT.
