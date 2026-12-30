@@ -1,0 +1,74 @@
+{
+  "hash": "cae4e046756b",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pixabay:5978350",
+      "nguon": "pixabay",
+      "moTa": "road, people, motorbike, flowers, tet, vietnam, festival, tradition, culture",
+      "credit": "Ảnh: vinhtd2 · Pixabay",
+      "artist": "vinhtd2",
+      "license": "Giấy phép Pixabay",
+      "source": "https://pixabay.com/photos/road-people-motorbike-flowers-tet-5978350/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "url:https://cdn.honda.com.vn/motorbike-strong-points/December2025/QfAgt3OFje1KMgZ2zmsj.jpg",
+      "nguon": "url",
+      "moTa": "",
+      "credit": "Ảnh: Honda Việt Nam",
+      "artist": "Honda Việt Nam",
+      "license": "Ảnh báo chí của hãng",
+      "source": "https://www.honda.com.vn/xe-may/san-pham/vision?category=2"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "url:https://cdn.honda.com.vn/motorbikes/October2026/BBl6nQ6wZzWfAoe3zDR1.jpg",
+      "nguon": "url",
+      "moTa": "",
+      "credit": "Ảnh: Honda Việt Nam",
+      "artist": "Honda Việt Nam",
+      "license": "Ảnh báo chí của hãng",
+      "source": "https://www.honda.com.vn/xe-may/san-pham/sh-160i125i?category=2"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:8712823",
+      "nguon": "pexels",
+      "moTa": "Bustling street market in Ho Chi Minh City featuring motorbikes and colorful lanterns and decorations.",
+      "credit": "Ảnh: SeaDragon VietNam · Pexels",
+      "artist": "SeaDragon VietNam",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/people-riding-a-motorcycle-on-the-street-of-a-market-8712823/"
+    }
+  ]
+}

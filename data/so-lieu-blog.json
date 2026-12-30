@@ -7128,6 +7128,201 @@
           "quote": "38: BMS bảo vệ do nhiệt độ quá thấp khi xả"
         }
       ]
+    },
+    {
+      "key": "tet25-vision",
+      "value": 30,
+      "unit": "triệu đồng",
+      "note": "Giá đại lý Vision Tiêu chuẩn 8 ngày trước Tết 2025, Znews 21/1/2025",
+      "checked": "2026-12-30",
+      "sources": [
+        {
+          "url": "https://tech.zingnews.vn/gia-xe-may-giam-manh-truoc-tet-nhieu-mau-ban-duoi-gia-de-xuat-post1526283.html",
+          "quote": "phiên bản tiêu chuẩn của Vision có giá niêm yết 31,11 triệu nay chỉ còn 30 triệu đồng"
+        }
+      ]
+    },
+    {
+      "key": "tet25-exciter-giam",
+      "value": 5,
+      "unit": "triệu đồng",
+      "note": "Exciter 155 VVA tiêu chuẩn bán thấp hơn niêm yết trước Tết 2025, Znews 21/1/2025",
+      "checked": "2026-12-30",
+      "sources": [
+        {
+          "url": "https://tech.zingnews.vn/gia-xe-may-giam-manh-truoc-tet-nhieu-mau-ban-duoi-gia-de-xuat-post1526283.html",
+          "quote": "thấp hơn 5 triệu so với giá niêm yết của hãng"
+        }
+      ]
+    },
+    {
+      "key": "tet25-lead-sau-tu",
+      "value": 1.2,
+      "unit": "triệu đồng",
+      "note": "Lead bán thấp hơn giá đề xuất sau Tết 2025, mức thấp, Thời báo Tài chính Việt Nam 26/2/2025",
+      "checked": "2026-12-30",
+      "sources": [
+        {
+          "url": "https://thoibaotaichinhvietnam.vn/cac-dong-xe-may-hot-cuoi-thang-2-giam-gia-ca-chuc-trieu-dong-171312.html",
+          "quote": "hãng công bố 1,2-1,5 triệu đồng"
+        }
+      ]
+    },
+    {
+      "key": "tet25-lead-sau-den",
+      "value": 1.5,
+      "unit": "triệu đồng",
+      "note": "Lead bán thấp hơn giá đề xuất sau Tết 2025, mức cao, Thời báo Tài chính Việt Nam 26/2/2025",
+      "checked": "2026-12-30",
+      "sources": [
+        {
+          "url": "https://thoibaotaichinhvietnam.vn/cac-dong-xe-may-hot-cuoi-thang-2-giam-gia-ca-chuc-trieu-dong-171312.html",
+          "quote": "hãng công bố 1,2-1,5 triệu đồng"
+        }
+      ]
+    },
+    {
+      "key": "tet26-vision",
+      "value": 33.5,
+      "unit": "triệu đồng",
+      "note": "Giá đại lý Vision Tiêu chuẩn tại TP.HCM hai tuần trước Tết 2026, Tiền Phong 3/2/2026",
+      "checked": "2026-12-30",
+      "sources": [
+        {
+          "url": "https://cafef.vn/honda-vision-ban-chenh-gia-gan-5-trieu-dong-tai-dai-ly-188260203160938938.chn",
+          "quote": "đơn vị này đang rao bán mẫu Honda Vision bản tiêu chuẩn ở mức 33,5 triệu đồng"
+        }
+      ]
+    },
+    {
+      "key": "tet26-vision-chenh",
+      "value": 2.2,
+      "unit": "triệu đồng",
+      "note": "Phần chênh so với giá đề xuất, Vision Tiêu chuẩn, Tiền Phong 3/2/2026",
+      "checked": "2026-12-30",
+      "sources": [
+        {
+          "url": "https://cafef.vn/honda-vision-ban-chenh-gia-gan-5-trieu-dong-tai-dai-ly-188260203160938938.chn",
+          "quote": "Con số này cao hơn mức đề xuất khoảng 2,2 triệu đồng."
+        }
+      ]
+    },
+    {
+      "key": "tet26-sh160-tang",
+      "value": 14,
+      "unit": "triệu đồng",
+      "note": "Mức tăng giá SH160i tại đại lý TP.HCM trong tháng 1/2026, Tuổi Trẻ 24/1/2026",
+      "checked": "2026-12-30",
+      "sources": [
+        {
+          "url": "https://tuoitre.vn/thi-truong-xe-may-can-tet-loan-gia-nguoi-mua-do-mat-cho-xe-20260124085756818.htm",
+          "quote": "thêm khoảng 14 triệu đồng."
+        }
+      ]
+    },
+    {
+      "key": "tet26-vision-sau",
+      "value": 31,
+      "unit": "triệu đồng",
+      "note": "Giá chào bán Vision Tiêu chuẩn sau Tết 2026, Người Quan Sát 6/4/2026",
+      "checked": "2026-12-30",
+      "sources": [
+        {
+          "url": "https://nguoiquansat.vn/cap-nhat-bang-gia-xe-honda-vision-moi-nhat-dau-thang-4-2026-284181.html",
+          "quote": "phiên bản Tiêu chuẩn hiện được chào bán quanh mốc 31 triệu đồng"
+        }
+      ]
+    },
+    {
+      "key": "tet27-honda-qua",
+      "value": 1,
+      "unit": "triệu đồng",
+      "note": "Phiếu phụ kiện hoặc thẻ điện thoại khi mua Vision, LEAD, Air Blade, Vario dịp Tết 2027 (nếu không trúng giải)",
+      "checked": "2026-12-30",
+      "sources": [
+        {
+          "url": "https://baophapluat.vn/honda-viet-nam-trien-khai-chuong-trinh-khuyen-mai-lon-nhat-nam-dip-tet-2027.html",
+          "quote": "phiếu mua sắm phụ kiện trị giá 1 triệu đồng hoặc voucher thẻ điện thoại trị giá 1 triệu đồng"
+        }
+      ]
+    },
+    {
+      "key": "tet27-honda-wave",
+      "value": 5000,
+      "unit": "xe",
+      "note": "Số xe Wave Alpha quay thưởng của Honda dịp Tết 2027",
+      "checked": "2026-12-30",
+      "sources": [
+        {
+          "url": "https://baophapluat.vn/honda-viet-nam-trien-khai-chuong-trinh-khuyen-mai-lon-nhat-nam-dip-tet-2027.html",
+          "quote": "cơ hội nhận một trong 5.000 xe Wave Alpha phiên bản Tiêu chuẩn"
+        }
+      ]
+    },
+    {
+      "key": "tet27-exciter",
+      "value": 2,
+      "unit": "triệu đồng",
+      "note": "Yamaha hỗ trợ người mua Exciter 155 bản ABS, 1/12/2026 đến 31/1/2027",
+      "checked": "2026-12-30",
+      "sources": [
+        {
+          "url": "https://vnexpress.net/co-hoi-nhan-gan-200-xe-may-yamaha-dip-cuoi-nam-5159429.html",
+          "quote": "hãng đưa ra lựa chọn ưu đãi hỗ trợ 2 triệu đồng (bản ABS, mã D191, D194 và D199)"
+        }
+      ]
+    },
+    {
+      "key": "tet27-grande",
+      "value": 2,
+      "unit": "triệu đồng",
+      "note": "Phiếu mua hàng khi mua Yamaha Grande, 1/12/2026 đến 31/1/2027",
+      "checked": "2026-12-30",
+      "sources": [
+        {
+          "url": "https://vnexpress.net/co-hoi-nhan-gan-200-xe-may-yamaha-dip-cuoi-nam-5159429.html",
+          "quote": "Nozza Grande nhận phiếu mua hàng 2 triệu đồng"
+        }
+      ]
+    },
+    {
+      "key": "tet27-doi-xe-sh",
+      "value": 5.5,
+      "unit": "triệu đồng",
+      "note": "Hỗ trợ thu cũ đổi mới tối đa khi lên đời SH tại Honda Thanks Day 9-10/1/2027, Hà Nội",
+      "checked": "2026-12-30",
+      "sources": [
+        {
+          "url": "https://cafef.vn/tin-vui-cho-nguoi-mua-xe-may-honda-188261223135056717.chn",
+          "quote": "lên tới 5,5 triệu đồng khi đổi sang các dòng xe SH"
+        }
+      ]
+    },
+    {
+      "key": "tet27-doi-xe",
+      "value": 3,
+      "unit": "triệu đồng",
+      "note": "Hỗ trợ thu cũ đổi mới tối đa với xe máy khác tại Honda Thanks Day 9-10/1/2027, Hà Nội",
+      "checked": "2026-12-30",
+      "sources": [
+        {
+          "url": "https://cafef.vn/tin-vui-cho-nguoi-mua-xe-may-honda-188261223135056717.chn",
+          "quote": "Đối với những dòng xe máy khác, mức hỗ trợ tối đa là 3 triệu đồng."
+        }
+      ]
+    },
+    {
+      "key": "tet27-vat-sh125",
+      "value": 1.4,
+      "unit": "triệu đồng",
+      "note": "Mức tăng giá SH125i khi VAT về 10%, Dân trí tính ngày 28/12/2026",
+      "checked": "2026-12-30",
+      "sources": [
+        {
+          "url": "https://dantri.com.vn/o-to-xe-may/nhieu-mau-xe-may-co-the-tang-gia-tai-viet-nam-tu-112027-20261228120855266.htm",
+          "quote": "có thể được điều chỉnh tăng hơn 1,4 triệu đồng lên mức 78,09 triệu đồng"
+        }
+      ]
     }
   ]
 }

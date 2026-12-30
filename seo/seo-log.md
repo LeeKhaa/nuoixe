@@ -71,6 +71,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 | 2026-12-29 | bo-tem-kiem-dinh-o-to | bỏ tem kiểm định ô tô |
 | 2026-12-29 | bao-duong-xe-may-bao-nhieu-km | bảo dưỡng xe máy bao nhiêu km |
 | 2026-12-29 | xe-may-dien-tut-pin-nhanh-khi-troi-lanh | xe máy điện tụt pin nhanh khi trời lạnh |
+| 2026-12-30 | nen-mua-xe-may-truoc-hay-sau-tet | nên mua xe máy trước hay sau Tết |
 
 ## Title/meta đã sửa (để đo lại sau ≥ 14 ngày)
 
@@ -96,6 +97,17 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 - **Việc dở**: …
 - **Việc cần quyết định**: …
 -->
+
+### 2026-12-30
+- **GSC** (gói trial không đọc được kỳ trước nên không so sánh): ngày đủ số mới nhất vẫn là 20/12 (515 hiển thị, 4 nhấp); 21–28/12 lần lượt 19, 3, 0, 2, 3, 0, 2, 0 hiển thị. Chưa hồi lại, nguyên nhân chưa chứng minh được. Không trang nào đủ số để sửa title/meta.
+- **Kế hoạch** (Giao bot: không có việc chờ; nhịp đăng chờ chủ web chọn nên giữ 3 bài/ngày): (1) sáng, **thời sự**, mua-ban-gia-xe: "nên mua xe máy trước hay sau Tết" (ưu tiên #2; Dân trí 28/12 về giá xe từ 1/1/2027, CafeF 23/12) — nhu cầu 4 / thời sự 5 / thắng 4 / đa dạng 1 / không trùng 4 = 18/25. (2) trưa, luat-giay-to: "xe máy đi vào đường cao tốc phạt bao nhiêu" (ưu tiên #5, goiY; bài luật xe máy gần nhất 27/12) — 4 / 3 / 4 / 3 / 4 = 18/25. (3) chiều, an-toan-di-lai: "đi xe máy đường dài về quê cần chuẩn bị gì" (ưu tiên #6, goiY) — 4 / 3 / 4 / 3 / 4 = 18/25.
+- **Sáng (8:13)**: viết nen-mua-xe-may-truoc-hay-sau-tet (từ khóa "nên mua xe máy trước hay sau Tết", phụ "mua xe máy trước Tết 2027", "giá xe máy sau Tết", "khuyến mại Honda Tết 2027"; https://camnangxeviet.com/blog/nen-mua-xe-may-truoc-hay-sau-tet, PR #150), cụm Chọn xe. 15 ô mới `tet25-*`, `tet26-*`, `tet27-*`, tra 30/12/2026 (Znews 21/1/2025, Thời báo Tài chính Việt Nam 26/2/2025, Tuổi Trẻ 24/1/2026, Tiền Phong 3/2/2026, Người Quan Sát 6/4/2026, Báo Pháp luật Việt Nam, VnExpress, CafeF 23/12/2026, Dân trí 28/12/2026).
+  - Title, 3 phương án: "…? Coi chừng mua hớ" (chọn: nguyên cụm tìm kiếm ở đầu, chạm nỗi lo mất tiền, không lộ đáp án); "…? Tính lại trước khi đặt cọc"; "…: đừng chỉ nhìn thuế" (bỏ: lộ một phần đáp án).
+  - Kiểm trùng: quy-dinh-giao-thong-moi-tu-1-1-2027 chỉ có mục VAT, bài mới link sang và không chép lại danh sách xe.
+  - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: đối chiếu giá đại lý hai mùa Tết, so phần chênh với phần thuế, phép trừ chênh giá và quà để chọn mua hay chờ; (3) số có nguồn, phần tự tính ghi giả định; (4) VAT 8% hết 31/12/2026, Bộ Tài chính đã trả lời không kéo dài; (4b) khác nhóm hai bài còn lại; (4c) nói rõ nguồn ghi khác nhau về giá sau Tết 2026, hai cửa hàng khác nhau, giá sau Tết không chắc giảm; (5) không trùng; (6) link /gia-lan-banh, /tra-gop-xe-may, /chon-xe-may, 1 trang xe, 2 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: không chạy gói, rà theo tiêu chí trong dang-bai.md.
+  - Ảnh: Pixabay 5978350 (thumbnail), ảnh Vision và SH từ trang sản phẩm Honda Việt Nam, Pexels 8712823.
+- **Sự cố đã xử lý**: test danh sách blog đọc nhầm tệp `2.data` làm mọi bài mới trượt CI; luồng SEO kỹ thuật sửa ở PR #149.
+- **Việc cần quyết định**: /bang-so-lieu đã khoảng 863 KB trên trần 900 KB, còn chỗ khoảng 25 ô `sl.*`.
 
 ### 2026-12-29
 - **GSC** (gói trial không đọc được kỳ trước nên không so sánh): ngày đủ số mới nhất vẫn là 20/12 (515 hiển thị, 4 nhấp); 21–27/12 lần lượt 19, 3, 0, 2, 3, 0, 2 hiển thị. Bảy ngày liền gần bằng 0, chưa có dấu hiệu hồi lại. Nguyên nhân chưa chứng minh được, xem `seo/ra-soat-3-ngay.md`. Không trang nào đủ số để sửa title/meta.
