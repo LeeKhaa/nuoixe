@@ -1,5 +1,5 @@
 {
-  "hash": "3e9adf07df5e",
+  "hash": "3f25f5158094",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,21 +11,8 @@
         800,
         1200
       ],
-      "spec": "tim:vietnam motorbike luggage highway:1:pexels",
+      "spec": "pexels:37981415",
       "nguon": "pexels",
-      "query": "vietnam motorbike luggage highway",
-      "chon": 1,
-      "chosen": "pexels:37981415",
-      "ungVien": [
-        "pexels:37981415",
-        "pexels:20256226",
-        "pexels:18038726",
-        "pexels:27054236",
-        "pexels:1190869",
-        "pexels:9153151",
-        "pexels:5363583",
-        "pexels:36336787"
-      ],
       "moTa": "Motorcycle ready for adventure on the Hà Giang Loop in Vietnam.",
       "credit": "Ảnh: Duong Nguyen · Pexels",
       "artist": "Duong Nguyen",
@@ -41,26 +28,13 @@
         800,
         1200
       ],
-      "spec": "tim:vietnam scooter loaded bags:1:pexels",
+      "spec": "pexels:37451823",
       "nguon": "pexels",
-      "query": "vietnam scooter loaded bags",
-      "chon": 1,
-      "chosen": "pexels:36681460",
-      "ungVien": [
-        "pexels:36681460",
-        "pexels:37451823",
-        "pexels:34971524",
-        "pexels:40664547",
-        "pexels:34971522",
-        "pexels:32630924",
-        "pexels:24596047",
-        "pexels:37047922"
-      ],
-      "moTa": "Motorbike with pink helmet parked against city wall featuring informational health posters.",
-      "credit": "Ảnh: Thang Nguyen · Pexels",
-      "artist": "Thang Nguyen",
+      "moTa": "A motorbike rider transports goods piled high on a busy street in Bắc Ninh, Vietnam.",
+      "credit": "Ảnh: Hưng Phạm · Pexels",
+      "artist": "Hưng Phạm",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/motorbike-parked-on-urban-street-by-informational-poster-36681460/"
+      "source": "https://www.pexels.com/photo/motorbike-loaded-with-goods-in-b-c-ninh-vietnam-37451823/"
     },
     {
       "file": "3.jpg",
@@ -71,26 +45,13 @@
         800,
         1200
       ],
-      "spec": "tim:vietnam mechanic motorbike wheel repair:1:pexels",
+      "spec": "pexels:12741656",
       "nguon": "pexels",
-      "query": "vietnam mechanic motorbike wheel repair",
-      "chon": 1,
-      "chosen": "pexels:18715304",
-      "ungVien": [
-        "pexels:18715304",
-        "pexels:41067372",
-        "pexels:3806275",
-        "pexels:29408661",
-        "pexels:37811569",
-        "pexels:12741656",
-        "pexels:36875807",
-        "pexels:36875806"
-      ],
-      "moTa": "A mechanic working outdoors repairing a motorbike rear wheel with tools scattered around.",
-      "credit": "Ảnh: Hiep Nguyen · Pexels",
-      "artist": "Hiep Nguyen",
+      "moTa": "Mechanic performing maintenance on a scooter in an indoor repair shop setting.",
+      "credit": "Ảnh: Quang Nguyen Vinh · Pexels",
+      "artist": "Quang Nguyen Vinh",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/man-fixing-rear-wheel-of-motorbike-18715304/"
+      "source": "https://www.pexels.com/photo/a-mechanic-checking-the-gray-motorcycle-12741656/"
     },
     {
       "file": "4.jpg",
@@ -101,26 +62,13 @@
         800,
         1200
       ],
-      "spec": "tim:vietnam roadside coffee motorbike rest:1:pexels",
+      "spec": "pexels:1190869",
       "nguon": "pexels",
-      "query": "vietnam roadside coffee motorbike rest",
-      "chon": 1,
-      "chosen": "pexels:14024412",
-      "ungVien": [
-        "pexels:14024412",
-        "pexels:34518475",
-        "pexels:29841943",
-        "pexels:32381153",
-        "pexels:14024410",
-        "pexels:27582048",
-        "pexels:41421009",
-        "pexels:6426067"
-      ],
-      "moTa": "Colorful motorcycles parked outside a traditional Vietnamese restaurant.",
-      "credit": "Ảnh: Quang Nguyen Vinh · Pexels",
-      "artist": "Quang Nguyen Vinh",
+      "moTa": "Asian man in leather jacket resting with motorbike on a scenic Vietnamese road.",
+      "credit": "Ảnh: Dương Nhân · Pexels",
+      "artist": "Dương Nhân",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/motorcycles-parked-in-front-of-a-supermarket-14024412/"
+      "source": "https://www.pexels.com/photo/photo-of-man-sitting-on-motorcycle-1190869/"
     }
   ]
 }
