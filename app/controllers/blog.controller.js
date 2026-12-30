@@ -217,7 +217,7 @@ const GROUPS = [
   ['Số có nguồn', /^sl\./],
   ['Khác', /./],
 ];
-const carRows = (n, slug) => Object.keys(CAR_KEYS).map((k) => ({ key: `${slug}.${k}`, tag: `{{${slug}.${k}}}`, note: CAR_KEYS[k], value: n[`${slug}.${k}`] }));
+const carRows = (n, slug) => Object.keys(CAR_KEYS).map((k) => ({ key: `${slug}.${k}`, note: CAR_KEYS[k], value: n[`${slug}.${k}`] }));
 export function soLieu() {
   const n = numbers();
   const notes = Object.fromEntries(researched().flatMap((it) => [[`sl.${it.key}`, it.note], [`sl.${it.key}.ngay`, `ngày tra số ${it.key}`]]));
@@ -226,7 +226,7 @@ export function soLieu() {
   const general = Object.keys(n).filter((k) => !carSet.has(k.split('.')[0]));
   const used = new Set();
   const groups = GROUPS.map(([name, re]) => {
-    const rows = general.filter((k) => !used.has(k) && re.test(k)).map((k) => { used.add(k); return { key: k, tag: `{{${k}}}`, note: GENERAL_KEYS[k] || notes[k] || '', value: n[k] }; });
+    const rows = general.filter((k) => !used.has(k) && re.test(k)).map((k) => { used.add(k); return { key: k, note: GENERAL_KEYS[k] || notes[k] || '', value: n[k] }; });
     return { name, rows };
   }).filter((g) => g.rows.length);
   return {
