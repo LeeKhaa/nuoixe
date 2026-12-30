@@ -1,8 +1,8 @@
 ---
 title: "Đi xe máy đường dài cần chuẩn bị gì? Đừng vội chằng đồ"
 description: "Đi xe máy đường dài cần chuẩn bị gì để về quê Tết an toàn? Xe chở được bao nhiêu đồ, mấy tiếng nên nghỉ, món nào hay quên? Xem kỹ trước khi nổ máy."
-date: 2026-12-30T16:40
-draft: true
+date: 2026-12-30T16:25
+reviewed: 2026-12-30
 keyword: "đi xe máy đường dài cần chuẩn bị gì"
 category: kien-thuc
 tool: /chi-phi-nuoi-xe
