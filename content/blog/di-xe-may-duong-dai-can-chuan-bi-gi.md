@@ -8,18 +8,14 @@ category: kien-thuc
 tool: /chi-phi-nuoi-xe
 cars: [wave-alpha-110, vision, lead-125, air-blade-160]
 anh:
-  - tim: "vietnam motorbike luggage highway"
-    nguon: pexels
-    alt: "Xe máy chở hành lý đi đường dài về quê"
-  - tim: "vietnam scooter loaded bags"
-    nguon: pexels
-    alt: "Xe máy chằng nhiều đồ phía sau yên"
-  - tim: "vietnam mechanic motorbike wheel repair"
-    nguon: pexels
-    alt: "Thợ kiểm tra bánh sau xe máy trước chuyến đi xa"
-  - tim: "vietnam roadside coffee motorbike rest"
-    nguon: pexels
-    alt: "Người đi xe máy dừng nghỉ ở quán ven đường"
+  - pexels: "37981415"
+    alt: "Xe máy buộc sẵn túi hành lý trước chuyến đi đường dài"
+  - pexels: "37451823"
+    alt: "Xe máy chằng hàng cao quá đầu người lái ở Bắc Ninh"
+  - pexels: "12741656"
+    alt: "Thợ kiểm tra xe tay ga trên bàn nâng trong xưởng"
+  - pexels: "1190869"
+    alt: "Người đi xe máy chở hành lý dừng nghỉ ven đường"
 summary: "Thùng quà buộc sau yên, ba lô treo trước, thêm người ngồi sau, vậy là lên đường về quê. Đi xe máy đường dài cần chuẩn bị gì thì ai cũng kể được vài món, nhưng ít người biết chiếc xe của mình chịu được bao nhiêu. Dành vài phút xem bảng tải theo từng xe và lịch nghỉ trước khi chằng đồ."
 faq:
   - q: "Buồn ngủ thì uống cà phê rồi chạy tiếp được không?"
@@ -63,7 +59,7 @@ Muốn chở thùng nặng phía sau, bạn cần baga rời bắt vào khung v�
 
 Vì sao phải tính kỹ vậy? Sách Vision cảnh báo chở quá tải làm giảm khả năng điều khiển, khả năng phanh và độ ổn định. Đi phố chậm bạn khó nhận ra, đến lúc phanh gấp trên quốc lộ thì đã muộn.
 
-![Xe máy chằng nhiều đồ phía sau yên](anh-2)
+![Xe máy chằng hàng cao quá đầu người lái ở Bắc Ninh](anh-2)
 
 ## Chằng đồ thế nào để không bị phạt?
 
@@ -89,7 +85,7 @@ Nên mang xe đi kiểm tra **trước chuyến đi một đến hai tuần**. S
 
 **Lốp.** Đây là chỗ thay đổi theo số người ngồi. Đi một mình, lốp sau Wave Alpha cần {{sl.dx-lop-sau-1}}. Có người ngồi sau, sách ghi tới {{sl.dx-lop-sau-2}}. Future 125 và Air Blade 125 cũng vậy. Trong khi đó Vision giữ nguyên {{sl.dx-lop-sau-1}} cho cả hai trường hợp. Đo khi lốp còn nguội, tức là trước lúc chạy. Cách soi gai và vết nứt có ở bài [lốp xe máy bao lâu thay](/blog/lop-xe-may-bao-lau-thay).
 
-![Thợ kiểm tra bánh sau xe máy trước chuyến đi xa](anh-3)
+![Thợ kiểm tra xe tay ga trên bàn nâng trong xưởng](anh-3)
 
 **Phanh.** Bóp thử phanh trước, phanh sau khi xe chở đủ tải, vì lúc đó quãng phanh dài hơn. Tay phanh bóp sát tay ga hay có tiếng rít kim loại thì đưa thợ xem, đừng tự xử lý.
 
@@ -117,7 +113,7 @@ Bảng dưới tính theo tốc độ trung bình {{sl.dx-toc-do-tb}} mà Znews 
 
 Nhìn hàng cuối là thấy: quê xa cỡ {{sl.dx-que-xa}} thì nên chia hai ngày và đặt chỗ ngủ trước. Chạy liền một mạch, bạn sẽ đi những km cuối vào ban đêm, đúng lúc mệt nhất.
 
-![Người đi xe máy dừng nghỉ ở quán ven đường](anh-4)
+![Người đi xe máy chở hành lý dừng nghỉ ven đường](anh-4)
 
 Ngày cao điểm còn chậm hơn nhiều. Sau Tết 2026, một gia đình kể trên Tuổi Trẻ (23/2/2026) rằng quãng {{sl.dx-ket-xe}} trở lại TP.HCM mất hơn 8 tiếng, còn người nhà đi xe máy cũng mất khoảng 7 tiếng. Đừng nghĩ xe máy thì luôn lách được. Lệch đi một ngày, hoặc xuất phát từ sáng sớm, đáng giá hơn cố chạy nhanh.
 
