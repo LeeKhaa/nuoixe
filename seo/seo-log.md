@@ -106,7 +106,8 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
   - Kiểm trùng: quy-dinh-giao-thong-moi-tu-1-1-2027 chỉ có mục VAT, bài mới link sang và không chép lại danh sách xe.
   - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: đối chiếu giá đại lý hai mùa Tết, so phần chênh với phần thuế, phép trừ chênh giá và quà để chọn mua hay chờ; (3) số có nguồn, phần tự tính ghi giả định; (4) VAT 8% hết 31/12/2026, Bộ Tài chính đã trả lời không kéo dài; (4b) khác nhóm hai bài còn lại; (4c) nói rõ nguồn ghi khác nhau về giá sau Tết 2026, hai cửa hàng khác nhau, giá sau Tết không chắc giảm; (5) không trùng; (6) link /gia-lan-banh, /tra-gop-xe-may, /chon-xe-may, 1 trang xe, 2 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: không chạy gói, rà theo tiêu chí trong dang-bai.md.
   - Ảnh: Pixabay 5978350 (thumbnail), ảnh Vision và SH từ trang sản phẩm Honda Việt Nam, Pexels 8712823.
-- **Việc cần quyết định**: `tests/build.test.js` dòng 314 liệt kê cả tệp `2.data` trong dist/blog/trang/ rồi mở như thư mục (ENOTDIR). Main còn xanh, nhưng thêm một bài mới là bài lãi phẳng sang trang 3 và test đỏ, nên mọi bài mới bị chặn. Sửa: chỉ lấy mục có tên toàn chữ số. Ngoài ra /bang-so-lieu đã khoảng 863 KB trên trần 900 KB, còn chỗ khoảng 25 ô `sl.*`.
+- **Sự cố đã xử lý**: test danh sách blog đọc nhầm tệp `2.data` làm mọi bài mới trượt CI; luồng SEO kỹ thuật sửa ở PR #149.
+- **Việc cần quyết định**: /bang-so-lieu đã khoảng 863 KB trên trần 900 KB, còn chỗ khoảng 25 ô `sl.*`.
 
 ### 2026-12-29
 - **GSC** (gói trial không đọc được kỳ trước nên không so sánh): ngày đủ số mới nhất vẫn là 20/12 (515 hiển thị, 4 nhấp); 21–27/12 lần lượt 19, 3, 0, 2, 3, 0, 2 hiển thị. Bảy ngày liền gần bằng 0, chưa có dấu hiệu hồi lại. Nguyên nhân chưa chứng minh được, xem `seo/ra-soat-3-ngay.md`. Không trang nào đủ số để sửa title/meta.
