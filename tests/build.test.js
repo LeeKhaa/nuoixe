@@ -311,7 +311,9 @@ test('4 bài blog có trang, có trong sitemap và RSS; không còn {{ }} chưa 
     for (const t of p.toc) assert.match(html, new RegExp(`<h2 id="${t.id}">`), `${p.slug}#${t.id}`);
   }
   // Bài cũ có thể đã sang trang 2, 3… của danh sách (bài mới đăng mỗi ngày)
-  const lists = ['/blog/index.html', ...fs.readdirSync(new URL('../dist/blog/trang/', import.meta.url)).map((n) => `/blog/trang/${n}/index.html`)];
+  // Cạnh thư mục 2, 3… còn có tệp 2.data của React Router: chỉ lấy thư mục số
+  const nums = fs.readdirSync(new URL('../dist/blog/trang/', import.meta.url)).filter((n) => /^\d+$/.test(n));
+  const lists = ['/blog/index.html', ...nums.map((n) => `/blog/trang/${n}/index.html`)];
   assert.ok(lists.some((f) => read(f).includes('href="/blog/lai-phang-va-lai-giam-dan"')), 'danh sách blog thiếu bài lãi phẳng');
 });
 
