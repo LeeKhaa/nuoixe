@@ -8,13 +8,15 @@ category: luat-xe
 tool: /muc-phat-xe-may
 cars: []
 anh:
-  - tim: "hanoi highway traffic motorbike"
+  - tim: "Thang Long Boulevard Hanoi"
+    nguon: commons
     alt: "Đường lớn đông xe ở Hà Nội"
-  - tim: "elevated road vietnam city"
-    alt: "Đường trên cao trong thành phố"
-  - tim: "motorbike rider phone map vietnam"
+  - pexels: "10098517"
+    alt: "Xe máy đi dưới gầm cầu cạn trên cao ở Hà Nội"
+  - tim: "motorbike driver using phone hanoi"
     alt: "Người đi xe máy xem bản đồ trên điện thoại"
-  - tim: "vietnam expressway"
+  - tim: "Vietnam expressway"
+    nguon: commons
     alt: "Ô tô chạy trên đường cao tốc"
 summary: "Bản đồ chỉ rẽ phải, đường trước mặt rộng và vắng, tới lúc ô tô vút qua sát tay lái mới biết mình đang ở trên cao tốc. Xe máy đi vào cao tốc phạt bao nhiêu là một chuyện, ra khỏi đó sao cho an toàn còn đáng lo hơn. Xem trước cách nhận ra đường cấm và việc cần làm nếu lỡ vào."
 faq:
@@ -51,7 +53,7 @@ Dòng "số lần" là phép chia của bài, tính cho các lần bị xử ph�
 
 Với Vành đai 2 trên cao, VOV Giao thông ngày 3/8/2026 trả lời thính giả rằng xe máy bị phạt theo lỗi đi vào đường cấm. Đường này dành riêng cho ô tô nhưng là đường trong đô thị. Nếu gây tai nạn ở đó, mức phạt nhảy lên {{sl.phat-dien-thoai-tai-nan-tu}} đến {{sl.phat-dien-thoai-tai-nan-den}} và trừ 10 điểm.
 
-![Đường trên cao trong thành phố](anh-2)
+![Xe máy đi dưới gầm cầu cạn trên cao ở Hà Nội](anh-2)
 
 Người ở TP.HCM có thêm một đoạn cần nhớ. Ngày 28/12/2026, {{sl.xmct-vd3-hcm}} đường trên cao của Vành đai 3 vừa thông xe, từ nút Tân Vạn tới nút cao tốc TP.HCM – Long Thành – Dầu Giây. Theo Thanh Niên cùng ngày, xe mô tô, xe gắn máy và người đi bộ không được vào. Đường mới mở là lúc dễ nhầm nhất, vì bản đồ trên điện thoại có thể chưa kịp cập nhật.
 
