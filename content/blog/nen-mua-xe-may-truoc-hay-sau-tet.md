@@ -101,7 +101,7 @@ Ai ở Hà Nội và định đổi xe cũ có thêm một mốc: sự kiện c�
 
 **Lấy phần cửa hàng bán chênh, trừ đi quà bạn thật sự dùng.** Ra số dương và lớn thì nên chờ, gần 0 hoặc âm thì mua được.
 
-Thử với Vision bản Tiêu chuẩn. Doanh nghiệp và Kinh tế Xanh ghi giá đại lý tháng 12/2026 từ {{sl.vision-dl-tu}}, còn giá đề xuất là {{vision.gia}}, tức chênh khoảng 1,5 triệu đồng. Trừ phiếu quà {{sl.tet27-honda-qua}}, chờ qua Tết chỉ lợi chừng nửa triệu, mà cũng chưa chắc giá sẽ hạ. **Vậy cần đi ngay thì mua bây giờ không thiệt bao nhiêu.** Nhưng nếu sang cuối tháng 1 cửa hàng đẩy phần chênh lên như năm ngoái, chờ lại có lợi hơn.
+Thử với Vision bản Tiêu chuẩn. Doanh nghiệp và Kinh tế Xanh ghi giá đại lý tháng 12/2026 từ {{sl.vision-dl-tu}}, còn giá đề xuất là {{vision.gia}}, tức chênh khoảng 1,5 triệu đồng. Trừ phiếu quà {{sl.tet27-honda-qua}}, chờ qua Tết chỉ lợi chừng nửa triệu, mà cũng chưa chắc giá sẽ hạ. **Vậy cần đi ngay thì mua bây giờ không thiệt bao nhiêu.** Nhưng nếu sang cuối tháng 1 cửa hàng đẩy phần chênh lên như mùa Tết 2026, chờ lại có lợi hơn.
 
 | Tình huống của bạn | Nên làm |
 |---|---|
