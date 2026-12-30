@@ -8,15 +8,13 @@ category: luat-xe
 tool: /muc-phat-xe-may
 cars: []
 anh:
-  - tim: "Thang Long Boulevard Hanoi"
-    nguon: commons
+  - tim: "vietnam highway cars trucks daytime"
     alt: "Đường lớn đông xe ở Hà Nội"
   - pexels: "10098517"
     alt: "Xe máy đi dưới gầm cầu cạn trên cao ở Hà Nội"
   - tim: "motorbike driver using phone hanoi"
     alt: "Người đi xe máy xem bản đồ trên điện thoại"
-  - tim: "Vietnam expressway"
-    nguon: commons
+  - tim: "highway hanoi cars bridge day"
     alt: "Ô tô chạy trên đường cao tốc"
 summary: "Bản đồ chỉ rẽ phải, đường trước mặt rộng và vắng, tới lúc ô tô vút qua sát tay lái mới biết mình đang ở trên cao tốc. Xe máy đi vào cao tốc phạt bao nhiêu là một chuyện, ra khỏi đó sao cho an toàn còn đáng lo hơn. Xem trước cách nhận ra đường cấm và việc cần làm nếu lỡ vào."
 faq:
@@ -35,7 +33,7 @@ faq:
 
 Sáu điểm là một nửa số điểm của bằng. Bị xử phạt lỗi này hai lần khác nhau, trong lúc điểm chưa kịp phục hồi, là bằng về 0. Khi đó phải chờ ít nhất 6 tháng mới được dự kiểm tra để lấy lại điểm. Cách tính đầy đủ có ở bài [trừ điểm bằng lái xe máy](/blog/tru-diem-bang-lai-xe-may).
 
-Nếu tra trên mạng, bạn sẽ còn gặp mức "2 đến 3 triệu đồng, tước bằng 3 đến 5 tháng". Đó là mức cũ của Nghị định 100/2019. Từ 1/1/2025, lỗi này chuyển sang trừ điểm và tiền phạt tăng gấp đôi. Vài bài báo sau mốc đó vẫn chép nhầm phần tước bằng, nên khi nhận biên bản hãy đối chiếu với điều khoản ở trên.
+Nếu tra trên mạng, bạn sẽ còn gặp mức "2 đến 3 triệu đồng, tước bằng 3 đến 5 tháng". Đó là mức cũ của Nghị định 100/2019. Từ 1/1/2025, lỗi này chuyển sang trừ điểm và tiền phạt tăng gấp đôi. Vài bài báo sau mốc đó vẫn ghi kèm phần tước bằng, nên khi nhận biên bản hãy đối chiếu với điều khoản ở trên.
 
 ## Đường cao tốc hay đường cấm xe máy: tiền phạt khác nhau thế nào?
 
@@ -55,7 +53,7 @@ Với Vành đai 2 trên cao, VOV Giao thông ngày 3/8/2026 trả lời thính 
 
 ![Xe máy đi dưới gầm cầu cạn trên cao ở Hà Nội](anh-2)
 
-Người ở TP.HCM có thêm một đoạn cần nhớ. Ngày 28/12/2026, {{sl.xmct-vd3-hcm}} đường trên cao của Vành đai 3 vừa thông xe, từ nút Tân Vạn tới nút cao tốc TP.HCM – Long Thành – Dầu Giây. Theo Thanh Niên cùng ngày, xe mô tô, xe gắn máy và người đi bộ không được vào. Đường mới mở là lúc dễ nhầm nhất, vì bản đồ trên điện thoại có thể chưa kịp cập nhật.
+Người ở TP.HCM có thêm một đoạn cần nhớ. Ngày 28/12/2026, {{sl.xmct-vd3-hcm}} đường trên cao của Vành đai 3 vừa thông xe, từ nút Tân Vạn tới nút cao tốc TP.HCM – Long Thành – Dầu Giây. Theo Thanh Niên cùng ngày, xe mô tô, xe gắn máy và người đi bộ không được vào. Đường mới mở càng dễ nhầm, vì bản đồ trên điện thoại có thể chưa kịp cập nhật.
 
 Vì vậy, khi nhận biên bản hay thông báo, hãy đọc **tên lỗi** trước rồi mới nhìn số tiền. Đoạn đường bạn đi không phải cao tốc mà bị ghi lỗi vào cao tốc thì bạn có quyền hỏi lại và xem hình ảnh.
 
@@ -63,7 +61,7 @@ Vì vậy, khi nhận biên bản hay thông báo, hãy đọc **tên lỗi** tr
 
 **Vẫn bị phạt.** VOV Giao thông ngày 13/12/2026 trả lời đúng câu này cho một thính giả ở Hải Phòng: đi nhầm do ứng dụng chỉ đường "không phải là căn cứ đương nhiên để được miễn xử phạt". Người lái phải nhìn biển báo, ứng dụng chỉ để tham khảo.
 
-Phần lớn ca đi nhầm kiểu này tránh được bằng hai cài đặt, theo hướng dẫn của Znews ngày 14/2/2024:
+Znews ngày 14/2/2024 chỉ hai cài đặt giúp giảm nguy cơ bị dẫn nhầm:
 
 1. **Đổi phương tiện sang xe máy.** Lần đầu mở, Google Maps mặc định tìm đường cho ô tô. Để nguyên như vậy thì ứng dụng dẫn bạn lên cao tốc là đúng ý nó.
 2. **Bật "Tránh trạm thu phí".** Ứng dụng sẽ né đường có thu phí, trong đó có nhiều tuyến cao tốc. Cách này không chặn được hết, vì có tuyến không đặt trạm.

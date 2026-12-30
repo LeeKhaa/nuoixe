@@ -72,6 +72,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 | 2026-12-29 | bao-duong-xe-may-bao-nhieu-km | bảo dưỡng xe máy bao nhiêu km |
 | 2026-12-29 | xe-may-dien-tut-pin-nhanh-khi-troi-lanh | xe máy điện tụt pin nhanh khi trời lạnh |
 | 2026-12-30 | nen-mua-xe-may-truoc-hay-sau-tet | nên mua xe máy trước hay sau Tết |
+| 2026-12-30 | xe-may-di-vao-cao-toc-phat-bao-nhieu | xe máy đi vào cao tốc phạt bao nhiêu |
 
 ## Title/meta đã sửa (để đo lại sau ≥ 14 ngày)
 
