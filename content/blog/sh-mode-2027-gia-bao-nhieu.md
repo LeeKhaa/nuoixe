@@ -131,7 +131,7 @@ SH Mode nặng {{sh-mode-125.kg}}, yên cao {{sh-mode-125.yen}}. Người thấp
 ## Mua trước 1/1/2027 hay đợi?
 
 - **Mua ngay** nếu cửa hàng chốt giá sát đề xuất, có sẵn đúng màu và xuất hóa đơn trước 31/12. Bạn tránh được hơn 1 triệu đồng tiền thuế.
-- **Đợi** nếu cửa hàng đang đòi chênh cao. Phần thuế nhỏ hơn mức chênh đó. Dù vậy, cận Tết nhiều người mua xe, nên không ai chắc giá đại lý sẽ hạ tiếp.
+- **Đợi** nếu cửa hàng đang đòi chênh cao. Phần thuế nhỏ hơn mức chênh đó. Dù vậy, cận Tết nhiều người mua xe, nên không ai chắc giá đại lý sẽ hạ tiếp. Giá hai mùa Tết gần đây có trong bài [nên mua xe máy trước hay sau Tết](/blog/nen-mua-xe-may-truoc-hay-sau-tet).
 - **Đừng cọc vội** nếu nơi bán không ghi được ngày giao xe và ngày xuất hóa đơn.
 
 Mang năm câu này theo khi đi hỏi giá:

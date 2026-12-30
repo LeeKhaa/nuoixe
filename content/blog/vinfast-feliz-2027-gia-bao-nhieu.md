@@ -76,7 +76,7 @@ Một cửa hàng xe điện VinFast ước tính đường thật thường ng�
 
 ## Bạn có cần viên pin thứ hai không?
 
-**Phần lớn người đi làm trong phố không cần.** Bảng dưới do bài tự tính. Quãng đường đã trừ hao 30%. Tiền điện tính theo giá sinh hoạt bậc 3 từ 01/11/2026, cộng VAT 10%.
+**Phần lớn người đi làm trong phố không cần.** Bảng dưới do bài tự tính. Quãng đường đã trừ hao 30%; ngày rét có thể hụt thêm, lý do có trong bài [xe máy điện tụt pin nhanh khi trời lạnh](/blog/xe-may-dien-tut-pin-nhanh-khi-troi-lanh). Tiền điện tính theo giá sinh hoạt bậc 3 từ 01/11/2026, cộng VAT 10%.
 
 | Mỗi ngày đi | Một viên pin đi được | Tiền điện mỗi ngày | Tiền xăng Honda Vision mỗi ngày |
 |---|---|---|---|
