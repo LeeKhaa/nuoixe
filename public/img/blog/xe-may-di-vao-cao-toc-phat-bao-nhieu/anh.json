@@ -1,0 +1,142 @@
+{
+  "hash": "58ad5ee8f8d3",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:hanoi highway traffic motorbike:1:",
+      "nguon": "pexels",
+      "query": "hanoi highway traffic motorbike",
+      "chon": 1,
+      "chosen": "pexels:10822385",
+      "ungVien": [
+        "pexels:10822385",
+        "pexels:39623582",
+        "pexels:36660890",
+        "pexels:30726387",
+        "pexels:39014977",
+        "pexels:36714004",
+        "pexels:37045909",
+        "pexels:37881464",
+        "pixabay:599203",
+        "pixabay:599202",
+        "pixabay:6753797",
+        "pixabay:6674136"
+      ],
+      "moTa": "Vibrant night scene of bustling traffic under city lights in Hanoi, Vietnam.",
+      "credit": "Ảnh: Anh Tuan · Pexels",
+      "artist": "Anh Tuan",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/cars-on-road-during-night-time-10822385/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:elevated road vietnam city:1:",
+      "nguon": "pexels",
+      "query": "elevated road vietnam city",
+      "chon": 1,
+      "chosen": "pexels:34635214",
+      "ungVien": [
+        "pexels:34635214",
+        "pexels:17703406",
+        "pexels:6875218",
+        "pexels:33578158",
+        "pexels:10098517",
+        "pexels:38818189",
+        "pexels:33313044",
+        "pexels:38675156",
+        "pixabay:9246188",
+        "pixabay:6567271",
+        "pixabay:7280900",
+        "pixabay:5772121"
+      ],
+      "moTa": "An aerial shot showcasing highway construction and traffic in Ho Chi Minh City, Vietnam.",
+      "credit": "Ảnh: Cầu Đường Việt Nam · Pexels",
+      "artist": "Cầu Đường Việt Nam",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/aerial-view-of-urban-highway-construction-in-vietnam-34635214/"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:motorbike rider phone map vietnam:1:",
+      "nguon": "pexels",
+      "query": "motorbike rider phone map vietnam",
+      "chon": 1,
+      "chosen": "pexels:7362955",
+      "ungVien": [
+        "pexels:7362955",
+        "pexels:29940640",
+        "pexels:4413760",
+        "pexels:37881461",
+        "pexels:4413756",
+        "pexels:6426067",
+        "pexels:30726385",
+        "pexels:35774329",
+        "pixabay:6950344",
+        "pixabay:1869510",
+        "pixabay:4187586",
+        "pixabay:5843476"
+      ],
+      "moTa": "A delivery rider checks directions on a smartphone mounted on a scooter outdoors.",
+      "credit": "Ảnh: RDNE Stock project · Pexels",
+      "artist": "RDNE Stock project",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/man-in-helmet-looking-at-his-smart-phone-fixed-to-a-scooter-handlebars-7362955/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:vietnam expressway:1:",
+      "nguon": "pexels",
+      "query": "vietnam expressway",
+      "chon": 1,
+      "chosen": "pexels:790076",
+      "ungVien": [
+        "pexels:790076",
+        "pexels:33563533",
+        "pexels:2171326",
+        "pexels:38675156",
+        "pexels:6347295",
+        "pexels:6347297",
+        "pexels:25485220",
+        "pexels:8228865",
+        "pixabay:6934677",
+        "pixabay:3358841",
+        "pixabay:6567271",
+        "pixabay:3373277"
+      ],
+      "moTa": "A straight, empty highway under a bright sky in Nha Trang, Vietnam, with distant views and clear road markings.",
+      "credit": "Ảnh: Nam Phong Bùi · Pexels",
+      "artist": "Nam Phong Bùi",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/hi-way-road-790076/"
+    }
+  ]
+}
