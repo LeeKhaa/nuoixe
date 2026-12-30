@@ -619,10 +619,10 @@ test('trang ẩn /bang-so-lieu: đủ mọi ô số liệu, noindex, không vào
     if (i >= 0) assert.equal(String(car.values[slug][i]), String(n[k]).replace(/&amp;/g, '&'), k);
     else assert.ok(html.includes(`data-copy="${k}"`), k);
   }
-  // Mỗi số research mới (data/so-lieu-blog.json) thêm khoảng 0,7 KB và 2 dòng; trang ẩn, noindex, chỉ dùng khi viết bài
+  // Mỗi số research mới (data/so-lieu-blog.json) thêm khoảng 1,2 KB và 2 dòng (số + ngày tra); trang ẩn, noindex, chỉ dùng khi viết bài
   // Bản React gửi kèm dữ liệu trang để hydrate nên nặng gần gấp đôi HTML
   assert.ok(Buffer.byteLength(html) < 900_000, `trang nặng ${Buffer.byteLength(html)} byte`);
-  assert.ok((html.match(/<tr/g) || []).length < 1500, 'trang ẩn quá nhiều dòng');
+  assert.ok((html.match(/<tr/g) || []).length < 1800, 'trang ẩn quá nhiều dòng');
   assert.ok(html.includes('<meta name="robots" content="noindex">'));
   assert.doesNotMatch(fs.readFileSync(new URL('../dist/sitemap.xml', import.meta.url), 'utf8'), /bang-so-lieu/);
 });

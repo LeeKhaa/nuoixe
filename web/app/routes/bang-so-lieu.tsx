@@ -4,7 +4,7 @@ import type { Route } from './+types/bang-so-lieu';
 import type { PageData } from '../types/page';
 import { blog } from '../lib/legacy';
 
-type Row = { key: string; tag: string; note: string; value: string | number };
+type Row = { key: string; note: string; value: string | number };
 type Data = PageData & {
   count: number; example: string; groups: { name: string; rows: Row[] }[];
   cars: { slug: string; name: string }[]; firstRows: Row[]; carJson: string;
@@ -32,8 +32,8 @@ function Table({ rows, words }: { rows: Row[]; words: string[] }) {
       <tbody>{rows.map((r) => {
         const q = `${r.key} ${r.note}`;
         return (
-          <tr key={r.key} data-q={q} hidden={!words.every((w) => fold(q).includes(w))}>
-            <td><code>{r.tag}</code></td><td data-l="">{r.note}</td><td className="is-num" data-l="Số hiện tại">{r.value}</td><td className="is-num" data-l=""><CopyBtn k={r.key} /></td>
+          <tr key={r.key} hidden={!words.every((w) => fold(q).includes(w))}>
+            <td><code>{`{{${r.key}}}`}</code></td><td data-l="">{r.note}</td><td className="is-num" data-l="Số hiện tại">{r.value}</td><td className="is-num" data-l=""><CopyBtn k={r.key} /></td>
           </tr>
         );
       })}</tbody>
@@ -54,7 +54,7 @@ export default function BangSoLieu({ loaderData: d }: Route.ComponentProps) {
   const data = useMemo(() => JSON.parse(d.carJson) as Cars, [d.carJson]);
   const carRows: Row[] = car === d.cars[0]?.slug ? d.firstRows : data.keys.map((k, i) => {
     const key = `${car}.${k}`;
-    return { key, tag: `{{${key}}}`, note: data.notes[i], value: String(data.values[car]?.[i] ?? '') };
+    return { key, note: data.notes[i], value: String(data.values[car]?.[i] ?? '') };
   });
   return (
     <div className="container sl-page">
