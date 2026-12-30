@@ -20,6 +20,14 @@ Công cụ rà: `npm run build && node scripts/kiem-seo.js` (thêm `--chi-tiet` 
 
 ## Nhật ký
 
+### 2026-12-30 — NHANH (SEO Executive, thứ Tư)
+- **Build/test**: `main` 68c7862, `npm test` 358 test, 0 lỗi (1 bỏ qua), 1.327 file HTML, sitemap 1.057 URL, 7 redirect, sâu nhất 3 click.
+- **Rà toàn site**: P0 0 · P1 0 · P2 81 (ảnh xoay 360° ô tô > 200 KB, như hôm qua).
+- **GSC** (Windsor): 22–28/12 lần lượt 3, 0, 2, 3, 0, 2, 0 hiển thị, chưa hồi. Gmail không có thư Search Console mới sau 17/12.
+- **Lập chỉ mục** (`inspect_url`, 5 URL): trang chủ "Submitted and indexed" (đọc 28/12 giờ VN), canonical đúng. Google chưa biết: /o-to, bài phanh ABS, bảo dưỡng theo km, xe điện tụt pin. Sitemap được tải 29/12, 0 lỗi.
+- **Việc tự động**: "Kiểm giá ô tô" 29/12 đỏ (Issue #148) không phải do giá: test danh sách blog đọc nhầm tệp `2.data`, đã sửa ở PR #149. Đã cho chạy lại trưa 30/12.
+- **Đã sửa**: 3 bài mới còn 0 link vào từ thân bài khác → thêm 3 link. Lượt này không mở PR chờ duyệt.
+
 ### 2026-12-29 — NHANH (SEO Executive, thứ Ba)
 - **Build/test**: `main` 3d6402d, `npm test` 358 test, 0 lỗi (1 bỏ qua), 1.324 file HTML, sitemap 1.054 URL, 7 redirect, sâu nhất 3 click. Workers Builds xanh; việc tự động 24 giờ qua chỉ đỏ ở nhánh nháp, đã sửa trước khi đăng.
 - **Rà toàn site**: P0 0 · P1 0 · P2 81 (ảnh xoay 360° ô tô > 200 KB, như hôm qua).

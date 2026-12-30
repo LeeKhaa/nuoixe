@@ -77,7 +77,7 @@ Lấy mốc định kỳ {{sl.nhot-honda-dinh-ky}} của xe Honda và giả đ�
 | 30 km | khoảng 7 đến 8 tháng | 1 đến 2 lần |
 | 50 km | khoảng 4 đến 5 tháng, và đã vượt {{sl.nhot-honda-km-thang}} nên rút ngắn | 2 đến 3 lần, nên thay sớm hơn |
 
-Người đi ít thì mốc km đến rất chậm. Lịch bảo dưỡng trong sách Honda có cột **kiểm tra hàng năm**, nên dù chưa đủ km, mỗi năm cũng nên mang xe đi kiểm tra một lần.
+Người đi ít thì mốc km đến rất chậm. Lịch bảo dưỡng trong sách Honda có cột **kiểm tra hàng năm**, nên dù chưa đủ km, mỗi năm cũng nên mang xe đi kiểm tra một lần. Ngoài nhớt, mỗi mốc còn vài món khác tới hạn, xem ở bài [bảo dưỡng xe máy bao nhiêu km](/blog/bao-duong-xe-may-bao-nhieu-km).
 
 Muốn biết chính xác với xe và quãng đường của mình, cộng dồn số km trên đồng hồ: lấy số km lúc thay gần nhất cộng thêm {{sl.nhot-honda-dinh-ky}} là ra mốc lần sau. Ghi số đó lên miếng dán nhỏ trong cốp xe là cách đơn giản nhất để không quên.
 

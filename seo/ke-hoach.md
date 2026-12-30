@@ -92,9 +92,17 @@ Site mới (Google bắt đầu hiển thị từ 8/12), nên tháng này lo **n
 - [x] 27/12: cập nhật `kiem-dinh-khi-thai-xe-may-bao-nhieu-tien` theo tin TP.HCM 26/12 (giá trần chưa có, miễn phí lần đầu mới đề nghị, điểm kiểm ở mỗi phường xã, mốc phạt 1/1/2029); link ngữ cảnh tới SH350i 2027 (bài duy nhất còn 0 link vào) và thêm link thứ hai tới bài đăng ký xe online (ghi `seo/thu-nghiem.md`).
 - [x] 28/12 (thứ Hai): báo cáo tuần; cập nhật 2 bài trả góp (nguồn lãi suất, tất toán sớm); link ngữ cảnh tới 3 bài mới; soạn 3 mục off-page ở `seo/off-page.md`.
 - [x] 29/12: link ngữ cảnh tới 2 bài còn 0 link vào (phanh ABS, bỏ tem kiểm định; ghi `seo/thu-nghiem.md`). Thuế xăng chưa chốt nên chưa sửa bài quy định 1/1/2027.
+- [x] 30/12: link ngữ cảnh tới 3 bài còn 0 link vào (bảo dưỡng theo km, xe điện tụt pin, mua xe quanh Tết; ghi `seo/thu-nghiem.md`). Thuế xăng vẫn chưa chốt.
 - [ ] Từ 28/12 đến 2/1: khi Chính phủ chốt thuế xăng từ 1/1/2027 thì sửa mục "Giá xăng từ 1/1/2027" của `quy-dinh-giao-thong-moi-tu-1-1-2027`; sau 1/1 đổi giá ICON e sang cột VAT 10%.
 
 ## Nhật ký điều hành (mới nhất ở trên)
+
+### 2026-12-30 (thứ Tư, ngày thường)
+- Sức khỏe: `main` 68c7862, `npm test` 0 lỗi, sitemap 1.057 URL. /seo-ky-thuat NHANH: P0 0 · P1 0 · P2 81 (ảnh xoay ô tô).
+- /dang-bai: 29/12 trưa `bao-duong-xe-may-bao-nhieu-km`, 29/12 chiều `xe-may-dien-tut-pin-nhanh-khi-troi-lanh`, 30/12 sáng `nen-mua-xe-may-truoc-hay-sau-tet`. Đọc lại: bảng đổi km ra tháng, bảng quãng đường ngày rét và phép trừ chênh giá với quà đều khớp. Không phải sửa số liệu.
+- GSC (Windsor): 22–28/12 **0 nhấp / 10 hiển thị**; 15–21/12 16 / 2.355. Vẫn là đợt tụt từ 21/12, nguyên nhân chưa chứng minh được.
+- Thuế xăng từ 1/1/2027: bài mới nhất đọc được (Doanh nghiệp và Kinh tế Xanh 27/12) vẫn ghi dự thảo; tìm trưa 30/12 chưa thấy văn bản ban hành.
+- /dang-bai: 30/12 giữ kế hoạch trong `seo-log.md` (trưa đi vào cao tốc, chiều đi đường dài về quê). 31/12: sáng, thời sự, "Lambretta J Series giá bao nhiêu" (VnExpress, Tuổi Trẻ 30/12); trưa #8 dừng xe và đỗ xe; chiều #10 bơm lốp khí nitơ. Bài nào không thêm được gì ngoài điều báo đã viết thì bỏ lượt. Nhịp đăng vẫn chờ chủ web chọn.
 
 ### 2026-12-29 (thứ Ba, ngày thường)
 - Sức khỏe: `main` 3d6402d, `npm test` 0 lỗi, sitemap 1.054 URL. /seo-ky-thuat NHANH: P0 0 · P1 0 · P2 81 (ảnh xoay ô tô).
