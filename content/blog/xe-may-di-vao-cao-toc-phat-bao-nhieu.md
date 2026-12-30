@@ -2,7 +2,7 @@
 title: "Xe máy đi vào cao tốc phạt bao nhiêu? Lỡ nhầm đừng quay đầu"
 description: "Xe máy đi vào cao tốc phạt bao nhiêu, đi nhầm theo Google Maps có được bỏ qua? Đường nào là cao tốc, lỡ vào rồi ra thế nào? Xem kỹ trước khi đi xa nhé."
 date: 2026-12-30T12:30
-draft: true
+reviewed: 2026-12-30
 keyword: "xe máy đi vào cao tốc phạt bao nhiêu"
 category: luat-xe
 tool: /muc-phat-xe-may
