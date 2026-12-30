@@ -133,12 +133,22 @@ async function checkPage(ctx, base, p, mobile, problems, links) {
   await pg.close();
 }
 
+// Bấm tới khi trang phản hồi: máy chậm thì nút dựng sẵn hiện trước khi React gắn sự kiện, cú bấm đầu bị mất.
+// Nút hỏng thật thì hết giờ và báo lỗi.
+async function clickUntil(pg, button, shown, timeout = 30000) {
+  for (const end = Date.now() + timeout; ;) {
+    await pg.click(button, { timeout: 2000 }).catch(() => {}); // cú trước đã ăn thì nút ẩn đi
+    if (await pg.waitForSelector(shown, { timeout: 2000 }).then(() => true, () => false)) return;
+    if (Date.now() > end) throw new Error(`bấm ${button} không có phản hồi`);
+  }
+}
+
 // Thi thử: bắt đầu, chọn ý, nộp bài, có kết quả
 async function flowExam(ctx, base, problems) {
   const pg = await ctx.newPage();
   const err = []; pg.on('pageerror', (e) => err.push(e.message));
   await pg.goto(`${base}/thi-bang-lai-xe-may/thi-thu`);
-  await pg.click('#gx-start');
+  await clickUntil(pg, '#gx-start', '#gx-exam:not([hidden])');
   await pg.locator('.gx-main button, .gx-main [role="radio"], .gx-main label').first().click().catch(() => err.push('không chọn được ý'));
   pg.once('dialog', (d) => d.accept());
   await pg.click('[data-r="submit"]');
@@ -180,12 +190,11 @@ async function flowOffline(browser, base, problems) {
   const pg = await ctx.newPage();
   try {
     await pg.goto(`${base}/thi-bang-lai-xe-may/thi-thu`);
-    await pg.click('[data-r="off-save"]');
+    await clickUntil(pg, '[data-r="off-save"]', '[data-r="off-save"][disabled], #gx-off.is-done');
     await pg.waitForSelector('#gx-off.is-done', { timeout: 60000 });
     await ctx.setOffline(true);
     await pg.goto(`${base}/thi-bang-lai-xe-may/thi-thu`);
-    await pg.click('#gx-start');
-    await pg.waitForSelector('#gx-exam:not([hidden])', { timeout: 5000 });
+    await clickUntil(pg, '#gx-start', '#gx-exam:not([hidden])');
   } catch (e) { problems.push(`Luồng thi khi mất mạng: ${e.message.split('\n')[0]}`); }
   await ctx.close();
 }
