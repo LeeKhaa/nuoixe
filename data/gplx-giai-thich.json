@@ -1,6 +1,6 @@
 {
  "note": "Giải thích riêng cho từng câu trong bộ 600 câu (khóa là số câu). g: giải thích vì sao đáp án đúng, các ý khác sai; l: căn cứ pháp lý (chỉ ghi khi chắc chắn). Đáp án lấy từ data/thi-bang-lai*.json, không lặp lại ở đây. Câu chưa có giải thích thì trang không hiện mục này.",
- "updated": "2026-12-11",
+ "updated": "2026-12-30",
  "items": {
   "1": {
    "g": "Phần đường xe chạy là phần đường bộ dành cho phương tiện đi lại. Lề đường và vỉa hè không thuộc phần này, nên ý 1 sai. Ý 3 cũng sai vì phần đường xe chạy dùng cho mọi phương tiện chứ không riêng xe cơ giới.",
@@ -24,43 +24,43 @@
   },
   "6": {
    "g": "Người điều khiển phương tiện gồm người điều khiển xe cơ giới, xe thô sơ và xe máy chuyên dùng. Người hướng dẫn giao thông (ý 2) là \"người điều khiển giao thông\", một khái niệm khác. Dễ nhầm hai cụm này, xem thêm câu 13.",
-   "l": "Điều 3 Luật TTATGTĐB 2024 (giải thích từ ngữ)"
+   "l": "Điều 2 Luật TTATGTĐB 2024 (giải thích từ ngữ)"
   },
   "7": {
    "g": "Theo luật, \"người lái xe\" chỉ là người điều khiển xe cơ giới. Người đi xe thô sơ hay xe máy chuyên dùng gọi là \"người điều khiển\", không gọi là người lái xe.",
-   "l": "Điều 3 Luật TTATGTĐB 2024 (giải thích từ ngữ)"
+   "l": "Điều 2 Luật TTATGTĐB 2024 (giải thích từ ngữ)"
   },
   "8": {
    "g": "Ý 1 sai vì có xe đạp, xe đạp máy, xe đạp điện. Đây là xe thô sơ, không phải xe cơ giới. Ý 2 chỉ toàn xe có động cơ hoặc được xe có động cơ kéo, nên đúng. Mẹo: thấy chữ \"xe đạp\" trong danh sách xe cơ giới thì loại ngay.",
-   "l": "Điều 3 Luật TTATGTĐB 2024 (giải thích từ ngữ)"
+   "l": "Điều 2 Luật TTATGTĐB 2024 (giải thích từ ngữ)"
   },
   "9": {
    "g": "Xe thô sơ gồm xe đạp (kể cả xe đạp máy, xe đạp điện), xích lô, xe lăn của người khuyết tật, xe vật nuôi kéo. Ý 2 có xe gắn máy và xe máy chuyên dùng, ý 3 có ô tô, máy kéo, nên đều sai. Lưu ý: luật mới xếp xe đạp điện vào nhóm xe thô sơ.",
-   "l": "Điều 3 Luật TTATGTĐB 2024 (giải thích từ ngữ)"
+   "l": "Điều 2 Luật TTATGTĐB 2024 (giải thích từ ngữ)"
   },
   "10": {
    "g": "Phương tiện giao thông đường bộ gồm cả hai nhóm: phương tiện cơ giới, và phương tiện thô sơ cùng xe máy chuyên dùng. Mỗi ý 1, 2 chỉ nêu một phần nên chọn \"Cả hai ý trên\".",
-   "l": "Điều 3 Luật TTATGTĐB 2024 (giải thích từ ngữ)"
+   "l": "Điều 2 Luật TTATGTĐB 2024 (giải thích từ ngữ)"
   },
   "11": {
    "g": "Người tham gia giao thông gồm người điều khiển và người được chở trên xe, người dẫn dắt vật nuôi và người đi bộ. Hai ý đầu mỗi ý một phần nên đáp án là cả hai. Người đi bộ cũng là người tham gia giao thông.",
-   "l": "Điều 3 Luật TTATGTĐB 2024 (giải thích từ ngữ)"
+   "l": "Điều 2 Luật TTATGTĐB 2024 (giải thích từ ngữ)"
   },
   "12": {
    "g": "Người điều khiển phương tiện gồm người điều khiển xe cơ giới, xe thô sơ (ý 1) và người điều khiển xe máy chuyên dùng (ý 2). Gộp lại mới đủ, nên chọn cả hai ý.",
-   "l": "Điều 3 Luật TTATGTĐB 2024 (giải thích từ ngữ)"
+   "l": "Điều 2 Luật TTATGTĐB 2024 (giải thích từ ngữ)"
   },
   "13": {
    "g": "Người điều khiển giao thông là Cảnh sát giao thông và người được giao nhiệm vụ hướng dẫn giao thông. Đừng nhầm với \"người điều khiển phương tiện\" (người lái xe, đạp xe) ở ý 1.",
-   "l": "Điều 3 Luật TTATGTĐB 2024 (giải thích từ ngữ)"
+   "l": "Điều 2 Luật TTATGTĐB 2024 (giải thích từ ngữ)"
   },
   "14": {
    "g": "Dừng xe là đứng yên tạm thời, chỉ đủ thời gian cho người lên xuống, xếp dỡ hàng, kiểm tra xe. Khi dừng không được tắt máy, không rời vị trí lái, trừ lúc đóng mở cửa, xếp dỡ hàng, kiểm tra xe, và khi đó phải kéo phanh đỗ. Ý 1 nói \"không giới hạn thời gian\", đó là đỗ xe.",
-   "l": "Điều 3 Luật TTATGTĐB 2024 (giải thích từ ngữ)"
+   "l": "Điều 18 Luật TTATGTĐB 2024 (dừng xe, đỗ xe)"
   },
   "15": {
    "g": "Đỗ xe là đứng yên không giới hạn thời gian. Chỉ được rời khỏi xe khi đã kéo phanh đỗ hoặc có biện pháp an toàn khác. Đỗ trên dốc phải đánh lái về phía lề và chèn bánh. Mẹo: dừng thì có giới hạn thời gian, đỗ thì không.",
-   "l": "Điều 3 Luật TTATGTĐB 2024 (giải thích từ ngữ)"
+   "l": "Điều 18 Luật TTATGTĐB 2024 (dừng xe, đỗ xe)"
   },
   "16": {
    "g": "Đường cao tốc là một cấp kỹ thuật của đường bộ: chỉ dành cho một số loại xe cơ giới, có dải phân cách hai chiều, không giao cùng mức với đường khác, chỉ ra vào ở điểm nhất định, có hàng rào bảo vệ. Ý 2 mô tả tuyến đường theo vị trí nối các địa phương, không phải định nghĩa cao tốc.",
@@ -68,7 +68,7 @@
   },
   "17": {
    "g": "Thiết bị an toàn cho trẻ em giữ trẻ ở tư thế ngồi hoặc nằm, hạn chế cơ thể trẻ bị xô đi khi va chạm hay phanh gấp. Ý 2 nói tư thế \"đứng\" là sai, trẻ không được đứng trên xe đang chạy.",
-   "l": "Điều 3 Luật TTATGTĐB 2024 (giải thích từ ngữ)"
+   "l": "Điều 2 Luật TTATGTĐB 2024 (giải thích từ ngữ)"
   },
   "18": {
    "g": "Theo chức năng phục vụ, đường bộ gồm đường chính, đường nhánh, đường gom, đường bên, đường cho giao thông công cộng, đường nội bộ, đường dành riêng cho người đi bộ, xe đạp và các đường khác. Các ý sai đều thiếu một loại, ví dụ ý 2 thiếu \"đường bên\". Mẹo: chọn danh sách đầy đủ nhất.",
@@ -136,11 +136,11 @@
   },
   "34": {
    "g": "Tại vạch kẻ đường cho người đi bộ hoặc nơi người đi bộ, xe lăn đang qua đường, người lái phải quan sát, giảm tốc độ hoặc dừng lại. Ý 1 thiếu bước \"quan sát\" và \"dừng lại\". Ý 3 tăng tốc là sai hẳn.",
-   "l": "Điều 13 Luật TTATGTĐB 2024 (người đi bộ tham gia giao thông)"
+   "l": "Điều 12 Luật TTATGTĐB 2024 (tốc độ và khoảng cách)"
   },
   "35": {
    "g": "Cả ba nhóm tình huống đều phải quan sát, giảm tốc độ hoặc dừng lại: đường hẹp, quanh co, đèo dốc; cầu cống hẹp, đường ngầm, hầm; trời mưa gió, sương khói, đường trơn trượt.",
-   "l": "Điều 17 Luật TTATGTĐB 2024 (tốc độ và khoảng cách)"
+   "l": "Điều 12 Luật TTATGTĐB 2024 (tốc độ và khoảng cách)"
   },
   "36": {
    "g": "Cảnh sát giao thông dang ngang hai tay (hoặc một tay): người ở phía trước và phía sau phải dừng lại, người ở bên phải và bên trái được đi tất cả các hướng. Mẹo: đứng đối diện ngực hoặc lưng CSGT thì dừng, đứng bên hông thì đi.",
@@ -152,19 +152,19 @@
   },
   "38": {
    "g": "Thứ tự chấp hành từ cao xuống thấp: hiệu lệnh của người điều khiển giao thông, rồi đèn tín hiệu, rồi biển báo, rồi vạch kẻ đường. Khi CSGT ra hiệu trái với đèn hay biển, phải làm theo CSGT.",
-   "l": "Điều 12 Luật TTATGTĐB 2024 (chấp hành hiệu lệnh và báo hiệu)"
+   "l": "Điều 11 Luật TTATGTĐB 2024 (chấp hành hiệu lệnh và báo hiệu)"
   },
   "39": {
    "g": "Khi biển tạm thời và biển cố định ở cùng vị trí mà nghĩa khác nhau, phải theo biển tạm thời. Biển tạm thời được đặt vì tình huống mới phát sinh như thi công, sự cố.",
-   "l": "Điều 12 Luật TTATGTĐB 2024 (chấp hành hiệu lệnh và báo hiệu)"
+   "l": "Điều 11 Luật TTATGTĐB 2024 (chấp hành hiệu lệnh và báo hiệu)"
   },
   "40": {
    "g": "Đèn vàng: phải dừng trước vạch dừng. Nếu đã ở trên hoặc qua vạch dừng thì được đi tiếp. Đèn vàng nhấp nháy thì được đi nhưng phải quan sát, giảm tốc độ, nhường người đi bộ và xe khác. Tăng tốc vượt nút giao khi đèn vàng là sai.",
-   "l": "Điều 12 Luật TTATGTĐB 2024 (chấp hành hiệu lệnh và báo hiệu)"
+   "l": "Điều 11 Luật TTATGTĐB 2024 (chấp hành hiệu lệnh và báo hiệu)"
   },
   "41": {
    "g": "Người lái xe không được vượt quá tốc độ tối đa cho phép, dù đường vắng hay vào ban đêm.",
-   "l": "Điều 17 Luật TTATGTĐB 2024 (tốc độ và khoảng cách)"
+   "l": "Điều 12 Luật TTATGTĐB 2024 (tốc độ và khoảng cách)"
   },
   "42": {
    "g": "Chở trẻ dưới 10 tuổi và cao dưới 1,35 m thì không cho trẻ ngồi cùng hàng ghế với người lái (trừ xe chỉ có một hàng ghế), và phải dùng thiết bị an toàn phù hợp cho trẻ. Ý 2 cho trẻ ngồi ghế trước là sai, vì túi khí trước có thể gây nguy hiểm cho trẻ.",
@@ -172,39 +172,39 @@
   },
   "43": {
    "g": "Xe chạy chậm hơn phải đi về bên phải theo chiều đi của mình, để làn bên trái cho xe nhanh hơn vượt. Bật đèn khẩn cấp không thay được việc đi đúng phía.",
-   "l": "Điều 18 Luật TTATGTĐB 2024 (sử dụng làn đường)"
+   "l": "Điều 13 Luật TTATGTĐB 2024 (sử dụng làn đường)"
   },
   "44": {
    "g": "Trên một chiều đường có nhiều làn, xe thô sơ phải đi làn bên phải trong cùng, còn xe cơ giới, xe máy chuyên dùng đi làn bên trái. Câu này hỏi xe cơ giới nên chọn \"làn đường bên trái\". Đừng nhầm với quy định cho xe thô sơ.",
-   "l": "Điều 18 Luật TTATGTĐB 2024 (sử dụng làn đường)"
+   "l": "Điều 13 Luật TTATGTĐB 2024 (sử dụng làn đường)"
   },
   "45": {
    "g": "Khi xe sau xin vượt và đủ điều kiện an toàn, xe trước phải giảm tốc độ, bật tín hiệu rẽ phải và đi sát bên phải để xe sau vượt. Các ý còn lại không phải lúc phải nhường đường cho xe vượt.",
-   "l": "Điều 19 Luật TTATGTĐB 2024 (vượt xe và nhường đường cho xe xin vượt)"
+   "l": "Điều 14 Luật TTATGTĐB 2024 (vượt xe và nhường đường cho xe xin vượt)"
   },
   "46": {
    "g": "\"Vượt xe\" chỉ dùng cho đường mà mỗi chiều chỉ có một làn xe cơ giới: xe sau chuyển sang trái để lên trước xe trước. Đường có từ hai làn cùng chiều thì xe đi lên trước theo làn của mình, không gọi là vượt.",
-   "l": "Điều 3 Luật TTATGTĐB 2024 (giải thích từ ngữ)"
+   "l": "Điều 14 Luật TTATGTĐB 2024 (vượt xe)"
   },
   "47": {
    "g": "Không được vượt trên cầu hẹp có một làn đường, đường cong có tầm nhìn bị hạn chế. Đường vắng hay có việc gấp đều không phải ngoại lệ. Đây là câu điểm liệt.",
-   "l": "Điều 19 Luật TTATGTĐB 2024 (vượt xe)"
+   "l": "Điều 14 Luật TTATGTĐB 2024 (vượt xe)"
   },
   "48": {
    "g": "Muốn vượt, người lái phải báo hiệu bằng đèn chiếu sáng phía trước nhấp nháy hoặc bằng còi. Bấm còi liên tục hay rú ga liên tục đều là hành vi sai. Đây là câu điểm liệt.",
-   "l": "Điều 19 Luật TTATGTĐB 2024 (vượt xe)"
+   "l": "Điều 14 Luật TTATGTĐB 2024 (vượt xe)"
   },
   "49": {
    "g": "Trong khu đông dân cư, khu vực cơ sở khám chữa bệnh, chỉ được dùng còi từ 05 giờ đến 22 giờ (trừ nơi có biển cấm còi). Từ 22 giờ đến 05 giờ sáng hôm sau không được bấm còi, chỉ được báo hiệu bằng đèn.",
-   "l": "Điều 26 Luật TTATGTĐB 2024 (sử dụng tín hiệu còi)"
+   "l": "Điều 21 Luật TTATGTĐB 2024 (sử dụng tín hiệu còi)"
   },
   "50": {
    "g": "Chỉ dùng còi để báo hiệu khi có tình huống có thể mất an toàn, hoặc báo chuẩn bị vượt xe. Từ 22 giờ đến 05 giờ trong khu đông dân cư, khu vực bệnh viện thì không được dùng còi (trừ xe ưu tiên), nên ý 2 sai.",
-   "l": "Điều 26 Luật TTATGTĐB 2024 (sử dụng tín hiệu còi)"
+   "l": "Điều 21 Luật TTATGTĐB 2024 (sử dụng tín hiệu còi)"
   },
   "51": {
    "g": "Trong khu đông dân cư có đèn đường đang sáng, chỉ được bật đèn chiếu gần (đèn cốt). Đèn pha làm chói mắt người đi ngược chiều và không cần thiết khi đường đã đủ sáng.",
-   "l": "Điều 25 Luật TTATGTĐB 2024 (sử dụng đèn)"
+   "l": "Điều 20 Luật TTATGTĐB 2024 (sử dụng đèn)"
   },
   "52": {
    "g": "Dùng tay cầm và sử dụng điện thoại hoặc thiết bị điện tử khi đang lái xe bị cấm. Ý 2 là trường hợp được phép chở người trên thùng xe tải, không phải hành vi bị cấm. Đây là câu điểm liệt.",
@@ -212,91 +212,91 @@
   },
   "53": {
    "g": "Không được vượt trên cầu hẹp một làn, nơi đường giao nhau, nơi giao với đường sắt, và khi gặp xe ưu tiên. Cầu có từ 2 làn hay đường có vạch nét đứt thì vẫn có thể vượt khi đủ điều kiện an toàn. Đây là câu điểm liệt.",
-   "l": "Điều 19 Luật TTATGTĐB 2024 (vượt xe)"
+   "l": "Điều 14 Luật TTATGTĐB 2024 (vượt xe)"
   },
   "54": {
    "g": "Cấm quay đầu ở cả hai nhóm vị trí: phần đường người đi bộ qua đường, trên cầu, đầu cầu, gầm cầu vượt, ngầm; và nơi giao với đường sắt, đường hẹp, dốc, khúc cua khuất tầm nhìn, cao tốc, hầm, đường một chiều.",
-   "l": "Điều 20 Luật TTATGTĐB 2024 (chuyển hướng xe)"
+   "l": "Điều 15 Luật TTATGTĐB 2024 (chuyển hướng xe)"
   },
   "55": {
    "g": "Không được quay đầu ở phần đường người đi bộ qua đường, trên cầu, đầu cầu, trên cao tốc, nơi giao với đường sắt, đường hẹp, đường dốc. Ý 2 sai vì quốc lộ không cấm quay đầu, và phía trước, phía sau vạch người đi bộ cũng không phải nơi cấm. Đây là câu điểm liệt.",
-   "l": "Điều 20 Luật TTATGTĐB 2024 (chuyển hướng xe)"
+   "l": "Điều 15 Luật TTATGTĐB 2024 (chuyển hướng xe)"
   },
   "56": {
    "g": "Trước khi chuyển hướng phải làm đủ ba việc: quan sát và giữ khoảng cách với xe sau, giảm tốc độ và bật tín hiệu báo rẽ, chuyển dần sang làn gần hướng rẽ. Chỉ chuyển hướng khi an toàn, không cản trở người khác.",
-   "l": "Điều 20 Luật TTATGTĐB 2024 (chuyển hướng xe)"
+   "l": "Điều 15 Luật TTATGTĐB 2024 (chuyển hướng xe)"
   },
   "57": {
    "g": "Phải bật đèn báo rẽ trước khi chuyển làn, để xe xung quanh biết ý định của mình và kịp xử lý. Bật đúng lúc bắt đầu chuyển làn hoặc sau khi chuyển là quá muộn.",
-   "l": "Điều 18 Luật TTATGTĐB 2024 (sử dụng làn đường)"
+   "l": "Điều 13 Luật TTATGTĐB 2024 (sử dụng làn đường)"
   },
   "58": {
    "g": "Cả ba nhóm vị trí đều cấm lùi xe: đường một chiều, khu vực cấm dừng, phần đường người đi bộ qua đường; nơi giao nhau, nơi giao với đường sắt; nơi tầm nhìn bị che khuất, trong hầm, trên cao tốc. Đây là câu điểm liệt.",
-   "l": "Điều 21 Luật TTATGTĐB 2024 (lùi xe)"
+   "l": "Điều 16 Luật TTATGTĐB 2024 (lùi xe)"
   },
   "59": {
    "g": "Không được dừng, đỗ trên miệng cống, miệng hầm điện thoại, điện cao thế, chỗ dành riêng cho xe chữa cháy lấy nước, và trong phạm vi an toàn của đường sắt. Cả hai ý đều đúng.",
-   "l": "Điều 23 Luật TTATGTĐB 2024 (dừng xe, đỗ xe)"
+   "l": "Điều 18 Luật TTATGTĐB 2024 (dừng xe, đỗ xe)"
   },
   "60": {
    "g": "Dừng, đỗ trên đường phố phải sát lề hoặc vỉa hè bên phải, bánh xe gần nhất cách lề không quá 0,25 m. Mẹo: nhớ con số nhỏ nhất trong các đáp án.",
-   "l": "Điều 23 Luật TTATGTĐB 2024 (dừng xe, đỗ xe)"
+   "l": "Điều 18 Luật TTATGTĐB 2024 (dừng xe, đỗ xe)"
   },
   "61": {
    "g": "Trên đường phố hẹp, xe ô tô phải dừng, đỗ cách xe đang đỗ ở phía bên kia (ngược chiều) ít nhất 20 m, để còn lối cho xe khác đi qua.",
-   "l": "Điều 23 Luật TTATGTĐB 2024 (dừng xe, đỗ xe)"
+   "l": "Điều 18 Luật TTATGTĐB 2024 (dừng xe, đỗ xe)"
   },
   "62": {
    "g": "Không được dừng, đỗ song song cùng chiều với xe khác đang dừng đỗ, trên đường cong hoặc gần đầu dốc khuất tầm nhìn, và bên trái đường một chiều. Ý 1 (lề rộng, bãi đất ngoài phần đường xe chạy) lại là nơi nên dừng đỗ.",
-   "l": "Điều 23 Luật TTATGTĐB 2024 (dừng xe, đỗ xe)"
+   "l": "Điều 18 Luật TTATGTĐB 2024 (dừng xe, đỗ xe)"
   },
   "63": {
    "g": "Người lái mô tô, xe gắn máy không được dùng xe để kéo hoặc đẩy phương tiện khác trong bất kỳ trường hợp nào, kể cả khi xe kia nhẹ hơn. Đây là câu điểm liệt.",
-   "l": "Điều 16 Luật TTATGTĐB 2024 (người lái mô tô, xe gắn máy)"
+   "l": "Điều 33 Luật TTATGTĐB 2024 (người lái mô tô, xe gắn máy)"
   },
   "64": {
    "g": "Buông cả hai tay, đứng hoặc nằm trên xe để lái, dùng chân chống quệt xuống đường khi xe chạy đều bị cấm. Ý 2 là trường hợp luật cho phép chở tối đa hai người, không phải hành vi bị cấm. Đây là câu điểm liệt.",
-   "l": "Điều 16 Luật TTATGTĐB 2024 (người lái mô tô, xe gắn máy)"
+   "l": "Điều 33 Luật TTATGTĐB 2024 (người lái mô tô, xe gắn máy)"
   },
   "65": {
    "g": "Bị cấm: buông cả hai tay, dùng xe kéo hoặc đẩy xe khác, dùng chân chống quệt xuống đường. Chở người, chở hàng đúng quy định, đội mũ bảo hiểm hay chở người dưới 16 tuổi đều không bị cấm. Đây là câu điểm liệt.",
-   "l": "Điều 16 Luật TTATGTĐB 2024 (người lái mô tô, xe gắn máy)"
+   "l": "Điều 33 Luật TTATGTĐB 2024 (người lái mô tô, xe gắn máy)"
   },
   "66": {
    "g": "Người ngồi sau không được mang vác vật cồng kềnh và không được bám, kéo, đẩy phương tiện khác. Câu hỏi chọn ý 1 và ý 2; ý 3 (cầm điện thoại) là quy định cho người lái chứ không nằm trong đáp án này.",
-   "l": "Điều 16 Luật TTATGTĐB 2024 (người ngồi trên mô tô, xe gắn máy)"
+   "l": "Điều 33 Luật TTATGTĐB 2024 (người ngồi trên mô tô, xe gắn máy)"
   },
   "67": {
    "g": "Người được chở không được bám, kéo hoặc đẩy phương tiện khác, kể cả khi xe mình hay xe kia bị hỏng. Muốn kéo xe hỏng thì phải dùng phương tiện được phép kéo.",
-   "l": "Điều 16 Luật TTATGTĐB 2024 (người ngồi trên mô tô, xe gắn máy)"
+   "l": "Điều 33 Luật TTATGTĐB 2024 (người ngồi trên mô tô, xe gắn máy)"
   },
   "68": {
    "g": "Cả người lái và người ngồi sau đều phải đội mũ bảo hiểm đạt quy chuẩn kỹ thuật quốc gia và cài quai đúng quy cách. Đội mà không cài quai vẫn là vi phạm. Đây là câu điểm liệt.",
-   "l": "Điều 16 Luật TTATGTĐB 2024 (người lái mô tô, xe gắn máy)"
+   "l": "Điều 33 Luật TTATGTĐB 2024 (người lái mô tô, xe gắn máy)"
   },
   "69": {
    "g": "Mô tô, xe gắn máy chỉ chở một người, trừ các trường hợp được chở tối đa hai người: chở người bệnh đi cấp cứu, áp giải người vi phạm pháp luật, trẻ em dưới 12 tuổi, người già yếu hoặc người khuyết tật. Ý 2 là người uống rượu bia, ma túy, không phải ngoại lệ.",
-   "l": "Điều 16 Luật TTATGTĐB 2024 (người lái mô tô, xe gắn máy)"
+   "l": "Điều 33 Luật TTATGTĐB 2024 (người lái mô tô, xe gắn máy)"
   },
   "70": {
    "g": "Cả ba nhóm hành vi đều bị cấm: dàn hàng ngang, buông hai tay; kéo đẩy xe khác, chở vật cồng kềnh, chở người đứng hoặc ngồi trên tay lái; ngồi một bên, đứng nằm trên xe, quay người ra sau hoặc bịt mắt khi lái, quệt chân chống xuống đường. Đây là câu điểm liệt.",
-   "l": "Điều 16 Luật TTATGTĐB 2024 (người lái mô tô, xe gắn máy)"
+   "l": "Điều 33 Luật TTATGTĐB 2024 (người lái mô tô, xe gắn máy)"
   },
   "71": {
    "g": "Người lái mô tô không được đi dàn hàng ngang, đi vào phần đường của người đi bộ, và không được dùng ô hay thiết bị âm thanh (trừ máy trợ thính). Cả hai ý đều đúng. Đây là câu điểm liệt.",
-   "l": "Điều 16 Luật TTATGTĐB 2024 (người lái mô tô, xe gắn máy)"
+   "l": "Điều 33 Luật TTATGTĐB 2024 (người lái mô tô, xe gắn máy)"
   },
   "72": {
    "g": "Đi dàn hàng ngang và đi vào phần đường dành cho người đi bộ là hành vi bị cấm. Ý 1 là việc người lái phải làm (đi đúng làn, chấp hành đèn), nên không chọn \"Cả hai ý\". Đây là câu điểm liệt.",
-   "l": "Điều 16 Luật TTATGTĐB 2024 (người lái mô tô, xe gắn máy)"
+   "l": "Điều 33 Luật TTATGTĐB 2024 (người lái mô tô, xe gắn máy)"
   },
   "73": {
    "g": "Người ngồi sau mô tô, xe gắn máy không được sử dụng ô, kể cả khi trời mưa và không có áo mưa. Ô cản tầm nhìn và dễ làm mất thăng bằng khi gặp gió.",
-   "l": "Điều 16 Luật TTATGTĐB 2024 (người ngồi trên mô tô, xe gắn máy)"
+   "l": "Điều 33 Luật TTATGTĐB 2024 (người ngồi trên mô tô, xe gắn máy)"
   },
   "74": {
    "g": "Người ngồi sau không được kéo, đẩy hay bám vào phương tiện khác, kể cả xe đạp. Đội mũ bảo hiểm hay đường vắng cũng không làm việc này thành hợp pháp.",
-   "l": "Điều 16 Luật TTATGTĐB 2024 (người ngồi trên mô tô, xe gắn máy)"
+   "l": "Điều 33 Luật TTATGTĐB 2024 (người ngồi trên mô tô, xe gắn máy)"
   },
   "75": {
    "g": "Người ngồi sau không đội mũ bảo hiểm hoặc không cài quai (ngoài các trường hợp được miễn) thì cả người lái và người ngồi sau đều bị xử phạt. Người lái bị phạt vì chở người không đội mũ.",
@@ -304,267 +304,267 @@
   },
   "76": {
    "g": "Người lái mô tô phải luôn đội mũ bảo hiểm đạt chuẩn, cài quai đúng cách, và không dùng ô, điện thoại, thiết bị âm thanh (trừ máy trợ thính). Không có chuyện chỉ đội mũ khi mưa nắng hay khi đi xa.",
-   "l": "Điều 16 Luật TTATGTĐB 2024 (người lái mô tô, xe gắn máy)"
+   "l": "Điều 33 Luật TTATGTĐB 2024 (người lái mô tô, xe gắn máy)"
   },
   "77": {
    "g": "Khi xuống phà, xe cơ giới và xe máy chuyên dùng xuống trước, xe thô sơ và người đi bộ xuống sau. Khi lên phà thì ngược lại: người đi bộ, xe thô sơ lên trước.",
-   "l": "Điều 28 Luật TTATGTĐB 2024 (qua phà, qua cầu phao)"
+   "l": "Điều 23 Luật TTATGTĐB 2024 (qua phà, qua cầu phao)"
   },
   "78": {
    "g": "Trên đường nhiều làn cùng chiều, xe phải đi trong một làn, chỉ chuyển làn ở nơi cho phép, mỗi lần chỉ sang một làn liền kề, có tín hiệu báo trước và quan sát đủ khoảng cách. Đi giữa hai làn như ý 1 là sai.",
-   "l": "Điều 18 Luật TTATGTĐB 2024 (sử dụng làn đường)"
+   "l": "Điều 13 Luật TTATGTĐB 2024 (sử dụng làn đường)"
   },
   "79": {
    "g": "Trên đường một chiều có vạch phân làn, xe thô sơ đi làn bên phải trong cùng, xe cơ giới và xe máy chuyên dùng đi làn bên trái. Ý 3 sai vì xe cơ giới không được đi vào làn dành cho xe thô sơ.",
-   "l": "Điều 18 Luật TTATGTĐB 2024 (sử dụng làn đường)"
+   "l": "Điều 13 Luật TTATGTĐB 2024 (sử dụng làn đường)"
   },
   "80": {
    "g": "Từ 22 giờ đến 05 giờ trong đô thị và khu đông dân cư không được dùng còi, nên muốn vượt chỉ được báo hiệu bằng đèn (nháy đèn chiếu sáng).",
-   "l": "Điều 19 và Điều 26 Luật TTATGTĐB 2024"
+   "l": "Điều 14 và Điều 21 Luật TTATGTĐB 2024"
   },
   "81": {
    "g": "Khi xe sau xin vượt mà đủ điều kiện an toàn, xe trước phải giảm tốc độ, bật tín hiệu rẽ phải và đi sát bên phải cho đến khi xe sau vượt qua. Tăng tốc hay đi sát bên trái đều cản trở xe vượt.",
-   "l": "Điều 19 Luật TTATGTĐB 2024 (nhường đường cho xe xin vượt)"
+   "l": "Điều 14 Luật TTATGTĐB 2024 (nhường đường cho xe xin vượt)"
   },
   "82": {
    "g": "Khi xe sau xin vượt mà chưa đủ an toàn, xe trước bật tín hiệu rẽ trái để báo xe sau là chưa được vượt. Tăng tốc để \"chặn\" xe sau là hành vi nguy hiểm.",
-   "l": "Điều 19 Luật TTATGTĐB 2024 (vượt xe và nhường đường cho xe xin vượt)"
+   "l": "Điều 14 Luật TTATGTĐB 2024 (vượt xe và nhường đường cho xe xin vượt)"
   },
   "83": {
    "g": "Khi chuyển hướng phải nhường đường cho người đi bộ, xe thô sơ, xe đi ngược chiều, và chỉ chuyển hướng khi không gây trở ngại cho ai. Bật xi-nhan không có nghĩa là được buộc xe khác dừng lại.",
-   "l": "Điều 20 Luật TTATGTĐB 2024 (chuyển hướng xe)"
+   "l": "Điều 15 Luật TTATGTĐB 2024 (chuyển hướng xe)"
   },
   "84": {
    "g": "Trước khi chuyển hướng: quan sát, giữ khoảng cách với xe sau, giảm tốc, bật tín hiệu (xe thô sơ không có đèn thì ra hiệu bằng tay), chuyển dần sang làn gần hướng rẽ. Tín hiệu phải giữ suốt quá trình rẽ. Ý 1 chỉ nhìn gương rồi rẽ nhanh là thiếu.",
-   "l": "Điều 20 Luật TTATGTĐB 2024 (chuyển hướng xe)"
+   "l": "Điều 15 Luật TTATGTĐB 2024 (chuyển hướng xe)"
   },
   "85": {
    "g": "Lùi xe phải quan sát hai bên và phía sau, có tín hiệu lùi, và chỉ lùi khi đảm bảo an toàn. Ý 1 thiếu tín hiệu; ý 2 lùi nhanh là sai. Đây là câu điểm liệt.",
-   "l": "Điều 21 Luật TTATGTĐB 2024 (lùi xe)"
+   "l": "Điều 16 Luật TTATGTĐB 2024 (lùi xe)"
   },
   "86": {
    "g": "Nơi tầm nhìn bị che khuất là nơi cấm lùi xe, dù lùi chậm hay bấm còi trước. Đây là câu điểm liệt.",
-   "l": "Điều 21 Luật TTATGTĐB 2024 (lùi xe)"
+   "l": "Điều 16 Luật TTATGTĐB 2024 (lùi xe)"
   },
   "87": {
    "g": "Trên đường không có dải phân cách hai chiều, khi gặp xe ngược chiều phải giảm tốc độ và đi về bên phải theo chiều của mình. Không bắt buộc một xe phải dừng, và không được tăng tốc để tránh.",
-   "l": "Điều 22 Luật TTATGTĐB 2024 (tránh xe đi ngược chiều)"
+   "l": "Điều 17 Luật TTATGTĐB 2024 (tránh xe đi ngược chiều)"
   },
   "88": {
    "g": "Cả ba quy tắc nhường khi tránh xe ngược chiều đều đúng: xe gần chỗ tránh hơn vào tránh, xe xuống dốc nhường xe lên dốc, xe có chướng ngại vật phía trước nhường xe không có chướng ngại vật. Mẹo: xe lên dốc khó dừng rồi đề-pa lại nên được ưu tiên.",
-   "l": "Điều 22 Luật TTATGTĐB 2024 (tránh xe đi ngược chiều)"
+   "l": "Điều 17 Luật TTATGTĐB 2024 (tránh xe đi ngược chiều)"
   },
   "89": {
    "g": "Xe xuống dốc phải nhường đường cho xe đang lên dốc, vì xe lên dốc dừng lại rồi khởi hành lại rất khó và dễ trôi xe. Đây là câu điểm liệt.",
-   "l": "Điều 22 Luật TTATGTĐB 2024 (tránh xe đi ngược chiều)"
+   "l": "Điều 17 Luật TTATGTĐB 2024 (tránh xe đi ngược chiều)"
   },
   "90": {
    "g": "Trên đường cong khuất tầm nhìn, phải quan sát, giảm tốc độ hoặc dừng lại để đảm bảo an toàn. Lấn sang làn ngược chiều hay vượt bên phải ở khúc cua đều rất nguy hiểm và bị cấm.",
-   "l": "Điều 17 Luật TTATGTĐB 2024 (tốc độ và khoảng cách)"
+   "l": "Điều 12 Luật TTATGTĐB 2024 (tốc độ và khoảng cách)"
   },
   "91": {
    "g": "Xe đi từ đường không ưu tiên hoặc đường nhánh ra phải nhường đường cho xe trên đường ưu tiên, đường chính, dù xe đó đến từ hướng nào. Quy tắc \"nhường bên phải\" chỉ áp dụng khi các đường ngang cấp.",
-   "l": "Điều 27 Luật TTATGTĐB 2024 (nhường đường tại nơi giao nhau)"
+   "l": "Điều 22 Luật TTATGTĐB 2024 (nhường đường tại nơi giao nhau)"
   },
   "92": {
    "g": "Tại nơi giao nhau có báo hiệu đi theo vòng xuyến, phải nhường đường cho xe đến từ bên trái (tức là xe đang chạy trong vòng xuyến). Đây là điểm khác với nơi không có vòng xuyến, xem câu 93.",
-   "l": "Điều 27 Luật TTATGTĐB 2024 (nhường đường tại nơi giao nhau)"
+   "l": "Điều 22 Luật TTATGTĐB 2024 (nhường đường tại nơi giao nhau)"
   },
   "93": {
    "g": "Tại nơi giao nhau không có báo hiệu vòng xuyến, phải nhường đường cho xe đến từ bên phải. Bật xi-nhan trước không có nghĩa là được đi trước. Nhớ cặp: vòng xuyến nhường trái, không vòng xuyến nhường phải.",
-   "l": "Điều 27 Luật TTATGTĐB 2024 (nhường đường tại nơi giao nhau)"
+   "l": "Điều 22 Luật TTATGTĐB 2024 (nhường đường tại nơi giao nhau)"
   },
   "94": {
    "g": "Chỉ xe ưu tiên đi làm nhiệm vụ mới được nhường đường: xe chữa cháy, xe quân sự, công an, kiểm sát làm nhiệm vụ khẩn cấp, đoàn xe có CSGT dẫn đường, xe cứu thương đi cấp cứu, xe hộ đê, xe cứu nạn, cứu hộ, và đoàn xe tang. Ý 1 sai ở chỗ \"không có tín hiệu ưu tiên\". Ý 3 là đoàn diễu hành, không phải xe ưu tiên.",
-   "l": "Điều 32 Luật TTATGTĐB 2024 (quyền ưu tiên của một số loại xe)"
+   "l": "Điều 27 Luật TTATGTĐB 2024 (quyền ưu tiên của một số loại xe)"
   },
   "95": {
    "g": "Xe ưu tiên đi làm nhiệm vụ (trừ đoàn xe tang) có cả ba quyền: không bị hạn chế tốc độ; được đi không theo đèn, được đi ngược chiều và vào các đường có thể đi được; trên cao tốc được đi ngược chiều ở làn dừng khẩn cấp.",
-   "l": "Điều 32 Luật TTATGTĐB 2024 (quyền ưu tiên của một số loại xe)"
+   "l": "Điều 27 Luật TTATGTĐB 2024 (quyền ưu tiên của một số loại xe)"
   },
   "96": {
    "g": "Khi có tín hiệu xe ưu tiên, phải giảm tốc độ, đi sát lề đường bên phải hoặc dừng lại để nhường đường. Không tăng tốc và không đi sát bên trái.",
-   "l": "Điều 32 Luật TTATGTĐB 2024 (quyền ưu tiên của một số loại xe)"
+   "l": "Điều 27 Luật TTATGTĐB 2024 (quyền ưu tiên của một số loại xe)"
   },
   "97": {
    "g": "Xe Cảnh sát giao thông không phát tín hiệu ưu tiên thì không phải xe đang làm nhiệm vụ ưu tiên, nên được vượt như xe thường khi đảm bảo an toàn. Tuy vậy vẫn không được vượt ở phần đường dành cho người đi bộ.",
-   "l": "Điều 19 và Điều 32 Luật TTATGTĐB 2024"
+   "l": "Điều 14 và Điều 27 Luật TTATGTĐB 2024"
   },
   "98": {
    "g": "Xe cứu thương đang phát tín hiệu ưu tiên thì không được vượt, dù đường vắng hay đảm bảo an toàn. Đó là một trong các trường hợp cấm vượt.",
-   "l": "Điều 19 Luật TTATGTĐB 2024 (vượt xe)"
+   "l": "Điều 14 Luật TTATGTĐB 2024 (vượt xe)"
   },
   "99": {
    "g": "Ở đường ngang không có người gác, rào chắn, chuông hay đèn, phải dừng lại bên phải đường của mình trước vạch dừng, quan sát hai phía, không có tàu mới được đi. Ý 2 thiếu bước dừng. Ý 3 sai vị trí dừng.",
-   "l": "Điều 29 Luật TTATGTĐB 2024 (giao nhau với đường sắt)"
+   "l": "Điều 24 Luật TTATGTĐB 2024 (giao nhau với đường sắt)"
   },
   "100": {
    "g": "Khi có hiệu lệnh của nhân viên gác chắn, đèn đỏ nhấp nháy, chuông kêu hoặc chắn đang đóng, phải dừng bên phải đường của mình, trước vạch dừng. Không dừng bên trái hay giữa đường vì sẽ chắn xe đi ngược chiều.",
-   "l": "Điều 29 Luật TTATGTĐB 2024 (giao nhau với đường sắt)"
+   "l": "Điều 24 Luật TTATGTĐB 2024 (giao nhau với đường sắt)"
   },
   "101": {
    "g": "Xe hỏng hoặc tai nạn trên đường ngang mà không đẩy ra khỏi phạm vi đường sắt được, người lái và người có mặt phải báo hiệu ngay để dừng tàu và làm mọi cách bảo đảm an toàn. Bỏ xe đi báo nhà ga hay ngồi sửa tại chỗ đều mất thời gian, tàu không kịp dừng.",
-   "l": "Điều 29 Luật TTATGTĐB 2024 (giao nhau với đường sắt)"
+   "l": "Điều 24 Luật TTATGTĐB 2024 (giao nhau với đường sắt)"
   },
   "102": {
    "g": "Bất kỳ báo hiệu nào trong ba loại đều buộc phải dừng: hiệu lệnh nhân viên gác chắn, đèn đỏ nhấp nháy và chuông kêu, chắn đang dịch chuyển hoặc đã đóng.",
-   "l": "Điều 29 Luật TTATGTĐB 2024 (giao nhau với đường sắt)"
+   "l": "Điều 24 Luật TTATGTĐB 2024 (giao nhau với đường sắt)"
   },
   "103": {
    "g": "Trong hầm đường bộ: xe cơ giới bật đèn chiếu gần, xe thô sơ bật đèn hoặc có vật phát sáng, không dừng đỗ trong hầm. Gặp sự cố phải đưa xe vào chỗ dừng khẩn cấp; không di chuyển được thì bật đèn khẩn cấp và đặt cảnh báo phía sau. Bật đèn pha, quay đầu hay lùi xe trong hầm đều sai.",
-   "l": "Điều 31 Luật TTATGTĐB 2024 (giao thông trong hầm đường bộ)"
+   "l": "Điều 26 Luật TTATGTĐB 2024 (giao thông trong hầm đường bộ)"
   },
   "104": {
    "g": "Khi xe được kéo mất phanh, hai xe phải nối bằng thanh nối cứng. Dây cáp không giữ được khoảng cách, xe được kéo sẽ đâm vào đuôi xe kéo khi xe kéo giảm tốc.",
-   "l": "Điều 34 Luật TTATGTĐB 2024 (xe kéo xe và xe kéo rơ moóc)"
+   "l": "Điều 29 Luật TTATGTĐB 2024 (xe kéo xe và xe kéo rơ moóc)"
   },
   "105": {
    "g": "Xe kéo rơ moóc, ô tô đầu kéo chỉ được kéo rơ moóc, sơ mi rơ moóc phù hợp với thiết kế của xe, và việc kết nối phải chắc chắn, an toàn. Các ý khác nêu điều kiện không có trong luật.",
-   "l": "Điều 34 Luật TTATGTĐB 2024 (xe kéo xe và xe kéo rơ moóc)"
+   "l": "Điều 29 Luật TTATGTĐB 2024 (xe kéo xe và xe kéo rơ moóc)"
   },
   "106": {
    "g": "Xe được kéo phải có người điều khiển và hệ thống lái còn hiệu lực, việc nối hai xe phải chắc chắn, an toàn. Ý 1 sai vì một xe chỉ được kéo một xe khác, không được kéo nhiều xe (trừ vận chuyển hàng siêu trường, siêu trọng).",
-   "l": "Điều 34 Luật TTATGTĐB 2024 (xe kéo xe và xe kéo rơ moóc)"
+   "l": "Điều 29 Luật TTATGTĐB 2024 (xe kéo xe và xe kéo rơ moóc)"
   },
   "107": {
    "g": "Cả ba nhóm tình huống đều phải quan sát, giảm tốc độ hoặc dừng lại: có cảnh báo nguy hiểm, chướng ngại vật, chuyển hướng, tầm nhìn hạn chế; cầu cống hẹp, đường ngầm, hầm, có vật nuôi; điểm dừng có khách lên xuống.",
-   "l": "Điều 17 Luật TTATGTĐB 2024 (tốc độ và khoảng cách)"
+   "l": "Điều 12 Luật TTATGTĐB 2024 (tốc độ và khoảng cách)"
   },
   "108": {
    "g": "Không được vượt khi phía trước có chướng ngại vật, hoặc khi xe phía trước đang có tín hiệu vượt xe khác. Ý 2 (xe trước đã báo rẽ phải và tránh sang phải) chính là lúc được vượt.",
-   "l": "Điều 19 Luật TTATGTĐB 2024 (vượt xe)"
+   "l": "Điều 14 Luật TTATGTĐB 2024 (vượt xe)"
   },
   "109": {
    "g": "Bình thường phải vượt bên trái. Chỉ được vượt bên phải khi xe trước đang bật tín hiệu rẽ trái hoặc đang rẽ trái, hoặc xe chuyên dùng đang làm việc trên đường mà không vượt bên trái được. Xe trước đi sát lề trái không phải lý do.",
-   "l": "Điều 19 Luật TTATGTĐB 2024 (vượt xe)"
+   "l": "Điều 14 Luật TTATGTĐB 2024 (vượt xe)"
   },
   "110": {
    "g": "Khi xe sau xin vượt và đủ an toàn, người lái mô tô phải giảm tốc độ, bật tín hiệu rẽ phải và đi sát bên phải cho đến khi xe sau vượt qua. Ý 2 sai vì đi vào lề trái. Ý 3 sai vì tăng tốc.",
-   "l": "Điều 19 Luật TTATGTĐB 2024 (nhường đường cho xe xin vượt)"
+   "l": "Điều 14 Luật TTATGTĐB 2024 (nhường đường cho xe xin vượt)"
   },
   "111": {
    "g": "Không được đi trên đường cao tốc: xe máy chuyên dùng có tốc độ thiết kế thấp hơn tốc độ tối thiểu của cao tốc, xe bốn bánh có gắn động cơ, mô tô, xe gắn máy, xe thô sơ và người đi bộ. Xe máy là đối tượng bị cấm vào cao tốc.",
-   "l": "Điều 30 Luật TTATGTĐB 2024 (giao thông trên đường cao tốc)"
+   "l": "Điều 25 Luật TTATGTĐB 2024 (giao thông trên đường cao tốc)"
   },
   "112": {
    "g": "Trên cao tốc, xe ưu tiên đi làm nhiệm vụ khẩn cấp chỉ được đi ngược chiều trên làn dừng xe khẩn cấp, không được đi ngược chiều ở các làn xe chạy.",
-   "l": "Điều 32 Luật TTATGTĐB 2024 (quyền ưu tiên của một số loại xe)"
+   "l": "Điều 27 Luật TTATGTĐB 2024 (quyền ưu tiên của một số loại xe)"
   },
   "113": {
    "g": "Trên cao tốc không được dừng, đỗ trên phần đường xe chạy (trừ khi xe không thể vào làn khẩn cấp), và không được lùi xe, quay đầu xe. Cả hai ý đều đúng.",
-   "l": "Điều 30 Luật TTATGTĐB 2024 (giao thông trên đường cao tốc)"
+   "l": "Điều 25 Luật TTATGTĐB 2024 (giao thông trên đường cao tốc)"
   },
   "114": {
    "g": "Xe gặp sự cố trên cao tốc phải đưa vào làn dừng khẩn cấp cùng chiều và bật đèn khẩn cấp. Nếu không di chuyển được thì đặt biển cảnh báo phía sau xe. Dừng ngay giữa làn đang chạy (ý 1) hay đưa vào làn xe chạy bên phải (ý 2) đều dễ bị xe sau đâm.",
-   "l": "Điều 30 Luật TTATGTĐB 2024 (giao thông trên đường cao tốc)"
+   "l": "Điều 25 Luật TTATGTĐB 2024 (giao thông trên đường cao tốc)"
   },
   "115": {
    "g": "Lỡ qua lối ra trên cao tốc thì đi tiếp và ra ở lối ra kế tiếp. Lùi xe hay quay đầu trên cao tốc đều bị cấm và cực kỳ nguy hiểm.",
-   "l": "Điều 30 Luật TTATGTĐB 2024 (giao thông trên đường cao tốc)"
+   "l": "Điều 25 Luật TTATGTĐB 2024 (giao thông trên đường cao tốc)"
   },
   "116": {
    "g": "Làn dừng khẩn cấp chỉ dành cho xe gặp sự cố và xe ưu tiên. Dù ùn tắc, xe thường cũng không được chạy vào làn này.",
-   "l": "Điều 30 Luật TTATGTĐB 2024 (giao thông trên đường cao tốc)"
+   "l": "Điều 25 Luật TTATGTĐB 2024 (giao thông trên đường cao tốc)"
   },
   "117": {
    "g": "Nhập vào cao tốc phải làm đủ ba việc: có tín hiệu và nhường xe đang chạy trên cao tốc; quan sát phía sau, đủ khoảng cách mới nhập vào làn sát bên phải; nếu có làn tăng tốc thì chạy trên làn đó trước khi nhập. Đây là câu điểm liệt.",
-   "l": "Điều 30 Luật TTATGTĐB 2024 (giao thông trên đường cao tốc)"
+   "l": "Điều 25 Luật TTATGTĐB 2024 (giao thông trên đường cao tốc)"
   },
   "118": {
    "g": "Đủ 18 tuổi được cấp bằng hạng C1 (ô tô tải trên 3.500 kg đến 7.500 kg). Mẹo nhớ tuổi: 18 tuổi cho B, C1; 21 tuổi cho C, BE; 24 tuổi cho D1, D2, C1E, CE; 27 tuổi cho D, D1E, D2E, DE.",
-   "l": "Điều 43 Luật TTATGTĐB 2024 (tuổi, sức khỏe của người lái xe)"
+   "l": "Điều 59 Luật TTATGTĐB 2024 (tuổi, sức khỏe của người lái xe)"
   },
   "119": {
    "g": "Phải đủ 18 tuổi mới được cấp bằng lái mô tô hai bánh đến 125 cm3 (hạng A1) và ô tô con đến 8 chỗ, tải đến 3.500 kg (hạng B). 16 tuổi chỉ được lái xe gắn máy, không cần bằng.",
-   "l": "Điều 43 Luật TTATGTĐB 2024 (tuổi, sức khỏe của người lái xe)"
+   "l": "Điều 59 Luật TTATGTĐB 2024 (tuổi, sức khỏe của người lái xe)"
   },
   "120": {
    "g": "Lái ô tô chở người trên 29 chỗ, xe giường nằm (hạng D) phải đủ 27 tuổi. Đây là mức tuổi cao nhất trong các hạng bằng.",
-   "l": "Điều 43 Luật TTATGTĐB 2024 (tuổi, sức khỏe của người lái xe)"
+   "l": "Điều 59 Luật TTATGTĐB 2024 (tuổi, sức khỏe của người lái xe)"
   },
   "121": {
    "g": "Người lái ô tô chở người trên 29 chỗ, xe giường nằm chỉ được lái đến đủ 57 tuổi với nam và đủ 55 tuổi với nữ.",
-   "l": "Điều 43 Luật TTATGTĐB 2024 (tuổi, sức khỏe của người lái xe)"
+   "l": "Điều 59 Luật TTATGTĐB 2024 (tuổi, sức khỏe của người lái xe)"
   },
   "122": {
    "g": "Lái ô tô chở người trên 16 đến 29 chỗ (hạng D2) phải đủ 24 tuổi. Lên hạng D (trên 29 chỗ) thì phải đủ 27 tuổi.",
-   "l": "Điều 43 Luật TTATGTĐB 2024 (tuổi, sức khỏe của người lái xe)"
+   "l": "Điều 59 Luật TTATGTĐB 2024 (tuổi, sức khỏe của người lái xe)"
   },
   "123": {
    "g": "Người từ đủ 16 đến dưới 18 tuổi chỉ được điều khiển xe gắn máy (xe dưới 50 cm3 hoặc xe máy điện công suất nhỏ). Mô tô 125 cm3 và ô tô hạng B đều phải đủ 18 tuổi.",
-   "l": "Điều 43 Luật TTATGTĐB 2024 (tuổi, sức khỏe của người lái xe)"
+   "l": "Điều 59 Luật TTATGTĐB 2024 (tuổi, sức khỏe của người lái xe)"
   },
   "124": {
    "g": "Bằng A1 cho phép lái mô tô hai bánh đến 125 cm3 hoặc động cơ điện đến 11 kW. Mô tô ba bánh thuộc hạng B1 theo luật mới, nên người chỉ có bằng A1 không được lái.",
-   "l": "Điều 42 Luật TTATGTĐB 2024 (giấy phép lái xe)"
+   "l": "Điều 57 Luật TTATGTĐB 2024 (giấy phép lái xe)"
   },
   "125": {
    "g": "Bằng A1 cấp từ 01/01/2025 cho phép lái mô tô hai bánh có dung tích xi-lanh đến 125 cm3 hoặc động cơ điện đến 11 kW. Mô tô ba bánh thuộc hạng B1, không thuộc A1.",
-   "l": "Điều 42 Luật TTATGTĐB 2024 (giấy phép lái xe)"
+   "l": "Điều 57 Luật TTATGTĐB 2024 (giấy phép lái xe)"
   },
   "126": {
    "g": "Bằng hạng A cho phép lái mọi mô tô hai bánh: cả xe trên 125 cm3 (trên 11 kW) lẫn các xe thuộc hạng A1. Hạng cao hơn được lái xe của hạng thấp hơn cùng loại.",
-   "l": "Điều 42 Luật TTATGTĐB 2024 (giấy phép lái xe)"
+   "l": "Điều 57 Luật TTATGTĐB 2024 (giấy phép lái xe)"
   },
   "127": {
    "g": "Bằng B cho phép lái cả ô tô chở người đến 8 chỗ (không kể người lái) và ô tô tải, ô tô chuyên dùng có khối lượng toàn bộ theo thiết kế đến 3.500 kg.",
-   "l": "Điều 42 Luật TTATGTĐB 2024 (giấy phép lái xe)"
+   "l": "Điều 57 Luật TTATGTĐB 2024 (giấy phép lái xe)"
   },
   "128": {
    "g": "Bằng C1 cho phép lái ô tô tải, ô tô chuyên dùng trên 3.500 kg đến 7.500 kg (và kéo rơ moóc đến 750 kg). Xe tải trên 7.500 kg phải có bằng C.",
-   "l": "Điều 42 Luật TTATGTĐB 2024 (giấy phép lái xe)"
+   "l": "Điều 57 Luật TTATGTĐB 2024 (giấy phép lái xe)"
   },
   "129": {
    "g": "Bằng C cho phép lái ô tô tải trên 7.500 kg, và vì là hạng cao hơn nên lái được cả xe của hạng C1 (trên 3.500 kg đến 7.500 kg). Chọn cả hai ý.",
-   "l": "Điều 42 Luật TTATGTĐB 2024 (giấy phép lái xe)"
+   "l": "Điều 57 Luật TTATGTĐB 2024 (giấy phép lái xe)"
   },
   "130": {
    "g": "Bằng D1 cho phép lái ô tô chở người trên 8 chỗ đến 16 chỗ (không kể người lái). Xe trên 16 đến 29 chỗ là hạng D2.",
-   "l": "Điều 42 Luật TTATGTĐB 2024 (giấy phép lái xe)"
+   "l": "Điều 57 Luật TTATGTĐB 2024 (giấy phép lái xe)"
   },
   "131": {
    "g": "Bằng D2 cho phép lái ô tô chở người trên 16 đến 29 chỗ, và lái được cả xe của hạng D1 (trên 8 đến 16 chỗ). Chọn cả hai ý.",
-   "l": "Điều 42 Luật TTATGTĐB 2024 (giấy phép lái xe)"
+   "l": "Điều 57 Luật TTATGTĐB 2024 (giấy phép lái xe)"
   },
   "132": {
    "g": "Bằng D cho phép lái xe chở người trên 29 chỗ, xe giường nằm, và cả xe của hạng D2 (trên 16 đến 29 chỗ). Ý 3 (xe hạng C kéo rơ moóc trên 750 kg) thuộc hạng CE, không thuộc D.",
-   "l": "Điều 42 Luật TTATGTĐB 2024 (giấy phép lái xe)"
+   "l": "Điều 57 Luật TTATGTĐB 2024 (giấy phép lái xe)"
   },
   "133": {
    "g": "Bằng BE dành cho xe hạng B kéo rơ moóc có khối lượng toàn bộ theo thiết kế trên 750 kg. Chữ E nghĩa là được kéo rơ moóc nặng trên 750 kg.",
-   "l": "Điều 42 Luật TTATGTĐB 2024 (giấy phép lái xe)"
+   "l": "Điều 57 Luật TTATGTĐB 2024 (giấy phép lái xe)"
   },
   "134": {
    "g": "Bằng CE dành cho xe hạng C kéo rơ moóc trên 750 kg và ô tô đầu kéo kéo sơ mi rơ moóc (xe container). Xe hạng D1 kéo rơ moóc là hạng D1E.",
-   "l": "Điều 42 Luật TTATGTĐB 2024 (giấy phép lái xe)"
+   "l": "Điều 57 Luật TTATGTĐB 2024 (giấy phép lái xe)"
   },
   "135": {
    "g": "Bằng DE dành cho xe hạng D kéo rơ moóc trên 750 kg và ô tô chở khách nối toa. Ô tô đầu kéo sơ mi rơ moóc thuộc hạng CE.",
-   "l": "Điều 42 Luật TTATGTĐB 2024 (giấy phép lái xe)"
+   "l": "Điều 57 Luật TTATGTĐB 2024 (giấy phép lái xe)"
   },
   "136": {
    "g": "Người tập lái ô tô phải thực hành trên xe tập lái, đúng tuyến đường tập lái và có giáo viên bảo trợ tay lái ngồi bên cạnh. Ý 2 không phải điều kiện luật quy định cho người tập lái.",
-   "l": "Điều 44 Luật TTATGTĐB 2024 (đào tạo lái xe)"
+   "l": "Điều 56 Luật TTATGTĐB 2024 (điều kiện người điều khiển phương tiện)"
   },
   "137": {
    "g": "Người lái xe phải đủ tuổi, đủ sức khỏe và có giấy phép lái xe còn điểm, còn hiệu lực, đúng loại xe (trừ người lái xe gắn máy). Không bắt buộc phải là chủ xe đứng tên đăng ký.",
-   "l": "Điều 41 Luật TTATGTĐB 2024 (điều kiện người điều khiển phương tiện)"
+   "l": "Điều 56 Luật TTATGTĐB 2024 (điều kiện người điều khiển phương tiện)"
   },
   "138": {
    "g": "Phải mang đủ: đăng ký xe (hoặc bản sao có chứng thực kèm giấy xác nhận của ngân hàng nếu xe đang thế chấp), giấy phép lái xe, chứng nhận kiểm định (với xe phải kiểm định) và bảo hiểm bắt buộc. Nếu giấy tờ đã tích hợp vào tài khoản định danh điện tử (VNeID) thì có thể xuất trình qua đó.",
-   "l": "Điều 41 Luật TTATGTĐB 2024 (điều kiện người điều khiển phương tiện)"
+   "l": "Điều 56 Luật TTATGTĐB 2024 (điều kiện người điều khiển phương tiện)"
   },
   "139": {
    "g": "Giấy phép lái xe bị thu hồi trong cả ba trường hợp: người lái không đủ sức khỏe theo kết luận của cơ sở y tế; bằng được cấp sai quy định; bằng quá thời hạn tạm giữ hoặc hết thời hiệu thi hành quyết định xử phạt mà người vi phạm không đến nhận.",
-   "l": "Điều 46 Luật TTATGTĐB 2024 (cấp, đổi, thu hồi giấy phép lái xe)"
+   "l": "Điều 62 Luật TTATGTĐB 2024 (cấp, đổi, thu hồi giấy phép lái xe)"
   },
   "140": {
    "g": "Giấy phép lái xe chưa bị trừ hết 12 điểm sẽ được phục hồi đủ 12 điểm nếu không bị trừ thêm điểm nào trong 12 tháng kể từ lần bị trừ gần nhất.",
-   "l": "Điều 47 Luật TTATGTĐB 2024 (điểm của giấy phép lái xe)"
+   "l": "Điều 58 Luật TTATGTĐB 2024 (điểm của giấy phép lái xe)"
   },
   "141": {
    "g": "Bị trừ hết 12 điểm thì sau ít nhất 06 tháng phải đi kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông. Đạt yêu cầu mới được phục hồi đủ 12 điểm. Chỉ chờ 12 tháng không vi phạm là chưa đủ.",
-   "l": "Điều 47 Luật TTATGTĐB 2024 (điểm của giấy phép lái xe)"
+   "l": "Điều 58 Luật TTATGTĐB 2024 (điểm của giấy phép lái xe)"
   },
   "142": {
    "g": "Khi đã bán, tặng, cho xe mà chưa làm thủ tục thu hồi đăng ký, biển số thì người đứng tên vẫn phải chịu trách nhiệm của chủ xe. Vì vậy bán xe xong nên làm thủ tục thu hồi ngay.",
@@ -652,7 +652,7 @@
   },
   "163": {
    "g": "Gặp biển báo nguy hiểm và cảnh báo thì phải giảm tốc độ, chú ý quan sát, sẵn sàng xử lý. Biển chỉ dẫn, biển hết lệnh cấm hay hết hạn chế tốc độ không đòi hỏi việc này.",
-   "l": "Điều 17 Luật TTATGTĐB 2024 (tốc độ và khoảng cách)"
+   "l": "Điều 12 Luật TTATGTĐB 2024 (tốc độ và khoảng cách)"
   },
   "164": {
    "g": "Xe đưa đón trẻ mầm non, học sinh được ưu tiên tổ chức phân luồng, điều tiết giao thông, bố trí chỗ dừng đỗ ở khu vực trường và các điểm đón trả. Luật không quy định bố trí xe dẫn đường.",
@@ -660,7 +660,7 @@
   },
   "165": {
    "g": "Phải quan sát, giảm tốc hoặc dừng lại ở cả ba nhóm nơi: chỗ có vạch hoặc người đi bộ qua đường; nơi giao nhau với đường bộ, đường sắt; khu vực trường học, bệnh viện, bến xe, nơi đông người. Đây là câu điểm liệt.",
-   "l": "Điều 17 Luật TTATGTĐB 2024 (tốc độ và khoảng cách)"
+   "l": "Điều 12 Luật TTATGTĐB 2024 (tốc độ và khoảng cách)"
   },
   "166": {
    "g": "Đoạn đường không có biển tốc độ hay biển cự ly không có nghĩa là được chạy tùy ý. Người lái vẫn phải chấp hành tốc độ tối đa và khoảng cách an toàn theo quy định chung.",
@@ -668,7 +668,7 @@
   },
   "167": {
    "g": "Gặp xe buýt đang dừng đón trả khách, phải quan sát, giảm tốc độ khi đi qua hoặc dừng lại, vì khách có thể bất ngờ băng qua đường từ đầu hoặc đuôi xe buýt.",
-   "l": "Điều 17 Luật TTATGTĐB 2024 (tốc độ và khoảng cách)"
+   "l": "Điều 12 Luật TTATGTĐB 2024 (tốc độ và khoảng cách)"
   },
   "168": {
    "g": "Xe khách phải đón trả khách đúng nơi quy định, hướng dẫn dùng thiết bị an toàn, giữ vệ sinh, chạy đúng lịch trình, lộ trình đã đăng ký, không chở khách trên nóc xe, trong khoang hành lý hay để khách đu bám ngoài xe. Đón trả theo yêu cầu khách (ý 2) là sai.",
@@ -713,7 +713,7 @@
   },
   "179": {
    "g": "Xe chở hàng siêu trường, siêu trọng phải chạy đúng tốc độ ghi trong giấy phép, có báo hiệu kích thước hàng, và khi cần thì có người, xe hỗ trợ dẫn đường, cảnh báo. Ý 2 bỏ yêu cầu báo hiệu kích thước hàng nên sai.",
-   "l": "Điều 51 Luật TTATGTĐB 2024 (phương tiện siêu trường, siêu trọng)"
+   "l": "Điều 53 Luật TTATGTĐB 2024 (phương tiện siêu trường, siêu trọng)"
   },
   "180": {
    "g": "Xe cứu hộ giao thông phải có dấu hiệu nhận diện, niêm yết thông tin, gắn thiết bị giám sát hành trình và camera ghi hình người lái; đồng thời tuân thủ khối lượng hàng và khối lượng xe được cứu hộ ghi trên giấy kiểm định. Cả hai ý đều đúng."
@@ -759,11 +759,11 @@
   },
   "194": {
    "g": "Người gây tai nạn và người liên quan phải làm cả ba việc: dừng xe, cảnh báo, giữ hiện trường, cứu người bị nạn và báo công an, cơ sở y tế; ở lại hiện trường đến khi công an đến (trừ khi phải đi cấp cứu hoặc bị đe dọa tính mạng, nhưng phải trình báo ngay); cung cấp thông tin về bản thân và vụ tai nạn.",
-   "l": "Điều 54 Luật TTATGTĐB 2024 (trách nhiệm tại hiện trường tai nạn)"
+   "l": "Điều 80 Luật TTATGTĐB 2024 (trách nhiệm tại hiện trường tai nạn)"
   },
   "195": {
    "g": "Người có mặt tại nơi xảy ra tai nạn phải giúp đỡ, cứu chữa người bị nạn, báo ngay cho công an, cơ sở y tế hoặc Ủy ban nhân dân gần nhất, bảo vệ hiện trường và tài sản của nạn nhân, cung cấp thông tin khi được yêu cầu. Chụp ảnh rồi bỏ đi là sai.",
-   "l": "Điều 54 Luật TTATGTĐB 2024 (trách nhiệm tại hiện trường tai nạn)"
+   "l": "Điều 80 Luật TTATGTĐB 2024 (trách nhiệm tại hiện trường tai nạn)"
   },
   "196": {
    "g": "Nạn nhân không còn thở thì phải đặt nằm ngửa, khai thông đường thở (lấy dị vật, ngửa đầu) rồi mới hô hấp nhân tạo. Ý 2 bỏ qua bước khai thông đường thở nên hô hấp nhân tạo không có tác dụng."
@@ -774,11 +774,11 @@
   },
   "198": {
    "g": "Người đi bộ đang qua đường trên vạch kẻ đường thì người lái phải giảm tốc độ và nhường đường. Bấm còi giục, cố đi tiếp hay lách qua khoảng trống đều sai. Đây là câu điểm liệt.",
-   "l": "Điều 13 Luật TTATGTĐB 2024 (người đi bộ tham gia giao thông)"
+   "l": "Điều 12 Luật TTATGTĐB 2024 (tốc độ và khoảng cách)"
   },
   "199": {
    "g": "Gặp tai nạn giao thông, người lái nên dừng xe, hỗ trợ nạn nhân và báo cho cơ quan chức năng (công an, cấp cứu 115). Bỏ đi hay chỉ đứng xem là thiếu trách nhiệm.",
-   "l": "Điều 54 Luật TTATGTĐB 2024 (trách nhiệm tại hiện trường tai nạn)"
+   "l": "Điều 80 Luật TTATGTĐB 2024 (trách nhiệm tại hiện trường tai nạn)"
   },
   "200": {
    "g": "Khi đường hai chiều đang ùn tắc, người có văn hóa kiên nhẫn làm theo hướng dẫn của người điều khiển giao thông hoặc đèn tín hiệu, đi đúng phần đường bên phải và nhường xe ngược chiều. Lấn làn ngược chiều hay leo vỉa hè chỉ làm ùn tắc nặng thêm và bị phạt."
@@ -857,7 +857,7 @@
   },
   "225": {
    "g": "Ban đêm gặp xe ngược chiều: chuyển từ đèn pha sang đèn cốt để không làm chói mắt người kia, và không nhìn thẳng vào đèn xe đối diện mà nhìn chếch sang bên phải theo chiều xe mình.",
-   "l": "Điều 25 Luật TTATGTĐB 2024 (sử dụng đèn)"
+   "l": "Điều 20 Luật TTATGTĐB 2024 (sử dụng đèn)"
   },
   "226": {
    "g": "Trên đường trơn: giữ vững lái, đi theo vệt bánh xe trước, số thấp đi chậm, gài cầu nếu có, giữ đều ga, không đánh lái nhiều, không đánh ngoặt, không phanh gấp. Ý 1 thiếu bước gài cầu và các lưu ý về đánh lái, phanh. Đây là câu điểm liệt."
@@ -885,15 +885,15 @@
   },
   "234": {
    "g": "Mở cửa xuống xe: quan sát phía trước, phía sau và bên mở cửa, mở hé cánh cửa trước; nếu an toàn mới mở ở mức cần thiết để xuống. Mở toang cửa ngay dễ gây tai nạn cho xe máy đi sát bên. Đây là câu điểm liệt.",
-   "l": "Điều 24 Luật TTATGTĐB 2024 (mở cửa xe)"
+   "l": "Điều 19 Luật TTATGTĐB 2024 (mở cửa xe)"
   },
   "235": {
    "g": "Qua đường sắt không có rào chắn và người điều khiển, cả hai cách xử lý đều đúng: giảm tốc, dừng trước vạch dừng, quan sát hai phía, không có tàu thì tăng ga nhẹ đi qua; thấy tàu tới thì dừng trước vạch, chờ tàu qua hẳn mới đi.",
-   "l": "Điều 29 Luật TTATGTĐB 2024 (giao nhau với đường sắt)"
+   "l": "Điều 24 Luật TTATGTĐB 2024 (giao nhau với đường sắt)"
   },
   "236": {
    "g": "Thao tác nêu trong câu (giảm tốc, dừng trước vạch, quan sát hai phía, không có tàu thì tăng ga nhẹ qua) là đúng. Ý 3 sai vì không được ước lượng tàu còn xa rồi cố vượt, tàu chạy nhanh hơn nhiều so với cảm nhận.",
-   "l": "Điều 29 Luật TTATGTĐB 2024 (giao nhau với đường sắt)"
+   "l": "Điều 24 Luật TTATGTĐB 2024 (giao nhau với đường sắt)"
   },
   "237": {
    "g": "Xe số tự động vào đường trơn, lầy: về số thấp và kết hợp phanh chân để giảm tốc. Dùng phanh đỗ khi đang chạy hay về số N (xe trôi tự do) đều dễ mất kiểm soát."
@@ -924,22 +924,22 @@
   },
   "246": {
    "g": "Lùi xe: quan sát bên trái, bên phải, phía sau, có tín hiệu cần thiết và lùi với tốc độ phù hợp. Hai ý còn lại chỉ nhìn phía trước và lùi nhanh, rất nguy hiểm. Đây là câu điểm liệt.",
-   "l": "Điều 21 Luật TTATGTĐB 2024 (lùi xe)"
+   "l": "Điều 16 Luật TTATGTĐB 2024 (lùi xe)"
   },
   "247": {
    "g": "Trong khu đông dân cư cần cả hai: giảm tốc độ đến mức an toàn, quan sát, nhường người đi bộ, giữ khoảng cách; đi đúng làn, chỉ chuyển làn ở nơi cho phép và phải quan sát trước khi chuyển."
   },
   "248": {
    "g": "Nhập vào cao tốc: quan sát, bật tín hiệu, nhường xe đang chạy trên cao tốc; đủ an toàn mới tăng tốc nhập vào. Nếu có làn tăng tốc thì phải chạy hết làn đó để lấy tốc độ trước khi nhập.",
-   "l": "Điều 30 Luật TTATGTĐB 2024 (giao thông trên đường cao tốc)"
+   "l": "Điều 25 Luật TTATGTĐB 2024 (giao thông trên đường cao tốc)"
   },
   "249": {
    "g": "Ra khỏi cao tốc: tìm biển chỉ dẫn lối ra, kiểm tra phía sau và bên phải, bật tín hiệu, chuyển dần sang làn phải. Nếu có làn giảm tốc thì vào làn đó rồi mới giảm tốc, không phanh ngay trên làn chạy chính.",
-   "l": "Điều 30 Luật TTATGTĐB 2024 (giao thông trên đường cao tốc)"
+   "l": "Điều 25 Luật TTATGTĐB 2024 (giao thông trên đường cao tốc)"
   },
   "250": {
    "g": "Chỉ được dừng, đỗ trên làn dừng khẩn cấp khi xe gặp sự cố, tai nạn hoặc trường hợp khẩn cấp không đi tiếp được. Dừng để nghỉ, đi vệ sinh, chụp ảnh là vi phạm; muốn nghỉ thì vào trạm dừng nghỉ.",
-   "l": "Điều 30 Luật TTATGTĐB 2024 (giao thông trên đường cao tốc)"
+   "l": "Điều 25 Luật TTATGTĐB 2024 (giao thông trên đường cao tốc)"
   },
   "251": {
    "g": "Vượt xe kéo rơ moóc trên đường đôi cần làm cả ba: giữ khoảng cách, tránh điểm mù của xe kéo, bật xi-nhan trái; chỉ vượt khi xe kéo cho vượt và phía trước không có chướng ngại vật; vượt xong phải nhìn gương, đủ khoảng cách mới trở về làn."
@@ -949,7 +949,7 @@
   },
   "253": {
    "g": "Từ đường nhánh ra đường chính phải quan sát, giảm tốc, bật tín hiệu và nhường đường cho xe trên đường chính từ bất kỳ hướng nào tới. Nháy đèn, bấm còi rồi tăng tốc lao ra là sai. Đây là câu điểm liệt.",
-   "l": "Điều 27 Luật TTATGTĐB 2024 (nhường đường tại nơi giao nhau)"
+   "l": "Điều 22 Luật TTATGTĐB 2024 (nhường đường tại nơi giao nhau)"
   },
   "254": {
    "g": "Muốn nghe gọi hay nhắn tin, phải giảm tốc độ, dừng xe ở nơi được phép rồi mới dùng điện thoại. Vừa chạy vừa dùng điện thoại bị cấm, dù đã giảm tốc độ."
@@ -959,7 +959,7 @@
   },
   "256": {
    "g": "Người ngồi trên xe mở cửa xuống phải quan sát phía trước, phía sau và bên mở cửa, khi an toàn thì mở hé cửa, rồi mới mở ở mức cần thiết để xuống. Mở cửa đột ngột rất dễ gây tai nạn cho người đi xe máy, xe đạp phía sau.",
-   "l": "Điều 24 Luật TTATGTĐB 2024 (mở cửa xe)"
+   "l": "Điều 19 Luật TTATGTĐB 2024 (mở cửa xe)"
   },
   "257": {
    "g": "Quay đầu mô tô an toàn phải làm cả ba: bật tín hiệu báo rẽ và giảm tốc độ đến mức có thể dừng; chỉ quay đầu ở nơi được phép; quan sát mọi phía, nhường xe từ bên phải và phía trước đi tới."
@@ -987,15 +987,15 @@
   },
   "265": {
    "g": "Ô tô phải đủ cả hai nhóm yêu cầu: kính chắn gió, kính cửa là kính an toàn, bảo đảm tầm nhìn, có đủ gương, gạt nước; có đủ đèn chiếu gần, xa, đèn soi biển số, đèn phanh, đèn tín hiệu, cùng các bộ phận an toàn khác.",
-   "l": "Điều 36 Luật TTATGTĐB 2024 (điều kiện phương tiện tham gia giao thông)"
+   "l": "Điều 35 Luật TTATGTĐB 2024 (điều kiện phương tiện tham gia giao thông)"
   },
   "266": {
    "g": "Mô tô và ô tô bắt buộc phải có đủ bộ phận giảm thanh (ống bô) đúng thiết kế. Tháo hay độ ống xả gây ồn là vi phạm.",
-   "l": "Điều 36 Luật TTATGTĐB 2024 (điều kiện phương tiện tham gia giao thông)"
+   "l": "Điều 35 Luật TTATGTĐB 2024 (điều kiện phương tiện tham gia giao thông)"
   },
   "267": {
    "g": "Ô tô phải có đèn chiếu sáng gần và xa, đèn soi biển số, đèn phanh và đèn tín hiệu. Dàn đèn pha trên nóc xe không bắt buộc, lắp thêm còn có thể bị phạt. Chọn ý 1 và ý 2.",
-   "l": "Điều 36 Luật TTATGTĐB 2024 (điều kiện phương tiện tham gia giao thông)"
+   "l": "Điều 35 Luật TTATGTĐB 2024 (điều kiện phương tiện tham gia giao thông)"
   },
   "268": {
    "g": "Kính chắn gió phải là kính an toàn nhiều lớp, đúng quy cách, không rạn nứt, cho hình ảnh rõ ràng, không méo. Kính nhiều lớp khi vỡ không văng mảnh vào người trong xe. Ý 2 chỉ nói \"trong suốt\" là chưa đủ."
@@ -1816,27 +1816,27 @@
   },
   "486": {
    "g": "Đèn tín hiệu ở đây đặt riêng cho từng làn: xe chỉ được đi theo hướng có mũi tên xanh của làn mình đang đứng. Trong hình chỉ xe con đi đúng hướng đèn cho phép; xe khách, xe tải và mô tô đi theo hướng không được phép của làn mình.",
-   "l": "Điều 12 Luật TTATGTĐB 2024 (chấp hành báo hiệu)"
+   "l": "Điều 11 Luật TTATGTĐB 2024 (chấp hành báo hiệu)"
   },
   "487": {
    "g": "Thứ tự đúng: xe tải, xe mô tô, xe khách, xe con. Cách suy ra: xe trên đường ưu tiên đi trước, xe trên đường có biển \"Giao nhau với đường ưu tiên\" (tam giác ngược) đi sau. Trong cùng một nhóm, xe đi thẳng hoặc rẽ phải đi trước, xe rẽ trái đi sau.",
-   "l": "Điều 27 Luật TTATGTĐB 2024 (nhường đường tại nơi giao nhau)"
+   "l": "Điều 22 Luật TTATGTĐB 2024 (nhường đường tại nơi giao nhau)"
   },
   "488": {
    "g": "Xe công an đi làm nhiệm vụ khẩn cấp là xe ưu tiên nên đi trước. Xe con đi trên đường ưu tiên nên đi tiếp theo. Xe tải và xe khách ở các hướng có biển báo nhường đường đi sau, xe tải trước rồi đến xe khách. Mẹo xét lần lượt: xe ưu tiên, xe trên đường ưu tiên, rồi đến hướng đi.",
-   "l": "Điều 27 Luật TTATGTĐB 2024"
+   "l": "Điều 22 và Điều 27 Luật TTATGTĐB 2024"
   },
   "489": {
    "g": "Xe công an đi làm nhiệm vụ khẩn cấp là xe ưu tiên nên đi đầu. Xe tải đi trên đường ưu tiên (có biển hình thoi màu vàng) nên đi tiếp theo. Xe khách và xe con ở đường không ưu tiên phải nhường, trong đó xe khách đi trước, xe con đi cuối.",
-   "l": "Điều 27 Luật TTATGTĐB 2024"
+   "l": "Điều 22 và Điều 27 Luật TTATGTĐB 2024"
   },
   "490": {
    "g": "Thứ tự đúng: xe mô tô, xe con, xe tải. Nơi giao nhau không có biển báo và đèn, các đường ngang cấp nên áp dụng: xe có bên phải trống được đi trước, xe rẽ trái phải nhường xe đi thẳng.",
-   "l": "Điều 27 Luật TTATGTĐB 2024 (nhường đường tại nơi giao nhau)"
+   "l": "Điều 22 Luật TTATGTĐB 2024 (nhường đường tại nơi giao nhau)"
   },
   "491": {
    "g": "Tại nơi giao nhau có biển chỉ dẫn vòng xuyến, xe chuẩn bị đi vào vòng xuyến phải nhường đường cho xe đang đi trong vòng xuyến. Xe tải đang chạy trong vòng xuyến nên xe con phải nhường.",
-   "l": "Điều 27 Luật TTATGTĐB 2024"
+   "l": "Điều 22 Luật TTATGTĐB 2024"
   },
   "492": {
    "g": "Phía xe mô tô có biển STOP (dừng lại) nên mô tô bắt buộc phải dừng và nhường đường. Xe con được đi trước.",
@@ -1844,31 +1844,31 @@
   },
   "494": {
    "g": "Khi nhiều xe ưu tiên cùng đi, thứ tự ưu tiên là: xe chữa cháy đi làm nhiệm vụ, rồi xe quân sự, xe công an đi làm nhiệm vụ khẩn cấp, rồi xe cứu thương đi cấp cứu. Vì vậy xe chữa cháy đi trước, xe cứu thương đi sau, xe con thường đi cuối cùng.",
-   "l": "Điều 27 Luật TTATGTĐB 2024"
+   "l": "Điều 27 Luật TTATGTĐB 2024 (xe ưu tiên)"
   },
   "495": {
    "g": "Xe cứu thương đi làm nhiệm vụ cấp cứu là xe ưu tiên, được đi trước dù xe mô tô đang ở đường ưu tiên. Quyền của xe ưu tiên cao hơn quyền của đường ưu tiên.",
-   "l": "Điều 32 Luật TTATGTĐB 2024 (quyền ưu tiên của một số loại xe)"
+   "l": "Điều 27 Luật TTATGTĐB 2024 (quyền ưu tiên của một số loại xe)"
   },
   "496": {
    "g": "Xe khách đi từ đường có biển báo nhường đường (hình tam giác ngược) nên phải nhường cho các xe trên đường ưu tiên. Xe con và xe tải đi trước, xe khách đi qua nơi giao nhau sau cùng.",
-   "l": "Điều 27 Luật TTATGTĐB 2024"
+   "l": "Điều 22 Luật TTATGTĐB 2024"
   },
   "497": {
    "g": "Ở nơi giao nhau này xe con phải nhường đường: xe con đi từ hướng có biển báo nhường đường và xe tải đến từ phía bên phải của xe con. Xe tải được đi trước, xe con đi sau.",
-   "l": "Điều 27 Luật TTATGTĐB 2024"
+   "l": "Điều 22 Luật TTATGTĐB 2024"
   },
   "498": {
    "g": "Cả hai đều là xe ưu tiên đang làm nhiệm vụ, nhưng thứ tự ưu tiên xếp xe chữa cháy đi làm nhiệm vụ đứng đầu, trên cả xe công an đi làm nhiệm vụ khẩn cấp. Vì vậy xe chữa cháy được đi trước.",
-   "l": "Điều 27 Luật TTATGTĐB 2024"
+   "l": "Điều 27 Luật TTATGTĐB 2024 (xe ưu tiên)"
   },
   "499": {
    "g": "Đèn xanh dành cho hướng của xe con và xe khách nên hai xe này được đi. Hướng của xe mô tô đang là đèn đỏ, phải dừng.",
-   "l": "Điều 12 Luật TTATGTĐB 2024 (chấp hành báo hiệu)"
+   "l": "Điều 11 Luật TTATGTĐB 2024 (chấp hành báo hiệu)"
   },
   "500": {
    "g": "Đèn tín hiệu đặt theo từng làn. Xe con và xe tải đi theo hướng có mũi tên xanh của làn mình nên đúng. Xe khách và xe mô tô đi vào hướng đang bị đèn đỏ của làn mình.",
-   "l": "Điều 12 Luật TTATGTĐB 2024 (chấp hành báo hiệu)"
+   "l": "Điều 11 Luật TTATGTĐB 2024 (chấp hành báo hiệu)"
   },
   "502": {
    "g": "Đèn tín hiệu đang đỏ nên xe phải dừng, không được đi thẳng, rẽ trái hay quay đầu. Riêng đèn mũi tên xanh rẽ phải bổ sung đang sáng nên xe tải chỉ được rẽ phải theo hướng 1.",
@@ -1876,11 +1876,11 @@
   },
   "503": {
    "g": "Mỗi làn chỉ được đi theo hướng có mũi tên xanh trên đèn của làn đó. Xe khách, xe tải và xe mô tô đều đi sai hướng cho phép nên vi phạm; xe con đi đúng.",
-   "l": "Điều 12 Luật TTATGTĐB 2024 (chấp hành báo hiệu)"
+   "l": "Điều 11 Luật TTATGTĐB 2024 (chấp hành báo hiệu)"
   },
   "504": {
    "g": "Thứ tự đúng: xe mô tô, xe tải, xe khách, xe con. Ở vòng xuyến, xe phải nhường đường cho xe đến từ bên trái (xe đang chạy trong vòng). Xét lần lượt xe nào không còn xe nào bên trái phải nhường thì xe đó đi trước.",
-   "l": "Điều 27 Luật TTATGTĐB 2024 (nhường đường tại nơi giao nhau)"
+   "l": "Điều 22 Luật TTATGTĐB 2024 (nhường đường tại nơi giao nhau)"
   },
   "507": {
    "g": "Hướng 2 có biển cấm mô tô, hướng 3 có biển cấm ô tô. Xe gắn máy không phải mô tô nên không bị biển cấm mô tô áp dụng, cũng không bị biển cấm ô tô. Vì vậy xe gắn máy được đi cả ba hướng.",
@@ -1892,7 +1892,7 @@
   },
   "509": {
    "g": "Cả ba xe đều đỗ trên hoặc sát phần đường dành cho người đi bộ qua đường. Luật cấm đỗ xe ở vị trí này vì che khuất và cản trở người đi bộ, nên cả ba xe đều vi phạm.",
-   "l": "Điều 23 Luật TTATGTĐB 2024 (dừng xe, đỗ xe)"
+   "l": "Điều 18 Luật TTATGTĐB 2024 (dừng xe, đỗ xe)"
   },
   "511": {
    "g": "Tại lối ra hướng 1 có biển cấm ô tô nên xe không được đi vào hướng 1. Các hướng còn lại (2, 3, 4, 5) không có biển cấm nên xe được đi theo chiều vòng xuyến.",
@@ -1912,7 +1912,7 @@
   },
   "515": {
    "g": "Đoàn xe nối nhau như hình là vi phạm. Theo quy định, xe đang kéo rơ moóc hoặc sơ mi rơ moóc không được kéo theo xe khác, và mỗi xe chỉ được kéo một xe.",
-   "l": "Điều 34 Luật TTATGTĐB 2024"
+   "l": "Điều 29 Luật TTATGTĐB 2024"
   },
   "516": {
    "g": "Phía xe khách có biển tròn viền đỏ báo phải nhường đường cho xe cơ giới đi ngược chiều qua đoạn đường hẹp. Phía xe tải có biển vuông nền xanh báo được quyền ưu tiên qua đường hẹp. Vì vậy xe khách phải nhường xe tải đi trước.",
@@ -1920,7 +1920,7 @@
   },
   "518": {
    "g": "Xe đầu kéo đang kéo sơ mi rơ moóc thì không được kéo thêm một xe khác phía sau. Trường hợp trong hình là sai quy định về kéo xe.",
-   "l": "Điều 34 Luật TTATGTĐB 2024"
+   "l": "Điều 29 Luật TTATGTĐB 2024"
   },
   "519": {
    "g": "Đường hướng 2 có biển cấm ô tô nên xe con không được đi thẳng. Biển hướng đi phải theo rẽ phải có biển phụ hình xe tải chỉ áp dụng cho xe tải, không bắt buộc xe con. Vì vậy xe con được đi hướng 1, 3 và 4.",
@@ -1928,7 +1928,7 @@
   },
   "520": {
    "g": "Thứ tự đúng: xe mô tô cùng xe đạp đi trước, sau đó xe con (A), cuối cùng xe con (B). Nơi giao nhau không có biển và đèn: xe có bên phải trống đi trước, xe rẽ trái đi sau cùng.",
-   "l": "Điều 27 Luật TTATGTĐB 2024 (nhường đường tại nơi giao nhau)"
+   "l": "Điều 22 Luật TTATGTĐB 2024 (nhường đường tại nơi giao nhau)"
   },
   "521": {
    "g": "Biển hướng đi phải theo rẽ phải có biển phụ hình xe tải nên xe tải bắt buộc phải rẽ phải. Đường hướng 2 còn có biển cấm ô tô tải. Vì vậy xe tải chỉ được đi hướng 1.",
@@ -1944,7 +1944,7 @@
   },
   "525": {
    "g": "Xe mô tô đi trên đường ưu tiên (biển hình thoi vàng). Phía xe con có biển giao nhau với đường ưu tiên (tam giác ngược), nên xe con phải nhường. Mô tô được đi trước.",
-   "l": "Điều 27 Luật TTATGTĐB 2024 (nhường đường tại nơi giao nhau)"
+   "l": "Điều 22 Luật TTATGTĐB 2024 (nhường đường tại nơi giao nhau)"
   },
   "526": {
    "g": "Biển tròn nền xanh đặt trước nơi giao nhau là biển hướng đi phải theo, chỉ cho phép đi thẳng. Xe con quay đầu tại nơi giao nhau này là không theo hướng biển cho phép nên vi phạm.",
@@ -1960,19 +1960,19 @@
   },
   "530": {
    "g": "Xe tải phía trước đang rẽ trái, nên xe con được phép vượt bên phải xe tải để đi thẳng. Luật cho phép vượt bên phải khi xe phía trước đang có tín hiệu rẽ trái hoặc đang rẽ trái.",
-   "l": "Điều 19 Luật TTATGTĐB 2024"
+   "l": "Điều 14 Luật TTATGTĐB 2024"
   },
   "532": {
    "g": "Xe tải quay đầu ở nơi có biển cấm quay đầu nên vi phạm. Xe chữa cháy đang đi làm nhiệm vụ là xe ưu tiên, được phép đi vào đường có biển cấm đi ngược chiều, nên không vi phạm.",
-   "l": "Điều 27 Luật TTATGTĐB 2024"
+   "l": "Điều 11 và Điều 27 Luật TTATGTĐB 2024"
   },
   "533": {
    "g": "Xe khách và xe tải đi trên đường chính (có biển báo giao nhau với đường không ưu tiên) nên được đi trước xe con từ đường nhánh. Theo đáp án, xe tải đi trước, xe khách đi sau, xe con ở đường không ưu tiên đi cuối cùng.",
-   "l": "Điều 27 Luật TTATGTĐB 2024"
+   "l": "Điều 22 Luật TTATGTĐB 2024"
   },
   "534": {
    "g": "Xe khách và xe tải cùng đi trên đường chính và hướng đi không cắt nhau nên có thể đi cùng lúc. Xe con đi từ đường nhánh không ưu tiên nên phải nhường, đi sau cùng.",
-   "l": "Điều 27 Luật TTATGTĐB 2024"
+   "l": "Điều 22 Luật TTATGTĐB 2024"
   },
   "535": {
    "g": "Đường phía hướng 4 có biển cấm đi ngược chiều nên xe tải không được đi vào hướng 4. Các hướng còn lại không bị cấm, nên xe tải được đi tất cả các hướng trừ hướng 4.",
@@ -1980,7 +1980,7 @@
   },
   "536": {
    "g": "Xe công an đi làm nhiệm vụ khẩn cấp là xe ưu tiên nên đi trước. Xe con đi trên đường ưu tiên nên đi tiếp theo. Xe tải và xe khách ở các hướng có biển báo nhường đường đi sau, xe tải trước rồi đến xe khách.",
-   "l": "Điều 27 Luật TTATGTĐB 2024"
+   "l": "Điều 22 và Điều 27 Luật TTATGTĐB 2024"
   },
   "537": {
    "g": "Biển đặt trước nơi giao nhau là biển cấm rẽ trái. Biển này chỉ cấm rẽ trái (hướng 2), không cấm quay đầu, nên xe tải vẫn được đi hướng 1, 3 và 4.",
@@ -1988,7 +1988,7 @@
   },
   "538": {
    "g": "Các xe đều đi theo hướng mà đèn tín hiệu của làn mình đang cho phép, nên tất cả đều chấp hành đúng quy tắc giao thông.",
-   "l": "Điều 12 Luật TTATGTĐB 2024 (chấp hành báo hiệu)"
+   "l": "Điều 11 Luật TTATGTĐB 2024 (chấp hành báo hiệu)"
   },
   "539": {
    "g": "Hướng 2 có biển cấm mô tô nên mô tô không được đi. Hướng 3 có biển cấm ô tô, không áp dụng cho mô tô. Hướng 1 không có biển cấm. Vậy mô tô được đi hướng 1 và 3.",
@@ -1996,15 +1996,15 @@
   },
   "540": {
    "g": "Xe quân sự và xe công an đi làm nhiệm vụ khẩn cấp là xe ưu tiên, nên đi trước xe con và xe mô tô. Theo đáp án, xe quân sự đi trước xe công an, sau cùng là xe con cùng xe mô tô.",
-   "l": "Điều 32 Luật TTATGTĐB 2024 (quyền ưu tiên của một số loại xe)"
+   "l": "Điều 27 Luật TTATGTĐB 2024 (quyền ưu tiên của một số loại xe)"
   },
   "541": {
    "g": "Trên đường dốc hẹp, xe đi xuống dốc phải nhường đường cho xe đang lên dốc. Xe A đang xuống dốc nên xe A phải nhường xe B.",
-   "l": "Điều 22 Luật TTATGTĐB 2024"
+   "l": "Điều 17 Luật TTATGTĐB 2024"
   },
   "543": {
    "g": "Biển trên giá long môn quy định loại xe được đi trên từng làn. Xe con (E) và xe mô tô (C) đi vào làn không dành cho loại xe của mình nên vi phạm.",
-   "l": "Điều 18 Luật TTATGTĐB 2024 (sử dụng làn đường)"
+   "l": "Điều 13 Luật TTATGTĐB 2024 (sử dụng làn đường)"
   },
   "545": {
    "g": "Hướng 3 có biển cấm đi ngược chiều, hướng 4 có biển cấm rẽ phải, nên xe không được đi hai hướng này. Xe chỉ được đi hướng 1 và 2.",
@@ -2012,43 +2012,43 @@
   },
   "546": {
    "g": "Xe B đang chuyển sang làn đường của xe A, nên xe B phải nhường đường. Khi chuyển làn, người lái phải bật tín hiệu, quan sát và chỉ chuyển khi không gây cản trở xe đang đi trên làn đó.",
-   "l": "Điều 18 Luật TTATGTĐB 2024"
+   "l": "Điều 13 Luật TTATGTĐB 2024"
   },
   "547": {
    "g": "Dù đèn xanh, xe rẽ trái tại nơi giao nhau vẫn phải nhường đường cho xe đi ngược chiều và các xe khác đang đi tới. Vì vậy phải nhường xe buýt và xe tải đi trước rồi mới rẽ trái.",
-   "l": "Điều 27 Luật TTATGTĐB 2024"
+   "l": "Điều 15 Luật TTATGTĐB 2024 (chuyển hướng xe)"
   },
   "548": {
    "g": "Biển trên giá long môn quy định loại xe cho từng làn. Xe con (E) và xe mô tô (D) đi sai làn quy định cho loại xe của mình nên vi phạm; các xe còn lại đi đúng làn.",
-   "l": "Điều 18 Luật TTATGTĐB 2024 (sử dụng làn đường)"
+   "l": "Điều 13 Luật TTATGTĐB 2024 (sử dụng làn đường)"
   },
   "549": {
    "g": "Phía trước có biển báo nhường đường (tam giác ngược viền đỏ). Gặp biển này phải nhường đường cho xe trên đường giao nhau, nên xe tải được đi trước, xe của bạn đi sau.",
-   "l": "Điều 27 Luật TTATGTĐB 2024"
+   "l": "Điều 22 Luật TTATGTĐB 2024"
   },
   "552": {
    "g": "Muốn vượt xe phía trước, người lái phải báo hiệu bằng đèn hoặc còi, quan sát thấy đủ điều kiện an toàn (không có chướng ngại, không có xe ngược chiều gần, xe trước không vượt xe khác) rồi mới tăng tốc vượt. Chỉ tăng tốc hoặc chỉ đánh lái mà không báo hiệu là sai.",
-   "l": "Điều 19 Luật TTATGTĐB 2024"
+   "l": "Điều 14 Luật TTATGTĐB 2024"
   },
   "553": {
    "g": "Đèn tín hiệu đặt theo từng làn. Làn của xe con và xe tải đang là đèn đỏ nên hai xe này phải dừng lại; xe khách và xe mô tô ở làn có mũi tên xanh được đi.",
-   "l": "Điều 12 Luật TTATGTĐB 2024 (chấp hành báo hiệu)"
+   "l": "Điều 11 Luật TTATGTĐB 2024 (chấp hành báo hiệu)"
   },
   "554": {
    "g": "Xe A, C, E và xe buýt G đi đúng làn của mình. Xe con B đi đè lên vạch liền màu vàng giữa đường, xe tải D đi vào làn dành riêng cho xe buýt, nên hai xe này vi phạm.",
-   "l": "Điều 18 Luật TTATGTĐB 2024"
+   "l": "Điều 13 Luật TTATGTĐB 2024"
   },
   "555": {
    "g": "Xe đang tới gần nơi giao nhau. Luật không cho phép vượt xe tại nơi đường giao nhau, nên phải đi sau xe tải, không được vượt.",
-   "l": "Điều 19 Luật TTATGTĐB 2024"
+   "l": "Điều 14 Luật TTATGTĐB 2024"
   },
   "556": {
    "g": "Phía trước là nơi đường giao nhau (có biển nhường đường và vạch người đi bộ). Không được vượt xe tại nơi đường giao nhau, nên không được vượt xe mô tô.",
-   "l": "Điều 19 Luật TTATGTĐB 2024 (vượt xe)"
+   "l": "Điều 14 Luật TTATGTĐB 2024 (vượt xe)"
   },
   "557": {
    "g": "Biển nền xanh viền đỏ có một gạch chéo là biển cấm đỗ xe, chỉ cấm đỗ, vẫn được dừng xe. Vị trí B và C nằm bên phải chiều đi nên được dừng. Vị trí A nằm bên trái chiều đi của đường hai chiều nên không được dừng.",
-   "l": "Điều 23 Luật TTATGTĐB 2024"
+   "l": "Điều 18 Luật TTATGTĐB 2024"
   },
   "558": {
    "g": "Biển nền xanh viền đỏ có hai gạch chéo là biển cấm dừng xe và đỗ xe. Trong phạm vi biển này không được dừng hay đỗ ở cả vị trí A và B.",
@@ -2060,59 +2060,59 @@
   },
   "560": {
    "g": "Xe tải đi theo hướng mà đèn tín hiệu của làn nó không cho phép nên vi phạm. Xe con đi đúng hướng mũi tên xanh của làn mình.",
-   "l": "Điều 12 Luật TTATGTĐB 2024 (chấp hành báo hiệu)"
+   "l": "Điều 11 Luật TTATGTĐB 2024 (chấp hành báo hiệu)"
   },
   "562": {
    "g": "Mỗi xe phải đi theo mũi tên xanh trên đèn của làn mình. Xe tải, xe khách và xe mô tô đều đi sai hướng cho phép nên vi phạm; chỉ xe con đi đúng.",
-   "l": "Điều 12 Luật TTATGTĐB 2024 (chấp hành báo hiệu)"
+   "l": "Điều 11 Luật TTATGTĐB 2024 (chấp hành báo hiệu)"
   },
   "564": {
    "g": "Xe phía trước bị hỏng chiếm làn đường. Muốn đi qua, người lái phải quan sát phía trước và phía sau, khi đủ điều kiện an toàn thì báo hiệu bằng đèn hoặc còi rồi mới cho xe vượt qua. Đánh lái sang trái ngay mà không quan sát và báo hiệu là nguy hiểm.",
-   "l": "Điều 19 Luật TTATGTĐB 2024"
+   "l": "Điều 14 Luật TTATGTĐB 2024"
   },
   "565": {
    "g": "Xe khách và xe mô tô đi đúng hướng mà đèn của làn mình cho phép. Xe tải và xe con đi sai hướng nên vi phạm.",
-   "l": "Điều 12 Luật TTATGTĐB 2024 (chấp hành báo hiệu)"
+   "l": "Điều 11 Luật TTATGTĐB 2024 (chấp hành báo hiệu)"
   },
   "566": {
    "g": "Xe con B đi đè lên vạch liền màu vàng giữa đường, xe tải D đi vào làn dành riêng cho xe buýt, nên hai xe này vi phạm. Các xe A, C, E và xe buýt G đi đúng làn.",
-   "l": "Điều 18 Luật TTATGTĐB 2024"
+   "l": "Điều 13 Luật TTATGTĐB 2024"
   },
   "567": {
    "g": "Phía xe của bạn có biển giao nhau với đường ưu tiên (tam giác ngược), nên bạn phải nhường và đi sau cùng. Xe mô tô và xe con đi trên đường ưu tiên được đi trước, theo thứ tự mô tô rồi xe con.",
-   "l": "Điều 27 Luật TTATGTĐB 2024 (nhường đường tại nơi giao nhau)"
+   "l": "Điều 22 Luật TTATGTĐB 2024 (nhường đường tại nơi giao nhau)"
   },
   "568": {
    "g": "Thứ tự đúng: xe con, xe của bạn, xe mô tô. Nơi giao nhau không có biển ưu tiên: nhường xe đến từ bên phải, xe rẽ trái đi sau xe đi thẳng.",
-   "l": "Điều 27 Luật TTATGTĐB 2024 (nhường đường tại nơi giao nhau)"
+   "l": "Điều 22 Luật TTATGTĐB 2024 (nhường đường tại nơi giao nhau)"
   },
   "570": {
    "g": "Xe đang ở làn có vạch mũi tên đi thẳng và rẽ trái, nên khi đèn xanh chỉ được đi thẳng hoặc rẽ trái. Muốn rẽ phải phải đi trên làn có mũi tên rẽ phải từ trước.",
-   "l": "Điều 18 Luật TTATGTĐB 2024"
+   "l": "Điều 13 Luật TTATGTĐB 2024"
   },
   "571": {
    "g": "Đèn đỏ đang sáng, chỉ có mũi tên xanh rẽ phải, nhưng xe đang ở làn đi thẳng và rẽ trái. Vì vậy phải dừng trước vạch dừng, chờ đèn xanh rồi đi thẳng hoặc rẽ trái theo làn. Không được chuyển làn sang phải ngay sát nơi giao nhau để rẽ phải.",
-   "l": "Điều 18 Luật TTATGTĐB 2024"
+   "l": "Điều 13 Luật TTATGTĐB 2024"
   },
   "572": {
    "g": "Khi rẽ phải, xe phải giảm tốc độ và nhường đường cho xe đạp đang đi thẳng bên phải cùng xe tải đang đi tới. Rẽ phải sau xe tải và xe đạp là đúng. Tăng tốc để rẽ trước dễ gây va chạm.",
-   "l": "Điều 27 Luật TTATGTĐB 2024"
+   "l": "Điều 15 Luật TTATGTĐB 2024 (chuyển hướng xe)"
   },
   "573": {
    "g": "Người đi bộ đang sang đường và xe con màu xanh đang đi trước. Người lái phải giảm tốc độ, nhường người đi bộ qua đường và rẽ phải sau xe con màu xanh.",
-   "l": "Điều 27 Luật TTATGTĐB 2024"
+   "l": "Điều 15 Luật TTATGTĐB 2024 (chuyển hướng xe)"
   },
   "574": {
    "g": "Phía trước có biển STOP (dừng lại). Gặp biển này xe phải dừng hẳn và nhường đường cho các xe trên đường giao nhau, gồm cả xe đạp và xe khách, rồi mới được đi.",
-   "l": "Điều 27 Luật TTATGTĐB 2024"
+   "l": "Điều 22 Luật TTATGTĐB 2024"
   },
   "575": {
    "g": "Biển phía bên phải xe của bạn báo giao nhau với đường không ưu tiên, nghĩa là bạn đang đi trên đường ưu tiên. Xe tải đi từ đường có biển báo nhường đường (tam giác ngược) nên xe tải phải nhường.",
-   "l": "Điều 27 Luật TTATGTĐB 2024"
+   "l": "Điều 22 Luật TTATGTĐB 2024"
   },
   "576": {
    "g": "Xe tải đỗ chiếm phần đường bên phải phía trước xe của bạn. Khi tránh nhau, xe đi về phía có chướng ngại vật phải nhường đường cho xe đi ngược chiều, nên xe của bạn phải nhường.",
-   "l": "Điều 22 Luật TTATGTĐB 2024"
+   "l": "Điều 17 Luật TTATGTĐB 2024"
   },
   "577": {
    "g": "Gặp đoàn người đi xe đạp có tổ chức, người lái ô tô không được vượt. Phải giảm tốc độ, giữ khoảng cách an toàn và đi sau đoàn."
@@ -2125,19 +2125,19 @@
   },
   "580": {
    "g": "Xe màu xanh đang vượt và đi ngược chiều trên làn của bạn. Cách xử lý an toàn là phanh giảm tốc độ và đi sát lề đường bên phải để tránh va chạm. Không đi sang lề trái vì xe vượt sẽ quay về làn bên phải.",
-   "l": "Điều 22 Luật TTATGTĐB 2024"
+   "l": "Điều 17 Luật TTATGTĐB 2024"
   },
   "581": {
    "g": "Xe tải phía trước đã bật tín hiệu xin chuyển làn. Người lái nên phanh giảm tốc độ, chờ xe tải chuyển làn xong rồi mới đi tiếp, không cố vượt khi xe phía trước đang chuyển làn.",
-   "l": "Điều 19 Luật TTATGTĐB 2024"
+   "l": "Điều 14 Luật TTATGTĐB 2024"
   },
   "583": {
    "g": "Xe của bạn đang bật xi-nhan rẽ trái nên phải nhường các xe đi thẳng, rồi mới được rẽ. Thứ tự đúng: xe đạp, xe mô tô, sau cùng là xe của bạn.",
-   "l": "Điều 27 Luật TTATGTĐB 2024 (nhường đường tại nơi giao nhau)"
+   "l": "Điều 15 Luật TTATGTĐB 2024 (chuyển hướng xe)"
   },
   "585": {
    "g": "Phía trước có biển báo nhường đường (tam giác ngược). Xe của bạn phải nhường cho xe con đang đi trên đường giao nhau rồi mới đi tiếp.",
-   "l": "Điều 27 Luật TTATGTĐB 2024"
+   "l": "Điều 22 Luật TTATGTĐB 2024"
   },
   "586": {
    "g": "Biển tròn viền đỏ có mũi tên đỏ và mũi tên đen ngược chiều là biển nhường đường cho xe cơ giới đi ngược chiều qua đoạn đường hẹp. Xe của bạn gặp biển này nên phải nhường xe con đi ngược chiều qua gầm cầu trước.",
@@ -2148,39 +2148,39 @@
   },
   "588": {
    "g": "Biển bên phải báo giao nhau với đường không ưu tiên, nghĩa là xe của bạn đang đi trên đường ưu tiên. Xe con từ đường nhánh phải nhường, nên xe của bạn được đi trước.",
-   "l": "Điều 27 Luật TTATGTĐB 2024"
+   "l": "Điều 22 Luật TTATGTĐB 2024"
   },
   "590": {
    "g": "Đoạn đường cong hẹp, tầm nhìn bị che khuất. Người lái phải giảm tốc độ và cho xe đi sát phần đường bên phải, không lấn sang phần đường bên trái.",
-   "l": "Điều 17 Luật TTATGTĐB 2024"
+   "l": "Điều 12 Luật TTATGTĐB 2024"
   },
   "591": {
    "g": "Đèn xanh nhưng xe của bạn đang rẽ trái (đèn xi nhan trái sáng). Xe rẽ trái phải nhường xe đi ngược chiều đi thẳng, nên xe tải được đi trước.",
-   "l": "Điều 27 Luật TTATGTĐB 2024"
+   "l": "Điều 15 Luật TTATGTĐB 2024 (chuyển hướng xe)"
   },
   "592": {
    "g": "Khi đèn đỏ ở đường ngang nhấp nháy, xe phải dừng cách đường ray một khoảng an toàn. Xe con dừng cách xa (6 m) là đúng. Xe mô tô dừng quá sát đường ray (3 m), dễ bị tàu va quẹt.",
-   "l": "Điều 29 Luật TTATGTĐB 2024 (giao nhau với đường sắt)"
+   "l": "Điều 24 Luật TTATGTĐB 2024 (giao nhau với đường sắt)"
   },
   "595": {
    "g": "Xe ngược chiều bật đèn chiếu xa gây chói. Người lái giữ nguyên đèn chiếu gần, giảm tốc độ và đi sau xe phía trước, không bật đèn pha đáp trả hay tăng tốc vượt xe khi đang bị chói mắt.",
-   "l": "Điều 25 Luật TTATGTĐB 2024"
+   "l": "Điều 20 Luật TTATGTĐB 2024"
   },
   "596": {
    "g": "Khi rào chắn đường ngang đang dịch chuyển, đèn đỏ bật và có người gác ra hiệu dừng, người lái phải dừng xe trước rào chắn một khoảng cách an toàn, không được cố vượt qua.",
-   "l": "Điều 29 Luật TTATGTĐB 2024"
+   "l": "Điều 24 Luật TTATGTĐB 2024"
   },
   "597": {
    "g": "Xe nhập vào đường cao tốc phải đi hết làn tăng tốc, chỉ nhập vào làn chính ở đoạn được phép và phải nhường đường cho xe đang đi trên cao tốc. Xe đỏ cắt ngang để chen vào trước xe đang chạy trên làn chính là sai.",
-   "l": "Điều 30 Luật TTATGTĐB 2024"
+   "l": "Điều 25 Luật TTATGTĐB 2024"
   },
   "598": {
    "g": "Xe con màu xanh đang vượt xe tải. Luật không cho phép vượt khi xe phía trước đang vượt xe khác, nên xe màu đỏ không được vượt lúc này.",
-   "l": "Điều 19 Luật TTATGTĐB 2024"
+   "l": "Điều 14 Luật TTATGTĐB 2024"
   },
   "599": {
    "g": "Xe màu vàng vượt bên trái xe màu đỏ, đi qua đoạn vạch kẻ đứt (được phép cắt qua) và quay về làn đúng chiều. Vì vậy cách vượt này đúng quy tắc.",
-   "l": "Điều 19 Luật TTATGTĐB 2024"
+   "l": "Điều 14 Luật TTATGTĐB 2024"
   },
   "600": {
    "g": "Xe container rẽ phải phải ôm cua rộng, thân xe và rơ moóc quét vào phía trong khúc cua, và tài xế có điểm mù lớn bên phải. Xe con và xe máy phía sau phải giảm tốc độ, chờ container rẽ xong. Vượt bên phải rất dễ bị cuốn vào gầm; vượt bên trái thì lấn làn ngược chiều."

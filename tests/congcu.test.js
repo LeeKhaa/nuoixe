@@ -230,3 +230,8 @@ test('mức phạt ô tô: mỗi lỗi có nhóm, điều khoản ô tô, khung 
   for (const r of ['khoản 1a Điều 6', 'khoản 8a Điều 20', 'điểm n khoản 5 Điều 20', 'điểm e khoản 8 Điều 21']) assert.ok(otoData.items.some((i) => i.ref === r && i.nd238), r);
   for (const d of [otoData.decree, otoData.amend]) assert.match(d.url, /^https:\/\/congbao\.chinhphu\.vn\//);
 });
+
+test('mức phạt xe máy: có lỗi đi vào cao tốc, 4–6 triệu, trừ 6 điểm', () => {
+  const r = phatData.items.find((i) => /cao tốc/.test(i.name));
+  assert.deepEqual([r.min, r.max, r.points], [4000000, 6000000, 6]);
+});
