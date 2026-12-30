@@ -447,7 +447,9 @@ test('trang giá xăng, xe điện, phí sang tên: kết quả dựng sẵn, c�
   const home = read('/index.html');
   for (const h of ['/gia-xang', '/xe-dien-hay-xe-xang', '/phi-sang-ten-xe']) assert.match(home, new RegExp(`href="${h}"`));
   const mp = read('/muc-phat-xe-may/index.html');
-  assert.equal((mp.match(/<tr data-i[ >]/g) || []).length, 36);
+  const mpData = JSON.parse(fs.readFileSync(new URL('../data/phat-xe-may.json', import.meta.url)));
+  assert.equal((mp.match(/<tr data-i[ >]/g) || []).length, mpData.items.length);
+  assert.match(mp, /Đi vào đường cao tốc[\s\S]*?4–6 triệu[\s\S]*?−6 điểm/);
   assert.match(mp, /Vượt đèn đỏ[\s\S]*?4–6 triệu[\s\S]*?−4 điểm/);
   assert.match(mp, /congbao\.chinhphu\.vn\/van-ban\/nghi-dinh-so-168-2024/);
   // Ô tô: đủ mọi lỗi trong tệp, nút chuyển Xe máy | Ô tô ở cả 2 trang, lọc loại xe chỉ có ở trang ô tô

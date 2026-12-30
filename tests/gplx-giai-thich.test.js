@@ -19,6 +19,28 @@ test('mỗi giải thích gắn với một câu có thật trong bộ 600 câu,
   assert.ok(a >= 240, `mới có ${a} câu xe máy`);
 });
 
+// Số điều theo văn bản hợp nhất 55/VBHN-VPQH của Luật Trật tự, an toàn giao thông đường bộ
+const DIEU = {
+  2: 'giải thích từ ngữ', 9: 'hành vi bị nghiêm cấm', 11: 'hiệu lệnh|chấp hành', 12: 'tốc độ và khoảng cách', 13: 'làn đường',
+  14: 'vượt', 15: 'chuyển hướng xe', 16: 'lùi xe', 17: 'tránh xe đi ngược chiều', 18: 'dừng xe, đỗ xe', 19: 'mở cửa xe',
+  20: 'sử dụng đèn', 21: 'còi', 22: 'nơi giao nhau', 23: 'phà', 24: 'đường sắt', 25: 'cao tốc', 26: 'hầm', 27: 'ưu tiên',
+  29: 'xe kéo xe', 33: 'mô tô, xe gắn máy', 35: 'điều kiện phương tiện', 53: 'siêu trường', 56: 'điều kiện người điều khiển',
+  57: '^giấy phép lái xe', 58: 'điểm của giấy phép', 59: 'tuổi, sức khỏe', 62: 'thu hồi giấy phép', 80: 'hiện trường tai nạn',
+};
+
+test('căn cứ Luật TTATGTĐB: số điều khớp tên điều', () => {
+  let n = 0;
+  for (const [id, { l = '' }] of Object.entries(GT.items)) {
+    if (!/^Điều \d.*Luật TTATGTĐB/.test(l)) continue;
+    n++;
+    const so = [...l.matchAll(/Điều (\d+)/g)].map((m) => m[1]);
+    for (const d of so) assert.ok(DIEU[d], `câu ${id}: Điều ${d} chưa có trong bảng tên điều`);
+    const ten = l.match(/\((.+)\)/)?.[1];
+    if (ten) assert.match(ten, new RegExp(DIEU[so[0]]), `câu ${id}: ${l}`);
+  }
+  assert.ok(n > 200);
+});
+
 test('trang câu hỏi hiện giải thích, căn cứ và câu liên quan cùng chương', async () => {
   for (const K of KINDS) {
     const { data } = K.cau(303);
