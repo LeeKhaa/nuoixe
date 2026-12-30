@@ -80,7 +80,7 @@ Thứ tự nên làm:
 
 1. **Bật xi nhan phải, giảm tốc từ từ, tấp vào sát lề phải.** Mới qua biển vài mét cũng vậy, dừng lại đã rồi tính.
 2. **Dắt xe sát mép ngoài, người đứng sau lan can.** Cục CSGT khuyên người gặp sự cố trên cao tốc rời xe và đứng phía sau lan can hoặc càng xa làn xe chạy càng tốt (Báo Tin tức, 19/6/2025). Bật đèn để xe sau nhìn thấy.
-3. **Gọi cảnh sát giao thông.** Báo Tin tức ghi tổng đài hỗ trợ sự cố trên cao tốc là 1900 8099. Đọc tên đường và số ghi trên cọc km gần nhất để họ tìm ra bạn. Thời báo VTV ngày 16/12/2024 xem gọi cơ quan chức năng là cách an toàn và hợp pháp nhất.
+3. **Gọi cảnh sát giao thông.** Đọc tên đường và số ghi trên cọc km gần nhất để họ tìm ra bạn. Thời báo VTV ngày 16/12/2024 xem gọi cơ quan chức năng là cách an toàn và hợp pháp nhất.
 4. **Từ chối người lạ tới "cứu hộ".** Cũng bài đó cảnh báo có dịch vụ không chính thức hét giá, hứa giúp khỏi bị phạt.
 
 Còn chạy men theo làn khẩn cấp tới lối ra kế tiếp thì sao? Bài của Thời báo VTV có nêu cách này khi lối ra ở phía trước. Nhưng Điều 25 của luật cấm cho xe chạy ở làn dừng khẩn cấp, và làn đó là nơi xe hỏng có thể đang đỗ. Dừng lại rồi hỏi cảnh sát qua điện thoại vẫn chắc hơn tự quyết.
@@ -112,6 +112,6 @@ Bạn chỉ có vài giây ở chỗ nhánh rẽ, nên tập nhìn ba dấu hi�
 
 Thấy một trong ba thì giữ thẳng hoặc rẽ sang đường gom, chấp nhận vòng thêm vài phút. Đi lố còn sửa được, rẽ nhầm vào cao tốc thì rất khó. Ai muốn ôn lại mặt biển có thể xem phần [biển báo trong bộ đề thi bằng lái xe máy](/thi-bang-lai-xe-may/bien-bao).
 
-Trước chuyến đi xa sắp tới, bạn làm ba việc: chuyển bản đồ sang chế độ xe máy, xem trước đoạn nào chạy song song cao tốc, và lưu sẵn số tổng đài ở trên. Muốn tra lỗi khác, mở [bảng mức phạt xe máy](/muc-phat-xe-may). Các quy định về giấy tờ và bằng lái có ở [cẩm nang luật xe máy](/luat-xe-may).
+Trước chuyến đi xa sắp tới, bạn làm ba việc: chuyển bản đồ sang chế độ xe máy, xem trước đoạn nào chạy song song cao tốc, và lưu sẵn số cảnh sát giao thông nơi mình đi qua. Muốn tra lỗi khác, mở [bảng mức phạt xe máy](/muc-phat-xe-may). Các quy định về giấy tờ và bằng lái có ở [cẩm nang luật xe máy](/luat-xe-may).
 
 Số liệu và mức phạt trong bài tra ngày {{sl.xmct-mo-to-2026.ngay}}, đối chiếu Nghị định 168/2024/NĐ-CP qua bản đăng lại trên Hệ thống pháp luật.
