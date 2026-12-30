@@ -1,8 +1,8 @@
 ---
 title: "Nên mua xe máy trước hay sau Tết? Coi chừng mua hớ"
 description: "Nên mua xe máy trước hay sau Tết 2027 khi thuế sắp đổi, đại lý đẩy giá, hãng lại tặng quà? Xem giá hai mùa Tết gần đây và cách tính trước khi đặt cọc."
-date: 2026-12-30T08:40
-draft: true
+date: 2026-12-30T08:37
+reviewed: 2026-12-30
 keyword: "nên mua xe máy trước hay sau Tết"
 category: chon-xe
 tool: /gia-lan-banh
