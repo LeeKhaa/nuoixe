@@ -7375,6 +7375,253 @@
           "quote": "từ 9h ngày 28/12, 17km đoạn trên cao"
         }
       ]
+    },
+    {
+      "key": "dx-tai-wave",
+      "value": 155,
+      "unit": "kg",
+      "note": "Tổng tải tối đa (người, hành lý, phụ kiện) Honda Wave Alpha 110 bản Việt Nam, sách hướng dẫn",
+      "checked": "2026-12-30",
+      "sources": [
+        {
+          "url": "https://cdn.honda.com.vn/motorbike-manual/September2025/PIcp8XLSxQmsi5X5Twsy.pdf",
+          "quote": "155 kg (342 lb)"
+        }
+      ]
+    },
+    {
+      "key": "dx-tai-vision",
+      "value": 176,
+      "unit": "kg",
+      "note": "Tổng tải tối đa (người, hành lý, phụ kiện) Honda Vision bản Việt Nam, sách hướng dẫn",
+      "checked": "2026-12-30",
+      "sources": [
+        {
+          "url": "https://cdn.honda.com.vn/motorbike-manual/December2025/FgO9EU07CB768QM5Adl7.pdf",
+          "quote": "176 kg (388 lb)"
+        }
+      ]
+    },
+    {
+      "key": "dx-tai-lead",
+      "value": 176,
+      "unit": "kg",
+      "note": "Tổng tải tối đa Honda Lead 125 bản Việt Nam, sách hướng dẫn",
+      "checked": "2026-12-30",
+      "sources": [
+        {
+          "url": "https://cdn.honda.com.vn/motorbike-manual/November2025/a1ImE0kmkoA3Vj3r5eVr.pdf",
+          "quote": "176 kg (388 lb)"
+        }
+      ]
+    },
+    {
+      "key": "dx-tai-air-blade",
+      "value": 160,
+      "unit": "kg",
+      "note": "Tổng tải tối đa Honda Air Blade 125/160 bản Việt Nam, sách hướng dẫn",
+      "checked": "2026-12-30",
+      "sources": [
+        {
+          "url": "https://cdn.honda.com.vn/motorbike-manual/September2025/NC8346r3AExXZtAvFuMG.pdf",
+          "quote": "160 kg (353 lb)"
+        }
+      ]
+    },
+    {
+      "key": "dx-tai-future",
+      "value": 160,
+      "unit": "kg",
+      "note": "Tổng tải tối đa Honda Future 125 FI, sách hướng dẫn",
+      "checked": "2026-12-30",
+      "sources": [
+        {
+          "url": "https://cdn.honda.com.vn/motorbike-manual/September2025/AoqkctECwilfhh3sNNxU.pdf",
+          "quote": "160 kg (353 lb)"
+        }
+      ]
+    },
+    {
+      "key": "dx-tai-vario",
+      "value": 162,
+      "unit": "kg",
+      "note": "Tổng tải tối đa Honda Vario 125, sách hướng dẫn",
+      "checked": "2026-12-30",
+      "sources": [
+        {
+          "url": "https://cdn.honda.com.vn/motorbike-manual/September2025/a9TLlPafDdMJUS0xI7cO.pdf",
+          "quote": "162 kg (357 lb)"
+        }
+      ]
+    },
+    {
+      "key": "dx-moc-treo",
+      "value": 1.5,
+      "unit": "kg",
+      "note": "Móc treo và hộc đồ phía trước Honda Vision, Lead 125, Vario 125, sách hướng dẫn",
+      "checked": "2026-12-30",
+      "sources": [
+        {
+          "url": "https://cdn.honda.com.vn/motorbike-manual/December2025/FgO9EU07CB768QM5Adl7.pdf",
+          "quote": "1,5 kg (3.3 lb)"
+        }
+      ]
+    },
+    {
+      "key": "dx-lop-sau-1",
+      "value": 225,
+      "unit": "kPa",
+      "note": "Áp suất lốp sau Wave Alpha 110 khi đi một mình, sách hướng dẫn",
+      "checked": "2026-12-30",
+      "sources": [
+        {
+          "url": "https://cdn.honda.com.vn/motorbike-manual/September2025/PIcp8XLSxQmsi5X5Twsy.pdf",
+          "quote": "225 kPa (2,25 kgf/cm², 33 psi)"
+        }
+      ]
+    },
+    {
+      "key": "dx-lop-sau-2",
+      "value": 280,
+      "unit": "kPa",
+      "note": "Áp suất lốp sau Wave Alpha 110 khi có người ngồi sau, sách hướng dẫn",
+      "checked": "2026-12-30",
+      "sources": [
+        {
+          "url": "https://cdn.honda.com.vn/motorbike-manual/September2025/PIcp8XLSxQmsi5X5Twsy.pdf",
+          "quote": "280 kPa (2,80 kgf/cm², 41 psi)"
+        }
+      ]
+    },
+    {
+      "key": "dx-xich",
+      "value": 500,
+      "unit": "km",
+      "note": "Chu kỳ kiểm tra xích tải Wave Alpha 110, sách hướng dẫn",
+      "checked": "2026-12-30",
+      "sources": [
+        {
+          "url": "https://cdn.honda.com.vn/motorbike-manual/September2025/PIcp8XLSxQmsi5X5Twsy.pdf",
+          "quote": "500 km (300 dặm)"
+        }
+      ]
+    },
+    {
+      "key": "dx-nghi-bs",
+      "value": 70,
+      "unit": "km",
+      "note": "Quãng đường xa nhất nên dừng nghỉ một lần khi đi xe máy đường dài (50–70 km), VTC News 28/01/2025",
+      "checked": "2026-12-30",
+      "sources": [
+        {
+          "url": "https://vtcnews.vn/can-luu-y-gi-khi-ve-que-dip-tet-bang-xe-may-ar921757.html",
+          "quote": "Nên dừng nghỉ sau mỗi chặng 50 - 70 km"
+        }
+      ]
+    },
+    {
+      "key": "dx-nghi-znews-tu",
+      "value": 100,
+      "unit": "km",
+      "note": "Mốc dừng nghỉ thấp theo Znews 22/01/2022",
+      "checked": "2026-12-30",
+      "sources": [
+        {
+          "url": "https://tech.zingnews.vn/nhung-luu-y-de-chay-xe-may-an-toan-ve-que-dip-tet-post1291433.html",
+          "quote": "nên dừng nghỉ sau mỗi 100-150 km chạy xe"
+        }
+      ]
+    },
+    {
+      "key": "dx-nghi-znews-den",
+      "value": 150,
+      "unit": "km",
+      "note": "Mốc dừng nghỉ cao theo Znews 22/01/2022",
+      "checked": "2026-12-30",
+      "sources": [
+        {
+          "url": "https://tech.zingnews.vn/nhung-luu-y-de-chay-xe-may-an-toan-ve-que-dip-tet-post1291433.html",
+          "quote": "nên dừng nghỉ sau mỗi 100-150 km chạy xe"
+        }
+      ]
+    },
+    {
+      "key": "dx-toc-do-tb",
+      "value": 40,
+      "unit": "km/h",
+      "note": "Tốc độ trung bình xe máy đi đường dài, Znews 22/01/2022",
+      "checked": "2026-12-30",
+      "sources": [
+        {
+          "url": "https://tech.zingnews.vn/nhung-luu-y-de-chay-xe-may-an-toan-ve-que-dip-tet-post1291433.html",
+          "quote": "Với tốc độ di chuyển trung bình khoảng 40 km/h"
+        }
+      ]
+    },
+    {
+      "key": "dx-que-gan",
+      "value": 300,
+      "unit": "km",
+      "note": "Quãng đường về quê tương đối xa (thấp), Znews 22/01/2022",
+      "checked": "2026-12-30",
+      "sources": [
+        {
+          "url": "https://tech.zingnews.vn/nhung-luu-y-de-chay-xe-may-an-toan-ve-que-dip-tet-post1291433.html",
+          "quote": "quãng đường về quê tương đối xa (tầm 300-500 km)"
+        }
+      ]
+    },
+    {
+      "key": "dx-que-xa",
+      "value": 500,
+      "unit": "km",
+      "note": "Quãng đường về quê tương đối xa (cao), Znews 22/01/2022",
+      "checked": "2026-12-30",
+      "sources": [
+        {
+          "url": "https://tech.zingnews.vn/nhung-luu-y-de-chay-xe-may-an-toan-ve-que-dip-tet-post1291433.html",
+          "quote": "quãng đường về quê tương đối xa (tầm 300-500 km)"
+        }
+      ]
+    },
+    {
+      "key": "dx-chop-mat",
+      "value": 20,
+      "unit": "phút",
+      "note": "Thời gian chợp mắt khi buồn ngủ trên đường (15–20 phút), Vinmec 22/07/2024",
+      "checked": "2026-12-30",
+      "sources": [
+        {
+          "url": "https://www.vinmec.com/vie/bai-viet/chong-met-moi-va-buon-ngu-khi-di-xe-vi",
+          "quote": "Cố gắng ngủ ít nhất từ 15 đến 20 phút."
+        }
+      ]
+    },
+    {
+      "key": "dx-ket-xe",
+      "value": 120,
+      "unit": "km",
+      "note": "Quãng đường từ quê về TP.HCM sau Tết 2026 bị kẹt nhiều giờ, Tuổi Trẻ 23/02/2026",
+      "checked": "2026-12-30",
+      "sources": [
+        {
+          "url": "https://tuoitre.vn/120km-di-hon-8-tieng-noi-am-anh-ket-xe-tren-duong-tro-lai-tp-hcm-20260223161940357.htm",
+          "quote": "Khoảng 120km từ quê tới nhà ở TP.HCM chúng tôi phải mất hơn 8 tiếng đồng hồ"
+        }
+      ]
+    },
+    {
+      "key": "dx-cao-cu",
+      "value": 1.5,
+      "unit": "m",
+      "note": "Chiều cao hàng trên xe máy theo Thông tư 46/2015 (cũ), Diễn đàn Doanh nghiệp 25/01/2025",
+      "checked": "2026-12-30",
+      "sources": [
+        {
+          "url": "https://diendandoanhnghiep.vn/bo-tui-kinh-nghiem-di-xe-may-ve-que-an-toan-tiet-kiem-dip-le-tet-10149506.html",
+          "quote": "Chiều cao của hàng hóa chở trên xe không được vượt quá 1,5 mét tính từ mặt đường"
+        }
+      ]
     }
   ]
 }
