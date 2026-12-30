@@ -619,7 +619,14 @@ test('trang ẩn /bang-so-lieu: đủ mọi ô số liệu, noindex, không vào
     if (i >= 0) assert.equal(String(car.values[slug][i]), String(n[k]).replace(/&amp;/g, '&'), k);
     else assert.ok(html.includes(`data-copy="${k}"`), k);
   }
-  // Mỗi số research mới (data/so-lieu-blog.json) thêm khoảng 1,2 KB và 2 dòng (số + ngày tra); trang ẩn, noindex, chỉ dùng khi viết bài
+  // Ngày tra nằm chung dòng với số, không thành dòng riêng
+  const nNgay = Object.keys(n).filter((k) => k.startsWith('sl.') && k.endsWith('.ngay'));
+  for (const k of nNgay) {
+    assert.ok(!html.includes(`<code>{{${k}}}</code>`), `${k} không được thành dòng riêng`);
+    const row = html.slice(html.indexOf(`<code>{{${k.slice(0, -5)}}}</code>`)).split('</tr>')[0].replace(/<!-- -->/g, '');
+    assert.ok(row.includes(`tra ${n[k]}`) && row.includes(`data-copy="${k}"`), k);
+  }
+  // Mỗi số research mới (data/so-lieu-blog.json) thêm khoảng 0,9 KB và 1 dòng; trang ẩn, noindex, chỉ dùng khi viết bài
   // Bản React gửi kèm dữ liệu trang để hydrate nên nặng gần gấp đôi HTML
   assert.ok(Buffer.byteLength(html) < 900_000, `trang nặng ${Buffer.byteLength(html)} byte`);
   assert.ok((html.match(/<tr/g) || []).length < 1800, 'trang ẩn quá nhiều dòng');

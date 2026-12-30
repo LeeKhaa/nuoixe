@@ -345,6 +345,7 @@ form.mp-filter.tk-card {
 .gx-gia__d { min-width: 0; }
 .gx-gia .hm-delta { font-size: 13px; }
 /* Bảng số liệu: nút Chép nằm cuối hàng, bên phải */
+.sl-t.t-cards tbody tr { grid-template-columns: minmax(0, 1fr) auto; }
 .sl-t.t-cards tbody td:last-child { justify-self: end; align-self: end; }
 .sl-grp { gap: 0; border-top: 1px solid var(--line); }
 .sl-grp > summary { display: flex; align-items: center; min-height: 52px; }
