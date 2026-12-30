@@ -1,5 +1,5 @@
 {
-  "hash": "58ad5ee8f8d3",
+  "hash": "1ae192f06828",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,30 +11,30 @@
         800,
         1200
       ],
-      "spec": "tim:hanoi highway traffic motorbike:1:",
+      "spec": "tim:vietnam highway cars trucks daytime:1:",
       "nguon": "pexels",
-      "query": "hanoi highway traffic motorbike",
+      "query": "vietnam highway cars trucks daytime",
       "chon": 1,
-      "chosen": "pexels:10822385",
+      "chosen": "pexels:33193604",
       "ungVien": [
-        "pexels:10822385",
-        "pexels:39623582",
-        "pexels:36660890",
-        "pexels:30726387",
-        "pexels:39014977",
-        "pexels:36714004",
-        "pexels:37045909",
-        "pexels:37881464",
-        "pixabay:599203",
-        "pixabay:599202",
-        "pixabay:6753797",
-        "pixabay:6674136"
+        "pexels:33193604",
+        "pexels:33995391",
+        "pexels:34635222",
+        "pexels:34635214",
+        "pexels:32598877",
+        "pexels:40293114",
+        "pexels:34635223",
+        "pexels:32598872",
+        "pixabay:3392100",
+        "pixabay:7642285",
+        "pixabay:9942887",
+        "pixabay:2158790"
       ],
-      "moTa": "Vibrant night scene of bustling traffic under city lights in Hanoi, Vietnam.",
-      "credit": "Ảnh: Anh Tuan · Pexels",
-      "artist": "Anh Tuan",
+      "moTa": "An aerial view of traffic and construction at a major intersection in Ho Chi Minh City, Vietnam.",
+      "credit": "Ảnh: Cầu Đường Việt Nam · Pexels",
+      "artist": "Cầu Đường Việt Nam",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/cars-on-road-during-night-time-10822385/"
+      "source": "https://www.pexels.com/photo/aerial-view-of-busy-urban-intersection-in-vietnam-33193604/"
     },
     {
       "file": "2.jpg",
@@ -45,30 +45,13 @@
         800,
         1200
       ],
-      "spec": "tim:elevated road vietnam city:1:",
+      "spec": "pexels:10098517",
       "nguon": "pexels",
-      "query": "elevated road vietnam city",
-      "chon": 1,
-      "chosen": "pexels:34635214",
-      "ungVien": [
-        "pexels:34635214",
-        "pexels:17703406",
-        "pexels:6875218",
-        "pexels:33578158",
-        "pexels:10098517",
-        "pexels:38818189",
-        "pexels:33313044",
-        "pexels:38675156",
-        "pixabay:9246188",
-        "pixabay:6567271",
-        "pixabay:7280900",
-        "pixabay:5772121"
-      ],
-      "moTa": "An aerial shot showcasing highway construction and traffic in Ho Chi Minh City, Vietnam.",
-      "credit": "Ảnh: Cầu Đường Việt Nam · Pexels",
-      "artist": "Cầu Đường Việt Nam",
+      "moTa": "Wide view of a busy street in Hanoi, Vietnam, with cars and motorcycles under an elevated rail. Urban life captured.",
+      "credit": "Ảnh: Anh Tuan · Pexels",
+      "artist": "Anh Tuan",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/aerial-view-of-urban-highway-construction-in-vietnam-34635214/"
+      "source": "https://www.pexels.com/photo/motor-vehicles-on-the-road-10098517/"
     },
     {
       "file": "3.jpg",
@@ -79,30 +62,30 @@
         800,
         1200
       ],
-      "spec": "tim:motorbike rider phone map vietnam:1:",
+      "spec": "tim:motorbike driver using phone hanoi:1:",
       "nguon": "pexels",
-      "query": "motorbike rider phone map vietnam",
+      "query": "motorbike driver using phone hanoi",
       "chon": 1,
-      "chosen": "pexels:7362955",
+      "chosen": "pexels:35094495",
       "ungVien": [
-        "pexels:7362955",
-        "pexels:29940640",
-        "pexels:4413760",
+        "pexels:35094495",
+        "pexels:8232775",
+        "pexels:41730638",
+        "pexels:11295500",
         "pexels:37881461",
-        "pexels:4413756",
-        "pexels:6426067",
-        "pexels:30726385",
-        "pexels:35774329",
-        "pixabay:6950344",
-        "pixabay:1869510",
-        "pixabay:4187586",
-        "pixabay:5843476"
+        "pexels:38095524",
+        "pexels:39325575",
+        "pexels:38926234",
+        "pixabay:599202",
+        "pixabay:6753797",
+        "pixabay:6674136",
+        "pixabay:4176310"
       ],
-      "moTa": "A delivery rider checks directions on a smartphone mounted on a scooter outdoors.",
-      "credit": "Ảnh: RDNE Stock project · Pexels",
-      "artist": "RDNE Stock project",
+      "moTa": "A delivery driver relaxes inside a Vietnamese cafe, engrossed in his smartphone.",
+      "credit": "Ảnh: Hoàng Phương Nguyễn · Pexels",
+      "artist": "Hoàng Phương Nguyễn",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/man-in-helmet-looking-at-his-smart-phone-fixed-to-a-scooter-handlebars-7362955/"
+      "source": "https://www.pexels.com/photo/vietnamese-delivery-driver-resting-in-cafe-35094495/"
     },
     {
       "file": "4.jpg",
@@ -113,30 +96,30 @@
         800,
         1200
       ],
-      "spec": "tim:vietnam expressway:1:",
+      "spec": "tim:highway hanoi cars bridge day:1:",
       "nguon": "pexels",
-      "query": "vietnam expressway",
+      "query": "highway hanoi cars bridge day",
       "chon": 1,
-      "chosen": "pexels:790076",
+      "chosen": "pexels:6347298",
       "ungVien": [
-        "pexels:790076",
-        "pexels:33563533",
+        "pexels:6347298",
         "pexels:2171326",
-        "pexels:38675156",
         "pexels:6347295",
         "pexels:6347297",
-        "pexels:25485220",
-        "pexels:8228865",
-        "pixabay:6934677",
-        "pixabay:3358841",
-        "pixabay:6567271",
-        "pixabay:3373277"
+        "pexels:37018981",
+        "pexels:39623582",
+        "pexels:39605777",
+        "pexels:35662841",
+        "pixabay:6220689",
+        "pixabay:6674136",
+        "pixabay:1747130",
+        "pixabay:7438429"
       ],
-      "moTa": "A straight, empty highway under a bright sky in Nha Trang, Vietnam, with distant views and clear road markings.",
-      "credit": "Ảnh: Nam Phong Bùi · Pexels",
-      "artist": "Nam Phong Bùi",
+      "moTa": "Dramatic aerial view of Hanoi's Nhat Tan Bridge at night, glowing with lights.",
+      "credit": "Ảnh: Quang Nguyen Vinh · Pexels",
+      "artist": "Quang Nguyen Vinh",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/hi-way-road-790076/"
+      "source": "https://www.pexels.com/photo/aerial-photography-of-moving-cars-on-the-bridge-during-night-time-6347298/"
     }
   ]
 }
