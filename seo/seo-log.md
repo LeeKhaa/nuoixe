@@ -74,6 +74,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 | 2026-12-30 | nen-mua-xe-may-truoc-hay-sau-tet | nên mua xe máy trước hay sau Tết |
 | 2026-12-30 | xe-may-di-vao-cao-toc-phat-bao-nhieu | xe máy đi vào cao tốc phạt bao nhiêu |
 | 2026-12-30 | di-xe-may-duong-dai-can-chuan-bi-gi | đi xe máy đường dài cần chuẩn bị gì |
+| 2026-12-31 | lambretta-j125-gia-bao-nhieu | Lambretta J125 giá bao nhiêu |
 
 ## Title/meta đã sửa (để đo lại sau ≥ 14 ngày)
 
@@ -99,6 +100,17 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 - **Việc dở**: …
 - **Việc cần quyết định**: …
 -->
+
+### 2026-12-31
+- **GSC** (gói trial không đọc được kỳ trước nên không so sánh): ngày đủ số mới nhất vẫn là 20/12 (515 hiển thị, 4 nhấp); 21–28/12 lần lượt 19, 3, 0, 2, 3, 0, 2, 0 hiển thị. Chưa hồi lại, nguyên nhân chưa chứng minh được. Không trang nào đủ số để sửa title/meta.
+- **Kế hoạch** (Giao bot: không có việc chờ; nhịp đăng chờ chủ web chọn nên giữ 3 bài/ngày): (1) sáng, **thời sự**, mua-ban-gia-xe: "Lambretta J125 giá bao nhiêu" (VnExpress, Tuổi Trẻ 30/12) — nhu cầu 3 / thời sự 5 / thắng 4 / đa dạng 1 / không trùng 5 = 18/25. (2) trưa, luat-giay-to: "dừng xe và đỗ xe khác nhau thế nào" (ưu tiên #8, VnExpress 27/12) — 4 / 3 / 4 / 3 / 4 = 18/25. (3) chiều, sua-chua-bao-duong: "bơm lốp khí nitơ có đáng tiền không" (ưu tiên #10, Thanh Niên, VietnamNet 27/12) — 3 / 4 / 3 / 3 / 4 = 17/25.
+- **Sáng (8:13)**: viết lambretta-j125-gia-bao-nhieu (từ khóa "Lambretta J125 giá bao nhiêu", phụ "Lambretta J Series", "Lambretta J125 hay Vespa Sprint", "Lambretta đi bằng gì"; https://camnangxeviet.com/blog/lambretta-j125-gia-bao-nhieu, PR #158), cụm Chọn xe. 20 ô mới `ljs-*`, tra 31/12/2026 (Tuổi Trẻ, VnExpress 30/12, Tri thức và Cuộc sống, CafeF 9/2026, VnExpress V-Bike, VietnamPlus 10/2025).
+  - Title, 3 phương án: "…? Ở Hà Nội khoan vội cọc" (chọn: nguyên cụm tìm kiếm ở đầu, đúng ý riêng của bài, không lộ giá); "…? Đọc trước khi đặt cọc" (quá giống bài SH350i); "…? Hỏi đủ năm câu rồi hãy cọc".
+  - Kiểm trùng: site chưa có bài hay trang xe nào về Lambretta; vespa-dien-gia-bao-nhieu nói Vespa điện, bài mới link sang.
+  - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: trang hãng liệt kê 8 showroom, không có ở Hà Nội; bằng A1 cấp trước 2025 đi được bản 174,5 cc còn A1 mới thì không; giá công bố chưa nói VAT 8% hay 10% trong khi xe giao từ tháng 1; J125 gần bằng giá SH125i rẻ nhất có ABS; (3) số có nguồn, phần tự tính ghi rõ; (4) mốc VAT và hạng bằng khớp hai bài đã có; (4b) khác nhóm hai bài còn lại; (4c) nói rõ chưa có mức ăn xăng, bảo hành, giá phụ tùng; thông số SH125i trên V-Bike là đời 2023; (5) không trùng; (6) link /gia-lan-banh, /chon-xe-may, 1 trang xe, 5 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: không chạy gói, rà theo tiêu chí trong dang-bai.md.
+  - Ảnh: 4 ảnh trang sản phẩm J Series của Lambretta Việt Nam.
+- **Việc dở**: sau 1/1/2027 xem giá J125 có đổi theo VAT 10% không; tháng 3/2027 xem bản J200 đã giao chưa và hãng đã mở điểm ở Hà Nội chưa.
+- **Việc cần quyết định (code)**: `kiem-bai.js` coi số trong tên xe chưa có trong `data/xe.json` (J200) là số tự viết, nên bài phải gọi là "bản máy lớn". Nên cho khai tên mẫu xe được phép ở phần đầu bài.
 
 ### 2026-12-30
 - **GSC** (gói trial không đọc được kỳ trước nên không so sánh): ngày đủ số mới nhất vẫn là 20/12 (515 hiển thị, 4 nhấp); 21–28/12 lần lượt 19, 3, 0, 2, 3, 0, 2, 0 hiển thị. Chưa hồi lại, nguyên nhân chưa chứng minh được. Không trang nào đủ số để sửa title/meta.

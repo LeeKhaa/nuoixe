@@ -1,0 +1,74 @@
+{
+  "hash": "cb15063cedc1",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "url:https://admin.lambrettavietnam.vn/assets/c1461873-4ce6-43bf-9d4b-3801e89b0b80",
+      "nguon": "url",
+      "moTa": "",
+      "credit": "Ảnh: Lambretta Việt Nam",
+      "artist": "Lambretta Việt Nam",
+      "license": "Ảnh báo chí của hãng",
+      "source": "https://lambrettavietnam.vn/models/lambretta-j-series"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "url:https://admin.lambrettavietnam.vn/assets/4c50b981-8e5f-4c84-9ba2-ad24a26b219d",
+      "nguon": "url",
+      "moTa": "",
+      "credit": "Ảnh: Lambretta Việt Nam",
+      "artist": "Lambretta Việt Nam",
+      "license": "Ảnh báo chí của hãng",
+      "source": "https://lambrettavietnam.vn/models/lambretta-j-series"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "url:https://admin.lambrettavietnam.vn/assets/12be44b5-d3d2-4835-89d1-db23c6a4665e",
+      "nguon": "url",
+      "moTa": "",
+      "credit": "Ảnh: Lambretta Việt Nam",
+      "artist": "Lambretta Việt Nam",
+      "license": "Ảnh báo chí của hãng",
+      "source": "https://lambrettavietnam.vn/models/lambretta-j-series"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "url:https://admin.lambrettavietnam.vn/assets/88e2db6f-77b7-4524-80d1-b46cd1b7af4c",
+      "nguon": "url",
+      "moTa": "",
+      "credit": "Ảnh: Lambretta Việt Nam",
+      "artist": "Lambretta Việt Nam",
+      "license": "Ảnh báo chí của hãng",
+      "source": "https://lambrettavietnam.vn/models/lambretta-j-series"
+    }
+  ]
+}
