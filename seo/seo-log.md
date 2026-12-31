@@ -75,6 +75,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 | 2026-12-30 | xe-may-di-vao-cao-toc-phat-bao-nhieu | xe máy đi vào cao tốc phạt bao nhiêu |
 | 2026-12-30 | di-xe-may-duong-dai-can-chuan-bi-gi | đi xe máy đường dài cần chuẩn bị gì |
 | 2026-12-31 | lambretta-j125-gia-bao-nhieu | Lambretta J125 giá bao nhiêu |
+| 2026-12-31 | dung-xe-va-do-xe-khac-nhau-the-nao | dừng xe và đỗ xe khác nhau thế nào |
 
 ## Title/meta đã sửa (để đo lại sau ≥ 14 ngày)
 
@@ -109,6 +110,11 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
   - Kiểm trùng: site chưa có bài hay trang xe nào về Lambretta; vespa-dien-gia-bao-nhieu nói Vespa điện, bài mới link sang.
   - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: trang hãng liệt kê 8 showroom, không có ở Hà Nội; bằng A1 cấp trước 2025 đi được bản 174,5 cc còn A1 mới thì không; giá công bố chưa nói VAT 8% hay 10% trong khi xe giao từ tháng 1; J125 gần bằng giá SH125i rẻ nhất có ABS; (3) số có nguồn, phần tự tính ghi rõ; (4) mốc VAT và hạng bằng khớp hai bài đã có; (4b) khác nhóm hai bài còn lại; (4c) nói rõ chưa có mức ăn xăng, bảo hành, giá phụ tùng; thông số SH125i trên V-Bike là đời 2023; (5) không trùng; (6) link /gia-lan-banh, /chon-xe-may, 1 trang xe, 5 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: không chạy gói, rà theo tiêu chí trong dang-bai.md.
   - Ảnh: 4 ảnh trang sản phẩm J Series của Lambretta Việt Nam.
+- **Trưa (12:13)**: viết dung-xe-va-do-xe-khac-nhau-the-nao (từ khóa "dừng xe và đỗ xe khác nhau thế nào", phụ "biển cấm dừng cấm đỗ", "dừng xe tối đa bao nhiêu phút", "dừng đỗ xe máy sai quy định phạt bao nhiêu"; https://camnangxeviet.com/blog/dung-xe-va-do-xe-khac-nhau-the-nao, PR #@PR@), chủ đề 2 của kế hoạch (18/25), nhóm luat-giay-to, cụm Luật xe máy. 4 ô mới `dd-*`, tra 31/12/2026 (Dân trí 1/12/2026, văn bản hợp nhất 55 trên chinhphu.vn). GSC không đọc lại, dùng số của lượt sáng.
+  - Title, 3 phương án: "…? Tấp lề cũng dễ dính" (chọn: nguyên cụm tìm kiếm ở đầu, đúng tình huống bài nói, không lộ đáp án); "…? Đừng nhìn đồng hồ" (bỏ: gần giống title bài bảo dưỡng, lộ một phần ý); "…? Đếm số gạch trên biển".
+  - Kiểm trùng: camera-phat-nguoi chỉ có một dòng về dừng, đỗ nơi cấm; trang câu hỏi thi chỉ giải thích từng câu. Bài mới link sang cả hai.
+  - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: bảng tình huống tấp lề, xe máy không có lỗi riêng "tắt máy khi dừng" như ô tô, bảng phạt tách cột dừng và đỗ, chạy lên vỉa hè bị phạt nặng hơn đỗ trên vỉa hè; (3) số có nguồn; (4) đối chiếu Điều 18 của luật (văn bản hợp nhất) và Điều 6, 7 Nghị định 168/2024 qua bản đăng lại, dự thảo quy chuẩn báo hiệu mới ghi rõ chưa hiệu lực; (4b) khác nhóm hai bài còn lại; (4c) ghi rõ bảng tình huống là cách đối chiếu của bài, có ngoại lệ xe hỏng, gây tai nạn; (5) không trùng; (6) link /muc-phat-xe-may, /muc-phat-o-to, /luat-xe-may, 1 câu hỏi thi, 1 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: không chạy gói, rà theo tiêu chí trong dang-bai.md.
+  - Ảnh: @ANH@
 - **Việc dở**: sau 1/1/2027 xem giá J125 có đổi theo VAT 10% không; tháng 3/2027 xem bản J200 đã giao chưa và hãng đã mở điểm ở Hà Nội chưa.
 - **Việc cần quyết định (code)**: `kiem-bai.js` coi số trong tên xe chưa có trong `data/xe.json` (J200) là số tự viết, nên bài phải gọi là "bản máy lớn". Nên cho khai tên mẫu xe được phép ở phần đầu bài.
 

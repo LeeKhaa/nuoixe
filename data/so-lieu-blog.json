@@ -7908,6 +7908,58 @@
           "quote": "By 2026, the company aims to establish 18 additional outlets nationwide."
         }
       ]
+    },
+    {
+      "key": "dd-ba-son",
+      "value": 1961,
+      "unit": "trường hợp",
+      "note": "Số trường hợp dừng, đỗ trái quy định trên cầu Ba Son bị lập biên bản từ đầu năm tới 1/12/2026, Dân trí",
+      "checked": "2026-12-31",
+      "sources": [
+        {
+          "url": "https://dantri.com.vn/phap-luat/xu-ly-gan-2000-truong-hop-dung-xe-ngam-canh-chup-anh-tren-cau-ba-son-20261201162314999.htm",
+          "quote": "đã lập biên bản xử lý 1.961 trường hợp dừng, đỗ xe trái quy định trên cầu Ba Son"
+        }
+      ]
+    },
+    {
+      "key": "dd-cau-tu",
+      "value": 600000,
+      "unit": "đ",
+      "note": "Mức phạt thấp nhất xe máy dừng, đỗ trên cầu (điểm c khoản 3 Điều 7 Nghị định 168/2024)",
+      "checked": "2026-12-31",
+      "sources": [
+        {
+          "url": "https://dantri.com.vn/phap-luat/xu-ly-gan-2000-truong-hop-dung-xe-ngam-canh-chup-anh-tren-cau-ba-son-20261201162314999.htm",
+          "quote": "Đối với người điều khiển xe máy, mức phạt là 600.000-800.000 đồng."
+        }
+      ]
+    },
+    {
+      "key": "dd-cau-den",
+      "value": 800000,
+      "unit": "đ",
+      "note": "Mức phạt cao nhất xe máy dừng, đỗ trên cầu (điểm c khoản 3 Điều 7 Nghị định 168/2024)",
+      "checked": "2026-12-31",
+      "sources": [
+        {
+          "url": "https://dantri.com.vn/phap-luat/xu-ly-gan-2000-truong-hop-dung-xe-ngam-canh-chup-anh-tren-cau-ba-son-20261201162314999.htm",
+          "quote": "Đối với người điều khiển xe máy, mức phạt là 600.000-800.000 đồng."
+        }
+      ]
+    },
+    {
+      "key": "dd-cach-le",
+      "value": 25,
+      "unit": "cm",
+      "note": "Khoảng cách tối đa từ bánh xe gần nhất tới lề đường, vỉa hè khi dừng, đỗ trên đường phố (0,25 m, khoản 6 Điều 18 Luật TTATGT đường bộ)",
+      "checked": "2026-12-31",
+      "sources": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+          "quote": "bánh xe gần nhất không được cách xa lề đường, vỉa hè quá 0,25 mét"
+        }
+      ]
     }
   ]
 }
