@@ -1,0 +1,142 @@
+{
+  "hash": "3ce1022fb8e1",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:inflating motorcycle tire vietnam:1:",
+      "nguon": "pexels",
+      "query": "inflating motorcycle tire vietnam",
+      "chon": 1,
+      "chosen": "pexels:12996982",
+      "ungVien": [
+        "pexels:12996982",
+        "pexels:35458043",
+        "pexels:35458042",
+        "pexels:33516379",
+        "pexels:11906952",
+        "pexels:26510616",
+        "pexels:2044873",
+        "pexels:5640643",
+        "pixabay:5833685",
+        "pixabay:3794909",
+        "pixabay:407186",
+        "pixabay:1836962"
+      ],
+      "moTa": "Close-up of a motorcycle tire being inflated using a portable air pump.",
+      "credit": "Ảnh: Srattha Nualsate · Pexels",
+      "artist": "Srattha Nualsate",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/close-up-of-bike-tire-and-pump-12996982/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:motorbike repair shop vietnam:1:",
+      "nguon": "pexels",
+      "query": "motorbike repair shop vietnam",
+      "chon": 1,
+      "chosen": "pexels:12741656",
+      "ungVien": [
+        "pexels:12741656",
+        "pexels:41067372",
+        "pexels:41872547",
+        "pexels:37145330",
+        "pexels:12741630",
+        "pexels:18652019",
+        "pexels:37113632",
+        "pexels:39769151",
+        "pixabay:8104131",
+        "pixabay:5843476",
+        "pixabay:407186",
+        "pixabay:7379683"
+      ],
+      "moTa": "Mechanic performing maintenance on a scooter in an indoor repair shop setting.",
+      "credit": "Ảnh: Quang Nguyen Vinh · Pexels",
+      "artist": "Quang Nguyen Vinh",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/a-mechanic-checking-the-gray-motorcycle-12741656/"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:scooter passenger vietnam street:1:",
+      "nguon": "pexels",
+      "query": "scooter passenger vietnam street",
+      "chon": 1,
+      "chosen": "pexels:30445096",
+      "ungVien": [
+        "pexels:30445096",
+        "pexels:12746747",
+        "pexels:31868625",
+        "pexels:36873857",
+        "pexels:37857973",
+        "pexels:30726385",
+        "pexels:33821467",
+        "pexels:28902773",
+        "pixabay:1161818",
+        "pixabay:5978350",
+        "pixabay:1642998",
+        "pixabay:8104131"
+      ],
+      "moTa": "Young child on motorcycle with adult in vibrant street setting, helmets on.",
+      "credit": "Ảnh: Khải Nguyễn Thanh · Pexels",
+      "artist": "Khải Nguyễn Thanh",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/child-riding-on-motorcycle-through-busy-street-30445096/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:scooter wheel vietnam:1:",
+      "nguon": "pexels",
+      "query": "scooter wheel vietnam",
+      "chon": 1,
+      "chosen": "pexels:12386981",
+      "ungVien": [
+        "pexels:12386981",
+        "pexels:33267414",
+        "pexels:11906952",
+        "pexels:28123730",
+        "pexels:920242",
+        "pexels:40664547",
+        "pexels:14020940",
+        "pexels:10030491",
+        "pixabay:8104131",
+        "pixabay:6753797",
+        "pixabay:5927265",
+        "pixabay:6950344"
+      ],
+      "moTa": "Aerial shot of a monk interacting with a motorcyclist on a city street. Urban life captured from above.",
+      "credit": "Ảnh: Quang Nguyen Vinh · Pexels",
+      "artist": "Quang Nguyen Vinh",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/interaction-between-biker-and-person-in-orange-gown-12386981/"
+    }
+  ]
+}
