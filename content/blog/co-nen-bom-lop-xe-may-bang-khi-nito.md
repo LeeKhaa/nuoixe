@@ -8,14 +8,16 @@ category: kien-thuc
 tool: /chi-phi-nuoi-xe
 cars: [air-blade-125, air-blade-160]
 anh:
-  - tim: "inflating motorcycle tire vietnam"
-    alt: "Thợ bơm lốp xe máy tại tiệm bên đường"
-  - tim: "motorbike repair shop vietnam"
-    alt: "Thợ sửa bánh xe máy trong tiệm"
-  - tim: "scooter passenger vietnam street"
-    alt: "Hai người đi chung một xe máy trên phố"
-  - tim: "scooter wheel vietnam"
-    alt: "Bánh xe tay ga nhìn gần"
+  - ai: "close-up of a mechanic's hands pressing an air hose nozzle onto the valve of a scooter front wheel, small roadside motorbike repair shop in Vietnam, wet concrete floor, morning light, no signboards, no text anywhere"
+    seed: 1
+    alt: "Thợ bơm lốp xe máy tại tiệm sửa xe ven đường"
+  - ai: "a Vietnamese motorbike mechanic seen from behind crouching beside the rear wheel of a scooter, holding a black air hose to the tire, small open repair shop in Vietnam, natural daylight, no signboards, no text anywhere"
+    seed: 2
+    alt: "Thợ ngồi bơm bánh sau xe tay ga trong tiệm"
+  - pexels: "31868625"
+    alt: "Hai người đi chung xe máy, chở cành đào trên phố"
+  - pexels: "33516379"
+    alt: "Đầu van trên vành bánh xe, nơi cắm đồng hồ đo hơi"
 summary: "Đang bơm bánh thì thợ hỏi có muốn chuyển sang nitơ không, chạy êm hơn mà lâu xuống hơi. Có nên bơm lốp xe máy bằng khí nitơ, hay đó chỉ là món tính thêm tiền? Câu trả lời nằm ở một thao tác mà người ngồi chờ ít khi để ý. Xem cách nhận ra nó trước khi gật đầu ở lần bơm tới."
 faq:
   - q: "Đã bơm nitơ rồi, bơm thêm khí thường có sao không?"
@@ -69,7 +71,7 @@ Bài thử tính cho lốp sau [Air Blade 160](/xe/air-blade-160), mức hơi {{
 
 Vậy nên nếu thợ chỉ cắm vòi vào bơm thêm, bạn vừa trả tiền cho một chiếc lốp gần như y nguyên. Trang phụ kiện ô tô Tearu (tháng 2/2024) cũng mô tả thợ cần bơm và xả vài lần để đẩy bớt không khí ra.
 
-![Thợ sửa bánh xe máy trong tiệm](anh-2)
+![Thợ ngồi bơm bánh sau xe tay ga trong tiệm](anh-2)
 
 Bạn cũng không cần đứng canh. Cứ nhìn hai việc: thợ có xả bánh xẹp hẳn không, và có lặp lại lần nữa không. Bơm xong thì nhờ đo lại trước mặt mình.
 
@@ -86,7 +88,7 @@ Nghe thì có vẻ là lý do để bơm nitơ. Nhưng nhìn vào sách hướng
 
 Hai mức này cách nhau 8 psi. Phần nitơ giữ thêm được sau **cả một năm** trong thử nghiệm ở trên chỉ là {{sl.nito-lech}}. Nói cách khác, chở thêm người mà quên bơm thêm thì sai lệch gấp khoảng 6 lần thứ mà nitơ cứu được cho bạn.
 
-![Hai người đi chung một xe máy trên phố](anh-3)
+![Hai người đi chung xe máy, chở cành đào trên phố](anh-3)
 
 Không phải xe nào cũng vậy: bản Air Blade 160 dùng chung một mức cho cả hai trường hợp. Hãy xem tem trên xe hoặc trang thông số cuối sách.
 
@@ -133,6 +135,6 @@ Thay vì trả thêm cho nitơ, bạn làm ba việc này:
 2. **Đo 2 tuần một lần và trước chuyến đi xa**, lúc lốp còn nguội.
 3. **Nói con số cho thợ** thay vì để thợ bóp tay đoán căng hay mềm.
 
-![Bánh xe tay ga nhìn gần](anh-4)
+![Đầu van trên vành bánh xe, nơi cắm đồng hồ đo hơi](anh-4)
 
 Sắp về quê hay đi chơi dài ngày thì xem thêm [đi xe máy đường dài cần chuẩn bị gì](/blog/di-xe-may-duong-dai-can-chuan-bi-gi), trong đó có phần tải trọng khi chằng đồ. Muốn biết tiền lốp, nhớt và xăng cộng lại mỗi tháng là bao nhiêu, nhập quãng đường vào [công cụ tính chi phí nuôi xe máy](/chi-phi-nuoi-xe). Các việc chăm xe khác có trong [cẩm nang nuôi xe máy](/nuoi-xe-may).
