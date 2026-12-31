@@ -64,7 +64,7 @@ Máy phát hiện, người quyết định. Theo Cục CSGT, dẫn trên Tiền
 
 Máy vẫn có thể sai. Với biển số bị mờ, AI đối soát dữ liệu để đoán ra biển đúng, và mức chính xác đại diện Cục CSGT đưa ra là {{sl.cam-doi-soat}}. Vì vậy khi nhận thông báo, việc đầu tiên là **xem ảnh có đúng xe mình không**: màu xe, kiểu xe, giờ và chỗ bị ghi.
 
-Ngoài các lỗi trong bảng, danh sách Cục CSGT nêu trên VietNamNet ngày 25/9/2025 còn có chạy quá tốc độ, lấn làn, chở quá số người và dùng điện thoại khi lái. Camera cũng được dùng để bắt xe máy đi nhầm vào cao tốc: từ 1 đến 21/12/2026 có {{sl.cam-cao-toc}} như vậy trên Đại lộ Thăng Long, theo Dân trí ngày 22/12/2026.
+Ngoài các lỗi trong bảng, danh sách Cục CSGT nêu trên VietNamNet ngày 25/9/2025 còn có chạy quá tốc độ, lấn làn, chở quá số người và dùng điện thoại khi lái. Camera cũng được dùng để bắt xe máy [đi nhầm vào cao tốc](/blog/xe-may-di-vao-cao-toc-phat-bao-nhieu): từ 1 đến 21/12/2026 có {{sl.cam-cao-toc}} như vậy trên Đại lộ Thăng Long, theo Dân trí ngày 22/12/2026.
 
 ## Vì sao có xe bị ghi hàng chục lần mà chủ không hay?
 

@@ -130,6 +130,7 @@ Phần chưa có trong bảng: gửi xe thì bạn vẫn phải mua vé cho mìn
 - **Phanh trước, phanh sau** và mức dầu phanh.
 - **Nhớt máy:** gần tới mốc thì thay luôn trước khi đi, xem [thay nhớt xe máy bao nhiêu km](/blog/thay-nhot-xe-may-bao-nhieu-km).
 - **Đèn, còi, xi-nhan**, vì nhiều đoạn quốc lộ rất tối.
+- **Đồ chằng sau xe:** mỗi xe có mức tải riêng, xem bảng trong bài [đi xe máy đường dài cần chuẩn bị gì](/blog/di-xe-may-duong-dai-can-chuan-bi-gi).
 
 Làm sớm một tuần để còn kịp chạy thử và sửa lại nếu có gì chưa ổn, thay vì ra tiệm đúng hôm trước Tết. Trên đường, nghỉ đều đặn và dừng hẳn khi buồn ngủ. Đã uống rượu bia thì không cầm lái, mức phạt từng lỗi có ở [bảng mức phạt xe máy](/muc-phat-xe-may).
 

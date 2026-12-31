@@ -135,6 +135,32 @@
       ]
     },
     {
+      "key": "kdkt-gia-uoc",
+      "value": 100000,
+      "unit": "đ",
+      "note": "Mức phí kiểm định khí thải xe máy do nhân viên đại lý Honda ước tính, không phải giá nhà nước (Tuổi Trẻ 29/12/2026)",
+      "checked": "2026-12-31",
+      "sources": [
+        {
+          "url": "https://tuoitre.vn/kiem-dinh-khi-thai-xe-may-tai-tphcm-tu-1-7-2027-du-kien-muc-gia-ra-sao-100261229124220871.htm",
+          "quote": "trên dưới 100.000 đồng tùy đại lý"
+        }
+      ]
+    },
+    {
+      "key": "vespa-dien-100km",
+      "value": 15000,
+      "unit": "đ",
+      "note": "Tiền điện Vespa Sprint, Primavera Elettrica đi 100 km, tính theo hồ sơ dán nhãn năng lượng (Tuổi Trẻ 31/12/2026)",
+      "checked": "2026-12-31",
+      "sources": [
+        {
+          "url": "https://tuoitre.vn/hai-xe-vespa-dien-lo-muc-an-dien-o-viet-nam-di-100km-chi-chua-den-15000-dong-100261230160530964.htm",
+          "quote": "Đi 100km chỉ chưa đến 15.000 đồng"
+        }
+      ]
+    },
+    {
       "key": "phat-khong-kdkt-tu",
       "value": 200000,
       "unit": "đ",
