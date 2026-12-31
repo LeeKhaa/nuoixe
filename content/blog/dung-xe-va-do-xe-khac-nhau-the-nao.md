@@ -1,8 +1,8 @@
 ---
 title: "Dừng xe và đỗ xe khác nhau thế nào? Tấp lề cũng dễ dính"
 description: "Dừng xe và đỗ xe khác nhau thế nào khi bạn chỉ tấp lề mua ly nước? Tắt máy có tính là đỗ, biển một gạch khác hai gạch ra sao? Xem trước khi dừng xe nhé."
-date: 2026-12-31T12:40
-draft: true
+date: 2026-12-31T12:23
+reviewed: 2026-12-31
 keyword: "dừng xe và đỗ xe khác nhau thế nào"
 category: luat-xe
 tool: /muc-phat-xe-may
