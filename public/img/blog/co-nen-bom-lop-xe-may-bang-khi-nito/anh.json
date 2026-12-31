@@ -1,5 +1,5 @@
 {
-  "hash": "d27d1b88570f",
+  "hash": "6919b2fb33bc",
   "cover": "cover.jpg",
   "items": [
     {
@@ -11,13 +11,30 @@
         800,
         1200
       ],
-      "spec": "ai:close-up of a mechanic's hands pressing an air hose nozzle onto the valve of a scooter front wheel, small roadside motorbike repair shop in Vietnam, wet concrete floor, morning light, no signboards, no text anywhere:1",
-      "nguon": "ai",
-      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): close-up of a mechanic's hands pressing an air hose nozzle onto the valve of a scooter front wheel, small roadside motorbike repair shop in Vietnam, wet concrete floor, morning light, no signboards, no text anywhere",
-      "credit": "Ảnh minh họa tạo bằng AI",
-      "artist": "AI",
-      "license": "Ảnh tạo bằng AI",
-      "source": ""
+      "spec": "tim:vietnam mechanic tire wheel roadside:1:",
+      "nguon": "pexels",
+      "query": "vietnam mechanic tire wheel roadside",
+      "chon": 1,
+      "chosen": "pexels:13746763",
+      "ungVien": [
+        "pexels:13746763",
+        "pexels:38982996",
+        "pexels:37350765",
+        "pexels:36875807",
+        "pexels:34261459",
+        "pexels:18715304",
+        "pexels:12555010",
+        "pexels:4116291",
+        "pixabay:407186",
+        "pixabay:5833685",
+        "pixabay:76563",
+        "pixabay:1868894"
+      ],
+      "moTa": "Monochrome photo showing a man working on large industrial tires indoors.",
+      "credit": "Ảnh: Quang Nguyen Vinh · Pexels",
+      "artist": "Quang Nguyen Vinh",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/grayscale-photo-of-a-man-looking-at-a-car-tire-13746763/"
     },
     {
       "file": "2.jpg",
@@ -28,13 +45,30 @@
         800,
         1200
       ],
-      "spec": "ai:a Vietnamese motorbike mechanic seen from behind crouching beside the rear wheel of a scooter, holding a black air hose to the tire, small open repair shop in Vietnam, natural daylight, no signboards, no text anywhere:2",
-      "nguon": "ai",
-      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): a Vietnamese motorbike mechanic seen from behind crouching beside the rear wheel of a scooter, holding a black air hose to the tire, small open repair shop in Vietnam, natural daylight, no signboards, no text anywhere",
-      "credit": "Ảnh minh họa tạo bằng AI",
-      "artist": "AI",
-      "license": "Ảnh tạo bằng AI",
-      "source": ""
+      "spec": "tim:vietnam man fixing motorbike wheel street:1:",
+      "nguon": "pexels",
+      "query": "vietnam man fixing motorbike wheel street",
+      "chon": 1,
+      "chosen": "pexels:18715304",
+      "ungVien": [
+        "pexels:18715304",
+        "pexels:39015948",
+        "pexels:41067372",
+        "pexels:36875807",
+        "pexels:9607050",
+        "pexels:28123730",
+        "pexels:920242",
+        "pexels:5184918",
+        "pixabay:5843476",
+        "pixabay:7379683",
+        "pixabay:8104131",
+        "pixabay:4176310"
+      ],
+      "moTa": "A mechanic working outdoors repairing a motorbike rear wheel with tools scattered around.",
+      "credit": "Ảnh: Hiep Nguyen · Pexels",
+      "artist": "Hiep Nguyen",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/man-fixing-rear-wheel-of-motorbike-18715304/"
     },
     {
       "file": "3.jpg",
