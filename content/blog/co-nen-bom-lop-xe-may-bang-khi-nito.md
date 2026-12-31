@@ -8,14 +8,14 @@ category: kien-thuc
 tool: /chi-phi-nuoi-xe
 cars: [air-blade-125, air-blade-160]
 anh:
-  - tim: "vietnam mechanic tire wheel roadside"
-    alt: "Thợ bơm lốp xe máy tại tiệm sửa xe ven đường"
-  - tim: "vietnam man fixing motorbike wheel street"
-    alt: "Thợ ngồi bơm bánh sau xe tay ga trong tiệm"
+  - pexels: "33516379"
+    alt: "Lốp xe máy và đầu van, nơi thợ cắm vòi bơm hơi"
+  - pexels: "18715304"
+    alt: "Thợ xem bánh sau xe máy bên vỉa hè"
   - pexels: "31868625"
     alt: "Hai người đi chung xe máy, chở cành đào trên phố"
-  - pexels: "33516379"
-    alt: "Đầu van trên vành bánh xe, nơi cắm đồng hồ đo hơi"
+  - pexels: "10030491"
+    alt: "Bánh sau xe tay ga Honda SH đỗ trên vỉa hè"
 summary: "Đang bơm bánh thì thợ hỏi có muốn chuyển sang nitơ không, chạy êm hơn mà lâu xuống hơi. Có nên bơm lốp xe máy bằng khí nitơ, hay đó chỉ là món tính thêm tiền? Câu trả lời nằm ở một thao tác mà người ngồi chờ ít khi để ý. Xem cách nhận ra nó trước khi gật đầu ở lần bơm tới."
 faq:
   - q: "Đã bơm nitơ rồi, bơm thêm khí thường có sao không?"
@@ -69,7 +69,7 @@ Bài thử tính cho lốp sau [Air Blade 160](/xe/air-blade-160), mức hơi {{
 
 Vậy nên nếu thợ chỉ cắm vòi vào bơm thêm, bạn vừa trả tiền cho một chiếc lốp gần như y nguyên. Trang phụ kiện ô tô Tearu (tháng 2/2024) cũng mô tả thợ cần bơm và xả vài lần để đẩy bớt không khí ra.
 
-![Thợ ngồi bơm bánh sau xe tay ga trong tiệm](anh-2)
+![Thợ xem bánh sau xe máy bên vỉa hè](anh-2)
 
 Lúc chờ, bạn chỉ cần để ý hai việc: thợ có xả bánh xẹp hẳn không, và có lặp lại lần nữa không. Bơm xong thì nhờ đo lại trước mặt mình.
 
@@ -133,6 +133,6 @@ Thay vì trả thêm cho nitơ, bạn làm ba việc này:
 2. **Đo 2 tuần một lần và trước chuyến đi xa**, lúc lốp còn nguội.
 3. **Nói con số cho thợ** thay vì để thợ bóp tay đoán căng hay mềm.
 
-![Đầu van trên vành bánh xe, nơi cắm đồng hồ đo hơi](anh-4)
+![Bánh sau xe tay ga Honda SH đỗ trên vỉa hè](anh-4)
 
 Sắp về quê hay đi chơi dài ngày thì xem thêm [đi xe máy đường dài cần chuẩn bị gì](/blog/di-xe-may-duong-dai-can-chuan-bi-gi), trong đó có phần tải trọng khi chằng đồ. Muốn biết tiền lốp, nhớt và xăng cộng lại mỗi tháng là bao nhiêu, nhập quãng đường vào [công cụ tính chi phí nuôi xe máy](/chi-phi-nuoi-xe). Các việc chăm xe khác có trong [cẩm nang nuôi xe máy](/nuoi-xe-may).
