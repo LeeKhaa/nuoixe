@@ -1,0 +1,142 @@
+{
+  "hash": "3457797776c8",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:motorbikes parked sidewalk vietnam:1:",
+      "nguon": "pexels",
+      "query": "motorbikes parked sidewalk vietnam",
+      "chon": 1,
+      "chosen": "pexels:32381153",
+      "ungVien": [
+        "pexels:32381153",
+        "pexels:29127886",
+        "pexels:28902773",
+        "pexels:28219465",
+        "pexels:34152680",
+        "pexels:6426067",
+        "pexels:34095215",
+        "pexels:33758051",
+        "pixabay:8992548",
+        "pixabay:6950339",
+        "pixabay:7026048",
+        "pixabay:6950289"
+      ],
+      "moTa": "Urban street view featuring vibrant scooters, cafe decor, and Vietnam flags on a textured wall.",
+      "credit": "Ảnh: Nguyen Ngoc Tien · Pexels",
+      "artist": "Nguyen Ngoc Tien",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/street-scene-with-colorful-scooters-and-cafe-decor-32381153/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:vietnam street vendor motorbike customer stop:1:",
+      "nguon": "pexels",
+      "query": "vietnam street vendor motorbike customer stop",
+      "chon": 1,
+      "chosen": "pexels:37857971",
+      "ungVien": [
+        "pexels:37857971",
+        "pexels:36243530",
+        "pexels:30750521",
+        "pexels:33599586",
+        "pexels:27645739",
+        "pexels:34332795",
+        "pexels:32877036",
+        "pexels:14020932",
+        "pixabay:4176310",
+        "pixabay:7379683",
+        "pixabay:8104131",
+        "pixabay:5843476"
+      ],
+      "moTa": "Two men selling colorful fabrics in front of an urban wall mural with a motorcycle.",
+      "credit": "Ảnh: Nguyen Duc Toan · Pexels",
+      "artist": "Nguyen Duc Toan",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/street-vendors-selling-colorful-fabrics-in-urban-area-37857971/"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:no parking sign vietnam street:1:",
+      "nguon": "pexels",
+      "query": "no parking sign vietnam street",
+      "chon": 1,
+      "chosen": "pexels:13673726",
+      "ungVien": [
+        "pexels:13673726",
+        "pexels:37025039",
+        "pexels:14426323",
+        "pexels:17703415",
+        "pexels:31971858",
+        "pexels:9186468",
+        "pexels:36681460",
+        "pexels:33599587",
+        "pixabay:6710736",
+        "pixabay:634941",
+        "pixabay:4710392",
+        "pixabay:5680458"
+      ],
+      "moTa": "No parking sign and street signs on Nguyễn Huệ, urban Vietnamese street scene.",
+      "credit": "Ảnh: Duc Nguyen · Pexels",
+      "artist": "Duc Nguyen",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/no-parking-sign-in-city-13673726/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:ho chi minh city bridge motorbikes night:1:",
+      "nguon": "pexels",
+      "query": "ho chi minh city bridge motorbikes night",
+      "chon": 1,
+      "chosen": "pexels:11495708",
+      "ungVien": [
+        "pexels:11495708",
+        "pexels:36220960",
+        "pexels:9734033",
+        "pexels:15868199",
+        "pexels:38611595",
+        "pexels:29994028",
+        "pexels:30206883",
+        "pexels:34884118",
+        "pixabay:6564874",
+        "pixabay:9944334",
+        "pixabay:3989110",
+        "pixabay:4131606"
+      ],
+      "moTa": "City night scene featuring motorbikes and cars on an overpass, showcasing urban transportation.",
+      "credit": "Ảnh: Nghia .8pm · Pexels",
+      "artist": "Nghia .8pm",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/people-riding-motorcycles-on-road-at-night-time-11495708/"
+    }
+  ]
+}
