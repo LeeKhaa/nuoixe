@@ -1,8 +1,8 @@
 ---
 title: "Có nên bơm lốp xe máy bằng khí nitơ? Hỏi thợ câu này đã"
 description: "Có nên bơm lốp xe máy bằng khí nitơ khi tiệm mời xe đi êm, lâu xuống hơi? Bơm thêm có tác dụng gì, hỏi thợ câu nào để khỏi trả tiền oan? Xem trước nhé."
-date: 2026-12-31T16:40
-draft: true
+date: 2026-12-31T16:28
+reviewed: 2026-12-31
 keyword: "có nên bơm lốp xe máy bằng khí nitơ"
 category: kien-thuc
 tool: /chi-phi-nuoi-xe
