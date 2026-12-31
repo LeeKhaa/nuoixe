@@ -93,9 +93,18 @@ Site mới (Google bắt đầu hiển thị từ 8/12), nên tháng này lo **n
 - [x] 28/12 (thứ Hai): báo cáo tuần; cập nhật 2 bài trả góp (nguồn lãi suất, tất toán sớm); link ngữ cảnh tới 3 bài mới; soạn 3 mục off-page ở `seo/off-page.md`.
 - [x] 29/12: link ngữ cảnh tới 2 bài còn 0 link vào (phanh ABS, bỏ tem kiểm định; ghi `seo/thu-nghiem.md`). Thuế xăng chưa chốt nên chưa sửa bài quy định 1/1/2027.
 - [x] 30/12: link ngữ cảnh tới 3 bài còn 0 link vào (bảo dưỡng theo km, xe điện tụt pin, mua xe quanh Tết; ghi `seo/thu-nghiem.md`). Thuế xăng vẫn chưa chốt.
+- [x] 31/12: sửa mục giá đã lỗi thời của `kiem-dinh-khi-thai-xe-may-bao-nhieu-tien` theo Thông tư 90/2026/TT-BXD; thêm mức ăn điện vào bài Vespa điện; link ngữ cảnh tới 3 bài còn 0 link vào (ghi `seo/thu-nghiem.md`).
 - [ ] Từ 28/12 đến 2/1: khi Chính phủ chốt thuế xăng từ 1/1/2027 thì sửa mục "Giá xăng từ 1/1/2027" của `quy-dinh-giao-thong-moi-tu-1-1-2027`; sau 1/1 đổi giá ICON e sang cột VAT 10%.
 
 ## Nhật ký điều hành (mới nhất ở trên)
+
+### 2026-12-31 (thứ Năm, ngày thường)
+- Sức khỏe: `main` 3996725, `npm test` 0 lỗi, sitemap 1.060 URL. /seo-ky-thuat NHANH: P0 0 · P1 0 · P2 81 (ảnh xoay ô tô).
+- /dang-bai: 30/12 trưa `xe-may-di-vao-cao-toc-phat-bao-nhieu`, 30/12 chiều `di-xe-may-duong-dai-can-chuan-bi-gi`, 31/12 sáng `lambretta-j125-gia-bao-nhieu`. Đọc bài đi đường dài và bài Lambretta: không phải sửa số liệu.
+- GSC (Windsor): 23–29/12 **0 nhấp / 10 hiển thị**; 16–22/12 14 / 2.021. Vẫn là đợt tụt từ 21/12, nguyên nhân chưa chứng minh được.
+- Thuế xăng từ 1/1/2027: các bài đọc được sáng 31/12 vẫn viết "nếu áp dụng", chưa thấy văn bản ban hành. Kỳ điều hành chiều 31/12 và tin tối 31/12 là chỗ xem tiếp.
+- /dang-bai: 31/12 trưa #8 dừng xe và đỗ xe; chiều #10 bơm lốp khí nitơ. 1/1: sáng, thời sự, "uống rượu bia bao lâu thì hết nồng độ cồn, sáng hôm sau đi xe được chưa" (Dân trí 31/12; nói rõ không có mốc giờ chung cho mọi người); trưa #11 mua xe máy cũ hay mới; chiều "xe máy bị triệu hồi: tra xe mình thế nào" (Thanh Niên 31/12). Bài nào không thêm được gì ngoài điều báo đã viết thì bỏ lượt. Nhịp đăng vẫn chờ chủ web chọn.
+- 1/1 cho /seo-executive: báo cáo tháng, đặt lại KPI, sửa `quy-dinh-giao-thong-moi-tu-1-1-2027` sang thì hiện tại, giá ICON e theo VAT 10%.
 
 ### 2026-12-30 (thứ Tư, ngày thường)
 - Sức khỏe: `main` 68c7862, `npm test` 0 lỗi, sitemap 1.057 URL. /seo-ky-thuat NHANH: P0 0 · P1 0 · P2 81 (ảnh xoay ô tô).

@@ -2,7 +2,7 @@
 title: "Kiểm định khí thải xe máy bao nhiêu tiền, làm ở đâu?"
 description: "Kiểm định khí thải xe máy bao nhiêu tiền, khi nào phải làm, bao lâu một lần, làm ở đâu, cần mang gì và không kiểm bị phạt {{sl.phat-khong-kdkt-tu}} đến {{sl.phat-khong-kdkt-den}}."
 date: 2026-12-11T16:25
-reviewed: 2026-12-11
+reviewed: 2026-12-31
 keyword: "kiểm định khí thải xe máy bao nhiêu tiền"
 category: luat-xe
 tool: /kiem-dinh-khi-thai
@@ -31,12 +31,13 @@ faq:
 ---
 ## Kiểm định khí thải xe máy bao nhiêu tiền?
 
-**Hiện chưa có giá chính thức**: đến ngày tra {{sl.kdkt-gia-han.ngay}}, Bộ Xây dựng mới đưa ra dự thảo cho cơ sở đăng kiểm tự định giá nhưng không được vượt giá tối đa do nhà nước quy định, còn Quyết định 13/2026/QĐ-TTg yêu cầu các tỉnh, thành lo nguồn lực để **miễn phí lần kiểm định đầu tiên**. Việc kiểm định bắt buộc bắt đầu ở Hà Nội và TP.HCM từ **01/07/2027**, nên người đi xe còn thời gian chuẩn bị.
+**Chưa có con số chính thức, nhưng cách tính giá đã chốt.** Theo Thông tư 90/2026/TT-BXD, hiệu lực từ 5/2/2027, mỗi cơ sở đăng kiểm tự định giá và không được vượt mức tối đa do Bộ Xây dựng ban hành. Tới ngày 31/12/2026, chúng tôi chưa thấy mức tối đa đó được công bố. Riêng lần đầu, Quyết định 13/2026/QĐ-TTg yêu cầu các tỉnh, thành lo nguồn lực để **miễn phí**. Việc kiểm định bắt buộc bắt đầu ở Hà Nội và TP.HCM từ **01/07/2027**, nên người đi xe còn thời gian chuẩn bị.
 
 - **Lần đầu có thể được miễn phí.** Điều 5 khoản 8 Quyết định 13/2026/QĐ-TTg giao UBND tỉnh, thành phố "có giải pháp huy động, bố trí nguồn lực để miễn phí kiểm định khí thải lần đầu". Miễn bằng cách nào, cho xe nào, trong bao lâu là việc từng địa phương sẽ công bố. Ở TP.HCM, theo Tuổi Trẻ ngày 26/12/2026, Sở Xây dựng mới đề nghị Sở Tài chính tham mưu để thành phố trình HĐND bố trí ngân sách cho lần kiểm đầu, tức **chưa được duyệt**.
-- **Giá các lần sau có trần.** Theo dự thảo thông tư về cơ chế quản lý giá mà Bộ Xây dựng lấy ý kiến hồi tháng 9/2026 (VOV, VietnamPlus đưa tin ngày 03/09/2026), cơ sở đăng kiểm được tự định giá cụ thể nhưng không cao hơn giá tối đa do nhà nước quy định, và phải niêm yết giá. Thuế giá trị gia tăng và các dịch vụ khách tự yêu cầu thêm nằm ngoài mức giá đó.
+- **Giá các lần sau mỗi nơi có thể một khác.** Giá đã gồm thuế giá trị gia tăng, chưa gồm lệ phí cấp giấy chứng nhận nếu có (LuatVietnam 25/12/2026, Hà Nội Mới 29/12/2026). Nên hỏi giá vài nơi trước khi mang xe tới.
+- **Có lúc phải trả thêm, có lúc không mất tiền.** Đo ngoài giờ, ngày nghỉ hoặc ngoài cơ sở đăng kiểm thì trả thêm nhân công, đi lại. Lần đo dở dang do lỗi của cơ sở hoặc máy hỏng thì khách không phải trả.
 - **Giấy chứng nhận là bản điện tử**, cấp trên hệ thống trực tuyến theo Thông tư 30/2026/TT-BXD, nên bạn không phải giữ giấy hay tem dán xe.
-- **Chưa rõ: con số cụ thể.** Đến ngày tra {{sl.kdkt-gia-han.ngay}}, chúng tôi chưa thấy văn bản nào công bố giá tối đa kiểm định khí thải xe máy. Mức giá tối đa Bộ Xây dựng ban hành ngày 26/10/2026 chỉ áp dụng cho xe cơ giới và xe máy chuyên dùng, không phải xe mô tô, xe gắn máy thông thường. Tin mới nhất (Tuổi Trẻ, 26/12/2026) cho thấy giá trần vẫn đang ở bước chuẩn bị: Sở Xây dựng TP.HCM đề nghị Cục Đăng kiểm phối hợp xây dựng khung giá tối đa để trình Bộ Xây dựng ban hành.
+- **Mức "trên dưới {{sl.kdkt-gia-uoc}}" chỉ là ước tính.** Con số này do nhân viên một đại lý xe máy nói với Tuổi Trẻ (29/12/2026), không phải giá nhà nước. Mức tối đa ban hành ngày 26/10/2026 là của xe cơ giới và xe máy chuyên dùng, đừng lấy áp cho xe máy.
 
 Trong lúc chờ, khoản đáng tính hơn là tiền bảo dưỡng để xe đạt chuẩn ngay lần đầu (mục cuối bài).
 

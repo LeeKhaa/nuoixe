@@ -20,6 +20,14 @@ Công cụ rà: `npm run build && node scripts/kiem-seo.js` (thêm `--chi-tiet` 
 
 ## Nhật ký
 
+### 2026-12-31 — NHANH (SEO Executive, thứ Năm)
+- **Build/test**: `main` 3996725, `npm test` 360 test, 0 lỗi (1 bỏ qua), 1.330 file HTML, sitemap 1.060 URL, 7 redirect, sâu nhất 3 click.
+- **Rà toàn site**: P0 0 · P1 0 · P2 81 (ảnh xoay 360° ô tô > 200 KB, như hôm qua).
+- **GSC** (Windsor): 23–29/12 lần lượt 0, 2, 3, 0, 2, 0, 3 hiển thị, chưa hồi. Gmail không có thư Search Console mới sau 17/12.
+- **Lập chỉ mục** (`inspect_url`, 4 URL): trang chủ và bài kiểm định khí thải "Submitted and indexed", canonical đúng (trang chủ đọc 30/12, bài khí thải đọc lần cuối 11/12). /o-to Google chưa biết; bài xe máy vào cao tốc "Discovered, currently not indexed". Sitemap được tải 30/12, 0 lỗi.
+- **Đã sửa**: 3 bài mới còn 0 link vào từ thân bài khác → thêm 3 link.
+- **Chờ duyệt**: /kiem-dinh-khi-thai ghi sai "Chu kỳ kiểm định và giá dịch vụ: văn bản chưa quy định", trong khi chu kỳ đã có ở Thông tư 30/2026/TT-BXD và cơ chế giá ở Thông tư 90/2026/TT-BXD. Chữ người dùng nhìn thấy trên trang công cụ nên mở PR riêng.
+
 ### 2026-12-30 — NHANH (SEO Executive, thứ Tư)
 - **Build/test**: `main` 68c7862, `npm test` 358 test, 0 lỗi (1 bỏ qua), 1.327 file HTML, sitemap 1.057 URL, 7 redirect, sâu nhất 3 click.
 - **Rà toàn site**: P0 0 · P1 0 · P2 81 (ảnh xoay 360° ô tô > 200 KB, như hôm qua).

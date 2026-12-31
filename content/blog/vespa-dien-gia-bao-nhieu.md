@@ -35,6 +35,7 @@ Những gì đã biết đến lúc này:
 
 - **Đợt đầu** dự kiến khoảng **{{sl.vespa-dien-dot-dau}}** trên toàn quốc, về đại lý trong tháng 12/2026 (Tuổi Trẻ).
 - **Sự kiện chính thức**: theo kế hoạch, tháng 1/2027 Piaggio tổ chức sự kiện giới thiệu sản phẩm năm mới. Giá, thông số bản Việt Nam nhiều khả năng chỉ được chốt ở đây.
+- **Mức ăn điện**: hồ sơ dán nhãn năng lượng gửi Cục Đăng kiểm cho thấy Sprint và Primavera bản điện đi 100 km hết chưa tới {{sl.vespa-dien-100km}} tiền điện. Tuổi Trẻ ngày 31/12/2026 tính với giá điện giả định, nên hóa đơn nhà bạn có thể khác.
 - **Chưa xác nhận**: dung lượng pin, quãng đường mỗi lần sạc, pin có tháo được hay không và tốc độ tối đa của bản bán ở Việt Nam.
 
 Vì vậy, mọi con số giá trong bài này nên đọc là **giá dự kiến**. Nếu đại lý nhận cọc trước sự kiện tháng 1/2027, hãy hỏi rõ cọc có hoàn lại được không khi giá chính thức khác giá báo.
@@ -104,6 +105,7 @@ Không có câu trả lời chung, nhưng có thể chia theo cách bạn đi xe
 
 - **Nên chờ** nếu bạn chủ yếu đi trong thành phố, quãng đường mỗi ngày ngắn, có chỗ sạc ở nhà hoặc ở chung cư và thích ý tưởng mang pin lên nhà sạc. Chờ thêm đến sự kiện tháng 1/2027 giúp bạn có giá chính thức và thông số bản Việt Nam, tránh trả chênh cho lô {{sl.vespa-dien-dot-dau}} đầu tiên.
 - **Nên mua bản xăng** nếu bạn hay đi đường dài, về quê dịp Tết hoặc không có chỗ sạc ổn định. Quãng đường mỗi lần sạc của bản châu Âu chỉ {{sl.vespa-dien-tam}} ở chế độ tiết kiệm, chưa đủ cho một chuyến đi xa không dừng sạc.
+- **Thích dáng Ý chạy xăng nhưng chưa ưng giá Vespa**: xem thêm [Lambretta J125 giá bao nhiêu](/blog/lambretta-j125-gia-bao-nhieu), nhớ đọc phần nơi bảo dưỡng.
 - **Đang cân nhắc giữa xe điện và xe xăng nói chung**: tiền điện rẻ hơn tiền xăng, nhưng chênh giá mua và chi phí thay pin mới là khoản lớn. Hãy nhập quãng đường của bạn vào công cụ [xe điện hay xe xăng](/xe-dien-hay-xe-xang) để xem sau bao lâu thì phần tiết kiệm bù được chênh giá.
 
 ![Dãy xe máy điện bày bán, so trước khi chờ Vespa](anh-4)
