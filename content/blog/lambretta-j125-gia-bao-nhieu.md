@@ -1,8 +1,8 @@
 ---
 title: "Lambretta J125 giá bao nhiêu? Ở Hà Nội khoan vội cọc"
 description: "Lambretta J125 giá bao nhiêu, ra biển số tốn thêm những gì, đặt cạnh Vespa và SH125i thì hơn kém ở đâu? Xem trước mấy câu cần hỏi rồi hãy đặt cọc."
-date: 2026-12-31T08:40
-draft: true
+date: 2026-12-31T08:27
+reviewed: 2026-12-31
 keyword: "Lambretta J125 giá bao nhiêu"
 category: chon-xe
 tool: /gia-lan-banh
