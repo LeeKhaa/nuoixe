@@ -8,14 +8,14 @@ category: luat-xe
 tool: /muc-phat-xe-may
 cars: []
 anh:
-  - tim: "motorbikes parked sidewalk vietnam"
-    alt: "Xe máy đỗ sát vỉa hè trên phố"
-  - tim: "vietnam street vendor motorbike customer stop"
-    alt: "Người đi xe máy tấp lề mua hàng rong"
-  - tim: "no parking sign vietnam street"
-    alt: "Biển cấm đỗ xe trên phố Việt Nam"
-  - tim: "ho chi minh city bridge motorbikes night"
-    alt: "Xe máy chạy trên cầu ở TP.HCM"
+  - pexels: "14426323"
+    alt: "Người ngồi trên xe máy bên lề, trước biển cấm đỗ xe"
+  - pexels: "34332795"
+    alt: "Người đi xe máy tấp lề mua xôi ở xe hàng rong"
+  - pexels: "13673726"
+    alt: "Biển cấm đỗ một gạch chéo trên đường Nguyễn Huệ"
+  - pexels: "30206883"
+    alt: "Cầu Ba Son ở TP.HCM sáng đèn ban đêm"
 summary: "Tấp vào lề mua ly cà phê, nghe cuộc điện thoại, chờ đón con: ai cũng nghĩ mình chỉ dừng một lát. Nhưng dừng xe và đỗ xe khác nhau thế nào thì luật không đo bằng đồng hồ. Xem bảng tình huống bên dưới để biết lúc nào bạn đang dừng, lúc nào đã thành đỗ, và chỗ nào cả hai đều bị cấm."
 faq:
   - q: "Dừng xe tối đa bao nhiêu phút thì thành đỗ xe?"
@@ -55,7 +55,7 @@ Bảng dưới là cách bài đối chiếu từng tình huống với Điều 
 | Tấp lề nghe hết một cuộc gọi dài | Dễ bị coi là đỗ | Không thuộc các việc của dừng xe, kéo dài tùy ý |
 | Xe chết máy, dắt vào lề xem lại | Dừng | Kiểm tra kỹ thuật, được rời vị trí lái |
 
-![Người đi xe máy tấp lề mua hàng rong](anh-2)
+![Người đi xe máy tấp lề mua xôi ở xe hàng rong](anh-2)
 
 Riêng chuyện mua đồ ven đường, luật sư Phạm Thanh Hữu (Đoàn Luật sư TP HCM) trả lời trên VnExpress ngày 15/11/2026 rằng vẫn được coi là dừng xe. Dừng sát lề phải, có báo hiệu, không ở chỗ cấm và không cản trở ai thì không bị phạt. Còn đứng giữa đường, hoặc nhiều xe cùng dừng làm nghẽn lối, thì **lý do "chỉ một lát" không giúp bạn thoát phạt**.
 
@@ -80,7 +80,7 @@ Hai biển này cùng hình tròn, viền đỏ, nền xanh. Khác nhau ở số
 - **Hai gạch chéo thành chữ X (P.130): cấm cả dừng và đỗ.** Thả người xuống rồi đi ngay cũng là vi phạm.
 - **Một gạch đỏ kèm một vạch trắng (P.131b): cấm đỗ ngày lẻ.** Hai vạch trắng (P.131c) là cấm đỗ ngày chẵn.
 
-![Biển cấm đỗ xe trên phố Việt Nam](anh-3)
+![Biển cấm đỗ một gạch chéo trên đường Nguyễn Huệ](anh-3)
 
 Theo quy chuẩn báo hiệu QCVN 41:2024, biển chỉ có hiệu lực ở phía đường đặt biển, tính từ chỗ cắm tới nơi đường giao nhau hoặc tới biển hết cấm (LuatVietnam, 13/12/2026). Vì vậy bên này đường cấm mà bên kia có thể không. Nhớ nhìn thêm biển phụ bên dưới, vì có nơi chỉ cấm theo giờ hoặc theo một hướng.
 
@@ -103,7 +103,7 @@ Trên phố, xe phải sát lề hoặc vỉa hè bên phải theo chiều đi. 
 
 **Cầu là chỗ nhiều người dính, dù chỉ dừng chụp một tấm ảnh.** Từ đầu năm tới 1/12/2026, riêng cầu Ba Son ở TP.HCM đã có {{sl.dd-ba-son}} dừng, đỗ sai quy định bị lập biên bản, theo Dân trí. Trên cầu, dừng hay đỗ đều chung một mức phạt, nên giải thích "tôi chỉ dừng" không thay đổi được gì.
 
-![Xe máy chạy trên cầu ở TP.HCM](anh-4)
+![Cầu Ba Son ở TP.HCM sáng đèn ban đêm](anh-4)
 
 ## Dừng, đỗ xe máy sai chỗ phạt bao nhiêu?
 
