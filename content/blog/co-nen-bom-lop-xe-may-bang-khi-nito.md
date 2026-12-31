@@ -8,11 +8,9 @@ category: kien-thuc
 tool: /chi-phi-nuoi-xe
 cars: [air-blade-125, air-blade-160]
 anh:
-  - ai: "close-up of a mechanic's hands pressing an air hose nozzle onto the valve of a scooter front wheel, small roadside motorbike repair shop in Vietnam, wet concrete floor, morning light, no signboards, no text anywhere"
-    seed: 1
+  - tim: "vietnam mechanic tire wheel roadside"
     alt: "Thợ bơm lốp xe máy tại tiệm sửa xe ven đường"
-  - ai: "a Vietnamese motorbike mechanic seen from behind crouching beside the rear wheel of a scooter, holding a black air hose to the tire, small open repair shop in Vietnam, natural daylight, no signboards, no text anywhere"
-    seed: 2
+  - tim: "vietnam man fixing motorbike wheel street"
     alt: "Thợ ngồi bơm bánh sau xe tay ga trong tiệm"
   - pexels: "31868625"
     alt: "Hai người đi chung xe máy, chở cành đào trên phố"
@@ -73,7 +71,7 @@ Vậy nên nếu thợ chỉ cắm vòi vào bơm thêm, bạn vừa trả tiề
 
 ![Thợ ngồi bơm bánh sau xe tay ga trong tiệm](anh-2)
 
-Bạn cũng không cần đứng canh. Cứ nhìn hai việc: thợ có xả bánh xẹp hẳn không, và có lặp lại lần nữa không. Bơm xong thì nhờ đo lại trước mặt mình.
+Lúc chờ, bạn chỉ cần để ý hai việc: thợ có xả bánh xẹp hẳn không, và có lặp lại lần nữa không. Bơm xong thì nhờ đo lại trước mặt mình.
 
 ## Xe máy khác ô tô ở chỗ nào?
 
@@ -96,7 +94,7 @@ Còn vài khác biệt nữa giữa hai loại xe:
 
 - **Ô tô có thể cần hơn một chút.** Xe để lâu trong hầm, chủ ít khi đo hơi thì giữ áp lâu là điểm cộng. Xe máy thì ghé tiệm nào cũng bơm được trong một phút.
 - **Xe đi nhiều thì lốp mòn gai trước khi già.** Thanh Niên nêu ý này để bác lập luận "nitơ giúp cao su lâu lão hóa", và nó càng đúng với xe máy chạy hằng ngày. Bạn xem mốc ở bài [lốp xe máy bao lâu thay](/blog/lop-xe-may-bao-lau-thay).
-- **Nơi bơm nitơ cho xe máy ít hơn.** Đi xa mà lốp non, đừng cố tìm chỗ có nitơ. Bơm khí thường ngay.
+- **Không phải tiệm nào cũng có máy bơm nitơ**, theo VnExpress. Đi xa mà lốp non thì đừng cố tìm chỗ có nitơ, bơm khí thường ngay.
 
 ## "Nitơ không nở khi nóng" có đúng không?
 
