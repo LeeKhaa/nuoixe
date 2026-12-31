@@ -8,10 +8,10 @@ category: chon-xe
 tool: /gia-lan-banh
 cars: [sh160i, sh-mode-125]
 anh:
-  - url: "https://admin.lambrettavietnam.vn/assets/b4823cbb-98c6-4599-ac96-928296023e7d"
+  - url: "https://admin.lambrettavietnam.vn/assets/c1461873-4ce6-43bf-9d4b-3801e89b0b80"
     ghi_cong: "Lambretta Việt Nam"
     trang: "https://lambrettavietnam.vn/models/lambretta-j-series"
-    alt: "Xe tay ga Lambretta J125 bán tại Việt Nam"
+    alt: "Xe tay ga Lambretta J125 màu trắng"
   - url: "https://admin.lambrettavietnam.vn/assets/4c50b981-8e5f-4c84-9ba2-ad24a26b219d"
     ghi_cong: "Lambretta Việt Nam"
     trang: "https://lambrettavietnam.vn/models/lambretta-j-series"
@@ -19,7 +19,7 @@ anh:
   - url: "https://admin.lambrettavietnam.vn/assets/12be44b5-d3d2-4835-89d1-db23c6a4665e"
     ghi_cong: "Lambretta Việt Nam"
     trang: "https://lambrettavietnam.vn/models/lambretta-j-series"
-    alt: "Cốp chứa đồ dưới yên Lambretta J Series"
+    alt: "Cốp Lambretta J Series để vừa một mũ bảo hiểm"
   - url: "https://admin.lambrettavietnam.vn/assets/88e2db6f-77b7-4524-80d1-b46cd1b7af4c"
     ghi_cong: "Lambretta Việt Nam"
     trang: "https://lambrettavietnam.vn/models/lambretta-j-series"
@@ -114,17 +114,19 @@ Dáng người cũng nên tính. Yên J125 cao {{sl.ljs-yen}}, SH125i cao {{sl.l
 
 Khi so với Vespa, hỏi rõ giá đã gồm thuế chưa. Dân trí ngày 28/12/2026 cho biết bản kỷ niệm của Vespa Sprint được công bố giá chưa có VAT. Đặt giá chưa thuế cạnh giá đã thuế thì so kiểu gì cũng sai.
 
-### Bản máy lớn có đáng thêm tiền không?
+## Bản máy lớn có đáng thêm tiền không?
 
 Bản này giá {{sl.ljs-j200-gia}}, trong khi [SH160i](/xe/sh160i) là {{sh160i.gia}} đến {{sh160i.gia-cao}}, còn Vespa Sprint S 150 niêm yết {{sl.ljs-sprint150-gia}}. Xe có {{sl.ljs-j200-ml}}, hơn hẳn mức {{sl.ljs-sprint150-ml}} của Sprint S 150. Nếu bạn hay chở hai người hoặc đi xa thì phần chênh có lý do. Còn nếu chỉ đi làm trong phố, J125 đã có cùng phanh, cùng kích thước và cùng bình xăng.
+
+Trả thêm tiền cũng không được cốp rộng hơn. Doanh nghiệp Hội nhập tháng 12/2026 mô tả ngăn dưới yên của J Series đủ chỗ cho một mũ bảo hiểm 3/4 và vài món nhỏ. Đi hai người thì một mũ phải treo ngoài.
+
+![Cốp Lambretta J Series để vừa một mũ bảo hiểm](anh-3)
 
 ## Mua rồi thì bảo dưỡng ở đâu?
 
 **Tới ngày {{sl.ljs-j125-gia.ngay}}, trang của Lambretta Việt Nam liệt kê 8 showroom: 7 ở TP.HCM và 1 ở Đà Nẵng. Không có showroom nào ở Hà Nội.** Đây là điều các bài giới thiệu xe ít nhắc, mà lại quyết định bạn dùng xe có yên tâm hay không.
 
 Khi thương hiệu trở lại tháng 10/2025, VietnamPlus dẫn kế hoạch mở thêm {{sl.ljs-mo-them}} trên cả nước trong năm 2026 và sớm ra Hà Nội. Danh sách trên trang hãng hiện mới có 8 nơi. Kế hoạch có thể vẫn đang chạy, nhưng tiền cọc thì nên dựa vào điểm **đã mở**.
-
-![Cốp chứa đồ dưới yên Lambretta J Series](anh-3)
 
 Thêm một dữ kiện để cân nhắc: VOH cho biết Lambretta từng phân phối chính hãng ở Việt Nam năm 2011 rồi nhanh chóng rút lui. Chuyện cũ không có nghĩa lần này sẽ lặp lại, nhưng với xe ít người đi, câu hỏi về phụ tùng phải đặt ra **trước** khi mua.
 
