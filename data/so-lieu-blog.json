@@ -7622,6 +7622,266 @@
           "quote": "Chiều cao của hàng hóa chở trên xe không được vượt quá 1,5 mét tính từ mặt đường"
         }
       ]
+    },
+    {
+      "key": "ljs-j125-gia",
+      "value": 83.8,
+      "unit": "triệu đồng",
+      "note": "Giá khởi điểm Lambretta J125 tại Việt Nam, Tuổi Trẻ 30/12/2026",
+      "checked": "2026-12-31",
+      "sources": [
+        {
+          "url": "https://tuoitre.vn/lambretta-ra-mat-xe-tay-ga-gia-thap-nhat-tai-viet-nam-100261229181932459.htm",
+          "quote": "có giá khởi điểm lần lượt 83,8 triệu và 112,5 triệu đồng"
+        }
+      ]
+    },
+    {
+      "key": "ljs-j200-gia",
+      "value": 112.5,
+      "unit": "triệu đồng",
+      "note": "Giá khởi điểm Lambretta J200 tại Việt Nam, Tuổi Trẻ 30/12/2026",
+      "checked": "2026-12-31",
+      "sources": [
+        {
+          "url": "https://tuoitre.vn/lambretta-ra-mat-xe-tay-ga-gia-thap-nhat-tai-viet-nam-100261229181932459.htm",
+          "quote": "có giá khởi điểm lần lượt 83,8 triệu và 112,5 triệu đồng"
+        }
+      ]
+    },
+    {
+      "key": "ljs-x125-gia",
+      "value": 95.2,
+      "unit": "triệu đồng",
+      "note": "Giá Lambretta X125 tại Việt Nam, Tuổi Trẻ 30/12/2026",
+      "checked": "2026-12-31",
+      "sources": [
+        {
+          "url": "https://tuoitre.vn/lambretta-ra-mat-xe-tay-ga-gia-thap-nhat-tai-viet-nam-100261229181932459.htm",
+          "quote": "hãng phân phối X125 với giá 95,2 triệu đồng"
+        }
+      ]
+    },
+    {
+      "key": "ljs-j125-cc",
+      "value": 124.6,
+      "unit": "cc",
+      "note": "Dung tích động cơ Lambretta J125, Tuổi Trẻ 30/12/2026",
+      "checked": "2026-12-31",
+      "sources": [
+        {
+          "url": "https://tuoitre.vn/lambretta-ra-mat-xe-tay-ga-gia-thap-nhat-tai-viet-nam-100261229181932459.htm",
+          "quote": "Phiên bản J125 sử dụng động cơ dung tích 124,6cc"
+        }
+      ]
+    },
+    {
+      "key": "ljs-j200-cc",
+      "value": 174.5,
+      "unit": "cc",
+      "note": "Dung tích động cơ Lambretta J200, Tuổi Trẻ 30/12/2026",
+      "checked": "2026-12-31",
+      "sources": [
+        {
+          "url": "https://tuoitre.vn/lambretta-ra-mat-xe-tay-ga-gia-thap-nhat-tai-viet-nam-100261229181932459.htm",
+          "quote": "J200 có dung tích động cơ 174,5cc"
+        }
+      ]
+    },
+    {
+      "key": "ljs-j125-ml",
+      "value": 12.9,
+      "unit": "mã lực",
+      "note": "Công suất Lambretta J125, Tuổi Trẻ 30/12/2026",
+      "checked": "2026-12-31",
+      "sources": [
+        {
+          "url": "https://tuoitre.vn/lambretta-ra-mat-xe-tay-ga-gia-thap-nhat-tai-viet-nam-100261229181932459.htm",
+          "quote": "sản sinh công suất 12,9 mã lực và mô-men xoắn cực đại 11,8Nm"
+        }
+      ]
+    },
+    {
+      "key": "ljs-j200-ml",
+      "value": 16.8,
+      "unit": "mã lực",
+      "note": "Công suất Lambretta J200, Tuổi Trẻ 30/12/2026",
+      "checked": "2026-12-31",
+      "sources": [
+        {
+          "url": "https://tuoitre.vn/lambretta-ra-mat-xe-tay-ga-gia-thap-nhat-tai-viet-nam-100261229181932459.htm",
+          "quote": "cho công suất 16,8 mã lực và mô-men xoắn 15,5Nm"
+        }
+      ]
+    },
+    {
+      "key": "ljs-phanh",
+      "value": 220,
+      "unit": "mm",
+      "note": "Đường kính đĩa phanh trước và sau Lambretta J125, J200, Tuổi Trẻ 30/12/2026",
+      "checked": "2026-12-31",
+      "sources": [
+        {
+          "url": "https://tuoitre.vn/lambretta-ra-mat-xe-tay-ga-gia-thap-nhat-tai-viet-nam-100261229181932459.htm",
+          "quote": "cả hai phiên bản đều có phanh đĩa 220mm ở hai bánh, tích hợp hệ thống chống bó cứng phanh ABS hai kênh"
+        }
+      ]
+    },
+    {
+      "key": "ljs-j125-kg",
+      "value": 134,
+      "unit": "kg",
+      "note": "Khối lượng không tải Lambretta J125, VnExpress 30/12/2026",
+      "checked": "2026-12-31",
+      "sources": [
+        {
+          "url": "https://vnexpress.net/lambretta-j-series-xe-ga-canh-tranh-vespa-sprint-gia-tu-84-trieu-dong-5161474.html",
+          "quote": "Trọng lượng không tải của J125 khoảng 134 kg, J200 nhỉnh hơn khoảng 5 kg"
+        }
+      ]
+    },
+    {
+      "key": "ljs-j200-kg",
+      "value": 139,
+      "unit": "kg",
+      "note": "Khối lượng Lambretta J200, Tri thức và Cuộc sống 12/2026",
+      "checked": "2026-12-31",
+      "sources": [
+        {
+          "url": "https://kienthuc.net.vn/gallery-can-canh-xe-ga-lambretta-j200-ve-viet-nam-gia-1125-trieu-dong-post1655542.html",
+          "quote": "Với chiều cao yên 780 mm, trọng lượng 139 kg"
+        }
+      ]
+    },
+    {
+      "key": "ljs-yen",
+      "value": 780,
+      "unit": "mm",
+      "note": "Chiều cao yên Lambretta J Series, VnExpress 30/12/2026",
+      "checked": "2026-12-31",
+      "sources": [
+        {
+          "url": "https://vnexpress.net/lambretta-j-series-xe-ga-canh-tranh-vespa-sprint-gia-tu-84-trieu-dong-5161474.html",
+          "quote": "Yên J Series cao khoảng 780 mm"
+        }
+      ]
+    },
+    {
+      "key": "ljs-sh125-ml",
+      "value": 12.8,
+      "unit": "mã lực",
+      "note": "Công suất Honda SH125i, VnExpress V-Bike (trang ghi đời 2023)",
+      "checked": "2026-12-31",
+      "sources": [
+        {
+          "url": "https://vnexpress.net/oto-xe-may/v-bike/dong-xe/honda-sh-125i-160i-21",
+          "quote": "12,8/8.250"
+        }
+      ]
+    },
+    {
+      "key": "ljs-sh125-kg",
+      "value": 133,
+      "unit": "kg",
+      "note": "Khối lượng khô Honda SH125i, VnExpress V-Bike (trang ghi đời 2023)",
+      "checked": "2026-12-31",
+      "sources": [
+        {
+          "url": "https://vnexpress.net/oto-xe-may/v-bike/dong-xe/honda-sh-125i-160i-21",
+          "quote": "Trọng lượng khô (kg): 133"
+        }
+      ]
+    },
+    {
+      "key": "ljs-sh125-yen",
+      "value": 799,
+      "unit": "mm",
+      "note": "Chiều cao yên Honda SH125i, VnExpress V-Bike (trang ghi đời 2023)",
+      "checked": "2026-12-31",
+      "sources": [
+        {
+          "url": "https://vnexpress.net/oto-xe-may/v-bike/dong-xe/honda-sh-125i-160i-21",
+          "quote": "Độ cao yên (mm): 799"
+        }
+      ]
+    },
+    {
+      "key": "ljs-vespa125-ml",
+      "value": 10.6,
+      "unit": "mã lực",
+      "note": "Công suất Vespa Primavera 125 và Sprint 125, VnExpress V-Bike",
+      "checked": "2026-12-31",
+      "sources": [
+        {
+          "url": "https://vnexpress.net/oto-xe-may/v-bike/dong-xe/vespa-sprint-71",
+          "quote": "Công suất (hp/rpm): 10,6/7.700"
+        }
+      ]
+    },
+    {
+      "key": "ljs-sprint150-gia",
+      "value": 104,
+      "unit": "triệu đồng",
+      "note": "Giá niêm yết Vespa Sprint S 150, VnExpress V-Bike",
+      "checked": "2026-12-31",
+      "sources": [
+        {
+          "url": "https://vnexpress.net/oto-xe-may/v-bike/dong-xe/vespa-sprint-71",
+          "quote": "S 150 | 104 triệu | 108,946 triệu | 106,251 triệu"
+        }
+      ]
+    },
+    {
+      "key": "ljs-sprint150-ml",
+      "value": 12.3,
+      "unit": "mã lực",
+      "note": "Công suất Vespa Sprint S 150, VnExpress V-Bike",
+      "checked": "2026-12-31",
+      "sources": [
+        {
+          "url": "https://vnexpress.net/oto-xe-may/v-bike/dong-xe/vespa-sprint-71",
+          "quote": "Công suất (hp/rpm): 12,3/7.250"
+        }
+      ]
+    },
+    {
+      "key": "ljs-sh125-tc",
+      "value": 76670182,
+      "unit": "đ",
+      "note": "Giá đề xuất Honda SH125i bản Tiêu chuẩn, CafeF 09/2026 (CafeF 28/10/2026: đời 2027 giữ giá)",
+      "checked": "2026-12-31",
+      "sources": [
+        {
+          "url": "https://cafef.vn/bang-gia-xe-honda-sh125i-moi-nhat-thang-9-2026-18826090813345788.chn",
+          "quote": "Tiêu chuẩn | 76.670.182"
+        }
+      ]
+    },
+    {
+      "key": "ljs-sh125-cc",
+      "value": 84033818,
+      "unit": "đ",
+      "note": "Giá đề xuất Honda SH125i bản Cao cấp (rẻ nhất có ABS hai kênh), CafeF 09/2026",
+      "checked": "2026-12-31",
+      "sources": [
+        {
+          "url": "https://cafef.vn/bang-gia-xe-honda-sh125i-moi-nhat-thang-9-2026-18826090813345788.chn",
+          "quote": "Cao cấp | 84.033.818"
+        }
+      ]
+    },
+    {
+      "key": "ljs-mo-them",
+      "value": 18,
+      "unit": "điểm bán",
+      "note": "Số điểm bán Lambretta dự kiến mở thêm tới năm 2026, VietnamPlus 10/2025",
+      "checked": "2026-12-31",
+      "sources": [
+        {
+          "url": "https://en.vietnamplus.vn/italys-scooter-brand-lambretta-enters-vietnamese-market-post330187.vnp",
+          "quote": "By 2026, the company aims to establish 18 additional outlets nationwide."
+        }
+      ]
     }
   ]
 }
