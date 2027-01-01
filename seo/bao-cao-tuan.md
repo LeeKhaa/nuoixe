@@ -2,6 +2,15 @@
 
 Lệnh `.claude/commands/bao-cao-tuan.md` chạy mỗi thứ Hai, thêm một khối mới lên đầu danh sách dưới đây. Nguồn: Search Console qua Windsor.ai (`sc-domain:camnangxeviet.com`), trễ 2–3 ngày.
 
+## Báo cáo tháng 12/2026 (lập 01/01/2027, số đến 30/12)
+
+- **Tổng**: 29 nhấp, 3.899 hiển thị, CTR 0,74%. Google bắt đầu hiện web từ 08/12 nên chưa có tháng trước để so.
+- **Hai nửa khác hẳn nhau**: 08–20/12 có 29 nhấp, 3.866 hiển thị, tăng từ 9 lên 515 mỗi ngày. 21–30/12 có 0 nhấp, 33 hiển thị. Nguyên nhân chưa chứng minh được (`seo/ra-soat-3-ngay.md`).
+- **Theo nhóm trang** (nhấp / hiển thị / vị trí; số theo trang, cộng lại cao hơn tổng ngày): blog 15 / 1.964 / 11,0 · thi bằng lái 4 / 888 / 71,2 · /xe 2 / 621 / 11,4 · trả góp 0 / 311 / 48,6 · giá lăn bánh 4 / 149 / 24,8 · luật, sang tên, khí thải 2 / 124 / 24,8 · còn lại 2 / 247 / 7,5.
+- **Trang mạnh nhất**: cach-tinh-tien-xang-di-lam 5 / 1.155 / 7,0 (30% hiển thị) · gui-xe-may-o-ha-noi 4 / 122 / 6,7.
+- **KPI**: 488 URL có hiển thị (baseline 16), 20 URL có nhấp, 145 URL vị trí trung bình ≤ 10 (phần lớn chỉ 1–2 hiển thị). Số trang được index: chỉ có một lần đo 698 (báo cáo GSC chủ web mở ngày 14/12).
+- **Thử nghiệm**: 1 giữ (mục "20k đi được bao nhiêu km" ở bài tiền xăng), 1 đóng sớm không kết luận. Các mục còn lại chưa đo được vì hiển thị gần 0.
+
 ## 2026-12-28 (tuần T = 19–25/12, so với T−1 = 12–18/12)
 
 - **Tổng T**: 7 nhấp, 944 hiển thị, CTR 0,74%, vị trí TB 20,5 (trung bình theo hiển thị). **T−1**: 15 nhấp, 2.369 hiển thị, CTR 0,63%, vị trí 15,6. Giảm 8 nhấp, 1.425 hiển thị (−60%).

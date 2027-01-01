@@ -113,14 +113,14 @@ Nhìn vào bảng, ICON e không thắng về giá hay quãng đường. Lý do 
 
 **Nên bỏ qua** nếu bạn thường xuyên đi quốc lộ, chở hai người lên dốc, chạy giao hàng, hoặc không có thời gian để xe sạc qua đêm.
 
-## Mua ngay hay chờ sang tháng 1/2027?
+## Mua ngay hay chờ qua 10/01/2027?
 
 Có hai mốc sát nhau, kéo về hai hướng ngược nhau.
 
-- **01/01/2027, thuế:** mức VAT 8% chỉ áp dụng đến hết 31/12/2026. VnEconomy ngày 25/12/2026 đưa tin Bộ Tài chính trả lời không kéo dài, nên xe máy điện trở lại 10% (xem thêm [quy định mới từ 1/1/2027](/blog/quy-dinh-giao-thong-moi-tu-1-1-2027)). Honda đã công bố sẵn giá theo VAT 10%: bản Cao cấp {{sl.icon-10-cao-cap}}, pin {{sl.icon-10-pin}}. Cộng lại, xe kèm pin tăng hơn nửa triệu đồng.
+- **01/01/2027, thuế:** mức VAT 8% đã hết hạn ngày 31/12/2026, xe máy điện trở lại 10% (xem thêm [quy định mới từ 1/1/2027](/blog/quy-dinh-giao-thong-moi-tu-1-1-2027)). Honda đã công bố sẵn giá theo VAT 10%: bản Cao cấp {{sl.icon-10-cao-cap}}, pin {{sl.icon-10-pin}}. Cộng lại, xe kèm pin tăng hơn nửa triệu đồng.
 - **09–10/01/2027, xe mới:** Dân trí ngày 23/12/2026 đưa tin Honda sẽ giới thiệu xe máy điện mới tại Honda Thanks Day ở Hà Nội, kèm hỗ trợ thu cũ đổi mới 3 triệu đồng cho các dòng ngoài SH. Hôm sau, báo này đoán mẫu mới có thể ở tầm dưới 30 triệu đồng, nhưng Honda **chưa xác nhận** tên xe hay giá.
 
-Phần thuế tăng nhỏ hơn nhiều so với mức 2 triệu đồng mà nhiều đại lý đang giảm. **Không cần xe gấp thì chờ qua ngày 10/01 là hợp lý hơn**: bạn biết mẫu mới ra sao, và ICON e cũng có thể được giảm thêm để nhường chỗ, dù điều này chưa ai hứa. Cần xe đi ngay, hoặc cửa hàng đang giảm sâu, thì mua trong tháng 12 và yêu cầu xuất hóa đơn trước 31/12.
+Phần thuế tăng nhỏ hơn nhiều so với mức 2 triệu đồng mà nhiều đại lý đang giảm. **Không cần xe gấp thì chờ qua ngày 10/01 là hợp lý hơn**: bạn biết mẫu mới ra sao, và ICON e cũng có thể được giảm thêm để nhường chỗ, dù điều này chưa ai hứa. Cần xe đi ngay, hoặc cửa hàng đang giảm sâu, thì cứ mua và so giá với mức theo VAT 10% ở trên.
 
 Trước khi đặt cọc, hỏi cửa hàng bốn câu:
 

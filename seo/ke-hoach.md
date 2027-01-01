@@ -2,7 +2,17 @@
 
 `/seo-executive` cập nhật file này mỗi ngày (11:13 giờ VN). `/dang-bai` đọc mục **"Giao cho /dang-bai"** trước khi chọn chủ đề. Chiến lược và KPI: `seo/chien-luoc.md`.
 
-## Kế hoạch tháng 12/2026
+## Kế hoạch tháng 1/2027
+
+Mục tiêu: hiển thị trở lại và Google đọc bài mới. Không hứa số. Lý do ở `seo/chien-luoc.md`.
+
+1. **Số đúng trước**: giá xe sau VAT 10%, giá xăng, bài có mốc 1/1, 5/2 (khí thải), 28/2 (miễn trước bạ), 1/3 (đề thi mới), 31/3 (ưu đãi thuế xăng).
+2. **Làm sâu bài cũ** từ 09/01, mỗi tuần tối đa 2 bài: gửi xe Hà Nội, xe tay ga tiết kiệm xăng, Winner R và Winner X. Mỗi bài thêm một phần riêng, không độn chữ.
+3. **Bài mới**: chỉ viết khi có điều báo chưa nói. Nhịp đăng theo lựa chọn của chủ web.
+4. **Off-page**: gửi thư báo đã soạn, mỗi tuần thêm tối đa 3 mục.
+5. **Đo**: loạt title 25/12 đến hạn 15/01. Nếu hiển thị vẫn gần 0 thì dời, không kết luận.
+
+## Kế hoạch tháng 12/2026 (đã qua)
 
 Site mới (Google bắt đầu hiển thị từ 8/12), nên tháng này lo **nền**: được index, mỗi cụm có đủ bài con, link nội bộ chặt, bài cũ đạt chuẩn 1.000 chữ.
 
@@ -51,7 +61,7 @@ Site mới (Google bắt đầu hiển thị từ 8/12), nên tháng này lo **n
 | 4 | xe máy điện tụt pin nhanh khi trời lạnh | xe-dien | /xe-dien-hay-xe-xang | VnExpress 27/12, đúng mùa rét miền Bắc. |
 | 5 | xe máy đi vào đường cao tốc phạt bao nhiêu | luat-giay-to / Luật xe máy | /muc-phat-xe-may | goiY 28/12; đã có số 135 trường hợp trên Đại lộ Thăng Long (Dân trí 22/12). Kiểm trùng bài camera phạt nguội. |
 | 6 | đi xe máy đường dài về quê: chuẩn bị gì | an-toan-di-lai | /chi-phi-nuoi-xe | goiY "đi phượt bằng xe máy cần chuẩn bị"; bài Tết trước chỉ nói gửi xe theo tàu. |
-| 7 | giá xăng từ 1/1/2027 tăng bao nhiêu | xang-chi-phi | /gia-xang | CHỈ viết khi Chính phủ đã ban hành. Ưu tiên cập nhật mục sẵn có trong bài quy định 1/1/2027 trước. |
+| 7 | ~~giá xăng từ 1/1/2027 tăng bao nhiêu~~ | xang-chi-phi | /gia-xang | Đã chốt và đã cập nhật vào bài quy định 1/1/2027 (01/01). KHÔNG viết bài riêng. |
 | 8 | dừng xe và đỗ xe khác nhau thế nào | luat-giay-to | /muc-phat-xe-may, /thi-bang-lai-xe-may | VnExpress 27/12; có câu hỏi thi liên quan trong ngân hàng 250 câu. |
 | 9 | xe máy điện Honda giá rẻ sắp ra | xe-dien | /xe-dien-hay-xe-xang | Tiền Phong; chỉ viết khi có thông tin từ Honda. |
 | 10 | bơm lốp khí nitơ có đáng tiền không | sua-chua-bao-duong | /chi-phi-nuoi-xe | Thanh Niên, VietnamNet 27/12. Nói rõ xe máy và ô tô khác nhau ra sao. |
@@ -67,7 +77,7 @@ Site mới (Google bắt đầu hiển thị từ 8/12), nên tháng này lo **n
 4. `gui-xe-may-o-ha-noi-moi-thang-het-bao-nhieu` — đang lên (89 hiển thị, vt 6,3 tuần 10–16/12, 2 nhấp): KHÔNG sửa nội dung lớn lúc này; để `/ra-soat-3-ngay` theo dõi.
 5. ~~`tra-gop-xe-may-12-thang-hay-24-thang`, `tra-truoc-bao-nhieu-khi-mua-xe-tra-gop`~~ — xong 28/12 (nguồn lãi suất, bảng tất toán sớm). Không sửa lại trước 25/01.
 6. `gui-xe-may-o-ha-noi-moi-thang-het-bao-nhieu`, `xe-tay-ga-tiet-kiem-xang-nhat`, `vi-sao-winner-r-an-xang-cao-hon-winner-x`: dưới 1.000 chữ. Làm sâu từ 09/01 (hết hạn đo link), mỗi bài thêm một phần chưa trang nào có, không độn chữ.
-7. `quy-dinh-giao-thong-moi-tu-1-1-2027`: từ 1/1 đổi thì tương lai sang hiện tại, chốt thuế xăng. Bài Feliz, ICON e, SH350i, SH Mode: xem hãng có đổi giá theo VAT 10% không.
+7. ~~`quy-dinh-giao-thong-moi-tu-1-1-2027`, Feliz, ICON e, SH Mode, mua xe trước hay sau Tết~~: xong 01/01. Còn: Feliz khi VinFast công bố giá theo VAT 10%, ICON e sau 10/1, SH350i sau 9/1.
 
 ## Việc của /seo-executive (việc tăng trưởng, mỗi ngày 1 việc)
 
@@ -97,6 +107,15 @@ Site mới (Google bắt đầu hiển thị từ 8/12), nên tháng này lo **n
 - [ ] Từ 28/12 đến 2/1: khi Chính phủ chốt thuế xăng từ 1/1/2027 thì sửa mục "Giá xăng từ 1/1/2027" của `quy-dinh-giao-thong-moi-tu-1-1-2027`; sau 1/1 đổi giá ICON e sang cột VAT 10%.
 
 ## Nhật ký điều hành (mới nhất ở trên)
+
+### 2027-01-01 (thứ Sáu, ngày 1: báo cáo tháng + rà chiến lược)
+- Sức khỏe: `npm test` 360 test, 0 lỗi. /seo-ky-thuat NHANH: P0 0, P1 0.
+- **Giá xăng trên web bị trễ**: Petrolimex đổi giá lúc 0h ngày 1/1, việc tự động chỉ chạy 15:05. Cho chạy tay cap-nhat-xang.yml lúc 11:15, và cap-nhat-xe.yml để lấy giá xe sau VAT 10%.
+- /dang-bai: 31/12 đăng 3 bài (Lambretta J125, dừng và đỗ xe, bơm nitơ), 01/01 sáng đăng bài nồng độ cồn. Đọc lại bài nồng độ cồn: số có nguồn, ghi rõ là ước tính, không sửa.
+- GSC: 24–30/12 0 nhấp, 11 hiển thị; 17–23/12 11 nhấp, 1.710 hiển thị. Chưa hồi.
+- Tăng trưởng: cập nhật 5 bài có mốc 1/1/2027, link ngữ cảnh tới 3 bài còn 0 link vào, sửa thư off-page cho Báo Văn Hóa.
+- Báo cáo tháng ở `seo/bao-cao-tuan.md`; chiến lược, KPI, AI search ở `seo/chien-luoc.md`.
+- Chiều nay /dang-bai: giữ kế hoạch trong `seo-log.md`; không viết bài riêng về giá xăng 1/1.
 
 ### 2026-12-31 (thứ Năm, ngày thường)
 - Sức khỏe: `main` 3996725, `npm test` 0 lỗi, sitemap 1.060 URL. /seo-ky-thuat NHANH: P0 0 · P1 0 · P2 81 (ảnh xoay ô tô).

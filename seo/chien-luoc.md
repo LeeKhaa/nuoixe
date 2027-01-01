@@ -12,32 +12,41 @@ Lượt truy cập tự nhiên từ Google tăng **bền vững** để đủ đ
 - **Ngân hàng 600 câu thi bằng lái** có giải thích riêng từng câu.
 - Trả lời thẳng câu hỏi tiền bạc ("bao nhiêu tiền", "hết bao nhiêu") mà nhiều trang chỉ nói chung chung.
 
-## Cụm chủ đề (thứ tự ưu tiên tháng 12/2026)
+## Cụm chủ đề (thứ tự ưu tiên tháng 1/2027)
 
-| # | Cụm | Trụ cột | Hiện trạng 11/12 | Hướng |
+Số tháng 12 theo nhóm trang ở `seo/bao-cao-tuan.md`. Hiển thị gần 0 từ 21/12 nên thứ tự dưới đây dựa trên số 08–20/12.
+
+| # | Cụm | Trụ cột | Tháng 12 | Hướng tháng 1 |
 |---|---|---|---|---|
-| 1 | Luật xe máy | /luat-xe-may | 1 bài; /kiem-dinh-khi-thai đã có hiển thị vị trí 6 | lấp bài con có nguồn văn bản |
-| 2 | Thi bằng lái | /thi-bang-lai-xe-may | 0 bài; /bien-bao, /cau-N có hiển thị | bài hướng dẫn dẫn tới thi thử, biển báo, lệ phí |
-| 3 | Nuôi xe máy | /nuoi-xe-may | 3 bài; /gia-xang, bài tiền xăng có hiển thị | cập nhật bài đang có hiển thị |
-| 4 | Chọn xe máy | /chon-xe-may | 5 bài (đủ nhất) | giữ, link nội bộ chặt |
-| 5 | Mua xe trả góp | /mua-xe-tra-gop | 4 bài | bổ sung bài cũ lên chuẩn |
-
-Khi `kien-thuc` ≥ 4 bài: tách cụm "Kiến thức xe máy".
+| 1 | Nuôi xe máy | /nuoi-xe-may | Thắng rõ: bài tiền xăng 5 / 1.155 vt 7,0, bài gửi xe 4 / 122 vt 6,7 | Giữ số luôn đúng, làm sâu bài đang có hiển thị |
+| 2 | Chọn xe máy | /chon-xe-may | /xe 2 / 621 vt 11,4; gần top 10 | Giá và thông số mới sau VAT 10%; đo title 25/12 |
+| 3 | Luật xe máy | /luat-xe-may | 2 / 124, vài query vt dưới 10 | Cập nhật theo văn bản mới, không thêm bài trùng ý |
+| 4 | Thi bằng lái | /thi-bang-lai-xe-may | 4 / 888 nhưng vt 71: query đầu ngành quá xa | Chỉ giữ chuẩn cho đề mới 01/3/2027, không mở bài mới ngoài thay đổi này |
+| 5 | Mua xe trả góp | /mua-xe-tra-gop | 0 / 311 vt 49, yếu nhất | Không thêm bài; MoMo, Home Credit chiếm kết quả |
 
 ## KPI (nguồn: Search Console qua Windsor.ai)
 
 Đo mỗi thứ Hai (7 ngày) và ngày 1 (tháng). Windsor gói hiện tại chỉ đọc 30 ngày gần nhất, số trễ 2–3 ngày.
 
-| KPI | Baseline 11/12/2026 | Mục tiêu 31/12 |
+| KPI | Tháng 12/2026 | Mốc theo dõi tháng 1/2027 |
 |---|---|---|
-| Clicks (7 ngày) | 2 (dữ liệu đến 9/12) | đặt lại 1/1 theo số thật |
-| Impressions (7 ngày) | 82 (9 ngày 8/12 + 73 ngày 9/12) | đặt lại 1/1 |
-| Số trang có impressions (28 ngày) | 16 | tăng so với baseline |
-| Số query vị trí ≤ 10 (28 ngày) | ~12, hầu hết 1 hiển thị, nhiều query thương hiệu | tăng so với baseline |
-| Số trang được index | chưa đo (API không có; cần chủ web xuất "Lập chỉ mục trang") | có số đầu tiên |
-| Sitemap | 715 URL, 0 lỗi | giữ 0 lỗi |
+| Nhấp | 29 (cả 29 trước 21/12) | có nhấp trở lại; đặt số sau khi hồi |
+| Hiển thị mỗi ngày | 08–20/12 trung bình 297; 21–30/12 trung bình 3 | trở lại mức 300 mỗi ngày |
+| URL có hiển thị | 488 | đặt lại khi hiển thị hồi |
+| Bài mới được Google đọc | 0 trong 16 bài kiểm tra ngày 01/01 | tăng so với 0 |
+| Lỗi P0/P1 | 0 | 0 |
 
-Ghi chú baseline: 28 ngày có 1 click đầu tiên (/gia-lan-banh/air-blade-160, query "giá xe air blade 2026 tại hà nội"). Có 1 URL `http://` (/thi-bang-lai-xe-may/thi-thu) xuất hiện trong GSC: theo dõi, giao `/seo-ky-thuat` kiểm canonical/redirect https.
+Baseline 11/12: 2 nhấp, 82 hiển thị trong 7 ngày, 16 trang có hiển thị, sitemap 715 URL.
+
+## AI search (rà 01/01/2027)
+
+Cách đo: 9 câu hỏi chính của các cụm và 1 câu tên web, hỏi một lần qua công cụ tìm kiếm của Claude. Không phải Google AI Overviews, nên chỉ là tham khảo.
+
+- **Web mình: 0/10**, kể cả khi hỏi đúng tên "Cẩm Nang Xe Việt camnangxeviet.com".
+- **Nguồn hay được trả về**: MoMo (1 lít xăng đi bao xa, trả góp), Thư viện Pháp luật (điểm thi, trước bạ), Znews, LuatVietnam, Home Credit.
+- **Thiếu gì**: nội dung đã có câu trả lời thẳng ngay đầu mục và số có nguồn; chỗ thiếu rõ nhất là gần như chưa nơi nào khác nhắc tới web. Vì vậy off-page quan trọng hơn sửa chữ trong bài.
+- **Lợi thế có thể được trích**: bảng tiền xăng theo từng mẫu xe, đổi theo giá mới trong ngày. Báo chỉ tính vài xe tại một thời điểm.
+- Hỏi lại đúng bộ câu này ngày 01/02.
 
 ## Quyết định lớn
 
@@ -47,3 +56,4 @@ Ghi chú baseline: 28 ngày có 1 click đầu tiên (/gia-lan-banh/air-blade-16
 | 2026-12-11 | Cập nhật bài cũ dưới 1.000 chữ trước khi mở chủ đề rải rác | 12/13 bài dưới chuẩn mới; bài cũ đã có hiển thị thường lên nhanh hơn bài mới |
 | 2026-12-11 | Không viết bài cho query màu xe / trọng lượng đơn lẻ | Ý định mỏng, trang /xe/* đã trả lời; tránh nội dung mỏng hàng loạt |
 | 2026-12-11 | Lịch: `/seo-executive` 11:13 hằng ngày gọi `/seo-ky-thuat` (NHANH; SÂU thứ Hai) và `/bao-cao-tuan` (thứ Hai); bỏ lịch riêng của báo cáo tuần | Một đầu mối, không chạy trùng |
+| 2027-01-01 | Tháng 1 ưu tiên chất lượng và số đúng, không tăng lượng bài; thứ tự cụm đổi sang Nuôi xe, Chọn xe trước | Blog chi phí chiếm phần lớn nhấp; 16 bài mới kiểm tra chưa bài nào được Google đọc nên thêm bài chưa có ích. Nhịp đăng vẫn chờ chủ web chọn |

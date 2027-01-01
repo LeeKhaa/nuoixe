@@ -4106,28 +4106,28 @@
       ]
     },
     {
-      "key": "xang-2027-pa1",
-      "value": 1900,
+      "key": "xang-2027-tang",
+      "value": 1890,
       "unit": "đ/lít",
-      "note": "Mức tăng giá xăng dự kiến theo phương án 1 (dự thảo Bộ Tài chính, thu lại VAT 10% từ 1/1/2027), Thanh Niên 24/12/2026",
-      "checked": "2026-12-24",
+      "note": "Mức tăng giá xăng E10 RON 95-III từ 0h ngày 1/1/2027 khi VAT về 10%, Dân trí 31/12/2026",
+      "checked": "2027-01-01",
       "sources": [
         {
-          "url": "https://thanhnien.vn/de-xuat-thu-thue-gia-tri-gia-tang-tu-2027-xang-co-the-tang-gan-2000-dong-lit-185261223165117905.htm",
-          "quote": "giá xăng dự kiến tăng khoảng 1.900 đồng/lít"
+          "url": "https://dantri.com.vn/kinh-doanh/gia-xang-dau-tu-0h-ngay-112027-dieu-chinh-ra-sao-20261231161648005.htm",
+          "quote": "tăng 1.890 đồng/lít lên 20.790 đồng/lít"
         }
       ]
     },
     {
-      "key": "xang-2027-pa2",
-      "value": 3000,
+      "key": "xang-2027-sau",
+      "value": 20790,
       "unit": "đ/lít",
-      "note": "Mức tăng giá xăng dự kiến theo phương án 2 (dự thảo Bộ Tài chính, thêm thuế bảo vệ môi trường 1.000 đồng/lít), Thanh Niên 24/12/2026",
-      "checked": "2026-12-24",
+      "note": "Giá xăng E10 RON 95-III từ 0h ngày 1/1/2027, Dân trí 31/12/2026",
+      "checked": "2027-01-01",
       "sources": [
         {
-          "url": "https://thanhnien.vn/de-xuat-thu-thue-gia-tri-gia-tang-tu-2027-xang-co-the-tang-gan-2000-dong-lit-185261223165117905.htm",
-          "quote": "phương án này có thể khiến giá xăng tăng khoảng 3.000 đồng/lít"
+          "url": "https://dantri.com.vn/kinh-doanh/gia-xang-dau-tu-0h-ngay-112027-dieu-chinh-ra-sao-20261231161648005.htm",
+          "quote": "tăng 1.890 đồng/lít lên 20.790 đồng/lít"
         }
       ]
     },

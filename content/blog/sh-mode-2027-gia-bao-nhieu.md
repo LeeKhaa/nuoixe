@@ -37,9 +37,9 @@ faq:
 ---
 ## SH Mode 2027 giá bao nhiêu?
 
-**SH Mode 2027 có giá đề xuất từ {{sl.shmode-tc-8}} (bản Tiêu chuẩn) đến {{sl.shmode-tt-8}} (bản Thể thao), đã gồm VAT 8%. Từ 1/1/2027, VAT về lại 10% thì khoảng giá là {{sl.shmode-tc-10}} đến {{sl.shmode-tt-10}}.** Honda Việt Nam công bố sẵn cả hai cột giá ngay khi giới thiệu xe ngày 18/9/2026.
+**Từ 1/1/2027, SH Mode 2027 có giá đề xuất từ {{sl.shmode-tc-10}} (bản Tiêu chuẩn) đến {{sl.shmode-tt-10}} (bản Thể thao), đã gồm VAT 10%. Trước đó, khi VAT còn 8%, khoảng giá là {{sl.shmode-tc-8}} đến {{sl.shmode-tt-8}}.** Honda Việt Nam công bố sẵn cả hai cột giá ngay khi giới thiệu xe ngày 18/9/2026.
 
-| Phiên bản | Phanh | Giá tới 31/12/2026 (VAT 8%) | Giá theo VAT 10% |
+| Phiên bản | Phanh | Giá tới 31/12/2026 (VAT 8%) | Giá từ 1/1/2027 (VAT 10%) |
 |---|---|---|---|
 | Tiêu chuẩn | CBS | {{sl.shmode-tc-8}} | {{sl.shmode-tc-10}} |
 | Cao cấp | ABS bánh trước | {{sl.shmode-cc-8}} | {{sl.shmode-cc-10}} |
@@ -48,7 +48,7 @@ faq:
 
 Nguồn: Honda Việt Nam, tra ngày {{sl.shmode-tc-8.ngay}}. Đây là giá xe, chưa có trước bạ, biển số và bảo hiểm.
 
-Phần thuế làm mỗi bản đắt thêm **hơn 1 triệu đồng**. Bộ Tài chính đã trả lời không kéo dài mức 8%, chi tiết có ở bài [quy định mới từ 1/1/2027](/blog/quy-dinh-giao-thong-moi-tu-1-1-2027).
+Phần thuế làm mỗi bản đắt thêm **hơn 1 triệu đồng**. Mức 8% đã hết hạn, chi tiết có ở bài [quy định mới từ 1/1/2027](/blog/quy-dinh-giao-thong-moi-tu-1-1-2027).
 
 ## Ra cửa hàng thì giá khác thế nào?
 
@@ -128,10 +128,10 @@ Tiền xăng bốn xe gần như ngang nhau, nên **đừng chọn SH Mode vì n
 
 SH Mode nặng {{sh-mode-125.kg}}, yên cao {{sh-mode-125.yen}}. Người thấp nên ngồi thử, chống cả hai chân trước khi quyết định. Bài [xe máy cho nữ](/blog/xe-may-cho-nu) có thêm bảng yên cao và cân nặng để so.
 
-## Mua trước 1/1/2027 hay đợi?
+## Nên mua ngay hay đợi?
 
-- **Mua ngay** nếu cửa hàng chốt giá sát đề xuất, có sẵn đúng màu và xuất hóa đơn trước 31/12. Bạn tránh được hơn 1 triệu đồng tiền thuế.
-- **Đợi** nếu cửa hàng đang đòi chênh cao. Phần thuế nhỏ hơn mức chênh đó. Dù vậy, cận Tết nhiều người mua xe, nên không ai chắc giá đại lý sẽ hạ tiếp. Giá hai mùa Tết gần đây có trong bài [nên mua xe máy trước hay sau Tết](/blog/nen-mua-xe-may-truoc-hay-sau-tet).
+- **Mua ngay** nếu cửa hàng chốt giá sát đề xuất, có sẵn đúng màu và ghi rõ ngày giao xe.
+- **Đợi** nếu cửa hàng đang đòi chênh cao. Thuế đã về 10% rồi nên chờ thêm không làm thuế tăng nữa. Dù vậy, cận Tết nhiều người mua xe, nên không ai chắc giá đại lý sẽ hạ tiếp. Giá hai mùa Tết gần đây có trong bài [nên mua xe máy trước hay sau Tết](/blog/nen-mua-xe-may-truoc-hay-sau-tet).
 - **Đừng cọc vội** nếu nơi bán không ghi được ngày giao xe và ngày xuất hóa đơn.
 
 Mang năm câu này theo khi đi hỏi giá:
