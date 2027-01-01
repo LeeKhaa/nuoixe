@@ -18,8 +18,8 @@ anh:
     alt: "Mặt đồng hồ xe Honda SH đời 2027, tốc độ hiện số 0"
   - pexels: "12741656"
     alt: "Kỹ thuật viên kiểm tra xe tay ga trên bàn nâng"
-  - tim: "yamaha motorbike parked vietnam"
-    alt: "Người mua cúi xem kỹ chiếc xe máy cũ trước cửa hàng"
+  - pexels: "31606617"
+    alt: "Chiếc xe tay ga cũ dựng bên đường phố Việt Nam"
 summary: "Chiếc xe vẫn nổ máy, vẫn chạy êm, nên ít ai nghĩ nó đang nằm trong một đợt sửa lỗi của hãng. Xe máy bị triệu hồi thường chỉ được báo cho người đứng tên mua đầu tiên, còn người mua lại thì dễ bị bỏ sót. Lấy giấy đăng ký xe ra và thử tra theo các bước bên dưới, biết đâu xe bạn đang chờ được sửa."
 faq:
   - q: "Xe máy bị triệu hồi có mất tiền sửa không?"
@@ -124,7 +124,7 @@ Honda Việt Nam nói chưa ghi nhận sự cố nào ảnh hưởng tới an to
 
 Người mua xe cũ nên làm bước này trước cả khi mặc cả. Ví dụ rõ nhất là đợt của Yamaha. Theo VOV ngày 5/3/2025, hãng thu hồi kiểm tra {{sl.th-yamaha}} lắp trong nước từ 18/10/2021 đến 24/11/2024, gồm Exciter, Grande, Janus, PG-1 và nhiều mẫu khác, vì nghi **số động cơ bị mài đi đóng lại**. Xe dính lỗi này có thể gặp khó khi làm giấy tờ.
 
-![Người mua cúi xem kỹ chiếc xe máy cũ trước cửa hàng](anh-4)
+![Chiếc xe tay ga cũ dựng bên đường phố Việt Nam](anh-4)
 
 Báo Hà Tĩnh ngày 10/5/2025 cho biết Yamaha nhận đổi xe mới hoặc mua lại xe lỗi bằng giá niêm yết của xe mới. Hãng ước tính chỉ 1–2% số xe trong diện phải thu lại. Thời gian chương trình được công bố là từ 4/3/2025 đến hết 4/3/2026, tức **đã qua hạn**. Trang tra số khung của Yamaha vẫn mở, nhưng bài chưa tìm được thông báo nào nói quyền lợi sau hạn ra sao. Gặp xe thuộc diện này, hãy gọi tổng đài Yamaha hỏi rõ trước khi đặt cọc.
 

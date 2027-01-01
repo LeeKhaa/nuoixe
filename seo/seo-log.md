@@ -78,6 +78,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 | 2026-12-31 | dung-xe-va-do-xe-khac-nhau-the-nao | dừng xe và đỗ xe khác nhau thế nào |
 | 2026-12-31 | co-nen-bom-lop-xe-may-bang-khi-nito | có nên bơm lốp xe máy bằng khí nitơ |
 | 2027-01-01 | uong-bia-bao-lau-het-nong-do-con | uống bia bao lâu hết nồng độ cồn |
+| 2027-01-01 | xe-may-bi-trieu-hoi | xe máy bị triệu hồi |
 
 ## Title/meta đã sửa (để đo lại sau ≥ 14 ngày)
 
@@ -113,6 +114,11 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
   - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: bảng giờ theo số lon tính từ 22h, ghép tốc độ giảm cồn với ngưỡng phạt Việt Nam cho thấy phần lớn thời gian chờ nằm ở đoạn cuối, giải thích vì sao mỗi nguồn một con số; (3) số có nguồn, phần tự tính ghi rõ; (4) ba mức phạt khớp data/phat-xe-may.json và LuatVietnam; (4b) khác nhóm hai bài còn lại; (4c) nêu rõ là ước tính, ai cần đợi lâu hơn, không dùng làm giấy phép lái xe; (5) không trùng; (6) link /muc-phat-xe-may, /muc-phat-o-to, /luat-xe-may, 2 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: không chạy gói, rà theo tiêu chí trong dang-bai.md.
   - Ảnh: Pexels 31725358 (thumbnail, quán bia ven phố; bỏ 38541841 vì lộ biển số người chạy xe), 1483768 (lon bia và bánh mì ở Hà Nội), 18589661 (phố Hà Nội nắng sớm), 33837421 (khách ngồi sau xe ôm công nghệ). Đã xem từng ảnh.
   - Lỗi gặp: từ 1/1/2027 `tests/build.test.js` trượt vì chờ chữ "Honda Vision 2026", làm workflow ảnh dừng. Đã sửa ở việc riêng (PR #164), lượt viết không sửa test.
+- **Trưa (12:13)**: viết xe-may-bi-trieu-hoi (từ khóa "xe máy bị triệu hồi", phụ "kiểm tra xe máy có bị triệu hồi không", "triệu hồi SH125i SH160i", "mua xe cũ bị triệu hồi"; https://camnangxeviet.com/blog/xe-may-bi-trieu-hoi), cụm Nuôi xe. 8 ô mới `th-*`, tra 1/1/2027 (Thanh Niên 31/12/2026, Dân trí 30/10/2026, VOV 5/3/2025, trang thu hồi của Yamaha). GSC tới 30/12: 1 hiển thị, chưa hồi.
+  - Title, 3 phương án: "…: xe bạn có trong danh sách không?" (chọn: nguyên cụm tìm kiếm, tạo câu hỏi, không lộ đáp án); "…: nhiều chủ xe không hề biết" (bỏ: lộ một ý chính); "…: tra ngay kẻo lỡ" (bỏ: chung chung).
+  - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: vì sao người mua lại xe cũ dễ bị bỏ sót, đợt SH không ghi "triệu hồi" trên tiêu đề, bốn câu hỏi đại lý, thứ tự tra khi mua xe cũ; (3) số có nguồn, chỗ báo ghi lệch nhau (năm sản xuất Rebel, ngày của Satria) nói rõ; (4) Điều 32 Luật 19/2023/QH15 đối chiếu văn bản hợp nhất 180 ngày 11/12/2026, điểm chi phí thu hồi không đổi; (4b) khác nhóm hai bài còn lại; (4c) phần "dừng đi hay hẹn" ghi rõ là nhận định, quyền lợi Yamaha sau 4/3/2026 ghi rõ là chưa tìm được thông báo; (5) không trùng; (6) link /phi-sang-ten-xe, /nuoi-xe-may, 2 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: không chạy gói, rà theo tiêu chí trong dang-bai.md.
+  - Ảnh: 2 ảnh Honda Việt Nam (SH160i làm thumbnail, mặt đồng hồ SH), Pexels 12741656 (kỹ thuật viên và xe trên bàn nâng, đã dùng ở bài khác), 31606617 (xe tay ga cũ bên đường). Đã xem từng ảnh. Ảnh AI cảnh mua xe cũ bị bỏ vì vẽ chữ rác và biển số lạ.
+- **Việc cần quyết định (code)**: kiem-bai coi số tổng đài và tên xe như Rebel 300, CL500 là "số tự viết", nên bài triệu hồi không ghi được số tổng đài Honda, Yamaha. Nên cho phép số tổng đài và tên các mẫu này.
 - **Việc cần quyết định (code)**: ô `sl.*` chỉ hiện 1 chữ số lẻ nên ngưỡng 0,25 mg/lít khí thở phải viết bằng chữ. Nên cho khai số chữ số lẻ ở từng ô.
 
 ### 2026-12-31
