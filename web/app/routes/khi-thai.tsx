@@ -69,7 +69,7 @@ export default function KhiThai({ loaderData: d }: Route.ComponentProps) {
             <ul className="tk-facts">
               <li>Kiểm định lần đầu: tỉnh, thành bố trí nguồn lực để <b>miễn phí</b> (Điều 5).</li>
               <li data-r="lez" hidden={!r.lez}>Hà Nội còn có vùng phát thải thấp theo nghị quyết của HĐND Hà Nội: <a href={lez[0].url} rel="noopener" target="_blank">{lez[0].name} ↗</a> <a href={lez[1].url} rel="noopener" target="_blank">{lez[1].name} ↗</a></li>
-              <li>Chu kỳ kiểm định và giá dịch vụ: văn bản chưa quy định (Bộ Xây dựng quy định giá tối đa).</li>
+              <li>Chu kỳ: xe đến 5 năm tuổi, lần đầu 60 tháng từ ngày xuất xưởng; đến 12 năm: 24 tháng một lần; trên 12 năm: 12 tháng một lần (Thông tư 30/2026/TT-BXD). Giá do cơ sở đăng kiểm tự định, không vượt mức tối đa của Bộ Xây dựng (Thông tư 90/2026/TT-BXD, từ 05/02/2027). <a href="/blog/kiem-dinh-khi-thai-xe-may-bao-nhieu-tien">Xem giá và chu kỳ kiểm định khí thải</a></li>
             </ul>
             <details className="tk-note">
               <summary>Theo {d.rules.decision} · Nguồn</summary>
