@@ -8111,6 +8111,149 @@
           "quote": "nếu sử dụng khí nitơ, chủ xe sẽ mất 20.000 -30.000 đồng mỗi lượt"
         }
       ]
+    },
+    {
+      "key": "ndc-giam-gio",
+      "value": 15,
+      "unit": "mg",
+      "note": "Nồng độ cồn trong 100 ml máu giảm trung bình mỗi giờ (0,015 điểm phần trăm = 15 mg/100 ml), NHTSA (Mỹ) dẫn theo Dân trí 31/12/2026",
+      "checked": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://dantri.com.vn/suc-khoe/uong-ruou-bia-dem-giao-thua-khi-nao-nong-do-con-ve-0-20261231065850061.htm",
+          "quote": "nồng độ cồn trong máu (BAC) trung bình giảm khoảng 0,015 điểm phần trăm mỗi giờ"
+        }
+      ]
+    },
+    {
+      "key": "ndc-50-gio",
+      "value": 3.5,
+      "unit": "giờ",
+      "note": "Thời gian ước tính để nồng độ cồn trong máu 0,05% về 0, bảng Dân trí 31/12/2026",
+      "checked": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://dantri.com.vn/suc-khoe/uong-ruou-bia-dem-giao-thua-khi-nao-nong-do-con-ve-0-20261231065850061.htm",
+          "quote": "0,05% | 3,5 giờ"
+        }
+      ]
+    },
+    {
+      "key": "ndc-80-gio",
+      "value": 5.5,
+      "unit": "giờ",
+      "note": "Thời gian ước tính để nồng độ cồn trong máu 0,08% về 0, bảng Dân trí 31/12/2026",
+      "checked": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://dantri.com.vn/suc-khoe/uong-ruou-bia-dem-giao-thua-khi-nao-nong-do-con-ve-0-20261231065850061.htm",
+          "quote": "0,08% | 5,5 giờ"
+        }
+      ]
+    },
+    {
+      "key": "ndc-6-lon",
+      "value": 13,
+      "unit": "giờ",
+      "note": "Thời gian tối thiểu (cận trên của khoảng 12–13 giờ) sau khi uống 6 lon bia, BS Nguyễn Huy Hoàng",
+      "checked": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://hatinh.gov.vn/vi/bai-viet/uong-6-lon-bia-mat-bao-lau-nong-do-con-ve-0",
+          "quote": "Uống từ 6 lon bia vào tối hôm trước, cần tối thiểu 12-13 giờ để đảm bảo không phát hiện ra nồng độ cồn trong hơi thở."
+        }
+      ]
+    },
+    {
+      "key": "ndc-don-vi-bia",
+      "value": 200,
+      "unit": "ml",
+      "note": "Lượng bia bằng một đơn vị cồn (10 g cồn nguyên chất)",
+      "checked": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://hatinh.gov.vn/vi/bai-viet/uong-6-lon-bia-mat-bao-lau-nong-do-con-ve-0",
+          "quote": "Một đơn vị cồn tương đương với 10g cồn ethanol nguyên chất, bằng 200 ml bia"
+        }
+      ]
+    },
+    {
+      "key": "ndc-hcm",
+      "value": 9700,
+      "unit": "trường hợp",
+      "note": "Vi phạm nồng độ cồn đường bộ ở TP.HCM sau 2 tuần cao điểm từ 15/12/2026 (hơn)",
+      "checked": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://thanhnien.vn/csgt-tphcm-kiem-tra-nong-do-con-ca-ngay-lan-dem-xuyen-tet-185261231152049869.htm",
+          "quote": "lực lượng CSGT đã lập biên bản hơn 9.700 trường hợp vi phạm nồng độ cồn trên đường bộ"
+        }
+      ]
+    },
+    {
+      "key": "ndc-hcm-xm",
+      "value": 8500,
+      "unit": "trường hợp",
+      "note": "Trong đó người đi mô tô, xe máy (hơn)",
+      "checked": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://thanhnien.vn/csgt-tphcm-kiem-tra-nong-do-con-ca-ngay-lan-dem-xuyen-tet-185261231152049869.htm",
+          "quote": "Trong đó, người điều khiển mô tô, xe máy chiếm phần lớn với hơn 8.500 trường hợp."
+        }
+      ]
+    },
+    {
+      "key": "ndc-2-coc",
+      "value": 0.3,
+      "unit": "mg/lít khí thở",
+      "note": "Mức đo được (0,305, hiển thị 1 chữ số lẻ) của một người đi xe máy ở Hà Nội khai uống 2 cốc bia, tối 3/6/2026",
+      "checked": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://vtcnews.vn/nham-nhi-trau-gac-bep-cung-2-coc-bia-nguoi-dan-ong-bi-phat-7-trieu-ar1021694.html",
+          "quote": "ở mức 0,305mg/lít khí thở"
+        }
+      ]
+    },
+    {
+      "key": "ndc-mau-2",
+      "value": 80,
+      "unit": "mg",
+      "note": "Ngưỡng trên của mức 2 nồng độ cồn, mg trong 100 ml máu, Điều 7 Nghị định 168/2024/NĐ-CP",
+      "checked": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://luatvietnam.vn/giao-thong/muc-phat-nong-do-con-2025-doi-voi-nguoi-lai-o-to-xe-may-moi-nhat-863-100533-article.html",
+          "quote": "Vượt quá 50 miligam đến 80 miligam/100 mililít máu hoặc vượt quá 0,25 miligam đến 0,4 miligam/1 lít khí thở"
+        }
+      ]
+    },
+    {
+      "key": "ndc-tho-2",
+      "value": 0.4,
+      "unit": "mg",
+      "note": "Ngưỡng trên của mức 2 nồng độ cồn, mg trong 1 lít khí thở, Điều 7 Nghị định 168/2024/NĐ-CP",
+      "checked": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://luatvietnam.vn/giao-thong/muc-phat-nong-do-con-2025-doi-voi-nguoi-lai-o-to-xe-may-moi-nhat-863-100533-article.html",
+          "quote": "vượt quá 0,25 miligam đến 0,4 miligam/1 lít khí thở"
+        }
+      ]
+    },
+    {
+      "key": "ndc-tuoc-tu",
+      "value": 22,
+      "unit": "tháng",
+      "note": "Thời gian tước bằng lái xe máy khi nồng độ cồn mức 3 (thấp nhất)",
+      "checked": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://luatvietnam.vn/giao-thong/muc-phat-nong-do-con-2025-doi-voi-nguoi-lai-o-to-xe-may-moi-nhat-863-100533-article.html",
+          "quote": "tước quyền sử dụng giấy phép lái xe từ 22 - 24 tháng"
+        }
+      ]
     }
   ]
 }
