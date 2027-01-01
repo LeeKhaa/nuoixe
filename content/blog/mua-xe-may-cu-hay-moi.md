@@ -8,14 +8,16 @@ category: chon-xe
 tool: /phi-sang-ten-xe
 cars: [vision, wave-alpha-110, air-blade-125]
 anh:
-  - tim: "row of scooters motorbikes parked vietnam"
-    alt: "Dãy xe máy, chọn mua xe máy cũ hay mới"
-  - tim: "honda vision scooter vietnam"
-    alt: "Xe tay ga dựng bên đường"
+  - pexels: "29127886"
+    alt: "Dãy xe máy ở Hà Nội, mua xe máy cũ hay mới"
+  - url: "https://cdn.honda.com.vn/motorbike-strong-points/December2025/NpvIVInE4SINEoGsD5in.png"
+    ghi_cong: "Honda Việt Nam"
+    trang: "https://www.honda.com.vn/xe-may/san-pham/vision"
+    alt: "Xe Honda Vision mới"
   - pexels: "12741644"
     alt: "Thợ kiểm tra xe tay ga cũ trên bàn nâng"
   - pexels: "31353695"
-    alt: "Những chiếc xe số đời cũ dựng thành hàng"
+    alt: "Xe số Honda Dream đời cũ dựng ở bãi xe"
 summary: "Cùng một số tiền, bạn có thể dắt về chiếc xe số mới tinh hoặc chiếc tay ga đã qua tay người khác. Mua xe máy cũ hay mới mà chỉ nhìn giá dán trên xe thì rất dễ tính nhầm, vì mỗi bên đều có khoản không ai nhắc. Làm thử phép trừ bên dưới với đúng chiếc bạn đang ngắm rồi hãy gật đầu."
 faq:
   - q: "Xe máy cũ chạy bao nhiêu km thì không nên mua?"
@@ -56,8 +58,6 @@ Giá xe cũ tra ngày {{sl.xc-vision-moi-tu.ngay}}, giá xe mới theo trang hã
 
 Đây là giá tháng 4/2026, chủ yếu ở Hà Nội. Bài chưa tìm được khảo sát báo chí nào mới hơn, nên hãy gọi hỏi lại ba nơi trước khi lấy làm mốc mặc cả. Báo Nghệ An ngày 21/7/2025 từng ghi mức thấp hơn nhiều, nhưng không nói xe đời nào nên khó so.
 
-![Xe tay ga dựng bên đường](anh-2)
-
 ## Phép trừ cho Honda Vision: mới hay đời 2022?
 
 **Nhìn giá dán thì hai xe cách nhau 6 đến 7 triệu đồng. Cộng đủ giấy tờ thì xa hơn, trừ đồ phải thay thì gần lại.**
@@ -74,6 +74,8 @@ Cộng lại, theo cách tính của bài:
 
 - **Hà Nội, TP.HCM:** xe mới tốn hơn khoảng 8 đến 9 triệu đồng. Trừ tiền thay đồ cho xe cũ, còn 6 đến 7 triệu.
 - **Tỉnh khác:** lệ phí biển số rẻ nên khoảng cách còn chừng 5 đến 6 triệu.
+
+![Xe Honda Vision mới](anh-2)
 
 Chia cho khoảng 5 năm tuổi, bạn trả thêm hơn 1 triệu đồng cho mỗi năm xe trẻ hơn. Đổi lại là xe chưa ai đi và còn nguyên bảo hành. Với nhiều người, mức đó đáng trả.
 
@@ -112,7 +114,7 @@ Mẹo mặc cả: đừng chỉ nói "bớt cho em chút". Hãy chỉ vào từn
 
 Địa phương khác áp dụng muộn hơn: Hải Phòng, Huế, Đà Nẵng, Cần Thơ từ 1/7/2028, các tỉnh còn lại từ 1/7/2030, và có thể làm sớm hơn. Vì vậy một chiếc xe đời 2010 ở quê vẫn hợp lý, nhưng mua về đi làm ở phố cổ Hà Nội thì dễ hối hận. Chi tiết phạm vi có trong bài [cấm xe máy xăng Vành đai 1](/blog/cam-xe-may-xang-vanh-dai-1).
 
-![Những chiếc xe số đời cũ dựng thành hàng](anh-4)
+![Xe số Honda Dream đời cũ dựng ở bãi xe](anh-4)
 
 Xe mới cũng được lợi ở đây: kỳ kiểm khí thải đầu tiên tính sau {{sl.kdkt-lan-dau-xe-moi}} từ ngày xuất xưởng. Chiếc đời 2022 thì đủ 5 năm ngay trong năm nay.
 
