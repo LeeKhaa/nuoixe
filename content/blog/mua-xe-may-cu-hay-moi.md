@@ -8,14 +8,14 @@ category: chon-xe
 tool: /phi-sang-ten-xe
 cars: [vision, wave-alpha-110, air-blade-125]
 anh:
-  - tim: "motorbikes for sale shop vietnam"
+  - tim: "row of scooters motorbikes parked vietnam"
     alt: "Dãy xe máy, chọn mua xe máy cũ hay mới"
-  - tim: "honda scooter parked vietnam street"
+  - tim: "honda vision scooter vietnam"
     alt: "Xe tay ga dựng bên đường"
-  - tim: "motorcycle mechanic repair shop vietnam"
-    alt: "Thợ sửa xe máy trong tiệm"
-  - tim: "old honda motorbike vietnam"
-    alt: "Xe máy đời cũ trên phố"
+  - pexels: "12741644"
+    alt: "Thợ kiểm tra xe tay ga cũ trên bàn nâng"
+  - pexels: "31353695"
+    alt: "Những chiếc xe số đời cũ dựng thành hàng"
 summary: "Cùng một số tiền, bạn có thể dắt về chiếc xe số mới tinh hoặc chiếc tay ga đã qua tay người khác. Mua xe máy cũ hay mới mà chỉ nhìn giá dán trên xe thì rất dễ tính nhầm, vì mỗi bên đều có khoản không ai nhắc. Làm thử phép trừ bên dưới với đúng chiếc bạn đang ngắm rồi hãy gật đầu."
 faq:
   - q: "Xe máy cũ chạy bao nhiêu km thì không nên mua?"
@@ -94,7 +94,7 @@ Với xe số, hãy cẩn thận hơn nữa. [{{wave-alpha-110.ten}}](/xe/wave-a
 | Ắc quy GTZ6V | {{sl.acquy-gtz6v}} | Shop2banh, 21/12/2026 |
 | Thay nhớt | {{sl.ngap-nhot-tu}} đến {{sl.ngap-nhot-den}} | VietNamNet, 10/2025 |
 
-![Thợ sửa xe máy trong tiệm](anh-3)
+![Thợ kiểm tra xe tay ga cũ trên bàn nâng](anh-3)
 
 Cộng bốn dòng được khoảng 2 triệu đồng, chưa kể công thợ. Bảng chưa có má phanh, bugi, và càng chưa có phần máy. Xe có khói xanh hoặc xám là chuyện khác hẳn: CafeF ngày 1/8/2026 cho biết đó có thể là dấu hiệu hao dầu nhớt, và lúc ấy tiền sửa không còn đoán trước được.
 
@@ -112,7 +112,7 @@ Mẹo mặc cả: đừng chỉ nói "bớt cho em chút". Hãy chỉ vào từn
 
 Địa phương khác áp dụng muộn hơn: Hải Phòng, Huế, Đà Nẵng, Cần Thơ từ 1/7/2028, các tỉnh còn lại từ 1/7/2030, và có thể làm sớm hơn. Vì vậy một chiếc xe đời 2010 ở quê vẫn hợp lý, nhưng mua về đi làm ở phố cổ Hà Nội thì dễ hối hận. Chi tiết phạm vi có trong bài [cấm xe máy xăng Vành đai 1](/blog/cam-xe-may-xang-vanh-dai-1).
 
-![Xe máy đời cũ trên phố](anh-4)
+![Những chiếc xe số đời cũ dựng thành hàng](anh-4)
 
 Xe mới cũng được lợi ở đây: kỳ kiểm khí thải đầu tiên tính sau {{sl.kdkt-lan-dau-xe-moi}} từ ngày xuất xưởng. Chiếc đời 2022 thì đủ 5 năm ngay trong năm nay.
 
