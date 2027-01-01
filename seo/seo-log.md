@@ -79,6 +79,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 | 2026-12-31 | co-nen-bom-lop-xe-may-bang-khi-nito | có nên bơm lốp xe máy bằng khí nitơ |
 | 2027-01-01 | uong-bia-bao-lau-het-nong-do-con | uống bia bao lâu hết nồng độ cồn |
 | 2027-01-01 | xe-may-bi-trieu-hoi | xe máy bị triệu hồi |
+| 2027-01-01 | mua-xe-may-cu-hay-moi | mua xe máy cũ hay mới |
 
 ## Title/meta đã sửa (để đo lại sau ≥ 14 ngày)
 
@@ -118,6 +119,11 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
   - Title, 3 phương án: "…: xe bạn có trong danh sách không?" (chọn: nguyên cụm tìm kiếm, tạo câu hỏi, không lộ đáp án); "…: nhiều chủ xe không hề biết" (bỏ: lộ một ý chính); "…: tra ngay kẻo lỡ" (bỏ: chung chung).
   - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: vì sao người mua lại xe cũ dễ bị bỏ sót, đợt SH không ghi "triệu hồi" trên tiêu đề, bốn câu hỏi đại lý, thứ tự tra khi mua xe cũ; (3) số có nguồn, chỗ báo ghi lệch nhau (năm sản xuất Rebel, ngày của Satria) nói rõ; (4) Điều 32 Luật 19/2023/QH15 đối chiếu văn bản hợp nhất 180 ngày 11/12/2026, điểm chi phí thu hồi không đổi; (4b) khác nhóm hai bài còn lại; (4c) phần "dừng đi hay hẹn" ghi rõ là nhận định, quyền lợi Yamaha sau 4/3/2026 ghi rõ là chưa tìm được thông báo; (5) không trùng; (6) link /phi-sang-ten-xe, /nuoi-xe-may, 2 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: không chạy gói, rà theo tiêu chí trong dang-bai.md.
   - Ảnh: 2 ảnh Honda Việt Nam (SH160i làm thumbnail, mặt đồng hồ SH), Pexels 12741656 (kỹ thuật viên và xe trên bàn nâng, đã dùng ở bài khác), 41352630 (xe số dựng bên công viên TP.HCM, đã dùng ở bài khác; bỏ 31606617 vì lộ biển số). Đã xem từng ảnh. Ảnh AI cảnh mua xe cũ bị bỏ vì vẽ chữ rác và biển số lạ.
+- **Chiều (16:13)**: viết mua-xe-may-cu-hay-moi (từ khóa "mua xe máy cũ hay mới", phụ "xe máy cũ bao nhiêu tiền", "mua xe máy cũ cần thay gì", "xe máy cũ chạy bao nhiêu km thì không nên mua"; https://camnangxeviet.com/blog/mua-xe-may-cu-hay-moi), chủ đề 3 của kế hoạch (14/25), nhóm mua-ban-gia-xe, cụm Chọn xe. 14 ô mới `xc-*`, tra 1/1/2027 (Nông nghiệp và Môi trường 11/4/2026). GSC: hai query về xe máy cũ, mỗi query 1 hiển thị, chưa đủ để kết luận.
+  - Title, 3 phương án: "…? Làm phép trừ này trước đã" (chọn: nguyên cụm tìm kiếm ở đầu, bài có đúng phép trừ, không lộ đáp án); "…? Đừng chỉ nhìn giá dán" (bỏ: lộ một phần ý); "…? Hỏi tuổi xe rồi hãy cọc" (bỏ: gần giống bài SH350i, Lambretta).
+  - Kiểm trùng: mua-xe-may-cho-sinh-vien chọn mẫu xe mới, mua-xe-may-cu-co-nen-sang-ten-khong nói thủ tục, nen-mua-xe-may-truoc-hay-sau-tet nói thời điểm. Chưa bài nào so cũ với mới. Bài mới link sang hai bài đầu.
+  - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: phép trừ Vision mới và đời 2022 gồm cả trước bạ, biển số, sang tên, đồ phải thay, chia theo số năm tuổi; bảng năm sản xuất ghép với mức khí thải; (3) số có nguồn, phần tự tính ghi rõ; (4) khí thải khớp data/khi-thai.json (Quyết định 13/2026/QĐ-TTg) và bài Vành đai 1, mức phạt sang tên khớp bài đã có; (4b) khác nhóm hai bài còn lại; (4c) nói rõ giá xe cũ là tháng 4/2026, chủ yếu ở Hà Nội, là giá thu mua, chưa có khảo sát mới hơn; bảng "ai nên mua" ghi là nhận định; (5) không trùng; (6) link /gia-lan-banh, /phi-sang-ten-xe, /chon-xe-may, 1 trang xe, 6 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: không chạy gói, rà theo tiêu chí trong dang-bai.md.
+  - Ảnh: @@ANH@@
 - **Việc cần quyết định (code)**: kiem-bai coi số tổng đài và tên xe như Rebel 300, CL500 là "số tự viết", nên bài triệu hồi không ghi được số tổng đài Honda, Yamaha. Nên cho phép số tổng đài và tên các mẫu này.
 - **Việc cần quyết định (code)**: ô `sl.*` chỉ hiện 1 chữ số lẻ nên ngưỡng 0,25 mg/lít khí thở phải viết bằng chữ. Nên cho khai số chữ số lẻ ở từng ô.
 
