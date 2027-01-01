@@ -9,7 +9,7 @@ import DB1 from '../../data/thi-bang-lai-b1.json' with { type: 'json' };
 import MEO from '../../data/gplx-meo.json' with { type: 'json' };
 import GT from '../../data/gplx-giai-thich.json' with { type: 'json' };
 import FEE from '../../data/le-phi-thi-bang-lai.json' with { type: 'json' };
-import { ruleFor, forHang, describe } from '../models/gplx.model.js';
+import { ruleFor, forHang, describe, soLieuHang } from '../models/gplx.model.js';
 import { vnToday } from '../models/moc.model.js';
 import { meta, formatDate, clip, fitDesc, organizationLd } from './shared.js';
 import * as blog from '../models/blog.model.js';
@@ -127,16 +127,17 @@ function makeKind(K) {
 
   function rulesView() {
     const today = vnToday();
-    const { rule, pending } = ruleFor(D.rules, today, D.questions);
+    const { rule } = ruleFor(D.rules, today, D.questions);
+    const dau = ruleFor(D.rules, today, D.questions, K.hangs[0]); // hạng đầu: hạng trang thi thử mở sẵn
     const next = D.rules.find((r) => r.from && r.from > today);
     // Quy tắc sắp tới: có số liệu (known) hay mới biết ngày áp dụng; switches: thi thử tự chuyển sang quy tắc đó đúng ngày
     const dated = (r) => (r ? { ...r, fromDate: formatDate(r.from), known: r.count != null, passN: r.pass ? Object.values(r.pass)[0] : null } : null);
-    const d = describe(rule, K.hangs, K.hangs[0], groupShort, total, pending);
+    const d = describe(dau.rule, K.hangs, K.hangs[0], groupShort, total, dau.pending);
     return {
       now: { ...rule, untilDate: rule.until ? formatDate(rule.until) : '', passList: K.hangs.map((h) => ({ h, n: rule.pass[h], count: forHang(rule, h).count })) },
       // Nhiều hạng khác số câu (ô tô): bảng từng hạng
       table: K.hangs.length > 2 ? K.hangs.map((h) => { const x = forHang(rule, h); return { h, count: x.count, minutes: x.minutes, pass: x.pass[h], href: `${BASE}/thi-thu?hang=${h}` }; }) : null,
-      next: next && { ...dated(next), switches: ruleFor(D.rules, next.from, D.questions).rule.id === next.id }, pending: dated(pending),
+      next: next && { ...dated(next), switches: ruleFor(D.rules, next.from, D.questions).rule.id === next.id }, pending: dated(dau.pending),
       // Ô tô: số câu, phút khác nhau theo hạng → ghi khoảng; số liệu từ 01/03/2027 mới có của hạng B
       range: K.hangs.length > 2 ? (() => { const xs = K.hangs.map((h) => forHang(rule, h)); const span = (f) => { const v = xs.map(f); return Math.min(...v) === Math.max(...v) ? `${v[0]}` : `${Math.min(...v)}–${Math.max(...v)}`; }; return { count: span((x) => x.count), minutes: span((x) => x.minutes) }; })() : null,
       nextHang: K.hangs.length > 2 && next?.pass ? Object.keys(next.pass).join(', ') : '',
@@ -161,13 +162,14 @@ function makeKind(K) {
   // Trang ôn tập một hạng: thông tin đề của hạng, học theo chương, tiến độ, thi thử. Danh sách đủ câu ở trang bộ đề.
   function hub(h = K.hangs[0]) {
     const r = rulesView();
-    const { rule } = ruleFor(D.rules, vnToday(), D.questions, h);
+    const { rule, pending } = ruleFor(D.rules, vnToday(), D.questions, h);
     const x = forHang(rule, h);
     const path = hangPath(K, h);
     const nx = r.next && { ...r.next, switches: ruleFor(D.rules, r.next.from, D.questions, h).rule.id === r.next.id };
     // Quy định sắp áp dụng: có số liệu cho hạng này thì ghi rõ, không thì chỉ báo ngày đổi
-    const nextNote = !nx ? '' : nx.known && nx.pass?.[h] != null
-      ? `Từ ${nx.fromDate}: đề ${nx.count} câu, ${nx.minutes} phút, đúng từ ${nx.pass[h]}/${nx.count} câu, không quy định câu điểm liệt.${nx.switches ? ' Thi thử trên web tự chuyển sang đề mới từ ngày này.' : ''}`
+    const moi = soLieuHang(nx, h);
+    const nextNote = !nx ? '' : moi
+      ? `Từ ${nx.fromDate}: đề ${moi.count} câu, ${moi.minutes} phút, đúng từ ${moi.pass}/${moi.count} câu${nx.switches ? ', không quy định câu điểm liệt. Thi thử trên web tự chuyển sang đề mới từ ngày này.' : '.'}`
       : `Từ ${nx.fromDate} đề thi đổi theo quy định mới; số liệu hạng ${h} sẽ cập nhật khi đã đối chiếu văn bản.`;
     const first = h === K.hangs[0];
     return {
@@ -181,7 +183,7 @@ function makeKind(K) {
         }),
         toolOnly: !first, // hạng phụ: noindex, follow (cùng bộ câu với hạng đầu)
         k: k(), h, x: { count: x.count, minutes: x.minutes, pass: x.pass[h] }, liet: !!rule.liet,
-        scope: LOAI[h], until: r.now.untilDate, law: (D.sources[rule.id] || D.sources.tt12).name, provisional: !!rule.provisional, nextNote, pending: r.pending, car: K.key === 'o-to',
+        scope: LOAI[h], until: r.now.untilDate, law: (D.sources[rule.id] || D.sources.tt12).name, provisional: !!rule.provisional, nextNote, pending: pending && { fromDate: formatDate(pending.from), moi: soLieuHang(pending, h) }, car: K.key === 'o-to',
         chapters: CHAPTERS, total, bank: bankPath(K), src: src(), extra: moreLinks(),
         others: ALL_HANGS().filter((o) => o.h !== h), sameBank: K.hangs.length > 1 ? K.hangs.filter((o) => o !== h).join(', ') : '',
         luatHub: cum.bySlug('luat-xe-may') && { href: cum.bySlug('luat-xe-may').path, title: cum.bySlug('luat-xe-may').h1 },
@@ -424,13 +426,15 @@ export function chung() {
   const KS = NAV_ORDER.map((key) => KIND_CFG.find((K) => K.key === key));
   const noLiet = KS.filter((K) => !lietOf(K)).flatMap((K) => K.hangs);
   const coLiet = KS.filter(lietOf).flatMap((K) => K.hangs);
-  const soon = KS.map((K) => {
+  const soon = KS.flatMap((K) => {
     const nx = K.D.rules.find((r) => r.from && r.from > today);
     // Hạng nào đã đủ số liệu đề mới thì thi thử chuyển đúng ngày (ô tô: mới có hạng B)
     const hs = nx ? K.hangs.filter((h) => ruleFor(K.D.rules, nx.from, K.D.questions, h).rule.id === nx.id) : [];
-    if (!hs.length) return null;
-    return `Hạng ${hs.join(', ')}: ${nx.count} câu, ${nx.minutes} phút, đúng từ ${nx.pass[hs[0]]}/${nx.count} câu, không quy định câu điểm liệt. Thi thử tự chuyển sang đề mới từ ngày này.`;
-  }).filter(Boolean);
+    const con = nx ? K.hangs.filter((h) => !hs.includes(h) && soLieuHang(nx, h)) : []; // đã công bố số liệu, thi thử chưa đổi
+    const khac = con.map((h) => { const m = soLieuHang(nx, h); return `Hạng ${h}: ${m.count} câu, ${m.minutes} phút, đúng từ ${m.pass}/${m.count} câu.`; });
+    if (!hs.length) return khac;
+    return [`Hạng ${hs.join(', ')}: ${nx.count} câu, ${nx.minutes} phút, đúng từ ${nx.pass[hs[0]]}/${nx.count} câu, không quy định câu điểm liệt. Thi thử tự chuyển sang đề mới từ ngày này.`, ...khac];
+  });
   return {
     view: 'pages/gplx-chung',
     data: {

@@ -24,7 +24,7 @@
    "name": "Thông tư 108/2026/TT-BCA",
    "effective": "2026-07-01",
    "url": "https://luatnguyen.vn/van-ban-phap-luat/thong-tu-108-2026-tt-bca-cua-bo-cong-an-quy-dinh-ve-sat-hach-cap-giay-phep-lai-xe-cap-su-dung-giay-phep-lai-xe-quoc-te-4384.html",
-   "note": "Ký ngày 29/06/2026. Phụ lục III: từ 01/03/2027 (khoản 2 Điều 41) đề lý thuyết hạng B gồm 50 câu, 33 phút, mỗi câu 1 điểm, đạt từ 45/50; phụ lục không quy định câu điểm liệt. Thực hành trong hình hạng B gồm 11 bài liên hoàn. Đối chiếu bản PDF đầy đủ của thông tư. Web chưa đối chiếu được số liệu từ 01/03/2027 của các hạng C1, C, D1, D2, D, BE, C1E, CE, D1E, D2E, DE."
+   "note": "Ký ngày 29/06/2026. Phụ lục III: từ 01/03/2027 (khoản 2 Điều 41) đề lý thuyết hạng B gồm 50 câu, 33 phút, mỗi câu 1 điểm, đạt từ 45/50; phụ lục không quy định câu điểm liệt. Thực hành trong hình hạng B gồm 11 bài liên hoàn. Đối chiếu bản PDF đầy đủ của thông tư. Hạng C1: 60 câu, 40 phút, đạt từ 54; hạng C: 70 câu, 47 phút, đạt từ 63; hạng D1, D2, D: 80 câu, 53 phút, đạt từ 72 (theo Thư viện Pháp luật trích Phụ lục III, tra ngày 01/01/2027). Web chưa đối chiếu được số liệu từ 01/03/2027 của các hạng BE, C1E, CE, D1E, D2E, DE."
   }
  },
  "groups": [
@@ -494,6 +494,13 @@
    "minutes": 33,
    "pass": {
     "B": 45
+   },
+   "cong_bo": {
+    "C1": { "count": 60, "minutes": 40, "pass": 54 },
+    "C": { "count": 70, "minutes": 47, "pass": 63 },
+    "D1": { "count": 80, "minutes": 53, "pass": 72 },
+    "D2": { "count": 80, "minutes": 53, "pass": 72 },
+    "D": { "count": 80, "minutes": 53, "pass": 72 }
    },
    "structure": null
   }

@@ -570,7 +570,11 @@ test('thi bằng lái ô tô hạng B: 600 trang câu, 7 chương, quy tắc 30 
   const c1 = read('/thi-bang-lai-o-to/hang-c1/index.html');
   assert.match(c1, /<dt>Đề thi<\/dt><dd>35 câu<\/dd>/);
   assert.match(c1, /href="\/thi-bang-lai-o-to\/thi-thu\?hang=C1"/);
-  assert.match(c1, DE_MOI ? /Đề thi thử sẽ chuyển sang cấu trúc mới khi bộ đề mới được ban hành/ : /số liệu hạng C1 sẽ cập nhật/);
+  // Đề mới từ 01/03/2027: ghi số của đúng hạng; hạng chưa có nguồn thì không mượn số của hạng B
+  assert.match(c1, DE_MOI ? /đề thi hạng C1 gồm 60 câu, 40 phút, đạt từ 54\/60 câu/ : /Từ 01\/03\/2027: đề 60 câu, 40 phút, đúng từ 54\/60 câu/);
+  const ce = read('/thi-bang-lai-o-to/hang-ce/index.html');
+  assert.match(ce, DE_MOI ? /đề thi đổi theo quy định mới/ : /số liệu hạng CE sẽ cập nhật/);
+  for (const x of [c1, ce]) assert.doesNotMatch(x.match(/<main.*?<details class="tk-note/s)[0], /50 câu/);
   // Trang chọn hạng: nút Ôn tập vào đúng trang của hạng
   const chung = read('/thi-bang-lai/index.html');
   assert.match(chung, /href="\/thi-bang-lai-o-to\/hang-c1" aria-label="Ôn tập hạng C1"/);

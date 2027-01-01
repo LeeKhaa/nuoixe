@@ -6,7 +6,7 @@ import { addExam, mark, seen, addSeen, resetSeen } from '../../lib/gplx-store';
 import { dem } from '../../hooks/useToolPage';
 import { useOffline } from '../../hooks/useOffline';
 import { GxSrc } from './shared';
-import { ruleFor, forHang, makeExam, grade, verdict, describe } from '../../../../app/models/gplx.model.js';
+import { ruleFor, forHang, makeExam, grade, verdict, describe, soLieuHang } from '../../../../app/models/gplx.model.js';
 
 type Q = { id: number; group: string; q: string; opts: string[]; ans: number; liet?: boolean; img?: { w: number; h: number } };
 type Data = { rules: unknown[]; questions: Q[]; groups: Record<string, string>; hangs: string[]; base: string; hrefs?: Record<string, string> };
@@ -128,7 +128,9 @@ export function Thi({ d }: { d: ViewData }) {
   const done = Object.keys(answers).length;
   const g = res?.g;
   const next = d.r.next as { switches?: boolean; from: string; fromDate: string; count: number; minutes: number; passN: number };
-  const pend = d.r.pending as { fromDate: string; known?: boolean; count?: number; minutes?: number } | undefined;
+  // Quy định mới đã áp dụng mà hạng đang chọn chưa có đề mới: ghi số liệu của đúng hạng đó
+  const pend = (today ? pending : d.r.pending) as { from: string } | null;
+  const moi = soLieuHang(pend, hang) as { count: number; minutes: number; pass: number } | null;
 
   return (
     <div className="container pg gplx gx5 gx-page" data-gx-store={store}>
@@ -142,7 +144,7 @@ export function Thi({ d }: { d: ViewData }) {
             <li data-r="hang-struct">{text.struct}</li>
             <li>Giống thi thật: chưa biết đúng sai cho tới khi nộp bài. Hết giờ máy tự nộp.</li></ul>
         </div></div>
-        {pend && <div className="alert alert--warning gx-pending"><p>Từ {pend.fromDate} đề thi{pend.known && ` gồm ${pend.count} câu, ${pend.minutes} phút`}. Đề thi thử sẽ chuyển sang cấu trúc mới khi bộ đề mới được ban hành.</p></div>}
+        {pend && <div className="alert alert--warning gx-pending"><p>Từ {pend.from.split('-').reverse().join('/')} đề thi{moi ? ` hạng ${hang} gồm ${moi.count} câu, ${moi.minutes} phút, đạt từ ${moi.pass}/${moi.count} câu` : ' đổi theo quy định mới'}. Đề thi thử sẽ chuyển sang cấu trúc mới khi bộ đề mới được ban hành.</p></div>}
         {next?.switches && <div className="alert alert--info gx-pending" data-from={next.from} hidden={!!today && today >= next.from}><p>Từ {next.fromDate} đề thi đổi theo {d.src.tt108.name}: {next.count} câu, {next.minutes} phút, đạt từ {next.passN}/{next.count} câu, không quy định câu điểm liệt. Thi thử tự chuyển sang đề mới từ ngày này.</p></div>}
         <div className="gx-go">
           <div className="chips" data-group="hang" aria-label="Hạng bằng" hidden={!d.k.multi}>{hangs.map((x) => <button className="chip" type="button" data-v={x.h} key={x.h} aria-pressed={x.h === hang} onClick={() => setHang(x.h)}>Hạng {x.h}</button>)}</div>
