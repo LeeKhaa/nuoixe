@@ -1,8 +1,8 @@
 ---
 title: "Uống bia bao lâu hết nồng độ cồn? Xem trước khi dắt xe"
 description: "Uống bia bao lâu hết nồng độ cồn để không bị phạt khi đi xe máy? Ngủ một giấc, uống cà phê có giúp gì không? Xem bảng giờ theo số lon trước khi nổ máy."
-date: 2027-01-01T08:40
-draft: true
+date: 2027-01-01T08:36
+reviewed: 2027-01-01
 keyword: "uống bia bao lâu hết nồng độ cồn"
 category: luat-xe
 tool: /muc-phat-xe-may
