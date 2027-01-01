@@ -1,0 +1,74 @@
+{
+  "hash": "c1f638775e03",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "url:https://cdn.honda.com.vn/motorbikes/October2026/qguFVk6Q3TPKq28A6JBY.jpg",
+      "nguon": "url",
+      "moTa": "",
+      "credit": "Ảnh: Honda Việt Nam",
+      "artist": "Honda Việt Nam",
+      "license": "Ảnh báo chí của hãng",
+      "source": "https://www.honda.com.vn/xe-may/san-pham/sh-160i125i?version=121"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "url:https://cdn.honda.com.vn/motorbike-strong-points/October2026/DL5JufldPvqtVda1mDgH.jpg",
+      "nguon": "url",
+      "moTa": "",
+      "credit": "Ảnh: Honda Việt Nam",
+      "artist": "Honda Việt Nam",
+      "license": "Ảnh báo chí của hãng",
+      "source": "https://www.honda.com.vn/xe-may/san-pham/sh-160i125i?version=121"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:12741656",
+      "nguon": "pexels",
+      "moTa": "Mechanic performing maintenance on a scooter in an indoor repair shop setting.",
+      "credit": "Ảnh: Quang Nguyen Vinh · Pexels",
+      "artist": "Quang Nguyen Vinh",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/a-mechanic-checking-the-gray-motorcycle-12741656/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:41352630",
+      "nguon": "pexels",
+      "moTa": "A motorcycle parked on the edge of a green park in Ho Chi Minh City, providing a serene urban scene.",
+      "credit": "Ảnh: Khải Nguyễn Thanh · Pexels",
+      "artist": "Khải Nguyễn Thanh",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/motorbike-parked-in-ho-chi-minh-city-park-41352630/"
+    }
+  ]
+}
