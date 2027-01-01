@@ -1,8 +1,8 @@
 ---
 title: "Mua xe máy cũ hay mới? Làm phép trừ này trước đã"
 description: "Mua xe máy cũ hay mới khi giá xe cũ vừa hạ, xe mới vừa tăng? Chênh bao nhiêu mới đáng, khoản nào người bán ít nói? Xem bảng tính trước khi đặt cọc."
-date: 2027-01-01T16:40
-draft: true
+date: 2027-01-01T16:29
+reviewed: 2027-01-01
 keyword: "mua xe máy cũ hay mới"
 category: chon-xe
 tool: /phi-sang-ten-xe
