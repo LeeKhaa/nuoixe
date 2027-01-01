@@ -1,8 +1,8 @@
 ---
 title: "Xe máy bị triệu hồi: xe bạn có trong danh sách không?"
 description: "Xe máy bị triệu hồi mà chủ xe không hay biết là chuyện dễ gặp, nhất là xe mua lại. Tra ở đâu, cần số gì, hãng có thu tiền không? Kiểm tra xe bạn ngay."
-date: 2027-01-01T12:19
-draft: true
+date: 2027-01-01T12:32
+reviewed: 2027-01-01
 keyword: "xe máy bị triệu hồi"
 category: kien-thuc
 tool: /phi-sang-ten-xe
