@@ -50,6 +50,12 @@ test('bắt số AI tự viết, khóa lạ, link ngoài, thiếu từ khóa, tr
   // Số hiệu công văn phải có tên cơ quan; thiếu thì vẫn bị bắt
   assert.deepEqual(checkDraft(draft({ extra: ' Theo Công văn 20931/BTC-CST ký ngày 22/12/2026.' }), { keyword: 'vision hay lead', existing, nums }), []);
   has(checkDraft(draft({ extra: ' Có công văn 20931 xe.' }), { keyword: 'vision hay lead', existing, nums }), 'số tự viết');
+  // Số tổng đài chính thức của hãng viết thẳng được; số lạ và số tiền đứng cạnh vẫn bị bắt
+  const goi = (extra) => checkDraft(draft({ extra }), { keyword: 'vision hay lead', existing, nums }).filter((m) => m.includes('số tự viết'));
+  assert.deepEqual(goi(' Gọi 1800 8001 hoặc 1800 1588.'), []);
+  assert.equal(goi(' Gọi 1800 9999.').length, 1);
+  assert.equal(goi(' Gọi 1800 80012.').length, 1);
+  assert.match(goi(' Gọi 1800 8001, phí 350.000 đ.')[0], /: 350\.000\./);
   // Số hiệu biển báo cũng vậy, nhưng số tiền đứng cạnh vẫn bị bắt
   assert.deepEqual(checkDraft(draft({ extra: ' Gặp biển W.218 hoặc P.117 thì đi chậm.' }), { keyword: 'vision hay lead', existing, nums }), []);
   has(checkDraft(draft({ extra: ' Bỏ qua biển P.117 bị phạt 450.000 đồng.' }), { keyword: 'vision hay lead', existing, nums }), 'số tự viết');

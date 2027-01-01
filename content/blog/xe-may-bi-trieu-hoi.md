@@ -37,8 +37,8 @@ faq:
 
 | Hãng | Tra trên mạng | Gọi hỏi |
 |---|---|---|
-| Honda | Ô nhập số khung trong thông báo của từng đợt, mục Triệu hồi trên honda.com.vn, hoặc ứng dụng My Honda+ | Tổng đài miễn phí, số ghi trong thông báo |
-| Yamaha | Trang Chương trình thu hồi trên yamaha-motor.com.vn, nhập đủ {{sl.th-so-khung}} của số khung | Tổng đài miễn phí, số ghi ở trang tra cứu |
+| Honda | Ô nhập số khung trong thông báo của từng đợt, mục Triệu hồi trên honda.com.vn, hoặc ứng dụng My Honda+ | Tổng đài miễn phí 1800 8001 |
+| Yamaha | Trang Chương trình thu hồi trên yamaha-motor.com.vn, nhập đủ {{sl.th-so-khung}} của số khung | Tổng đài miễn phí 1800 1588 |
 | Vespa, Piaggio | Hãng nói công bố trên website và nhắn tin, gửi thư cho khách | Đại lý ủy quyền |
 | Suzuki | Chưa thấy báo nào nhắc tới ô tra cứu riêng | Đại lý ủy quyền |
 
@@ -126,7 +126,7 @@ Người mua xe cũ nên làm bước này trước cả khi mặc cả. Ví d�
 
 ![Chiếc xe số dựng bên lề công viên ở TP.HCM](anh-4)
 
-Báo Hà Tĩnh ngày 10/5/2025 cho biết Yamaha nhận đổi xe mới hoặc mua lại xe lỗi bằng giá niêm yết của xe mới. Hãng ước tính chỉ 1–2% số xe trong diện phải thu lại. Thời gian chương trình được công bố là từ 4/3/2025 đến hết 4/3/2026, tức **đã qua hạn**. Trang tra số khung của Yamaha vẫn mở, nhưng bài chưa tìm được thông báo nào nói quyền lợi sau hạn ra sao. Gặp xe thuộc diện này, hãy gọi tổng đài Yamaha hỏi rõ trước khi đặt cọc.
+Báo Hà Tĩnh ngày 10/5/2025 cho biết Yamaha nhận đổi xe mới hoặc mua lại xe lỗi bằng giá niêm yết của xe mới. Hãng ước tính chỉ 1–2% số xe trong diện phải thu lại. Thời gian chương trình được công bố là từ 4/3/2025 đến hết 4/3/2026, tức **đã qua hạn**. Trang tra số khung của Yamaha vẫn mở, nhưng bài chưa tìm được thông báo nào nói quyền lợi sau hạn ra sao. Gặp xe thuộc diện này, hãy gọi tổng đài Yamaha 1800 1588 hỏi rõ trước khi đặt cọc.
 
 Làm theo thứ tự sau khi xem một chiếc xe cũ:
 

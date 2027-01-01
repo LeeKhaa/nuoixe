@@ -57,6 +57,12 @@ const LEGAL_REF = /(nghị định|thông tư|quyết định|nghị quyết|lu�
 const DATE_REF = /\b\d{1,2}\/\d{1,2}(\/\d{4})?\b|\b\d{1,2}h(\d{2})?\b|\b\d{1,2}:\d{2}\b|\b(qcvn|tcvn|iso)\s+[\d:.-]+(\/[a-zđA-ZĐ-]+)?/gi;
 // Số hiệu biển báo theo QCVN 41 (P.117, W.218, R.303, I.434a, S.501); phân biệt hoa thường để không bỏ sót số khác
 const SIGN_REF = /\b[PWRIS]\.\d{3}[a-z]?\b/g;
+// Số tổng đài của hãng: chỉ nhận đúng số chép từ trang chính thức, số lạ vẫn bị bắt. Thêm hãng: 1 dòng, ghi trang nguồn + ngày tra
+const HOTLINES = [
+  '1800 8001', // Honda Việt Nam, honda.com.vn/xe-may/trieu-hoi, tra 1/1/2027
+  '1800 1588', // Yamaha Motor Việt Nam, yamaha-motor.com.vn/dich-vu/chuong-trinh-thu-hoi, tra 1/1/2027
+];
+const HOTLINE_REF = new RegExp(`(?<![\\d.,])(?:${HOTLINES.join('|')})(?![\\d.,]*\\d)`, 'g');
 const fold = (s) => String(s || '').normalize('NFC').toLowerCase();
 const words = (s) => slugify(String(s || '')).split('-').filter(Boolean);
 const toNum = (t) => Number(t.replace(/\.(?=\d{3}\b)/g, '').replace(',', '.'));
@@ -135,7 +141,7 @@ export function checkDraft(raw, { keyword = '', existing = [], nums = numbers(),
   const bodyKeys = keys.filter((k) => bodyRaw.includes(k));
   if (bodyKeys.length < LIMITS.placeholders) e.push(`cần ít nhất ${LIMITS.placeholders} số lấy từ ô {{khóa}} trong thân bài (đang có ${bodyKeys.length})`);
   const carNums = new Set(xe.all().flatMap((c) => (c.name.match(/\d+/g) || []).map(Number)));
-  const plain = raw.replace(LEGAL_REF, ' ').replace(DATE_REF, ' ').replace(SIGN_REF, ' ').replace(/^\s*-?\s*(commons|tim|chon|cat|tai_len|pexels|pixabay|url|ghi_cong|trang|ai|seed|nguon):.*$/gm, '').replace(/\{\{[^}]*\}\}/g, ' ').replace(/^(date|reviewed|updated):.*$/gm, '').replace(/\]\([^)]*\)/g, ']').replace(/^(tool|cars):.*$/gm, '');
+  const plain = raw.replace(LEGAL_REF, ' ').replace(DATE_REF, ' ').replace(SIGN_REF, ' ').replace(HOTLINE_REF, ' ').replace(/^\s*-?\s*(commons|tim|chon|cat|tai_len|pexels|pixabay|url|ghi_cong|trang|ai|seed|nguon):.*$/gm, '').replace(/\{\{[^}]*\}\}/g, ' ').replace(/^(date|reviewed|updated):.*$/gm, '').replace(/\]\([^)]*\)/g, ']').replace(/^(tool|cars):.*$/gm, '');
   const bad = [...new Set((plain.match(/\d[\d.,]*\d|\d/g) || []).filter((t) => {
     const v = toNum(t);
     return !(Number.isInteger(v) && v <= 12) && !ALLOWED.has(v) && !carNums.has(v) && !isYear(v);
