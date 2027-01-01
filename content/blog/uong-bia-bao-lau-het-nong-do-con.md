@@ -8,13 +8,13 @@ category: luat-xe
 tool: /muc-phat-xe-may
 cars: []
 anh:
-  - tim: "vietnamese friends drinking beer street hanoi"
-    alt: "Nhóm bạn uống bia ở quán vỉa hè tại Việt Nam"
-  - tim: "beer glasses table vietnam street food"
-    alt: "Bàn bia và đồ nhắm ở quán ăn Việt Nam"
-  - tim: "morning motorbike traffic vietnam commuters"
-    alt: "Dòng xe máy đi làm buổi sáng ở Việt Nam"
-  - tim: "grab motorbike driver passenger vietnam"
+  - pexels: "38541841"
+    alt: "Người đi xe máy ngang quán bia đêm ở phố Tạ Hiện"
+  - pexels: "1483768"
+    alt: "Hai lon bia và bánh mì trên bàn quán ở Hà Nội"
+  - pexels: "18589661"
+    alt: "Xe máy đi dưới nắng sớm trên phố Hà Nội"
+  - pexels: "33837421"
     alt: "Khách ngồi sau xe ôm công nghệ trên phố"
 summary: "Tối qua vui với bạn bè, sáng nay thấy đầu óc tỉnh táo, bạn dắt xe đi làm như mọi ngày. Chỉ có điều máy đo không quan tâm bạn thấy thế nào. Vậy uống bia bao lâu hết nồng độ cồn, và giấc ngủ vừa rồi đã đủ chưa? Đối chiếu số lon, giờ dừng uống của bạn với bảng bên dưới trước khi nổ máy."
 faq:
@@ -42,7 +42,7 @@ Dòng 4 lon và cột giờ trong bảng là phần bài tự tính theo đúng 
 | 4 lon | Khoảng 6 | Khoảng 9 giờ | 7h sáng |
 | 6 lon | 9–10 | 12 đến {{sl.ndc-6-lon}} | 10h đến 11h trưa |
 
-![Bàn bia và đồ nhắm ở quán ăn Việt Nam](anh-2)
+![Hai lon bia và bánh mì trên bàn quán ở Hà Nội](anh-2)
 
 Nhớ tính từ **ly cuối cùng**, không phải ly đầu tiên. Uống rải rác từ 19h tới 22h thì cồn vẫn được nạp thêm trong lúc gan đang làm việc.
 
@@ -81,7 +81,7 @@ Quy theo cặp ngưỡng máu và khí thở trong nghị định, rồi áp t�
 
 Theo bảng đầu bài, người uống 4 lon và dừng lúc 22h thì 7h sáng mới vừa chạm mốc sớm nhất. Nhà xa, phải đi từ 6h, là bạn đang chạy xe khi chưa đủ giờ. Người uống 6 lon thì cả buổi sáng hôm sau chưa nên cầm lái.
 
-![Dòng xe máy đi làm buổi sáng ở Việt Nam](anh-3)
+![Xe máy đi dưới nắng sớm trên phố Hà Nội](anh-3)
 
 Cũng đừng nghĩ chốt kiểm tra chỉ có buổi tối. Theo Thanh Niên ngày 31/12/2026, Phòng CSGT Công an TP.HCM kiểm tra ở nhiều khung giờ, kể cả buổi trưa, cuối tuần và ngày lễ, trong đợt cao điểm kéo dài tới 14/2/2027. Sau 2 tuần đầu, lực lượng này đã lập biên bản hơn {{sl.ndc-hcm}} vi phạm nồng độ cồn, trong đó **hơn {{sl.ndc-hcm-xm}} là người đi mô tô, xe máy**.
 
