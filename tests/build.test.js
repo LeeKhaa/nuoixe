@@ -497,7 +497,8 @@ test('giá lăn bánh riêng từng xe: 1 trang cho mỗi xe đang bán, số kh
   const m = xe.bySlug('vision');
   const v0 = m.versions[0];
   const html = read('/gia-lan-banh/vision/index.html');
-  assert.match(html, /<h1[^>]*>Giá lăn bánh Honda Vision 2026<\/h1>/);
+  // Năm trong tiêu đề theo ngày dựng web (site.year), sang năm mới tự đổi
+  assert.match(html, new RegExp(`<h1[^>]*>Giá lăn bánh Honda Vision ${site.year}<\\/h1>`));
   assert.ok(html.includes(formatVND(rollOn(v0.price, 'kv1', fees).total)));
   assert.ok(html.includes(formatVND(rollOn(v0.price, 'kv2', fees).total)));
   assert.ok(html.includes(`<b>${formatSo(rollOn(m.versions.at(-1).price, 'kv1', fees).total)}<span class="lbx-u">`));
