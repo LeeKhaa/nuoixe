@@ -4,6 +4,33 @@
 
 ## Các lần rà
 
+### 2027-01-01 (D = 29/12): chưa hồi, Google chưa đọc bài nào trong 16 bài mới đã hỏi
+
+Nguồn: Search Console qua Windsor.ai (`sc-domain:camnangxeviet.com`), đọc sáng 01/01. Vị trí TB tính trung bình theo hiển thị.
+
+| Kỳ | Nhấp | Hiển thị | CTR | Vị trí TB |
+|---|---|---|---|---|
+| 3 ngày 27–29/12 | 0 | 5 | 0% | 115 (quá ít số) |
+| 3 ngày trước 24–26/12 | 0 | 5 | 0% | 40,2 (quá ít số) |
+| 7 ngày 23–29/12 | 0 | 10 | 0% | 77,6 (quá ít số) |
+| 7 ngày trước 16–22/12 | 14 | 2.021 | 0,69% | 16,3 |
+
+- **Theo ngày**: 27/12 2 hiển thị, 28/12 0, 29/12 3; 30/12 mới thấy 1 (số theo trang, chưa có dòng tổng ngày). Mười ngày liền gần 0.
+- **Trang cũ vẫn bình thường về kỹ thuật.** `inspect_url` 01/01: trang chủ (Google đọc 30/12), cach-tinh-tien-xang-di-lam (29/12), /xe/vision (31/12, lần đầu đọc lại từ 09/12) đều "Submitted and indexed", canonical đúng. Sitemap tải 31/12, 0 lỗi. Không có thư Search Console nào sau 20/12. kiem-seo P0/P1 = 0.
+- **Bài mới: Google chưa đọc bài nào trong 16 bài đã hỏi** (đăng 21–30/12, không có bài nào từng được đọc):
+  - "Unknown" (12): tre-em-ngoi-truoc-xe-may-co-bi-phat-khong, ac-quy-xe-may-bao-lau-thay, gui-xe-may-bang-tau-hoa, day-curoa-xe-tay-ga-bao-lau-thay, cua-chui, lop-xe-may-bao-lau-thay, gia-xe-o-to-nao-re-nhat, sh-mode-2027-gia-bao-nhieu, dang-ky-xe-may-online, xe-may-nao-hao-xang-nhat, camera-phat-nguoi, nen-mua-xe-may-truoc-hay-sau-tet.
+  - "Discovered, not indexed" (4): thi-bang-lai-b-2027-co-gi-moi, sh350i-2027-gia-bao-nhieu, phi-duong-bo-o-to, bo-tem-kiem-dinh-o-to.
+  - /o-to cũng "unknown". Ba bài kiểm mẫu đều có trong sitemap và có 4–22 trang link tới, nên không phải bài bị cô lập.
+  - Chưa hỏi: 10 bài khác đăng 27–31/12 và bài 01/01. Trái lại, 9 bài chủ web bấm "Yêu cầu lập chỉ mục" ngày 25/12 đều đã vào.
+- **Nguyên nhân tụt: vẫn chưa chứng minh được.** Việc Google không tự đọc bài mới hợp với giả thuyết Google hạ mức quan tâm tới cả site, nhưng chưa phải bằng chứng. Core update tháng 1/2027 đã báo trước, chưa có ngày; Google nói trọng tâm là đánh giá nội dung và độ mới.
+- **Biến động thật, trang rơi**: so 23–29/12 với 16–22/12, cả site rơi từ 2.021 về 10 hiển thị; không có trang nào rơi riêng.
+- **Thử nghiệm đến hạn**: link tới /muc-phat-xe-may và /thi-thu (16/12), tra-gop-0-phan-tram (17/12), title 4 bài (18/12): chưa đủ số, gia hạn 14 ngày. Không hoàn tác.
+- **CTR thấp** (28 ngày, thực chất là số đến 20/12): cach-tinh-tien-xang 5/1.155, /xe/vision 1/93, /xe/vario-125 0/61, 1-lit-xang 1/53, xe-may-bao-nhieu-kg 0/53 đều đang đo đến 15/01; trang chủ 1/55 chủ yếu do query tên trang khác ("cẩm nang xe").
+- **Đã hiệu chỉnh**: không sửa trang nào.
+- **Chờ chủ web**: nhịp đăng bài (thẻ 28/12, chưa trả lời); bấm "Yêu cầu lập chỉ mục" cho các bài trên.
+- **Dữ liệu thiếu**: Lượt dùng (/admin); chưa nối GA4.
+- Lần sau (04/01): xem hiển thị từ 30/12, hỏi lại các bài trên, xem core update đã chạy chưa.
+
 ### 2026-12-28 (D = 26/12): hiển thị rơi về gần 0 từ 21/12, là tụt thật
 
 Nguồn: Search Console qua Windsor.ai (`sc-domain:camnangxeviet.com`), đọc sáng 28/12. Đọc thêm bản có số chưa chốt (`include_fresh_data`) đến 27/12: giống hệt. Vị trí TB tính trung bình theo hiển thị.
