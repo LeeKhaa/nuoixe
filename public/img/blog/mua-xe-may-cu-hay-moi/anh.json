@@ -1,0 +1,74 @@
+{
+  "hash": "b6ddbbbb65bb",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:29127886",
+      "nguon": "pexels",
+      "moTa": "A street view in Hanoi with parked motorbikes next to a vibrant, red building adorned with flags.",
+      "credit": "Ảnh: Q. Hưng Phạm · Pexels",
+      "artist": "Q. Hưng Phạm",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/motorbikes-parked-outside-red-building-in-hanoi-29127886/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "url:https://cdn.honda.com.vn/motorbike-strong-points/December2025/NpvIVInE4SINEoGsD5in.png",
+      "nguon": "url",
+      "moTa": "",
+      "credit": "Ảnh: Honda Việt Nam",
+      "artist": "Honda Việt Nam",
+      "license": "Ảnh báo chí của hãng",
+      "source": "https://www.honda.com.vn/xe-may/san-pham/vision"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:12741644",
+      "nguon": "pexels",
+      "moTa": "Mechanic working on a scooter in a well-equipped workshop, showcasing maintenance and repair services.",
+      "credit": "Ảnh: Quang Nguyen Vinh · Pexels",
+      "artist": "Quang Nguyen Vinh",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/man-in-white-crew-neck-shirt-fixing-a-motorbike-12741644/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:31353695",
+      "nguon": "pexels",
+      "moTa": "A collection of vintage motorbikes parked outdoors under lush greenery.",
+      "credit": "Ảnh: 🇻🇳🇻🇳Nguyễn Tiến Thịnh 🇻🇳🇻🇳 · Pexels",
+      "artist": "🇻🇳🇻🇳Nguyễn Tiến Thịnh 🇻🇳🇻🇳",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/vintage-motorbikes-parked-in-outdoor-setting-31353695/"
+    }
+  ]
+}

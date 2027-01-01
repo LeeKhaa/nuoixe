@@ -8358,6 +8358,188 @@
           "quote": "thời gian kiểm tra, khắc phục lỗi cho mỗi xe mất khoảng 20 phút"
         }
       ]
+    },
+    {
+      "key": "xc-vision-moi-tu",
+      "value": 25,
+      "unit": "triệu đồng",
+      "note": "Giá cửa hàng thu mua Honda Vision cũ đời 2020-2023, thấp (Nông nghiệp và Môi trường 11/4/2026)",
+      "checked": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://nongnghiepmoitruong.vn/cho-xe-cu-tram-lang-thi-truong-xe-moi-va-xe-dien-khoi-sac-d805951.html",
+          "quote": "xe Honda Vision được thu mua khoảng 25-30 triệu đồng, xe Air Blade khoảng 30-35 triệu"
+        }
+      ]
+    },
+    {
+      "key": "xc-vision-moi-den",
+      "value": 30,
+      "unit": "triệu đồng",
+      "note": "Giá cửa hàng thu mua Honda Vision cũ đời 2020-2023, cao (Nông nghiệp và Môi trường 11/4/2026)",
+      "checked": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://nongnghiepmoitruong.vn/cho-xe-cu-tram-lang-thi-truong-xe-moi-va-xe-dien-khoi-sac-d805951.html",
+          "quote": "xe Honda Vision được thu mua khoảng 25-30 triệu đồng, xe Air Blade khoảng 30-35 triệu"
+        }
+      ]
+    },
+    {
+      "key": "xc-ab-moi-tu",
+      "value": 30,
+      "unit": "triệu đồng",
+      "note": "Giá cửa hàng thu mua Honda Air Blade cũ đời 2020-2023, thấp (Nông nghiệp và Môi trường 11/4/2026)",
+      "checked": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://nongnghiepmoitruong.vn/cho-xe-cu-tram-lang-thi-truong-xe-moi-va-xe-dien-khoi-sac-d805951.html",
+          "quote": "xe Honda Vision được thu mua khoảng 25-30 triệu đồng, xe Air Blade khoảng 30-35 triệu"
+        }
+      ]
+    },
+    {
+      "key": "xc-ab-moi-den",
+      "value": 35,
+      "unit": "triệu đồng",
+      "note": "Giá cửa hàng thu mua Honda Air Blade cũ đời 2020-2023, cao (Nông nghiệp và Môi trường 11/4/2026)",
+      "checked": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://nongnghiepmoitruong.vn/cho-xe-cu-tram-lang-thi-truong-xe-moi-va-xe-dien-khoi-sac-d805951.html",
+          "quote": "xe Honda Vision được thu mua khoảng 25-30 triệu đồng, xe Air Blade khoảng 30-35 triệu"
+        }
+      ]
+    },
+    {
+      "key": "xc-vision-sau-tu",
+      "value": 20,
+      "unit": "triệu đồng",
+      "note": "Giá cửa hàng thu mua Honda Vision cũ đời 2017-2020, thấp (Nông nghiệp và Môi trường 11/4/2026)",
+      "checked": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://nongnghiepmoitruong.vn/cho-xe-cu-tram-lang-thi-truong-xe-moi-va-xe-dien-khoi-sac-d805951.html",
+          "quote": "xe Honda Vision là từ 20-25 triệu đồng, còn Air Blade là 25-30 triệu"
+        }
+      ]
+    },
+    {
+      "key": "xc-vision-sau-den",
+      "value": 25,
+      "unit": "triệu đồng",
+      "note": "Giá cửa hàng thu mua Honda Vision cũ đời 2017-2020, cao (Nông nghiệp và Môi trường 11/4/2026)",
+      "checked": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://nongnghiepmoitruong.vn/cho-xe-cu-tram-lang-thi-truong-xe-moi-va-xe-dien-khoi-sac-d805951.html",
+          "quote": "xe Honda Vision là từ 20-25 triệu đồng, còn Air Blade là 25-30 triệu"
+        }
+      ]
+    },
+    {
+      "key": "xc-ab-sau-tu",
+      "value": 25,
+      "unit": "triệu đồng",
+      "note": "Giá cửa hàng thu mua Honda Air Blade cũ đời 2017-2020, thấp (Nông nghiệp và Môi trường 11/4/2026)",
+      "checked": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://nongnghiepmoitruong.vn/cho-xe-cu-tram-lang-thi-truong-xe-moi-va-xe-dien-khoi-sac-d805951.html",
+          "quote": "xe Honda Vision là từ 20-25 triệu đồng, còn Air Blade là 25-30 triệu"
+        }
+      ]
+    },
+    {
+      "key": "xc-ab-sau-den",
+      "value": 30,
+      "unit": "triệu đồng",
+      "note": "Giá cửa hàng thu mua Honda Air Blade cũ đời 2017-2020, cao (Nông nghiệp và Môi trường 11/4/2026)",
+      "checked": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://nongnghiepmoitruong.vn/cho-xe-cu-tram-lang-thi-truong-xe-moi-va-xe-dien-khoi-sac-d805951.html",
+          "quote": "xe Honda Vision là từ 20-25 triệu đồng, còn Air Blade là 25-30 triệu"
+        }
+      ]
+    },
+    {
+      "key": "xc-xe-so-tu",
+      "value": 10,
+      "unit": "triệu đồng",
+      "note": "Giá cửa hàng thu mua xe số cũ (Wave Alpha, Sirius), thấp (Nông nghiệp và Môi trường 11/4/2026)",
+      "checked": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://nongnghiepmoitruong.vn/cho-xe-cu-tram-lang-thi-truong-xe-moi-va-xe-dien-khoi-sac-d805951.html",
+          "quote": "mức giá thu mua chỉ khoảng một nửa, ở mức 10-15 triệu đồng, tùy chất lượng, độ đồng đều và hình thức xe"
+        }
+      ]
+    },
+    {
+      "key": "xc-xe-so-den",
+      "value": 15,
+      "unit": "triệu đồng",
+      "note": "Giá cửa hàng thu mua xe số cũ (Wave Alpha, Sirius), cao (Nông nghiệp và Môi trường 11/4/2026)",
+      "checked": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://nongnghiepmoitruong.vn/cho-xe-cu-tram-lang-thi-truong-xe-moi-va-xe-dien-khoi-sac-d805951.html",
+          "quote": "mức giá thu mua chỉ khoảng một nửa, ở mức 10-15 triệu đồng, tùy chất lượng, độ đồng đều và hình thức xe"
+        }
+      ]
+    },
+    {
+      "key": "xc-vision22-tu",
+      "value": 25,
+      "unit": "triệu đồng",
+      "note": "Giá Honda Vision đời 2022 tháng 4/2026 theo chủ ki-ốt xe cũ khu Chùa Hà, Hà Nội, thấp (Nông nghiệp và Môi trường 11/4/2026)",
+      "checked": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://nongnghiepmoitruong.vn/cho-xe-cu-tram-lang-thi-truong-xe-moi-va-xe-dien-khoi-sac-d805951.html",
+          "quote": "nếu trong năm 2025 có thể thu mua và bán ra ở mức 29-30 triệu đồng, thì nay hạ xuống còn 25-26 triệu đồng"
+        }
+      ]
+    },
+    {
+      "key": "xc-vision22-den",
+      "value": 26,
+      "unit": "triệu đồng",
+      "note": "Giá Honda Vision đời 2022 tháng 4/2026 theo chủ ki-ốt xe cũ khu Chùa Hà, Hà Nội, cao (Nông nghiệp và Môi trường 11/4/2026)",
+      "checked": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://nongnghiepmoitruong.vn/cho-xe-cu-tram-lang-thi-truong-xe-moi-va-xe-dien-khoi-sac-d805951.html",
+          "quote": "nếu trong năm 2025 có thể thu mua và bán ra ở mức 29-30 triệu đồng, thì nay hạ xuống còn 25-26 triệu đồng"
+        }
+      ]
+    },
+    {
+      "key": "xc-vision22-truoc-tu",
+      "value": 29,
+      "unit": "triệu đồng",
+      "note": "Giá Honda Vision đời 2022 trong năm 2025 theo chủ ki-ốt xe cũ khu Chùa Hà, Hà Nội, thấp (Nông nghiệp và Môi trường 11/4/2026)",
+      "checked": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://nongnghiepmoitruong.vn/cho-xe-cu-tram-lang-thi-truong-xe-moi-va-xe-dien-khoi-sac-d805951.html",
+          "quote": "nếu trong năm 2025 có thể thu mua và bán ra ở mức 29-30 triệu đồng, thì nay hạ xuống còn 25-26 triệu đồng"
+        }
+      ]
+    },
+    {
+      "key": "xc-vision22-truoc-den",
+      "value": 30,
+      "unit": "triệu đồng",
+      "note": "Giá Honda Vision đời 2022 trong năm 2025 theo chủ ki-ốt xe cũ khu Chùa Hà, Hà Nội, cao (Nông nghiệp và Môi trường 11/4/2026)",
+      "checked": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://nongnghiepmoitruong.vn/cho-xe-cu-tram-lang-thi-truong-xe-moi-va-xe-dien-khoi-sac-d805951.html",
+          "quote": "nếu trong năm 2025 có thể thu mua và bán ra ở mức 29-30 triệu đồng, thì nay hạ xuống còn 25-26 triệu đồng"
+        }
+      ]
     }
   ]
 }
