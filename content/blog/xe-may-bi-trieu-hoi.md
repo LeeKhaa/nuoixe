@@ -18,9 +18,9 @@ anh:
     alt: "Mặt đồng hồ xe Honda SH đời 2027, tốc độ hiện số 0"
   - pexels: "12741656"
     alt: "Kỹ thuật viên kiểm tra xe tay ga trên bàn nâng"
-  - pexels: "31606617"
-    alt: "Chiếc xe tay ga cũ dựng bên đường phố Việt Nam"
-summary: "Chiếc xe vẫn nổ máy, vẫn chạy êm, nên ít ai nghĩ nó đang nằm trong một đợt sửa lỗi của hãng. Xe máy bị triệu hồi thường chỉ được báo cho người đứng tên mua đầu tiên, còn người mua lại thì dễ bị bỏ sót. Lấy giấy đăng ký xe ra và thử tra theo các bước bên dưới, biết đâu xe bạn đang chờ được sửa."
+  - pexels: "41352630"
+    alt: "Chiếc xe số dựng bên lề công viên ở TP.HCM"
+summary: "Chiếc xe vẫn nổ máy, vẫn chạy êm, nên ít ai nghĩ nó đang nằm trong một đợt sửa lỗi của hãng. Xe máy bị triệu hồi mà chủ không hay là chuyện dễ xảy ra, nhất là khi xe đã sang tay. Lấy giấy đăng ký xe ra và thử tra theo các bước bên dưới, biết đâu xe bạn đang chờ được sửa."
 faq:
   - q: "Xe máy bị triệu hồi có mất tiền sửa không?"
     a: "Không. Luật Bảo vệ quyền lợi người tiêu dùng 2023 buộc doanh nghiệp chịu chi phí phát sinh khi thu hồi hàng có khuyết tật. Phần hỏng do hao mòn hoặc va chạm nằm ngoài đợt triệu hồi thì vẫn tính tiền như thường."
@@ -63,8 +63,8 @@ Cột dấu hiệu do bài diễn giải từ mô tả lỗi của hãng. Xe ch�
 ### Khoanh vùng theo ngày sản xuất
 
 - **SH125i, SH160i:** sản xuất từ 25/8/2025 đến 28/4/2026, theo VOV ngày 29/6/2026. Một số cụm đồng hồ thay thế cũng bị lỗi, nên xe cũ hơn mà mới thay đồng hồ từ 6/12/2025 đến 28/4/2026 vẫn nên tra.
-- **Vespa, Liberty:** sản xuất tháng 1 và tháng 2/2026, theo An ninh Thủ đô ngày 7/6/2026.
-- **Satria F150:** sản xuất từ giữa tháng 6 đến 11/7/2025. Dân trí và Thanh Niên ghi ngày bắt đầu lệch nhau vài ngày.
+- **Vespa, Liberty:** sản xuất tháng 1 và tháng 2/2026, theo An ninh Thủ đô ngày 7/6/2026. Chương trình được công bố chỉ kéo dài 3 tháng nên có thể đã khép lại, xe chưa làm thì gọi đại lý hỏi ngay.
+- **Satria F150:** sản xuất từ giữa tháng 6 đến 11/7/2025. Dân trí và Thanh Niên ghi ngày bắt đầu lệch nhau vài ngày. Theo Thanh Niên, đợt này kéo dài tới 25/10/2027.
 - **Rebel, CL:** các báo ghi năm sản xuất khác nhau. VOV ngày 11/8/2026 nói xe làm giai đoạn 2017–2022 và 2025, còn Thanh Niên nói khoảng 2023–2025. Đừng tự loại xe mình theo năm, hãy nhập số khung.
 
 Ngày sản xuất khác với ngày mua. Xe làm trong tháng 4 có thể nằm ở cửa hàng tới hè mới có chủ.
@@ -73,7 +73,7 @@ Ngày sản xuất khác với ngày mua. Xe làm trong tháng 4 có thể nằm
 
 ## Vì sao xe bị triệu hồi mà chủ xe không biết?
 
-**Lý do thường gặp nhất là xe đã đổi chủ.** Hãng liên lạc theo thông tin khách mua ban đầu. Tạp chí Luật sư Việt Nam ngày 5/1/2021 cũng nêu điểm này: về nguyên tắc nhà sản xuất phải báo từng khách, nhưng khó làm được khi xe đã chuyển nhượng. Bài đó viết về ô tô, song xe máy sang tay cũng gặp đúng cảnh ấy.
+**Lý do dễ thấy nhất là xe đã đổi chủ.** Hãng gọi theo thông tin khách hàng đang có, mà người mua lại xe thường không nằm trong đó. Tạp chí Luật sư Việt Nam ngày 5/1/2021 cũng nêu điểm này: về nguyên tắc nhà sản xuất phải báo từng khách, nhưng khó làm được khi xe đã chuyển nhượng. Bài đó viết về ô tô, song xe máy sang tay cũng dễ gặp cảnh ấy.
 
 Còn hai lý do nữa ít người để ý:
 
@@ -99,7 +99,7 @@ Nguồn: Thanh Niên ngày 31/12/2026, Dân trí ngày 30/10/2026 và VOV ngày 
 
 ![Kỹ thuật viên kiểm tra xe tay ga trên bàn nâng](anh-3)
 
-Triệu hồi khác với bảo hành và bảo dưỡng. Bảo hành có hạn theo thời gian và số km. Bảo dưỡng là việc bạn tự trả tiền theo [lịch bảo dưỡng xe máy theo km](/blog/bao-duong-xe-may-bao-nhieu-km). Còn triệu hồi dựa vào số khung: xe chạy nhiều hay ít, từng sửa ở tiệm ngoài hay chưa cũng không làm số khung ra khỏi danh sách.
+Triệu hồi khác với bảo hành và bảo dưỡng. Bảo hành có hạn theo thời gian và số km. Bảo dưỡng là việc bạn tự trả tiền theo [lịch bảo dưỡng xe máy theo km](/blog/bao-duong-xe-may-bao-nhieu-km). Còn triệu hồi dựa vào số khung: xe chạy nhiều hay ít thì số khung vẫn vậy.
 
 **Bốn câu nên hỏi khi đưa xe tới đại lý:**
 
@@ -124,7 +124,7 @@ Honda Việt Nam nói chưa ghi nhận sự cố nào ảnh hưởng tới an to
 
 Người mua xe cũ nên làm bước này trước cả khi mặc cả. Ví dụ rõ nhất là đợt của Yamaha. Theo VOV ngày 5/3/2025, hãng thu hồi kiểm tra {{sl.th-yamaha}} lắp trong nước từ 18/10/2021 đến 24/11/2024, gồm Exciter, Grande, Janus, PG-1 và nhiều mẫu khác, vì nghi **số động cơ bị mài đi đóng lại**. Xe dính lỗi này có thể gặp khó khi làm giấy tờ.
 
-![Chiếc xe tay ga cũ dựng bên đường phố Việt Nam](anh-4)
+![Chiếc xe số dựng bên lề công viên ở TP.HCM](anh-4)
 
 Báo Hà Tĩnh ngày 10/5/2025 cho biết Yamaha nhận đổi xe mới hoặc mua lại xe lỗi bằng giá niêm yết của xe mới. Hãng ước tính chỉ 1–2% số xe trong diện phải thu lại. Thời gian chương trình được công bố là từ 4/3/2025 đến hết 4/3/2026, tức **đã qua hạn**. Trang tra số khung của Yamaha vẫn mở, nhưng bài chưa tìm được thông báo nào nói quyền lợi sau hạn ra sao. Gặp xe thuộc diện này, hãy gọi tổng đài Yamaha hỏi rõ trước khi đặt cọc.
 
