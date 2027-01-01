@@ -67,7 +67,7 @@ Cũng cần nói rõ: không phải nguồn nào cũng thấy giá hạ sau Tế
 
 ## VAT tăng từ 1/1/2027 có đáng để mua vội?
 
-**Không. Thuế đã về 10% rồi, mua trước hay sau Tết đều như nhau.** Mức giảm VAT còn 8% hết hạn ngày 31/12/2026, xe từ 125 cc trở xuống chịu lại 10%. Giả sử Honda giữ nguyên giá trước thuế, bản rẻ nhất của [{{vision.ten}}](/xe/vision) (giá đề xuất {{vision.gia}}) tăng chừng hơn nửa triệu đồng. Với SH125i, Dân trí ngày 28/12/2026 tính ra hơn {{sl.tet27-vat-sh125}}.
+**Không. Thuế đã về 10% rồi, mua trước hay sau Tết đều như nhau.** Mức giảm VAT còn 8% hết hạn ngày 31/12/2026, xe từ 125 cc trở xuống chịu lại 10%. Trang Honda ngày 1/1/2027 đã ghi giá mới: bản rẻ nhất của [{{vision.ten}}](/xe/vision) nay là {{vision.gia}}, tăng hơn nửa triệu đồng. Với SH125i, Dân trí ngày 28/12/2026 tính ra hơn {{sl.tet27-vat-sh125}}.
 
 ![Hai chiếc Honda SH màu đen và trắng trước tòa nhà](anh-3)
 
@@ -101,11 +101,11 @@ Ai ở Hà Nội và định đổi xe cũ có thêm một mốc: sự kiện c�
 
 **Lấy phần cửa hàng bán chênh, trừ đi quà bạn thật sự dùng.** Ra số dương và lớn thì nên chờ, gần 0 hoặc âm thì mua được.
 
-Thử với Vision bản Tiêu chuẩn. Doanh nghiệp và Kinh tế Xanh ghi giá đại lý tháng 12/2026 từ {{sl.vision-dl-tu}}, còn giá đề xuất là {{vision.gia}}, tức chênh khoảng 1,5 triệu đồng. Trừ phiếu quà {{sl.tet27-honda-qua}}, chờ qua Tết chỉ lợi chừng nửa triệu, mà cũng chưa chắc giá sẽ hạ. **Vậy cần đi ngay thì mua bây giờ không thiệt bao nhiêu.** Nhưng nếu sang cuối tháng 1 cửa hàng đẩy phần chênh lên như mùa Tết 2026, chờ lại có lợi hơn.
+Thử với Vision bản Tiêu chuẩn. Doanh nghiệp và Kinh tế Xanh ghi giá đại lý tháng 12/2026 từ {{sl.vision-dl-tu}}, cao hơn giá đề xuất lúc đó (còn tính VAT 8%) khoảng 1,5 triệu đồng. Trừ phiếu quà {{sl.tet27-honda-qua}}, chờ qua Tết chỉ lợi chừng nửa triệu, mà cũng chưa chắc giá sẽ hạ. **Vậy cần đi ngay thì mua bây giờ không thiệt bao nhiêu.** Nhưng nếu sang cuối tháng 1 cửa hàng đẩy phần chênh lên như mùa Tết 2026, chờ lại có lợi hơn.
 
 | Tình huống của bạn | Nên làm |
 |---|---|
-| Cần xe về quê hoặc đi làm ngay | Mua cuối tháng 12, đầu tháng 1, đừng để tới tuần cuối |
+| Cần xe về quê hoặc đi làm ngay | Mua ngay đầu tháng 1, đừng để tới tuần cuối |
 | Mẫu đang bán dưới hoặc bằng giá hãng, có quà | Mua trước Tết |
 | Mẫu bán chênh hơn 2 triệu đồng, xe cũ còn đi tốt | Chờ qua Tết rồi hỏi lại giá |
 | Cửa hàng không hẹn được ngày giao xe | Không đặt cọc, hỏi nơi khác |

@@ -25,7 +25,7 @@ faq:
   - q: "Mức phạt lỗi xe máy có thay đổi từ 1/1/2027 không?"
     a: "Chưa. Mức phạt vẫn theo Nghị định 168/2024/NĐ-CP đã sửa bởi Nghị định 238/2026/NĐ-CP."
   - q: "Từ 1/1/2027 mua xe máy có đắt hơn không?"
-    a: "Xe từ 125 cc trở xuống và xe máy điện có thể đắt thêm chưa tới 2% vì thuế giá trị gia tăng từ 8% đã trở lại 10%. Xe trên 125 cc vốn chịu 10% nên không đổi vì lý do này."
+    a: "Xe từ 125 cc trở xuống và xe máy điện đắt thêm chưa tới 2% nếu hãng giữ nguyên giá trước thuế, vì thuế giá trị gia tăng từ 8% đã trở lại 10%. Xe trên 125 cc vốn chịu 10% nên không đổi vì lý do này."
 ---
 ## Quy định giao thông mới từ 1/1/2027 nào áp dụng cho xe máy?
 
@@ -76,17 +76,17 @@ Theo trang Góc nhìn pháp lý của Người Đưa Tin ngày 21/12/2026, thi t
 
 Không phải xe máy nào cũng dính. Mức 8% loại trừ hàng chịu thuế tiêu thụ đặc biệt (trừ xăng), mà theo Luật Thuế tiêu thụ đặc biệt 2025, nhóm đó gồm **xe mô tô trên 125 cm³**. Những xe này lâu nay vẫn chịu VAT 10%:
 
-| Xe | Giá niêm yết thấp nhất | VAT tới 31/12/2026 | Từ 1/1/2027 |
+| Xe | Giá đề xuất thấp nhất hiện nay | VAT tới 31/12/2026 | Từ 1/1/2027 |
 |---|---:|---:|---|
-| [{{wave-alpha-110.ten}}](/xe/wave-alpha-110) | {{wave-alpha-110.gia}} | 8% | Có thể tăng |
-| [{{vision.ten}}](/xe/vision) | {{vision.gia}} | 8% | Có thể tăng |
-| {{air-blade-125.ten}} | {{air-blade-125.gia}} | 8% | Có thể tăng |
-| {{air-blade-160.ten}} | {{air-blade-160.gia}} | 10% | Không đổi vì VAT |
-| {{exciter-155-vva.ten}} | {{exciter-155-vva.gia}} | 10% | Không đổi vì VAT |
+| [{{wave-alpha-110.ten}}](/xe/wave-alpha-110) | {{wave-alpha-110.gia}} | 8% | 10%, hãng đã tăng giá |
+| [{{vision.ten}}](/xe/vision) | {{vision.gia}} | 8% | 10%, hãng đã tăng giá |
+| {{air-blade-125.ten}} | {{air-blade-125.gia}} | 8% | 10%, hãng đã tăng giá |
+| {{air-blade-160.ten}} | {{air-blade-160.gia}} | 10% | 10%, không đổi vì VAT |
+| {{exciter-155-vva.ten}} | {{exciter-155-vva.gia}} | 10% | 10%, không đổi vì VAT |
 
 ![Cửa hàng bán xe máy Honda trên đường Âu Cơ, Hà Nội](anh-3)
 
-Tăng bao nhiêu? Thuế từ 8% lên 10% làm giá cuối tăng **chưa tới 2%** (chúng tôi tính với giả định hãng giữ nguyên giá trước thuế). Cuối năm 2024, khi chính sách này cũng sắp hết hạn, Thanh Niên ngày 18/12/2024 ghi nhận Wave Alpha dự kiến tăng khoảng {{sl.vat-2025-wave}}, còn Vision tăng {{sl.vat-2025-vision-tu}} đến {{sl.vat-2025-vision-den}}.
+Tăng bao nhiêu? Thuế từ 8% lên 10% làm giá cuối tăng **chưa tới 2%** nếu hãng giữ nguyên giá trước thuế. Honda đã làm đúng như vậy: ngày 1/1/2027 trang của hãng ghi giá mới, bản rẻ nhất của Vision đắt thêm hơn nửa triệu đồng. Cuối năm 2024, khi chính sách này cũng sắp hết hạn, Thanh Niên ngày 18/12/2024 ghi nhận Wave Alpha dự kiến tăng khoảng {{sl.vat-2025-wave}}, còn Vision tăng {{sl.vat-2025-vision-tu}} đến {{sl.vat-2025-vision-den}}.
 
 Nhưng câu chuyện khi đó có đoạn sau: Nghị định 180/2024/NĐ-CP kéo dài mức 8% ngay từ 1/1/2025, và giá niêm yết lại hạ xuống (CafeF ngày 10/01/2025). Lần này thì khác: mức 8% đã hết hạn thật, không có văn bản gia hạn.
 
