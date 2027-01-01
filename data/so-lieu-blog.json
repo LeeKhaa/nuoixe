@@ -8254,6 +8254,110 @@
           "quote": "tước quyền sử dụng giấy phép lái xe từ 22 - 24 tháng"
         }
       ]
+    },
+    {
+      "key": "th-sh",
+      "value": 89908,
+      "unit": "xe",
+      "note": "Số xe Honda SH125i, SH160i thuộc diện triệu hồi năm 2026 (phần mềm cụm đồng hồ)",
+      "checked": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://thanhnien.vn/5-vu-trieu-hoi-mo-to-xe-may-lon-nhat-viet-nam-nam-2026-185261230142027938.htm",
+          "quote": "Tổng cộng có tới 89.908 xe thuộc diện cần kiểm tra, cập nhật và khắc phục lỗi liên quan đến cụm đồng hồ."
+        }
+      ]
+    },
+    {
+      "key": "th-rebel",
+      "value": 6417,
+      "unit": "xe",
+      "note": "Số xe Honda Rebel 300, Rebel 500, CL500 thuộc diện triệu hồi năm 2026 (ốc khóa lái)",
+      "checked": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://thanhnien.vn/5-vu-trieu-hoi-mo-to-xe-may-lon-nhat-viet-nam-nam-2026-185261230142027938.htm",
+          "quote": "với tổng cộng 6.417 xe, chia làm hai đợt"
+        }
+      ]
+    },
+    {
+      "key": "th-piaggio",
+      "value": 1063,
+      "unit": "xe",
+      "note": "Số xe Vespa Primavera, Sprint, Liberty thuộc diện triệu hồi năm 2026 (đèn trước)",
+      "checked": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://thanhnien.vn/5-vu-trieu-hoi-mo-to-xe-may-lon-nhat-viet-nam-nam-2026-185261230142027938.htm",
+          "quote": "đợt triệu hồi 1.063 xe do đèn pha có thể tắt đột ngột"
+        }
+      ]
+    },
+    {
+      "key": "th-satria",
+      "value": 120,
+      "unit": "xe",
+      "note": "Số xe Suzuki Satria F150 thuộc diện triệu hồi năm 2026 (khung cọ bình xăng)",
+      "checked": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://dantri.com.vn/o-to-xe-may/gap-nguy-co-ro-ri-nhien-lieu-suzuki-satria-f150-bi-trieu-hoi-tai-viet-nam-20261030130524800.htm",
+          "quote": "Có tổng cộng 120 chiếc thuộc diện ảnh hưởng"
+        }
+      ]
+    },
+    {
+      "key": "th-africa",
+      "value": 83,
+      "unit": "xe",
+      "note": "Số xe Honda Africa Twin CRF1100 thuộc diện triệu hồi năm 2026 (cụm công tắc trái)",
+      "checked": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://thanhnien.vn/5-vu-trieu-hoi-mo-to-xe-may-lon-nhat-viet-nam-nam-2026-185261230142027938.htm",
+          "quote": "chương trình triệu hồi của Honda Việt Nam đối với 83 xe Africa Twin CRF1100"
+        }
+      ]
+    },
+    {
+      "key": "th-yamaha",
+      "value": 159320,
+      "unit": "xe",
+      "note": "Số xe Yamaha thuộc diện thu hồi kiểm tra số động cơ, từ 4/3/2025",
+      "checked": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://vov.vn/o-to-xe-may/xe-may/yamaha-trieu-hoi-gan-160000-xe-tai-viet-nam-vi-nguy-co-bi-duc-xoa-so-dong-co-post1159090.vov",
+          "quote": "Tổng cộng có 159.320 chiếc xe máy của Yamaha thuộc diện ảnh hưởng."
+        }
+      ]
+    },
+    {
+      "key": "th-so-khung",
+      "value": 17,
+      "unit": "ký tự",
+      "note": "Số ký tự của số khung cần nhập trên trang tra cứu thu hồi của Yamaha Motor Việt Nam",
+      "checked": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://www.yamaha-motor.com.vn/dich-vu/chuong-trinh-thu-hoi/",
+          "quote": "17 ký tự số khung"
+        }
+      ]
+    },
+    {
+      "key": "th-piaggio-phut",
+      "value": 20,
+      "unit": "phút",
+      "note": "Thời gian kiểm tra, khắc phục mỗi xe Vespa, Liberty thuộc diện triệu hồi",
+      "checked": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://thanhnien.vn/5-vu-trieu-hoi-mo-to-xe-may-lon-nhat-viet-nam-nam-2026-185261230142027938.htm",
+          "quote": "thời gian kiểm tra, khắc phục lỗi cho mỗi xe mất khoảng 20 phút"
+        }
+      ]
     }
   ]
 }
