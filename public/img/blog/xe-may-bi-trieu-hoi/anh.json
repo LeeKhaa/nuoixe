@@ -1,5 +1,5 @@
 {
-  "hash": "5b5c4ad6c9a4",
+  "hash": "2d72572d8c5b",
   "cover": "cover.jpg",
   "items": [
     {
@@ -62,30 +62,13 @@
         800,
         1200
       ],
-      "spec": "tim:yamaha motorbike parked vietnam:1:",
+      "spec": "pexels:31606617",
       "nguon": "pexels",
-      "query": "yamaha motorbike parked vietnam",
-      "chon": 1,
-      "chosen": "pexels:7126448",
-      "ungVien": [
-        "pexels:7126448",
-        "pexels:35774329",
-        "pexels:10982896",
-        "pexels:39452229",
-        "pexels:25533404",
-        "pexels:39452221",
-        "pexels:40611561",
-        "pexels:5845859",
-        "pixabay:5843476",
-        "pixabay:7379683",
-        "pixabay:8104131",
-        "pixabay:4559795"
-      ],
-      "moTa": "A sleek black Yamaha motorcycle parked next to a rustic wall with a helmet.",
-      "credit": "Ảnh: Vietnam Photographer · Pexels",
-      "artist": "Vietnam Photographer",
+      "moTa": "Motorbike parked on lively urban street with bustling market.",
+      "credit": "Ảnh: 🇻🇳🇻🇳Nguyễn Tiến Thịnh 🇻🇳🇻🇳 · Pexels",
+      "artist": "🇻🇳🇻🇳Nguyễn Tiến Thịnh 🇻🇳🇻🇳",
       "license": "Giấy phép Pexels",
-      "source": "https://www.pexels.com/photo/a-big-bike-parked-on-pavement-7126448/"
+      "source": "https://www.pexels.com/photo/street-view-of-busy-urban-market-in-daylight-31606617/"
     }
   ]
 }
