@@ -77,6 +77,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 | 2026-12-31 | lambretta-j125-gia-bao-nhieu | Lambretta J125 giá bao nhiêu |
 | 2026-12-31 | dung-xe-va-do-xe-khac-nhau-the-nao | dừng xe và đỗ xe khác nhau thế nào |
 | 2026-12-31 | co-nen-bom-lop-xe-may-bang-khi-nito | có nên bơm lốp xe máy bằng khí nitơ |
+| 2027-01-01 | uong-bia-bao-lau-het-nong-do-con | uống bia bao lâu hết nồng độ cồn |
 
 ## Title/meta đã sửa (để đo lại sau ≥ 14 ngày)
 
@@ -102,6 +103,16 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 - **Việc dở**: …
 - **Việc cần quyết định**: …
 -->
+
+### 2027-01-01
+- **GSC** (gói trial không đọc được kỳ trước nên không so sánh): 20/12 là ngày cuối có nhiều hiển thị (515, 4 nhấp); 21–29/12 lần lượt 19, 3, 0, 2, 3, 0, 2, 0, 3. Chưa hồi lại, nguyên nhân chưa chứng minh được. Không sửa title/meta. Bốn title sửa 18/12 đến hạn đo lại hôm nay nhưng hiển thị cả site gần bằng 0 nên chưa kết luận được, dời sang 15/01.
+- **Kế hoạch** (Giao bot: không có việc chờ; nhịp đăng chờ chủ web chọn nên giữ 3 bài/ngày): (1) sáng, **thời sự**, luat-giay-to: "uống bia bao lâu hết nồng độ cồn" (Dân trí, Thanh Niên 31/12; ngoài danh sách ưu tiên vì đúng dịp nghỉ lễ) — nhu cầu 5 / thời sự 5 / thắng 3 / đa dạng 1 / không trùng 5 = 19/25, dưới mốc 20 dành cho chủ đề ngoài danh sách, vẫn chọn vì các mục ưu tiên còn lại không có gì mới trong tuần. (2) trưa, sua-chua-bao-duong: "xe máy bị triệu hồi, kiểm tra xe mình thế nào" (Thanh Niên 31/12: 5 vụ triệu hồi lớn nhất 2026) — 3 / 5 / 4 / 1 / 5 = 18/25. (3) chiều, mua-ban-gia-xe: "mua xe máy cũ hay mới" (ưu tiên #11, kiểm trùng bài xe cho sinh viên) — 4 / 2 / 3 / 1 / 4 = 14/25; nếu có tin giá xe sau VAT 10% thì ưu tiên cập nhật bài cũ.
+- **Sáng (8:13)**: viết uong-bia-bao-lau-het-nong-do-con (từ khóa "uống bia bao lâu hết nồng độ cồn", phụ "uống 1 lon bia bao lâu hết cồn", "sáng hôm sau có bị phạt nồng độ cồn không", "nồng độ cồn bao nhiêu thì không bị phạt"; https://camnangxeviet.com/blog/uong-bia-bao-lau-het-nong-do-con, PR #SO), cụm Luật xe máy. 11 ô mới `ndc-*`, tra 1/1/2027 (Dân trí, Thanh Niên 31/12/2026, VTC News 4/6/2026, Znews đăng lại trên hatinh.gov.vn, LuatVietnam).
+  - Title, 3 phương án: "…? Xem trước khi dắt xe" (chọn: nguyên cụm tìm kiếm ở đầu, mời xem, không lộ đáp án); "…? Ngủ dậy chưa chắc đã ổn" (bỏ: lộ một phần ý); "…? Đừng tin cảm giác tỉnh" (bỏ: lộ ý chính).
+  - Kiểm trùng: tru-diem-bang-lai-xe-may và /muc-phat-xe-may chỉ nói mức phạt, chưa trang nào nói thời gian hết cồn. Bài mới link sang cả hai.
+  - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: bảng giờ theo số lon tính từ 22h, ghép tốc độ giảm cồn với ngưỡng phạt Việt Nam cho thấy phần lớn thời gian chờ nằm ở đoạn cuối, giải thích vì sao mỗi nguồn một con số; (3) số có nguồn, phần tự tính ghi rõ; (4) ba mức phạt khớp data/phat-xe-may.json và LuatVietnam; (4b) khác nhóm hai bài còn lại; (4c) nêu rõ là ước tính, ai cần đợi lâu hơn, không dùng làm giấy phép lái xe; (5) không trùng; (6) link /muc-phat-xe-may, /muc-phat-o-to, /luat-xe-may, 2 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: không chạy gói, rà theo tiêu chí trong dang-bai.md.
+  - Ảnh: ANH
+- **Việc cần quyết định (code)**: ô `sl.*` chỉ hiện 1 chữ số lẻ nên ngưỡng 0,25 mg/lít khí thở phải viết bằng chữ. Nên cho khai số chữ số lẻ ở từng ô.
 
 ### 2026-12-31
 - **GSC** (gói trial không đọc được kỳ trước nên không so sánh): ngày đủ số mới nhất vẫn là 20/12 (515 hiển thị, 4 nhấp); 21–28/12 lần lượt 19, 3, 0, 2, 3, 0, 2, 0 hiển thị. Chưa hồi lại, nguyên nhân chưa chứng minh được. Không trang nào đủ số để sửa title/meta.
