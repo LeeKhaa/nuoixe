@@ -1,5 +1,5 @@
 {
-  "hash": "a34b960fd219",
+  "hash": "5b5c4ad6c9a4",
   "cover": "cover.jpg",
   "items": [
     {
@@ -62,13 +62,30 @@
         800,
         1200
       ],
-      "spec": "ai:a Vietnamese man seen from behind crouching down to inspect the frame under the lifted seat of a used scooter, a row of second-hand scooters parked in front of a small shophouse in Vietnam, daylight, no signboards, no license plates, no text anywhere:1",
-      "nguon": "ai",
-      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): a Vietnamese man seen from behind crouching down to inspect the frame under the lifted seat of a used scooter, a row of second-hand scooters parked in front of a small shophouse in Vietnam, daylight, no signboards, no license plates, no text anywhere",
-      "credit": "Ảnh minh họa tạo bằng AI",
-      "artist": "AI",
-      "license": "Ảnh tạo bằng AI",
-      "source": ""
+      "spec": "tim:yamaha motorbike parked vietnam:1:",
+      "nguon": "pexels",
+      "query": "yamaha motorbike parked vietnam",
+      "chon": 1,
+      "chosen": "pexels:7126448",
+      "ungVien": [
+        "pexels:7126448",
+        "pexels:35774329",
+        "pexels:10982896",
+        "pexels:39452229",
+        "pexels:25533404",
+        "pexels:39452221",
+        "pexels:40611561",
+        "pexels:5845859",
+        "pixabay:5843476",
+        "pixabay:7379683",
+        "pixabay:8104131",
+        "pixabay:4559795"
+      ],
+      "moTa": "A sleek black Yamaha motorcycle parked next to a rustic wall with a helmet.",
+      "credit": "Ảnh: Vietnam Photographer · Pexels",
+      "artist": "Vietnam Photographer",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/a-big-bike-parked-on-pavement-7126448/"
     }
   ]
 }
