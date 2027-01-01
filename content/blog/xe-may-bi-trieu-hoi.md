@@ -11,15 +11,16 @@ anh:
   - url: "https://cdn.honda.com.vn/motorbikes/October2026/qguFVk6Q3TPKq28A6JBY.jpg"
     ghi_cong: "Honda Việt Nam"
     trang: "https://www.honda.com.vn/xe-may/san-pham/sh-160i125i?version=121"
-    alt: "Xe Honda SH160i"
+    alt: "Xe tay ga Honda SH160i, mẫu xe máy bị triệu hồi năm 2026"
   - url: "https://cdn.honda.com.vn/motorbike-strong-points/October2026/DL5JufldPvqtVda1mDgH.jpg"
     ghi_cong: "Honda Việt Nam"
     trang: "https://www.honda.com.vn/xe-may/san-pham/sh-160i125i?version=121"
-    alt: "Mặt đồng hồ xe Honda SH160i"
-  - tim: "motorcycle mechanic vietnam workshop scooter"
-    alt: "Thợ kiểm tra xe máy trong xưởng dịch vụ"
-  - tim: "used motorbikes for sale vietnam shop"
-    alt: "Dãy xe máy bày bán trước cửa hàng"
+    alt: "Mặt đồng hồ xe Honda SH đời 2027, tốc độ hiện số 0"
+  - pexels: "12741656"
+    alt: "Kỹ thuật viên kiểm tra xe tay ga trên bàn nâng"
+  - ai: "a Vietnamese man seen from behind crouching down to inspect the frame under the lifted seat of a used scooter, a row of second-hand scooters parked in front of a small shophouse in Vietnam, daylight, no signboards, no license plates, no text anywhere"
+    seed: 1
+    alt: "Người mua cúi xem kỹ chiếc xe máy cũ trước cửa hàng"
 summary: "Chiếc xe vẫn nổ máy, vẫn chạy êm, nên ít ai nghĩ nó đang nằm trong một đợt sửa lỗi của hãng. Xe máy bị triệu hồi thường chỉ được báo cho người đứng tên mua đầu tiên, còn người mua lại thì dễ bị bỏ sót. Lấy giấy đăng ký xe ra và thử tra theo các bước bên dưới, biết đâu xe bạn đang chờ được sửa."
 faq:
   - q: "Xe máy bị triệu hồi có mất tiền sửa không?"
@@ -69,7 +70,7 @@ Cột dấu hiệu do bài diễn giải từ mô tả lỗi của hãng. Xe ch�
 
 Ngày sản xuất khác với ngày mua. Xe làm trong tháng 4 có thể nằm ở cửa hàng tới hè mới có chủ.
 
-![Mặt đồng hồ xe Honda SH160i](anh-2)
+![Mặt đồng hồ xe Honda SH đời 2027, tốc độ hiện số 0](anh-2)
 
 ## Vì sao xe bị triệu hồi mà chủ xe không biết?
 
@@ -97,7 +98,7 @@ Thời gian làm khá ngắn, không tính lúc xếp hàng:
 
 Nguồn: Thanh Niên ngày 31/12/2026, Dân trí ngày 30/10/2026 và VOV ngày 11/8/2026.
 
-![Thợ kiểm tra xe máy trong xưởng dịch vụ](anh-3)
+![Kỹ thuật viên kiểm tra xe tay ga trên bàn nâng](anh-3)
 
 Triệu hồi khác với bảo hành và bảo dưỡng. Bảo hành có hạn theo thời gian và số km. Bảo dưỡng là việc bạn tự trả tiền theo [lịch bảo dưỡng xe máy theo km](/blog/bao-duong-xe-may-bao-nhieu-km). Còn triệu hồi dựa vào số khung: xe chạy nhiều hay ít, từng sửa ở tiệm ngoài hay chưa cũng không làm số khung ra khỏi danh sách.
 
@@ -124,7 +125,7 @@ Honda Việt Nam nói chưa ghi nhận sự cố nào ảnh hưởng tới an to
 
 Người mua xe cũ nên làm bước này trước cả khi mặc cả. Ví dụ rõ nhất là đợt của Yamaha. Theo VOV ngày 5/3/2025, hãng thu hồi kiểm tra {{sl.th-yamaha}} lắp trong nước từ 18/10/2021 đến 24/11/2024, gồm Exciter, Grande, Janus, PG-1 và nhiều mẫu khác, vì nghi **số động cơ bị mài đi đóng lại**. Xe dính lỗi này có thể gặp khó khi làm giấy tờ.
 
-![Dãy xe máy bày bán trước cửa hàng](anh-4)
+![Người mua cúi xem kỹ chiếc xe máy cũ trước cửa hàng](anh-4)
 
 Báo Hà Tĩnh ngày 10/5/2025 cho biết Yamaha nhận đổi xe mới hoặc mua lại xe lỗi bằng giá niêm yết của xe mới. Hãng ước tính chỉ 1–2% số xe trong diện phải thu lại. Thời gian chương trình được công bố là từ 4/3/2025 đến hết 4/3/2026, tức **đã qua hạn**. Trang tra số khung của Yamaha vẫn mở, nhưng bài chưa tìm được thông báo nào nói quyền lợi sau hạn ra sao. Gặp xe thuộc diện này, hãy gọi tổng đài Yamaha hỏi rõ trước khi đặt cọc.
 
