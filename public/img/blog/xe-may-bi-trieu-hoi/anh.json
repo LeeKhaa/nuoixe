@@ -1,0 +1,108 @@
+{
+  "hash": "0dfea73e06de",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "url:https://cdn.honda.com.vn/motorbikes/October2026/qguFVk6Q3TPKq28A6JBY.jpg",
+      "nguon": "url",
+      "moTa": "",
+      "credit": "Ảnh: Honda Việt Nam",
+      "artist": "Honda Việt Nam",
+      "license": "Ảnh báo chí của hãng",
+      "source": "https://www.honda.com.vn/xe-may/san-pham/sh-160i125i?version=121"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "url:https://cdn.honda.com.vn/motorbike-strong-points/October2026/DL5JufldPvqtVda1mDgH.jpg",
+      "nguon": "url",
+      "moTa": "",
+      "credit": "Ảnh: Honda Việt Nam",
+      "artist": "Honda Việt Nam",
+      "license": "Ảnh báo chí của hãng",
+      "source": "https://www.honda.com.vn/xe-may/san-pham/sh-160i125i?version=121"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:motorcycle mechanic vietnam workshop scooter:1:",
+      "nguon": "pexels",
+      "query": "motorcycle mechanic vietnam workshop scooter",
+      "chon": 1,
+      "chosen": "pexels:41067372",
+      "ungVien": [
+        "pexels:41067372",
+        "pexels:12741656",
+        "pexels:18652019",
+        "pexels:9919451",
+        "pexels:12741644",
+        "pexels:39015948",
+        "pexels:19426932",
+        "pexels:30946533",
+        "pixabay:407186",
+        "pixabay:5927265",
+        "pixabay:6950344",
+        "pixabay:7776847"
+      ],
+      "moTa": "Candid street scene of a mechanic working on a motorcycle in Vietnam city street.",
+      "credit": "Ảnh: ORKUN SATICI · Pexels",
+      "artist": "ORKUN SATICI",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/motorcycle-repairs-on-vietnamese-street-41067372/"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:used motorbikes for sale vietnam shop:1:",
+      "nguon": "pexels",
+      "query": "used motorbikes for sale vietnam shop",
+      "chon": 1,
+      "chosen": "pexels:35458043",
+      "ungVien": [
+        "pexels:35458043",
+        "pexels:39500100",
+        "pexels:30383022",
+        "pexels:4079747",
+        "pexels:30750529",
+        "pexels:37841416",
+        "pexels:5622286",
+        "pexels:5622295",
+        "pixabay:8104131",
+        "pixabay:5843476",
+        "pixabay:7379683",
+        "pixabay:4559795"
+      ],
+      "moTa": "Colorful street vendor motorcycle displaying toys and balloons on an urban street scene.",
+      "credit": "Ảnh: Sóc Năng Động · Pexels",
+      "artist": "Sóc Năng Động",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/street-vendor-motorcycle-with-toys-and-balloons-35458043/"
+    }
+  ]
+}
