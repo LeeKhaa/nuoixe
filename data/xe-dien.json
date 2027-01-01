@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2027-01-01",
   "note": "Xe máy điện có giá, tốc độ, quãng đường lấy từ trang chính thức của hãng. Mức tiêu thụ điện (Wh/km) chỉ ghi khi hãng công bố; hãng chưa công bố thì để trống (không tự tính từ dung lượng pin). Yadea tự cập nhật mỗi tuần (scripts/cap-nhat-xe-dien.js). Honda Việt Nam chưa bán xe điện; trang VinFast chặn truy cập tự động nên chưa có số.",
   "models": [
     {
@@ -129,7 +129,7 @@
       "whkm": null,
       "price": 14790000,
       "speed": 39,
-      "range": "70 km",
+      "range": "65 km",
       "battery": "Ắc quy Thiên Năng 48V20Ah",
       "charge": null,
       "power": "350 W",
@@ -150,7 +150,7 @@
       "whkm": null,
       "price": 14790000,
       "speed": 24,
-      "range": "65 km",
+      "range": "75 km",
       "battery": "Ắc quy Thiên Năng 48V20Ah",
       "charge": "7-8 tiếng",
       "power": "240 W",
@@ -203,6 +203,27 @@
         "name": "YADEA Việt Nam",
         "url": "https://www.yadea.com.vn/thong-tin-san-pham/yadea-icute-h/",
         "accessed": "2026-12-24"
+      },
+      "priceSource": "https://www.yadea.com.vn/danh-muc-san-pham/xe-may-dien/"
+    },
+    {
+      "slug": "yadea-iteen",
+      "brand": "Yadea",
+      "name": "iTeen",
+      "whkm": null,
+      "price": 15490000,
+      "speed": 43,
+      "range": "80 km",
+      "battery": "Ắc quy Graphene TTFAR 48V22Ah",
+      "charge": "7-8 tiếng",
+      "power": "350 W",
+      "maxPower": "1000 W",
+      "weight": "83 kg",
+      "brake": "Tang trống (Thủ công)",
+      "source": {
+        "name": "YADEA Việt Nam",
+        "url": "https://www.yadea.com.vn/thong-tin-san-pham/yadea-iteen/",
+        "accessed": "2027-01-01"
       },
       "priceSource": "https://www.yadea.com.vn/danh-muc-san-pham/xe-may-dien/"
     },
