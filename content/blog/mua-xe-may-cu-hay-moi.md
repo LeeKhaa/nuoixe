@@ -13,7 +13,7 @@ anh:
   - url: "https://cdn.honda.com.vn/motorbike-strong-points/December2025/NpvIVInE4SINEoGsD5in.png"
     ghi_cong: "Honda Việt Nam"
     trang: "https://www.honda.com.vn/xe-may/san-pham/vision"
-    alt: "Xe Honda Vision mới"
+    alt: "Xe Honda Vision mới màu bạc, bản có tem Sport"
   - pexels: "12741644"
     alt: "Thợ kiểm tra xe tay ga cũ trên bàn nâng"
   - pexels: "31353695"
@@ -75,7 +75,7 @@ Cộng lại, theo cách tính của bài:
 - **Hà Nội, TP.HCM:** xe mới tốn hơn khoảng 8 đến 9 triệu đồng. Trừ tiền thay đồ cho xe cũ, còn 6 đến 7 triệu.
 - **Tỉnh khác:** lệ phí biển số rẻ nên khoảng cách còn chừng 5 đến 6 triệu.
 
-![Xe Honda Vision mới](anh-2)
+![Xe Honda Vision mới màu bạc, bản có tem Sport](anh-2)
 
 Chia cho khoảng 5 năm tuổi, bạn trả thêm hơn 1 triệu đồng cho mỗi năm xe trẻ hơn. Đổi lại là xe chưa ai đi và còn nguyên bảo hành. Với nhiều người, mức đó đáng trả.
 
