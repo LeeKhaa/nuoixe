@@ -21,6 +21,14 @@ function complete(r, old, hang) {
   return r.count > 0 && r.minutes > 0 && !r.hangs && (hang ? [hang] : Object.keys(old.pass)).every((h) => r.pass?.[h] > 0);
 }
 
+// Số câu, phút, điểm đạt của một hạng trong quy tắc mới; chưa có nguồn cho hạng đó thì null.
+// `cong_bo`: số đã công bố chỉ để hiện trên trang, thi thử vẫn theo đề cũ.
+export function soLieuHang(r, hang) {
+  const x = r?.cong_bo?.[hang];
+  if (x) return x;
+  return r?.count > 0 && r.pass?.[hang] > 0 ? { count: r.count, minutes: r.minutes, pass: r.pass[hang] } : null;
+}
+
 // Chia n câu cho các chương theo tỉ lệ số câu của chương trong bộ (phương pháp số dư lớn nhất).
 // Câu điểm liệt tính vào chương của nó. Thứ tự chương theo cấu trúc đề cũ.
 export function provisional(questions, n, old) {

@@ -13,7 +13,7 @@ export function Hub({ d }: { d: ViewData }) {
   useEffect(() => { registerSw(); setSt(load(d.k.store)); }, [d.k.store]);
   const chapters = d.chapters as Chap[];
   const x = d.x as { count: number; minutes: number; pass: number };
-  const pending = d.pending as { fromDate: string; known?: boolean; count?: number; minutes?: number } | undefined;
+  const pending = d.pending as { fromDate: string; moi?: { count: number; minutes: number; pass: number } | null } | undefined;
   const extra = d.extra as { href: string; label: string; sub: string; wrong?: boolean }[];
   const luat = d.luatHub as { href: string; title: string } | undefined;
 
@@ -37,7 +37,7 @@ export function Hub({ d }: { d: ViewData }) {
       </dl>
       <p className="pg-src gh-scope">Hạng {d.h}: {d.scope}. Số câu, thời gian, điểm đạt theo {d.law}{d.until && `, áp dụng đến hết ${d.until}`}.{d.nextNote && ` ${d.nextNote}`}{d.provisional && ` Số câu từng chương của đề mới chưa được công bố; thi thử tạm chia theo tỉ lệ số câu mỗi chương trong bộ ${d.total} câu.`}</p>
       <p className="gh-cta"><a className="btn btn--primary" href={`${d.k.base}/thi-thu?hang=${d.h}`}>Thi thử hạng {d.h}</a><a className="btn btn--secondary" href={d.bank}>Xem {d.total} câu</a></p>
-      {pending && <div className="alert alert--warning gh-alert"><p>Từ {pending.fromDate} đề thi{pending.known && ` gồm ${pending.count} câu, ${pending.minutes} phút`}. Đề thi thử sẽ chuyển sang cấu trúc mới khi bộ đề mới được ban hành.</p></div>}
+      {pending && <div className="alert alert--warning gh-alert"><p>Từ {pending.fromDate} đề thi{pending.moi ? ` hạng ${d.h} gồm ${pending.moi.count} câu, ${pending.moi.minutes} phút, đạt từ ${pending.moi.pass}/${pending.moi.count} câu` : ' đổi theo quy định mới'}. Đề thi thử sẽ chuyển sang cấu trúc mới khi bộ đề mới được ban hành.</p></div>}
       {d.car && <div className="alert alert--info gh-alert"><p>Từ 01/07/2026 <b>không còn thi mô phỏng tình huống giao thông</b> trên máy tính. Thi lý thuyết, rồi sa hình 11 bài liên hoàn và lái xe trên đường.</p></div>}
 
       <div className="pg-grid">
