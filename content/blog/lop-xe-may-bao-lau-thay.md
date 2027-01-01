@@ -91,7 +91,7 @@ Khi đang chạy, để ý xe rung lạ hoặc phanh trượt dài hơn mọi kh
 | [Air Blade 125](/xe/air-blade-125) | {{sl.lop-hoi-truoc}} | {{sl.lop-hoi-sau}} | **{{sl.lop-hoi-sau-ab125}}** |
 | Air Blade 160 | {{sl.lop-hoi-truoc}} | {{sl.lop-hoi-sau}} | {{sl.lop-hoi-sau}} |
 
-Đồng hồ ở tiệm thường ghi theo kg: lấy số kPa chia cho 100 là ra.
+Đồng hồ ở tiệm thường ghi theo kg: lấy số kPa chia cho 100 là ra. Thợ mời bơm loại khí khác thì đọc trước bài [có nên bơm lốp xe máy bằng khí nitơ](/blog/co-nen-bom-lop-xe-may-bang-khi-nito).
 
 Hai chiếc cùng tên Air Blade, cùng một quyển sách, vậy mà bản 125 cần bơm lốp sau căng hơn hẳn khi chở người. Câu quen thuộc "bơm như mọi xe" vì thế không đúng cho mọi trường hợp. Hãy xem sách hoặc tem dán trên thân xe trước khi chở hai người đi xa.
 

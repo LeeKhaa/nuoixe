@@ -9,7 +9,7 @@
 ### 1. Thư gửi Báo Văn Hóa (baovanhoa@fpt.vn, địa chỉ ghi ở chân trang báo)
 
 Bài liên quan: "Giá nhiên liệu có thể tăng từ đầu năm 2027", ngày 24/12/2026. Bài tính ví dụ theo số lít, chưa có theo từng mẫu xe.
-Nên gửi khi Chính phủ chốt thuế xăng, sửa câu "nếu áp dụng" cho đúng.
+**Nên gửi ngay trong tuần này** (sửa 01/01): xăng đã chịu lại VAT 10%, giá tăng 1.890 đồng một lít từ 0h ngày 1/1/2027.
 
 > **Tiêu đề:** Số liệu tiền xăng theo từng mẫu xe máy khi thuế xăng thay đổi
 >
@@ -17,7 +17,7 @@ Nên gửi khi Chính phủ chốt thuế xăng, sửa câu "nếu áp dụng" c
 >
 > Tôi đọc bài ngày 24/12 của báo về giá nhiên liệu đầu năm 2027. Trang Cẩm Nang Xe Việt có công cụ miễn phí tính tiền xăng mỗi tháng theo mẫu xe và số km đi mỗi ngày, dùng mức tiêu hao do hãng công bố.
 >
-> Ví dụ: xe Honda Vision đi 30 km mỗi ngày, 26 ngày một tháng, sẽ tốn thêm khoảng 27.000 đồng mỗi tháng nếu xăng tăng 1.900 đồng một lít.
+> Ví dụ: xe Honda Vision đi 30 km mỗi ngày, 26 ngày một tháng, tốn thêm khoảng 27.000 đồng mỗi tháng sau khi xăng tăng 1.890 đồng một lít từ ngày 1/1/2027.
 >
 > Nếu tòa soạn cần bảng cho các mẫu xe khác, tôi gửi được trong ngày. Công cụ ở đây: https://camnangxeviet.com/chi-phi-nuoi-xe
 >

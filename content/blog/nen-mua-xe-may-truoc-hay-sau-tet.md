@@ -33,14 +33,14 @@ faq:
 ---
 ## Nên mua xe máy trước hay sau Tết?
 
-**Nên tránh mấy tuần sát Tết. Cần xe đi Tết thì mua sớm, ngay từ cuối tháng 12 hoặc đầu tháng 1. Không gấp thì chờ qua Tết, nhất là với mẫu hay bị bán chênh như Vision hay SH.** Mùng 1 Tết Đinh Mùi là ngày 6/2/2027.
+**Nên tránh mấy tuần sát Tết. Cần xe đi Tết thì mua sớm, ngay từ đầu tháng 1. Không gấp thì chờ qua Tết, nhất là với mẫu hay bị bán chênh như Vision hay SH.** Mùng 1 Tết Đinh Mùi là ngày 6/2/2027.
 
 Lý do là có ba khoản cùng thay đổi quanh Tết, và chúng không đi cùng chiều:
 
 | Khoản | Trước Tết | Sau Tết |
 |---|---|---|
 | Phần đại lý bán chênh | Dễ tăng khi khách dồn về | Thường dịu bớt |
-| Thuế VAT, xe từ 125 cc trở xuống | 8% tới hết 31/12/2026, sau đó 10% | 10% |
+| Thuế VAT, xe từ 125 cc trở xuống | 10% từ 1/1/2027 | 10% |
 | Quà và ưu đãi Tết của hãng | Đang có | Phần lớn đã hết hạn |
 
 Khoản đầu tiên thường lớn nhất, nhưng lại ít khi được ghi trên bảng giá. Phần dưới xem lại nó đã chạy ra sao, số liệu tra ngày {{sl.tet26-vision.ngay}}.
@@ -67,18 +67,18 @@ Cũng cần nói rõ: không phải nguồn nào cũng thấy giá hạ sau Tế
 
 ## VAT tăng từ 1/1/2027 có đáng để mua vội?
 
-**Không, nếu cửa hàng đang bán chênh.** Mức giảm VAT còn 8% hết hạn ngày 31/12/2026. Từ hôm sau, xe từ 125 cc trở xuống về lại 10%. Giả sử Honda giữ nguyên giá trước thuế, bản rẻ nhất của [{{vision.ten}}](/xe/vision) (giá đề xuất {{vision.gia}}) tăng chừng hơn nửa triệu đồng. Với SH125i, Dân trí ngày 28/12/2026 tính ra hơn {{sl.tet27-vat-sh125}}.
+**Không. Thuế đã về 10% rồi, mua trước hay sau Tết đều như nhau.** Mức giảm VAT còn 8% hết hạn ngày 31/12/2026, xe từ 125 cc trở xuống chịu lại 10%. Giả sử Honda giữ nguyên giá trước thuế, bản rẻ nhất của [{{vision.ten}}](/xe/vision) (giá đề xuất {{vision.gia}}) tăng chừng hơn nửa triệu đồng. Với SH125i, Dân trí ngày 28/12/2026 tính ra hơn {{sl.tet27-vat-sh125}}.
 
 ![Hai chiếc Honda SH màu đen và trắng trước tòa nhà](anh-3)
 
-Đặt cạnh nhau sẽ thấy: riêng phần chênh của Vision hồi Tết 2026 đã gấp hơn ba lần khoản thuế tăng thêm. Vội mua để né thuế mà chịu giá chênh thì vẫn lỗ.
+Đặt cạnh nhau sẽ thấy: riêng phần chênh của Vision hồi Tết 2026 đã gấp hơn ba lần khoản thuế tăng thêm. Thứ nên mặc cả là phần chênh, không phải phần thuế.
 
 Có hai điểm hay bị hiểu sai:
 
-- **Mốc thuế là 1/1, không phải Tết.** Đã sang tháng 1 thì mua trước hay sau Tết cũng cùng mức 10%. Câu "mua nhanh kẻo sau Tết thuế tăng" lúc đó không còn đúng.
+- **Mốc thuế là 1/1, không phải Tết.** Câu "mua nhanh kẻo sau Tết thuế tăng" không còn đúng.
 - **Xe trên 125 cc không liên quan.** Air Blade 160, SH160i, Exciter 155 trước giờ vẫn chịu 10%. Danh sách xe nào dính, xe nào không có trong bài [quy định mới từ 1/1/2027](/blog/quy-dinh-giao-thong-moi-tu-1-1-2027).
 
-Nếu đã chọn được xe đúng giá và cửa hàng xuất hóa đơn kịp trong ngày 31/12/2026, mua luôn là hợp lý. Không kịp thì thôi, đừng để bị giục.
+Cửa hàng nào vẫn lấy thuế ra giục bạn chốt sớm thì cứ hỏi lại: hóa đơn ghi VAT bao nhiêu?
 
 ## Ưu đãi Tết 2027: chờ qua Tết thì mất những gì?
 

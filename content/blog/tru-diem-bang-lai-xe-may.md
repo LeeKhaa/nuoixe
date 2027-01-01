@@ -69,7 +69,7 @@ Không phải lỗi nào cũng trừ điểm. Bảng dưới gom các lỗi xe m
 
 Điều bảng này cho thấy mà nhiều bài tổng hợp không nói rõ:
 
-- **Lỗi hay gặp nhất lại không trừ điểm.** Không đội mũ bảo hiểm, chở hai người, không bật xi nhan khi chuyển làn, quá tốc độ dưới {{sl.phat-xm-toc-do-nguong}}, đỗ xe sai chỗ: chỉ phạt tiền. Vì vậy nhiều người đi xe nhiều năm vẫn còn đủ 12 điểm.
+- **Lỗi hay gặp nhất lại không trừ điểm.** Không đội mũ bảo hiểm, chở hai người, không bật xi nhan khi chuyển làn, quá tốc độ dưới {{sl.phat-xm-toc-do-nguong}}, đỗ xe sai chỗ ([dừng xe và đỗ xe khác nhau thế nào](/blog/dung-xe-va-do-xe-khac-nhau-the-nao)): chỉ phạt tiền. Vì vậy nhiều người đi xe nhiều năm vẫn còn đủ 12 điểm.
 - **Lỗi nặng nhất cũng không trừ điểm, mà tước bằng.** Nồng độ cồn mức cao nhất, không chịu thổi nồng độ cồn, lạng lách đánh võng, nẹt pô trong khu dân cư bị tước quyền sử dụng bằng lái nhiều tháng thay vì trừ điểm.
 - **Ba lần vượt đèn đỏ trong 12 tháng là hết điểm.** 4 + 4 + 4 = 12. Tương tự với cầm điện thoại khi lái, một lỗi mà camera phạt nguội cũng ghi được.
 - **Một lần có cồn ở mức giữa là mất 10 điểm**, chỉ cần thêm một lỗi 2 điểm bất kỳ trong năm đó là hết.
@@ -130,6 +130,6 @@ Các bước trên theo hướng dẫn đăng trên Báo Luật sư Việt Nam (
 ## Nên làm gì để giữ đủ điểm?
 
 - **Mở VNeID xem điểm vài tháng một lần**, nhất là sau khi đi qua tuyến có camera. Biết sớm mình còn 8 hay 4 điểm thì cẩn thận hơn trong 12 tháng tới.
-- **Tránh đúng ba lỗi trừ 4 điểm hay gặp**: vượt đèn đỏ, cầm điện thoại khi lái, đã uống rượu bia thì không lái. Muốn dùng bản đồ khi đi đường, đọc [gắn điện thoại lên xe máy có bị phạt không](/blog/gan-dien-thoai-len-xe-may-co-bi-phat-khong).
+- **Tránh đúng ba lỗi trừ 4 điểm hay gặp**: vượt đèn đỏ, cầm điện thoại khi lái, đã uống rượu bia thì không lái (xem [uống bia bao lâu hết nồng độ cồn](/blog/uong-bia-bao-lau-het-nong-do-con)). Muốn dùng bản đồ khi đi đường, đọc [gắn điện thoại lên xe máy có bị phạt không](/blog/gan-dien-thoai-len-xe-may-co-bi-phat-khong).
 
 Các quy định khác về bằng lái, đăng ký xe và mức phạt được gom ở trang [luật xe máy](/luat-xe-may). Muốn biết một lỗi cụ thể bị phạt bao nhiêu tiền và có trừ điểm không, tra ngay ở [bảng mức phạt xe máy](/muc-phat-xe-may).

@@ -117,9 +117,9 @@ Feliz II khác hẳn về cách nạp điện: xe dùng loại pin đổi đư�
 
 Pin chính của Feliz 2027 **nằm cố định dưới sàn**, không xách lên phòng được. Bạn cần ổ điện ngay chỗ để xe và nơi đó cho phép sạc. Bản Feliz 2025 cùng dung lượng pin cần khoảng {{sl.feliz27-gio-sac}} để đầy, tức là gần trọn một đêm. Không lo được chỗ sạc thì đừng chọn xe này, dù giá có tốt đến đâu.
 
-## Mua trước hay sau ngày 1/1/2027?
+## Từ 1/1/2027 giá có đổi không?
 
-**Định mua sẵn rồi thì mua trong tháng 12 lợi hơn một chút, nhưng không đáng để vội.** Giá hiện nay tính VAT 8%, mà mức này chỉ áp dụng đến hết 31/12/2026. Nếu VinFast giữ nguyên giá trước thuế, xe tăng chưa tới 1 triệu đồng khi VAT về 10%. Đến ngày {{sl.feliz27-gia.ngay}} chúng tôi chưa thấy hãng công bố giá cho tháng 1. Các thay đổi khác có trong bài [quy định mới từ 1/1/2027](/blog/quy-dinh-giao-thong-moi-tu-1-1-2027).
+**Có thể tăng nhẹ, nên hỏi lại giá trước khi đặt cọc.** Giá trong bài là giá hãng công bố khi VAT còn 8%, tra ngày {{sl.feliz27-gia.ngay}}. Từ 1/1/2027 xe máy điện chịu lại VAT 10%. Nếu VinFast giữ nguyên giá trước thuế, xe tăng chưa tới 1 triệu đồng. Các thay đổi khác có trong bài [quy định mới từ 1/1/2027](/blog/quy-dinh-giao-thong-moi-tu-1-1-2027).
 
 ![VinFast Feliz 2027 màu trắng nhìn chéo từ phía trước](anh-4)
 

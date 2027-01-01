@@ -20,6 +20,14 @@ Công cụ rà: `npm run build && node scripts/kiem-seo.js` (thêm `--chi-tiet` 
 
 ## Nhật ký
 
+### 2027-01-01 — NHANH (SEO Executive, thứ Sáu)
+- **Build/test**: `main` dda3428, `npm test` 360 test, 0 lỗi (1 bỏ qua), 1.333 file HTML, sitemap 1.063 URL, 7 redirect, sâu nhất 3 click.
+- **Rà toàn site**: P0 0 · P1 0 · P2 81 (ảnh xoay 360° ô tô > 200 KB, như hôm qua).
+- **GSC** (Windsor): 24–30/12 lần lượt 2, 3, 0, 2, 0, 3, 1 hiển thị, chưa hồi. Gmail không có thư Search Console trong 12 ngày qua.
+- **Lập chỉ mục** (`inspect_url`, 2 URL): bài quy định 1/1/2027 "Submitted and indexed", đọc lần cuối 25/12; bài nồng độ cồn đăng sáng nay Google chưa biết.
+- **Việc tự động**: giá xăng trễ với kỳ đổi giá lúc 0h (lịch chỉ chạy 15:05) → đã chạy tay. Kỳ 0h rất hiếm nên chưa đổi lịch.
+- **Chờ duyệt**: PR #160 (câu sai ở /kiem-dinh-khi-thai), PR #152 (/bang-so-lieu).
+
 ### 2026-12-31 — NHANH (SEO Executive, thứ Năm)
 - **Build/test**: `main` 3996725, `npm test` 360 test, 0 lỗi (1 bỏ qua), 1.330 file HTML, sitemap 1.060 URL, 7 redirect, sâu nhất 3 click.
 - **Rà toàn site**: P0 0 · P1 0 · P2 81 (ảnh xoay 360° ô tô > 200 KB, như hôm qua).
