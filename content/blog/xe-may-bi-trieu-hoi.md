@@ -18,8 +18,7 @@ anh:
     alt: "Mặt đồng hồ xe Honda SH đời 2027, tốc độ hiện số 0"
   - pexels: "12741656"
     alt: "Kỹ thuật viên kiểm tra xe tay ga trên bàn nâng"
-  - ai: "a Vietnamese man seen from behind crouching down to inspect the frame under the lifted seat of a used scooter, a row of second-hand scooters parked in front of a small shophouse in Vietnam, daylight, no signboards, no license plates, no text anywhere"
-    seed: 1
+  - tim: "yamaha motorbike parked vietnam"
     alt: "Người mua cúi xem kỹ chiếc xe máy cũ trước cửa hàng"
 summary: "Chiếc xe vẫn nổ máy, vẫn chạy êm, nên ít ai nghĩ nó đang nằm trong một đợt sửa lỗi của hãng. Xe máy bị triệu hồi thường chỉ được báo cho người đứng tên mua đầu tiên, còn người mua lại thì dễ bị bỏ sót. Lấy giấy đăng ký xe ra và thử tra theo các bước bên dưới, biết đâu xe bạn đang chờ được sửa."
 faq:
