@@ -7,6 +7,7 @@ import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { build } from '../scripts/build.js';
 import { routes } from '../app/routes.js';
+import { vnToday } from '../app/models/moc.model.js';
 import { ron95, dau } from '../app/models/xang.model.js';
 import { fuelMonthly } from '../app/models/chiphi.model.js';
 import { formatSo, formatVND } from '../app/models/so.js';
@@ -510,6 +511,12 @@ test('giá lăn bánh riêng từng xe: 1 trang cho mỗi xe đang bán, số kh
   assert.ok(read('/sitemap.xml').includes('/gia-lan-banh/vision<'));
 });
 
+// Từ 01/03/2027 (Thông tư 108) trang tự đổi sang đề mới theo ngày dựng web
+const DE_MOI = vnToday() >= '2027-03-01';
+const coDe = (html, [cau, phut, dat]) => {
+  for (const [dt, dd] of [['Đề thi', `${cau} câu`], ['Thời gian', `${phut} phút`], ['Đạt khi đúng', `${dat}/${cau}`]]) assert.ok(html.includes(`<dt>${dt}</dt><dd>${dd}</dd>`), `${dt}: ${dd}`);
+};
+
 test('thi bằng lái: tổng quan, thi thử, 6 chương, 250 trang câu; đáp án đúng theo dữ liệu, có nguồn', () => {
   const D = JSON.parse(fs.readFileSync(new URL('../data/thi-bang-lai.json', import.meta.url), 'utf8'));
   assert.equal(D.questions.length, 250);
@@ -518,13 +525,11 @@ test('thi bằng lái: tổng quan, thi thử, 6 chương, 250 trang câu; đáp
   const hub = read('/thi-bang-lai-xe-may/index.html');
   // Trang gốc xe máy là trang ôn tập hạng A1; hạng A ở /hang-a (noindex vì chung bộ câu)
   assert.match(hub, /<h1 class="pg-h1">Ôn thi bằng lái hạng A1<\/h1>/);
-  assert.match(hub, /<dt>Đề thi<\/dt><dd>25 câu<\/dd>/);
-  assert.match(hub, /<dt>Thời gian<\/dt><dd>19 phút<\/dd>/);
-  assert.match(hub, /<dt>Đạt khi đúng<\/dt><dd>21\/25<\/dd>/);
+  coDe(hub, DE_MOI ? [40, 27, 36] : [25, 19, 21]);
   assert.match(hub, /href="\/thi-bang-lai-xe-may\/250-cau"/);
   assert.match(hub, /href="\/thi-bang-lai-xe-may\/thi-thu\?hang=A1"/);
   const hA = read('/thi-bang-lai-xe-may/hang-a/index.html');
-  assert.match(hA, /<dt>Đạt khi đúng<\/dt><dd>23\/25<\/dd>/);
+  coDe(hA, DE_MOI ? [40, 27, 36] : [25, 19, 23]);
   assert.ok(hA.includes('<meta name="robots" content="noindex, follow">'));
   // Trang 250 câu: đủ câu, có đáp án trong HTML (ẩn tới khi bật), mỗi câu dẫn tới trang câu
   const bo = read('/thi-bang-lai-xe-may/250-cau/index.html');
@@ -551,12 +556,10 @@ test('thi bằng lái ô tô hạng B: 600 trang câu, 7 chương, quy tắc 30 
   for (const s of ['quy-dinh-chung', 'bien-bao', 'sa-hinh', 'ky-thuat-lai-xe', 'cau-tao-sua-chua', 'van-hoa-giao-thong', 'cau-diem-liet']) assert.ok(fs.existsSync(new URL(`../dist/thi-bang-lai-o-to/${s}/index.html`, import.meta.url)), s);
   const hub = read('/thi-bang-lai-o-to/index.html');
   assert.match(hub, /<h1 class="pg-h1">Ôn thi bằng lái hạng B<\/h1>/);
-  assert.match(hub, /<dt>Đề thi<\/dt><dd>30 câu<\/dd>/);
-  assert.match(hub, /<dt>Thời gian<\/dt><dd>20 phút<\/dd>/);
-  assert.match(hub, /<dt>Đạt khi đúng<\/dt><dd>27\/30<\/dd>/);
+  coDe(hub, DE_MOI ? [50, 33, 45] : [30, 20, 27]);
   assert.match(hub, /<dt>Bộ đề<\/dt><dd>600 câu<\/dd>/);
   assert.match(hub, /không còn thi mô phỏng/);
-  assert.match(hub, /Từ 01\/03\/2027: đề 50 câu, 33 phút, đúng từ 45\/50 câu/);
+  if (!DE_MOI) assert.match(hub, /Từ 01\/03\/2027: đề 50 câu, 33 phút, đúng từ 45\/50 câu/);
   assert.match(hub, /data-gx-store="motomath:gplx-b"/);
   assert.match(hub, /href="\/thi-bang-lai-o-to\/thi-thu\?hang=B"/);
   assert.match(hub, /<form class="gh-find"[^>]* action="\/thi-bang-lai-o-to\/600-cau"/);
@@ -567,7 +570,7 @@ test('thi bằng lái ô tô hạng B: 600 trang câu, 7 chương, quy tắc 30 
   const c1 = read('/thi-bang-lai-o-to/hang-c1/index.html');
   assert.match(c1, /<dt>Đề thi<\/dt><dd>35 câu<\/dd>/);
   assert.match(c1, /href="\/thi-bang-lai-o-to\/thi-thu\?hang=C1"/);
-  assert.match(c1, /số liệu hạng C1 sẽ cập nhật/);
+  assert.match(c1, DE_MOI ? /Đề thi thử sẽ chuyển sang cấu trúc mới khi bộ đề mới được ban hành/ : /số liệu hạng C1 sẽ cập nhật/);
   // Trang chọn hạng: nút Ôn tập vào đúng trang của hạng
   const chung = read('/thi-bang-lai/index.html');
   assert.match(chung, /href="\/thi-bang-lai-o-to\/hang-c1" aria-label="Ôn tập hạng C1"/);
