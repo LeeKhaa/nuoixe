@@ -1025,6 +1025,8 @@ body.gx-focus .chat-launcher { display: none; }
 .sl-sec h2 { margin: 0; font-size: 20px; }
 .sl-t code { font-size: 15px; white-space: nowrap; }
 .sl-t td:nth-child(2) { color: var(--muted); }
+.sl-ngay { display: block; font-size: 13px; color: var(--muted); white-space: nowrap; }
+.sl-chep { display: inline-flex; gap: var(--space-2); }
 /* Ôn tập, mẹo nhớ, lệ phí thi */
 .gx-verdict { margin: var(--space-1) 0 0; padding: 10px 14px; border-radius: var(--radius-sm); font-size: 15px; line-height: 22px; font-weight: 600; }
 .gx-verdict.is-ok { background: var(--success-soft); color: var(--on-success-soft); }
