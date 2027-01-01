@@ -111,8 +111,8 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
   - Title, 3 phương án: "…? Xem trước khi dắt xe" (chọn: nguyên cụm tìm kiếm ở đầu, mời xem, không lộ đáp án); "…? Ngủ dậy chưa chắc đã ổn" (bỏ: lộ một phần ý); "…? Đừng tin cảm giác tỉnh" (bỏ: lộ ý chính).
   - Kiểm trùng: tru-diem-bang-lai-xe-may và /muc-phat-xe-may chỉ nói mức phạt, chưa trang nào nói thời gian hết cồn. Bài mới link sang cả hai.
   - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: bảng giờ theo số lon tính từ 22h, ghép tốc độ giảm cồn với ngưỡng phạt Việt Nam cho thấy phần lớn thời gian chờ nằm ở đoạn cuối, giải thích vì sao mỗi nguồn một con số; (3) số có nguồn, phần tự tính ghi rõ; (4) ba mức phạt khớp data/phat-xe-may.json và LuatVietnam; (4b) khác nhóm hai bài còn lại; (4c) nêu rõ là ước tính, ai cần đợi lâu hơn, không dùng làm giấy phép lái xe; (5) không trùng; (6) link /muc-phat-xe-may, /muc-phat-o-to, /luat-xe-may, 2 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: không chạy gói, rà theo tiêu chí trong dang-bai.md.
-  - Ảnh: Pexels 38541841 (thumbnail, quán bia đêm phố Tạ Hiện), 1483768 (lon bia và bánh mì ở Hà Nội), 18589661 (phố Hà Nội nắng sớm), 33837421 (khách ngồi sau xe ôm công nghệ). Đã xem từng ảnh.
-  - Lỗi gặp: từ 1/1/2027 `tests/build.test.js` trượt vì chờ chữ "Honda Vision 2026", làm workflow ảnh dừng. Đã nhờ sửa ở việc riêng, lượt viết không sửa test.
+  - Ảnh: Pexels 31725358 (thumbnail, quán bia ven phố; bỏ 38541841 vì lộ biển số người chạy xe), 1483768 (lon bia và bánh mì ở Hà Nội), 18589661 (phố Hà Nội nắng sớm), 33837421 (khách ngồi sau xe ôm công nghệ). Đã xem từng ảnh.
+  - Lỗi gặp: từ 1/1/2027 `tests/build.test.js` trượt vì chờ chữ "Honda Vision 2026", làm workflow ảnh dừng. Đã sửa ở việc riêng (PR #164), lượt viết không sửa test.
 - **Việc cần quyết định (code)**: ô `sl.*` chỉ hiện 1 chữ số lẻ nên ngưỡng 0,25 mg/lít khí thở phải viết bằng chữ. Nên cho khai số chữ số lẻ ở từng ô.
 
 ### 2026-12-31

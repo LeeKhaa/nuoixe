@@ -8,8 +8,8 @@ category: luat-xe
 tool: /muc-phat-xe-may
 cars: []
 anh:
-  - pexels: "38541841"
-    alt: "Người đi xe máy ngang quán bia đêm ở phố Tạ Hiện"
+  - pexels: "31725358"
+    alt: "Quán bia mở cửa sát vỉa hè, treo cờ Việt Nam"
   - pexels: "1483768"
     alt: "Hai lon bia và bánh mì trên bàn quán ở Hà Nội"
   - pexels: "18589661"
