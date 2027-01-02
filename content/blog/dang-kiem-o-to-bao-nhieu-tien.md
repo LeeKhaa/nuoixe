@@ -8,14 +8,16 @@ category: o-to
 tool: /chi-phi-nuoi-o-to
 cars: []
 anh:
-  - tim: "car vietnam street parked sedan hanoi"
-    alt: "Ô tô con trên đường phố Việt Nam"
-  - tim: "vietnamese dong money hand"
-    alt: "Tiền Việt Nam chuẩn bị trả phí đăng kiểm"
-  - tim: "vietnam car repair garage mechanic"
-    alt: "Thợ sửa ô tô trong xưởng"
-  - tim: "car headlight vietnam night traffic"
-    alt: "Đèn ô tô trên đường buổi tối"
+  - ai: "a technician in plain blue coveralls and cap, seen from behind, shining a flashlight at the front wheel of a white sedan inside a clean vehicle inspection hall in Vietnam, plain bare walls, daylight, no signboards, no text anywhere, no license plate visible"
+    seed: 1
+    alt: "Nhân viên soi đèn kiểm tra bánh trước ô tô khi đăng kiểm"
+  - pixabay: "3044456"
+    alt: "Máy tính và tiền Việt Nam để cộng các khoản đăng kiểm"
+  - ai: "close-up of the gloved hands of a mechanic replacing a brake pad on the disc brake of a car, wheel removed, small repair workshop in Vietnam, plain blurred background, daylight, no text anywhere"
+    seed: 1
+    alt: "Thợ thay má phanh ô tô trước khi kiểm định lại"
+  - pexels: "8060198"
+    alt: "Ô tô bật đèn trên phố Hà Nội lúc chập tối"
 summary: "Hỏi đăng kiểm ô tô bao nhiêu tiền, bạn sẽ gặp đủ loại con số, và nhiều bảng tính trên mạng vừa lỗi thời ngay ngày đầu năm. Khó chịu hơn là cảnh xe trượt, sửa xong quay lại mới biết phải móc ví thêm lần nữa. Xem từng khoản phải trả và cách tránh lần thứ hai trước khi bạn lái xe tới trạm."
 faq:
   - q: "Ô tô mới mua có phải mang đi đăng kiểm không?"
@@ -65,7 +67,7 @@ Số chỗ ở đây không tính ghế lái. Quyết định không giải thí
 
 Cột tiền là phép tính của bài, dựa trên giá trần. Trạm thu thấp hơn thì khoản này cũng giảm theo. Lệ phí cấp giấy không nhân lên, vì bạn chỉ nhận giấy một lần khi xe đạt.
 
-![Thợ sửa ô tô trong xưởng](anh-3)
+![Thợ thay má phanh ô tô trước khi kiểm định lại](anh-3)
 
 Từ bảng này có thể rút ra hai điều khi lên lịch:
 
@@ -98,7 +100,7 @@ Khi xe trượt, cơ sở đăng kiểm phải đưa thông báo ghi rõ mục n
 4. **Khí thải.** Xe lâu chưa bảo dưỡng thì thay dầu, xem lọc gió trước. Tiền Phong cũng khuyên vệ sinh kim phun và đường xả. Xe khói đen hoặc báo đèn động cơ thì phải sửa trước khi đi.
 5. **Đồ đã độ.** Đèn, ghế, thùng xe khác nguyên bản thì gọi hỏi trạm trước xem có phải làm hồ sơ cải tạo không.
 
-![Đèn ô tô trên đường buổi tối](anh-4)
+![Ô tô bật đèn trên phố Hà Nội lúc chập tối](anh-4)
 
 Xe đời 2017 đến 2021 chạy ở Hà Nội và TP.HCM nên làm kỹ mục thứ tư, vì nhóm này phải đạt khí thải mức cao hơn từ 1/1/2027. Chi tiết nằm trong bài [bỏ tem kiểm định ô tô](/blog/bo-tem-kiem-dinh-o-to).
 
@@ -114,7 +116,7 @@ Bảng dưới tính cho xe con không kinh doanh vận tải, dùng giá trần
 | Trên 7 đến hai mươi năm | 12 tháng | 1 lần kiểm | {{sl.pdb-l1-12}} |
 | Trên hai mươi năm | 6 tháng | 2 lần kiểm | Nửa mức một năm |
 
-![Tiền Việt Nam chuẩn bị trả phí đăng kiểm](anh-2)
+![Máy tính và tiền Việt Nam để cộng các khoản đăng kiểm](anh-2)
 
 Xe càng cũ càng đi nhiều lần, và mỗi lần lại dễ trượt hơn nếu ít bảo dưỡng. Ai đang định mua ô tô trên 7 năm tuổi nên cộng khoản này vào. Cách đóng phí đường bộ nhiều năm để được bớt có trong bài [phí đường bộ ô tô](/blog/phi-duong-bo-o-to).
 
