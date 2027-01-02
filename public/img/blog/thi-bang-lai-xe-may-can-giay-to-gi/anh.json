@@ -1,0 +1,108 @@
+{
+  "hash": "d75f81060bb2",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:vietnam student helmet motorbike:1:",
+      "nguon": "pexels",
+      "query": "vietnam student helmet motorbike",
+      "chon": 1,
+      "chosen": "pexels:34022704",
+      "ungVien": [
+        "pexels:34022704",
+        "pexels:30726394",
+        "pexels:34022698",
+        "pexels:30407660",
+        "pexels:14020941",
+        "pexels:37881461",
+        "pexels:36660890",
+        "pexels:32123175",
+        "pixabay:6950344",
+        "pixabay:5843476",
+        "pixabay:7379683",
+        "pixabay:8104131"
+      ],
+      "moTa": "Young Vietnamese students in uniform enjoying a cheerful moment together with a scooter outdoors.",
+      "credit": "Ảnh: KYMCO Việt Nam · Pexels",
+      "artist": "KYMCO Việt Nam",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/vietnamese-students-with-scooter-smiling-outdoors-34022704/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "ai:a young Vietnamese man seen from behind standing in front of a small camera on a stand at a reception desk in a bright exam center hallway in Vietnam, a staff member sitting at the desk, no signboards, no text anywhere, blank walls:1",
+      "nguon": "ai",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): a young Vietnamese man seen from behind standing in front of a small camera on a stand at a reception desk in a bright exam center hallway in Vietnam, a staff member sitting at the desk, no signboards, no text anywhere, blank walls",
+      "credit": "Ảnh minh họa tạo bằng AI",
+      "artist": "AI",
+      "license": "Ảnh tạo bằng AI",
+      "source": ""
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "ai:close-up of hands putting a switched-off black smartphone into a small grey metal locker with a key, plain hallway, blank surfaces, no text anywhere:1",
+      "nguon": "ai",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): close-up of hands putting a switched-off black smartphone into a small grey metal locker with a key, plain hallway, blank surfaces, no text anywhere",
+      "credit": "Ảnh minh họa tạo bằng AI",
+      "artist": "AI",
+      "license": "Ảnh tạo bằng AI",
+      "source": ""
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "tim:doctor examining patient vietnam clinic:1:",
+      "nguon": "pexels",
+      "query": "doctor examining patient vietnam clinic",
+      "chon": 1,
+      "chosen": "pexels:8923173",
+      "ungVien": [
+        "pexels:8923173",
+        "pexels:7579824",
+        "pexels:8460125",
+        "pexels:14558560",
+        "pexels:8460084",
+        "pexels:5996651",
+        "pexels:8313446",
+        "pexels:15277947",
+        "pixabay:5906819",
+        "pixabay:4099432",
+        "pixabay:1822458",
+        "pixabay:1807543"
+      ],
+      "moTa": "A medical professional examining a patient in a clinic, focusing on health assessment.",
+      "credit": "Ảnh: cottonbro studio · Pexels",
+      "artist": "cottonbro studio",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/woman-looking-at-man-s-face-8923173/"
+    }
+  ]
+}
