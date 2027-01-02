@@ -1,0 +1,74 @@
+{
+  "hash": "e0e8773283a6",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "ai:a technician in plain blue coveralls and cap, seen from behind, shining a flashlight at the front wheel of a white sedan inside a clean vehicle inspection hall in Vietnam, plain bare walls, daylight, no signboards, no text anywhere, no license plate visible:1",
+      "nguon": "ai",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): a technician in plain blue coveralls and cap, seen from behind, shining a flashlight at the front wheel of a white sedan inside a clean vehicle inspection hall in Vietnam, plain bare walls, daylight, no signboards, no text anywhere, no license plate visible",
+      "credit": "Ảnh minh họa tạo bằng AI",
+      "artist": "AI",
+      "license": "Ảnh tạo bằng AI",
+      "source": ""
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pixabay:3044456",
+      "nguon": "pixabay",
+      "moTa": "computer, money, vietnam",
+      "credit": "Ảnh: 6437364 · Pixabay",
+      "artist": "6437364",
+      "license": "Giấy phép Pixabay",
+      "source": "https://pixabay.com/photos/computer-money-vietnam-3044456/"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "ai:a mechanic in gray work clothes seen from behind, standing under a silver sedan raised on a two-post car lift and looking up at the underside of the car, small repair workshop in Vietnam, plain bare walls, daylight, no signboards, no text anywhere:1",
+      "nguon": "ai",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): a mechanic in gray work clothes seen from behind, standing under a silver sedan raised on a two-post car lift and looking up at the underside of the car, small repair workshop in Vietnam, plain bare walls, daylight, no signboards, no text anywhere",
+      "credit": "Ảnh minh họa tạo bằng AI",
+      "artist": "AI",
+      "license": "Ảnh tạo bằng AI",
+      "source": ""
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:8060198",
+      "nguon": "pexels",
+      "moTa": "Cityscape of Hanoi at dusk featuring busy streets with cars and motorbikes under illuminated city lights.",
+      "credit": "Ảnh: Anh Tuan · Pexels",
+      "artist": "Anh Tuan",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/cars-traveling-on-city-road-during-dusk-8060198/"
+    }
+  ]
+}
