@@ -15,15 +15,15 @@ anh:
   - url: "https://static-cms-prod.vinfastauto.com/statics/e-scooter/rasad/hinh-anh-vinfast-rasad-highlight-02-dong-ho-20261117.webp"
     ghi_cong: "VinFast"
     trang: "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-rasad"
-    alt: "Màn hình đồng hồ trên xe VinFast Rasad"
+    alt: "Tay lái và màn hình VinFast Rasad khi xe sẵn sàng chạy"
   - url: "https://static-cms-prod.vinfastauto.com/vinfast-sadie-banner-v3.webp"
     ghi_cong: "VinFast"
     trang: "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-sadie"
-    alt: "Xe máy điện VinFast Sadie"
+    alt: "VinFast Sadie màu nâu, dáng cổ điển, sàn để chân phẳng"
   - url: "https://static-cms-prod.vinfastauto.com/statics/e-scooter/rasad/hinh-anh-vinfast-rasad-highlight-01-cop-xe-20261117.webp"
     ghi_cong: "VinFast"
     trang: "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-rasad"
-    alt: "Cốp dưới yên xe VinFast Rasad"
+    alt: "Cốp rộng dưới yên VinFast Rasad khi mở nắp"
 summary: "Tra VinFast Rasad giá bao nhiêu, bạn sẽ thấy hai con số cách nhau khá xa dù xe mới ra mắt chưa lâu. Lạ hơn, ngay trong nhà VinFast có một mẫu rẻ hơn hẳn mà nhiều dòng thông số lại y hệt. Xem bảng đặt hai xe cạnh nhau và những câu cần hỏi trước khi bạn chuyển tiền cọc."
 faq:
   - q: "VinFast Rasad có thuê pin được không?"
@@ -67,7 +67,7 @@ Người ở hai thành phố lớn để ý dòng biển số: xe trị giá tr
 
 Điểm dễ chịu là hai viên pin {{sl.rsd-pin}} đều nằm sẵn trong giá. Với Feliz 2027, muốn đạt quãng đường quảng cáo thì phải mua thêm pin phụ.
 
-![Màn hình đồng hồ trên xe VinFast Rasad](anh-2)
+![Tay lái và màn hình VinFast Rasad khi xe sẵn sàng chạy](anh-2)
 
 | Mỗi ngày đi | Bao lâu sạc một lần | Tiền điện mỗi ngày | Tiền xăng Honda Vision mỗi ngày |
 |---|---|---|---|
@@ -83,7 +83,7 @@ Bảng cũng cho thấy một sự thật hơi phũ: **người đi 15 km mỗi 
 
 **Hai xe chung công suất, chung dung lượng pin, chung quãng đường và tốc độ công bố. Phần chênh chủ yếu mua cốp rộng, màn hình lớn và dáng xe.** Sadie ra mắt cùng ngày với Rasad, giá hiện nay {{sl.rsd-sadie}}.
 
-![Xe máy điện VinFast Sadie](anh-3)
+![VinFast Sadie màu nâu, dáng cổ điển, sàn để chân phẳng](anh-3)
 
 | | Rasad | Sadie |
 |---|---|---|
@@ -109,7 +109,7 @@ Số liệu theo trang sản phẩm VinFast và bài của Tiền Phong tháng 1
 
 Tải trọng {{sl.rsd-tai}} gồm cả người lái, người ngồi sau và hành lý. Chính VinFast lấy hai người, mỗi người {{sl.rsd-nguoi}}, để thử leo dốc: chừng đó là vừa chạm mức. Cốp rộng mà chất thêm đồ đi chơi xa thì xe đã vượt mức hãng cho phép.
 
-![Cốp dưới yên xe VinFast Rasad](anh-4)
+![Cốp rộng dưới yên VinFast Rasad khi mở nắp](anh-4)
 
 Chở quá tải làm xe phanh dài hơn, lốp và giảm xóc nhanh hỏng, pin cũng tụt nhanh. Nếu hai vợ chồng định dùng xe đi phượt, hãy cộng cân nặng cả hai với đồ mang theo trước khi chọn. Cách sắp đồ cho chuyến dài có trong bài [đi xe máy đường dài cần chuẩn bị gì](/blog/di-xe-may-duong-dai-can-chuan-bi-gi).
 
