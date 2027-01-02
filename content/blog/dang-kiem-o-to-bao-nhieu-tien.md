@@ -10,12 +10,12 @@ cars: []
 anh:
   - ai: "a technician in plain blue coveralls and cap, seen from behind, shining a flashlight at the front wheel of a white sedan inside a clean vehicle inspection hall in Vietnam, plain bare walls, daylight, no signboards, no text anywhere, no license plate visible"
     seed: 1
-    alt: "Nhân viên soi đèn kiểm tra bánh trước ô tô khi đăng kiểm"
+    alt: "Nhân viên soi đèn kiểm tra đầu xe ô tô khi đăng kiểm"
   - pixabay: "3044456"
     alt: "Máy tính và tiền Việt Nam để cộng các khoản đăng kiểm"
-  - ai: "close-up of the gloved hands of a mechanic replacing a brake pad on the disc brake of a car, wheel removed, small repair workshop in Vietnam, plain blurred background, daylight, no text anywhere"
+  - ai: "a mechanic in gray work clothes seen from behind, standing under a silver sedan raised on a two-post car lift and looking up at the underside of the car, small repair workshop in Vietnam, plain bare walls, daylight, no signboards, no text anywhere"
     seed: 1
-    alt: "Thợ thay má phanh ô tô trước khi kiểm định lại"
+    alt: "Thợ xem gầm ô tô trên cầu nâng trước khi kiểm định lại"
   - pexels: "8060198"
     alt: "Ô tô bật đèn trên phố Hà Nội lúc chập tối"
 summary: "Hỏi đăng kiểm ô tô bao nhiêu tiền, bạn sẽ gặp đủ loại con số, và nhiều bảng tính trên mạng vừa lỗi thời ngay ngày đầu năm. Khó chịu hơn là cảnh xe trượt, sửa xong quay lại mới biết phải móc ví thêm lần nữa. Xem từng khoản phải trả và cách tránh lần thứ hai trước khi bạn lái xe tới trạm."
@@ -67,7 +67,7 @@ Số chỗ ở đây không tính ghế lái. Quyết định không giải thí
 
 Cột tiền là phép tính của bài, dựa trên giá trần. Trạm thu thấp hơn thì khoản này cũng giảm theo. Lệ phí cấp giấy không nhân lên, vì bạn chỉ nhận giấy một lần khi xe đạt.
 
-![Thợ thay má phanh ô tô trước khi kiểm định lại](anh-3)
+![Thợ xem gầm ô tô trên cầu nâng trước khi kiểm định lại](anh-3)
 
 Từ bảng này có thể rút ra hai điều khi lên lịch:
 

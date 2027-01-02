@@ -127,7 +127,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
   - Title, 3 phương án: "…? Coi chừng trả hai lần" (chọn: nguyên cụm tìm kiếm ở đầu, đúng phần kiểm định lại trong bài, không lộ giá); "…? Bảng cũ vừa hết đúng" (bỏ: khó hiểu); "…? Xem kỹ trước khi đi" (bỏ: chung chung).
   - Kiểm trùng: bài bỏ tem kiểm định nói cách tra hạn và mức phạt, bài phí đường bộ nói phí đường bộ; cả hai chỉ nhắc giá kiểm định một câu. Bài mới link sang cả hai.
   - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: tính lại tổng tiền theo VAT 10% (các báo tìm được vẫn ghi theo 8%), tiền trả thêm khi quay lại trong ngày so với hôm khác, tổng tiền theo tuổi xe, so mức nay với năm 2025 gồm cả lệ phí; (3) số có nguồn, phần tự tính ghi rõ; (4) đối chiếu Quyết định 1838/QĐ-BXD (giá xe tải dưới 4 tấn lấy theo văn bản, VnExpress ghi lệch) và Điều 7, 9 Thông tư 30/2026/TT-BXD; (4b) khác nhóm hai bài còn lại; (4c) nói rõ chưa có quy định ghi thẳng việc từ chối xe nợ phạt nguội, chưa có tỷ lệ trượt cả năm 2026, chưa rõ xe hybrid thuộc nhóm giá nào; (5) không trùng; (6) link /chi-phi-nuoi-o-to, /muc-phat-o-to, 2 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: không chạy gói, rà theo tiêu chí trong dang-bai.md.
-  - Ảnh: @@ANH@@
+  - Ảnh: Pixabay 3044456 (máy tính và tiền Việt Nam, đã dùng ở bài khác), Pexels 8060198 (phố Hà Nội chập tối), 2 ảnh AI (nhân viên kiểm tra đầu xe làm thumbnail, thợ xem gầm xe trên cầu nâng) vì kho không có cảnh đăng kiểm hay xưởng ô tô ở Việt Nam. Ảnh AI thợ thay má phanh bị bỏ vì vẽ sai cụm phanh. Đã xem từng ảnh.
 - **Việc dở**: khi VinFast công bố giá theo VAT 10% thì sửa giá Rasad, Sadie, Feliz 2027 cùng lúc.
 
 ### 2027-01-01
