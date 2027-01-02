@@ -8878,6 +8878,110 @@
           "quote": "cốp 26 lít"
         }
       ]
+    },
+    {
+      "key": "gtt-dt-tu",
+      "value": 5000000,
+      "unit": "đ",
+      "note": "Mức phạt người dự sát hạch mang điện thoại vào phòng thi lý thuyết, điểm k khoản 3 Điều 39 NĐ 168/2024 (thấp nhất)",
+      "checked": "2027-01-02",
+      "sources": [
+        {
+          "url": "https://lsvn.vn/mang-dien-thoai-di-dong-vao-phong-sat-hach-lai-xe-co-the-bi-xu-phat-den-10-trieu-dong-a154513.html",
+          "quote": "phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng"
+        }
+      ]
+    },
+    {
+      "key": "gtt-dt-den",
+      "value": 10000000,
+      "unit": "đ",
+      "note": "Mức phạt người dự sát hạch mang điện thoại vào phòng thi lý thuyết, điểm k khoản 3 Điều 39 NĐ 168/2024 (cao nhất)",
+      "checked": "2027-01-02",
+      "sources": [
+        {
+          "url": "https://lsvn.vn/mang-dien-thoai-di-dong-vao-phong-sat-hach-lai-xe-co-the-bi-xu-phat-den-10-trieu-dong-a154513.html",
+          "quote": "phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng"
+        }
+      ]
+    },
+    {
+      "key": "gtt-quet",
+      "value": 20,
+      "unit": "giây",
+      "note": "Thời gian xác thực tối đa mỗi lượt, Gia Lai chạy thử (Báo Xây dựng 01/01/2027)",
+      "checked": "2027-01-02",
+      "sources": [
+        {
+          "url": "https://baoxaydung.vn/gia-lai-san-sang-trien-khai-xac-thuc-sinh-trac-hoc-trong-sat-hach-lai-xe-192270101105748851.htm",
+          "quote": "15–20 giây"
+        }
+      ]
+    },
+    {
+      "key": "gtt-dat",
+      "value": 63.4,
+      "unit": "%",
+      "note": "Tỷ lệ đạt sát hạch lái xe năm 2026 cả nước (Cục CSGT, Tuổi Trẻ 31/12/2026)",
+      "checked": "2027-01-02",
+      "sources": [
+        {
+          "url": "https://tuoitre.vn/thi-bang-lai-xe-nam-2027-doi-chieu-khuon-mat-thi-sinh-qua-camera-giam-sat-truc-tuyen-tren-toan-quoc-100261231115415271.htm",
+          "quote": "hơn 5,4 triệu học viên (kết quả đạt 63,4%)"
+        }
+      ]
+    },
+    {
+      "key": "gtt-cc-14",
+      "value": 14,
+      "unit": "tuổi",
+      "note": "Mốc tuổi phải cấp đổi thẻ căn cước, Điều 21 Luật Căn cước 2023 (Hà Tĩnh 22/09/2026)",
+      "checked": "2027-01-02",
+      "sources": [
+        {
+          "url": "https://hatinh.gov.vn/vi/bai-viet/huong-dan-cap-doi-the-can-cuoc-het-han-tren-vneid",
+          "quote": "khi đủ 14 tuổi, 25 tuổi, 40 tuổi và 60 tuổi"
+        }
+      ]
+    },
+    {
+      "key": "gtt-cc-25",
+      "value": 25,
+      "unit": "tuổi",
+      "note": "Mốc tuổi phải cấp đổi thẻ căn cước, Điều 21 Luật Căn cước 2023 (Hà Tĩnh 22/09/2026)",
+      "checked": "2027-01-02",
+      "sources": [
+        {
+          "url": "https://hatinh.gov.vn/vi/bai-viet/huong-dan-cap-doi-the-can-cuoc-het-han-tren-vneid",
+          "quote": "khi đủ 14 tuổi, 25 tuổi, 40 tuổi và 60 tuổi"
+        }
+      ]
+    },
+    {
+      "key": "gtt-cc-40",
+      "value": 40,
+      "unit": "tuổi",
+      "note": "Mốc tuổi phải cấp đổi thẻ căn cước, Điều 21 Luật Căn cước 2023 (Hà Tĩnh 22/09/2026)",
+      "checked": "2027-01-02",
+      "sources": [
+        {
+          "url": "https://hatinh.gov.vn/vi/bai-viet/huong-dan-cap-doi-the-can-cuoc-het-han-tren-vneid",
+          "quote": "khi đủ 14 tuổi, 25 tuổi, 40 tuổi và 60 tuổi"
+        }
+      ]
+    },
+    {
+      "key": "gtt-cc-60",
+      "value": 60,
+      "unit": "tuổi",
+      "note": "Mốc tuổi phải cấp đổi thẻ căn cước, Điều 21 Luật Căn cước 2023 (Hà Tĩnh 22/09/2026)",
+      "checked": "2027-01-02",
+      "sources": [
+        {
+          "url": "https://hatinh.gov.vn/vi/bai-viet/huong-dan-cap-doi-the-can-cuoc-het-han-tren-vneid",
+          "quote": "khi đủ 14 tuổi, 25 tuổi, 40 tuổi và 60 tuổi"
+        }
+      ]
     }
   ]
 }

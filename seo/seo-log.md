@@ -81,6 +81,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 | 2027-01-01 | xe-may-bi-trieu-hoi | xe máy bị triệu hồi |
 | 2027-01-01 | mua-xe-may-cu-hay-moi | mua xe máy cũ hay mới |
 | 2027-01-02 | vinfast-rasad-gia-bao-nhieu | VinFast Rasad giá bao nhiêu |
+| 2027-01-02 | thi-bang-lai-xe-may-can-giay-to-gi | thi bằng lái xe máy cần giấy tờ gì |
 
 ## Title/meta đã sửa (để đo lại sau ≥ 14 ngày)
 
@@ -115,6 +116,12 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
   - Kiểm trùng: site chưa có bài hay trang xe nào về Rasad, Sadie, UC3. Bài Feliz 2027 và thuê pin VinFast nói mẫu khác, bài mới link sang bài Feliz.
   - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: Sadie chung công suất, pin, quãng đường, ABS mà rẻ hơn; Rasad nặng hơn nhưng tải trọng thấp hơn Sadie, hai người lớn là chạm mức; giá mua thật của UC3 thấp hơn Rasad; hai con số quãng đường đo theo hai cách khác nhau; (3) số có nguồn, phần tự tính ghi rõ; (4) biển số, trước bạ, hạng bằng khớp các bài đã có; (4b) khác nhóm hai bài còn lại; (4c) nói rõ chưa có giá theo VAT 10%, thời gian sạc, pin có tháo được không, thử nghiệm so với UC3; (5) không trùng; (6) link /gia-lan-banh, /xe-dien-hay-xe-xang, /chon-xe-may, 1 trang xe, 3 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: không chạy gói, rà theo tiêu chí trong dang-bai.md.
   - Ảnh: 4 ảnh trang sản phẩm Rasad và Sadie của VinFast.
+- **Trưa (12:13)**: viết thi-bang-lai-xe-may-can-giay-to-gi (từ khóa "thi bằng lái xe máy cần giấy tờ gì", phụ "thi bằng lái quét khuôn mặt", "đi thi bằng lái mang gì", "giấy khám sức khỏe lái xe có hạn bao lâu"; https://camnangxeviet.com/blog/thi-bang-lai-xe-may-can-giay-to-gi), chủ đề 2 của kế hoạch (16/25), cụm Thi bằng lái. Đổi góc từ "quy trình sát hạch 2027" sang "cần giấy tờ gì" vì bảng đề mới đã có ở bài bằng lái B 2027 và A1 bao nhiêu câu. 8 ô mới `gtt-*`, tra 2/1/2027 (Luật sư Việt Nam 4/3/2025, Báo Xây dựng 1/1/2027, Tuổi Trẻ 31/12/2026, Cổng thông tin Hà Tĩnh 22/9/2026). GSC 28 ngày: các query "thi bằng lái…" đều dưới 10 hiển thị, chưa có query về giấy tờ.
+  - Title, 3 phương án: "…? Soát lại trước ngày thi" (chọn: nguyên cụm tìm kiếm ở đầu, mời làm theo, không lộ đáp án); "…? Đừng chỉ cầm điện thoại" (bỏ: lộ ý chính); "…? Danh sách cũ không còn đủ" (bỏ: dễ hiểu là hồ sơ đổi).
+  - Kiểm trùng: các bài thi bằng lái đã có nói số câu, tiền, thời gian có bằng, hạng nào. Chưa bài nào nói ngày thi mang gì.
+  - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: bảng từng món theo lúc dùng, vì sao VNeID không nên trông vào (điện thoại bị cấm vào phòng lý thuyết), mốc đổi thẻ căn cước trùng tuổi đi thi, lịch soát theo mốc 7 và 2 ngày làm việc; (3) số có nguồn; (4) đối chiếu Điều 9, 12, 16, 41 và Phụ lục I Thông tư 108/2026/TT-BCA; Nghị định 238/2026 không sửa nội dung Điều 39 Nghị định 168; (4b) khác nhóm hai bài còn lại; (4c) nói rõ chưa có quy định khi máy báo không khớp và chưa rõ VNeID thay thẻ được không; (5) không trùng; (6) link /le-phi-thi-bang-lai, /thi-bang-lai, trang thi thử, 4 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: không chạy gói, rà theo tiêu chí trong dang-bai.md.
+  - Cập nhật kèm: bài quy-dinh-giao-thong-moi-tu-1-1-2027, câu "chưa nói rõ sẽ quét khuôn mặt" thay bằng thông tin mới của Nhân Dân.
+  - Ảnh: ANH_TODO
 - **Việc dở**: khi VinFast công bố giá theo VAT 10% thì sửa giá Rasad, Sadie, Feliz 2027 cùng lúc.
 
 ### 2027-01-01
