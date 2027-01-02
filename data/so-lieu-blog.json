@@ -2392,27 +2392,27 @@
     },
     {
       "key": "lez-gd2-km2",
-      "value": 5.7,
+      "value": 3.6,
       "unit": "km²",
-      "note": "Tổng diện tích vùng phát thải thấp giai đoạn 2 (từ 1/1/2027, Khu vực 1, 2, 3 thuộc phường Hoàn Kiếm và Cửa Nam), Người Đưa Tin 19/12/2026",
-      "checked": "2026-12-21",
+      "note": "Diện tích bên trong đường bao vùng phát thải thấp giai đoạn 2 (từ 1/1/2027), VnExpress 2/1/2027. Con số 5,7 km² ở vài báo là cộng cả ba khu vực (0,45 + 1,65 + 3,6)",
+      "checked": "2027-01-02",
       "sources": [
         {
-          "url": "https://www.nguoiduatin.vn/tu-1-1-2027-vung-phat-thai-thap-o-ha-noi-mo-rong-xe-may-xang-chiu-tac-dong-ra-sao-20426191213500238.htm",
-          "quote": "vùng phát thải thấp thí điểm có tổng diện tích khoảng 5,7 km², với dân số gần 247.000 người"
+          "url": "https://vnexpress.net/tai-xe-cong-nghe-tinh-duong-muu-sinh-khi-pho-co-cam-xe-xang-5159285.html",
+          "quote": "Từ 1/1/2027, Hà Nội mở rộng vùng phát thải thấp lên 3,6 km2 trên một phần địa bàn hai phường Hoàn Kiếm và Cửa Nam."
         }
       ]
     },
     {
-      "key": "lez-gd2-dan",
-      "value": 247000,
-      "unit": "người",
-      "note": "Dân số vùng phát thải thấp giai đoạn 2 (từ 1/1/2027), Người Đưa Tin 19/12/2026",
-      "checked": "2026-12-21",
+      "key": "lez-tai-xe",
+      "value": 110000,
+      "unit": "tài xế",
+      "note": "Số người đăng ký chạy xe hai bánh trên các ứng dụng ở Hà Nội, VnExpress 2/1/2027",
+      "checked": "2027-01-02",
       "sources": [
         {
-          "url": "https://www.nguoiduatin.vn/tu-1-1-2027-vung-phat-thai-thap-o-ha-noi-mo-rong-xe-may-xang-chiu-tac-dong-ra-sao-20426191213500238.htm",
-          "quote": "dân số gần 247.000 người tại hai phường Hoàn Kiếm và Cửa Nam."
+          "url": "https://vnexpress.net/tai-xe-cong-nghe-tinh-duong-muu-sinh-khi-pho-co-cam-xe-xang-5159285.html",
+          "quote": "Hà Nội hiện có hơn 110.000 người đăng ký hoạt động vận tải hai bánh trên các nền tảng công nghệ"
         }
       ]
     },

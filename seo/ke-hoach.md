@@ -104,9 +104,17 @@ Site mới (Google bắt đầu hiển thị từ 8/12), nên tháng này lo **n
 - [x] 29/12: link ngữ cảnh tới 2 bài còn 0 link vào (phanh ABS, bỏ tem kiểm định; ghi `seo/thu-nghiem.md`). Thuế xăng chưa chốt nên chưa sửa bài quy định 1/1/2027.
 - [x] 30/12: link ngữ cảnh tới 3 bài còn 0 link vào (bảo dưỡng theo km, xe điện tụt pin, mua xe quanh Tết; ghi `seo/thu-nghiem.md`). Thuế xăng vẫn chưa chốt.
 - [x] 31/12: sửa mục giá đã lỗi thời của `kiem-dinh-khi-thai-xe-may-bao-nhieu-tien` theo Thông tư 90/2026/TT-BXD; thêm mức ăn điện vào bài Vespa điện; link ngữ cảnh tới 3 bài còn 0 link vào (ghi `seo/thu-nghiem.md`).
-- [ ] Từ 28/12 đến 2/1: khi Chính phủ chốt thuế xăng từ 1/1/2027 thì sửa mục "Giá xăng từ 1/1/2027" của `quy-dinh-giao-thong-moi-tu-1-1-2027`; sau 1/1 đổi giá ICON e sang cột VAT 10%.
+- [x] 01/01: thuế xăng đã chốt, bài `quy-dinh-giao-thong-moi-tu-1-1-2027` và giá ICON e đã sửa.
+- [x] 02/01: cập nhật `cam-xe-may-xang-vanh-dai-1` theo giai đoạn 2 có hiệu lực 1/1 (ranh giới các phố, việc của hãng ứng dụng, diện tích, hỗ trợ đổi xe); link ngữ cảnh tới 3 bài mới (ghi `seo/thu-nghiem.md`). Còn theo dõi: mức phạt riêng trong vùng, quyết định của UBND về thủ tục hỗ trợ.
 
 ## Nhật ký điều hành (mới nhất ở trên)
+
+### 2027-01-02 (thứ Bảy, ngày thường)
+- Sức khỏe: `main` 62bc803, `npm test` 0 lỗi, sitemap 1.066 URL. /seo-ky-thuat NHANH: P0 0 · P1 0 · P2 81 (ảnh xoay ô tô).
+- /dang-bai: 01/01 trưa `xe-may-bi-trieu-hoi`, 01/01 chiều `mua-xe-may-cu-hay-moi`, 02/01 sáng `vinfast-rasad-gia-bao-nhieu`. Đọc lại cả ba: phép trừ xe cũ và mới, bảng sạc pin Rasad khớp; không phải sửa số liệu.
+- GSC (Windsor): 25–31/12 **0 nhấp / 9 hiển thị**; 18–24/12 8 / 1.323. Vẫn là đợt tụt từ 21/12, nguyên nhân chưa chứng minh được.
+- Tăng trưởng: cập nhật `cam-xe-may-xang-vanh-dai-1`. Bài cũ ghi cấm "toàn bộ phường" và coi mức hỗ trợ 20 triệu chỉ là dự thảo, nay đã sửa.
+- /dang-bai: 02/01 giữ kế hoạch trong `seo-log.md` (trưa sát hạch lái xe 2027, chiều đăng kiểm ô tô). 03/01: sáng, thời sự, xe-dien, "chế độ ECO và SPORT trên xe máy điện khác nhau thế nào" (Thanh Niên 2/1); trưa, chỗ nào báo chưa nói về phục hồi điểm bằng lái khi bị trừ nhiều lần (Thanh Niên 2/1) thì **bổ sung vào bài `tru-diem-bang-lai-xe-may`**, không viết bài riêng; chiều chọn nhóm sửa chữa hoặc ô tô. Không viết bài riêng về vùng phát thải thấp: đã có bài Vành đai 1. Bài nào không thêm được gì ngoài điều báo đã viết thì bỏ lượt. Nhịp đăng vẫn chờ chủ web chọn.
 
 ### 2027-01-01 (thứ Sáu, ngày 1: báo cáo tháng + rà chiến lược)
 - Sức khỏe: `npm test` 360 test, 0 lỗi. /seo-ky-thuat NHANH: P0 0, P1 0.

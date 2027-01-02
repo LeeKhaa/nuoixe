@@ -111,7 +111,7 @@ Giá theo VinFast, áp dụng từ 02/12/2026. Quãng đường Feliz II theo Ca
 
 Feliz 2027 đắt hơn Feliz 2025 chưa tới 1 triệu đồng. Động cơ, pin, cốp và kích thước giống nhau. Phần tiền thêm đổi lấy **số lùi, hỗ trợ khởi hành ngang dốc**, bộ decal và màu mới. Nhà bạn có dốc hầm xe hay phải lùi xe ra khỏi ngõ thì đáng tiền. Không gặp hai cảnh đó thì bản 2025 vẫn đủ dùng.
 
-Feliz II khác hẳn về cách nạp điện: xe dùng loại pin đổi được ở tủ. Bạn xem cách tính ở bài [thuê pin VinFast bao nhiêu tiền](/blog/thue-pin-vinfast-bao-nhieu-tien).
+Feliz II khác hẳn về cách nạp điện: xe dùng loại pin đổi được ở tủ. Bạn xem cách tính ở bài [thuê pin VinFast bao nhiêu tiền](/blog/thue-pin-vinfast-bao-nhieu-tien). Muốn xe to, cốp rộng hơn thì so thêm [VinFast Rasad và Sadie](/blog/vinfast-rasad-gia-bao-nhieu).
 
 ### Ở chung cư, phòng trọ: đọc kỹ chỗ này
 

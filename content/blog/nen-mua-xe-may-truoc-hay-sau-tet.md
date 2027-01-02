@@ -95,7 +95,7 @@ Nguồn: Báo Pháp luật Việt Nam tháng 12/2026 với Honda, VnExpress thá
 
 Quay thưởng thì đừng cộng vào. Honda có {{sl.tet27-honda-wave}} Wave Alpha làm giải, nghe nhiều, nhưng đó là may rủi chứ không phải tiền giảm. Phiếu phụ kiện cũng chỉ đáng giá khi bạn thật sự cần mua phụ kiện.
 
-Ai ở Hà Nội và định đổi xe cũ có thêm một mốc: sự kiện của Honda ngày 9 và 10/1/2027. Theo CafeF ngày 23/12/2026, mức hỗ trợ thu cũ đổi mới tối đa là {{sl.tet27-doi-xe-sh}} khi lên SH và {{sl.tet27-doi-xe}} với xe khác. Nhớ hỏi giá thu xe cũ trước. Nếu xe bị định giá thấp, phần hỗ trợ có thể chỉ bù lại chỗ đó.
+Ai ở Hà Nội và định đổi xe cũ có thêm một mốc: sự kiện của Honda ngày 9 và 10/1/2027. Theo CafeF ngày 23/12/2026, mức hỗ trợ thu cũ đổi mới tối đa là {{sl.tet27-doi-xe-sh}} khi lên SH và {{sl.tet27-doi-xe}} với xe khác. Nhớ hỏi giá thu xe cũ trước, rồi so với bảng giá trong bài [mua xe máy cũ hay mới](/blog/mua-xe-may-cu-hay-moi). Nếu xe bị định giá thấp, phần hỗ trợ có thể chỉ bù lại chỗ đó.
 
 ## Phép trừ giúp bạn quyết định mua hay chờ
 
