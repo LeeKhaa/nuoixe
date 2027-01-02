@@ -8,16 +8,17 @@ category: kien-thuc
 cum: thi-bang-lai
 tool: /thi-bang-lai-xe-may
 anh:
-  - tim: "vietnam student helmet motorbike"
-    alt: "Người trẻ bên xe máy, chuẩn bị giấy tờ đi thi bằng lái"
-  - ai: "a young Vietnamese man seen from behind standing in front of a small camera on a stand at a reception desk in a bright exam center hallway in Vietnam, a staff member sitting at the desk, no signboards, no text anywhere, blank walls"
+  - pexels: "34022698"
+    alt: "Nam sinh ngồi cạnh xe máy xem lại sổ trước ngày thi"
+  - ai: "side view of a young Vietnamese man sitting at a plain desk facing a small black webcam on a thin stand, a female clerk in a white shirt beside him, plain empty white wall background, soft daylight"
     seed: 1
     alt: "Thí sinh đứng trước camera đối chiếu khuôn mặt"
   - ai: "close-up of hands putting a switched-off black smartphone into a small grey metal locker with a key, plain hallway, blank surfaces, no text anywhere"
     seed: 1
-    alt: "Cất điện thoại vào tủ trước khi vào phòng thi lý thuyết"
-  - tim: "doctor examining patient vietnam clinic"
-    alt: "Bác sĩ khám sức khỏe cho người thi bằng lái"
+    alt: "Tắt điện thoại, cất vào tủ trước khi vào phòng thi"
+  - ai: "a Vietnamese nurse in a white coat measuring the blood pressure of a young Vietnamese man at a wooden desk in a simple clinic room, side view, plain empty wall"
+    seed: 1
+    alt: "Đo huyết áp khi khám sức khỏe để thi bằng lái"
 summary: "Ôn đề thuộc làu mà tới sân lại kẹt ngay ở bàn kiểm tra thì tiếc cả buổi. Thi bằng lái xe máy cần giấy tờ gì là câu hỏi cũ, nhưng cách kiểm tra thí sinh vừa đổi từ đầu năm 2027, nên danh sách truyền tay từ các khóa trước không còn đủ. Soát lại từng món theo bảng dưới đây trước khi bạn ra khỏi nhà."
 faq:
   - q: "Thi bằng lái xe máy có cần mang giấy khám sức khỏe không?"
@@ -71,7 +72,7 @@ Căn cứ của việc này là Nghị định 94/2026/NĐ-CP và khoản 5 Đi�
 
 **Hai là điện thoại không được vào phòng thi lý thuyết.** Khoản 4 Điều 12 Thông tư 108/2026/TT-BCA quy định thí sinh mang tài liệu, điện thoại hoặc thiết bị kỹ thuật vào phòng thi lý thuyết thì bị đình chỉ, hủy kết quả kỳ sát hạch. Chưa hết, Luật sư Việt Nam ngày 4/3/2025 dẫn điểm k khoản 3 Điều 39 Nghị định 168/2024/NĐ-CP: hành vi này bị phạt từ **{{sl.gtt-dt-tu}} đến {{sl.gtt-dt-den}}** (tra ngày {{sl.gtt-dt-tu.ngay}}).
 
-![Cất điện thoại vào tủ trước khi vào phòng thi lý thuyết](anh-3)
+![Tắt điện thoại, cất vào tủ trước khi vào phòng thi](anh-3)
 
 Đặt mức phạt đó cạnh phí thi lý thuyết {{sl.gplx-phi-ly-thuyet}} mỗi lần thì thấy ngay quên cất điện thoại đắt hơn thi trượt rất nhiều. Điện thoại để im trong túi quần vẫn là mang vào phòng. Nên gửi người thân, khóa trong cốp xe hoặc gửi ở chỗ trung tâm chỉ định **trước khi** đi vào, kể cả đồng hồ thông minh và tai nghe.
 
@@ -97,7 +98,7 @@ Khuôn mặt thay đổi nhiều so với ảnh trên thẻ, chẳng hạn sau p
 
 **Mẫu giấy khám sức khỏe lái xe hiện hành ghi có giá trị trong 12 tháng kể từ ngày ký kết luận.** Câu này nằm trong mẫu kèm Thông tư 36/2024/TT-BYT của Bộ Y tế, áp dụng từ 1/1/2025, theo Luật sư Việt Nam ngày 18/11/2024. Một số bài viết trong năm 2026 vẫn nhắc mốc 6 tháng, nên trung tâm đòi giấy mới hơn thì bạn có thể hỏi lại họ dựa vào quy định nào.
 
-![Bác sĩ khám sức khỏe cho người thi bằng lái](anh-4)
+![Đo huyết áp khi khám sức khỏe để thi bằng lái](anh-4)
 
 Điều cần tính là giấy phải **còn hiệu lực khi nộp hồ sơ thi**, không phải chỉ lúc đăng ký học. Ai học xong rồi để đó vài tháng, hoặc trượt phải thi lại, thì xem lại ngày ký trên giấy. Khám lại thường tốn từ {{sl.ksk-lai-xe-tu}} đến {{sl.ksk-lai-xe-den}} tùy nơi, số tra ngày {{sl.ksk-lai-xe-tu.ngay}}. Các khoản còn lại xem ở bài [thi bằng lái A1 bao nhiêu tiền](/blog/thi-bang-lai-a1-bao-nhieu-tien) và bảng [lệ phí thi bằng lái](/le-phi-thi-bang-lai).
 
