@@ -1,5 +1,5 @@
 {
-  "hash": "e0e8773283a6",
+  "hash": "9cb47a3c8d8f",
   "cover": "cover.jpg",
   "items": [
     {
@@ -45,9 +45,9 @@
         800,
         1200
       ],
-      "spec": "ai:a mechanic in gray work clothes seen from behind, standing under a silver sedan raised on a two-post car lift and looking up at the underside of the car, small repair workshop in Vietnam, plain bare walls, daylight, no signboards, no text anywhere:1",
+      "spec": "ai:a mechanic in gray work clothes seen from behind, standing under a silver sedan raised on a two-post car lift and looking up at the underside of the car, empty white walls on both sides, no banners, no posters, daylight, workshop in Vietnam, no signboards, no text anywhere:2",
       "nguon": "ai",
-      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): a mechanic in gray work clothes seen from behind, standing under a silver sedan raised on a two-post car lift and looking up at the underside of the car, small repair workshop in Vietnam, plain bare walls, daylight, no signboards, no text anywhere",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): a mechanic in gray work clothes seen from behind, standing under a silver sedan raised on a two-post car lift and looking up at the underside of the car, empty white walls on both sides, no banners, no posters, daylight, workshop in Vietnam, no signboards, ",
       "credit": "Ảnh minh họa tạo bằng AI",
       "artist": "AI",
       "license": "Ảnh tạo bằng AI",
