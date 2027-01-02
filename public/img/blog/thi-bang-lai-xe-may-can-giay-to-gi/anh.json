@@ -1,5 +1,5 @@
 {
-  "hash": "416b52b0ef88",
+  "hash": "1be25e462832",
   "cover": "cover.jpg",
   "items": [
     {
@@ -62,9 +62,9 @@
         800,
         1200
       ],
-      "spec": "ai:a Vietnamese nurse in a white coat measuring the blood pressure of a young Vietnamese man at a wooden desk in a simple clinic room, side view, plain empty wall:1",
+      "spec": "ai:a middle-aged Vietnamese doctor in a white coat writing on a clipboard while talking with a young Vietnamese man in a plain blue shirt sitting across a desk, simple clinic room, plain empty wall, sharp focus:1",
       "nguon": "ai",
-      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): a Vietnamese nurse in a white coat measuring the blood pressure of a young Vietnamese man at a wooden desk in a simple clinic room, side view, plain empty wall",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): a middle-aged Vietnamese doctor in a white coat writing on a clipboard while talking with a young Vietnamese man in a plain blue shirt sitting across a desk, simple clinic room, plain empty wall, sharp focus",
       "credit": "Ảnh minh họa tạo bằng AI",
       "artist": "AI",
       "license": "Ảnh tạo bằng AI",
