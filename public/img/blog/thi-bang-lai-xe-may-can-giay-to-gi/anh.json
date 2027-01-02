@@ -1,0 +1,74 @@
+{
+  "hash": "1be25e462832",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "pexels:34022698",
+      "nguon": "pexels",
+      "moTa": "Vietnamese student reading by a scooter outdoors, showcasing urban lifestyle.",
+      "credit": "Ảnh: KYMCO Việt Nam · Pexels",
+      "artist": "KYMCO Việt Nam",
+      "license": "Giấy phép Pexels",
+      "source": "https://www.pexels.com/photo/young-man-studying-next-to-a-scooter-in-vietnam-34022698/"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "ai:side view of a young Vietnamese man sitting at a plain desk facing a small black webcam on a thin stand, a female clerk in a white shirt beside him, plain empty white wall background, soft daylight:1",
+      "nguon": "ai",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): side view of a young Vietnamese man sitting at a plain desk facing a small black webcam on a thin stand, a female clerk in a white shirt beside him, plain empty white wall background, soft daylight",
+      "credit": "Ảnh minh họa tạo bằng AI",
+      "artist": "AI",
+      "license": "Ảnh tạo bằng AI",
+      "source": ""
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "ai:close-up of hands putting a switched-off black smartphone into a small grey metal locker with a key, plain hallway, blank surfaces, no text anywhere:1",
+      "nguon": "ai",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): close-up of hands putting a switched-off black smartphone into a small grey metal locker with a key, plain hallway, blank surfaces, no text anywhere",
+      "credit": "Ảnh minh họa tạo bằng AI",
+      "artist": "AI",
+      "license": "Ảnh tạo bằng AI",
+      "source": ""
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "ai:a middle-aged Vietnamese doctor in a white coat writing on a clipboard while talking with a young Vietnamese man in a plain blue shirt sitting across a desk, simple clinic room, plain empty wall, sharp focus:1",
+      "nguon": "ai",
+      "moTa": "AI (@cf/black-forest-labs/flux-1-schnell): a middle-aged Vietnamese doctor in a white coat writing on a clipboard while talking with a young Vietnamese man in a plain blue shirt sitting across a desk, simple clinic room, plain empty wall, sharp focus",
+      "credit": "Ảnh minh họa tạo bằng AI",
+      "artist": "AI",
+      "license": "Ảnh tạo bằng AI",
+      "source": ""
+    }
+  ]
+}

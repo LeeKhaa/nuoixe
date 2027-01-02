@@ -66,7 +66,7 @@ Thông tư 108/2026/TT-BCA có nhiều mốc, và đây là chỗ hay bị gộp
 | 1/3/2027 | Đề lý thuyết mới: {{sl.gplx-2027-cau}}, {{sl.gplx-2027-phut}}, đúng từ {{sl.gplx-2027-dat}} mới đạt |
 | 1/1/2028 | Áp dụng bài sát hạch thực hành số 2 |
 
-Theo trang Góc nhìn pháp lý của Người Đưa Tin ngày 21/12/2026, thi trong tháng 1 và tháng 2/2027 thì vẫn theo nội dung cũ, chỉ thêm bước nhận diện. Vì vậy trước ngày thi hãy mở VNeID xem tài khoản còn đăng nhập được không và họ tên, ngày sinh có khớp căn cước không. Thông tư chưa nói rõ sẽ quét khuôn mặt hay cách khác, nên hỏi trung tâm sát hạch là chắc nhất.
+Theo trang Góc nhìn pháp lý của Người Đưa Tin ngày 21/12/2026, thi trong tháng 1 và tháng 2/2027 thì vẫn theo nội dung cũ, chỉ thêm bước nhận diện. Vì vậy trước ngày thi hãy mở VNeID xem tài khoản còn đăng nhập được không và họ tên, ngày sinh có khớp căn cước không. Theo Nhân Dân ngày 29/12/2026, thiết bị đọc thẻ căn cước gắn chip rồi so khuôn mặt trước từng phần thi, nên nhớ mang thẻ cứng còn hạn.
 
 Đã nộp hồ sơ thì nên tranh thủ luyện [đề thi thử bằng lái xe máy](/thi-bang-lai-xe-may) để thi trước 1/3/2027, khi số câu tăng lên.
 
