@@ -8982,6 +8982,123 @@
           "quote": "khi đủ 14 tuổi, 25 tuổi, 40 tuổi và 60 tuổi"
         }
       ]
+    },
+    {
+      "key": "dkb-sach",
+      "value": 272700,
+      "unit": "đ",
+      "note": "Giá kiểm định tối đa ô tô đến 8 chỗ dùng năng lượng sạch, chưa VAT (Quyết định 1838/QĐ-BXD, từ 26/10/2026)",
+      "checked": "2027-01-02",
+      "sources": [
+        {
+          "url": "https://thanhnien.vn/chi-phi-dang-kiem-o-to-thay-doi-the-nao-sau-quy-dinh-moi-185261102192645428.htm",
+          "quote": "mức trần tương ứng là 272.700 đồng"
+        }
+      ]
+    },
+    {
+      "key": "dkb-9-cho",
+      "value": 336400,
+      "unit": "đ",
+      "note": "Giá kiểm định tối đa ô tô chở người 9-23 chỗ, chưa VAT (Quyết định 1838/QĐ-BXD)",
+      "checked": "2027-01-02",
+      "sources": [
+        {
+          "url": "https://thanhnien.vn/chi-phi-dang-kiem-o-to-thay-doi-the-nao-sau-quy-dinh-moi-185261102192645428.htm",
+          "quote": "Ô tô chở người từ 9 - 23 chỗ, không kể lái xe, có giá tối đa 336.400 đồng."
+        }
+      ]
+    },
+    {
+      "key": "dkb-tai",
+      "value": 309100,
+      "unit": "đ",
+      "note": "Giá kiểm định tối đa ô tô tải 2 trục dưới 4 tấn, chưa VAT (Quyết định 1838/QĐ-BXD)",
+      "checked": "2027-01-02",
+      "sources": [
+        {
+          "url": "https://thanhnien.vn/chi-phi-dang-kiem-o-to-thay-doi-the-nao-sau-quy-dinh-moi-185261102192645428.htm",
+          "quote": "Ô tô tải 2 trục, khối lượng toàn bộ thiết kế dưới 4 tấn có mức trần 309.100 đồng"
+        }
+      ]
+    },
+    {
+      "key": "dkb-moi",
+      "value": 54500,
+      "unit": "đ",
+      "note": "Giá tối đa cấp giấy cho xe được miễn kiểm định lần đầu, chưa VAT (Quyết định 1838/QĐ-BXD)",
+      "checked": "2027-01-02",
+      "sources": [
+        {
+          "url": "https://thanhnien.vn/chi-phi-dang-kiem-o-to-thay-doi-the-nao-sau-quy-dinh-moi-185261102192645428.htm",
+          "quote": "Xe được miễn kiểm định lần đầu có giá dịch vụ cấp giấy chứng nhận, tem kiểm định tối đa 54.500 đồng, chưa gồm VAT."
+        }
+      ]
+    },
+    {
+      "key": "dkb-gia-cu",
+      "value": 250000,
+      "unit": "đ",
+      "note": "Giá kiểm định ô tô dưới 10 chỗ theo Thông tư 55/2022/TT-BTC, đã gồm VAT (mức cũ)",
+      "checked": "2027-01-02",
+      "sources": [
+        {
+          "url": "https://thanhnien.vn/chi-phi-dang-kiem-o-to-thay-doi-the-nao-sau-quy-dinh-moi-185261102192645428.htm",
+          "quote": "Thông tư 55/2022/TT-BTC quy định giá 250.000 đồng cho ô tô dưới 10 chỗ, đã gồm VAT."
+        }
+      ]
+    },
+    {
+      "key": "dkb-le-phi",
+      "value": 40000,
+      "unit": "đ",
+      "note": "Lệ phí cấp giấy chứng nhận kiểm định từ 1/1/2026 (Thông tư 156/2025/TT-BTC)",
+      "checked": "2027-01-02",
+      "sources": [
+        {
+          "url": "https://tuoitre.vn/giam-le-phi-cap-giay-chung-nhan-kiem-dinh-voi-o-to-duoi-10-cho-ngoi-20260106115420613.htm",
+          "quote": "bao gồm cả ô tô dưới 10 chỗ ngồi đều áp dụng chung một mức là 40.000 đồng/giấy"
+        }
+      ]
+    },
+    {
+      "key": "dkb-le-phi-cu",
+      "value": 90000,
+      "unit": "đ",
+      "note": "Lệ phí cấp giấy chứng nhận kiểm định ô tô dưới 10 chỗ trước 1/1/2026",
+      "checked": "2027-01-02",
+      "sources": [
+        {
+          "url": "https://tuoitre.vn/giam-le-phi-cap-giay-chung-nhan-kiem-dinh-voi-o-to-duoi-10-cho-ngoi-20260106115420613.htm",
+          "quote": "cấp cho ô tô dưới 10 chỗ ngồi (không bao gồm xe cứu thương) là 90.000 đồng/giấy"
+        }
+      ]
+    },
+    {
+      "key": "dkb-tong-8",
+      "value": 344344,
+      "unit": "đ",
+      "note": "Tổng tiền đăng kiểm xe con ở mức giá trần khi VAT còn 8%, gồm lệ phí cấp giấy (Đại Đoàn Kết 04/11/2026)",
+      "checked": "2027-01-02",
+      "sources": [
+        {
+          "url": "https://daidoanket.vn/phi-dang-kiem-o-to-thay-doi-chu-xe-can-tra-bao-nhieu-tien.html",
+          "quote": "tổng chi phí là 344.344 đồng"
+        }
+      ]
+    },
+    {
+      "key": "dkb-truot",
+      "value": 13.8,
+      "unit": "%",
+      "note": "Tỷ lệ lượt ô tô không đạt kiểm định, 6 tháng đầu năm 2025 (Báo Văn Hóa 04/07/2025)",
+      "checked": "2027-01-02",
+      "sources": [
+        {
+          "url": "https://baovanhoa.vn/doi-song/hon-333000-xe-truot-dang-kiem-vi-loi-pho-bien-148970.html",
+          "quote": "còn hơn 333.000 lượt phương tiện (chiếm 13,8%) không đạt yêu cầu"
+        }
+      ]
     }
   ]
 }

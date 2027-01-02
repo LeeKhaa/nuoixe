@@ -82,6 +82,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 | 2027-01-01 | mua-xe-may-cu-hay-moi | mua xe máy cũ hay mới |
 | 2027-01-02 | vinfast-rasad-gia-bao-nhieu | VinFast Rasad giá bao nhiêu |
 | 2027-01-02 | thi-bang-lai-xe-may-can-giay-to-gi | thi bằng lái xe máy cần giấy tờ gì |
+| 2027-01-02 | dang-kiem-o-to-bao-nhieu-tien | đăng kiểm ô tô bao nhiêu tiền |
 
 ## Title/meta đã sửa (để đo lại sau ≥ 14 ngày)
 
@@ -122,6 +123,11 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
   - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: bảng từng món theo lúc dùng, vì sao VNeID không nên trông vào (điện thoại bị cấm vào phòng lý thuyết), mốc đổi thẻ căn cước trùng tuổi đi thi, lịch soát theo mốc 7 và 2 ngày làm việc; (3) số có nguồn; (4) đối chiếu Điều 9, 12, 16, 41 và Phụ lục I Thông tư 108/2026/TT-BCA; Nghị định 238/2026 không sửa nội dung Điều 39 Nghị định 168; (4b) khác nhóm hai bài còn lại; (4c) nói rõ chưa có quy định khi máy báo không khớp và chưa rõ VNeID thay thẻ được không; (5) không trùng; (6) link /le-phi-thi-bang-lai, /thi-bang-lai, trang thi thử, 4 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: không chạy gói, rà theo tiêu chí trong dang-bai.md.
   - Cập nhật kèm: bài quy-dinh-giao-thong-moi-tu-1-1-2027, câu "chưa nói rõ sẽ quét khuôn mặt" thay bằng thông tin mới của Nhân Dân.
   - Ảnh: Pexels 34022698 (thumbnail, nam sinh xem sổ cạnh xe máy), 3 ảnh AI (ngồi trước camera, cất điện thoại vào tủ, bác sĩ ghi phiếu khám) vì kho ảnh không có cảnh tương tự ở Việt Nam. Đã xem từng ảnh.
+- **Chiều (16:13)**: viết dang-kiem-o-to-bao-nhieu-tien (từ khóa "đăng kiểm ô tô bao nhiêu tiền", phụ "đăng kiểm ô tô giá bao nhiêu", "trượt đăng kiểm có phải trả tiền lại không", "đăng kiểm ô tô cần giấy tờ gì"; https://camnangxeviet.com/blog/dang-kiem-o-to-bao-nhieu-tien), chủ đề 3 của kế hoạch (15/25), nhóm o-to. 9 ô mới `dkb-*`, tra 2/1/2027 (Thanh Niên 2/11/2026, Tuổi Trẻ 6/1/2026, Đại Đoàn Kết 4/11/2026, Báo Văn Hóa 4/7/2025). GSC 28 ngày: chưa có query nào về đăng kiểm ô tô.
+  - Title, 3 phương án: "…? Coi chừng trả hai lần" (chọn: nguyên cụm tìm kiếm ở đầu, đúng phần kiểm định lại trong bài, không lộ giá); "…? Bảng cũ vừa hết đúng" (bỏ: khó hiểu); "…? Xem kỹ trước khi đi" (bỏ: chung chung).
+  - Kiểm trùng: bài bỏ tem kiểm định nói cách tra hạn và mức phạt, bài phí đường bộ nói phí đường bộ; cả hai chỉ nhắc giá kiểm định một câu. Bài mới link sang cả hai.
+  - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: tính lại tổng tiền theo VAT 10% (các báo tìm được vẫn ghi theo 8%), tiền trả thêm khi quay lại trong ngày so với hôm khác, tổng tiền theo tuổi xe, so mức nay với năm 2025 gồm cả lệ phí; (3) số có nguồn, phần tự tính ghi rõ; (4) đối chiếu Quyết định 1838/QĐ-BXD (giá xe tải dưới 4 tấn lấy theo văn bản, VnExpress ghi lệch) và Điều 7, 9 Thông tư 30/2026/TT-BXD; (4b) khác nhóm hai bài còn lại; (4c) nói rõ chưa có quy định ghi thẳng việc từ chối xe nợ phạt nguội, chưa có tỷ lệ trượt cả năm 2026, chưa rõ xe hybrid thuộc nhóm giá nào; (5) không trùng; (6) link /chi-phi-nuoi-o-to, /muc-phat-o-to, 2 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: không chạy gói, rà theo tiêu chí trong dang-bai.md.
+  - Ảnh: @@ANH@@
 - **Việc dở**: khi VinFast công bố giá theo VAT 10% thì sửa giá Rasad, Sadie, Feliz 2027 cùng lúc.
 
 ### 2027-01-01
