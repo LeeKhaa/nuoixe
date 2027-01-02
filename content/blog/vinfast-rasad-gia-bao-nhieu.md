@@ -44,7 +44,7 @@ Con số {{sl.rsd-gia-cu}} mà bạn có thể gặp là giá lúc ra mắt ngà
 Có hai điều nên biết về lần giảm này:
 
 - **Dân trí ngày 02/12/2026 viết mức giảm thuộc một chương trình kéo dài tới 19/12/2026**, còn bảng giá của VinFast không ghi ngày kết thúc. Hạn đó đã qua mà giá trên trang hãng chưa tăng lại. Dù vậy, bạn vẫn nên xin cửa hàng ghi giá chốt vào phiếu cọc.
-- **Giá đó tính theo VAT 8%.** Từ 1/1/2027 thuế xe máy về 10%. Nếu hãng giữ nguyên giá trước thuế, xe sẽ đắt thêm hơn 1 triệu đồng. Đến lúc tra bài, VinFast chưa công bố bảng giá mới. Chuyện thuế có trong bài [quy định mới từ 1/1/2027](/blog/quy-dinh-giao-thong-moi-tu-1-1-2027).
+- **Giá đó tính theo VAT 8%.** Từ 1/1/2027 thuế xe máy về 10%. Nếu hãng giữ nguyên giá trước thuế, xe sẽ đắt thêm hơn 1 triệu đồng. Đến lúc tra, bài chưa thấy VinFast công bố bảng giá mới. Chuyện thuế có trong bài [quy định mới từ 1/1/2027](/blog/quy-dinh-giao-thong-moi-tu-1-1-2027).
 
 ## Ra biển số thì cộng thêm bao nhiêu?
 
@@ -119,7 +119,7 @@ Chở quá tải làm xe phanh dài hơn, lốp và giảm xóc nhanh hỏng, pi
 
 | | VinFast Rasad | Honda UC3 |
 |---|---|---|
-| Giá mua thực tế | {{sl.rsd-gia}} | từ {{sl.rsd-uc3-tu}} đến {{sl.rsd-uc3-den}} |
+| Giá mua tham khảo | {{sl.rsd-gia}} | từ {{sl.rsd-uc3-tu}} đến {{sl.rsd-uc3-den}} |
 | Dung lượng pin | {{sl.rsd-pin-tong}} | khoảng {{sl.rsd-uc3-pin}} |
 | Quãng đường công bố | {{sl.rsd-km}}, thử ở 30 km/h | {{sl.rsd-uc3-km}}, chuẩn WMTC |
 | Tốc độ tối đa | {{sl.rsd-vt}} | {{sl.rsd-uc3-vt}} |
