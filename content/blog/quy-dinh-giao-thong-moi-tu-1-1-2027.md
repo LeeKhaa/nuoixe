@@ -45,7 +45,7 @@ Bảng gom từ Nhân Dân và VnExpress ngày 22/12/2026, Thanh Niên ngày 24/
 
 ## Hà Nội cấm xe ôm công nghệ chạy xăng: cấm ai, ở đâu?
 
-Theo Nhân Dân ngày 22/12/2026, từ 1/1/2027 đến hết 31/12/2027, **xe mô tô, xe gắn máy chạy xăng dùng để chở khách, giao hàng qua ứng dụng không được lưu thông trong vùng phát thải thấp** thuộc phường Hoàn Kiếm và Cửa Nam. Hãng ứng dụng phải điều hướng để không xếp xe thuộc diện cấm vào vùng. Dân trí cùng ngày chỉ nhắc lệnh cấm này ở Khu vực 3 (quanh Nguyễn Du, Trần Hưng Đạo, Lê Duẩn), nên tài xế cẩn thận thì cứ coi cả hai phường là vùng không nhận cuốc bằng xe xăng.
+Theo Nhân Dân ngày 22/12/2026, từ 1/1/2027 đến hết 31/12/2027, **xe mô tô, xe gắn máy chạy xăng dùng để chở khách, giao hàng qua ứng dụng không được lưu thông trong vùng phát thải thấp** thuộc phường Hoàn Kiếm và Cửa Nam. Hãng ứng dụng phải điều hướng để không xếp xe thuộc diện cấm vào vùng. Theo Tuổi Trẻ ngày 1/1/2027, vùng này nằm trong vòng phố Nguyễn Du, Trần Khánh Dư, Trần Nhật Duật, Phan Đình Phùng, Lê Duẩn, chứ không trùm hết hai phường.
 
 Xe máy cá nhân không bị áp lệnh cấm này. Có hai điều người đi xe cá nhân vẫn cần nhớ:
 

@@ -139,7 +139,7 @@ Hãy coi như mọi món tính theo thời gian đều đã tới hạn. Theo c�
 1. **Phanh và lốp trước**, vì liên quan trực tiếp tới an toàn. Cách xem lốp có trong bài [lốp xe máy bao lâu thay](/blog/lop-xe-may-bao-lau-thay).
 2. **Nhớt máy, dầu phanh, nhớt láp**: thay hết một lượt để có mốc mới.
 3. **Bugi, lọc gió, dây đai**: tháo ra xem, mòn thì thay.
-4. **Ghi lại số km và ngày làm.** Từ hôm đó tính theo lịch bình thường.
+4. **Ghi lại số km và ngày làm.** Từ hôm đó tính theo lịch bình thường. Tiện tay tra số khung xem xe có [bị hãng triệu hồi](/blog/xe-may-bi-trieu-hoi) không.
 
 Phanh bó, rò dầu hoặc phanh ăn lệch thì mang ra tiệm ngay, đừng chờ tới mốc nào cả.
 
