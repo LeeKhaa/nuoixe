@@ -1,8 +1,8 @@
 ---
 title: "Đăng kiểm ô tô bao nhiêu tiền? Coi chừng trả hai lần"
 description: "Đăng kiểm ô tô bao nhiêu tiền từ 1/1/2027, gồm những khoản nào, trượt rồi quay lại thì trả thêm ra sao? Xem bảng tính và năm việc nên kiểm trước khi đi."
-date: 2027-01-02T16:45
-draft: true
+date: 2027-01-02T16:35
+reviewed: 2027-01-02
 keyword: "đăng kiểm ô tô bao nhiêu tiền"
 category: o-to
 tool: /chi-phi-nuoi-o-to
