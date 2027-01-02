@@ -13,8 +13,8 @@ anh:
     alt: "Nhân viên soi đèn kiểm tra đầu xe ô tô khi đăng kiểm"
   - pixabay: "3044456"
     alt: "Máy tính và tiền Việt Nam để cộng các khoản đăng kiểm"
-  - ai: "a mechanic in gray work clothes seen from behind, standing under a silver sedan raised on a two-post car lift and looking up at the underside of the car, small repair workshop in Vietnam, plain bare walls, daylight, no signboards, no text anywhere"
-    seed: 1
+  - ai: "a mechanic in gray work clothes seen from behind, standing under a silver sedan raised on a two-post car lift and looking up at the underside of the car, empty white walls on both sides, no banners, no posters, daylight, workshop in Vietnam, no signboards, no text anywhere"
+    seed: 2
     alt: "Thợ xem gầm ô tô trên cầu nâng trước khi kiểm định lại"
   - pexels: "8060198"
     alt: "Ô tô bật đèn trên phố Hà Nội lúc chập tối"
