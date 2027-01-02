@@ -1,8 +1,8 @@
 ---
 title: "Thi bằng lái xe máy cần giấy tờ gì? Soát lại trước ngày thi"
 description: "Thi bằng lái xe máy cần giấy tờ gì khi từ 1/1/2027 phải quét khuôn mặt? Thứ nào phải cầm theo, thứ nào mang vào phòng là rắc rối? Xem trước ngày thi."
-date: 2027-01-02T12:25
-draft: true
+date: 2027-01-02T12:26
+reviewed: 2027-01-02
 keyword: "thi bằng lái xe máy cần giấy tờ gì"
 category: kien-thuc
 cum: thi-bang-lai
