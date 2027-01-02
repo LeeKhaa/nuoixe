@@ -121,7 +121,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
   - Kiểm trùng: các bài thi bằng lái đã có nói số câu, tiền, thời gian có bằng, hạng nào. Chưa bài nào nói ngày thi mang gì.
   - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: bảng từng món theo lúc dùng, vì sao VNeID không nên trông vào (điện thoại bị cấm vào phòng lý thuyết), mốc đổi thẻ căn cước trùng tuổi đi thi, lịch soát theo mốc 7 và 2 ngày làm việc; (3) số có nguồn; (4) đối chiếu Điều 9, 12, 16, 41 và Phụ lục I Thông tư 108/2026/TT-BCA; Nghị định 238/2026 không sửa nội dung Điều 39 Nghị định 168; (4b) khác nhóm hai bài còn lại; (4c) nói rõ chưa có quy định khi máy báo không khớp và chưa rõ VNeID thay thẻ được không; (5) không trùng; (6) link /le-phi-thi-bang-lai, /thi-bang-lai, trang thi thử, 4 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: không chạy gói, rà theo tiêu chí trong dang-bai.md.
   - Cập nhật kèm: bài quy-dinh-giao-thong-moi-tu-1-1-2027, câu "chưa nói rõ sẽ quét khuôn mặt" thay bằng thông tin mới của Nhân Dân.
-  - Ảnh: ANH_TODO
+  - Ảnh: Pexels 34022698 (thumbnail, nam sinh xem sổ cạnh xe máy), 3 ảnh AI (ngồi trước camera, cất điện thoại vào tủ, bác sĩ ghi phiếu khám) vì kho ảnh không có cảnh tương tự ở Việt Nam. Đã xem từng ảnh.
 - **Việc dở**: khi VinFast công bố giá theo VAT 10% thì sửa giá Rasad, Sadie, Feliz 2027 cùng lúc.
 
 ### 2027-01-01

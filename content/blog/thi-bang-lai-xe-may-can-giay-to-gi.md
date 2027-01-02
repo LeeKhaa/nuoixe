@@ -16,9 +16,9 @@ anh:
   - ai: "close-up of hands putting a switched-off black smartphone into a small grey metal locker with a key, plain hallway, blank surfaces, no text anywhere"
     seed: 1
     alt: "Tắt điện thoại, cất vào tủ trước khi vào phòng thi"
-  - ai: "a Vietnamese nurse in a white coat measuring the blood pressure of a young Vietnamese man at a wooden desk in a simple clinic room, side view, plain empty wall"
+  - ai: "a middle-aged Vietnamese doctor in a white coat writing on a clipboard while talking with a young Vietnamese man in a plain blue shirt sitting across a desk, simple clinic room, plain empty wall, sharp focus"
     seed: 1
-    alt: "Đo huyết áp khi khám sức khỏe để thi bằng lái"
+    alt: "Bác sĩ ghi phiếu khám sức khỏe cho người thi bằng lái"
 summary: "Ôn đề thuộc làu mà tới sân lại kẹt ngay ở bàn kiểm tra thì tiếc cả buổi. Thi bằng lái xe máy cần giấy tờ gì là câu hỏi cũ, nhưng cách kiểm tra thí sinh vừa đổi từ đầu năm 2027, nên danh sách truyền tay từ các khóa trước không còn đủ. Soát lại từng món theo bảng dưới đây trước khi bạn ra khỏi nhà."
 faq:
   - q: "Thi bằng lái xe máy có cần mang giấy khám sức khỏe không?"
@@ -98,7 +98,7 @@ Khuôn mặt thay đổi nhiều so với ảnh trên thẻ, chẳng hạn sau p
 
 **Mẫu giấy khám sức khỏe lái xe hiện hành ghi có giá trị trong 12 tháng kể từ ngày ký kết luận.** Câu này nằm trong mẫu kèm Thông tư 36/2024/TT-BYT của Bộ Y tế, áp dụng từ 1/1/2025, theo Luật sư Việt Nam ngày 18/11/2024. Một số bài viết trong năm 2026 vẫn nhắc mốc 6 tháng, nên trung tâm đòi giấy mới hơn thì bạn có thể hỏi lại họ dựa vào quy định nào.
 
-![Đo huyết áp khi khám sức khỏe để thi bằng lái](anh-4)
+![Bác sĩ ghi phiếu khám sức khỏe cho người thi bằng lái](anh-4)
 
 Điều cần tính là giấy phải **còn hiệu lực khi nộp hồ sơ thi**, không phải chỉ lúc đăng ký học. Ai học xong rồi để đó vài tháng, hoặc trượt phải thi lại, thì xem lại ngày ký trên giấy. Khám lại thường tốn từ {{sl.ksk-lai-xe-tu}} đến {{sl.ksk-lai-xe-den}} tùy nơi, số tra ngày {{sl.ksk-lai-xe-tu.ngay}}. Các khoản còn lại xem ở bài [thi bằng lái A1 bao nhiêu tiền](/blog/thi-bang-lai-a1-bao-nhieu-tien) và bảng [lệ phí thi bằng lái](/le-phi-thi-bang-lai).
 
