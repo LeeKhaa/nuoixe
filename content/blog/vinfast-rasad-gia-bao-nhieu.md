@@ -1,8 +1,8 @@
 ---
 title: "VinFast Rasad giá bao nhiêu? So với Sadie rồi hãy cọc"
 description: "VinFast Rasad giá bao nhiêu, ra biển số cộng thêm mấy khoản, hơn mẫu Sadie ở điểm nào và đi thật được bao xa? Xem bảng so sánh trước khi đặt cọc."
-date: 2027-01-02T08:17
-draft: true
+date: 2027-01-02T08:25
+reviewed: 2027-01-02
 keyword: "VinFast Rasad giá bao nhiêu"
 category: chon-xe
 tool: /xe-dien-hay-xe-xang
