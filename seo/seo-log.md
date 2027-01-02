@@ -80,6 +80,7 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 | 2027-01-01 | uong-bia-bao-lau-het-nong-do-con | uống bia bao lâu hết nồng độ cồn |
 | 2027-01-01 | xe-may-bi-trieu-hoi | xe máy bị triệu hồi |
 | 2027-01-01 | mua-xe-may-cu-hay-moi | mua xe máy cũ hay mới |
+| 2027-01-02 | vinfast-rasad-gia-bao-nhieu | VinFast Rasad giá bao nhiêu |
 
 ## Title/meta đã sửa (để đo lại sau ≥ 14 ngày)
 
@@ -105,6 +106,16 @@ Mỗi từ khóa chỉ có 1 bài. Bài mới thêm 1 dòng (mới nhất ở cu
 - **Việc dở**: …
 - **Việc cần quyết định**: …
 -->
+
+### 2027-01-02
+- **GSC** (gói trial không đọc được kỳ trước nên không so sánh): 21–30/12 lần lượt 19, 3, 0, 2, 3, 0, 2, 0, 3, 1 hiển thị, 0 nhấp; 20/12 còn 515. Chưa hồi lại, nguyên nhân chưa chứng minh được. Không trang nào đủ số để sửa title/meta.
+- **Kế hoạch** (Giao bot: không có việc chờ; nhịp đăng chờ chủ web chọn nên giữ 3 bài/ngày): (1) sáng, **thời sự**, xe-dien: "VinFast Rasad giá bao nhiêu" (VnExpress 31/12; gợi ý Google "xe máy điện rasad vinfast") — nhu cầu 4 / thời sự 5 / thắng 4 / đa dạng 3 / không trùng 5 = 21/25, ngoài danh sách ưu tiên nhưng đạt mốc 20. (2) trưa, luat-giay-to: "quy trình sát hạch lái xe 2027, quét khuôn mặt khi thi bằng lái" (Tuổi Trẻ 31/12, Dân trí 1/1; kiểm trùng bài thi bằng lái B 2027 và A1 bao nhiêu câu) — 4 / 5 / 3 / 1 / 3 = 16/25. (3) chiều, o-to: "đăng kiểm ô tô bao nhiêu tiền" (ưu tiên #12, gợi ý Google; kiểm trùng bài bỏ tem kiểm định, phí đường bộ) — 4 / 2 / 3 / 3 / 3 = 15/25.
+- **Sáng (8:13)**: viết vinfast-rasad-gia-bao-nhieu (từ khóa "VinFast Rasad giá bao nhiêu", phụ "xe máy điện Rasad VinFast", "Rasad hay Sadie", "Rasad hay Honda UC3", "Rasad cần bằng lái gì"; https://camnangxeviet.com/blog/vinfast-rasad-gia-bao-nhieu), cụm Chọn xe. 26 ô mới `rsd-*`, tra 2/1/2027 (trang sản phẩm và bảng giá VinFast, VnExpress, Dân trí 31/12/2026, Dân trí 2/12/2026, Tiền Phong 11/2026, CafeF 9/10/2026).
+  - Title, 3 phương án: "…? So với Sadie rồi hãy cọc" (chọn: nguyên cụm tìm kiếm ở đầu, đúng phần riêng của bài, không lộ giá); "…? Vì sao có hai mức giá" (bỏ: gần giống bài Feliz); "…? Đọc kỹ dòng tải trọng" (bỏ: lộ một phần ý).
+  - Kiểm trùng: site chưa có bài hay trang xe nào về Rasad, Sadie, UC3. Bài Feliz 2027 và thuê pin VinFast nói mẫu khác, bài mới link sang bài Feliz.
+  - Cổng chất lượng: (1) sapo dẫn dắt + CTA, mục đầu trả lời thẳng; (2) góc mới: Sadie chung công suất, pin, quãng đường, ABS mà rẻ hơn; Rasad nặng hơn nhưng tải trọng thấp hơn Sadie, hai người lớn là chạm mức; giá mua thật của UC3 thấp hơn Rasad; hai con số quãng đường đo theo hai cách khác nhau; (3) số có nguồn, phần tự tính ghi rõ; (4) biển số, trước bạ, hạng bằng khớp các bài đã có; (4b) khác nhóm hai bài còn lại; (4c) nói rõ chưa có giá theo VAT 10%, thời gian sạc, pin có tháo được không, thử nghiệm so với UC3; (5) không trùng; (6) link /gia-lan-banh, /xe-dien-hay-xe-xang, /chon-xe-may, 1 trang xe, 3 bài blog; (7) kiem-bai đạt; (8) đã đọc lại. Skill: không chạy gói, rà theo tiêu chí trong dang-bai.md.
+  - Ảnh: 4 ảnh trang sản phẩm Rasad và Sadie của VinFast.
+- **Việc dở**: khi VinFast công bố giá theo VAT 10% thì sửa giá Rasad, Sadie, Feliz 2027 cùng lúc.
 
 ### 2027-01-01
 - **GSC** (gói trial không đọc được kỳ trước nên không so sánh): 20/12 là ngày cuối có nhiều hiển thị (515, 4 nhấp); 21–29/12 lần lượt 19, 3, 0, 2, 3, 0, 2, 0, 3. Chưa hồi lại, nguyên nhân chưa chứng minh được. Không sửa title/meta. Bốn title sửa 18/12 đến hạn đo lại hôm nay nhưng hiển thị cả site gần bằng 0 nên chưa kết luận được, dời sang 15/01.

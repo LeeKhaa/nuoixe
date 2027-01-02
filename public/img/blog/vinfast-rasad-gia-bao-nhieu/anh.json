@@ -1,0 +1,74 @@
+{
+  "hash": "80d33e0cd773",
+  "cover": "cover.jpg",
+  "items": [
+    {
+      "file": "1.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "url:https://static-cms-prod.vinfastauto.com/statics/e-scooter/rasad/hinh-anh-vinfast-rasad-mau-den-bong-og.png",
+      "nguon": "url",
+      "moTa": "",
+      "credit": "Ảnh: VinFast",
+      "artist": "VinFast",
+      "license": "Ảnh báo chí của hãng",
+      "source": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-rasad"
+    },
+    {
+      "file": "2.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "url:https://static-cms-prod.vinfastauto.com/statics/e-scooter/rasad/hinh-anh-vinfast-rasad-highlight-02-dong-ho-20261117.webp",
+      "nguon": "url",
+      "moTa": "",
+      "credit": "Ảnh: VinFast",
+      "artist": "VinFast",
+      "license": "Ảnh báo chí của hãng",
+      "source": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-rasad"
+    },
+    {
+      "file": "3.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "url:https://static-cms-prod.vinfastauto.com/vinfast-sadie-banner-v3.webp",
+      "nguon": "url",
+      "moTa": "",
+      "credit": "Ảnh: VinFast",
+      "artist": "VinFast",
+      "license": "Ảnh báo chí của hãng",
+      "source": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-sadie"
+    },
+    {
+      "file": "4.jpg",
+      "width": 1200,
+      "height": 800,
+      "webp": [
+        480,
+        800,
+        1200
+      ],
+      "spec": "url:https://static-cms-prod.vinfastauto.com/statics/e-scooter/rasad/hinh-anh-vinfast-rasad-highlight-01-cop-xe-20261117.webp",
+      "nguon": "url",
+      "moTa": "",
+      "credit": "Ảnh: VinFast",
+      "artist": "VinFast",
+      "license": "Ảnh báo chí của hãng",
+      "source": "https://vinfastauto.com/vn_vi/xe-may-dien-vinfast-rasad"
+    }
+  ]
+}
